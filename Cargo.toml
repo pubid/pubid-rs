@@ -5,6 +5,7 @@ members = [
     "crates/pubid-cli",
     "crates/conformance",
     "crates/pubid-wasm",
+    "crates/pubid-mcp",
     "crates/differential",
 ]
 
@@ -29,6 +30,12 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 yaml-rust2 = "0.13"
 pubid-core = { path = "crates/pubid-core" }
+rmcp = { version = "3", default-features = false, features = [
+    "macros",
+    "server",
+    "transport-io",
+] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 
 [profile.release]
 lto = true
