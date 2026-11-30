@@ -1,0 +1,26 @@
+[package]
+name = "pubid-mcp"
+description = "The pubid MCP server: parse, validate, detect, resolve and render PubIDs as Model Context Protocol tools"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+# The published crate (`pubid-mcp` on crates.io); the binary is
+# `pubid-mcp` (cargo install -p pubid-mcp).
+
+[[bin]]
+name = "pubid-mcp"
+path = "src/main.rs"
+
+[dependencies]
+pubid-core.workspace = true
+parsanol.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+rmcp.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+tokio-stream = "0.1"
