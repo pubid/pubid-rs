@@ -14,7 +14,7 @@
 //! runtime.
 
 use pubid_mcp::PubidMcpServer;
-use rmcp::{ServiceExt, transport::stdio};
+use rmcp::{transport::stdio, ServiceExt};
 
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {

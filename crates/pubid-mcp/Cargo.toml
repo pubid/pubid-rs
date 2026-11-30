@@ -23,4 +23,7 @@ rmcp.workspace = true
 tokio.workspace = true
 
 [dev-dependencies]
+# The in-memory client the protocol tests drive the server through;
+# dev-only (resolver v2 keeps the feature out of the release build).
+rmcp = { workspace = true, features = ["client"] }
 tokio-stream = "0.1"

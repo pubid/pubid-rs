@@ -63,12 +63,12 @@
 
 use rmcp::handler::server::wrapper::Parameters;
 use rmcp::model::{CallToolResult, JsonObject};
-use rmcp::{ErrorData as McpError, ServerHandler, schemars, tool, tool_handler, tool_router};
+use rmcp::{schemars, tool, tool_handler, tool_router, ErrorData as McpError, ServerHandler};
 use serde::Deserialize;
-use serde_json::{Value, json};
+use serde_json::{json, Value};
 
-use pubid_core::conformance::{Identifier, flavor_impl, implemented_flavors};
-use pubid_core::{ResolveError, detect_identifier, resolve};
+use pubid_core::conformance::{flavor_impl, implemented_flavors, Identifier};
+use pubid_core::{detect_identifier, resolve, ResolveError};
 
 // ---------------------------------------------------------------------------
 // The tool parameter types (the JSON Schema carries the field docs)
@@ -601,8 +601,14 @@ fn parse_failure_verdict(input: &str, flavor: &str, err: &pubid_core::Error) -> 
 }
 
 /// The server metadata: name `pubid`, the crate version, the tool
-/// inventory as the instructions.
-#[tool_handler(instructions = "pubid: parse, validate, detect, resolve and render standards identifiers (PubIDs). Tools: pubid_parse, pubid_urn, pubid_detect, pubid_resolve, pubid_flavors, pubid_validate. Every tool returns the same JSON shapes as the pubid CLI's --json output.")]
+/// inventory as the instructions. (The version is a literal: the
+/// `tool_handler` attr takes string literals only, and the workspace
+/// version moves with the fleet.)
+#[tool_handler(
+    name = "pubid",
+    version = "0.1.0",
+    instructions = "pubid: parse, validate, detect, resolve and render standards identifiers (PubIDs). Tools: pubid_parse, pubid_urn, pubid_detect, pubid_resolve, pubid_flavors, pubid_validate. Every tool returns the same JSON shapes as the pubid CLI's --json output."
+)]
 impl ServerHandler for PubidMcpServer {}
 
 /// Convenience constructor for embedders: the server with an empty
