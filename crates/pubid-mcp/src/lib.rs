@@ -62,7 +62,7 @@
 //! HTTP transport rides the resolution service (a later round).
 
 use rmcp::handler::server::wrapper::Parameters;
-use rmcp::model::{CallToolResult, JsonObject};
+use rmcp::model::CallToolResult;
 use rmcp::{schemars, tool, tool_handler, tool_router, ErrorData as McpError, ServerHandler};
 use serde::Deserialize;
 use serde_json::{json, Value};
@@ -610,29 +610,3 @@ fn parse_failure_verdict(input: &str, flavor: &str, err: &pubid_core::Error) -> 
     instructions = "pubid: parse, validate, detect, resolve and render standards identifiers (PubIDs). Tools: pubid_parse, pubid_urn, pubid_detect, pubid_resolve, pubid_flavors, pubid_validate. Every tool returns the same JSON shapes as the pubid CLI's --json output."
 )]
 impl ServerHandler for PubidMcpServer {}
-
-/// Convenience constructor for embedders: the server with an empty
-/// argument map (kept for symmetry with the CLI/wasm surfaces).
-impl PubidMcpServer {
-    /// The server's tool inventory, by name (the list_tools mirror
-    /// tests assert on).
-    pub fn tool_names() -> Vec<&'static str> {
-        vec![
-            "pubid_parse",
-            "pubid_urn",
-            "pubid_detect",
-            "pubid_resolve",
-            "pubid_flavors",
-            "pubid_validate",
-        ]
-    }
-}
-
-/// The JSON object the protocol layer hands the tools (the test
-/// helper).
-pub fn arguments(pairs: &[(&str, Value)]) -> JsonObject {
-    pairs
-        .iter()
-        .map(|(key, value)| ((*key).to_string(), value.clone()))
-        .collect()
-}
