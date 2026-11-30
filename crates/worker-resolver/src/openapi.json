@@ -1,0 +1,394 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "The pubid resolution service",
+    "version": "0.1.0",
+    "summary": "Standards identifier (PubID) resolution: typed parse, URN/MRN forms, flavor detection, canonical publisher URL and attested DOI.",
+    "description": "pubid as an HTTP service, deployable to Cloudflare Workers (the relaton-api-js pattern: self-deployable, any org can run it). Every identifier runs through the same checksum-verified PARG artifacts and the same flavor layer as the pubid CLI, the MCP server, the wasm bundle and the conformance runner — one contract, four surfaces. The JSON shapes mirror the pubid-cli `--json` output and the pubid MCP tools verbatim. Unparseable identifiers are structured 400 errors whose `position` carries Integer offset/line/column (the #804 retention contract), and each grammar-level rejection emits a `pubid-grammar-miss/v1` telemetry event (Workers Logpush captures the JSONL lines; the intake pipeline triages them into the grammar-round loop). The live-edition chain (v2) rides the document graph (pubid/pubid#806) and is reserved at `/chain/{identifier}` (501) until it lands.",
+    "license": { "name": "MIT" }
+  },
+  "servers": [{ "url": "/", "description": "the deployed worker origin" }],
+  "paths": {
+    "/parse/{identifier}": {
+      "get": {
+        "operationId": "parseIdentifier",
+        "summary": "Parse one identifier into its typed components and canonical forms",
+        "description": "The CLI `parse --json` shape. Detection picks the flavor unless `flavor` names one.",
+        "parameters": [
+          { "$ref": "#/components/parameters/identifier" },
+          { "$ref": "#/components/parameters/flavor" }
+        ],
+        "responses": {
+          "200": {
+            "description": "The parsed identifier.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ParseReport" } } }
+          },
+          "400": {
+            "description": "The identifier is unparseable, the flavor name is not ported, or detection is ambiguous.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ParseError" } } }
+          }
+        }
+      }
+    },
+    "/urn/{identifier}": {
+      "get": {
+        "operationId": "urnIdentifier",
+        "summary": "Emit the URN or MRN form of one identifier",
+        "description": "The CLI `urn --json` shape. The `scheme` parameter demands a namespace class: a parsed identifier whose emission is the other class is a 400 (`scheme_mismatch`); a flavor that emits no URN at all is a 404 (`not_urn`).",
+        "parameters": [
+          { "$ref": "#/components/parameters/identifier" },
+          { "$ref": "#/components/parameters/flavor" },
+          { "$ref": "#/components/parameters/scheme" }
+        ],
+        "responses": {
+          "200": {
+            "description": "The emitted URN/MRN.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/UrnReport" } } }
+          },
+          "400": {
+            "description": "Unparseable input, unknown flavor, ambiguous detection, or the demanded namespace class mismatches the emission.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ParseError" } } }
+          },
+          "404": {
+            "description": "The flavor emits no URN for this identifier (`not_urn`).",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ParseError" } } }
+          }
+        }
+      }
+    },
+    "/detect/{identifier}": {
+      "get": {
+        "operationId": "detectIdentifier",
+        "summary": "List the ported flavors that accept the identifier",
+        "description": "The CLI `detect --json` shape: a JSON array of flavor names in canonical order. Empty means no ported flavor parses the input — an answer (200), not a failure, and no telemetry miss (nothing was being resolved).",
+        "parameters": [{ "$ref": "#/components/parameters/identifier" }],
+        "responses": {
+          "200": {
+            "description": "The accepting flavor names (possibly empty).",
+            "content": { "application/json": { "schema": { "type": "array", "items": { "type": "string" } } } }
+          }
+        }
+      }
+    },
+    "/validate/{identifier}": {
+      "get": {
+        "operationId": "validateIdentifier",
+        "summary": "The parse_ok verdict for one identifier",
+        "description": "Always 200 — the verdict is the answer. A negative verdict carries the stable error_class, the human error and, when the grammar names one, the Integer `position` at the deepest failure (closest grammar attempt, canonical flavor order on ties). Every negative verdict of the `parse`/`invalid` classes emits a `pubid-grammar-miss/v1` telemetry event.",
+        "parameters": [
+          { "$ref": "#/components/parameters/identifier" },
+          { "$ref": "#/components/parameters/flavor" }
+        ],
+        "responses": {
+          "200": {
+            "description": "The verdict.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ValidateVerdict" } } }
+          }
+        }
+      }
+    },
+    "/resolve/{identifier}": {
+      "get": {
+        "operationId": "resolveIdentifier",
+        "summary": "Resolve one identifier to its canonical publisher URL and attested DOI",
+        "description": "The CLI `resolve --json` shape. Every mapping cites its source. A parsed input the resolver table does not map is a 404 (`unmapped`) — the service never invents a link.",
+        "parameters": [
+          { "$ref": "#/components/parameters/identifier" },
+          { "$ref": "#/components/parameters/flavor" }
+        ],
+        "responses": {
+          "200": {
+            "description": "The resolved identifier.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ResolveReport" } } }
+          },
+          "400": {
+            "description": "Unparseable input, unknown flavor or ambiguous detection.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ParseError" } } }
+          },
+          "404": {
+            "description": "The identifier parsed but the resolver table carries no attested mapping (`unmapped`).",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ParseError" } } }
+          }
+        }
+      }
+    },
+    "/{identifier}": {
+      "get": {
+        "operationId": "documentIdentifier",
+        "summary": "The full resolution document: parse + URN/MRN + verdict + resolver mapping",
+        "description": "The service root contract: the typed parse (`hash`, `human`), the URN/MRN forms, the `parse_ok` verdict and the resolver mapping under `resolve` (or its structured absence under `resolve_error` — the parse still answers 200 when only the mapping is missing). The first path segment is reserved when it names an endpoint; no ported flavor owns an identifier spelling with those leading segments.",
+        "parameters": [
+          { "$ref": "#/components/parameters/identifierRoot" },
+          { "$ref": "#/components/parameters/flavor" }
+        ],
+        "responses": {
+          "200": {
+            "description": "The full document.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ResolutionDocument" } } }
+          },
+          "400": {
+            "description": "The identifier is unparseable, the flavor name is not ported, or detection is ambiguous.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ParseError" } } }
+          }
+        }
+      }
+    },
+    "/flavors": {
+      "get": {
+        "operationId": "listFlavors",
+        "summary": "The ported flavor inventory",
+        "description": "The ported flavor names as a JSON array in canonical (sorted) order. Each name is valid for the `flavor` parameter of the other endpoints.",
+        "responses": {
+          "200": {
+            "description": "The flavor inventory.",
+            "content": { "application/json": { "schema": { "type": "array", "items": { "type": "string" } } } }
+          }
+        }
+      }
+    },
+    "/openapi.json": {
+      "get": {
+        "operationId": "getOpenApi",
+        "summary": "This document",
+        "responses": {
+          "200": {
+            "description": "The OpenAPI 3.1 document of the service.",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "operationId": "getHealth",
+        "summary": "Service metadata",
+        "description": "The crate version, the resolver table version, the flavor inventory and the vendored-artifact receipts (checksums and semantics hashes — the corpus provenance), plus the live-edition-chain declaration. `GET /` answers the same document.",
+        "responses": {
+          "200": {
+            "description": "The service metadata.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Health" } } }
+          }
+        }
+      }
+    },
+    "/chain/{identifier}": {
+      "get": {
+        "operationId": "chainIdentifier",
+        "summary": "The live-edition chain (reserved v2 seam)",
+        "description": "Not implemented: the live-edition chain rides the document graph (pubid/pubid#806). The route is reserved — it answers a structured 501, not a 404 — so the extension point stays discoverable and the v2 contract can land without a path change.",
+        "parameters": [{ "$ref": "#/components/parameters/identifier" }],
+        "responses": {
+          "501": {
+            "description": "The seam is reserved; the graph has not landed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error_class": { "const": "not_implemented" },
+                    "error": { "type": "string" },
+                    "input": { "type": "string" }
+                  },
+                  "required": ["error_class", "error"]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "parameters": {
+      "identifier": {
+        "name": "identifier",
+        "in": "path",
+        "required": true,
+        "description": "The identifier spelling, percent-encodable (raw slashes inside the tail are identifier syntax too): `doi:10.1000%2F182`, `RFC 9110` → `RFC%209110`, `IHO C-13 1.0.0`, `urn:mrn:iho:pub:cb:c13:1.0.0`.",
+        "schema": { "type": "string", "minLength": 1 }
+      },
+      "identifierRoot": {
+        "name": "identifier",
+        "in": "path",
+        "required": true,
+        "description": "The identifier spelling at the service root: everything after the leading slash is the identifier (raw slashes included). The first path segment is reserved when it names an endpoint (`parse`, `urn`, `detect`, `validate`, `resolve`, `flavors`, `openapi.json`, `health`, `chain`).",
+        "schema": { "type": "string", "minLength": 1 }
+      },
+      "flavor": {
+        "name": "flavor",
+        "in": "query",
+        "required": false,
+        "description": "Parse through this named flavor only (see `/flavors`). Without it, detection picks the flavor; ambiguous inputs are a 400 naming the candidates.",
+        "schema": { "type": "string" }
+      },
+      "scheme": {
+        "name": "scheme",
+        "in": "query",
+        "required": false,
+        "description": "Demand this URN namespace class: a parsed identifier whose emission is the other class is a 400 (`scheme_mismatch`).",
+        "schema": { "type": "string", "enum": ["urn", "mrn"] }
+      }
+    },
+    "schemas": {
+      "ParseReport": {
+        "type": "object",
+        "description": "The CLI `parse --json` shape.",
+        "properties": {
+          "input": { "type": "string", "description": "The identifier exactly as received (decoded)." },
+          "flavor": { "type": "string", "description": "The flavor that parsed the input." },
+          "type": { "type": "string", "description": "The polymorphic `_type` wire tag of the typed tree." },
+          "hash": { "type": "object", "description": "The canonical `_type`-tagged attribute record (the typed components)." },
+          "human": { "type": "string", "description": "The canonical human representation." },
+          "urn": { "type": ["string", "null"], "description": "The emitted URN/MRN; null when the flavor emits none." },
+          "urn_scheme": { "type": ["string", "null"], "enum": ["urn", "mrn", null], "description": "The URN namespace class; null with the URN." }
+        },
+        "required": ["input", "flavor", "type", "hash", "human", "urn", "urn_scheme"]
+      },
+      "UrnReport": {
+        "type": "object",
+        "description": "The CLI `urn --json` shape.",
+        "properties": {
+          "input": { "type": "string" },
+          "flavor": { "type": "string" },
+          "type": { "type": "string" },
+          "urn": { "type": "string", "description": "The emitted URN (RFC 8141) or `urn:mrn:` member." },
+          "urn_scheme": { "type": "string", "enum": ["urn", "mrn"] }
+        },
+        "required": ["input", "flavor", "type", "urn", "urn_scheme"]
+      },
+      "ResolveReport": {
+        "type": "object",
+        "description": "The CLI `resolve --json` shape. Every mapping cites its source.",
+        "properties": {
+          "input": { "type": "string" },
+          "flavor": { "type": "string" },
+          "type": { "type": "string" },
+          "url": { "type": "string", "description": "The canonical publisher URL." },
+          "alternates": { "type": "array", "items": { "type": "string" }, "description": "The rendered alternate URLs." },
+          "doi": { "type": ["string", "null"], "description": "The attested DOI name, when the publisher's pattern is attested." },
+          "doi_url": { "type": ["string", "null"], "description": "The DOI's https://doi.org/ URL." },
+          "source": { "type": "string", "description": "The entry's citation (the publisher source and the probe receipt)." }
+        },
+        "required": ["input", "flavor", "type", "url", "alternates", "doi", "doi_url", "source"]
+      },
+      "ValidateVerdict": {
+        "type": "object",
+        "description": "The parse_ok verdict.",
+        "properties": {
+          "input": { "type": "string" },
+          "flavor": { "type": ["string", "null"], "description": "The accepting flavor; null with the ambiguous-valid verdict." },
+          "parse_ok": { "type": "boolean" },
+          "ambiguous": { "type": "array", "items": { "type": "string" }, "description": "The flavors that all accept the input (parse_ok true, owner not unique)." },
+          "error_class": { "$ref": "#/components/schemas/ErrorClass" },
+          "error": { "type": "string" },
+          "position": { "$ref": "#/components/schemas/Position" }
+        },
+        "required": ["input", "parse_ok"]
+      },
+      "ResolutionDocument": {
+        "type": "object",
+        "description": "The full document: the parse report plus parse_ok and the resolver mapping (or its structured absence).",
+        "properties": {
+          "input": { "type": "string" },
+          "flavor": { "type": "string" },
+          "type": { "type": "string" },
+          "hash": { "type": "object" },
+          "human": { "type": "string" },
+          "urn": { "type": ["string", "null"] },
+          "urn_scheme": { "type": ["string", "null"], "enum": ["urn", "mrn", null] },
+          "parse_ok": { "const": true, "description": "A parsed document carries the true verdict by definition; the unparseable cases are the 400 error payloads." },
+          "resolve": {
+            "oneOf": [
+              { "$ref": "#/components/schemas/ResolveReport", "description": "Without the echoing input/flavor/type fields (those ride the document root)." },
+              { "type": "null", "description": "No attested mapping — see resolve_error." }
+            ]
+          },
+          "resolve_error": {
+            "oneOf": [
+              { "type": "null", "description": "The mapping rendered." },
+              {
+                "type": "object",
+                "properties": {
+                  "flavor": { "type": "string" },
+                  "type": { "type": "string" },
+                  "error_class": { "type": "string", "enum": ["unmapped", "render"] },
+                  "error": { "type": "string" }
+                },
+                "required": ["error_class", "error"]
+              }
+            ]
+          }
+        },
+        "required": ["input", "flavor", "type", "hash", "human", "urn", "urn_scheme", "parse_ok", "resolve", "resolve_error"]
+      },
+      "Health": {
+        "type": "object",
+        "properties": {
+          "service": { "const": "pubid-resolver" },
+          "version": { "type": "string", "description": "The service crate version." },
+          "resolver_table_version": { "type": "string", "description": "The embedded resolver.json table version." },
+          "flavors": { "type": "array", "items": { "type": "string" } },
+          "artifact_receipts": {
+            "type": "object",
+            "description": "The vendored PARG envelope receipts, by flavor: the corpus provenance.",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "checksum": { "type": "string" },
+                "semantics_hash": { "type": "string" },
+                "grammar_name": { "type": "string" },
+                "version": { "type": "string" }
+              }
+            }
+          },
+          "live_edition_chain": {
+            "type": "object",
+            "properties": {
+              "status": { "const": "not_implemented" },
+              "endpoint": { "const": "/chain/{identifier}" },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "required": ["service", "version", "resolver_table_version", "flavors", "artifact_receipts", "live_edition_chain"]
+      },
+      "ErrorClass": {
+        "type": "string",
+        "description": "The stable failure class (the MCP error contract).",
+        "enum": ["parse", "invalid", "unknown_flavor", "ambiguous", "artifact", "unmapped", "not_urn", "scheme_mismatch"]
+      },
+      "Position": {
+        "type": "object",
+        "description": "The engine failure position (Integers per the #804 retention contract) plus the expected labels at that position.",
+        "properties": {
+          "offset": { "type": "integer" },
+          "line": { "type": "integer" },
+          "column": { "type": "integer" },
+          "expected": { "type": "array", "items": { "type": "string" } }
+        },
+        "required": ["offset", "line", "column"]
+      },
+      "ParseError": {
+        "type": "object",
+        "description": "A structured error payload: a stable error_class, a human error, and the contextual fields the class carries (input/flavor/type, the candidates of an ambiguous detection, the position of a grammar rejection, the ported inventory of an unknown_flavor).",
+        "properties": {
+          "input": { "type": "string" },
+          "flavor": { "type": ["string", "null"] },
+          "type": { "type": "string" },
+          "error_class": {
+            "type": "string",
+            "enum": ["parse", "invalid", "unknown_flavor", "ambiguous", "artifact", "unmapped", "not_urn", "scheme_mismatch", "bad_request"]
+          },
+          "error": { "type": "string" },
+          "position": { "$ref": "#/components/schemas/Position" },
+          "flavors": { "type": "array", "items": { "type": "string" }, "description": "The candidates of an ambiguous detection." },
+          "ported": { "type": "array", "items": { "type": "string" }, "description": "The ported inventory, on unknown_flavor." },
+          "requested_scheme": { "type": "string", "enum": ["urn", "mrn"] },
+          "actual_scheme": { "type": "string", "enum": ["urn", "mrn"] },
+          "urn": { "type": "string" }
+        },
+        "required": ["error_class", "error"]
+      }
+    }
+  }
+}

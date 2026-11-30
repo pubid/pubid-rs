@@ -1,0 +1,17 @@
+{
+  // The pubid resolution service (crates/worker-resolver): the
+  // self-deployable Workers artifact of the relaton-api-js pattern.
+  // Deploy: `cargo install worker-build@0.9 && npx wrangler deploy`
+  // from this directory (worker-build compiles the crate for
+  // wasm32-unknown-unknown and emits build/worker/shim.mjs; wrangler
+  // ships it to the workerd runtime).
+  "name": "pubid-resolver",
+  "main": "build/worker/shim.mjs",
+  "compatibility_date": "2025-03-01",
+  "build": {
+    "command": "worker-build --release"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

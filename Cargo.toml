@@ -6,6 +6,7 @@ members = [
     "crates/conformance",
     "crates/pubid-wasm",
     "crates/pubid-mcp",
+    "crates/worker-resolver",
     "crates/differential",
 ]
 
@@ -36,6 +37,10 @@ rmcp = { version = "3", default-features = false, features = [
     "transport-io",
 ] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+# The Workers runtime SDK (the resolution service's HTTP surface); the
+# glue compiles on both the native target (the suite) and
+# wasm32-unknown-unknown (the workerd deployment build).
+worker = "0.9"
 
 [profile.release]
 lto = true

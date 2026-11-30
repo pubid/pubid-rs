@@ -1,0 +1,32 @@
+[package]
+name = "pubid-resolver"
+description = "The pubid resolution service: identifier to parse + canonical publisher URL over HTTP, deployable to Cloudflare Workers"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+# cdylib: the wasm32 artifact the workerd runtime loads (worker-build
+# requires it); rlib: the suite links the pure core directly.
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pubid-core.workspace = true
+parsanol.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+worker.workspace = true
+
+# The wasm32-side runtime helpers the glue needs; they ride the
+# workerd build only (the native suite never calls into them).
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+js-sys = "0.3"
+web-sys = { version = "0.3", features = ["console"] }
+console_error_panic_hook = "0.1"
+
+# The suite walks the vendored corpus slices directly.
+[dev-dependencies]
+pubid-core.workspace = true

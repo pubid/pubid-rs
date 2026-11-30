@@ -34,6 +34,9 @@ corpus runs fleet-wide.
   (`pubid_parse`, `pubid_urn`, `pubid_detect`, `pubid_resolve`,
   `pubid_flavors`, `pubid_validate`) over the official Rust MCP SDK,
   stdio first.
+- `worker-resolver` — the resolution service: the same contract over
+  HTTP, deployable to Cloudflare Workers (self-deployable, the
+  relaton-api-js pattern).
 
 ## The CLI (crates/pubid-cli, the `pubid` binary)
 
@@ -118,6 +121,7 @@ crates/pubid-cli/    the `pubid` binary
 crates/conformance/  the `conformance` runner binary
 crates/pubid-wasm/   the wasm target (built pkg/ is gitignored)
 crates/pubid-mcp/    the Model Context Protocol server (the `pubid-mcp` binary)
+crates/worker-resolver/  the HTTP resolution service (the Workers deployment)
 pins.yaml            pinned testsuite + grammar refs (single source)
 .github/workflows/   CI
 ```
@@ -211,8 +215,41 @@ The grammar artifacts and the resolver table load exactly as they do
 for the CLI and the wasm target: pubid-core's embedded,
 checksum-verified envelopes and `data/resolver.json` — no external
 artifact path at runtime, no grammar logic in this crate. The Workers
-HTTP transport rides the resolution service (a later round); the
-site's AI-integrations doc page ships with the site PR.
+HTTP transport of the same contract is the resolution service below;
+the site's AI-integrations doc page ships with the site PR.
+
+## The resolution service (crates/worker-resolver, the Workers deployment)
+
+The same contract over HTTP (pubid-rs#31): identifier → typed parse +
+canonical publisher URL, deployed to Cloudflare Workers — the
+relaton-api-js pattern, self-deployable by any org. The endpoint
+shapes are the MCP tool payloads verbatim (**one contract, four
+surfaces: CLI / MCP / wasm / HTTP**):
+
+| endpoint | returns |
+| -------- | ------- |
+| `GET /{identifier}` | the full document: parse + URN/MRN + `parse_ok` + the resolver mapping |
+| `GET /parse/{identifier}` | the `parse --json` shape |
+| `GET /urn/{identifier}` | the `urn --json` shape (`?scheme=urn\|mrn` demands the class) |
+| `GET /detect/{identifier}` | the accepting flavors (empty is an answer) |
+| `GET /validate/{identifier}` | the `parse_ok` verdict (always 200) |
+| `GET /resolve/{identifier}` | the `resolve --json` shape |
+| `GET /flavors`, `/openapi.json`, `/health` | the inventory, the OpenAPI 3.1 doc, the metadata |
+| `GET /chain/{identifier}` | the v2 seam (the live-edition chain, 501 until the document graph lands) |
+
+Unparseable identifiers are structured 400s with the Integer
+`position` (the #804 contract) and never a 500; unattested mappings
+are structured 404s (`unmapped`), never invented links. Every
+grammar-level rejection emits a `pubid-grammar-miss/v1` telemetry
+event through `console.log` — Workers Logpush captures the JSONL and
+pubid-grammar's intake pipeline triages it into the grammar-round
+loop, the consumer side of the loop live.
+
+Deploy from `crates/worker-resolver` (`rustup target add
+wasm32-unknown-unknown`, `cargo install worker-build@0.9`, `npx
+wrangler deploy`); `npx wrangler dev` serves it locally. The crate
+README carries the full contract, the status-code table and the
+local receipt round.
 
 ## Conformance status (waves 1–3, measured)
 
