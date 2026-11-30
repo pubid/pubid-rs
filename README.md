@@ -30,6 +30,10 @@ corpus runs fleet-wide.
   the corpus-fed example set (the JSON the wasm bundle embeds).
 - `pubid-wasm` — the WebAssembly target: the pubid-core flavor layer
   compiled to wasm for the pubid.github.io playground.
+- `pubid-mcp` — the Model Context Protocol server: the six tools
+  (`pubid_parse`, `pubid_urn`, `pubid_detect`, `pubid_resolve`,
+  `pubid_flavors`, `pubid_validate`) over the official Rust MCP SDK,
+  stdio first.
 
 ## The CLI (crates/pubid-cli, the `pubid` binary)
 
@@ -113,6 +117,7 @@ crates/pubid-core/
 crates/pubid-cli/    the `pubid` binary
 crates/conformance/  the `conformance` runner binary
 crates/pubid-wasm/   the wasm target (built pkg/ is gitignored)
+crates/pubid-mcp/    the Model Context Protocol server (the `pubid-mcp` binary)
 pins.yaml            pinned testsuite + grammar refs (single source)
 .github/workflows/   CI
 ```
@@ -163,6 +168,51 @@ plain static asset and the playground loads it with a dynamic import.
 
 The `pubid_examples` gate test re-parses every example row through its
 flavor, so a slice refresh that moves a row fails the suite.
+
+## The MCP server (crates/pubid-mcp, the `pubid-mcp` binary)
+
+pubid as [Model Context Protocol](https://modelcontextprotocol.io)
+tools (pubid-rs#32): every AI agent can parse, validate, detect,
+resolve and render standards identifiers through the official Rust MCP
+SDK (`rmcp`), stdio transport first. The crate publishes as
+`pubid-mcp`; the binary installs with `cargo install -p pubid-mcp`,
+and an MCP client config serves it as a local tool server:
+
+```json
+{ "mcpServers": { "pubid": { "command": "pubid-mcp" } } }
+```
+
+Six read-only tools; every one returns the same JSON shapes as the
+pubid-cli `--json` output (one contract, three surfaces:
+CLI/MCP/wasm), carried as the result's `structuredContent` and as a
+text block:
+
+| tool | returns |
+| ---- | ------- |
+| `pubid_parse(input, flavor?)` | the `parse --json` shape: `{input, flavor, type, hash, human, urn, urn_scheme}` |
+| `pubid_urn(input, flavor?, scheme?)` | the `urn --json` shape: `{input, flavor, type, urn, urn_scheme}`; `scheme` (`urn`\|`mrn`) demands the namespace class |
+| `pubid_detect(input)` | the `detect --json` shape: the accepting flavor names as an array (empty: none — not a failure) |
+| `pubid_resolve(input, flavor?)` | the `resolve --json` shape: `{input, flavor, type, url, alternates, doi, doi_url, source}` |
+| `pubid_flavors()` | the flavor inventory: the ported flavor names as an array |
+| `pubid_validate(input, flavor?)` | the `parse_ok` verdict: `{input, parse_ok: true, flavor}` or the failure `{input, parse_ok: false, error_class, error, position}` |
+
+A rejected input is a **tool-level** error result (`is_error: true`)
+whose JSON payload carries a stable `error_class` — `parse`, `invalid`,
+`unknown_flavor`, `ambiguous`, `artifact`, `unmapped`, `not_urn`,
+`scheme_mismatch` — and, when the grammar names one, the `position`
+mirror of the engine's deepest failure: `{offset, line, column}` as
+Integers plus the `expected` labels at that position (the gem #804
+retention contract: errors carry Integer positions). `pubid_validate`
+without a flavor surfaces the closest attempt: the grammar that got
+furthest into the string wins, first in canonical flavor order on
+ties.
+
+The grammar artifacts and the resolver table load exactly as they do
+for the CLI and the wasm target: pubid-core's embedded,
+checksum-verified envelopes and `data/resolver.json` — no external
+artifact path at runtime, no grammar logic in this crate. The Workers
+HTTP transport rides the resolution service (a later round); the
+site's AI-integrations doc page ships with the site PR.
 
 ## Conformance status (waves 1–3, measured)
 
