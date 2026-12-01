@@ -367,6 +367,12 @@ pub struct CenIdentifier {
     pub adopted: Option<CenAdopted>,
     /// The consolidated edition's members (base first).
     pub identifiers: Vec<CenIdentifier>,
+    /// The document-graph edges (the `ConsolidatedEdge`: one
+    /// `consolidates` toward the first member on a consolidated
+    /// bundle, pubid#806). Derived at parse, restored verbatim off
+    /// the wire, and equality-ignored — a stored row without the key
+    /// stays the same document to a search.
+    pub relations: crate::relation::EqualityIgnored<Vec<crate::relation::Relation>>,
 }
 
 impl CenIdentifier {
@@ -424,6 +430,14 @@ impl CenIdentifier {
                 identifiers.push(CenIdentifier::from_hash(item)?);
             }
         }
+        // The wire key restores verbatim; a row without it carries no
+        // edges (from_hash never re-derives).
+        let mut relations = Vec::new();
+        if let Some(edges) = hash.get("relations").and_then(Value::as_array) {
+            for edge in edges {
+                relations.push(crate::relation::Relation::from_hash(edge)?);
+            }
+        }
         Ok(Self {
             kind,
             number: read("number"),
@@ -447,6 +461,7 @@ impl CenIdentifier {
             base,
             adopted,
             identifiers,
+            relations: crate::relation::EqualityIgnored(relations),
         })
     }
 
@@ -503,6 +518,20 @@ impl CenIdentifier {
                     self.identifiers
                         .iter()
                         .map(CenIdentifier::to_hash)
+                        .collect(),
+                ),
+            );
+        }
+        // The graph edges ride the additive wire key; an empty set
+        // serializes nothing (the lutaml omit-empty rule).
+        let relations = &self.relations.0;
+        if !relations.is_empty() {
+            object.insert(
+                "relations".into(),
+                Value::Array(
+                    relations
+                        .iter()
+                        .map(crate::relation::Relation::to_hash)
                         .collect(),
                 ),
             );
@@ -709,6 +738,7 @@ fn plain_fields(bound: &Value, kind: CenKind) -> Result<CenIdentifier> {
         base: None,
         adopted: None,
         identifiers: Vec::new(),
+        relations: crate::relation::EqualityIgnored(Vec::new()),
     })
 }
 
@@ -787,9 +817,16 @@ fn apply_supplements(base: CenIdentifier, bound: &Value) -> Result<CenIdentifier
             ..empty_identifier(kind)
         });
     }
+    // The ConsolidatedEdge (pubid#806): the bundle consolidates its
+    // first member.
+    let relations = identifiers
+        .first()
+        .map(|member| vec![crate::relation::Relation::consolidated(member.to_hash())])
+        .unwrap_or_default();
     Ok(CenIdentifier {
         kind: ConsolidatedIdentifier,
         identifiers,
+        relations: crate::relation::EqualityIgnored(relations),
         ..empty_identifier(ConsolidatedIdentifier)
     })
 }
@@ -835,6 +872,7 @@ fn empty_identifier(kind: CenKind) -> CenIdentifier {
         base: None,
         adopted: None,
         identifiers: Vec::new(),
+        relations: crate::relation::EqualityIgnored(Vec::new()),
     }
 }
 
@@ -876,6 +914,16 @@ fn parse_adopted_string(raw: &str) -> CenAdopted {
                 if let Some(year) = year {
                     hash.insert("year".into(), year.into());
                 }
+                // The ISO amendment shape states its amends edge
+                // (pubid#806) toward its base — the nested adoption
+                // carries the graph edge with it.
+                hash.insert(
+                    "relations".into(),
+                    Value::Array(vec![crate::relation::Relation::amends(Value::Object(
+                        base_hash.clone(),
+                    ))
+                    .to_hash()]),
+                );
                 hash.insert("base".into(), Value::Object(base_hash));
                 return CenAdopted::Hash(Value::Object(hash));
             }
