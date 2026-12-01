@@ -111,6 +111,10 @@ pub enum Identifier {
     /// An IALA identifier (the typed series, the S-2xx product
     /// specifications and the codeless slug publications).
     Iala(crate::iala::IalaIdentifier),
+    /// An IEC identifier (the consolidated-chain surface: the base
+    /// documents, the `+AMD+COR` chains, the VAP deliverable wrapper
+    /// and the attached supplements).
+    Iec(crate::iec::IecIdentifier),
 }
 
 impl Identifier {
@@ -145,6 +149,7 @@ impl Identifier {
             Identifier::Wmo(id) => id.to_hash(),
             Identifier::Iho(id) => id.to_hash(),
             Identifier::Iala(id) => id.to_hash(),
+            Identifier::Iec(id) => id.to_hash(),
         }
     }
 
@@ -179,6 +184,7 @@ impl Identifier {
             Identifier::Wmo(id) => id.to_human(),
             Identifier::Iho(id) => id.to_human(),
             Identifier::Iala(id) => id.to_human(),
+            Identifier::Iec(id) => id.to_human(),
         }
     }
 
@@ -213,6 +219,7 @@ impl Identifier {
             Identifier::Wmo(id) => Some(id.to_urn()),
             Identifier::Iho(id) => id.to_urn().ok(),
             Identifier::Iala(id) => id.to_urn(),
+            Identifier::Iec(id) => Some(id.to_urn()),
         }
     }
 
@@ -279,6 +286,9 @@ impl Identifier {
             _ if kind.starts_with(crate::iala::IalaKind::KIND_PREFIX) => Ok(Identifier::Iala(
                 crate::iala::IalaIdentifier::from_hash(hash)?,
             )),
+            _ if kind.starts_with("pubid:iec:") => {
+                Ok(Identifier::Iec(crate::iec::IecIdentifier::from_hash(hash)?))
+            }
             IreIdentifier::TYPE => Ok(Identifier::Ire(IreIdentifier::from_hash(hash)?)),
             _ if kind.starts_with(ApiKind::KIND_PREFIX) => {
                 Ok(Identifier::Api(ApiIdentifier::from_hash(hash)?))
@@ -369,6 +379,7 @@ flavor_impls!(
     "wmo" => WmoImpl, Wmo, WmoIdentifier,
     "iho" => IhoImpl, Iho, crate::iho::IhoIdentifier,
     "iala" => IalaImpl, Iala, crate::iala::IalaIdentifier,
+    "iec" => IecImpl, Iec, crate::iec::IecIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -883,7 +894,14 @@ fn check_case(case: &CorpusCase, flavor: &dyn FlavorImpl, tally: &mut Tally) -> 
     let hash = identifier.to_hash();
     if let Some(expected) = &case.identifier {
         tally.hash_compared += 1;
-        if hash != *expected {
+        // The identity compare rides the equality law of the document
+        // graph (pubid#806): the edges are equality-ignored, so a row
+        // that predates the graph and a parse that derives them stay
+        // one document — while every set the row attests must agree
+        // exactly (the future corpus gate for the relations rounds).
+        if crate::relation::equality_form(&hash) != crate::relation::equality_form(expected)
+            || !crate::relation::relations_attested_match(&hash, expected)
+        {
             mismatches.push(format!("{label} canonical hash"));
         }
     }

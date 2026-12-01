@@ -41,6 +41,7 @@ pub mod evs;
 pub mod gb;
 pub mod generators;
 pub mod gost;
+pub mod graph;
 pub mod iala;
 pub mod iana;
 pub mod iec;
@@ -54,6 +55,7 @@ pub mod nesc;
 pub mod oasis;
 pub mod ogc;
 pub mod plateau;
+pub mod relation;
 pub mod resolver;
 pub mod un;
 pub mod w3c;
@@ -85,6 +87,10 @@ pub use generators::{
     attested_universe, mutate_row, AliasSpelling, FacetTemplate, FlavorUniverse, Universe,
 };
 pub use gost::{GostIdentifier, GostKind};
+pub use graph::{
+    chain, graph_entry_count, graph_table, graph_version, Chain, ChainLink, ChainNode,
+    GraphEntry, GraphTable, IncomingEdge,
+};
 pub use iala::{IalaIdentifier, IalaKind};
 pub use iana::IanaIdentifier;
 pub use iec::{IecDocument, IecIdentifier, IecKind, IecSupplement};
@@ -97,6 +103,10 @@ pub use nesc::{NescIdentifier, NescKind};
 pub use oasis::OasisIdentifier;
 pub use ogc::OgcIdentifier;
 pub use plateau::PlateauIdentifier;
+pub use relation::{
+    equality_form, relations_attested_match, valid_type, valid_types, EqualityIgnored, Relation,
+    AMENDS, CONSOLIDATES, REVISES, SUPERSEDES,
+};
 pub use resolver::{
     accepting_flavors, detect_identifier, resolve, resolver_table, resolver_version, ResolveError,
     Resolved, ResolverEntry, ResolverExample, ResolverTable,

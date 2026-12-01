@@ -445,10 +445,21 @@ fn parse_iso_like(origin: &str, rest: &str) -> Option<Value> {
         if let Some((main, amendment)) = rest.split_once('+') {
             let main = parse_iso_like(origin, main)?;
             let amendment = parse_amendment(amendment)?;
-            return Some(serde_json::json!({
-                "_type": "pubid:cencenelec:consolidated-identifier",
-                "identifiers": [main, amendment],
-            }));
+            // The nested CEN node states its consolidates edge
+            // (pubid#806): the adoption's consolidated EN carries the
+            // graph edge toward its first member.
+            let relations = main
+                .get("_type")
+                .and_then(Value::as_str)
+                .map(|_| crate::relation::Relation::consolidated(main.clone()).to_hash())
+                .map(|edge| Value::Array(vec![edge]));
+            let mut hash = serde_json::Map::new();
+            hash.insert("_type".into(), "pubid:cencenelec:consolidated-identifier".into());
+            if let Some(relations) = relations {
+                hash.insert("relations".into(), relations);
+            }
+            hash.insert("identifiers".into(), Value::Array(vec![main, amendment]));
+            return Some(Value::Object(hash));
         }
         let (mut hash, year) = number_part_year(rest, "pubid:cencenelec:european-norm")?;
         if let Some(year) = year {
@@ -712,10 +723,24 @@ mod tests {
     fn the_consolidated_en_form_nests_the_amendment() {
         let id = GostIdentifier::parse("GOST 35292-2025 (EN 14988:2017+A1:2020)").expect("parse");
         assert_eq!(id.to_human(), "GOST 35292-2025 (EN 14988:2017+A1:2020)");
+        // The nested CEN node states its consolidates edge
+        // (pubid#806; the gost.harmonized corpus rows attest it).
         assert_eq!(
             id.to_hash()["adopted_identifiers"],
             json!([{
                 "_type": "pubid:cencenelec:consolidated-identifier",
+                "relations": [
+                    {
+                        "type": "consolidates",
+                        "targets": [
+                            {
+                                "_type": "pubid:cencenelec:european-norm",
+                                "number": "14988",
+                                "year": "2017"
+                            }
+                        ]
+                    }
+                ],
                 "identifiers": [
                     {"_type": "pubid:cencenelec:european-norm", "number": "14988", "year": "2017"},
                     {"_type": "pubid:cencenelec:amendment", "number": "1", "year": "2020"},

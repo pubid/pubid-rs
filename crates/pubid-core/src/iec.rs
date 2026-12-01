@@ -241,6 +241,12 @@ pub enum IecIdentifier {
         /// The supplement members (bare records — the composition is
         /// positional, the members carry no base of their own).
         supplements: Vec<IecSupplement>,
+        /// The document-graph edges (the `ConsolidatedEdge`: one
+        /// `consolidates` toward the first member, pubid#806).
+        /// Derived at parse, restored verbatim off the wire, and
+        /// equality-ignored — a stored row without the key stays the
+        /// same document to a search.
+        relations: crate::relation::EqualityIgnored<Vec<crate::relation::Relation>>,
     },
 }
 
@@ -414,6 +420,18 @@ impl IecIdentifier {
     /// Parse an input through the vendored artifact and run the
     /// builder cast over the bound captures.
     pub fn parse(input: &str) -> Result<Self> {
+        // The reject fast-path: every scoped face prints one of the
+        // three head publishers (the chains, wrappers and supplements
+        // all compose onto such a head), so an input naming none of
+        // them cannot parse — and the artifact parse is the costliest
+        // reject in the fleet (the detection loop pays it per input).
+        let uppercased = input.to_uppercase();
+        if !(uppercased.contains("IEC")
+            || uppercased.contains("ISO")
+            || uppercased.contains("CISPR"))
+        {
+            return Err(Error::MissingAttribute { capture: "publisher" });
+        }
         let artifact = iec_artifact()?;
         let bound = artifact.parse_and_bind(Self::ENTRY, input)?;
         Self::build(&bound)
@@ -446,9 +464,17 @@ impl IecIdentifier {
             }
             IecIdentifier::Document(document)
         } else {
+            // The ConsolidatedEdge (pubid#806): the chain folds its
+            // supplements into the first member, so the bundle
+            // consolidates that document.
+            let head = Box::new(IecIdentifier::Document(head));
+            let relations = crate::relation::EqualityIgnored(vec![
+                crate::relation::Relation::consolidated(head.to_hash()),
+            ]);
             IecIdentifier::Consolidated {
-                head: Box::new(IecIdentifier::Document(head)),
+                head,
                 supplements: chain,
+                relations,
             }
         };
         let wrapped = match vap {
@@ -584,9 +610,18 @@ impl IecIdentifier {
         for member in members {
             supplements.push(supplement_from_member_hash(member)?);
         }
+        // The wire key restores verbatim; a row without it carries no
+        // edges (from_hash never re-derives).
+        let mut relations = Vec::new();
+        if let Some(edges) = hash.get("relations").and_then(Value::as_array) {
+            for edge in edges {
+                relations.push(crate::relation::Relation::from_hash(edge)?);
+            }
+        }
         Ok(IecIdentifier::Consolidated {
             head: Box::new(head),
             supplements,
+            relations: crate::relation::EqualityIgnored(relations),
         })
     }
 
@@ -648,8 +683,26 @@ impl IecIdentifier {
                 }
                 object.insert("base".into(), base.to_hash());
             }
-            IecIdentifier::Consolidated { head, supplements } => {
+            IecIdentifier::Consolidated {
+                head,
+                supplements,
+                relations,
+            } => {
                 object.insert("_type".into(), "pubid:iec:consolidated-identifier".into());
+                // The graph edges ride the additive wire key; an empty
+                // set serializes nothing (the lutaml omit-empty rule).
+                let relations = &relations.0;
+                if !relations.is_empty() {
+                    object.insert(
+                        "relations".into(),
+                        Value::Array(
+                            relations
+                                .iter()
+                                .map(crate::relation::Relation::to_hash)
+                                .collect(),
+                        ),
+                    );
+                }
                 let mut members = vec![head.to_hash()];
                 members.extend(supplements.iter().map(IecSupplement::member_hash));
                 object.insert("identifiers".into(), Value::Array(members));
@@ -683,7 +736,7 @@ impl IecIdentifier {
                 }
                 result
             }
-            IecIdentifier::Consolidated { head, supplements } => {
+            IecIdentifier::Consolidated { head, supplements, .. } => {
                 let mut result = head.to_human_opts(with_edition);
                 for supplement in supplements {
                     result.push_str(&supplement.chain_face());
@@ -750,7 +803,7 @@ impl IecIdentifier {
     pub fn to_mr_string(&self) -> String {
         match self {
             IecIdentifier::Document(document) => document.mr_segments().join("."),
-            IecIdentifier::Consolidated { head, supplements } => {
+            IecIdentifier::Consolidated { head, supplements, .. } => {
                 let mut segments = vec![head.to_mr_string()];
                 for supplement in supplements {
                     segments.push(format!("plus-{}", supplement.mr_suffix()));
@@ -843,18 +896,28 @@ impl IecIdentifier {
                 edition: if drop_edition { None } else { edition.clone() },
                 base: Box::new(base.exclude(ignore)),
             },
-            IecIdentifier::Consolidated { head, supplements } => IecIdentifier::Consolidated {
-                head: Box::new(head.exclude(ignore)),
-                supplements: supplements
-                    .iter()
-                    .map(|supplement| {
-                        let mut supplement = supplement.clone();
-                        if drop_date {
-                            supplement.date = None;
-                        }
-                        supplement
-                    })
-                    .collect(),
+            IecIdentifier::Consolidated { head, supplements, .. } => {
+                // A rebuilt (excluded) chain re-derives its edge
+                // against the excluded member — the gem's edges are
+                // derived at every construction.
+                let head = Box::new(head.exclude(ignore));
+                let relations = crate::relation::EqualityIgnored(vec![
+                    crate::relation::Relation::consolidated(head.to_hash()),
+                ]);
+                IecIdentifier::Consolidated {
+                    head,
+                    supplements: supplements
+                        .iter()
+                        .map(|supplement| {
+                            let mut supplement = supplement.clone();
+                            if drop_date {
+                                supplement.date = None;
+                            }
+                            supplement
+                        })
+                        .collect(),
+                    relations,
+                }
             },
         }
     }
@@ -971,7 +1034,7 @@ impl IecIdentifier {
     fn adjunct_fields(&self) -> Vec<String> {
         match self {
             IecIdentifier::Document(_) => Vec::new(),
-            IecIdentifier::Consolidated { head, supplements } => {
+            IecIdentifier::Consolidated { head, supplements, .. } => {
                 let mut fields = head.adjunct_fields();
                 for supplement in supplements {
                     fields.extend(supplement.adjunct_fields(true));
@@ -1251,7 +1314,7 @@ mod tests {
     #[test]
     fn the_chain_composes_typed_members_onto_the_base() {
         let id = IecIdentifier::parse("IEC 60601-1:2005+AMD1:2012+COR1:2012").expect("parse");
-        let IecIdentifier::Consolidated { head, supplements } = &id else {
+        let IecIdentifier::Consolidated { head, supplements, .. } = &id else {
             panic!("the chain face builds a Consolidated");
         };
         let IecIdentifier::Document(head_document) = &**head else {
@@ -1302,6 +1365,9 @@ mod tests {
                     date: Some("2012".to_string()),
                 },
             ],
+            // The hand-built chain states no edges and still equals
+            // the parsed one: the graph rides equality-ignored.
+            relations: crate::relation::EqualityIgnored(Vec::new()),
         };
         assert_eq!(built.to_human(), "IEC 60601-1:2005+AMD1:2012+COR1:2012");
         assert_eq!(

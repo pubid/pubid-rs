@@ -294,6 +294,7 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         "eu" => word == "EU",
         "iho" => word == "IHO",
         "iala" => word == "IALA",
+        "iec" => word == "IEC" || word == "ISO/IEC",
         "wmo" => word == "WMO" || upper.starts_with("WMO-"),
         "gb" => word == "GB" || word == "GB/T" || word == "GB/Z",
         "ansi" => word == "ANSI",
