@@ -50,7 +50,7 @@ The focused endpoints answer the CLI shapes alone:
 | `GET /flavors` | the flavor inventory |
 | `GET /openapi.json` | this service's OpenAPI 3.1 document |
 | `GET /health` (`GET /`) | service metadata: versions, flavors, the vendored-artifact receipts (the corpus provenance) |
-| `GET /chain/{identifier}` | the **v2 seam**: the live-edition chain answers a structured 501 until the document graph (pubid#806) lands |
+| `GET /chain/{identifier}` | the **v2 contract, live**: the live-edition chain over the document graph (pubid#806) — the edges the identifier states itself (`relations`), the attested edges the embedded dataset recalls (`incoming`), the ordered walk and the edition it names current; an edge-less input answers an empty chain |
 
 Query parameter `?flavor=<name>` pins the flavor (skipping
 detection); ambiguous inputs (the IHO/WMO shared S-numbers, say) are
@@ -67,9 +67,8 @@ or the request cannot be served (unparseable with the stable
 `unknown_flavor`; `ambiguous`; `scheme_mismatch`; malformed
 percent-encoding); **404** the representation does not exist
 (`unmapped` — parsed but the resolver table carries no attested
-mapping; `not_urn`); **405** not GET/HEAD; **501** the chain seam;
-every body is `application/json`. Nothing ever 500s on a bad
-identifier.
+mapping; `not_urn`); **405** not GET/HEAD; every body is
+`application/json`. Nothing ever 500s on a bad identifier.
 
 ## The telemetry (the grammar-miss consumer loop)
 
