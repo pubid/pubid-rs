@@ -235,7 +235,7 @@ surfaces: CLI / MCP / wasm / HTTP**):
 | `GET /validate/{identifier}` | the `parse_ok` verdict (always 200) |
 | `GET /resolve/{identifier}` | the `resolve --json` shape |
 | `GET /flavors`, `/openapi.json`, `/health` | the inventory, the OpenAPI 3.1 doc, the metadata |
-| `GET /chain/{identifier}` | the v2 seam (the live-edition chain, 501 until the document graph lands) |
+| `GET /chain/{identifier}` | the v2 contract (the live-edition chain over the document graph, pubid#806: `relations` + attested recall + `current`) |
 
 Unparseable identifiers are structured 400s with the Integer
 `position` (the #804 contract) and never a 500; unattested mappings
