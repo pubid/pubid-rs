@@ -80,8 +80,7 @@ fn the_dataset_matches_by_human_and_urn() {
     let by_human = chain("EN 50581:2012", None).expect("chain");
     assert_eq!(by_human.incoming.len(), 1);
     assert_eq!(
-        by_human.incoming[0].holder.human,
-        "EN 50581:2012+AC:2015",
+        by_human.incoming[0].holder.human, "EN 50581:2012+AC:2015",
         "the evs/gost-nested cen chain is the attested consolidation"
     );
     assert_eq!(
@@ -103,7 +102,10 @@ fn the_amends_edge_rides_the_origin_hash() {
     assert!(doc.relations.is_empty());
     let edge = &doc.hash["adopted"]["relations"][0];
     assert_eq!(edge["type"], "amends");
-    assert_eq!(edge["targets"][0]["_type"], "pubid:iso:international-standard");
+    assert_eq!(
+        edge["targets"][0]["_type"],
+        "pubid:iso:international-standard"
+    );
     assert_eq!(edge["targets"][0]["number"], "13485");
     // The amends target is an ISO identifier: no ported flavor keys
     // it, so no incoming receipt exists (the dataset documents the

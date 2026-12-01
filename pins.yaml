@@ -124,3 +124,18 @@ grammar_ref_iala: c1a11bf1e54f854218bd66eef8b877f1ad11c50f
 # product_specification files), so the generic --all checkout run
 # skips the flavor and the dedicated pinned-ref run gates it.
 testsuite_ref_iala: 6179c23b117dd33d24e82b5ec6832618bce157f1
+# pubid-testsuite main (9e885bca9541, the gost round freeze at pubid
+# 43340bd4, the document-graph #806 span): the relations-row freezes
+# for the flavors all landed in this span (iso a565b7a, iec d0c0fcf,
+# bsi bd73e14, cen_cenelec 77315eb, cen_pfs 889d9c3, bsi_pfs 64356c8,
+# csa 6118bcf, evs 607affe, gost 9e885bc). The graph dataset
+# (crates/pubid-core/data/graph.json — the chain's attested recall,
+# the v2 contract) is EXTRACTED from this ref by
+# `cargo run -p pubid-core --bin extract-graph -- <checkout>
+# <output>`; the CI drift gate re-runs the extractor at this ref and
+# fails on any byte drift. This ref stays the single source for the
+# dataset; the corpus slices themselves are NOT re-vendored from it
+# (the conformance corpus keeps its own pins above), and the flavors
+# whose rows this repository does not port (bsi, iso, csa) stay out
+# of the extract's scope.
+testsuite_ref_relations: 9e885bca9541c4a93f92cc7f3d04178280d46965

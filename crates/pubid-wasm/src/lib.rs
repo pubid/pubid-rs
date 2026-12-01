@@ -18,6 +18,9 @@
 //!   never throws (the `parse_ok`-class shape for UI work)
 //! - [`pubid_detect`] — the flavor detection: every ported flavor that
 //!   accepts the input, in the canonical flavor order
+//! - [`pubid_chain`] — the live-edition chain over the document graph
+//!   (pubid#806): the same JSON payload the CLI `chain --json`, the
+//!   MCP `pubid_chain` tool and the HTTP `/chain` endpoint emit
 //! - [`pubid_artifacts`] — the vendored-artifact receipts (checksums
 //!   and semantics hashes, by flavor)
 //! - [`pubid_examples`] — the corpus-fed example set (the vendored
@@ -293,6 +296,68 @@ pub fn pubid_detect(input: &str) -> Result<JsValue, JsError> {
         .map(str::to_string)
         .collect();
     to_js(&hits)
+}
+
+/// The live-edition chain of one input over the document graph
+/// (pubid#806): the same JSON payload the CLI `chain --json`, the MCP
+/// `pubid_chain` tool and the HTTP `/chain` endpoint emit. `flavor`
+/// is `""` for detection.
+///
+/// # Errors
+/// A JS `Error` carrying the human message on the v1 rejection
+/// classes (the parse rejection, the unknown flavor, the ambiguous
+/// detection).
+#[wasm_bindgen]
+pub fn pubid_chain(input: &str, flavor: &str) -> Result<JsValue, JsError> {
+    let flavor = (!flavor.is_empty()).then_some(flavor);
+    match pubid_core::graph::chain(input, flavor) {
+        Ok(doc) => to_js(&serde_json::json!({
+            "input": input,
+            "flavor": doc.flavor,
+            "type": doc.type_tag,
+            "hash": doc.hash,
+            "origin": {
+                "human": doc.origin.human,
+                "urn": doc.origin.urn,
+            },
+            "relations": doc.relations,
+            "incoming": doc
+                .incoming
+                .iter()
+                .map(|edge| {
+                    serde_json::json!({
+                        "holder": {
+                            "human": edge.holder.human,
+                            "urn": edge.holder.urn,
+                        },
+                        "flavor": edge.flavor,
+                        "edge": edge.edge,
+                        "position": edge.position,
+                    })
+                })
+                .collect::<Vec<_>>(),
+            "chain": doc
+                .chain
+                .iter()
+                .map(|link| {
+                    serde_json::json!({
+                        "node": {
+                            "human": link.node.human,
+                            "urn": link.node.urn,
+                        },
+                        "flavor": link.flavor,
+                        "edge_type": link.edge_type,
+                    })
+                })
+                .collect::<Vec<_>>(),
+            "current": {
+                "human": doc.current.human,
+                "urn": doc.current.urn,
+            },
+            "graph_version": pubid_core::graph_version(),
+        })),
+        Err(err) => Err(JsError::new(&err.to_string())),
+    }
 }
 
 /// The corpus-fed example set: rows distilled from the vendored

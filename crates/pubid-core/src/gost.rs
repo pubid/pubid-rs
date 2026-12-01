@@ -454,7 +454,10 @@ fn parse_iso_like(origin: &str, rest: &str) -> Option<Value> {
                 .map(|_| crate::relation::Relation::consolidated(main.clone()).to_hash())
                 .map(|edge| Value::Array(vec![edge]));
             let mut hash = serde_json::Map::new();
-            hash.insert("_type".into(), "pubid:cencenelec:consolidated-identifier".into());
+            hash.insert(
+                "_type".into(),
+                "pubid:cencenelec:consolidated-identifier".into(),
+            );
             if let Some(relations) = relations {
                 hash.insert("relations".into(), relations);
             }

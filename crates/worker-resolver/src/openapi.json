@@ -4,7 +4,7 @@
     "title": "The pubid resolution service",
     "version": "0.1.0",
     "summary": "Standards identifier (PubID) resolution: typed parse, URN/MRN forms, flavor detection, canonical publisher URL and attested DOI.",
-    "description": "pubid as an HTTP service, deployable to Cloudflare Workers (the relaton-api-js pattern: self-deployable, any org can run it). Every identifier runs through the same checksum-verified PARG artifacts and the same flavor layer as the pubid CLI, the MCP server, the wasm bundle and the conformance runner — one contract, four surfaces. The JSON shapes mirror the pubid-cli `--json` output and the pubid MCP tools verbatim. Unparseable identifiers are structured 400 errors whose `position` carries Integer offset/line/column (the #804 retention contract), and each grammar-level rejection emits a `pubid-grammar-miss/v1` telemetry event (Workers Logpush captures the JSONL lines; the intake pipeline triages them into the grammar-round loop). The live-edition chain (v2) rides the document graph (pubid/pubid#806) and is reserved at `/chain/{identifier}` (501) until it lands.",
+    "description": "pubid as an HTTP service, deployable to Cloudflare Workers (the relaton-api-js pattern: self-deployable, any org can run it). Every identifier runs through the same checksum-verified PARG artifacts and the same flavor layer as the pubid CLI, the MCP server, the wasm bundle and the conformance runner — one contract, four surfaces. The JSON shapes mirror the pubid-cli `--json` output and the pubid MCP tools verbatim. Unparseable identifiers are structured 400 errors whose `position` carries Integer offset/line/column (the #804 retention contract), and each grammar-level rejection emits a `pubid-grammar-miss/v1` telemetry event (Workers Logpush captures the JSONL lines; the intake pipeline triages them into the grammar-round loop). The live-edition chain (v2) is live at `/chain/{identifier}`: the document graph (pubid/pubid#806) answers through the parse-time derivation plus the embedded attested dataset; where the endpoint cannot answer it carries the structured rejection (a 400, never a fake empty answer for an unparseable input).",
     "license": { "name": "MIT" }
   },
   "servers": [{ "url": "/", "description": "the deployed worker origin" }],
@@ -174,25 +174,20 @@
     "/chain/{identifier}": {
       "get": {
         "operationId": "chainIdentifier",
-        "summary": "The live-edition chain (reserved v2 seam)",
-        "description": "Not implemented: the live-edition chain rides the document graph (pubid/pubid#806). The route is reserved — it answers a structured 501, not a 404 — so the extension point stays discoverable and the v2 contract can land without a path change.",
-        "parameters": [{ "$ref": "#/components/parameters/identifier" }],
+        "summary": "The live-edition chain over the document graph",
+        "description": "The v2 contract (pubid/pubid#806), the CLI `chain --json` shape. The document carries the typed parse (`hash`, `origin`), the edges the identifier states itself (`relations` — the parse-time derivation: consolidated bundles consolidate their first member, ISO amendment shapes amend their base), the attested edges the embedded dataset recalls (`incoming`, each with its holder, flavor, edge and dataset position), the ordered walk (`chain` — replacement tiers before fold-ins, deepest bundle first) and the edition the walk names live (`current`). An input with no attested edges answers an empty chain — an answer (200), not a failure. An unparseable input is the structured 400 (with the grammar-miss telemetry), never a fake answer.",
+        "parameters": [
+          { "$ref": "#/components/parameters/identifier" },
+          { "$ref": "#/components/parameters/flavor" }
+        ],
         "responses": {
-          "501": {
-            "description": "The seam is reserved; the graph has not landed.",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object",
-                  "properties": {
-                    "error_class": { "const": "not_implemented" },
-                    "error": { "type": "string" },
-                    "input": { "type": "string" }
-                  },
-                  "required": ["error_class", "error"]
-                }
-              }
-            }
+          "200": {
+            "description": "The chain document (possibly edge-less — an empty chain is the honest answer).",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ChainReport" } } }
+          },
+          "400": {
+            "description": "The identifier is unparseable, the flavor name is not ported, or detection is ambiguous.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ParseError" } } }
           }
         }
       }
@@ -344,13 +339,102 @@
           "live_edition_chain": {
             "type": "object",
             "properties": {
-              "status": { "const": "not_implemented" },
+              "status": { "const": "live" },
               "endpoint": { "const": "/chain/{identifier}" },
-              "note": { "type": "string" }
-            }
+              "graph_version": { "type": "string", "description": "The embedded graph.json dataset version." },
+              "graph_entries": { "type": "integer", "description": "The attested (holder, relations) entries the dataset carries." }
+            },
+            "required": ["status", "endpoint", "graph_version", "graph_entries"]
           }
         },
         "required": ["service", "version", "resolver_table_version", "flavors", "artifact_receipts", "live_edition_chain"]
+      },
+      "ChainReport": {
+        "type": "object",
+        "description": "The CLI `chain --json` shape: the live-edition chain over the document graph (pubid#806).",
+        "properties": {
+          "input": { "type": "string", "description": "The identifier exactly as received (decoded)." },
+          "flavor": { "type": "string" },
+          "type": { "type": "string", "description": "The polymorphic `_type` wire tag of the typed tree." },
+          "hash": { "type": "object", "description": "The canonical `_type`-tagged attribute record; its own `relations` key (and nested ones) carry the derived edges." },
+          "origin": {
+            "type": "object",
+            "description": "The origin's canonical forms.",
+            "properties": {
+              "human": { "type": "string" },
+              "urn": { "type": ["string", "null"] }
+            },
+            "required": ["human", "urn"]
+          },
+          "relations": {
+            "type": "array",
+            "description": "The edges the origin states itself (the parse-time derivation, the wire form).",
+            "items": { "$ref": "#/components/schemas/RelationEdge" }
+          },
+          "incoming": {
+            "type": "array",
+            "description": "The attested edges the dataset recalls that name the origin, in dataset order.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "holder": {
+                  "type": "object",
+                  "properties": {
+                    "human": { "type": "string" },
+                    "urn": { "type": ["string", "null"] }
+                  },
+                  "required": ["human", "urn"]
+                },
+                "flavor": { "type": "string" },
+                "edge": { "$ref": "#/components/schemas/RelationEdge" },
+                "position": { "type": "integer", "description": "The dataset position (the provenance receipt)." }
+              },
+              "required": ["holder", "flavor", "edge", "position"]
+            }
+          },
+          "chain": {
+            "type": "array",
+            "description": "The ordered walk: the origin (`edge_type` `origin`), then every reachable attested holder — replacement tiers (`revises`, `supersedes`) before fold-ins (`consolidates`), deepest bundle first within a tier.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "node": {
+                  "type": "object",
+                  "properties": {
+                    "human": { "type": "string" },
+                    "urn": { "type": ["string", "null"] }
+                  },
+                  "required": ["human", "urn"]
+                },
+                "flavor": { "type": "string" },
+                "edge_type": { "type": "string", "description": "The edge type that led here; `origin` for the first link." }
+              },
+              "required": ["node", "flavor", "edge_type"]
+            }
+          },
+          "current": {
+            "type": "object",
+            "description": "The edition the walk names live: the deepest node the replacement/consolidation tiers reach (the origin when nothing attested replaces or consolidates it).",
+            "properties": {
+              "human": { "type": "string" },
+              "urn": { "type": ["string", "null"] }
+            },
+            "required": ["human", "urn"]
+          },
+          "graph_version": { "type": "string", "description": "The embedded graph.json dataset version." }
+        },
+        "required": ["input", "flavor", "type", "hash", "origin", "relations", "incoming", "chain", "current", "graph_version"]
+      },
+      "RelationEdge": {
+        "type": "object",
+        "description": "One typed edge of the document graph (the wire form the corpus rows attest).",
+        "properties": {
+          "type": { "type": "string", "description": "The canonical verb (`consolidates`, `supersedes`, `revises`, `amends`) or the attested verbatim face type." },
+          "targets": { "type": "array", "items": { "type": "object" }, "description": "The related identifiers as `_type`-tagged wire hashes." },
+          "intermediate_amendments": { "type": "array", "items": { "type": "object" }, "description": "The \"as amended by\" clause identifiers." },
+          "approved_amendments_flag": { "type": "boolean", "description": "The \"and its approved amendments\" clause, present only when the face states it." }
+        },
+        "required": ["type", "targets"]
       },
       "ErrorClass": {
         "type": "string",

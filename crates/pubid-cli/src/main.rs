@@ -11,6 +11,9 @@
 //!   the input
 //! - `pubid resolve <input> [--flavor F] [--json]` — the canonical
 //!   publisher URL, the alternates and the attested DOI
+//! - `pubid chain <input> [--flavor F] [--json]` — the live-edition
+//!   chain over the document graph (the edges, the attested recall,
+//!   the current edition)
 //! - `pubid flavors` — the ported flavor list
 //! - `pubid smoke` — the vendored artifacts + slices, green?
 //!
@@ -102,6 +105,21 @@ enum Command {
         #[arg(long)]
         json: bool,
     },
+    /// Walk the live-edition chain of one identifier over the document
+    /// graph (pubid#806): the edges the identifier states itself, the
+    /// attested edges the dataset recalls, the edition the walk names
+    /// current. Exits 1 on the v1 rejection classes.
+    Chain {
+        /// The identifier spelling.
+        input: String,
+        /// Parse through this flavor only (skips detection).
+        #[arg(long)]
+        flavor: Option<String>,
+        /// Emit the machine-readable JSON report (the HTTP `/chain`
+        /// shape).
+        #[arg(long)]
+        json: bool,
+    },
     /// List the ported flavors.
     Flavors,
     /// Run the vendored artifacts + slices smoke (exit 1 on red).
@@ -166,6 +184,11 @@ fn main() -> ExitCode {
             flavor,
             json,
         } => resolve(&input, flavor.as_deref(), json),
+        Command::Chain {
+            input,
+            flavor,
+            json,
+        } => chain(&input, flavor.as_deref(), json),
         Command::Flavors => {
             println!(
                 "{}",
@@ -438,6 +461,96 @@ fn resolve(input: &str, flavor: Option<&str>, json: bool) -> ExitCode {
 fn fail(failure: &Failure) -> ExitCode {
     eprintln!("{}", failure.message);
     failure.code.into()
+}
+
+/// The chain command: the same document the HTTP `/chain` endpoint
+/// emits (one contract, four surfaces).
+fn chain(input: &str, flavor: Option<&str>, json: bool) -> ExitCode {
+    match pubid_core::graph::chain(input, flavor) {
+        Ok(doc) => {
+            if json {
+                emit_json(&json!({
+                    "input": input,
+                    "flavor": doc.flavor,
+                    "type": doc.type_tag,
+                    "hash": doc.hash,
+                    "origin": {
+                        "human": doc.origin.human,
+                        "urn": doc.origin.urn,
+                    },
+                    "relations": doc.relations,
+                    "incoming": doc
+                        .incoming
+                        .iter()
+                        .map(|edge| {
+                            json!({
+                                "holder": {
+                                    "human": edge.holder.human,
+                                    "urn": edge.holder.urn,
+                                },
+                                "flavor": edge.flavor,
+                                "edge": edge.edge,
+                                "position": edge.position,
+                            })
+                        })
+                        .collect::<Vec<_>>(),
+                    "chain": doc
+                        .chain
+                        .iter()
+                        .map(|link| {
+                            json!({
+                                "node": {
+                                    "human": link.node.human,
+                                    "urn": link.node.urn,
+                                },
+                                "flavor": link.flavor,
+                                "edge_type": link.edge_type,
+                            })
+                        })
+                        .collect::<Vec<_>>(),
+                    "current": {
+                        "human": doc.current.human,
+                        "urn": doc.current.urn,
+                    },
+                    "graph_version": pubid_core::graph_version(),
+                }));
+            } else {
+                println!("origin:  {}", doc.origin.human);
+                for edge in &doc.relations {
+                    println!("relation: {}", edge["type"]);
+                }
+                for link in doc.chain.iter().skip(1) {
+                    println!("chain:   [{}] {}", link.edge_type, link.node.human);
+                }
+                println!("current: {}", doc.current.human);
+                if let Some(urn) = &doc.current.urn {
+                    println!("urn:     {urn}");
+                }
+            }
+            ExitCode::SUCCESS
+        }
+        Err(pubid_core::ResolveError::UnknownFlavor { name }) => {
+            let flavors = implemented_flavors()
+                .into_iter()
+                .collect::<Vec<_>>()
+                .join(", ");
+            fail(&Failure {
+                code: Class::UnknownFlavor,
+                message: format!("unimplemented flavor {name:?} (ported: {flavors})"),
+            })
+        }
+        Err(pubid_core::ResolveError::Rejected { error, .. }) => {
+            let message = error.to_string();
+            fail(&Failure {
+                code: Class::from(error),
+                message,
+            })
+        }
+        Err(err) => fail(&Failure {
+            code: Class::Invalid,
+            message: err.to_string(),
+        }),
+    }
 }
 
 // ---------------------------------------------------------------------------

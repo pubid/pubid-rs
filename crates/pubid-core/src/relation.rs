@@ -121,12 +121,12 @@ impl Relation {
     /// the targets must be present (a target-less edge is not a graph
     /// statement).
     pub fn from_hash(hash: &Value) -> Result<Self> {
-        let edge_type = hash
-            .get("type")
-            .and_then(Value::as_str)
-            .ok_or_else(|| Error::InvalidHash {
-                detail: format!("a relation edge carries no type: {hash}"),
-            })?;
+        let edge_type =
+            hash.get("type")
+                .and_then(Value::as_str)
+                .ok_or_else(|| Error::InvalidHash {
+                    detail: format!("a relation edge carries no type: {hash}"),
+                })?;
         if !valid_type(edge_type) {
             return Err(Error::InvalidHash {
                 detail: format!(
@@ -154,7 +154,9 @@ impl Relation {
                 .and_then(Value::as_array)
                 .cloned()
                 .unwrap_or_default(),
-            approved_amendments_flag: hash.get("approved_amendments_flag").and_then(Value::as_bool),
+            approved_amendments_flag: hash
+                .get("approved_amendments_flag")
+                .and_then(Value::as_bool),
         })
     }
 
@@ -164,10 +166,7 @@ impl Relation {
     pub fn to_hash(&self) -> Value {
         let mut object = Map::new();
         object.insert("type".into(), self.edge_type.clone().into());
-        object.insert(
-            "targets".into(),
-            Value::Array(self.targets.clone()),
-        );
+        object.insert("targets".into(), Value::Array(self.targets.clone()));
         if !self.intermediate_amendments.is_empty() {
             object.insert(
                 "intermediate_amendments".into(),
@@ -200,6 +199,22 @@ impl<T> PartialEq for EqualityIgnored<T> {
 }
 
 impl<T> Eq for EqualityIgnored<T> {}
+
+/// Whether any node of the wire hash carries a `relations` key (the
+/// cheap scan that skips the equality-form strip when neither side
+/// attests the graph).
+pub fn has_relations(hash: &Value) -> bool {
+    match hash {
+        Value::Object(object) => {
+            if object.contains_key("relations") {
+                return true;
+            }
+            object.values().any(has_relations)
+        }
+        Value::Array(items) => items.iter().any(has_relations),
+        _ => false,
+    }
+}
 
 /// The equality form of a wire hash: `relations` keys removed at
 /// every nesting level (the deep mirror of the equality-ignored
@@ -239,17 +254,14 @@ pub fn relations_attested_match(parsed: &Value, expected: &Value) -> bool {
                 if key == "relations" {
                     continue;
                 }
-                match parsed.get(key) {
-                    Some(counterpart) => {
-                        if !relations_attested_match(counterpart, value) {
-                            return false;
-                        }
+                if let Some(counterpart) = parsed.get(key) {
+                    if !relations_attested_match(counterpart, value) {
+                        return false;
                     }
-                    // The expected side carries a subtree the parse
-                    // does not: nothing attested inside it can
-                    // disagree (the identity compare owns absence).
-                    None => {}
                 }
+                // The expected side carrying a subtree the parse does
+                // not: nothing attested inside it can disagree (the
+                // identity compare owns absence).
             }
             true
         }
@@ -309,7 +321,9 @@ mod tests {
             "targets": [{"_type": "pubid:doi:identifier", "number": "1"}],
         }))
         .expect_err("bad type rejected");
-        assert!(err.to_string().contains("invalid relation type \"bogus type!\""));
+        assert!(err
+            .to_string()
+            .contains("invalid relation type \"bogus type!\""));
         // The canonical verbs and every attested verbatim face type
         // are valid.
         for edge_type in valid_types() {
@@ -335,7 +349,10 @@ mod tests {
             approved_amendments_flag: Some(true),
         };
         let wire = edge.to_hash();
-        assert_eq!(wire["intermediate_amendments"].as_array().map(Vec::len), Some(1));
+        assert_eq!(
+            wire["intermediate_amendments"].as_array().map(Vec::len),
+            Some(1)
+        );
         assert_eq!(wire["approved_amendments_flag"], json!(true));
         assert_eq!(Relation::from_hash(&wire).expect("from_hash"), edge);
         // The flag rides only when the face states it.
