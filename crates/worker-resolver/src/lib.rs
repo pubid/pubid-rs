@@ -45,11 +45,14 @@
 //! - `GET /health` (and `GET /`) — service metadata: the crate
 //!   version, the resolver table version, the flavor inventory and
 //!   the vendored-artifact receipts (the corpus provenance)
-//! - `GET /chain/{identifier}` — the **v2 seam**: the live-edition
-//!   chain rides the document graph (pubid#806), which has not
-//!   landed; the router answers 501 with a structured payload until
-//!   then (a reserved route, not a 404, so the extension point is
-//!   discoverable)
+//! - `GET /chain/{identifier}` — the **v2 contract, live**: the
+//!   live-edition chain over the document graph (pubid#806) — the
+//!   edges the identifier states itself (the parse-time derivation)
+//!   plus the attested edges the embedded dataset (the testsuite
+//!   relations rows) recalls, ordered into the walk whose last
+//!   replacement/consolidation is the current edition; an input with
+//!   no attested edges answers an empty chain (an answer, not a
+//!   failure)
 //!
 //! The identifier is everything after the endpoint segment, raw
 //! slashes included: `GET /doi:10.1000/182` and
@@ -63,19 +66,17 @@
 //!
 //! | code | when |
 //! | ---- | ---- |
-//! | 200 | the endpoint answered (including `validate` negatives and an empty `detect`) |
+//! | 200 | the endpoint answered (including `validate` negatives, an empty `detect` and an edge-less `chain`) |
 //! | 400 | the request or the identifier cannot be served: unparseable input (`parse`/`invalid` classes, with the Integer `position` when the grammar names one), `unknown_flavor`, `ambiguous`, `scheme_mismatch`, malformed percent-encoding (`bad_request`) |
 //! | 404 | the representation does not exist: `unknown_route`, `unmapped` (parsed, but the resolver table carries no attested mapping), `not_urn` (the flavor emits no URN) |
 //! | 405 | not a GET/HEAD request |
-//! | 501 | `/chain/{identifier}` — the v2 seam, pre-graph |
 //! | 500 | internal (a contract bug; every payload is still structured JSON) |
 //!
 //! Every body is `application/json`; every error carries a stable
 //! `error_class` and a human `error`, mirroring the MCP error
 //! contract (`parse`, `invalid`, `unknown_flavor`, `ambiguous`,
 //! `artifact`, `unmapped`, `not_urn`, `scheme_mismatch`, plus the
-//! HTTP-level `unknown_route`, `method_not_allowed`, `bad_request`,
-//! `not_implemented`).
+//! HTTP-level `unknown_route`, `method_not_allowed`, `bad_request`).
 //!
 //! # The telemetry (the grammar-miss consumer loop)
 //!
@@ -194,7 +195,7 @@ pub fn handle(method: &str, path: &str, query: &str, now: &str) -> Reply {
             "urn" => urn_endpoint(&encoded, flavor.as_deref(), scheme.as_deref(), now),
             "detect" => detect_endpoint(&encoded),
             "validate" => validate_endpoint(&encoded, flavor.as_deref(), now),
-            "chain" => chain_seam(&encoded),
+            "chain" => chain_endpoint(&encoded, flavor.as_deref(), now),
             _ => resolve_endpoint(&encoded, flavor.as_deref(), now),
         };
     }
@@ -216,8 +217,7 @@ pub fn handle(method: &str, path: &str, query: &str, now: &str) -> Reply {
         return unknown_route(path);
     }
 
-    // The reserved v2 seam with no identifier is just an unknown
-    // route.
+    // The chain route with no identifier is just an unknown route.
     if head == "chain" {
         return unknown_route(path);
     }
@@ -442,21 +442,112 @@ fn document_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
     Reply::json(200, &document)
 }
 
-/// `GET /chain/{identifier}`: the reserved v2 seam. The
-/// live-edition chain rides the document graph (pubid/pubid#806),
-/// which has not landed; the route answers a structured 501 — not a
-/// 404 — so the extension point stays discoverable and the v2
-/// contract lands without a path change.
-fn chain_seam(input: &str) -> Reply {
-    Reply::json(
-        501,
-        &json!({
-            "input": input,
-            "error_class": "not_implemented",
-            "error": "the live-edition chain rides the document graph (pubid/pubid#806); \
-                      the route is reserved until it lands",
-        }),
-    )
+/// `GET /chain/{identifier}`: the live-edition chain (the v2
+/// contract, pubid#806). The document carries the parse (the same
+/// `hash`/`origin` forms the other endpoints emit), the edges the
+/// identifier states itself (`relations`, the parse-time derivation),
+/// the attested edges the embedded dataset recalls (`incoming`, each
+/// with its holder and dataset position), the ordered walk (`chain`)
+/// and the edition the walk names live (`current`). The shapes are
+/// the CLI `chain --json` / the MCP `pubid_chain` / the wasm
+/// `pubid_chain` shapes verbatim (one contract, four surfaces). The
+/// rejection arms mirror `/resolve` — a structured 400 with the
+/// grammar-miss telemetry, never a silent empty answer for an
+/// unparseable input.
+fn chain_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
+    match pubid_core::graph::chain(input, flavor) {
+        Ok(doc) => Reply::json(
+            200,
+            &json!({
+                "input": input,
+                "flavor": doc.flavor,
+                "type": doc.type_tag,
+                "hash": doc.hash,
+                "origin": {
+                    "human": doc.origin.human,
+                    "urn": doc.origin.urn,
+                },
+                "relations": doc.relations,
+                "incoming": doc
+                    .incoming
+                    .iter()
+                    .map(|edge| {
+                        json!({
+                            "holder": {
+                                "human": edge.holder.human,
+                                "urn": edge.holder.urn,
+                            },
+                            "flavor": edge.flavor,
+                            "edge": edge.edge,
+                            "position": edge.position,
+                        })
+                    })
+                    .collect::<Vec<_>>(),
+                "chain": doc
+                    .chain
+                    .iter()
+                    .map(|link| {
+                        json!({
+                            "node": {
+                                "human": link.node.human,
+                                "urn": link.node.urn,
+                            },
+                            "flavor": link.flavor,
+                            "edge_type": link.edge_type,
+                        })
+                    })
+                    .collect::<Vec<_>>(),
+                "current": {
+                    "human": doc.current.human,
+                    "urn": doc.current.urn,
+                },
+                "graph_version": pubid_core::graph_version(),
+            }),
+        ),
+        Err(pubid_core::ResolveError::UnknownFlavor { name }) => Reply::json(
+            400,
+            &json!({
+                "input": input,
+                "flavor": name,
+                "error_class": "unknown_flavor",
+                "error": format!(
+                    "unimplemented flavor {name:?} (ported: {})",
+                    ported_flavors()
+                ),
+                "ported": implemented_flavors()
+                    .into_iter()
+                    .map(str::to_string)
+                    .collect::<Vec<_>>(),
+            }),
+        ),
+        Err(pubid_core::ResolveError::Rejected { error, .. }) => rejected(
+            input,
+            flavor,
+            parse_failure(input, flavor.map(str::to_string), &error),
+            "chain",
+            now,
+        ),
+        Err(pubid_core::ResolveError::Ambiguous { flavors }) => Reply::json(
+            400,
+            &json!({
+                "input": input,
+                "error_class": "ambiguous",
+                "error": format!(
+                    "ambiguous input ({}); name a flavor",
+                    flavors.join(", ")
+                ),
+                "flavors": flavors,
+            }),
+        ),
+        Err(err) => Reply::json(
+            500,
+            &json!({
+                "input": input,
+                "error_class": "render",
+                "error": err.to_string(),
+            }),
+        ),
+    }
 }
 
 /// `GET /flavors`: the ported flavor inventory, canonical order.
@@ -505,9 +596,10 @@ fn health() -> Reply {
                 .collect::<Vec<_>>(),
             "artifact_receipts": Value::Object(receipts),
             "live_edition_chain": {
-                "status": "not_implemented",
+                "status": "live",
                 "endpoint": "/chain/{identifier}",
-                "note": "the live-edition chain rides the document graph (pubid/pubid#806); the route answers 501 until it lands"
+                "graph_version": pubid_core::graph_version(),
+                "graph_entries": pubid_core::graph_entry_count(),
             },
         }),
     )
@@ -895,8 +987,8 @@ fn unknown_route(path: &str) -> Reply {
             "error_class": "unknown_route",
             "error": format!(
                 "no such route: {path} (the identifier endpoints are /parse, /urn, /detect, \
-                 /validate, /resolve, /flavors, /openapi.json, /health and the bare \
-                 /{{identifier}}; /chain is the reserved v2 seam)"
+                 /validate, /resolve, /flavors, /openapi.json, /health, /chain and the bare \
+                 /{{identifier}})"
             ),
         }),
     )

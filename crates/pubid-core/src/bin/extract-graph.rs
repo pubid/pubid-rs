@@ -35,8 +35,14 @@ const FLAVORS: [&str; 4] = ["cen_cenelec", "evs", "gost", "iec"];
 
 fn main() {
     let mut args = std::env::args().skip(1);
-    let root = PathBuf::from(args.next().expect("usage: extract-graph <testsuite-root> <output>"));
-    let output = PathBuf::from(args.next().expect("usage: extract-graph <testsuite-root> <output>"));
+    let root = PathBuf::from(
+        args.next()
+            .expect("usage: extract-graph <testsuite-root> <output>"),
+    );
+    let output = PathBuf::from(
+        args.next()
+            .expect("usage: extract-graph <testsuite-root> <output>"),
+    );
     let (table, report) = extract(&root);
     let rendered = serde_json::to_string_pretty(&table).expect("serialize") + "\n";
     std::fs::write(&output, rendered).expect("write output");
@@ -55,7 +61,9 @@ fn extract(root: &Path) -> (Value, String) {
     for flavor in FLAVORS {
         let dir = root.join("tests").join(flavor);
         let Ok(read) = std::fs::read_dir(&dir) else {
-            skips.push(format!("{flavor}: no tests/{flavor}/ corpus at the extraction ref"));
+            skips.push(format!(
+                "{flavor}: no tests/{flavor}/ corpus at the extraction ref"
+            ));
             continue;
         };
         let mut files: Vec<PathBuf> = read
@@ -93,8 +101,7 @@ fn extract(root: &Path) -> (Value, String) {
                         let Some(object) = node.as_object() else {
                             continue;
                         };
-                        if let Some(relations) = object.get("relations").and_then(Value::as_array)
-                        {
+                        if let Some(relations) = object.get("relations").and_then(Value::as_array) {
                             if relations.is_empty() {
                                 continue;
                             }
@@ -104,13 +111,12 @@ fn extract(root: &Path) -> (Value, String) {
                                     .cloned()
                                     .unwrap_or_default()
                             }) {
-                                if pubid_core::conformance::Identifier::from_hash(&target).is_err() {
+                                if pubid_core::conformance::Identifier::from_hash(&target).is_err()
+                                {
                                     unmaterializable_targets += 1;
                                     skips.push(format!(
                                         "{id}: target renders no keys ({})",
-                                        target.get("_type")
-                                            .and_then(Value::as_str)
-                                            .unwrap_or("?")
+                                        target.get("_type").and_then(Value::as_str).unwrap_or("?")
                                     ));
                                 }
                             }
@@ -133,9 +139,9 @@ fn extract(root: &Path) -> (Value, String) {
                                             &entry["holder"]
                                         ))
                                         .unwrap_or_default(),
-                                        serde_json::to_string(
-                                            &pubid_core::equality_form(&entry["relations"])
-                                        )
+                                        serde_json::to_string(&pubid_core::equality_form(
+                                            &entry["relations"]
+                                        ))
                                         .unwrap_or_default(),
                                     );
                                     if !seen.contains(&key) {

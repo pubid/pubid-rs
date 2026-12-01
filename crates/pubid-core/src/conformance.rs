@@ -899,9 +899,16 @@ fn check_case(case: &CorpusCase, flavor: &dyn FlavorImpl, tally: &mut Tally) -> 
         // that predates the graph and a parse that derives them stay
         // one document — while every set the row attests must agree
         // exactly (the future corpus gate for the relations rounds).
-        if crate::relation::equality_form(&hash) != crate::relation::equality_form(expected)
-            || !crate::relation::relations_attested_match(&hash, expected)
-        {
+        // Neither side carrying any `relations` key (the common
+        // slice) skips the strip-and-walk entirely.
+        let matches =
+            if crate::relation::has_relations(&hash) || crate::relation::has_relations(expected) {
+                crate::relation::equality_form(&hash) == crate::relation::equality_form(expected)
+                    && crate::relation::relations_attested_match(&hash, expected)
+            } else {
+                hash == *expected
+            };
+        if !matches {
             mismatches.push(format!("{label} canonical hash"));
         }
     }

@@ -190,6 +190,78 @@ fn resolve_ambiguity_is_exit_2_and_flavor_resolves_it() {
     assert_eq!(stdout.lines().next(), Some("https://iho.int/en/s-411"));
 }
 
+/// `pubid chain` walks the live-edition chain: text mode carries the
+/// origin, the ordered walk and the current edition; --json carries
+/// the HTTP `/chain` shape verbatim.
+#[test]
+fn chain_walks_the_live_edition_chain() {
+    let (stdout, stderr, code) = pubid(&["chain", "IEC 60335-1:2001"]);
+    assert_eq!(code, 0, "stderr: {stderr}");
+    assert!(
+        stdout.contains("origin:  IEC 60335-1:2001"),
+        "stdout: {stdout}"
+    );
+    assert!(
+        stdout.contains("[consolidates] IEC 60335-1:2001+AMD1:2004+AMD2:2006"),
+        "the deepest attested consolidation walks: {stdout}"
+    );
+    assert!(
+        stdout.contains("current: IEC 60335-1:2001+AMD1:2004+AMD2:2006"),
+        "stdout: {stdout}"
+    );
+
+    let (stdout, stderr, code) = pubid(&["chain", "IEC 60335-1:2001", "--json"]);
+    assert_eq!(code, 0, "stderr: {stderr}");
+    let report = json(&stdout);
+    assert_eq!(report["input"], "IEC 60335-1:2001");
+    assert_eq!(report["flavor"], "iec");
+    assert_eq!(report["origin"]["human"], "IEC 60335-1:2001");
+    assert!(
+        report["incoming"].as_array().expect("incoming").len() >= 2,
+        "the attested consolidated editions name the base"
+    );
+    assert_eq!(report["chain"][0]["edge_type"], "origin");
+    assert_eq!(
+        report["current"]["human"],
+        "IEC 60335-1:2001+AMD1:2004+AMD2:2006"
+    );
+    assert_eq!(report["graph_version"], "1.0.0");
+
+    // The wrapper states its own edge; the amends edge rides the
+    // origin hash of the cen adopted EN.
+    let (stdout, stderr, code) = pubid(&["chain", "EN 13250:2014+A1:2015", "--json"]);
+    assert_eq!(code, 0, "stderr: {stderr}");
+    let report = json(&stdout);
+    assert_eq!(report["relations"][0]["type"], "consolidates");
+    assert_eq!(report["current"]["human"], "EN 13250:2014+A1:2015");
+
+    let (stdout, stderr, code) = pubid(&["chain", "EN ISO 13485:2016/Amd 1:2016", "--json"]);
+    assert_eq!(code, 0, "stderr: {stderr}");
+    let report = json(&stdout);
+    assert_eq!(report["hash"]["adopted"]["relations"][0]["type"], "amends");
+
+    // The edge-less input answers an empty chain.
+    let (stdout, stderr, code) = pubid(&["chain", "RFC 9110"]);
+    assert_eq!(code, 0, "stderr: {stderr}");
+    assert!(stdout.contains("current: RFC 9110"), "stdout: {stdout}");
+}
+
+/// The chain rejection classes carry the v1 exit codes.
+#[test]
+fn chain_rejections_keep_the_exit_contract() {
+    let (stdout, stderr, code) = pubid(&["chain", "???"]);
+    assert_eq!(
+        code, 1,
+        "invalid is exit 1: stdout {stdout:?} stderr {stderr:?}"
+    );
+    assert!(!stderr.is_empty());
+
+    let (stdout, stderr, code) = pubid(&["chain", "IEC 60335-1:2001", "--flavor", "nosuchflavor"]);
+    assert_eq!(code, 2, "unknown flavor is exit 2");
+    assert!(stderr.contains("unimplemented flavor"), "stderr: {stderr}");
+    assert!(stdout.is_empty());
+}
+
 /// `pubid flavors` lists the ported flavors; `pubid smoke` runs the
 /// vendored set green.
 #[test]

@@ -286,7 +286,12 @@ pub fn chain(input: &str, flavor: Option<&str>) -> Result<Chain, ResolveError> {
     let mut seen: Vec<Value> = vec![equality_form(&hash)];
     let mut frontier: Vec<(String, IncomingEdge)> = incoming
         .iter()
-        .map(|edge| (edge.edge["type"].as_str().unwrap_or_default().to_string(), edge.clone()))
+        .map(|edge| {
+            (
+                edge.edge["type"].as_str().unwrap_or_default().to_string(),
+                edge.clone(),
+            )
+        })
         .collect();
 
     while let Some((edge_type, edge)) = next_frontier_holder(&mut frontier) {
@@ -310,7 +315,7 @@ pub fn chain(input: &str, flavor: Option<&str>) -> Result<Chain, ResolveError> {
                 Reverse(walk_depth(edge.position)),
                 Reverse(node.human.clone()),
             );
-            if current_key.as_ref().map_or(true, |known| candidate < *known) {
+            if current_key.as_ref().is_none_or(|known| candidate < *known) {
                 current_key = Some(candidate);
                 current = node.clone();
             }
@@ -336,8 +341,7 @@ pub fn chain(input: &str, flavor: Option<&str>) -> Result<Chain, ResolveError> {
                     let before = incoming.len();
                     push_entry_edges(*position, &mut incoming);
                     for next in &incoming[before..] {
-                        let next_type =
-                            next.edge["type"].as_str().unwrap_or_default().to_string();
+                        let next_type = next.edge["type"].as_str().unwrap_or_default().to_string();
                         frontier.push((next_type, next.clone()));
                     }
                 }
@@ -399,7 +403,9 @@ fn walk_depth(position: usize) -> usize {
 /// Take the next holder off the frontier: the minimum walk key (the
 /// earliest tier, the deepest bundle), removed so the walk
 /// terminates. `None` when the frontier is empty.
-fn next_frontier_holder(frontier: &mut Vec<(String, IncomingEdge)>) -> Option<(String, IncomingEdge)> {
+fn next_frontier_holder(
+    frontier: &mut Vec<(String, IncomingEdge)>,
+) -> Option<(String, IncomingEdge)> {
     if frontier.is_empty() {
         return None;
     }

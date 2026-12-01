@@ -430,7 +430,9 @@ impl IecIdentifier {
             || uppercased.contains("ISO")
             || uppercased.contains("CISPR"))
         {
-            return Err(Error::MissingAttribute { capture: "publisher" });
+            return Err(Error::MissingAttribute {
+                capture: "publisher",
+            });
         }
         let artifact = iec_artifact()?;
         let bound = artifact.parse_and_bind(Self::ENTRY, input)?;
@@ -468,9 +470,10 @@ impl IecIdentifier {
             // supplements into the first member, so the bundle
             // consolidates that document.
             let head = Box::new(IecIdentifier::Document(head));
-            let relations = crate::relation::EqualityIgnored(vec![
-                crate::relation::Relation::consolidated(head.to_hash()),
-            ]);
+            let relations =
+                crate::relation::EqualityIgnored(vec![crate::relation::Relation::consolidated(
+                    head.to_hash(),
+                )]);
             IecIdentifier::Consolidated {
                 head,
                 supplements: chain,
@@ -736,7 +739,9 @@ impl IecIdentifier {
                 }
                 result
             }
-            IecIdentifier::Consolidated { head, supplements, .. } => {
+            IecIdentifier::Consolidated {
+                head, supplements, ..
+            } => {
                 let mut result = head.to_human_opts(with_edition);
                 for supplement in supplements {
                     result.push_str(&supplement.chain_face());
@@ -803,7 +808,9 @@ impl IecIdentifier {
     pub fn to_mr_string(&self) -> String {
         match self {
             IecIdentifier::Document(document) => document.mr_segments().join("."),
-            IecIdentifier::Consolidated { head, supplements, .. } => {
+            IecIdentifier::Consolidated {
+                head, supplements, ..
+            } => {
                 let mut segments = vec![head.to_mr_string()];
                 for supplement in supplements {
                     segments.push(format!("plus-{}", supplement.mr_suffix()));
@@ -896,7 +903,9 @@ impl IecIdentifier {
                 edition: if drop_edition { None } else { edition.clone() },
                 base: Box::new(base.exclude(ignore)),
             },
-            IecIdentifier::Consolidated { head, supplements, .. } => {
+            IecIdentifier::Consolidated {
+                head, supplements, ..
+            } => {
                 // A rebuilt (excluded) chain re-derives its edge
                 // against the excluded member — the gem's edges are
                 // derived at every construction.
@@ -918,7 +927,7 @@ impl IecIdentifier {
                         .collect(),
                     relations,
                 }
-            },
+            }
         }
     }
 
@@ -1034,7 +1043,9 @@ impl IecIdentifier {
     fn adjunct_fields(&self) -> Vec<String> {
         match self {
             IecIdentifier::Document(_) => Vec::new(),
-            IecIdentifier::Consolidated { head, supplements, .. } => {
+            IecIdentifier::Consolidated {
+                head, supplements, ..
+            } => {
                 let mut fields = head.adjunct_fields();
                 for supplement in supplements {
                     fields.extend(supplement.adjunct_fields(true));
@@ -1314,7 +1325,10 @@ mod tests {
     #[test]
     fn the_chain_composes_typed_members_onto_the_base() {
         let id = IecIdentifier::parse("IEC 60601-1:2005+AMD1:2012+COR1:2012").expect("parse");
-        let IecIdentifier::Consolidated { head, supplements, .. } = &id else {
+        let IecIdentifier::Consolidated {
+            head, supplements, ..
+        } = &id
+        else {
             panic!("the chain face builds a Consolidated");
         };
         let IecIdentifier::Document(head_document) = &**head else {

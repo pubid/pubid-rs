@@ -444,7 +444,19 @@ fn health_endpoint_carries_the_metadata() {
         doi["checksum"].as_str().expect("the sha256").len() >= 64,
         "the doi envelope carries its checksum"
     );
-    assert_eq!(health["live_edition_chain"]["status"], "not_implemented");
+    assert_eq!(health["live_edition_chain"]["status"], "live");
+    assert_eq!(
+        health["live_edition_chain"]["endpoint"],
+        "/chain/{identifier}"
+    );
+    assert_eq!(health["live_edition_chain"]["graph_version"], "1.0.0");
+    assert!(
+        health["live_edition_chain"]["graph_entries"]
+            .as_u64()
+            .expect("entries")
+            >= 1_200,
+        "the dataset carries the attested editions"
+    );
     // `GET /` answers the same document.
     let (reply, root) = get("/");
     assert_eq!(reply.status, 200);
@@ -494,13 +506,13 @@ fn openapi_endpoint_serves_the_spec_in_lockstep_with_the_router() {
             "{path} documents its GET operation"
         );
     }
-    // The reserved seam is documented as the extension point.
+    // The v2 contract is documented live.
     assert!(
         paths["/chain/{identifier}"]["get"]["description"]
             .as_str()
-            .expect("the seam description")
+            .expect("the chain description")
             .contains("pubid#806"),
-        "the seam names the graph tracking"
+        "the chain names the graph tracking"
     );
 }
 
@@ -538,20 +550,119 @@ fn unknown_routes_and_methods_are_structured_errors() {
     assert_eq!(head.status, 200);
 }
 
-/// The reserved v2 seam answers a structured 501, discoverable.
+/// The chain endpoint answers the live-edition chain: the v2
+/// contract, per edge type — the consolidations from the dataset, the
+/// wrapper's own derivation, the empty honest answer — plus the
+/// unchanged rejection arms.
 #[test]
-fn chain_route_is_the_documented_seam() {
-    let (reply, failure) = get("/chain/RFC%209110");
-    assert_eq!(reply.status, 501);
-    assert_eq!(failure["error_class"], "not_implemented");
-    assert_eq!(failure["input"], "RFC 9110");
-    assert!(
-        failure["error"]
-            .as_str()
-            .expect("the message")
-            .contains("pubid#806"),
-        "the seam names the graph tracking"
+fn chain_endpoint_answers_the_live_edition_chain() {
+    // The recall: a base document answers through the attested
+    // dataset (the consolidations), deepest first, the walk naming
+    // the live edition.
+    let (reply, chain) = get("/chain/IEC%2060335-1%3A2001");
+    assert_eq!(reply.status, 200);
+    assert_eq!(chain["input"], "IEC 60335-1:2001");
+    assert_eq!(chain["flavor"], "iec");
+    assert_eq!(chain["type"], "pubid:iec:international-standard");
+    assert_eq!(chain["origin"]["human"], "IEC 60335-1:2001");
+    assert_eq!(
+        chain["graph_version"],
+        pubid_core::graph_version(),
+        "the receipt names the dataset version"
     );
+    let incoming = chain["incoming"].as_array().expect("incoming");
+    assert!(
+        incoming.len() >= 2,
+        "the attested consolidated editions name the base: {incoming:?}"
+    );
+    assert!(
+        incoming
+            .iter()
+            .all(|edge| edge["edge"]["type"] == "consolidates"),
+        "the carried edge type is consolidates"
+    );
+    assert!(
+        incoming
+            .iter()
+            .all(|edge| edge["position"].as_u64().is_some()),
+        "every receipt carries its dataset provenance"
+    );
+    let links = chain["chain"].as_array().expect("chain");
+    assert_eq!(links[0]["edge_type"], "origin");
+    assert_eq!(links[0]["node"]["human"], "IEC 60335-1:2001");
+    assert!(links.len() >= 2);
+    assert_eq!(
+        chain["current"]["human"], "IEC 60335-1:2001+AMD1:2004+AMD2:2006",
+        "the live edition is the deepest attested consolidation"
+    );
+
+    // The floor: a consolidated wrapper answers from its own facets.
+    let (reply, chain) = get("/chain/EN%2013250%3A2014%2BA1%3A2015");
+    assert_eq!(reply.status, 200);
+    assert_eq!(chain["relations"][0]["type"], "consolidates");
+    assert_eq!(chain["relations"][0]["targets"][0]["number"], "13250");
+    assert_eq!(chain["incoming"].as_array().expect("incoming").len(), 0);
+    assert_eq!(chain["current"]["human"], "EN 13250:2014+A1:2015");
+
+    // The amends edge rides the origin hash (the cen adopted EN's
+    // nested ISO amendment), no faked incoming receipt.
+    let (reply, chain) = get("/chain/EN%20ISO%2013485%3A2016%2FAmd%201%3A2016");
+    assert_eq!(reply.status, 200);
+    assert_eq!(chain["hash"]["adopted"]["relations"][0]["type"], "amends");
+    assert_eq!(
+        chain["hash"]["adopted"]["relations"][0]["targets"][0]["number"],
+        "13485"
+    );
+    assert_eq!(chain["incoming"].as_array().expect("incoming").len(), 0);
+
+    // An input with no attested edges answers an empty chain — an
+    // answer, not a failure.
+    let (reply, chain) = get("/chain/RFC%209110");
+    assert_eq!(reply.status, 200);
+    assert_eq!(chain["flavor"], "ietf");
+    assert_eq!(chain["chain"].as_array().expect("chain").len(), 1);
+    assert_eq!(chain["current"]["human"], "RFC 9110");
+
+    // The explicit flavor parses through that flavor only.
+    let (reply, chain) = get_query("/chain/IEC%2060335-1%3A2001%2BAMD1%3A2004", "flavor=iec");
+    assert_eq!(reply.status, 200);
+    assert_eq!(chain["flavor"], "iec");
+    assert_eq!(chain["relations"][0]["type"], "consolidates");
+}
+
+/// The chain rejection arms mirror `/resolve`: the unparseable input
+/// is the structured 400 with the grammar-miss telemetry, the unknown
+/// flavor names itself.
+#[test]
+fn chain_rejections_keep_the_v1_contract() {
+    let reply = handle("GET", "/chain/%3F%3F%3F", "", NOW);
+    assert_eq!(reply.status, 400);
+    let failure: Value = serde_json::from_str(&reply.body).expect("structured");
+    assert_eq!(failure["error_class"], "invalid");
+    assert_eq!(failure["input"], "???");
+    assert_eq!(reply.log_events.len(), 1, "the miss is telemetered");
+    assert_eq!(reply.log_events[0]["context"], "chain");
+    assert_eq!(reply.log_events[0]["input"], "???");
+
+    let reply = handle(
+        "GET",
+        "/chain/IEC%2060335-1%3A2001",
+        "flavor=nosuchflavor",
+        NOW,
+    );
+    assert_eq!(reply.status, 400);
+    let failure: Value = serde_json::from_str(&reply.body).expect("structured");
+    assert_eq!(failure["error_class"], "unknown_flavor");
+    assert_eq!(failure["flavor"], "nosuchflavor");
+
+    let reply = handle("GET", "/chain/IEC%2060335-1%3A2001", "flavor=doi", NOW);
+    assert_eq!(reply.status, 400);
+    let failure: Value = serde_json::from_str(&reply.body).expect("structured");
+    assert_eq!(failure["error_class"], "parse");
+
+    // The reserved word with no identifier stays an unknown route.
+    let (reply, _) = get("/chain");
+    assert_eq!(reply.status, 404);
 }
 
 /// Malformed percent-encoding is a structured 400 (`bad_request`).

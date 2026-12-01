@@ -99,6 +99,17 @@ jobs:
           ref: ${{ steps.pins.outputs.testsuite_ref_iala }}
           path: pubid-testsuite-iala
 
+      - name: Read the relations-round testsuite ref (the graph dataset source)
+        id: pins_relations
+        run: echo "testsuite_ref_relations=$(sed -n 's/^testsuite_ref_relations: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout pinned pubid-testsuite (the relations round ref)
+        uses: actions/checkout@v4
+        with:
+          repository: pubid/pubid-testsuite
+          ref: ${{ steps.pins_relations.outputs.testsuite_ref_relations }}
+          path: pubid-testsuite-relations
+
       - name: Vendored artifacts match the pinned grammar ref (drift gate)
         run: |
           for flavor in doi isbn iana oasis xsf un ogc ietf w3c api amca \
@@ -214,6 +225,17 @@ jobs:
             cmp "$file" "pubid-testsuite-iala/tests/iala/$(basename "$file")"
           done
 
+      - name: Graph dataset matches its pinned testsuite relations ref (drift gate)
+        run: |
+          # The chain's attested dataset (crates/pubid-core/data/
+          # graph.json) is an extract of the relations-round freezes at
+          # testsuite_ref_relations (pubid#806); the extractor is
+          # deterministic, so a re-extract at the pinned ref must
+          # reproduce the checked-in bytes byte-for-byte.
+          cargo run -q -p pubid-core --bin extract-graph -- \
+            pubid-testsuite-relations /tmp/graph.json
+          cmp /tmp/graph.json crates/pubid-core/data/graph.json
+
       - uses: dtolnay/rust-toolchain@stable
         with:
           components: clippy, rustfmt
@@ -245,7 +267,13 @@ jobs:
           # pre-round corpus (no publication or product_specification
           # files), so the generic run skips it too - the same shape
           # the wmo flavor gets from its dir being absent here.
-          cargo run -q -p conformance -- --testsuite pubid-testsuite/tests --all --skip-flavor iho --skip-flavor iala
+          # The iec flavor carries NO corpus gate at any ref: the
+          # port is the scoped surface (the consolidated-chain
+          # composition, pubid#788) and the full tests/iec corpus
+          # exercises faces the port deliberately rejects - the
+          # flavor's module tests carry the gate, the relations rows
+          # gate through the graph.json drift check below.
+          cargo run -q -p conformance -- --testsuite pubid-testsuite/tests --all --skip-flavor iho --skip-flavor iala --skip-flavor iec
 
       - name: Conformance (wmo, the pinned testsuite flavor ref)
         run: |
@@ -308,6 +336,11 @@ jobs:
           cargo run -q -p pubid-cli -- resolve "IHO S-411 2.0.0"
           cargo run -q -p pubid-cli -- resolve "EU Regulation 2016/679"
           ! cargo run -q -p pubid-cli -- resolve "ISBN 978-0-306-40615-7" 2>/dev/null
+          # The chain surface (the v2 contract, pubid#806): the
+          # live-edition walk in text and JSON mode.
+          cargo run -q -p pubid-cli -- chain "IEC 60335-1:2001"
+          cargo run -q -p pubid-cli -- chain "IEC 60335-1:2001" --json
+          cargo run -q -p pubid-cli -- chain "EN 13250:2014+A1:2015" --json
           cargo run -q -p pubid-cli -- smoke
 
   wasm:

@@ -105,18 +105,19 @@ async fn list_tools(client: &RunningService<RoleClient, ()>) -> Vec<Tool> {
 // The inventory
 // ---------------------------------------------------------------------------
 
-/// `list_tools` exposes the six tools, each read-only with an
+/// `list_tools` exposes the seven tools, each read-only with an
 /// `input`-schema'd first argument (pubid_parse shown; the rest carry
 /// their documented parameters).
 #[tokio::test(flavor = "multi_thread", worker_threads = 2)]
-async fn list_tools_exposes_the_six_read_only_tools() {
+async fn list_tools_exposes_the_seven_read_only_tools() {
     let client = connected().await;
     let tools = list_tools(&client).await;
     let names: Vec<&str> = tools.iter().map(|tool| tool.name.as_ref()).collect();
-    // The router lists the six tools in canonical (sorted) order.
+    // The router lists the seven tools in canonical (sorted) order.
     assert_eq!(
         names,
         [
+            "pubid_chain",
             "pubid_detect",
             "pubid_flavors",
             "pubid_parse",
@@ -440,6 +441,76 @@ async fn resolve_unmapped_is_a_tool_error() {
     assert_eq!(failure["error_class"], "unmapped");
     assert_eq!(failure["flavor"], "isbn");
     assert_eq!(failure["type"], "pubid:isbn:book");
+}
+
+// ---------------------------------------------------------------------------
+// pubid_chain
+// ---------------------------------------------------------------------------
+
+/// `pubid_chain` returns the CLI `chain --json` / HTTP `/chain`
+/// shape: the consolidations the dataset recalls for a base document
+/// and the edition the walk names current.
+#[tokio::test(flavor = "multi_thread", worker_threads = 2)]
+async fn chain_walks_the_live_edition_chain() {
+    let client = connected().await;
+    let chain = payload(
+        &call(
+            &client,
+            "pubid_chain",
+            json!({ "input": "IEC 60335-1:2001" }),
+        )
+        .await,
+    );
+    assert_eq!(chain["input"], "IEC 60335-1:2001");
+    assert_eq!(chain["flavor"], "iec");
+    assert_eq!(chain["origin"]["human"], "IEC 60335-1:2001");
+    assert!(
+        chain["incoming"].as_array().expect("incoming").len() >= 2,
+        "the attested consolidated editions name the base"
+    );
+    assert_eq!(chain["chain"][0]["edge_type"], "origin");
+    assert_eq!(
+        chain["current"]["human"], "IEC 60335-1:2001+AMD1:2004+AMD2:2006",
+        "the live edition is the deepest attested consolidation"
+    );
+    assert_eq!(chain["graph_version"], pubid_core::graph_version());
+
+    // The wrapper states its own edge (the parse-time derivation).
+    let wrapper = payload(
+        &call(
+            &client,
+            "pubid_chain",
+            json!({ "input": "EN 13250:2014+A1:2015" }),
+        )
+        .await,
+    );
+    assert_eq!(wrapper["relations"][0]["type"], "consolidates");
+    assert_eq!(wrapper["current"]["human"], "EN 13250:2014+A1:2015");
+
+    // An edge-less input answers an empty chain — an answer, not a
+    // failure.
+    let empty = payload(&call(&client, "pubid_chain", json!({ "input": "RFC 9110" })).await);
+    assert_eq!(empty["chain"].as_array().expect("chain").len(), 1);
+    assert_eq!(empty["current"]["human"], "RFC 9110");
+}
+
+/// The chain rejection arms keep the v1 tool contract.
+#[tokio::test(flavor = "multi_thread", worker_threads = 2)]
+async fn chain_rejections_are_tool_errors() {
+    let client = connected().await;
+    let failure = error_payload(
+        &call(
+            &client,
+            "pubid_chain",
+            json!({ "input": "IEC 60335-1:2001", "flavor": "nosuchflavor" }),
+        )
+        .await,
+    );
+    assert_eq!(failure["error_class"], "unknown_flavor");
+    assert_eq!(failure["flavor"], "nosuchflavor");
+
+    let failure = error_payload(&call(&client, "pubid_chain", json!({ "input": "???" })).await);
+    assert_eq!(failure["error_class"], "invalid");
 }
 
 // ---------------------------------------------------------------------------

@@ -30,6 +30,11 @@
 //!   the alternates and the attested DOI (the resolver data): the CLI
 //!   `resolve --json` shape `{input, flavor, type, url, alternates,
 //!   doi, doi_url, source}`
+//! - [`PubidMcpServer::pubid_chain`] — the live-edition chain over the
+//!   document graph (pubid#806): the CLI `chain --json` / the HTTP
+//!   `/chain` shape `{input, flavor, type, hash, origin, relations,
+//!   incoming, chain, current, graph_version}`; an edge-less input is
+//!   an answer (200-equivalent), not a failure
 //! - [`PubidMcpServer::pubid_flavors`] — the flavor inventory: the
 //!   ported flavor names as a JSON array (the `implemented_flavors()`
 //!   mirror)
@@ -332,7 +337,7 @@ fn parse_input(input: &str, flavor: Option<&str>) -> Result<(String, Identifier)
 // The server
 // ---------------------------------------------------------------------------
 
-/// The pubid MCP server: the six read-only tools over pubid-core.
+/// The pubid MCP server: the seven read-only tools over pubid-core.
 #[derive(Clone)]
 pub struct PubidMcpServer;
 
@@ -486,6 +491,89 @@ impl PubidMcpServer {
                 }
                 tool_error(payload)
             }
+        }
+    }
+
+    /// Walk the live-edition chain of one identifier over the document
+    /// graph (pubid#806).
+    #[tool(
+        description = "Walk the live-edition chain of a standards identifier over the document graph: the edges the identifier states itself (relations — consolidated bundles consolidate their first member, ISO amendment shapes amend their base), the attested edges the embedded dataset recalls (incoming), the ordered walk (chain — replacement tiers before fold-ins, deepest bundle first) and the edition the walk names current (same shape as `pubid chain --json` and the HTTP /chain endpoint). An input with no attested edges answers an empty chain — an answer, not a failure. A rejected input is a tool error carrying error_class.",
+        annotations(read_only_hint = true)
+    )]
+    fn pubid_chain(
+        &self,
+        Parameters(params): Parameters<ParseParams>,
+    ) -> Result<CallToolResult, McpError> {
+        match pubid_core::graph::chain(&params.input, params.flavor.as_deref()) {
+            Ok(doc) => tool_json(json!({
+                "input": params.input,
+                "flavor": doc.flavor,
+                "type": doc.type_tag,
+                "hash": doc.hash,
+                "origin": {
+                    "human": doc.origin.human,
+                    "urn": doc.origin.urn,
+                },
+                "relations": doc.relations,
+                "incoming": doc
+                    .incoming
+                    .iter()
+                    .map(|edge| {
+                        json!({
+                            "holder": {
+                                "human": edge.holder.human,
+                                "urn": edge.holder.urn,
+                            },
+                            "flavor": edge.flavor,
+                            "edge": edge.edge,
+                            "position": edge.position,
+                        })
+                    })
+                    .collect::<Vec<_>>(),
+                "chain": doc
+                    .chain
+                    .iter()
+                    .map(|link| {
+                        json!({
+                            "node": {
+                                "human": link.node.human,
+                                "urn": link.node.urn,
+                            },
+                            "flavor": link.flavor,
+                            "edge_type": link.edge_type,
+                        })
+                    })
+                    .collect::<Vec<_>>(),
+                "current": {
+                    "human": doc.current.human,
+                    "urn": doc.current.urn,
+                },
+                "graph_version": pubid_core::graph_version(),
+            })),
+            Err(ResolveError::UnknownFlavor { name }) => tool_error(json!({
+                "input": params.input,
+                "flavor": name,
+                "error_class": "unknown_flavor",
+                "error": format!("unimplemented flavor {name:?} (ported: {})", ported_flavors()),
+                "ported": implemented_flavors()
+                    .into_iter()
+                    .map(str::to_string)
+                    .collect::<Vec<_>>(),
+            })),
+            Err(ResolveError::Rejected { error, .. }) => {
+                tool_error(parse_failure(&params.input, params.flavor.clone(), &error))
+            }
+            Err(ResolveError::Ambiguous { flavors }) => tool_error(json!({
+                "input": params.input,
+                "error_class": "ambiguous",
+                "error": format!("ambiguous input ({}); name a flavor", flavors.join(", ")),
+                "flavors": flavors,
+            })),
+            Err(err) => tool_error(json!({
+                "input": params.input,
+                "error_class": "internal",
+                "error": err.to_string(),
+            })),
         }
     }
 

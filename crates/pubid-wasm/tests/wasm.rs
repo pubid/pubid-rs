@@ -16,8 +16,8 @@ use wasm_bindgen::prelude::*;
 use wasm_bindgen_test::*;
 
 use pubid_wasm::{
-    pubid_artifacts, pubid_detect, pubid_examples, pubid_flavors, pubid_parse, pubid_try_parse,
-    pubid_version,
+    pubid_artifacts, pubid_chain, pubid_detect, pubid_examples, pubid_flavors, pubid_parse,
+    pubid_try_parse, pubid_version,
 };
 
 fn call<T>(value: Result<T, JsError>) -> T {
@@ -133,6 +133,56 @@ fn artifact_receipts_carry_the_checksums() {
         !string_at(&doi, "semantics_hash").is_empty(),
         "the doi envelope carries its semantics hash"
     );
+}
+
+#[wasm_bindgen_test]
+fn chain_walks_the_live_edition_chain() {
+    // The recall: a base document answers through the attested
+    // dataset (the same payload the CLI/MCP/HTTP surfaces emit).
+    let chain = call(pubid_chain("IEC 60335-1:2001", ""));
+    assert_eq!(string_at(&chain, "input"), "IEC 60335-1:2001");
+    assert_eq!(string_at(&chain, "flavor"), "iec");
+    assert_eq!(
+        string_at(&get(&chain, "origin"), "human"),
+        "IEC 60335-1:2001"
+    );
+    let incoming = js_sys::Array::from(&get(&chain, "incoming"));
+    assert!(
+        incoming.length() >= 2,
+        "the attested consolidated editions name the base"
+    );
+    let current = get(&chain, "current");
+    assert_eq!(
+        string_at(&current, "human"),
+        "IEC 60335-1:2001+AMD1:2004+AMD2:2006",
+        "the live edition is the deepest attested consolidation"
+    );
+    assert_eq!(string_at(&chain, "graph_version"), "1.0.0");
+
+    // The wrapper states its own edge (the parse-time derivation).
+    let wrapper = call(pubid_chain("EN 13250:2014+A1:2015", ""));
+    let relations = js_sys::Array::from(&get(&wrapper, "relations"));
+    assert!(relations.length() >= 1, "the wrapper carries its edge");
+    let edge = js_sys::Object::from(relations.get(0));
+    assert_eq!(string_at(&edge, "type"), "consolidates");
+
+    // An edge-less input answers an empty chain — an answer, not a
+    // failure.
+    let empty = call(pubid_chain("RFC 9110", ""));
+    let links = js_sys::Array::from(&get(&empty, "chain"));
+    assert_eq!(links.length(), 1);
+    assert_eq!(string_at(&get(&empty, "current"), "human"), "RFC 9110");
+
+    // The explicit flavor parses through that flavor only.
+    let named = call(pubid_chain("IEC 60335-1:2001+AMD1:2004", "iec"));
+    let relations = js_sys::Array::from(&get(&named, "relations"));
+    assert!(relations.length() >= 1, "the named-flavor chain derives");
+
+    // The rejection throws (the pubid_parse convention).
+    match pubid_chain("???", "") {
+        Ok(_) => panic!("the rejection must throw"),
+        Err(_) => {}
+    }
 }
 
 #[wasm_bindgen_test]
