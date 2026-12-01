@@ -101,7 +101,9 @@ jobs:
 
       - name: Read the relations-round testsuite ref (the graph dataset source)
         id: pins_relations
-        run: echo "testsuite_ref_relations=$(sed -n 's/^testsuite_ref_relations: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
+        run: >-
+          echo "testsuite_ref_relations=$(sed -n 's/^testsuite_ref_relations: *//p' pins.yaml)"
+          >> "$GITHUB_OUTPUT"
 
       - name: Checkout pinned pubid-testsuite (the relations round ref)
         uses: actions/checkout@v4
