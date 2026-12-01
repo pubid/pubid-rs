@@ -338,11 +338,14 @@ pub fn chain(input: &str, flavor: Option<&str>) -> Result<Chain, ResolveError> {
                         continue;
                     }
                     seen_positions.push(*position);
-                    let before = incoming.len();
-                    push_entry_edges(*position, &mut incoming);
-                    for next in &incoming[before..] {
+                    // The multi-hop edges join the walk only — the
+                    // `incoming` receipt names the origin's edges, not
+                    // a downstream node's.
+                    let mut hop_edges = Vec::new();
+                    push_entry_edges(*position, &mut hop_edges);
+                    for next in hop_edges {
                         let next_type = next.edge["type"].as_str().unwrap_or_default().to_string();
-                        frontier.push((next_type, next.clone()));
+                        frontier.push((next_type, next));
                     }
                 }
             }
