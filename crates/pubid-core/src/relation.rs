@@ -61,27 +61,12 @@ const VERBATIM_TYPES: [&str; 13] = [
     "includes",
 ];
 
-/// The full edge vocabulary, in the gem's `VALID_TYPES` order.
-pub fn valid_types() -> [&'static str; 17] {
-    [
-        CONSOLIDATES,
-        SUPERSEDES,
-        REVISES,
-        AMENDS,
-        "revision_of",
-        "amendment_to",
-        "corrigendum_to",
-        "incorporates",
-        "incorporating",
-        "adoption_of",
-        "supplement_to",
-        "draft_amendment_to",
-        "draft_revision_of",
-        "reaffirmation_of",
-        "redesignation_of",
-        "previously_designated_as",
-        "includes",
-    ]
+/// The full edge vocabulary, in the gem's `VALID_TYPES` order: the
+/// canonical verbs first, then every attested verbatim face type.
+pub fn valid_types() -> Vec<&'static str> {
+    let mut types = vec![CONSOLIDATES, SUPERSEDES, REVISES, AMENDS];
+    types.extend(VERBATIM_TYPES);
+    types
 }
 
 /// Whether `edge_type` names an edge of the vocabulary.
