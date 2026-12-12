@@ -46,6 +46,23 @@ pub fn capture_in<'a>(node: &'a Value, key: &'static str) -> Option<&'a str> {
     node.get(key).and_then(capture_str)
 }
 
+/// An optional INTEGER capture from a bound hash, span-unwrapping like
+/// [`optional_at`]: absent means the grammar matched no branch, while a
+/// captured digit run the integer model cannot hold is an error, never a
+/// silent `None` — the yearless render of a dropped year is a different
+/// document.
+pub fn optional_bound_i64(node: &Value, capture: &'static str) -> Result<Option<i64>> {
+    match optional_at(node, capture) {
+        None => Ok(None),
+        Some(text) => text
+            .parse::<i64>()
+            .map(Some)
+            .map_err(|_| Error::InvalidHash {
+                detail: format!("{capture} is not a 64-bit integer: {text:?}"),
+            }),
+    }
+}
+
 /// A required string field from a canonical hash (`from_hash` side).
 pub fn hash_str<'a>(hash: &'a Value, field: &'static str) -> Result<&'a str> {
     hash.get(field)
@@ -103,5 +120,20 @@ mod tests {
     fn missing_capture_names_the_field() {
         let err = super::bound_str(&json!({}), "prefix").unwrap_err();
         assert!(err.to_string().contains("prefix"));
+    }
+
+    #[test]
+    fn an_optional_integer_is_absent_in_range_or_an_error() {
+        assert_eq!(super::optional_bound_i64(&json!({}), "year").unwrap(), None);
+        assert_eq!(
+            super::optional_bound_i64(&json!({ "year": "0001" }), "year").unwrap(),
+            Some(1)
+        );
+        let err = super::optional_bound_i64(&json!({ "year": "99999999999999999999" }), "year")
+            .unwrap_err();
+        assert!(
+            err.to_string().contains("year is not a 64-bit integer"),
+            "{err}"
+        );
     }
 }
