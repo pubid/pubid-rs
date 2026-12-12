@@ -14,14 +14,15 @@
 //! recorded as `language_before_year`, which the hash carries and the
 //! render honours). Years are INTEGERs on the wire — a document's
 //! number stays a string (the leading zeros are the identity), a
-//! supplement's number/year cast to integers. The URN keeps the
+//! supplement's number/year cast to integers, and a captured integer the
+//! model cannot hold is a parse error, never a silent drop. The URN keeps the
 //! document code with its space (`urn:jis:A 0001:1999`) and appends
 //! the supplement notation lowercased (`amd 1:2025`).
 
 use serde_json::Value;
 
 use crate::artifact::jis_artifact;
-use crate::bound::{capture_in, optional_at, optional_hash_str};
+use crate::bound::{capture_in, optional_at, optional_bound_i64, optional_hash_str};
 use crate::error::{Error, Result};
 
 /// What concrete jis class an identifier belongs to.
@@ -402,7 +403,7 @@ fn build_single(bound: &Value) -> Result<JisIdentifier> {
                 .collect()
         })
         .unwrap_or_default();
-    let year = read("year").and_then(|year| year.parse::<i64>().ok());
+    let year = optional_bound_i64(bound, "year")?;
     if optional_at(bound, "wes").is_some() {
         let kind = match read("wes_type").as_deref() {
             Some("TR") => WeldingEngineeringTechnicalReport,
@@ -489,12 +490,12 @@ fn build_supplement(bound: &Value, kind: JisKind, prefix: &'static str) -> Resul
     };
     Ok(JisIdentifier {
         kind,
-        number: optional_at(bound, number_key)
+        number: optional_bound_i64(bound, number_key)?
             .ok_or(Error::MissingAttribute {
                 capture: number_key,
             })?
             .to_string(),
-        year: optional_at(bound, year_key).and_then(|year| year.parse::<i64>().ok()),
+        year: optional_bound_i64(bound, year_key)?,
         reaffirmed: optional_at(bound, reaffirmed_key).is_some(),
         base: Some(Box::new(base)),
         series: None,
@@ -658,5 +659,31 @@ mod tests {
             assert_eq!(rebuilt.to_hash(), id.to_hash(), "{spelling}");
             assert_eq!(rebuilt.to_human(), id.to_human(), "{spelling}");
         }
+    }
+
+    #[test]
+    fn an_integer_capture_out_of_range_is_rejected_not_dropped() {
+        // The nightly fuzz input: the 28-digit year fell out of
+        // `parse::<i64>().ok()` as None, the id rendered as the yearless
+        // `WES 3003(E)`, and that re-parse moved the language to the
+        // after-year slot — a different document.
+        let err = JisIdentifier::parse("WES 3003(E):1999999999999999999999995025")
+            .expect_err("an out-of-range year parses");
+        assert!(
+            err.to_string().contains("year is not a 64-bit integer"),
+            "{err}"
+        );
+
+        // The supplement years and the ordinal follow the same rule.
+        for input in [
+            "JIS A 0001:1999/AMD 1:99999999999999999999",
+            "JIS B 3700-11:1996/CORRIGENDUM 1:99999999999999999999",
+            "JIS A 0001:1999/AMD 99999999999999999999:2000",
+        ] {
+            assert!(JisIdentifier::parse(input).is_err(), "{input}");
+        }
+
+        // The boundary: the last representable year parses.
+        JisIdentifier::parse(&format!("JIS A 0001:{}", i64::MAX)).expect("i64::MAX year");
     }
 }
