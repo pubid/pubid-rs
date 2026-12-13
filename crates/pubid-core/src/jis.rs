@@ -165,6 +165,8 @@ impl JisIdentifier {
         let number = match hash.get("number") {
             Some(Value::String(text)) => text.clone(),
             Some(Value::Number(value)) => value.to_string(),
+            // A numberless `…/EXPL` carries no ordinal on the wire.
+            None if kind == Explanation => String::new(),
             _ => return Err(Error::MissingAttribute { capture: "number" }),
         };
         Ok(Self {
@@ -198,10 +200,14 @@ impl JisIdentifier {
         let mut object = serde_json::Map::new();
         object.insert("_type".into(), self.kind.type_tag().into());
         if self.kind.is_supplement() {
-            object.insert(
-                "number".into(),
-                Value::Number(self.number.parse::<i64>().unwrap_or(0).into()),
-            );
+            // The reference leaves a numberless `…/EXPL` ordinal nil, so
+            // the canonical hash carries no `number` key for it.
+            if self.kind != Explanation || !self.number.is_empty() {
+                object.insert(
+                    "number".into(),
+                    Value::Number(self.number.parse::<i64>().unwrap_or(0).into()),
+                );
+            }
             if let Some(year) = self.year {
                 object.insert("year".into(), Value::Number(year.into()));
             }
@@ -685,5 +691,37 @@ mod tests {
 
         // The boundary: the last representable year parses.
         JisIdentifier::parse(&format!("JIS A 0001:{}", i64::MAX)).expect("i64::MAX year");
+    }
+
+    #[test]
+    fn a_numberless_explanation_omits_its_ordinal() {
+        // The reference leaves the ordinal of a numberless `…/EXPL` nil,
+        // so its canonical hash carries no `number` key — and that hash
+        // must rebuild here (it used to fail on the missing `number`).
+        let id = JisIdentifier::parse("JIS K 2151:2004/EXPL").expect("parse");
+        assert_eq!(id.to_human(), "JIS K 2151:2004/EXPL");
+        assert_eq!(id.to_urn(), "urn:jis:K 2151:2004:expl");
+        let hash = id.to_hash();
+        assert_eq!(
+            hash,
+            json!({
+                "_type": "pubid:jis:explanation",
+                "year": 2004,
+                "base": {
+                    "_type": "pubid:jis:japanese-industrial-standard",
+                    "series": "K",
+                    "number": "2151",
+                    "year": 2004,
+                },
+            })
+        );
+        let rebuilt = JisIdentifier::from_hash(&hash).expect("from_hash");
+        assert_eq!(rebuilt.to_hash(), hash);
+        assert_eq!(rebuilt.to_human(), "JIS K 2151:2004/EXPL");
+
+        // A numbered explanation keeps its INTEGER ordinal.
+        let numbered = JisIdentifier::parse("JIS K 2249-4:2011/EXPL 4").expect("parse");
+        assert_eq!(numbered.to_hash()["number"], json!(4));
+        assert_eq!(numbered.to_human(), "JIS K 2249-4:2011/EXPL 4");
     }
 }

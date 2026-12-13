@@ -223,9 +223,19 @@ impl EtsiIdentifier {
                 Some("/C") => Corrigendum,
                 _ => continue,
             };
-            let number = optional_at(&supplement, "supplement_number")
-                .map(str::to_string)
-                .unwrap_or_default();
+            // The ordinal is an INTEGER on the wire: a digit run the
+            // integer model cannot hold is an error, never a silent `0`
+            // in the hash. An absent ordinal stays empty (the reference
+            // casts nil to 0 there).
+            let number = match optional_at(&supplement, "supplement_number") {
+                None => String::new(),
+                Some(text) => {
+                    text.parse::<i64>().map_err(|_| Error::InvalidHash {
+                        detail: format!("etsi supplement number is not a 64-bit integer: {text:?}"),
+                    })?;
+                    text.to_string()
+                }
+            };
             current = EtsiIdentifier {
                 kind,
                 doc_type: None,
@@ -536,6 +546,19 @@ mod tests {
         let id = EtsiIdentifier::parse("ETSI ETR 108/A1 ed.1 (1995-08)").expect("parse");
         assert_eq!(id.to_human(), "ETSI ETR 108/A1 ed.1 (1995-08)");
         assert_eq!(id.to_hash()["number"], json!(1));
+    }
+
+    #[test]
+    fn a_supplement_ordinal_out_of_range_is_rejected_not_zeroed() {
+        // The reference keeps any digit run; here the ordinal used to
+        // hash as a silent `0`.
+        let err = EtsiIdentifier::parse("ETSI ETR 108/A99999999999999999999 ed.1 (1995-08)")
+            .expect_err("an out-of-range ordinal parses");
+        assert!(
+            err.to_string()
+                .contains("supplement number is not a 64-bit integer"),
+            "{err}"
+        );
     }
 
     #[test]
