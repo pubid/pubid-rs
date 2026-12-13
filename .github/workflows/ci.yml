@@ -24,6 +24,7 @@ jobs:
           echo "grammar_ref_wmo=$(sed -n 's/^grammar_ref_wmo: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
           echo "grammar_ref_iho=$(sed -n 's/^grammar_ref_iho: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
           echo "grammar_ref_iala=$(sed -n 's/^grammar_ref_iala: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
+          echo "grammar_ref_iec=$(sed -n 's/^grammar_ref_iec: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
           echo "testsuite_ref=$(sed -n 's/^testsuite_ref: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
           echo "testsuite_ref_wmo=$(sed -n 's/^testsuite_ref_wmo: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
           echo "testsuite_ref_iho=$(sed -n 's/^testsuite_ref_iho: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
@@ -71,6 +72,13 @@ jobs:
           ref: ${{ steps.pins.outputs.grammar_ref_iala }}
           path: pubid-grammar-iala
 
+      - name: Checkout pinned pubid-grammar (the iec flavor ref)
+        uses: actions/checkout@v4
+        with:
+          repository: pubid/pubid-grammar
+          ref: ${{ steps.pins.outputs.grammar_ref_iec }}
+          path: pubid-grammar-iec
+
       - name: Checkout pinned pubid-testsuite
         uses: actions/checkout@v4
         with:
@@ -116,7 +124,7 @@ jobs:
         run: |
           for flavor in doi isbn iana oasis xsf un ogc ietf w3c api amca \
             nesc ire ecma gb gost adobe plateau evs ccsds cen_cenelec \
-            jis etsi iec doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs; do
+            jis etsi doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs; do
             cmp "pubid-grammar/artifacts/$flavor.json" \
                 "crates/pubid-core/artifacts/$flavor.json"
           done
@@ -166,6 +174,17 @@ jobs:
           # in the same change that re-vendors the envelope.
           cmp "pubid-grammar-iala/artifacts/iala.json" \
               "crates/pubid-core/artifacts/iala.json"
+
+      - name: Vendored iec artifact matches its pinned grammar ref (drift gate)
+        run: |
+          # The iec flavor (grammar_ref_iec) carries its own flavor-only
+          # pin, like the eu/arxiv/ansi/wmo/iho/iala ones (see
+          # /pins.yaml): the title-bearing publications rebake (grammar
+          # #184, pubid#830) postdates the grammar_ref pin and rides with
+          # other flavors' own rounds - the pin moves in the same change
+          # that re-vendors the envelope.
+          cmp "pubid-grammar-iec/artifacts/iec.json" \
+              "crates/pubid-core/artifacts/iec.json"
 
       - name: Vendored slices match the pinned testsuite ref (drift gate)
         run: |

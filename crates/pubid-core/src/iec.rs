@@ -1,20 +1,32 @@
 //! The iec flavor: the consolidated-form surface (`IEC 60601-1:2005+AMD1:2012+COR1:2012`,
 //! the `+AMD+COR` composition chains the IEC catalogue emits), mirroring
 //! pubid gem 2.0.56 at the consolidated-chains round (pubid#788, gem PR
-//! #795).
+//! #795) and the title-bearing publications round (pubid#830, grammar
+//! #184 / pubid-ts #285).
 //!
-//! The scope is the chain composition, not the whole flavor: the base
-//! document faces the chains ride on (the IS/TR/TS/PAS/SRD heads with
-//! their copublishers), the chain supplements (Amendment / Corrigendum /
-//! Interpretation-Sheet members with their ordinal and year), the VAP
-//! deliverable wrapper (`CSV`, the consolidated edition), the attached
-//! supplement on top of a chain or a single (`/AMD1:2012`,
-//! `CSV/COR1:2014`), and the algebra the gem round landed —
-//! [`IecIdentifier::drop_supplements`], the structural excludes and
+//! The scope is the chain composition plus the title-bearing face, not
+//! the whole flavor: the base document faces the chains ride on (the
+//! IS/TR/TS/PAS/SRD heads with their copublishers), the chain
+//! supplements (Amendment / Corrigendum / Interpretation-Sheet members
+//! with their ordinal and year), the VAP deliverable wrapper (`CSV`, the
+//! consolidated edition), the attached supplement on top of a chain or a
+//! single (`/AMD1:2012`, `CSV/COR1:2014`), and the algebra the gem round
+//! landed — [`IecIdentifier::drop_supplements`], the structural excludes and
 //! their [`IecIdentifier::matches`] forms, [`IecIdentifier::edition_of`],
 //! and the wrapper MR slugs (`plus-`-marked chain members, the Vap
 //! deliverable codes, the supplement head composed on the base's own
 //! slug — the part-drop collision fix).
+//!
+//! The title-bearing publications (pubid#830) are base documents of the
+//! same surface: `IEC White Paper AI:2018`, `IEC Trend Report Smart
+//! Standards:2023`, `IEC White Paper IoT:WSN:2014` and `IEC Technology
+//! and Market Outlook Paper MSWtE:2023` carry a free-text title where
+//! every other form carries a number, and the title IS the designation's
+//! number slot (the owner's ruling) — bound whole, never dash-split into
+//! a part. The four type tokens are published heads (the gem's typed
+//! stages: stage `published`, harmonized 60.00): the White Paper, the
+//! Societal and Technology Trend Report, the Technology Report and the
+//! Technology and Market Outlook Paper (`tmop`, IEC's own URN token).
 //!
 //! Every other IEC surface (drafts, fragments, working documents, TRFs,
 //! all-parts, language faces, dotted designations) is out of scope: the
@@ -27,8 +39,9 @@
 //! stored member-edition chain still deserializes.
 //!
 //! The artifact is the contract: parse runs through the vendored
-//! pubid-grammar envelope (`artifacts/iec.json`, byte-identical to the
-//! gem's `data/parg/iec.json`), and the URN layout is the published
+//! pubid-grammar envelope (`artifacts/iec.json`, byte-copied from
+//! pubid-grammar at the `grammar_ref_iec` pin — the #184 title-bearing
+//! rebake, 715a9c5), and the URN layout is the published
 //! `urn:iec:std:` positional scheme the relaton-data-iec corpus pins:
 //!
 //! ```text
@@ -40,12 +53,21 @@
 //! `plus` relation marker the printed form spells `+`) and
 //! `:{token}:{n}:{y}` per attached supplement. The bound
 //! `number_with_part` capture splits on `-` into number/part/subpart
-//! (the designation's segments); chains carry no dotted designations.
+//! (the designation's segments); chains carry no dotted designations. A
+//! title-bearing face binds `title` instead, and the title lands in the
+//! number slot verbatim — a dash or a colon inside it is title text, not
+//! a segment split.
+//!
+//! Every typed head answers its gem `_type` tag: the `SRD` token is the
+//! gem's Systems Reference Document (`pubid:iec:systems-reference-document`),
+//! and the Trend Report is the Societal and Technology Trend Report
+//! (`pubid:iec:societal-technology-trend-report`) — the two classes share
+//! no slot.
 
 use serde_json::Value;
 
 use crate::artifact::iec_artifact;
-use crate::bound::{bound_str, capture_in, optional_at, optional_hash_str};
+use crate::bound::{capture_in, optional_at, optional_hash_str};
 use crate::error::{Error, Result};
 
 /// What concrete iec class an identifier belongs to.
@@ -55,7 +77,15 @@ pub enum IecKind {
     TechnicalReport,
     TechnicalSpecification,
     PubliclyAvailableSpecification,
+    SystemsReferenceDocument,
+    // The title-bearing heads (pubid#830): each is a published deliverable
+    // whose designation is a free-text title, bound whole into the number
+    // slot. The URN type slot is the gem's `TYPE_SLOT_CODES` membership
+    // (`sttr` is not a member, so the Trend Report renders the slot empty).
+    WhitePaper,
+    TechnologyReport,
     SocietalTechnologyTrendReport,
+    TechnologyAndMarketOutlookPaper,
     Amendment,
     Corrigendum,
     InterpretationSheet,
@@ -71,7 +101,11 @@ impl IecKind {
             TechnicalReport => "pubid:iec:technical-report",
             TechnicalSpecification => "pubid:iec:technical-specification",
             PubliclyAvailableSpecification => "pubid:iec:publicly-available-specification",
+            SystemsReferenceDocument => "pubid:iec:systems-reference-document",
+            WhitePaper => "pubid:iec:white-paper",
+            TechnologyReport => "pubid:iec:technology-report",
             SocietalTechnologyTrendReport => "pubid:iec:societal-technology-trend-report",
+            TechnologyAndMarketOutlookPaper => "pubid:iec:technology-and-market-outlook-paper",
             Amendment => "pubid:iec:amendment",
             Corrigendum => "pubid:iec:corrigendum",
             InterpretationSheet => "pubid:iec:interpretation-sheet",
@@ -84,7 +118,11 @@ impl IecKind {
             TechnicalReport,
             TechnicalSpecification,
             PubliclyAvailableSpecification,
+            SystemsReferenceDocument,
+            WhitePaper,
+            TechnologyReport,
             SocietalTechnologyTrendReport,
+            TechnologyAndMarketOutlookPaper,
             Amendment,
             Corrigendum,
             InterpretationSheet,
@@ -94,15 +132,21 @@ impl IecKind {
     }
 
     /// The head type token a bound `type_with_stage` carries (published
-    /// heads only — the chain surface). `InternationalStandard` also
-    /// answers the explicit `IS` token.
+    /// heads only — the chain surface and the title-bearing face).
+    /// `InternationalStandard` also answers the explicit `IS` token.
     fn from_head_token(token: &str) -> Option<Self> {
         match token.to_uppercase().as_str() {
             "TR" => Some(TechnicalReport),
             "TS" => Some(TechnicalSpecification),
             "PAS" => Some(PubliclyAvailableSpecification),
-            "SRD" => Some(SocietalTechnologyTrendReport),
+            "SRD" => Some(SystemsReferenceDocument),
             "IS" => Some(InternationalStandard),
+            // The title-bearing type tokens (the grammar's
+            // `title_bearing_type`, verbatim).
+            "WHITE PAPER" => Some(WhitePaper),
+            "TECHNOLOGY REPORT" => Some(TechnologyReport),
+            "TREND REPORT" => Some(SocietalTechnologyTrendReport),
+            "TECHNOLOGY AND MARKET OUTLOOK PAPER" => Some(TechnologyAndMarketOutlookPaper),
             _ => None,
         }
     }
@@ -123,14 +167,18 @@ impl IecKind {
         matches!(self, Amendment | Corrigendum | InterpretationSheet)
     }
 
-    /// The printed head abbreviation (`IEC TR 60721-4-1`); the IS head
-    /// renders none.
+    /// The printed head abbreviation (`IEC TR 60721-4-1`, `IEC White Paper
+    /// AI:2018`); the IS head renders none.
     fn head_abbr(self) -> Option<&'static str> {
         match self {
             TechnicalReport => Some("TR"),
             TechnicalSpecification => Some("TS"),
             PubliclyAvailableSpecification => Some("PAS"),
-            SocietalTechnologyTrendReport => Some("SRD"),
+            SystemsReferenceDocument => Some("SRD"),
+            WhitePaper => Some("White Paper"),
+            TechnologyReport => Some("Technology Report"),
+            SocietalTechnologyTrendReport => Some("Trend Report"),
+            TechnologyAndMarketOutlookPaper => Some("Technology and Market Outlook Paper"),
             _ => None,
         }
     }
@@ -145,15 +193,19 @@ impl IecKind {
         }
     }
 
-    /// The official-URN type slot token (`TYPE_SLOT_CODES`); the IS
-    /// head and the supplements render the slot empty (`is` never
-    /// occupies the slot).
+    /// The official-URN type slot token (the gem's `TYPE_SLOT_CODES`
+    /// membership, the pubid-ts #285 set with `tmop`); the IS head, the
+    /// supplements and the Trend Report (`sttr` is not a member) render
+    /// the slot empty (`is` never occupies the slot).
     fn urn_type_slot(self) -> &'static str {
         match self {
             TechnicalReport => "tr",
             TechnicalSpecification => "ts",
             PubliclyAvailableSpecification => "pas",
-            SocietalTechnologyTrendReport => "srd",
+            SystemsReferenceDocument => "srd",
+            WhitePaper => "wp",
+            TechnologyReport => "tec",
+            TechnologyAndMarketOutlookPaper => "tmop",
             _ => "",
         }
     }
@@ -181,7 +233,9 @@ pub struct IecDocument {
     pub publisher: String,
     /// The copublishers (`IEC` in `ISO/IEC`, `IEEE` in `IEC/IEEE`).
     pub copublishers: Vec<String>,
-    /// The document number (`60601`).
+    /// The document number (`60601`) — or, on a title-bearing
+    /// publication, the whole title (`AI`, `RE-EES`, `IoT:WSN`): the
+    /// title IS the designation's number slot (pubid#830).
     pub number: String,
     /// The dash part (`1` in `60601-1`).
     pub part: Option<String>,
@@ -525,7 +579,11 @@ impl IecIdentifier {
             | TechnicalReport
             | TechnicalSpecification
             | PubliclyAvailableSpecification
-            | SocietalTechnologyTrendReport => Ok(IecIdentifier::Document(IecDocument {
+            | SystemsReferenceDocument
+            | WhitePaper
+            | TechnologyReport
+            | SocietalTechnologyTrendReport
+            | TechnologyAndMarketOutlookPaper => Ok(IecIdentifier::Document(IecDocument {
                 kind,
                 publisher: read("publisher").unwrap_or_else(|| "IEC".to_string()),
                 copublishers: hash
@@ -1150,7 +1208,19 @@ fn build_document(bound: &Value) -> Result<IecDocument> {
         })?,
         None => InternationalStandard,
     };
-    let (number, part, subpart) = IecDocument::segments(bound_str(bound, "number_with_part")?);
+    // The designation's number slot: the bound `number_with_part` splits
+    // into its segments, while a title-bearing face (pubid#830) binds
+    // `title` instead and the title IS the number — whole, never split
+    // (a dash or a colon inside it is title text: "RE-EES", "IoT:WSN").
+    let (number, part, subpart) = match optional_at(bound, "number_with_part") {
+        Some(number_with_part) => IecDocument::segments(number_with_part),
+        None => {
+            let title = optional_at(bound, "title").ok_or(Error::MissingAttribute {
+                capture: "number_with_part",
+            })?;
+            (title.to_string(), None, None)
+        }
+    };
     Ok(IecDocument {
         kind,
         publisher: optional_at(bound, "publisher")
@@ -1234,6 +1304,7 @@ fn deliverable_codes(suffix: &str) -> Vec<String> {
 #[cfg(test)]
 mod tests {
     use super::{IecDocument, IecIdentifier, IecKind, IecSupplement};
+    use crate::iec::IecKind::*;
     use crate::iec::Ignore;
 
     /// One real row per attested shape family (the gem's harvest off
@@ -1619,5 +1690,153 @@ mod tests {
         let id = IecIdentifier::parse("IEC 60068:2005 ED2").expect("parse");
         assert_eq!(id.to_human(), "IEC 60068:2005 ED2");
         assert_eq!(id.to_urn(), "urn:iec:std:iec:60068:2005::ed-2:");
+    }
+
+    // -- the title-bearing publications (pubid#830) ----------------------
+
+    /// One real row per title-bearing family plus the dash and colon
+    /// titles (the relaton-data-iec rows the grammar's #184 round
+    /// attests — the strings are copied from the data): the input, the
+    /// class it builds, the title it keys on, and the URN the gem's
+    /// generator emits off the printed designation (the corpus rows
+    /// carry the record's `year-mm` date and, on the White Papers, the
+    /// literal type token — neither is in the printed form).
+    const TITLE_BEARING_ROWS: [(&str, IecKind, &str, &str); 6] = [
+        (
+            "IEC White Paper AI:2018",
+            WhitePaper,
+            "AI",
+            "urn:iec:std:iec:ai:2018:wp::",
+        ),
+        // A dash inside the title is title text, not a part split.
+        (
+            "IEC White Paper RE-EES:2012",
+            WhitePaper,
+            "RE-EES",
+            "urn:iec:std:iec:re-ees:2012:wp::",
+        ),
+        // A colon inside the title survives the split; the URN carries
+        // it verbatim too (the published row is the same shape:
+        // `urn:iec:std:iec:IoT:WSN:2014:White Paper::`).
+        (
+            "IEC White Paper IoT:WSN:2014",
+            WhitePaper,
+            "IoT:WSN",
+            "urn:iec:std:iec:iot:wsn:2014:wp::",
+        ),
+        // `sttr` is not a type-slot code: the slot renders empty.
+        (
+            "IEC Trend Report Smart Standards:2023",
+            SocietalTechnologyTrendReport,
+            "Smart Standards",
+            "urn:iec:std:iec:smart-standards:2023:::",
+        ),
+        (
+            "IEC Technology Report LVDC:2017",
+            TechnologyReport,
+            "LVDC",
+            "urn:iec:std:iec:lvdc:2017:tec::",
+        ),
+        (
+            "IEC Technology and Market Outlook Paper MSWtE:2023",
+            TechnologyAndMarketOutlookPaper,
+            "MSWtE",
+            "urn:iec:std:iec:mswte:2023:tmop::",
+        ),
+    ];
+
+    #[test]
+    fn the_title_bearing_rows_round_trip() {
+        for (input, kind, title, urn) in TITLE_BEARING_ROWS {
+            let id = IecIdentifier::parse(input).unwrap_or_else(|error| panic!("{input}: {error}"));
+            assert_eq!(
+                id.to_human(),
+                input,
+                "{input}: the render is not byte-exact"
+            );
+            // The render is a fixed point.
+            let reparsed = IecIdentifier::parse(&id.to_human())
+                .unwrap_or_else(|error| panic!("{input}: the render does not re-parse: {error}"));
+            assert_eq!(reparsed, id, "{input}: the render does not re-parse");
+            // The canonical hash round-trips through from_hash.
+            let rebuilt = IecIdentifier::from_hash(&id.to_hash())
+                .unwrap_or_else(|error| panic!("{input}: from_hash failed: {error}"));
+            assert_eq!(rebuilt, id, "{input}: from_hash(to_hash) != parse");
+            // The title is the number slot, whole.
+            assert_eq!(
+                id.document_identity(),
+                ("IEC".to_string(), title.to_string(), None)
+            );
+            assert_eq!(id.to_urn(), urn, "{input}: the official URN moved");
+            let IecIdentifier::Document(document) = &id else {
+                panic!("{input}: a title-bearing face builds a base document");
+            };
+            assert_eq!(document.kind, kind, "{input}: the class moved");
+            assert_eq!(document.date.as_deref(), Some(&input[input.len() - 4..]));
+        }
+    }
+
+    #[test]
+    fn the_title_is_the_designation_number_slot() {
+        // The gem's hash shape (pubid-ts #285 pins the same): the `_type`
+        // tag, the title as `number`, the year — no part, no subpart.
+        let id = IecIdentifier::parse("IEC White Paper AI:2018").expect("parse");
+        assert_eq!(
+            id.to_hash(),
+            serde_json::json!({
+                "_type": "pubid:iec:white-paper",
+                "number": "AI",
+                "year": "2018",
+            })
+        );
+        let IecIdentifier::Document(document) = &id else {
+            panic!("a title-bearing face builds a base document");
+        };
+        assert_eq!(document.number, "AI");
+        assert_eq!(document.part, None);
+        assert_eq!(document.subpart, None);
+        // The MR slug keys on the type code and the title.
+        assert_eq!(id.to_mr_string(), "iec.wp.ai.2018");
+        assert_eq!(
+            IecIdentifier::parse("IEC Technology and Market Outlook Paper MSWtE:2023")
+                .expect("parse")
+                .to_mr_string(),
+            "iec.tmop.mswte.2023"
+        );
+        // The date exclusion peels the year off the title face.
+        assert_eq!(id.exclude(&[Ignore::Date]).to_human(), "IEC White Paper AI");
+    }
+
+    #[test]
+    fn a_bare_title_bearing_type_token_is_rejected() {
+        // A type token alone is not a designation (the grammar's rejects).
+        for input in ["IEC White Paper", "IEC Trend Report"] {
+            assert!(
+                IecIdentifier::parse(input).is_err(),
+                "{input}: a bare type token carries no title"
+            );
+        }
+    }
+
+    #[test]
+    fn the_srd_head_carries_the_systems_reference_document_tag() {
+        // The SRD token is the gem's Systems Reference Document, a class
+        // apart from the Trend Report (the two share no slot).
+        let id = IecIdentifier::parse("IEC SRD 62559-4:2020").expect("parse");
+        assert_eq!(id.to_human(), "IEC SRD 62559-4:2020");
+        let IecIdentifier::Document(document) = &id else {
+            panic!("the SRD head builds a base document");
+        };
+        assert_eq!(document.kind, SystemsReferenceDocument);
+        assert_eq!(
+            id.to_hash(),
+            serde_json::json!({
+                "_type": "pubid:iec:systems-reference-document",
+                "number": "62559",
+                "part": "4",
+                "year": "2020",
+            })
+        );
+        assert_eq!(id.to_urn(), "urn:iec:std:iec:62559-4:2020:srd::");
     }
 }
