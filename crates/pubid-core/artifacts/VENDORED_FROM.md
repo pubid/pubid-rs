@@ -42,7 +42,7 @@ pair):
 | wmo    | `b8c08b293b8f33d68a044c1672c5930f7015d02e29f4b5b2a1d7148971b79f2c` |
 | iho    | `9437df5a43953604c3157caadccb8dec71bbc01fe87347371ec20ac8c583ef78` |
 | iala   | `6631e5e2e6cb9059c18778a1b8063e4b091591104e3f08e3daa602d8aadfe123` |
-| iec    | `8e799e34f223e20c7c98c38aa227c68c01d588f3895b678ddac5f8e0dcf9eb38` |
+| iec    | `ee0d07b249f974cf88bc3ad0965d55e2fe72677a422082aa797e71f5640a48e1` |
 
 Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked at
 parsanol compiler 1.5.1.0 (the #129 re-seal round: the doi grammar is
@@ -156,7 +156,7 @@ Its testsuite corpus slice is vendored at its own round freeze
 (`testsuite_ref_iala`, 6179c23b117d — see the fixtures
 VENDORED_FROM.md).
 
-The `iec` envelope is byte-copied from the pinned `grammar_ref`
+The `iec` envelope was byte-copied from the pinned `grammar_ref`
 (`dcd67cb`) — the same bytes as the gem's `data/parg/iec.json` at the
 consolidated-chains round (pubid 95d81717 / PR #795): the consolidated
 chain grammar is in the envelope, and gem #788 needed no grammar
@@ -167,3 +167,21 @@ attested chain faces; it is not registered in the conformance runner
 yet (the full-flavor port and its corpus slice follow), so the smoke
 reports it as vendored-not-ported — no ground truth, no invented
 fixture.
+
+The `iec` envelope now comes from its own flavor-only pin
+(`grammar_ref_iec`, 715a9c581f50 — grammar #184, the title-bearing
+publications face for pubid#830): the `title_bearing_identifier`
+alternative ("IEC White Paper AI:2018", "IEC Trend Report Smart
+Standards:2023", "IEC Technology Report IoT:WSN:2014", "IEC Technology
+and Market Outlook Paper MSWtE:2023" — a free-text title where every
+other form carries a number; the `title` binding; the "Technology and
+Market Outlook Paper" typed-stage row), re-baked at parsanol 1.5.1.0,
+artifact edition 2, self-test 54/54 under the locked `parsanol = "0.20"`
+runtime. It replaced the `dcd67cb` bytes (file sha256 `8e799e34...`,
+internal checksum `sha256:d7c76038...`; the new internal checksum is
+`sha256:280b4ddf...`). The pin is flavor-only like the wmo/iho/iala
+ones: the span since `dcd67cb` carries other flavors' own rounds, which
+this repository does not vendor from here. The flavor reads the face:
+the title IS the designation's number slot, bound whole, and the four
+type tokens are the White Paper / Societal and Technology Trend Report
+/ Technology Report / Technology and Market Outlook Paper kinds.

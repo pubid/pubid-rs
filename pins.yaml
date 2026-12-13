@@ -112,6 +112,22 @@ grammar_ref_iho: 4ceffc7637d0a88d8e8a74d3ec4f4ad6ec0e4111
 # like the eu/arxiv/ansi/wmo/iho ones: every other artifact that
 # exists at c1a11bf is byte-identical to the earlier pins above.
 grammar_ref_iala: c1a11bf1e54f854218bd66eef8b877f1ad11c50f
+# pubid-grammar main (715a9c581f50, the IEC title-bearing publications
+# commit, grammar #184, for pubid#830): the iec.json envelope was
+# byte-copied from here (the `title_bearing_identifier` alternative -
+# "IEC White Paper AI:2018", "IEC Trend Report Smart Standards:2023",
+# "IEC Technology Report IoT:WSN:2014" and "IEC Technology and Market
+# Outlook Paper MSWtE:2023" carry a free-text title where every other
+# form carries a number; the `title` binding; the "Technology and Market
+# Outlook Paper" typed-stage row; re-baked at parsanol 1.5.1.0, artifact
+# edition 2, self-test 54/54). A flavor-only pin, like the
+# eu/arxiv/ansi/wmo/iho/iala ones: the span since the dcd67cb pin carries
+# other flavors' own rounds, and every vendored artifact that exists at
+# 715a9c5 is byte-identical to the earlier pins above except adobe,
+# ansi, bsi_pfs, calconnect_pfs, cen_cenelec, cen_pfs, doi_pfs,
+# etsi_pfs, evs, iho and plateau - this repository deliberately does not
+# vendor those from here (they stay at their own pins).
+grammar_ref_iec: 715a9c581f50d3244dab74ba050dbcf839185ff0
 # pubid-testsuite main (6179c23b117d, the iala round freeze at pubid
 # acae7a620e95, the 2.0.54 release span): the tests/iala corpus was
 # byte-copied from here (10 corpus files, _negative.yaml,
