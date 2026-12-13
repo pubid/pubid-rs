@@ -126,7 +126,15 @@ impl PlateauIdentifier {
             .map_err(|_| Error::InvalidHash {
                 detail: format!("plateau number is not an integer: {bound}"),
             })?;
-        let annex = optional_at(&bound, "annex").and_then(|annex| annex.parse::<u32>().ok());
+        // The annex is an INTEGER on the wire: a digit run the integer
+        // model cannot hold is an error, never a silent None (the annex
+        // would drop out of the render as a different document).
+        let annex = match optional_at(&bound, "annex") {
+            None => None,
+            Some(annex) => Some(annex.parse::<u32>().map_err(|_| Error::InvalidHash {
+                detail: format!("plateau annex is not an integer: {bound}"),
+            })?),
+        };
         // The edition and the volume label are handbook faces; the
         // legacy Latin TR edition drops (builder parity).
         let edition = (kind == Handbook)
@@ -286,6 +294,16 @@ mod tests {
         );
         assert_eq!(id.to_human(), "PLATEAU Technical Report #46-1");
         assert_eq!(id.to_urn(), "urn:plateau:tr:46:01");
+    }
+
+    #[test]
+    fn an_annex_out_of_range_is_rejected_not_dropped() {
+        // The reference keeps any digit run; here the annex used to fall
+        // out of `parse::<u32>().ok()` as None and the id rendered as the
+        // annex-less `PLATEAU Technical Report #46`.
+        let err = PlateauIdentifier::parse("PLATEAU Technical Report #46-99999999999999999999")
+            .expect_err("an out-of-range annex parses");
+        assert!(err.to_string().contains("annex is not an integer"), "{err}");
     }
 
     #[test]
