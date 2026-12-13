@@ -58,6 +58,14 @@
 //! number slot verbatim — a dash or a colon inside it is title text, not
 //! a segment split.
 //!
+//! A title-bearing publication's URN is the one cased emission (the gem's
+//! `TITLE_BEARING_TYPE_TOKENS`, pubid#850): the published rows print the
+//! title verbatim in the number slot and the type's own token in the type
+//! slot — the White Paper spells its token out, the other three carry their
+//! type codes (`sttr`, `tec`, `tmop`) — and those two slots keep the
+//! printed case while every other slot of such a URN lower-cases as before
+//! (`urn:iec:std:iec:IoT:WSN:2014:White Paper::`, `urn:iec:std:iso-iec:63090::sttr::`).
+//!
 //! Every typed head answers its gem `_type` tag: the `SRD` token is the
 //! gem's Systems Reference Document (`pubid:iec:systems-reference-document`),
 //! and the Trend Report is the Societal and Technology Trend Report
@@ -80,8 +88,10 @@ pub enum IecKind {
     SystemsReferenceDocument,
     // The title-bearing heads (pubid#830): each is a published deliverable
     // whose designation is a free-text title, bound whole into the number
-    // slot. The URN type slot is the gem's `TYPE_SLOT_CODES` membership
-    // (`sttr` is not a member, so the Trend Report renders the slot empty).
+    // slot. Their official URN prints the type's own token in the type
+    // slot, ahead of the generic type-code lookup (the White Paper spells
+    // its token out; the Trend Report's `sttr` is not a member of the
+    // generic table).
     WhitePaper,
     TechnologyReport,
     SocietalTechnologyTrendReport,
@@ -193,10 +203,12 @@ impl IecKind {
         }
     }
 
-    /// The official-URN type slot token (the gem's `TYPE_SLOT_CODES`
-    /// membership, the pubid-ts #285 set with `tmop`); the IS head, the
+    /// The generic official-URN type slot token (the gem's
+    /// `TYPE_SLOT_CODES` membership, the pubid-ts #285 set with `tmop`),
+    /// which is also the MR slug's type code; the IS head, the
     /// supplements and the Trend Report (`sttr` is not a member) render
-    /// the slot empty (`is` never occupies the slot).
+    /// the slot empty (`is` never occupies the slot). A title-bearing
+    /// publication answers [`IecKind::title_bearing_urn_token`] first.
     fn urn_type_slot(self) -> &'static str {
         match self {
             TechnicalReport => "tr",
@@ -207,6 +219,21 @@ impl IecKind {
             TechnologyReport => "tec",
             TechnologyAndMarketOutlookPaper => "tmop",
             _ => "",
+        }
+    }
+
+    /// The title-bearing publications' own official-URN type slot token
+    /// (the gem's `TITLE_BEARING_TYPE_TOKENS`, keyed by class): the
+    /// White Paper alone spells its token out, the other three carry
+    /// their type codes. `None` for every other class, whose type slot
+    /// is the generic [`IecKind::urn_type_slot`] lookup.
+    fn title_bearing_urn_token(self) -> Option<&'static str> {
+        match self {
+            WhitePaper => Some("White Paper"),
+            SocietalTechnologyTrendReport => Some("sttr"),
+            TechnologyReport => Some("tec"),
+            TechnologyAndMarketOutlookPaper => Some("tmop"),
+            _ => None,
         }
     }
 
@@ -323,6 +350,16 @@ pub enum Ignore {
 /// (the gem's `DELIVERABLES`).
 const DELIVERABLES: [&str; 6] = ["cmv", "csv", "exv", "prv", "rlv", "ser"];
 
+/// The positional slots of the official URN that keep the printed case
+/// for a title-bearing publication (the gem's `CASED_SLOTS`): the number
+/// slot, which holds the title, and the type slot, which holds the White
+/// Paper's spelled-out token. The slot order is
+/// `urn:iec:std:{authority}:{number}:{date}:{type}:{deliverable}:{language}`,
+/// so the two are addressed by index; every other slot of such a URN
+/// lower-cases like any other's.
+const URN_NUMBER_SLOT: usize = 4;
+const URN_TYPE_SLOT: usize = 6;
+
 /// The gem's consolidated-edition reject message (the #727 ruling
 /// shape): the attestation record the rejection carries.
 const CONSOLIDATED_EDITION_MESSAGE: &str =
@@ -403,9 +440,16 @@ impl IecDocument {
     }
 
     /// The official-URN number segment: the designation with spaces
-    /// folded to hyphens (the gem's multi-word rule).
+    /// folded to hyphens (the gem's multi-word rule) — unless the
+    /// document is title-bearing, when the title prints verbatim, its
+    /// spaces and inner colons included, as the published rows carry it
+    /// (pubid#830).
     fn number_segment(&self) -> String {
-        self.designation().replace([' ', '\t'], "-")
+        if self.kind.title_bearing_urn_token().is_some() {
+            self.designation()
+        } else {
+            self.designation().replace([' ', '\t'], "-")
+        }
     }
 
     /// The MR slug segments (the gem's SEGMENTS hooks over the scoped
@@ -836,9 +880,19 @@ impl IecIdentifier {
 
     /// The official `urn:iec:std:` URN: the positional scheme the
     /// relaton-data-iec corpus pins, byte-for-byte over the attested
-    /// chain rows.
+    /// chain rows. A title-bearing publication (pubid#830) is the one
+    /// cased emission: its title (the number slot) and its type token
+    /// (the type slot) keep the printed case, every other slot of such a
+    /// URN lower-cases as before.
     pub fn to_urn(&self) -> String {
         let document = self.root_document();
+        // The type slot: a title-bearing document prints its own token
+        // ahead of the generic type-code lookup (the gem's `type_token`).
+        let title_token = document.kind.title_bearing_urn_token();
+        let type_slot = match title_token {
+            Some(token) => token.to_string(),
+            None => document.kind.urn_type_slot().to_string(),
+        };
         let slots = [
             "urn".to_string(),
             "iec".to_string(),
@@ -846,16 +900,37 @@ impl IecIdentifier {
             document.authority(),
             document.number_segment(),
             document.date.clone().unwrap_or_default(),
-            document.kind.urn_type_slot().to_string(),
+            type_slot,
             self.deliverable_slot(),
             // The language slot: the scoped surface binds no language
             // face, so the slot stays (the positional order is the
             // published corpus's contract).
             String::new(),
         ];
-        let mut segments: Vec<String> = slots.to_vec();
+        let mut segments = slots.to_vec();
         segments.extend(self.adjunct_fields());
-        segments.join(":").to_lowercase()
+        Self::join_urn(&segments, title_token.is_some())
+    }
+
+    /// The joined URN: every field lower-cased (the published corpus is
+    /// lower-case throughout), with one exception — a title-bearing
+    /// publication's number slot (its title) and type slot (the White
+    /// Paper's spelled-out token) keep the printed case. The fields are
+    /// positional: the slots first, then the adjuncts, which lower-case
+    /// like every other field.
+    fn join_urn(fields: &[String], title_bearing: bool) -> String {
+        fields
+            .iter()
+            .enumerate()
+            .map(|(index, field)| {
+                if title_bearing && (index == URN_NUMBER_SLOT || index == URN_TYPE_SLOT) {
+                    field.clone()
+                } else {
+                    field.to_lowercase()
+                }
+            })
+            .collect::<Vec<_>>()
+            .join(":")
     }
 
     /// The MR slug (the gem's `to_mr_string` over the wrapper
@@ -1697,53 +1772,122 @@ mod tests {
     /// One real row per title-bearing family plus the dash and colon
     /// titles (the relaton-data-iec rows the grammar's #184 round
     /// attests — the strings are copied from the data): the input, the
-    /// class it builds, the title it keys on, and the URN the gem's
-    /// generator emits off the printed designation (the corpus rows
-    /// carry the record's `year-mm` date and, on the White Papers, the
-    /// literal type token — neither is in the printed form).
+    /// class it builds, the title it keys on, and the official URN the
+    /// gem emits off the printed designation (pubid#850: the title
+    /// verbatim in the number slot, the type's own token in the type
+    /// slot; the corpus rows carry the record's `year-mm` date, which is
+    /// not in the printed form).
     const TITLE_BEARING_ROWS: [(&str, IecKind, &str, &str); 6] = [
         (
             "IEC White Paper AI:2018",
             WhitePaper,
             "AI",
-            "urn:iec:std:iec:ai:2018:wp::",
+            "urn:iec:std:iec:AI:2018:White Paper::",
         ),
         // A dash inside the title is title text, not a part split.
         (
             "IEC White Paper RE-EES:2012",
             WhitePaper,
             "RE-EES",
-            "urn:iec:std:iec:re-ees:2012:wp::",
+            "urn:iec:std:iec:RE-EES:2012:White Paper::",
         ),
-        // A colon inside the title survives the split; the URN carries
-        // it verbatim too (the published row is the same shape:
-        // `urn:iec:std:iec:IoT:WSN:2014:White Paper::`).
+        // A colon inside the title survives the split, and the URN
+        // carries it verbatim (the published row is the same shape).
         (
             "IEC White Paper IoT:WSN:2014",
             WhitePaper,
             "IoT:WSN",
-            "urn:iec:std:iec:iot:wsn:2014:wp::",
+            "urn:iec:std:iec:IoT:WSN:2014:White Paper::",
         ),
-        // `sttr` is not a type-slot code: the slot renders empty.
+        // The Trend Report prints its own `sttr` token, which the
+        // generic type-code table does not know; the spaces in the title
+        // stay spaces.
         (
             "IEC Trend Report Smart Standards:2023",
             SocietalTechnologyTrendReport,
             "Smart Standards",
-            "urn:iec:std:iec:smart-standards:2023:::",
+            "urn:iec:std:iec:Smart Standards:2023:sttr::",
         ),
         (
             "IEC Technology Report LVDC:2017",
             TechnologyReport,
             "LVDC",
-            "urn:iec:std:iec:lvdc:2017:tec::",
+            "urn:iec:std:iec:LVDC:2017:tec::",
         ),
         (
             "IEC Technology and Market Outlook Paper MSWtE:2023",
             TechnologyAndMarketOutlookPaper,
             "MSWtE",
-            "urn:iec:std:iec:mswte:2023:tmop::",
+            "urn:iec:std:iec:MSWtE:2023:tmop::",
         ),
     ];
+
+    /// The gem's reference emission (pubid#850), probed off the gem at
+    /// a68909ba: the title VERBATIM in the number slot (case, spaces and
+    /// inner colon kept), the type's own token in the type slot (the
+    /// White Paper spelled out; `sttr`, `tec`, `tmop` for the other
+    /// three), and every other slot of such a URN lower-cased as before.
+    /// Each value is the gem's byte-exact output.
+    const TITLE_BEARING_URN_ROWS: [(&str, &str); 12] = [
+        ("IEC White Paper AAL", "urn:iec:std:iec:AAL::White Paper::"),
+        (
+            "IEC White Paper AI:2018",
+            "urn:iec:std:iec:AI:2018:White Paper::",
+        ),
+        (
+            "IEC White Paper RE-EES:2012",
+            "urn:iec:std:iec:RE-EES:2012:White Paper::",
+        ),
+        (
+            "IEC White Paper IoT:WSN:2014",
+            "urn:iec:std:iec:IoT:WSN:2014:White Paper::",
+        ),
+        (
+            "IEC White Paper AAL:2018/AMD1:2019",
+            "urn:iec:std:iec:AAL:2018:White Paper::::amd:1:2019",
+        ),
+        (
+            "IEC Trend Report 63090:2023",
+            "urn:iec:std:iec:63090:2023:sttr::",
+        ),
+        ("IEC Trend Report 63090", "urn:iec:std:iec:63090::sttr::"),
+        (
+            "IEC Trend Report DC power distribution:2022",
+            "urn:iec:std:iec:DC power distribution:2022:sttr::",
+        ),
+        (
+            "IEC Technology Report 62674:2019",
+            "urn:iec:std:iec:62674:2019:tec::",
+        ),
+        (
+            "IEC Technology and Market Outlook Paper MSWtE:2023",
+            "urn:iec:std:iec:MSWtE:2023:tmop::",
+        ),
+        // The authority slot lower-cases like every other slot.
+        (
+            "ISO/IEC Trend Report 63090",
+            "urn:iec:std:iso-iec:63090::sttr::",
+        ),
+        // So does the edition in the deliverable slot.
+        (
+            "IEC Technology Report 62674 Edition 2",
+            "urn:iec:std:iec:62674::tec:ed-2:",
+        ),
+    ];
+
+    #[test]
+    fn the_title_bearing_urns_match_the_gem() {
+        for (input, urn) in TITLE_BEARING_URN_ROWS {
+            let id = IecIdentifier::parse(input).unwrap_or_else(|error| panic!("{input}: {error}"));
+            assert_eq!(id.to_urn(), urn, "{input}: the official URN moved");
+            // The render is a fixed point for every row but the spelled-
+            // out edition, which collapses onto the glued face.
+            let reparsed = IecIdentifier::parse(&id.to_human())
+                .unwrap_or_else(|error| panic!("{input}: the render does not re-parse: {error}"));
+            assert_eq!(reparsed, id, "{input}: the render does not re-parse");
+            assert_eq!(reparsed.to_urn(), urn, "{input}: the URN moved on re-parse");
+        }
+    }
 
     #[test]
     fn the_title_bearing_rows_round_trip() {
@@ -1795,7 +1939,9 @@ mod tests {
         assert_eq!(document.number, "AI");
         assert_eq!(document.part, None);
         assert_eq!(document.subpart, None);
-        // The MR slug keys on the type code and the title.
+        // The MR slug keys on the generic type code (the gem's `mr_type`)
+        // and the lower-cased title — the title-bearing URN's cased slots
+        // never reach it, so the slug is unchanged.
         assert_eq!(id.to_mr_string(), "iec.wp.ai.2018");
         assert_eq!(
             IecIdentifier::parse("IEC Technology and Market Outlook Paper MSWtE:2023")
