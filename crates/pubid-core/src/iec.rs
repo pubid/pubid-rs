@@ -65,6 +65,9 @@
 //! type codes (`sttr`, `tec`, `tmop`) — and those two slots keep the
 //! printed case while every other slot of such a URN lower-cases as before
 //! (`urn:iec:std:iec:IoT:WSN:2014:White Paper::`, `urn:iec:std:iso-iec:63090::sttr::`).
+//! The MR slug's type segment is a different table — the typed stage's
+//! type code (the gem's `mr_type`), where `sttr` is a member too
+//! (`iec.sttr.smart standards.2023`).
 //!
 //! Every typed head answers its gem `_type` tag: the `SRD` token is the
 //! gem's Systems Reference Document (`pubid:iec:systems-reference-document`),
@@ -204,11 +207,12 @@ impl IecKind {
     }
 
     /// The generic official-URN type slot token (the gem's
-    /// `TYPE_SLOT_CODES` membership, the pubid-ts #285 set with `tmop`),
-    /// which is also the MR slug's type code; the IS head, the
-    /// supplements and the Trend Report (`sttr` is not a member) render
-    /// the slot empty (`is` never occupies the slot). A title-bearing
-    /// publication answers [`IecKind::title_bearing_urn_token`] first.
+    /// `TYPE_SLOT_CODES` membership, the pubid-ts #285 set with `tmop`);
+    /// the IS head, the supplements and the Trend Report (`sttr` is not
+    /// a member) render the slot empty (`is` never occupies the slot). A
+    /// title-bearing publication answers
+    /// [`IecKind::title_bearing_urn_token`] first. A table apart from
+    /// the MR slug's type segment ([`IecKind::mr_type_code`]).
     fn urn_type_slot(self) -> &'static str {
         match self {
             TechnicalReport => "tr",
@@ -217,6 +221,25 @@ impl IecKind {
             SystemsReferenceDocument => "srd",
             WhitePaper => "wp",
             TechnologyReport => "tec",
+            TechnologyAndMarketOutlookPaper => "tmop",
+            _ => "",
+        }
+    }
+
+    /// The MR slug's type segment (the gem's `mr_type`: the typed
+    /// stage's `type_code`), a table apart from the official URN's
+    /// type-slot codes — the Trend Report's `sttr` is a member of this
+    /// one and not of that one. The IS head (`is`) and the supplements
+    /// render none.
+    fn mr_type_code(self) -> &'static str {
+        match self {
+            TechnicalReport => "tr",
+            TechnicalSpecification => "ts",
+            PubliclyAvailableSpecification => "pas",
+            SystemsReferenceDocument => "srd",
+            WhitePaper => "wp",
+            TechnologyReport => "tec",
+            SocietalTechnologyTrendReport => "sttr",
             TechnologyAndMarketOutlookPaper => "tmop",
             _ => "",
         }
@@ -456,9 +479,9 @@ impl IecDocument {
     /// surface): publisher, type, designation, year, edition.
     fn mr_segments(&self) -> Vec<String> {
         let mut segments = vec![self.publisher.to_lowercase().replace('/', "-")];
-        // mr_type: the type code, omitted for the IS head (`is` never
-        // occupies the slot).
-        let type_code = self.kind.urn_type_slot();
+        // mr_type: the typed stage's type code, omitted for the IS head
+        // (`is` never occupies the segment).
+        let type_code = self.kind.mr_type_code();
         if !type_code.is_empty() {
             segments.push(type_code.to_string());
         }
@@ -1939,18 +1962,55 @@ mod tests {
         assert_eq!(document.number, "AI");
         assert_eq!(document.part, None);
         assert_eq!(document.subpart, None);
-        // The MR slug keys on the generic type code (the gem's `mr_type`)
-        // and the lower-cased title — the title-bearing URN's cased slots
-        // never reach it, so the slug is unchanged.
+        // The MR slug keys on the typed stage's type code (the gem's
+        // `mr_type`) and the lower-cased title — the title-bearing URN's
+        // cased slots never reach it.
         assert_eq!(id.to_mr_string(), "iec.wp.ai.2018");
-        assert_eq!(
-            IecIdentifier::parse("IEC Technology and Market Outlook Paper MSWtE:2023")
-                .expect("parse")
-                .to_mr_string(),
-            "iec.tmop.mswte.2023"
-        );
         // The date exclusion peels the year off the title face.
         assert_eq!(id.exclude(&[Ignore::Date]).to_human(), "IEC White Paper AI");
+    }
+
+    /// The MR slug's type segment is the typed stage's type code (the
+    /// gem's `mr_type`), a table apart from the official URN's type-slot
+    /// codes: the Trend Report's `sttr` is a member of the former and not
+    /// of the latter. The values are the gem's, probed at a68909ba.
+    const TITLE_BEARING_MR_ROWS: [(&str, &str); 4] = [
+        (
+            "IEC Trend Report Smart Standards:2023",
+            "iec.sttr.smart standards.2023",
+        ),
+        ("IEC White Paper AAL:2018", "iec.wp.aal.2018"),
+        ("IEC Technology Report 62674:2019", "iec.tec.62674.2019"),
+        (
+            "IEC Technology and Market Outlook Paper MSWtE:2023",
+            "iec.tmop.mswte.2023",
+        ),
+    ];
+
+    #[test]
+    fn the_title_bearing_mr_slugs_match_the_gem() {
+        for (input, mr) in TITLE_BEARING_MR_ROWS {
+            let id = IecIdentifier::parse(input).unwrap_or_else(|error| panic!("{input}: {error}"));
+            assert_eq!(id.to_mr_string(), mr, "{input}: the slug moved");
+        }
+    }
+
+    /// The other heads' slugs over the same segment: the typed stage's
+    /// type code where the head has one, and none for the IS head (`is`
+    /// never occupies the segment).
+    const MR_TYPE_CODE_ROWS: [(&str, &str); 4] = [
+        ("IEC 62674-1:2019", "iec.62674-1.2019"),
+        ("IEC TR 62674-1:2019", "iec.tr.62674-1.2019"),
+        ("IEC TS 60479-1:2005", "iec.ts.60479-1.2005"),
+        ("IEC SRD 62559-4:2020", "iec.srd.62559-4.2020"),
+    ];
+
+    #[test]
+    fn the_other_heads_mr_slugs_are_unchanged() {
+        for (input, mr) in MR_TYPE_CODE_ROWS {
+            let id = IecIdentifier::parse(input).unwrap_or_else(|error| panic!("{input}: {error}"));
+            assert_eq!(id.to_mr_string(), mr, "{input}: the slug moved");
+        }
     }
 
     #[test]
