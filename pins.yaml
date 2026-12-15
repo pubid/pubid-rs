@@ -120,14 +120,25 @@ grammar_ref_iala: c1a11bf1e54f854218bd66eef8b877f1ad11c50f
 # Outlook Paper MSWtE:2023" carry a free-text title where every other
 # form carries a number; the `title` binding; the "Technology and Market
 # Outlook Paper" typed-stage row; re-baked at parsanol 1.5.1.0, artifact
-# edition 2, self-test 54/54). A flavor-only pin, like the
+# edition 2, self-test 54/54). The pin now sits at ad64d52e4a59 (the
+# flywheel gap faces commit, grammar #188, for the pubid#830-series
+# round, testsuite#134), rebased onto grammar main: the ACEE and WT
+# committee/system publisher tokens join the sole-publisher prefixes
+# ("IEC ACEE 01:2018", "IEC WT 01:2001 ED1"), the database marker rides
+# after the edition on the Webstore's database faces ("IEC 61355 ED0
+# DB"), a sheet face carries its own edition ("IEC TS 60695-2-4/2:1994
+# ED1") and a supplement's third part admits the Webstore's colon
+# spelling before the edition ("IEC 61788-7:2006/FRAGF: ED2") at both
+# depths; no new captures, so only the artifact moves (re-baked at
+# parsanol 1.5.1.0, artifact edition 2, self-test 70/70 under the
+# locked `parsanol = "0.20"` runtime). A flavor-only pin, like the
 # eu/arxiv/ansi/wmo/iho/iala ones: the span since the dcd67cb pin carries
 # other flavors' own rounds, and every vendored artifact that exists at
-# 715a9c5 is byte-identical to the earlier pins above except adobe,
+# ad64d52 is byte-identical to the earlier pins above except adobe,
 # ansi, bsi_pfs, calconnect_pfs, cen_cenelec, cen_pfs, doi_pfs,
 # etsi_pfs, evs, iho and plateau - this repository deliberately does not
 # vendor those from here (they stay at their own pins).
-grammar_ref_iec: 715a9c581f50d3244dab74ba050dbcf839185ff0
+grammar_ref_iec: ad64d52e4a59c88944f3be43d92c2913f7b4bc47
 # pubid-testsuite main (6179c23b117d, the iala round freeze at pubid
 # acae7a620e95, the 2.0.54 release span): the tests/iala corpus was
 # byte-copied from here (10 corpus files, _negative.yaml,
