@@ -42,7 +42,7 @@ pair):
 | wmo    | `b8c08b293b8f33d68a044c1672c5930f7015d02e29f4b5b2a1d7148971b79f2c` |
 | iho    | `9437df5a43953604c3157caadccb8dec71bbc01fe87347371ec20ac8c583ef78` |
 | iala   | `6631e5e2e6cb9059c18778a1b8063e4b091591104e3f08e3daa602d8aadfe123` |
-| iec    | `ee0d07b249f974cf88bc3ad0965d55e2fe72677a422082aa797e71f5640a48e1` |
+| iec    | `804de4747ddab8d1c9d506741509ac6fef3e70b5b4b9986dc1d431bc5d2951bd` |
 
 Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked at
 parsanol compiler 1.5.1.0 (the #129 re-seal round: the doi grammar is
@@ -169,19 +169,35 @@ reports it as vendored-not-ported — no ground truth, no invented
 fixture.
 
 The `iec` envelope now comes from its own flavor-only pin
-(`grammar_ref_iec`, 715a9c581f50 — grammar #184, the title-bearing
-publications face for pubid#830): the `title_bearing_identifier`
-alternative ("IEC White Paper AI:2018", "IEC Trend Report Smart
-Standards:2023", "IEC Technology Report IoT:WSN:2014", "IEC Technology
-and Market Outlook Paper MSWtE:2023" — a free-text title where every
-other form carries a number; the `title` binding; the "Technology and
-Market Outlook Paper" typed-stage row), re-baked at parsanol 1.5.1.0,
-artifact edition 2, self-test 54/54 under the locked `parsanol = "0.20"`
-runtime. It replaced the `dcd67cb` bytes (file sha256 `8e799e34...`,
-internal checksum `sha256:d7c76038...`; the new internal checksum is
-`sha256:280b4ddf...`). The pin is flavor-only like the wmo/iho/iala
+(`grammar_ref_iec`). It started at `715a9c581f50` (grammar #184, the
+title-bearing publications face for pubid#830: the
+`title_bearing_identifier` alternative — "IEC White Paper AI:2018",
+"IEC Trend Report Smart Standards:2023", "IEC Technology Report
+IoT:WSN:2014", "IEC Technology and Market Outlook Paper MSWtE:2023" —
+a free-text title where every other form carries a number; the `title`
+binding; the "Technology and Market Outlook Paper" typed-stage row,
+self-test 54/54) and now sits at `ad64d52e4a59` (grammar #188, the
+flywheel gap faces for the pubid#830-series round, testsuite#134,
+rebased onto grammar main — the branch commit `977a471` was superseded
+by the rebase): the ACEE and WT committee/system publisher tokens join
+the sole-publisher prefixes ahead of bare IEC ("IEC ACEE 01:2018",
+"IEC WT 01:2001 ED1"), the database marker rides after the edition on
+the Webstore's database faces ("IEC 61355 ED0 DB", "IEC 61360-4 ED3
+DB", "IEC 62474 ED0 DB"), a sheet face carries its own edition ("IEC
+TS 60695-2-4/2:1994 ED1"), and a supplement's third part admits the
+Webstore's colon spelling before the edition ("IEC
+61788-7:2006/FRAGF: ED2") at both depths. No new captures, so only the
+artifact moves: re-baked at parsanol 1.5.1.0, artifact edition 2,
+self-test 70/70 under the locked `parsanol = "0.20"` runtime. It
+replaced the `715a9c5` bytes (file sha256 `8e799e34...`, internal
+checksum `sha256:280b4ddf...`; the new internal checksum is
+`sha256:b1df44ad...`). The pin is flavor-only like the wmo/iho/iala
 ones: the span since `dcd67cb` carries other flavors' own rounds, which
 this repository does not vendor from here. The flavor reads the face:
 the title IS the designation's number slot, bound whole, and the four
 type tokens are the White Paper / Societal and Technology Trend Report
-/ Technology Report / Technology and Market Outlook Paper kinds.
+/ Technology Report / Technology and Market Outlook Paper kinds; the
+gap faces ride the existing capture set (publisher, number_with_part,
+date, edition, database, sheet_number, sheet_year, the supplement
+parts), so `crates/pubid-core/src/iec.rs` needed no code change for
+this round.

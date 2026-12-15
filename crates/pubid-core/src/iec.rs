@@ -28,7 +28,8 @@
 //! Societal and Technology Trend Report, the Technology Report and the
 //! Technology and Market Outlook Paper (`tmop`, IEC's own URN token).
 //!
-//! Every other IEC surface (drafts, fragments, working documents, TRFs,
+//! Every other IEC surface (drafts, the on-base fragment notation
+//! (`fragment_number`/`fragment_type`), working documents, TRFs,
 //! all-parts, language faces, dotted designations) is out of scope: the
 //! builder rejects those shapes with [`Error::InvalidHash`] naming the
 //! capture, so an unsupported face is a loud rejection, never a silent
@@ -40,8 +41,8 @@
 //!
 //! The artifact is the contract: parse runs through the vendored
 //! pubid-grammar envelope (`artifacts/iec.json`, byte-copied from
-//! pubid-grammar at the `grammar_ref_iec` pin — the #184 title-bearing
-//! rebake, 715a9c5), and the URN layout is the published
+//! pubid-grammar at the `grammar_ref_iec` pin — the #188 flywheel gap
+//! faces rebake, ad64d52), and the URN layout is the published
 //! `urn:iec:std:` positional scheme the relaton-data-iec corpus pins:
 //!
 //! ```text
@@ -68,6 +69,27 @@
 //! The MR slug's type segment is a different table — the typed stage's
 //! type code (the gem's `mr_type`), where `sttr` is a member too
 //! (`iec.sttr.smart standards.2023`).
+//!
+//! The flywheel gap faces (grammar #188, the pubid#830-series round,
+//! testsuite#134) ride the same surface: the committee/system publisher
+//! tokens `IEC ACEE` / `IEC WT` join the sole publishers (the "IEC CA 01"
+//! precedent — an issuing body, not a typed stage, so the publisher body
+//! carries the token whole); the Webstore's database faces carry the `DB`
+//! marker after the edition ("IEC 61355 ED0 DB" — the gem's `database`
+//! boolean, printed after the edition like its render_single does after a
+//! date); a sheet face ("IEC TS 60695-2-4/2:1994 ED1") wraps its
+//! designation as the gem's `SheetIdentifier` does (`pubid:iec:sheet-
+//! identifier`, the sheet number/year its own facets, the face's own
+//! edition on the sheet layer) and its official URN is the base's, the
+//! sheet facets staying off the positional scheme exactly as the
+//! testsuite's sheet rows pin it; and a supplement's third part carries an
+//! edition in the Webstore's colon face ("IEC 61788-7:2006/FRAGF: ED2" —
+//! a `FRAG` supplement, the gem's `FragmentIdentifier` shape:
+//! `pubid:iec:fragment-identifier` with `fragment_number` and its own
+//! edition, which reaches the URN's deliverable slot the way the
+//! testsuite's fragment rows pin `ed-4`). The gem's parse side cannot
+//! produce these faces yet (its parslet grammar trails the parg), so the
+//! renders here are the byte-exact prints of the attested inputs.
 //!
 //! Every typed head answers its gem `_type` tag: the `SRD` token is the
 //! gem's Systems Reference Document (`pubid:iec:systems-reference-document`),
@@ -102,6 +124,12 @@ pub enum IecKind {
     Amendment,
     Corrigendum,
     InterpretationSheet,
+    /// The fragment supplement (grammar #188, the flywheel gap faces):
+    /// a `FRAG` token rides the supplement slot (`/FRAGF: ED2`), the
+    /// gem's `FragmentIdentifier` (`pubid:iec:fragment-identifier`) —
+    /// the fragment number is the supplement's number and the face's
+    /// own edition rides the supplement's edition.
+    Fragment,
 }
 
 use IecKind::*;
@@ -122,6 +150,7 @@ impl IecKind {
             Amendment => "pubid:iec:amendment",
             Corrigendum => "pubid:iec:corrigendum",
             InterpretationSheet => "pubid:iec:interpretation-sheet",
+            Fragment => "pubid:iec:fragment-identifier",
         }
     }
 
@@ -139,6 +168,7 @@ impl IecKind {
             Amendment,
             Corrigendum,
             InterpretationSheet,
+            Fragment,
         ]
         .into_iter()
         .find(|kind| kind.type_tag() == tag)
@@ -171,13 +201,20 @@ impl IecKind {
             "AMD" => Some(Amendment),
             "COR" => Some(Corrigendum),
             "ISH" => Some(InterpretationSheet),
+            // The fragment supplement's own token (the flywheel gap
+            // faces): "/FRAGF: ED2" — a `FRAG` head over the fragment
+            // number.
+            "FRAG" => Some(Fragment),
             _ => None,
         }
     }
 
     /// A chain / attached supplement class.
     fn is_supplement(self) -> bool {
-        matches!(self, Amendment | Corrigendum | InterpretationSheet)
+        matches!(
+            self,
+            Amendment | Corrigendum | InterpretationSheet | Fragment
+        )
     }
 
     /// The printed head abbreviation (`IEC TR 60721-4-1`, `IEC White Paper
@@ -202,6 +239,7 @@ impl IecKind {
             Amendment => "AMD",
             Corrigendum => "COR",
             InterpretationSheet => "ISH",
+            Fragment => "FRAG",
             _ => "",
         }
     }
@@ -229,8 +267,11 @@ impl IecKind {
     /// The MR slug's type segment (the gem's `mr_type`: the typed
     /// stage's `type_code`), a table apart from the official URN's
     /// type-slot codes — the Trend Report's `sttr` is a member of this
-    /// one and not of that one. The IS head (`is`) and the supplements
-    /// render none.
+    /// one and not of that one. The IS head (`is`) renders none. The
+    /// supplement classes answer here too — they reach this table only
+    /// through [`IecSupplement::mr_suffix`] (the fragment's `frag` and
+    /// the amendment family's tokens mirror the gem's `mr_type` over
+    /// each wrapper's own typed stage).
     fn mr_type_code(self) -> &'static str {
         match self {
             TechnicalReport => "tr",
@@ -241,6 +282,10 @@ impl IecKind {
             TechnologyReport => "tec",
             SocietalTechnologyTrendReport => "sttr",
             TechnologyAndMarketOutlookPaper => "tmop",
+            Amendment => "amd",
+            Corrigendum => "cor",
+            InterpretationSheet => "ish",
+            Fragment => "frag",
             _ => "",
         }
     }
@@ -296,18 +341,27 @@ pub struct IecDocument {
     /// The edition facet (`2` in `IEC 60068:2005 ED2`) — a single
     /// document's own face; the chain surfaces never set it.
     pub edition: Option<String>,
+    /// The Webstore's database marker (`DB` in `IEC 61355 ED0 DB`, the
+    /// flywheel gap faces) — the gem's `database` boolean, printed
+    /// after the edition like its render_single prints it after a date.
+    pub database: bool,
 }
 
-/// A chain / attached supplement: the class, the ordinal and the year
-/// (`AMD1:2012`).
+/// A chain / attached supplement: the class, the ordinal, the year and
+/// — where the face carries one — the edition (`AMD1:2012`,
+/// `/FRAGF: ED2`).
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct IecSupplement {
     /// The concrete supplement class.
     pub kind: IecKind,
-    /// The supplement ordinal (`1` in `AMD1:2012`).
+    /// The supplement ordinal (`1` in `AMD1:2012`) — or, on a fragment
+    /// supplement, the fragment number (`F` in `/FRAGF: ED2`).
     pub number: String,
     /// The supplement year (`2012`).
     pub date: Option<String>,
+    /// The supplement's own edition facet (`2` in `/FRAGF: ED2`, the
+    /// Webstore's colon face): the gem's `FragmentIdentifier#edition`.
+    pub edition: Option<String>,
 }
 
 /// The iec identifier over the scoped surface.
@@ -334,6 +388,22 @@ pub enum IecIdentifier {
         /// The edition facet of the deliverable face (`CSV ED1`).
         edition: Option<String>,
         /// The wrapped identifier.
+        base: Box<IecIdentifier>,
+    },
+    /// The sheet wrapper (`SheetIdentifier`, the flywheel gap faces):
+    /// the sheet number and year its own facets over the designation it
+    /// sheets (`IEC TS 60695-2-4/2:1994`), plus the face's own edition
+    /// (grammar #188 — "…/2:1994 ED1"). The official URN is the base's:
+    /// the sheet facets stay off the positional scheme, exactly as the
+    /// testsuite's sheet rows pin it.
+    Sheet {
+        /// The sheet number (`2` in `…/2:1994`).
+        sheet_number: String,
+        /// The sheet year (`1994`).
+        sheet_year: Option<String>,
+        /// The sheet face's own edition (`1` in `…/2:1994 ED1`).
+        edition: Option<String>,
+        /// The sheeted identifier (a document on the parse path).
         base: Box<IecIdentifier>,
     },
     /// The consolidated chain (`ConsolidatedIdentifier`): the base
@@ -521,14 +591,20 @@ impl IecSupplement {
         face
     }
 
-    /// The MR suffix (`amd.1.2012`).
+    /// The MR suffix (`amd.1.2012`). The segments ride lower-case (the
+    /// slug is all-lowercase), the fragment's number included; the
+    /// edition joins as `ed{N}` where the face carries one (the gem's
+    /// fragment rows ride `mr_edition` — `cispr.frag.2.ed4`).
     fn mr_suffix(&self) -> String {
         let mut segments = vec![
-            self.kind.urn_adjunct_token().to_string(),
-            self.number.clone(),
+            self.kind.mr_type_code().to_string(),
+            self.number.to_lowercase(),
         ];
         if let Some(date) = &self.date {
-            segments.push(date.clone());
+            segments.push(date.to_lowercase());
+        }
+        if let Some(edition) = &self.edition {
+            segments.push(format!("ed{edition}"));
         }
         segments.join(".")
     }
@@ -564,6 +640,19 @@ impl IecIdentifier {
     pub fn build(bound: &Value) -> Result<Self> {
         reject_out_of_scope(bound)?;
         let head = build_document(bound)?;
+        // The sheet face (the flywheel gap faces): the bound sheet
+        // number wraps the designation, and the edition capture rides
+        // the SHEET layer (the face's trailing third_part_edition),
+        // never the base document. A sheet face carries no chain, Vap
+        // or supplement of its own.
+        if let Some(sheet_number) = optional_at(bound, "sheet_number") {
+            return Ok(IecIdentifier::Sheet {
+                sheet_number: sheet_number.to_string(),
+                sheet_year: optional_at(bound, "sheet_year").map(str::to_string),
+                edition: optional_at(bound, "edition").map(str::to_string),
+                base: Box::new(IecIdentifier::Document(head)),
+            });
+        }
         let chain = chain_members(bound)?;
         let vap = optional_at(bound, "vap_suffix").map(deliverable_codes);
         let edition = optional_at(bound, "edition").map(str::to_string);
@@ -626,6 +715,7 @@ impl IecIdentifier {
         match hash.get("_type").and_then(Value::as_str) {
             Some("pubid:iec:consolidated-identifier") => Self::consolidated_from_hash(hash),
             Some("pubid:iec:vap-identifier") => Self::vap_from_hash(hash),
+            Some("pubid:iec:sheet-identifier") => Self::sheet_from_hash(hash),
             _ => Self::leaf_from_hash(hash),
         }
     }
@@ -669,6 +759,11 @@ impl IecIdentifier {
                 subpart: read("subpart"),
                 date: read("year"),
                 edition: read("edition"),
+                // The gem's `database` boolean: the wire carries the
+                // flag, never the marker text.
+                database: hash
+                    .get("database")
+                    .is_some_and(|value| value == &Value::Bool(true)),
             })),
             Amendment | Corrigendum | InterpretationSheet => {
                 let base = hash
@@ -684,11 +779,56 @@ impl IecIdentifier {
                         number: read("number")
                             .ok_or(Error::MissingAttribute { capture: "number" })?,
                         date: read("year"),
+                        edition: None,
+                    },
+                    base: Box::new(base),
+                })
+            }
+            // The fragment supplement (the flywheel gap faces): the
+            // fragment number is its own wire key, the edition the
+            // fragment's own facet (the gem's FragmentIdentifier key_value).
+            Fragment => {
+                let base = hash
+                    .get("base")
+                    .cloned()
+                    .filter(|base| !base.is_null())
+                    .map(|base| IecIdentifier::from_hash(&base))
+                    .transpose()?
+                    .ok_or(Error::MissingAttribute { capture: "base" })?;
+                Ok(IecIdentifier::Supplement {
+                    supplement: IecSupplement {
+                        kind,
+                        number: read("fragment_number").ok_or(Error::MissingAttribute {
+                            capture: "fragment_number",
+                        })?,
+                        date: read("year"),
+                        edition: read("edition"),
                     },
                     base: Box::new(base),
                 })
             }
         }
+    }
+
+    /// The sheet wrapper off its canonical hash (the flywheel gap
+    /// faces): the base reconstructs through [`Self::from_hash`], the
+    /// sheet facets and the face's own edition ride the wrapper.
+    fn sheet_from_hash(hash: &Value) -> Result<Self> {
+        let base = hash
+            .get("base")
+            .filter(|base| !base.is_null())
+            .ok_or(Error::MissingAttribute { capture: "base" })?;
+        let base = Self::from_hash(base)?;
+        Ok(IecIdentifier::Sheet {
+            sheet_number: optional_hash_str(hash, "sheet_number")
+                .map(str::to_string)
+                .ok_or(Error::MissingAttribute {
+                    capture: "sheet_number",
+                })?,
+            sheet_year: optional_hash_str(hash, "sheet_year").map(str::to_string),
+            edition: optional_hash_str(hash, "edition").map(str::to_string),
+            base: Box::new(base),
+        })
     }
 
     /// The Vap wrapper off a canonical hash.
@@ -787,14 +927,45 @@ impl IecIdentifier {
                         object.insert(field.into(), value.clone().into());
                     }
                 }
+                // The Webstore's database marker: a boolean facet (the
+                // gem's `database` attribute).
+                if document.database {
+                    object.insert("database".into(), Value::Bool(true));
+                }
             }
             IecIdentifier::Supplement { supplement, base } => {
                 object.insert("_type".into(), supplement.kind.type_tag().into());
-                object.insert("number".into(), supplement.number.clone().into());
+                // The fragment's designation is not a number (the gem's
+                // FragmentIdentifier key_value): its own wire key.
+                let number_key = if supplement.kind == IecKind::Fragment {
+                    "fragment_number"
+                } else {
+                    "number"
+                };
+                object.insert(number_key.into(), supplement.number.clone().into());
                 if let Some(date) = &supplement.date {
                     object.insert("year".into(), date.clone().into());
                 }
+                if let Some(edition) = &supplement.edition {
+                    object.insert("edition".into(), edition.clone().into());
+                }
                 object.insert("base".into(), base.to_hash());
+            }
+            IecIdentifier::Sheet {
+                sheet_number,
+                sheet_year,
+                edition,
+                base,
+            } => {
+                object.insert("_type".into(), "pubid:iec:sheet-identifier".into());
+                if let Some(edition) = edition {
+                    object.insert("edition".into(), edition.clone().into());
+                }
+                object.insert("base".into(), base.to_hash());
+                object.insert("sheet_number".into(), sheet_number.clone().into());
+                if let Some(sheet_year) = sheet_year {
+                    object.insert("sheet_year".into(), sheet_year.clone().into());
+                }
             }
             IecIdentifier::Vap {
                 codes,
@@ -862,6 +1033,9 @@ impl IecIdentifier {
                         result.push_str(edition);
                     }
                 }
+                if document.database {
+                    result.push_str(" DB");
+                }
                 result
             }
             IecIdentifier::Consolidated {
@@ -895,6 +1069,29 @@ impl IecIdentifier {
                 if let Some(date) = &supplement.date {
                     result.push(':');
                     result.push_str(date);
+                }
+                if let Some(edition) = &supplement.edition {
+                    result.push_str(" ED");
+                    result.push_str(edition);
+                }
+                result
+            }
+            IecIdentifier::Sheet {
+                sheet_number,
+                sheet_year,
+                edition,
+                base,
+            } => {
+                let mut result = base.to_human_opts(false);
+                result.push('/');
+                result.push_str(sheet_number);
+                if let Some(sheet_year) = sheet_year {
+                    result.push(':');
+                    result.push_str(sheet_year);
+                }
+                if let Some(edition) = edition {
+                    result.push_str(" ED");
+                    result.push_str(edition);
                 }
                 result
             }
@@ -982,7 +1179,47 @@ impl IecIdentifier {
                     format!("{head}_{joined}")
                 }
             }
+            IecIdentifier::Sheet { edition, base, .. } => {
+                // The sheet's slug drops its facets and the base's part
+                // with them (the gem's sheet rows ride the bare number).
+                let head = match &**base {
+                    IecIdentifier::Document(document) => {
+                        let mut segments = vec![document.publisher.to_lowercase()];
+                        let type_code = document.kind.mr_type_code();
+                        if !type_code.is_empty() {
+                            segments.push(type_code.to_string());
+                        }
+                        segments.push(document.number.to_lowercase());
+                        segments.join(".")
+                    }
+                    _ => base.to_mr_string(),
+                };
+                match edition {
+                    Some(edition) => format!("{head}.ed{edition}"),
+                    None => head,
+                }
+            }
             IecIdentifier::Supplement { supplement, base } => {
+                // The fragment rides the type slot of the base's slug
+                // (the gem's fragment rows: iec.frag.61788.2006.ed2 —
+                // the part drops with the facets); the amendment family
+                // keeps its underscore suffix.
+                if supplement.kind == IecKind::Fragment {
+                    if let IecIdentifier::Document(document) = &**base {
+                        let mut segments = vec![
+                            document.publisher.to_lowercase(),
+                            "frag".to_string(),
+                            document.number.to_lowercase(),
+                        ];
+                        if let Some(date) = &document.date {
+                            segments.push(date.to_lowercase());
+                        }
+                        if let Some(edition) = &supplement.edition {
+                            segments.push(format!("ed{edition}"));
+                        }
+                        return segments.join(".");
+                    }
+                }
                 let head = base.to_mr_string();
                 let suffix = supplement.mr_suffix();
                 if head.is_empty() {
@@ -1000,7 +1237,9 @@ impl IecIdentifier {
     /// nothing.
     pub fn drop_supplements(&self) -> Self {
         match self {
-            IecIdentifier::Document(_) | IecIdentifier::Vap { .. } => self.clone(),
+            IecIdentifier::Document(_)
+            | IecIdentifier::Vap { .. }
+            | IecIdentifier::Sheet { .. } => self.clone(),
             IecIdentifier::Supplement { base, .. } => (**base).clone(),
             IecIdentifier::Consolidated { head, .. } => (**head).clone(),
         }
@@ -1059,6 +1298,17 @@ impl IecIdentifier {
                 edition: if drop_edition { None } else { edition.clone() },
                 base: Box::new(base.exclude(ignore)),
             },
+            IecIdentifier::Sheet {
+                sheet_number,
+                sheet_year,
+                edition,
+                base,
+            } => IecIdentifier::Sheet {
+                sheet_number: sheet_number.clone(),
+                sheet_year: if drop_date { None } else { sheet_year.clone() },
+                edition: if drop_edition { None } else { edition.clone() },
+                base: Box::new(base.exclude(ignore)),
+            },
             IecIdentifier::Consolidated {
                 head, supplements, ..
             } => {
@@ -1103,9 +1353,9 @@ impl IecIdentifier {
                 document.number.clone(),
                 document.part.clone(),
             ),
-            IecIdentifier::Supplement { base, .. } | IecIdentifier::Vap { base, .. } => {
-                base.document_identity()
-            }
+            IecIdentifier::Supplement { base, .. }
+            | IecIdentifier::Vap { base, .. }
+            | IecIdentifier::Sheet { base, .. } => base.document_identity(),
             IecIdentifier::Consolidated { head, .. } => head.document_identity(),
         }
     }
@@ -1129,6 +1379,7 @@ impl IecIdentifier {
         match self {
             IecIdentifier::Supplement { base, .. } => base.base_document(),
             IecIdentifier::Vap { base, .. } => base.base_document(),
+            IecIdentifier::Sheet { base, .. } => base.base_document(),
             IecIdentifier::Consolidated { head, .. } => head.base_document(),
             IecIdentifier::Document(_) => self.clone(),
         }
@@ -1142,6 +1393,7 @@ impl IecIdentifier {
             IecIdentifier::Supplement { base, .. } | IecIdentifier::Vap { base, .. } => {
                 base.root_document()
             }
+            IecIdentifier::Sheet { base, .. } => base.root_document(),
             IecIdentifier::Consolidated { head, .. } => head.root_document(),
         }
     }
@@ -1177,6 +1429,7 @@ impl IecIdentifier {
                 }
             }
             IecIdentifier::Supplement { base, .. } => base.vap_codes(),
+            IecIdentifier::Sheet { base, .. } => base.vap_codes(),
             IecIdentifier::Consolidated { head, .. } => head.vap_codes(),
             IecIdentifier::Document(_) => String::new(),
         }
@@ -1188,7 +1441,9 @@ impl IecIdentifier {
         match self {
             IecIdentifier::Document(document) => document.edition.clone(),
             IecIdentifier::Vap { edition, .. } => edition.clone(),
-            _ => None,
+            IecIdentifier::Sheet { edition, .. } => edition.clone(),
+            IecIdentifier::Supplement { supplement, .. } => supplement.edition.clone(),
+            IecIdentifier::Consolidated { .. } => None,
         }
     }
 
@@ -1214,6 +1469,7 @@ impl IecIdentifier {
                 fields
             }
             IecIdentifier::Vap { base, .. } => base.adjunct_fields(),
+            IecIdentifier::Sheet { base, .. } => base.adjunct_fields(),
         }
     }
 }
@@ -1222,8 +1478,13 @@ impl IecSupplement {
     /// The official-URN adjunct field group: `plus` rides when the
     /// member is a chain composition (the printed `+` relation), the
     /// attached form leaves the marker slot empty.
-    fn adjunct_fields(&self, plus: bool) -> [String; 4] {
-        [
+    fn adjunct_fields(&self, plus: bool) -> Vec<String> {
+        // A fragment is the layer itself, not an adjunct of the base —
+        // the gem's fragment rows carry no adjunct group.
+        if self.kind == IecKind::Fragment {
+            return Vec::new();
+        }
+        vec![
             if plus {
                 "plus".to_string()
             } else {
@@ -1261,21 +1522,20 @@ fn supplement_from_member_hash(hash: &Value) -> Result<IecSupplement> {
             .map(str::to_string)
             .ok_or(Error::MissingAttribute { capture: "number" })?,
         date: optional_hash_str(hash, "year").map(str::to_string),
+        edition: optional_hash_str(hash, "edition").map(str::to_string),
     })
 }
 
 /// The bound-hash reads: shapes outside the consolidated-chain scope
 /// are rejected by name, never silently dropped.
 fn reject_out_of_scope(bound: &Value) -> Result<()> {
-    const OUT_OF_SCOPE: [&str; 16] = [
+    // The database, sheet and supplement-edition facets joined the model
+    // with the flywheel gap faces (grammar #188); the rest stay outside.
+    const OUT_OF_SCOPE: [&str; 12] = [
         "languages",
         "all_parts",
-        "database",
         "stage_iteration",
         "supp_stage_iteration",
-        "supp_edition",
-        "sheet_number",
-        "sheet_year",
         "fragment_number",
         "fragment_type",
         "wd_number",
@@ -1339,6 +1599,7 @@ fn build_document(bound: &Value) -> Result<IecDocument> {
         subpart,
         date: optional_at(bound, "date").map(str::to_string),
         edition: None,
+        database: optional_at(bound, "database").is_some(),
     })
 }
 
@@ -1368,6 +1629,7 @@ fn chain_members(bound: &Value) -> Result<Vec<IecSupplement>> {
                     capture: "supplement_number",
                 })?,
             date: optional_at(item, "supplement_year").map(str::to_string),
+            edition: None,
         });
     }
     Ok(members)
@@ -1390,6 +1652,7 @@ fn attached_supplement(bound: &Value) -> Result<Option<IecSupplement>> {
                 capture: "supp_number_with_part",
             })?,
         date: optional_at(bound, "supp_date").map(str::to_string),
+        edition: optional_at(bound, "supp_edition").map(str::to_string),
     }))
 }
 
@@ -1535,17 +1798,20 @@ mod tests {
                 subpart: None,
                 date: Some("2005".to_string()),
                 edition: None,
+                database: false,
             })),
             supplements: vec![
                 IecSupplement {
                     kind: IecKind::Amendment,
                     number: "1".to_string(),
                     date: Some("2012".to_string()),
+                    edition: None,
                 },
                 IecSupplement {
                     kind: IecKind::Corrigendum,
                     number: "1".to_string(),
                     date: Some("2012".to_string()),
+                    edition: None,
                 },
             ],
             // The hand-built chain states no edges and still equals
@@ -2044,5 +2310,116 @@ mod tests {
             })
         );
         assert_eq!(id.to_urn(), "urn:iec:std:iec:62559-4:2020:srd::");
+    }
+
+    // --- the flywheel gap faces (grammar #188, testsuite#134 round
+    // 2026-12-13) -------------------------------------------------------
+
+    #[test]
+    fn the_flywheel_gap_faces_match_the_gem() {
+        // The committee/system publisher tokens ride the sole-publisher
+        // prefix (the "IEC CA 01" precedent): an issuing body, class IS.
+        let acee = IecIdentifier::parse("IEC ACEE 01:2018").expect("parse");
+        assert_eq!(acee.to_human(), "IEC ACEE 01:2018");
+        assert_eq!(
+            acee.to_hash(),
+            serde_json::json!({
+                "_type": "pubid:iec:international-standard",
+                "publisher": "IEC ACEE",
+                "number": "01",
+                "year": "2018",
+            })
+        );
+        assert_eq!(acee.to_urn(), "urn:iec:std:acee:01:2018:::");
+        assert_eq!(acee.to_mr_string(), "iec acee.01.2018");
+
+        let wt = IecIdentifier::parse("IEC WT 01:2001 ED1").expect("parse");
+        assert_eq!(wt.to_human(), "IEC WT 01:2001 ED1");
+        assert_eq!(wt.to_urn(), "urn:iec:std:wt:01:2001::ed-1:");
+
+        // The database marker after the edition (the Webstore's database
+        // faces): a boolean facet, off the URN.
+        let db = IecIdentifier::parse("IEC 61360-4 ED3 DB").expect("parse");
+        assert_eq!(db.to_human(), "IEC 61360-4 ED3 DB");
+        assert_eq!(
+            db.to_hash(),
+            serde_json::json!({
+                "_type": "pubid:iec:international-standard",
+                "edition": "3",
+                "number": "61360",
+                "part": "4",
+                "database": true,
+            })
+        );
+        assert_eq!(db.to_urn(), "urn:iec:std:iec:61360-4:::ed-3:");
+        assert_eq!(db.to_mr_string(), "iec.61360-4.ed3");
+
+        // The sheet face: the facets ride the wrapper, the URN the base
+        // document with the sheet's edition in the deliverable slot.
+        let sheet = IecIdentifier::parse("IEC TS 60695-2-4/2:1994 ED1").expect("parse");
+        assert_eq!(sheet.to_human(), "IEC TS 60695-2-4/2:1994 ED1");
+        assert_eq!(
+            sheet.to_hash(),
+            serde_json::json!({
+                "_type": "pubid:iec:sheet-identifier",
+                "edition": "1",
+                "base": {
+                    "_type": "pubid:iec:technical-specification",
+                    "number": "60695",
+                    "part": "2",
+                    "subpart": "4",
+                },
+                "sheet_number": "2",
+                "sheet_year": "1994",
+            })
+        );
+        assert_eq!(sheet.to_urn(), "urn:iec:std:iec:60695-2-4::ts:ed-1:");
+        assert_eq!(sheet.to_mr_string(), "iec.ts.60695.ed1");
+
+        // The Webstore's colon spelling before a fragment edition: the
+        // parse accepts it, the render normalizes to the space form
+        // (the gem's).
+        let frag = IecIdentifier::parse("IEC 61788-7:2006/FRAGF: ED2").expect("parse");
+        assert_eq!(frag.to_human(), "IEC 61788-7:2006/FRAGF ED2");
+        assert_eq!(
+            frag.to_hash(),
+            serde_json::json!({
+                "_type": "pubid:iec:fragment-identifier",
+                "edition": "2",
+                "base": {
+                    "_type": "pubid:iec:international-standard",
+                    "number": "61788",
+                    "part": "7",
+                    "year": "2006",
+                },
+                "fragment_number": "F",
+            })
+        );
+        assert_eq!(frag.to_urn(), "urn:iec:std:iec:61788-7:2006::ed-2:");
+        assert_eq!(frag.to_mr_string(), "iec.frag.61788.2006.ed2");
+    }
+
+    #[test]
+    fn the_flywheel_gap_rows_round_trip() {
+        for input in [
+            "IEC ACEE 01:2018",
+            "IEC ACEE 02:2018",
+            "IEC ACEE 03:2020",
+            "IEC WT 01:2001",
+            "IEC WT 01:2001 ED1",
+            "IEC 61355 ED0 DB",
+            "IEC 61360-4 ED3 DB",
+            "IEC 62474 ED0 DB",
+            "IEC TS 60695-2-4/2:1994 ED1",
+        ] {
+            let id = IecIdentifier::parse(input).expect(input);
+            assert_eq!(id.to_human(), input, "render of {input}");
+            let rebuilt = IecIdentifier::from_hash(&id.to_hash()).expect(input);
+            assert_eq!(rebuilt, id, "from_hash round trip of {input}");
+        }
+        // The colon face re-parses to the normalized render.
+        let id = IecIdentifier::parse("IEC 61788-7:2006/FRAGF: ED2").expect("parse");
+        let rebuilt = IecIdentifier::from_hash(&id.to_hash()).expect("from_hash");
+        assert_eq!(rebuilt, id);
     }
 }
