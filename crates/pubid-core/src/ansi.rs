@@ -34,18 +34,26 @@ pub struct AnsiIdentifier {
     /// `ANSI X9.62-2005` spelling, `None` for the colon of
     /// `ANSI/ISO 9899:1990`. Spelling only, so [`PartialEq`] skips it.
     pub date_separator: Option<String>,
+    /// How the input joined the publisher group to the number: `-` for
+    /// `ANSI/ISA-5.1-2009`, `None` for the space of `ANSI/ISA 5.1`.
+    /// Spelling only.
+    pub number_separator: Option<String>,
+    /// The revision letter of `ANSI/TIA-568.2-D` — identity.
+    pub revision: Option<String>,
 }
 
 impl PartialEq for AnsiIdentifier {
-    /// The reference marks `date_separator` equality-ignored: the dash
-    /// and the colon spelling are one document
-    /// (`X9.62-2005 == X9.62:2005`).
+    /// The reference marks `date_separator` and `number_separator`
+    /// equality-ignored: the dash and the colon spelling are one
+    /// document (`X9.62-2005 == X9.62:2005`), as are `ANSI/ISA-5.1` and
+    /// `ANSI/ISA 5.1`. The revision is identity.
     fn eq(&self, other: &Self) -> bool {
         self.publisher == other.publisher
             && self.copublishers == other.copublishers
             && self.number == other.number
             && self.part == other.part
             && self.year == other.year
+            && self.revision == other.revision
     }
 }
 
@@ -71,22 +79,38 @@ impl AnsiIdentifier {
         let bound = artifact.parse_and_bind(Self::ENTRY, input)?;
 
         let number_with_part = bound_str(&bound, "number_with_part")?;
-        // The reference splits on the first dash: the group after it is
-        // the part — unless it is a 4-digit 19xx/20xx group and no
-        // colon year follows, which makes it the year instead
-        // ("ANSI X9.62-2005", relaton#45).
+        // The reference splits the number face like the builder's
+        // split_number_with_part: number, part, dash-year. A third dash
+        // group is always the year ("ANSI/ISA-61511-1-2018"); a second
+        // group is the year when it is a 4-digit 19xx/20xx group and no
+        // bound date or revision is present ("ANSI X9.62-2005",
+        // relaton#45), else the part.
         let bound_year = optional_bound_str(&bound, "date").map(str::to_string);
-        let (number, part, year, date_separator) = match number_with_part.split_once('-') {
-            Some((left, right))
-                if !right.is_empty() && right.chars().all(|c| c.is_ascii_digit()) =>
+        let revision = optional_bound_str(&bound, "revision").map(str::to_string);
+        let number_separator = optional_bound_str(&bound, "number_separator").map(str::to_string);
+        let mut groups = number_with_part.split('-');
+        let number = groups.next().unwrap_or("");
+        let second = groups.next();
+        let third = groups.next();
+        let (part, year, date_separator) = if let Some(dash_year) = third {
+            (
+                second.map(str::to_string),
+                Some(dash_year.to_string()),
+                Some("-".to_string()),
+            )
+        } else if let Some(right) = second {
+            if !right.is_empty()
+                && right.chars().all(|c| c.is_ascii_digit())
+                && bound_year.is_none()
+                && revision.is_none()
+                && is_dash_year(right)
             {
-                if bound_year.is_none() && is_dash_year(right) {
-                    (left, None, Some(right.to_string()), Some("-".to_string()))
-                } else {
-                    (left, Some(right.to_string()), bound_year, None)
-                }
+                (None, Some(right.to_string()), Some("-".to_string()))
+            } else {
+                (Some(right.to_string()), bound_year, None)
             }
-            _ => (number_with_part, None, bound_year, None),
+        } else {
+            (None, bound_year, None)
         };
         let copublishers = match bound.get("copublishers") {
             Some(Value::Array(items)) => items
@@ -104,6 +128,8 @@ impl AnsiIdentifier {
             part,
             year,
             date_separator,
+            number_separator,
+            revision,
         })
     }
 
@@ -144,6 +170,8 @@ impl AnsiIdentifier {
             part: optional_hash_str(hash, "part").map(str::to_string),
             year: optional_hash_str(hash, "year").map(str::to_string),
             date_separator: optional_hash_str(hash, "date_separator").map(str::to_string),
+            number_separator: optional_hash_str(hash, "number_separator").map(str::to_string),
+            revision: optional_hash_str(hash, "revision").map(str::to_string),
         })
     }
 
@@ -178,21 +206,32 @@ impl AnsiIdentifier {
         if let Some(date_separator) = &self.date_separator {
             object.insert("date_separator".into(), date_separator.clone().into());
         }
+        if let Some(number_separator) = &self.number_separator {
+            object.insert("number_separator".into(), number_separator.clone().into());
+        }
+        if let Some(revision) = &self.revision {
+            object.insert("revision".into(), revision.clone().into());
+        }
         Value::Object(object)
     }
 
     /// The canonical human: authorities joined with slashes, then the
-    /// number, dash-part, and the year under its input separator (the
-    /// colon is the default).
+    /// number (after the input separator: a dash in `ANSI/ISA-5.1-2009`,
+    /// the default space), the dash-part, the revision letter, and the
+    /// year under its input separator (the colon is the default).
     pub fn to_human(&self) -> String {
         let mut authorities = vec![self.publisher.clone()];
         authorities.extend(self.copublishers.iter().cloned());
         let mut out = authorities.join("/");
-        out.push(' ');
+        out.push_str(self.number_separator.as_deref().unwrap_or(" "));
         out.push_str(&self.number);
         if let Some(part) = &self.part {
             out.push('-');
             out.push_str(part);
+        }
+        if let Some(revision) = &self.revision {
+            out.push('-');
+            out.push_str(revision);
         }
         if let Some(year) = &self.year {
             out.push_str(self.date_separator.as_deref().unwrap_or(":"));
@@ -201,7 +240,7 @@ impl AnsiIdentifier {
         out
     }
 
-    /// The URN: `urn:<pub>[-<copub>]*:<number>[:-<part>][:<year>]` —
+    /// The URN: `urn:<pub>[-<copub>]*:<number>[:-<part>][:<year>][:rev-<letter>]` —
     /// the part segment keeps its dash-lead, downcased authorities.
     pub fn to_urn(&self) -> String {
         let mut authorities = vec![self.publisher.to_lowercase()];
@@ -212,6 +251,9 @@ impl AnsiIdentifier {
         }
         if let Some(year) = &self.year {
             out.push_str(&format!(":{year}"));
+        }
+        if let Some(revision) = &self.revision {
+            out.push_str(&format!(":rev-{revision}"));
         }
         out
     }
@@ -349,5 +391,67 @@ mod tests {
             assert_eq!(rebuilt.to_hash(), id.to_hash());
             assert_eq!(rebuilt.to_human(), input);
         }
+    }
+
+    #[test]
+    fn the_dash_after_the_copublisher_is_kept_as_the_number_separator() {
+        let id = AnsiIdentifier::parse("ANSI/ISA-5.1-2009").expect("parse");
+        assert_eq!(id.copublishers, vec!["ISA".to_string()]);
+        assert_eq!(id.number_separator.as_deref(), Some("-"));
+        assert_eq!(id.number, "5.1");
+        assert_eq!(id.year.as_deref(), Some("2009"));
+        assert_eq!(id.date_separator.as_deref(), Some("-"));
+        assert_eq!(id.to_human(), "ANSI/ISA-5.1-2009");
+        assert_eq!(id.to_urn(), "urn:ansi-isa:5.1:2009");
+        assert_eq!(
+            id.to_hash(),
+            json!({
+                "_type": "pubid:ansi:standard",
+                "number": "5.1",
+                "year": "2009",
+                "publisher": {"body": "ANSI"},
+                "copublishers": [{"body": "ISA"}],
+                "date_separator": "-",
+                "number_separator": "-",
+            })
+        );
+        // The number separator is spelling: the space form is the same act.
+        let spaced = AnsiIdentifier::parse("ANSI/ISA 5.1-2009").expect("parse");
+        assert_eq!(id, spaced);
+        let rebuilt = AnsiIdentifier::from_hash(&id.to_hash()).expect("from_hash");
+        assert_eq!(rebuilt.to_human(), "ANSI/ISA-5.1-2009");
+    }
+
+    #[test]
+    fn a_third_dash_group_is_the_year() {
+        let id = AnsiIdentifier::parse("ANSI/ISA-61511-1-2018").expect("parse");
+        assert_eq!(id.number, "61511");
+        assert_eq!(id.part.as_deref(), Some("1"));
+        assert_eq!(id.year.as_deref(), Some("2018"));
+        assert_eq!(id.date_separator.as_deref(), Some("-"));
+        assert_eq!(id.to_human(), "ANSI/ISA-61511-1-2018");
+        assert_eq!(id.to_urn(), "urn:ansi-isa:61511:-1:2018");
+    }
+
+    #[test]
+    fn the_revision_letter_is_identity() {
+        let id = AnsiIdentifier::parse("ANSI/TIA-568.2-D").expect("parse");
+        assert_eq!(id.revision.as_deref(), Some("D"));
+        assert_eq!(id.number_separator.as_deref(), Some("-"));
+        assert_eq!(id.to_human(), "ANSI/TIA-568.2-D");
+        assert_eq!(id.to_urn(), "urn:ansi-tia:568.2:rev-D");
+        assert_eq!(
+            id.to_hash(),
+            json!({
+                "_type": "pubid:ansi:standard",
+                "number": "568.2",
+                "publisher": {"body": "ANSI"},
+                "copublishers": [{"body": "TIA"}],
+                "number_separator": "-",
+                "revision": "D",
+            })
+        );
+        let other = AnsiIdentifier::parse("ANSI/TIA-568.2-C").expect("parse");
+        assert_ne!(id, other);
     }
 }

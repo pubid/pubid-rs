@@ -1,5 +1,5 @@
 ---
-- id: eu.regulation.0001
+- id: eu.regulation.0008
   identifier:
     _type: pubid:eu:regulation
     number: '1227'
@@ -9,40 +9,17 @@
     urn: urn:eu:reg:2011:1227
   style: v3
   non_normalized_aliases:
-  - spelling: Regulation (EU) No 1227/2011
-    style: v3
   - spelling: CELEX 32011R1227
-    style: v3
-  - spelling: http://data.europa.eu/eli/reg/2011/1227/oj
-    style: v3
-  - spelling: Regulation 1227/2011
     style: v3
   - spelling: 'CELEX: 32011R1227'
     style: v3
-- id: eu.regulation.0002
-  identifier:
-    _type: pubid:eu:regulation
-    number: '679'
-    year: '2016'
-  representations:
-    human: EU Regulation 2016/679
-    urn: urn:eu:reg:2016:679
-  style: v3
-  non_normalized_aliases:
-  - spelling: Regulation (EU) 2016/679
+  - spelling: Regulation (EU) No 1227/2011
     style: v3
-  - spelling: CELEX:32016R0679
+  - spelling: Regulation 1227/2011
     style: v3
-- id: eu.regulation.0003
-  identifier:
-    _type: pubid:eu:regulation
-    number: '2003'
-    year: '2003'
-  representations:
-    human: EU Regulation 2003/2003
-    urn: urn:eu:reg:2003:2003
-  style: v3
-- id: eu.regulation.0004
+  - spelling: http://data.europa.eu/eli/reg/2011/1227/oj
+    style: v3
+- id: eu.regulation.0009
   identifier:
     _type: pubid:eu:regulation
     number: '1907'
@@ -54,19 +31,16 @@
   non_normalized_aliases:
   - spelling: Regulation (EC) No 1907/2006
     style: v3
-- id: eu.regulation.0005
+- id: eu.regulation.0010
   identifier:
     _type: pubid:eu:regulation
-    number: '2015'
-    year: '2014'
+    number: '2003'
+    year: '2003'
   representations:
-    human: EU Regulation No 2015/2014
-    urn: urn:eu:reg:2014:2015
+    human: EU Regulation 2003/2003
+    urn: urn:eu:reg:2003:2003
   style: v3
-  non_normalized_aliases:
-  - spelling: 32014R2015
-    style: v3
-- id: eu.regulation.0006
+- id: eu.regulation.0011
   identifier:
     _type: pubid:eu:regulation
     number: '2014'
@@ -77,4 +51,54 @@
   style: v3
   non_normalized_aliases:
   - spelling: 32015R2014
+    style: v3
+- id: eu.regulation.0012
+  identifier:
+    _type: pubid:eu:regulation
+    number: '1356'
+    year: '2016'
+  representations:
+    human: EU Regulation 2016/1356
+    urn: urn:eu:reg:2016:1356
+  style: v3
+  non_normalized_aliases:
+  - spelling: http://data.europa.eu/eli/reg_impl/2016/1356/oj
+    style: v3
+- id: eu.regulation.0013
+  identifier:
+    _type: pubid:eu:regulation
+    number: '679'
+    year: '2016'
+  representations:
+    human: EU Regulation 2016/679
+    urn: urn:eu:reg:2016:679
+  style: v3
+  non_normalized_aliases:
+  - spelling: CELEX:32016R0679
+    style: v3
+  - spelling: Regulation (EU) 2016/679
+    style: v3
+- id: eu.regulation.0014
+  identifier:
+    _type: pubid:eu:regulation
+    number: '934'
+    year: '2025'
+  representations:
+    human: EU Regulation 2025/934
+    urn: urn:eu:reg:2025:934
+  style: v3
+  non_normalized_aliases:
+  - spelling: http://data.europa.eu/eli/reg_del/2025/934/oj
+    style: v3
+- id: eu.regulation.0015
+  identifier:
+    _type: pubid:eu:regulation
+    number: '2015'
+    year: '2014'
+  representations:
+    human: EU Regulation No 2015/2014
+    urn: urn:eu:reg:2014:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: 32014R2015
     style: v3

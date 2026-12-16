@@ -2,18 +2,6 @@
 - id: eu.decision.0001
   identifier:
     _type: pubid:eu:decision
-    number: '87'
-    year: '2010'
-  representations:
-    human: EU Decision 2010/87
-    urn: urn:eu:dec:2010:87
-  style: v3
-  non_normalized_aliases:
-  - spelling: http://data.europa.eu/eli/dec/2010/87
-    style: v3
-- id: eu.decision.0002
-  identifier:
-    _type: pubid:eu:decision
     number: '1082'
     year: '2013'
     number_first: true
@@ -23,4 +11,28 @@
   style: v3
   non_normalized_aliases:
   - spelling: Decision No 1082/2013/EU
+    style: v3
+- id: eu.decision.0002
+  identifier:
+    _type: pubid:eu:decision
+    number: '87'
+    year: '2010'
+  representations:
+    human: EU Decision 2010/87
+    urn: urn:eu:dec:2010:87
+  style: v3
+  non_normalized_aliases:
+  - spelling: http://data.europa.eu/eli/dec/2010/87
+    style: v3
+- id: eu.decision.0003
+  identifier:
+    _type: pubid:eu:decision
+    number: '732'
+    year: '2026'
+  representations:
+    human: EU Decision 2026/732
+    urn: urn:eu:dec:2026:732
+  style: v3
+  non_normalized_aliases:
+  - spelling: http://data.europa.eu/eli/dec_impl/2026/732/oj
     style: v3

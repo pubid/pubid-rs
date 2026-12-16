@@ -13,6 +13,7 @@
       month: '08'
   representations:
     human: ETSI ETR 108/A1 ed.1 (1995-08)
+    urn: urn:etsi:etr:108:ed.1:1995-08
   style: v3
 - id: etsi.amendment.3017
   identifier:
@@ -187,6 +188,7 @@
       month: '09'
   representations:
     human: ETSI ETS 300 056/A1 ed.1 (1996-09)
+    urn: urn:etsi:ets:300 056:ed.1:1996-09
   style: v3
 - id: etsi.amendment.3111
   identifier:
@@ -202,6 +204,7 @@
       month: '09'
   representations:
     human: ETSI ETS 300 065/A1 ed.1 (1998-09)
+    urn: urn:etsi:ets:300 065:ed.1:1998-09
   style: v3
 - id: etsi.amendment.3114
   identifier:
@@ -607,6 +610,7 @@
       month: '08'
   representations:
     human: ETSI ETS 300 174/A1 ed.1 (1997-08)
+    urn: urn:etsi:ets:300 174:ed.1:1997-08
   style: v3
 - id: etsi.amendment.3293
   identifier:
@@ -624,6 +628,7 @@
       month: '08'
   representations:
     human: ETSI ETS 300 175-6/A1 ed.2 (1997-08)
+    urn: urn:etsi:ets:300 175-6:ed.2:1997-08
   style: v3
 - id: etsi.amendment.3313
   identifier:
@@ -755,6 +760,7 @@
       month: '09'
   representations:
     human: ETSI ETS 300 201/A1 ed.1 (1996-09)
+    urn: urn:etsi:ets:300 201:ed.1:1996-09
   style: v3
 - id: etsi.amendment.3366
   identifier:
@@ -770,6 +776,7 @@
       month: '09'
   representations:
     human: ETSI ETS 300 202/A1 ed.1 (1996-09)
+    urn: urn:etsi:ets:300 202:ed.1:1996-09
   style: v3
 - id: etsi.amendment.3400
   identifier:
@@ -833,6 +840,7 @@
       month: '09'
   representations:
     human: ETSI ETS 300 242/A1 ed.1 (1994-09)
+    urn: urn:etsi:ets:300 242:ed.1:1994-09
   style: v3
 - id: etsi.amendment.3419
   identifier:
@@ -1166,6 +1174,7 @@
       month: '08'
   representations:
     human: ETSI ETS 300 373/A1 ed.1 (1997-08)
+    urn: urn:etsi:ets:300 373:ed.1:1997-08
   style: v3
 - id: etsi.amendment.3631
   identifier:
@@ -1261,6 +1270,7 @@
       month: '09'
   representations:
     human: ETSI ETS 300 441/A1 ed.1 (1998-09)
+    urn: urn:etsi:ets:300 441:ed.1:1998-09
   style: v3
 - id: etsi.amendment.3814
   identifier:
@@ -1342,6 +1352,7 @@
       month: '08'
   representations:
     human: ETSI ETS 300 494-1/A1 ed.1 (1998-08)
+    urn: urn:etsi:ets:300 494-1:ed.1:1998-08
   style: v3
 - id: etsi.amendment.3877
   identifier:

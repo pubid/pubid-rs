@@ -1,5 +1,27 @@
 ---
-- id: evs.international_adoption.0031
+- id: evs.international_adoption.0041
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '60050'
+    part: '131'
+    supplements:
+    - separator: "+"
+      kind: A
+      number: '1'
+    - separator: "+"
+      kind: A
+      number: '2'
+    - separator: "+"
+      kind: A
+      number: '3'
+      year: '2021'
+    intl_org: IEC
+    year: '2013'
+  representations:
+    human: EVS-IEC 60050-131:2013+A1+A2+A3:2021
+    urn: urn:evs:iec:60050-131:2013:plus:amd:1:plus:amd:2:plus:amd:3:2021
+  style: v3
+- id: evs.international_adoption.0042
   identifier:
     _type: pubid:evs:international-adoption
     number: '62368'
@@ -10,7 +32,72 @@
     human: EVS-IEC 62368-1:2020
     urn: urn:evs:iec:62368-1:2020
   style: v3
-- id: evs.international_adoption.0032
+- id: evs.international_adoption.0043
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '28000'
+    intl_org: ISO
+    year: '2022'
+  representations:
+    human: EVS-ISO 28000:2022
+    urn: urn:evs:iso:28000:2022
+  style: v3
+- id: evs.international_adoption.0044
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '28000'
+    supplements:
+    - separator: "+"
+      kind: A
+      number: '1'
+      year: '2024'
+    intl_org: ISO
+    year: '2022'
+  representations:
+    human: EVS-ISO 28000:2022+A1:2024
+    urn: urn:evs:iso:28000:2022:plus:amd:1:2024
+  style: v3
+- id: evs.international_adoption.0045
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '28000'
+    supplements:
+    - separator: "/"
+      kind: A
+      number: '1'
+      year: '2024'
+    intl_org: ISO
+    year: '2022'
+  representations:
+    human: EVS-ISO 28000:2022/A1:2024
+    urn: urn:evs:iso:28000:2022:amd:1:2024
+  style: v3
+- id: evs.international_adoption.0046
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '30301'
+    supplements:
+    - separator: "/"
+      kind: A
+      number: '1'
+      year: '2024'
+    intl_org: ISO
+    year: '2019'
+  representations:
+    human: EVS-ISO 30301:2019/A1:2024
+    urn: urn:evs:iso:30301:2019:amd:1:2024
+  style: v3
+- id: evs.international_adoption.0047
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '37001'
+    intl_org: ISO
+    year: '2018'
+  representations:
+    human: EVS-ISO 37001:2018
+    urn: urn:evs:iso:37001:2018
+  style: v3
+- id: evs.international_adoption.0048
   identifier:
     _type: pubid:evs:international-adoption
     number: '9001'
@@ -19,4 +106,15 @@
   representations:
     human: EVS-ISO 9001:2015
     urn: urn:evs:iso:9001:2015
+  style: v3
+- id: evs.international_adoption.0049
+  identifier:
+    _type: pubid:evs:international-adoption
+    number: '20000'
+    part: '1'
+    intl_org: ISO/IEC
+    year: '2013'
+  representations:
+    human: EVS-ISO/IEC 20000-1:2013
+    urn: urn:evs:iso-iec:20000-1:2013
   style: v3

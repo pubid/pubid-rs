@@ -264,7 +264,24 @@
     human: CCSDS 231.0-B-2-S Cor. 1
     urn: urn:ccsds:231.0-B-2-S:cor.1
   style: v3
-- id: ccsds.corrigendum.0132
+- id: ccsds.corrigendum.0129
+  identifier:
+    _type: pubid:ccsds:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ccsds:base
+      number: '231'
+      part: '0'
+      edition: '4'
+      type: B
+  representations:
+    human: CCSDS 231.0-B-4 Cor. 1
+    urn: urn:ccsds:231.0-B-4:cor.1
+  style: v3
+  non_normalized_aliases:
+  - spelling: CCSDS 231.0-B-4 Cor.1
+    style: v2
+- id: ccsds.corrigendum.0133
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -279,7 +296,7 @@
     human: CCSDS 232.0-B-2-S Cor. 1
     urn: urn:ccsds:232.0-B-2-S:cor.1
   style: v3
-- id: ccsds.corrigendum.0137
+- id: ccsds.corrigendum.0138
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -293,7 +310,7 @@
     human: CCSDS 232.1-B-2 Cor. 1
     urn: urn:ccsds:232.1-B-2:cor.1
   style: v3
-- id: ccsds.corrigendum.0157
+- id: ccsds.corrigendum.0158
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -308,7 +325,7 @@
     human: CCSDS 320.0-B-6-S Cor. 1
     urn: urn:ccsds:320.0-B-6-S:cor.1
   style: v3
-- id: ccsds.corrigendum.0159
+- id: ccsds.corrigendum.0160
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -322,7 +339,7 @@
     human: CCSDS 320.0-M-7 Cor. 1
     urn: urn:ccsds:320.0-M-7:cor.1
   style: v3
-- id: ccsds.corrigendum.0222
+- id: ccsds.corrigendum.0223
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -336,7 +353,7 @@
     human: CCSDS 431.1-B-1 Cor. 1
     urn: urn:ccsds:431.1-B-1:cor.1
   style: v3
-- id: ccsds.corrigendum.0235
+- id: ccsds.corrigendum.0236
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -351,7 +368,7 @@
     human: CCSDS 502.0-B-2-S Cor. 1
     urn: urn:ccsds:502.0-B-2-S:cor.1
   style: v3
-- id: ccsds.corrigendum.0239
+- id: ccsds.corrigendum.0240
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -366,7 +383,7 @@
     human: CCSDS 503.0-B-1-S Cor. 1
     urn: urn:ccsds:503.0-B-1-S:cor.1
   style: v3
-- id: ccsds.corrigendum.0241
+- id: ccsds.corrigendum.0242
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -380,7 +397,7 @@
     human: CCSDS 503.0-B-2 Cor. 1
     urn: urn:ccsds:503.0-B-2:cor.1
   style: v3
-- id: ccsds.corrigendum.0243
+- id: ccsds.corrigendum.0244
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -394,7 +411,7 @@
     human: CCSDS 504.0-B-1 Cor. 1
     urn: urn:ccsds:504.0-B-1:cor.1
   style: v3
-- id: ccsds.corrigendum.0252
+- id: ccsds.corrigendum.0253
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -408,7 +425,7 @@
     human: CCSDS 508.0-B-1 Cor. 1
     urn: urn:ccsds:508.0-B-1:cor.1
   style: v3
-- id: ccsds.corrigendum.0253
+- id: ccsds.corrigendum.0254
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '2'
@@ -422,7 +439,7 @@
     human: CCSDS 508.0-B-1 Cor. 2
     urn: urn:ccsds:508.0-B-1:cor.2
   style: v3
-- id: ccsds.corrigendum.0256
+- id: ccsds.corrigendum.0257
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -436,7 +453,7 @@
     human: CCSDS 508.1-B-1 Cor. 1
     urn: urn:ccsds:508.1-B-1:cor.1
   style: v3
-- id: ccsds.corrigendum.0258
+- id: ccsds.corrigendum.0259
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -450,7 +467,7 @@
     human: CCSDS 509.0-B-1 Cor. 1
     urn: urn:ccsds:509.0-B-1:cor.1
   style: v3
-- id: ccsds.corrigendum.0323
+- id: ccsds.corrigendum.0324
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -464,7 +481,7 @@
     human: CCSDS 702.1-B-1 Cor. 1
     urn: urn:ccsds:702.1-B-1:cor.1
   style: v3
-- id: ccsds.corrigendum.0335
+- id: ccsds.corrigendum.0336
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -479,7 +496,7 @@
     human: CCSDS 713.5-B-1-S Cor. 1
     urn: urn:ccsds:713.5-B-1-S:cor.1
   style: v3
-- id: ccsds.corrigendum.0337
+- id: ccsds.corrigendum.0338
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -494,7 +511,7 @@
     human: CCSDS 714.0-B-1-S Cor. 1
     urn: urn:ccsds:714.0-B-1-S:cor.1
   style: v3
-- id: ccsds.corrigendum.0361
+- id: ccsds.corrigendum.0362
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -509,7 +526,7 @@
     human: CCSDS 732.0-B-2-S Cor. 1
     urn: urn:ccsds:732.0-B-2-S:cor.1
   style: v3
-- id: ccsds.corrigendum.0408
+- id: ccsds.corrigendum.0409
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -523,7 +540,7 @@
     human: CCSDS 902.1-B-1 Cor. 1
     urn: urn:ccsds:902.1-B-1:cor.1
   style: v3
-- id: ccsds.corrigendum.0447
+- id: ccsds.corrigendum.0448
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -537,7 +554,7 @@
     human: CCSDS 914.0-M-2 Cor. 1
     urn: urn:ccsds:914.0-M-2:cor.1
   style: v3
-- id: ccsds.corrigendum.0465
+- id: ccsds.corrigendum.0466
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -551,7 +568,7 @@
     human: CCSDS 921.2-M-1 Cor. 1
     urn: urn:ccsds:921.2-M-1:cor.1
   style: v3
-- id: ccsds.corrigendum.0478
+- id: ccsds.corrigendum.0479
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'
@@ -565,7 +582,7 @@
     human: CCSDS A02.1-Y-4 Cor. 1
     urn: urn:ccsds:A02.1-Y-4:cor.1
   style: v3
-- id: ccsds.corrigendum.0479
+- id: ccsds.corrigendum.0480
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '2'
@@ -579,7 +596,7 @@
     human: CCSDS A02.1-Y-4 Cor. 2
     urn: urn:ccsds:A02.1-Y-4:cor.2
   style: v3
-- id: ccsds.corrigendum.0485
+- id: ccsds.corrigendum.0486
   identifier:
     _type: pubid:ccsds:corrigendum
     number: '1'

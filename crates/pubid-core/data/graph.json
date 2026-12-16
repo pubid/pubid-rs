@@ -3,7 +3,7 @@
   "notes": [
     "Extracted from pubid/pubid-testsuite (see /pins.yaml, testsuite_ref_relations): the rows that attest the relations wire key (the document-graph round, pubid#806).",
     "Extraction: every identifier subtree node carrying a relations key becomes one entry; the holder materializes through the flavor's from_hash (the canonical human and URN are the chain lookup keys); entries dedup on the equality form of (holder, relations), first attested occurrence wins.",
-    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec); rows read: 12780; entries emitted: 1274",
+    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec); rows read: 15316; entries emitted: 1293",
     "Skips (documented, never faked): cen_cenelec.adopted_european_norm.0157: target renders no keys (pubid:iso:international-standard); cen_cenelec.adopted_european_norm.0157: holder renders no keys (pubid:iso:amendment: invalid hash: unknown _type \"pubid:iso:amendment\")"
   ],
   "entries": [
@@ -851,6 +851,111 @@
         "identifiers": [
           {
             "_type": "pubid:cencenelec:european-norm",
+            "number": "13480",
+            "part": "2",
+            "year": "2017"
+          },
+          {
+            "_type": "pubid:cencenelec:amendment",
+            "number": "1"
+          },
+          {
+            "_type": "pubid:cencenelec:amendment",
+            "number": "2"
+          },
+          {
+            "_type": "pubid:cencenelec:amendment",
+            "number": "3"
+          },
+          {
+            "_type": "pubid:cencenelec:amendment",
+            "number": "7",
+            "year": "2020"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:cencenelec:european-norm",
+                "number": "13480",
+                "part": "2",
+                "year": "2017"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "EN 13480-2:2017+A1+A2+A3+A7:2020",
+      "urn": "urn:cen:en:13480-2:2017:plus:amd:1:plus:amd:2:plus:amd:3:plus:amd:7:2020",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:cencenelec:european-norm",
+              "number": "13480",
+              "part": "2",
+              "year": "2017"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "evs",
+      "holder": {
+        "_type": "pubid:cencenelec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:cencenelec:european-norm",
+            "number": "1993",
+            "part": "1-4",
+            "year": "2006"
+          },
+          {
+            "_type": "pubid:cencenelec:amendment",
+            "number": "1"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:cencenelec:european-norm",
+                "number": "1993",
+                "part": "1-4",
+                "year": "2006"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "EN 1993-1-4:2006+A1",
+      "urn": "urn:cen:en:1993-1-4:2006:plus:amd:1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:cencenelec:european-norm",
+              "number": "1993",
+              "part": "1-4",
+              "year": "2006"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "evs",
+      "holder": {
+        "_type": "pubid:cencenelec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:cencenelec:european-norm",
             "number": "50581",
             "year": "2012"
           },
@@ -927,6 +1032,57 @@
               "_type": "pubid:cencenelec:european-norm",
               "number": "71",
               "part": "1",
+              "year": "2011"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "evs",
+      "holder": {
+        "_type": "pubid:cencenelec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:cencenelec:harmonization-document",
+            "number": "60364",
+            "part": "4-42",
+            "year": "2011"
+          },
+          {
+            "_type": "pubid:cencenelec:amendment",
+            "number": "1"
+          },
+          {
+            "_type": "pubid:cencenelec:amendment",
+            "number": "11",
+            "year": "2021"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:cencenelec:harmonization-document",
+                "number": "60364",
+                "part": "4-42",
+                "year": "2011"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "HD 60364-4-42:2011+A1+A11:2021",
+      "urn": "urn:cen:hd:60364-4-42:2011:plus:amd:1:plus:amd:11:2021",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:cencenelec:harmonization-document",
+              "number": "60364",
+              "part": "4-42",
               "year": "2011"
             }
           ],
@@ -2414,6 +2570,53 @@
             "_type": "pubid:iec:amendment",
             "number": "1",
             "year": "2016"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "11",
+                "publisher": "CISPR",
+                "year": "2015"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 11:2015+AMD1:2016",
+      "urn": "urn:iec:std:cispr:11:2015::::plus:amd:1:2016",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "11",
+              "publisher": "CISPR",
+              "year": "2015"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "11",
+            "publisher": "CISPR",
+            "year": "2015"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2016"
           },
           {
             "_type": "pubid:iec:amendment",
@@ -2607,6 +2810,53 @@
             "_type": "pubid:iec:amendment",
             "number": "1",
             "year": "2003"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "13",
+                "publisher": "CISPR",
+                "year": "2001"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 13:2001+AMD1:2003",
+      "urn": "urn:iec:std:cispr:13:2001::::plus:amd:1:2003",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "13",
+              "publisher": "CISPR",
+              "year": "2001"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "13",
+            "publisher": "CISPR",
+            "year": "2001"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2003"
           },
           {
             "_type": "pubid:iec:amendment",
@@ -2762,6 +3012,56 @@
             "_type": "pubid:iec:amendment",
             "number": "1",
             "year": "2008"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "14",
+                "part": "1",
+                "publisher": "CISPR",
+                "year": "2005"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 14-1:2005+AMD1:2008",
+      "urn": "urn:iec:std:cispr:14-1:2005::::plus:amd:1:2008",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "14",
+              "part": "1",
+              "publisher": "CISPR",
+              "year": "2005"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "14",
+            "part": "1",
+            "publisher": "CISPR",
+            "year": "2005"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2008"
           },
           {
             "_type": "pubid:iec:amendment",
@@ -2795,6 +3095,56 @@
               "part": "1",
               "publisher": "CISPR",
               "year": "2005"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "14",
+            "part": "2",
+            "publisher": "CISPR",
+            "year": "1997"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2001"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "14",
+                "part": "2",
+                "publisher": "CISPR",
+                "year": "1997"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 14-2:1997+AMD1:2001",
+      "urn": "urn:iec:std:cispr:14-2:1997::::plus:amd:1:2001",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "14",
+              "part": "2",
+              "publisher": "CISPR",
+              "year": "1997"
             }
           ],
           "type": "consolidates"
@@ -2975,6 +3325,53 @@
             "_type": "pubid:iec:amendment",
             "number": "1",
             "year": "2006"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "15",
+                "publisher": "CISPR",
+                "year": "2005"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 15:2005+AMD1:2006",
+      "urn": "urn:iec:std:cispr:15:2005::::plus:amd:1:2006",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "15",
+              "publisher": "CISPR",
+              "year": "2005"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "15",
+            "publisher": "CISPR",
+            "year": "2005"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2006"
           },
           {
             "_type": "pubid:iec:amendment",
@@ -3066,6 +3463,106 @@
         "identifiers": [
           {
             "_type": "pubid:iec:international-standard",
+            "number": "15",
+            "publisher": "CISPR",
+            "year": "2018"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2024"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "15",
+                "publisher": "CISPR",
+                "year": "2018"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 15:2018+AMD1:2024",
+      "urn": "urn:iec:std:cispr:15:2018::::plus:amd:1:2024",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "15",
+              "publisher": "CISPR",
+              "year": "2018"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "16",
+            "part": "1",
+            "publisher": "CISPR",
+            "subpart": "1",
+            "year": "2006"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2006"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "16",
+                "part": "1",
+                "publisher": "CISPR",
+                "subpart": "1",
+                "year": "2006"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 16-1-1:2006+AMD1:2006",
+      "urn": "urn:iec:std:cispr:16-1-1:2006::::plus:amd:1:2006",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "16",
+              "part": "1",
+              "publisher": "CISPR",
+              "subpart": "1",
+              "year": "2006"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
             "number": "16",
             "part": "1",
             "publisher": "CISPR",
@@ -3134,6 +3631,59 @@
             "_type": "pubid:iec:amendment",
             "number": "1",
             "year": "2010"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "16",
+                "part": "1",
+                "publisher": "CISPR",
+                "subpart": "1",
+                "year": "2010"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 16-1-1:2010+AMD1:2010",
+      "urn": "urn:iec:std:cispr:16-1-1:2010::::plus:amd:1:2010",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "16",
+              "part": "1",
+              "publisher": "CISPR",
+              "subpart": "1",
+              "year": "2010"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "16",
+            "part": "1",
+            "publisher": "CISPR",
+            "subpart": "1",
+            "year": "2010"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2010"
           },
           {
             "_type": "pubid:iec:amendment",
@@ -3169,6 +3719,59 @@
               "publisher": "CISPR",
               "subpart": "1",
               "year": "2010"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "16",
+            "part": "1",
+            "publisher": "CISPR",
+            "subpart": "2",
+            "year": "2003"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2004"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "16",
+                "part": "1",
+                "publisher": "CISPR",
+                "subpart": "2",
+                "year": "2003"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 16-1-2:2003+AMD1:2004",
+      "urn": "urn:iec:std:cispr:16-1-2:2003::::plus:amd:1:2004",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "16",
+              "part": "1",
+              "publisher": "CISPR",
+              "subpart": "2",
+              "year": "2003"
             }
           ],
           "type": "consolidates"
@@ -3520,6 +4123,59 @@
             "_type": "pubid:iec:amendment",
             "number": "1",
             "year": "2012"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "16",
+                "part": "1",
+                "publisher": "CISPR",
+                "subpart": "4",
+                "year": "2010"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 16-1-4:2010+AMD1:2012",
+      "urn": "urn:iec:std:cispr:16-1-4:2010::::plus:amd:1:2012",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "16",
+              "part": "1",
+              "publisher": "CISPR",
+              "subpart": "4",
+              "year": "2010"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "16",
+            "part": "1",
+            "publisher": "CISPR",
+            "subpart": "4",
+            "year": "2010"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2012"
           },
           {
             "_type": "pubid:iec:amendment",
@@ -3598,6 +4254,64 @@
       },
       "human": "CISPR 16-1-4:2019+AMD1:2020",
       "urn": "urn:iec:std:cispr:16-1-4:2019::::plus:amd:1:2020",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "16",
+              "part": "1",
+              "publisher": "CISPR",
+              "subpart": "4",
+              "year": "2019"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "16",
+            "part": "1",
+            "publisher": "CISPR",
+            "subpart": "4",
+            "year": "2019"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2020"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "2",
+            "year": "2023"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "16",
+                "part": "1",
+                "publisher": "CISPR",
+                "subpart": "4",
+                "year": "2019"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 16-1-4:2019+AMD1:2020+AMD2:2023",
+      "urn": "urn:iec:std:cispr:16-1-4:2019::::plus:amd:1:2020:plus:amd:2:2023",
       "relations": [
         {
           "targets": [
@@ -4001,6 +4715,59 @@
             "_type": "pubid:iec:amendment",
             "number": "1",
             "year": "2010"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "16",
+                "part": "2",
+                "publisher": "CISPR",
+                "subpart": "1",
+                "year": "2008"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 16-2-1:2008+AMD1:2010",
+      "urn": "urn:iec:std:cispr:16-2-1:2008::::plus:amd:1:2010",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "16",
+              "part": "2",
+              "publisher": "CISPR",
+              "subpart": "1",
+              "year": "2008"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "16",
+            "part": "2",
+            "publisher": "CISPR",
+            "subpart": "1",
+            "year": "2008"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2010"
           },
           {
             "_type": "pubid:iec:amendment",
@@ -4112,6 +4879,59 @@
             "_type": "pubid:iec:amendment",
             "number": "1",
             "year": "2004"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "16",
+                "part": "2",
+                "publisher": "CISPR",
+                "subpart": "2",
+                "year": "2003"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 16-2-2:2003+AMD1:2004",
+      "urn": "urn:iec:std:cispr:16-2-2:2003::::plus:amd:1:2004",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "16",
+              "part": "2",
+              "publisher": "CISPR",
+              "subpart": "2",
+              "year": "2003"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "16",
+            "part": "2",
+            "publisher": "CISPR",
+            "subpart": "2",
+            "year": "2003"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2004"
           },
           {
             "_type": "pubid:iec:amendment",
@@ -4147,6 +4967,59 @@
               "publisher": "CISPR",
               "subpart": "2",
               "year": "2003"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "16",
+            "part": "2",
+            "publisher": "CISPR",
+            "subpart": "3",
+            "year": "2010"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2010"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "16",
+                "part": "2",
+                "publisher": "CISPR",
+                "subpart": "3",
+                "year": "2010"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 16-2-3:2010+AMD1:2010",
+      "urn": "urn:iec:std:cispr:16-2-3:2010::::plus:amd:1:2010",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "16",
+              "part": "2",
+              "publisher": "CISPR",
+              "subpart": "3",
+              "year": "2010"
             }
           ],
           "type": "consolidates"
@@ -4258,6 +5131,114 @@
               "publisher": "CISPR",
               "subpart": "3",
               "year": "2016"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "16",
+            "part": "2",
+            "publisher": "CISPR",
+            "subpart": "3",
+            "year": "2016"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2019"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "2",
+            "year": "2023"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "16",
+                "part": "2",
+                "publisher": "CISPR",
+                "subpart": "3",
+                "year": "2016"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 16-2-3:2016+AMD1:2019+AMD2:2023",
+      "urn": "urn:iec:std:cispr:16-2-3:2016::::plus:amd:1:2019:plus:amd:2:2023",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "16",
+              "part": "2",
+              "publisher": "CISPR",
+              "subpart": "3",
+              "year": "2016"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "16",
+            "part": "2",
+            "publisher": "CISPR",
+            "year": "1996"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "1999"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "16",
+                "part": "2",
+                "publisher": "CISPR",
+                "year": "1996"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 16-2:1996+AMD1:1999",
+      "urn": "urn:iec:std:cispr:16-2:1996::::plus:amd:1:1999",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "16",
+              "part": "2",
+              "publisher": "CISPR",
+              "year": "1996"
             }
           ],
           "type": "consolidates"

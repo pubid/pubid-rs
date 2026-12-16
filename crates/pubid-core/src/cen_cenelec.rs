@@ -354,6 +354,16 @@ pub struct CenIdentifier {
     pub month: Option<String>,
     /// The ETSI-style version face (` V2.2.1`, leading space kept).
     pub version: Option<String>,
+    /// The harmonization document's sheet column (`HD 120 S1:2003`,
+    /// `HD 21.11 S1:2001`).
+    pub sheet: Option<String>,
+    /// The printed part separator (`HD 384.7.711 S1:2003` prints the
+    /// dot, `HD 60364-4-42` the default dash). Spelling only (the
+    /// reference's `equality_ignored :part_separator`); absent is the
+    /// `-` default.
+    pub part_separator: crate::relation::EqualityIgnored<Option<String>>,
+    /// The edition ordinal (`HD IEC 60364-8-81 ED1`).
+    pub edition: Option<String>,
     /// The draft stage (prEN/FprEN forms).
     pub stage: Option<&'static CenStage>,
     /// The captured publisher (absent means the class default).
@@ -445,6 +455,9 @@ impl CenIdentifier {
             year: read("year"),
             month: read("month"),
             version: read("version"),
+            sheet: read("sheet"),
+            part_separator: crate::relation::EqualityIgnored(read("part_separator")),
+            edition: read("edition"),
             stage: read("stage").and_then(|code| locate_stage_by_code(&code)),
             publisher: read("publisher"),
             copublishers: hash
@@ -484,6 +497,15 @@ impl CenIdentifier {
         }
         if let Some(version) = &self.version {
             object.insert("version".into(), version.clone().into());
+        }
+        if let Some(sheet) = &self.sheet {
+            object.insert("sheet".into(), sheet.clone().into());
+        }
+        if let Some(part_separator) = &self.part_separator.0 {
+            object.insert("part_separator".into(), part_separator.clone().into());
+        }
+        if let Some(edition) = &self.edition {
+            object.insert("edition".into(), edition.clone().into());
         }
         if let Some(stage) = &self.stage {
             object.insert("stage".into(), stage.code.into());
@@ -721,17 +743,40 @@ fn plain_fields(bound: &Value, kind: CenKind) -> Result<CenIdentifier> {
         })
         .unwrap_or_default();
     let publisher = read("publisher").or_else(|| kind.default_publisher().map(str::to_string));
+    // The parts join with the separators they were printed with
+    // ("HD 384.7.711" is three dot-joined parts, "HD 60364-7-725" one
+    // dash-joined part); the first separator is the printed facet.
+    let (part, part_separator) = match bound.get("parts").and_then(Value::as_array) {
+        Some(parts) if !parts.is_empty() => {
+            let mut joined = String::new();
+            let mut separator = None;
+            for (index, item) in parts.iter().enumerate() {
+                let piece = capture_in(item, "part").unwrap_or("");
+                let sep = capture_in(item, "part_separator").unwrap_or("");
+                if index == 0 {
+                    joined.push_str(piece);
+                    if !sep.is_empty() && sep != "-" {
+                        separator = Some(sep.to_string());
+                    }
+                } else {
+                    joined.push_str(sep);
+                    joined.push_str(piece);
+                }
+            }
+            (Some(joined), separator)
+        }
+        _ => (None, None),
+    };
     Ok(CenIdentifier {
         kind,
         number: read("number"),
-        part: bound
-            .get("parts")
-            .and_then(Value::as_array)
-            .and_then(|parts| parts.first())
-            .and_then(|part| capture_in(part, "part").map(str::to_string)),
+        part,
         year: read("year"),
         month: read("month"),
         version: read("version"),
+        sheet: read("sheet"),
+        part_separator: crate::relation::EqualityIgnored(part_separator),
+        edition: read("edition"),
         stage,
         publisher,
         copublishers,
@@ -746,6 +791,7 @@ fn plain_fields(bound: &Value, kind: CenKind) -> Result<CenIdentifier> {
 #[derive(Debug, Clone)]
 struct SupplementData {
     amendment: bool,
+    slash: bool,
     number: Option<String>,
     year: Option<String>,
     month: Option<String>,
@@ -757,15 +803,36 @@ fn supplement_data(entry: &Value) -> SupplementData {
     let amendment = read("amd_number");
     SupplementData {
         amendment: amendment.is_some(),
+        slash: inner.get("amd_sep_slash").is_some(),
         number: amendment.or_else(|| read("cor_number")),
         year: read("amd_year").or_else(|| read("year")),
         month: read("month"),
     }
 }
 
-/// Wrap the base document with its supplements: slash separators make
-/// the standalone supplement (amendment `/A1`, corrigendum `/AC`),
-/// plus separators consolidate (`+A1:2015`).
+/// A consolidated bundle over its members, with the document-graph edge
+/// (pubid#806): the bundle consolidates its first member.
+fn consolidated(identifiers: Vec<CenIdentifier>) -> CenIdentifier {
+    let relations = identifiers
+        .first()
+        .map(|member| vec![crate::relation::Relation::consolidated(member.to_hash())])
+        .unwrap_or_default();
+    CenIdentifier {
+        kind: ConsolidatedIdentifier,
+        identifiers,
+        relations: crate::relation::EqualityIgnored(relations),
+        ..empty_identifier(ConsolidatedIdentifier)
+    }
+}
+
+/// Build the supplement run left to right, as it prints: a "+" item joins
+/// the consolidated bundle of the document before it, a "/" item wraps
+/// that document as a standalone amendment or corrigendum.
+///
+///   EN 285:2015+A1:2021              consolidated(base, A1)
+///   EN 71-1:2011/A1/A2/A3:2021       A3(A2(A1(base)))
+///   EN 13480-2:2017+A1+A2+A7:2020/A8:2021
+///                                    A8(consolidated(base, A1, A2, A7))
 fn apply_supplements(base: CenIdentifier, bound: &Value) -> Result<CenIdentifier> {
     let entries = bound
         .get("supplements")
@@ -776,59 +843,46 @@ fn apply_supplements(base: CenIdentifier, bound: &Value) -> Result<CenIdentifier
         return Ok(base);
     }
     let data: Vec<SupplementData> = entries.iter().map(supplement_data).collect();
-    if let Some(first) = data.first() {
-        if entries
-            .first()
-            .and_then(|entry| {
-                entry
-                    .get("supplement")
-                    .unwrap_or(entry)
-                    .get("amd_sep_slash")
-            })
-            .is_some()
-        {
-            let kind = if first.amendment {
-                Amendment
-            } else {
-                Corrigendum
-            };
-            return Ok(CenIdentifier {
-                kind,
-                number: first.number.clone(),
-                year: first.year.clone(),
-                month: first.month.clone(),
-                base: Some(Box::new(base)),
-                ..empty_identifier(kind)
-            });
-        }
-    }
-    let mut identifiers = vec![base];
-    for supplement in data {
-        let kind = if supplement.amendment {
+
+    let mut bundle: Option<CenIdentifier> = None;
+    let mut document: Option<CenIdentifier> = Some(base);
+    for item in data {
+        let kind = if item.amendment {
             Amendment
         } else {
             Corrigendum
         };
-        identifiers.push(CenIdentifier {
-            kind,
-            number: supplement.number,
-            year: supplement.year,
-            month: supplement.month,
-            ..empty_identifier(kind)
-        });
+        if item.slash {
+            let inner = match bundle.take() {
+                Some(open) => Some(open),
+                None => document.take(),
+            };
+            document = Some(CenIdentifier {
+                kind,
+                number: item.number,
+                year: item.year,
+                month: item.month,
+                base: inner.map(Box::new),
+                ..empty_identifier(kind)
+            });
+        } else {
+            let supplement = CenIdentifier {
+                kind,
+                number: item.number,
+                year: item.year,
+                month: item.month,
+                ..empty_identifier(kind)
+            };
+            match bundle.as_mut() {
+                Some(current) => current.identifiers.push(supplement),
+                None => {
+                    let first = document.take().expect("base document");
+                    bundle = Some(consolidated(vec![first, supplement]));
+                }
+            }
+        }
     }
-    // The ConsolidatedEdge (pubid#806): the bundle consolidates its
-    // first member.
-    let relations = identifiers
-        .first()
-        .map(|member| vec![crate::relation::Relation::consolidated(member.to_hash())])
-        .unwrap_or_default();
-    Ok(CenIdentifier {
-        kind: ConsolidatedIdentifier,
-        identifiers,
-        relations: crate::relation::EqualityIgnored(relations),
-        ..empty_identifier(ConsolidatedIdentifier)
-    })
+    Ok(document.or(bundle).expect("document"))
 }
 
 /// The fragment cast: the plain base document (the reference builder
@@ -866,6 +920,9 @@ fn empty_identifier(kind: CenKind) -> CenIdentifier {
         year: None,
         month: None,
         version: None,
+        sheet: None,
+        part_separator: crate::relation::EqualityIgnored(None),
+        edition: None,
         stage: None,
         publisher: None,
         copublishers: Vec::new(),
@@ -1077,10 +1134,14 @@ fn render_single(identifier: &CenIdentifier) -> String {
     }
 
     if let Some(number) = &identifier.number {
+        let separator = identifier.part_separator.0.as_deref().unwrap_or("-");
         let mut face = match &identifier.part {
-            Some(part) => format!("{number}-{part}"),
+            Some(part) => format!("{number}{separator}{part}"),
             None => number.clone(),
         };
+        if let Some(sheet) = &identifier.sheet {
+            face.push_str(&format!(" S{sheet}"));
+        }
         if let Some(version) = &identifier.version {
             face.push_str(version);
         }
@@ -1102,6 +1163,9 @@ fn render_single(identifier: &CenIdentifier) -> String {
             result.push('-');
             result.push_str(month);
         }
+    }
+    if let Some(edition) = &identifier.edition {
+        result.push_str(&format!(" ED{edition}"));
     }
     result
 }
@@ -1136,6 +1200,9 @@ fn render_adopted(identifier: &CenIdentifier) -> String {
     if let Some(adopted) = &identifier.adopted {
         result.push(' ');
         result.push_str(&adopted.to_human());
+    }
+    if let Some(edition) = &identifier.edition {
+        result.push_str(&format!(" ED{edition}"));
     }
     result
 }
@@ -1280,6 +1347,10 @@ fn base_urn(identifier: &CenIdentifier) -> String {
             Some(part) => format!("{number}-{part}"),
             None => number.clone(),
         });
+    }
+    if let Some(sheet) = &identifier.sheet {
+        parts.push("sheet".to_string());
+        parts.push(sheet.clone());
     }
     if let Some(year) = &identifier.year {
         let mut date = year.clone();

@@ -66,11 +66,11 @@
     urn: urn:pubid:arxiv:eprint:2023:1:00001:v-1
   style: v3
   non_normalized_aliases:
+  - spelling: 2301.00001v1
+    style: v3
   - spelling: arXiv 2301.00001v1
     style: v3
   - spelling: arxiv:2301.00001v1
-    style: v3
-  - spelling: 2301.00001v1
     style: v3
 - id: arxiv.eprint.0007
   identifier:
@@ -86,6 +86,30 @@
 - id: arxiv.eprint.0008
   identifier:
     _type: pubid:arxiv:eprint
+    archive: astro-ph
+    year: 1991
+    month: 8
+    number: '001'
+  representations:
+    human: arXiv:astro-ph/9108001
+    urn: urn:pubid:arxiv:eprint:1991:8:001:archive-astro-ph
+  style: v3
+- id: arxiv.eprint.0009
+  identifier:
+    _type: pubid:arxiv:eprint
+    archive: cs
+    subject_class: AI
+    year: 2001
+    month: 1
+    number: '001'
+    version: 1
+  representations:
+    human: arXiv:cs.AI/0101001v1
+    urn: urn:pubid:arxiv:eprint:2001:1:001:archive-cs:sc-AI:v-1
+  style: v3
+- id: arxiv.eprint.0010
+  identifier:
+    _type: pubid:arxiv:eprint
     archive: hep-th
     year: 1999
     month: 1
@@ -97,7 +121,7 @@
   non_normalized_aliases:
   - spelling: ARXIV:hep-th/9901001
     style: v3
-- id: arxiv.eprint.0009
+- id: arxiv.eprint.0011
   identifier:
     _type: pubid:arxiv:eprint
     archive: hep-th
@@ -112,7 +136,7 @@
   non_normalized_aliases:
   - spelling: hep-th/9901001v2
     style: v3
-- id: arxiv.eprint.0010
+- id: arxiv.eprint.0012
   identifier:
     _type: pubid:arxiv:eprint
     archive: math
@@ -127,7 +151,7 @@
   non_normalized_aliases:
   - spelling: math.GT/0309136
     style: v3
-- id: arxiv.eprint.0011
+- id: arxiv.eprint.0013
   identifier:
     _type: pubid:arxiv:eprint
     archive: math
@@ -137,30 +161,6 @@
   representations:
     human: arXiv:math/0703001
     urn: urn:pubid:arxiv:eprint:2007:3:001:archive-math
-  style: v3
-- id: arxiv.eprint.0012
-  identifier:
-    _type: pubid:arxiv:eprint
-    archive: astro-ph
-    year: 1991
-    month: 8
-    number: '001'
-  representations:
-    human: arXiv:astro-ph/9108001
-    urn: urn:pubid:arxiv:eprint:1991:8:001:archive-astro-ph
-  style: v3
-- id: arxiv.eprint.0013
-  identifier:
-    _type: pubid:arxiv:eprint
-    archive: cs
-    subject_class: AI
-    year: 2001
-    month: 1
-    number: '001'
-    version: 1
-  representations:
-    human: arXiv:cs.AI/0101001v1
-    urn: urn:pubid:arxiv:eprint:2001:1:001:archive-cs:sc-AI:v-1
   style: v3
 - id: arxiv.eprint.0014
   identifier:

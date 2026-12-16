@@ -126,6 +126,12 @@
       _type: pubid:iso:amendment
       number: '1'
       year: '2016'
+      relations:
+      - type: amends
+        targets:
+        - _type: pubid:iso:international-standard
+          number: '13485'
+          year: '2016'
       base:
         _type: pubid:iso:international-standard
         number: '13485'
@@ -189,9 +195,10 @@
     human: EN ISO 3746:2010
     urn: urn:cen:en:iso:3746:2010
   style: v3
-- id: cen_cenelec.adopted_european_norm.0182
+- id: cen_cenelec.adopted_european_norm.0186
   identifier:
     _type: pubid:cencenelec:adopted-european-norm
+    edition: '1'
     publisher: HD
     adopted:
       _type: pubid:iec:international-standard
@@ -199,9 +206,6 @@
       part: '8'
       subpart: '81'
   representations:
-    human: HD IEC 60364-8-81
+    human: HD IEC 60364-8-81 ED1
     urn: urn:cen:hd:iec:60364-8-81
   style: v3
-  non_normalized_aliases:
-  - spelling: HD IEC 60364-8-81 ED1
-    style: v3

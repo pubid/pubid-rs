@@ -1,20 +1,26 @@
 //! The evs flavor: the Estonian national family — plain standards
 //! (`EVS 811:2018`), the TR/TS types, the direct ISO/IEC adoptions
-//! (`EVS-IEC 62368-1:2020`), and the national adoptions over the
-//! embedded CEN grammar (`EVS-EN 16798-1:2019`), plus the EVS-list
-//! supplements (the `+NA` national annex, the `COR`/`AC` corrigendum,
-//! the `AMD` amendment spelling), the `prEVS` draft prefix, and the
+//! (`EVS-IEC 62368-1:2020`), the ETS and EN ISP adoption faces, and the
+//! national adoptions over the embedded CEN grammar
+//! (`EVS-EN 16798-1:2019`), plus the EVS-list supplement chain (the
+//! `+NA` national annex, the COR/AC corrigendum, the AMD/A amendment
+//! spellings, the `/IS` face), the `prEVS` draft prefix, and the
 //! trailing language code.
 //!
 //! The artifact embeds the CEN identifier rules under the `adopted`
 //! subtree (which builds through [`CenIdentifier::build`]); the ISO/
 //! IEC and plain shapes carry their captures directly. The trailing
 //! language code extracts before the parse (the CEN adopted spine is
-//! greedy over plain text and would swallow it), and the space-
-//! separated ` AC` corrigendum spelling binds through the EVS-specific
-//! rule (the CEN spine consumes `+AC`). The separator face (`-` vs
-//! ` `) preserves the printed form; the default dash stays off the
-//! wire.
+//! greedy over plain text and would swallow it). The separator face (`-`
+//! vs ` ` vs `/`) preserves the printed form; the default dash stays off
+//! the wire.
+//!
+//! The supplement list is a collection in printed order (pubid#826):
+//! the shop sells chains of two to seven amendments and interleaves the
+//! national annex among them — `+A1+NA+A2:2021` is not the same print
+//! as `+NA+A1+A2:2021`. Each item carries the separator it was printed
+//! with; the separator is equality-ignored (spelling), the kind, ordinal
+//! and year are identity.
 
 use serde_json::Value;
 
@@ -54,14 +60,104 @@ impl EvsKind {
     }
 }
 
+/// One item of the EVS-level supplement list: the national annex, the
+/// AMD amendment, the COR corrigendum, the IS face, and the CEN-style
+/// A/AC faces a direct ISO/IEC adoption carries itself.
+///
+///   "+A1:2024"    {separator: "+", kind: "A", number: "1", year: "2024"}
+///   " AMD1:2014"  {separator: " ", kind: "AMD", number: "1", year: "2014"}
+///   "+NA:2010"    {separator: "+", kind: "NA", year: "2010"}
+///   "/IS1:2009"   {separator: "/", kind: "IS", number: "1", year: "2009"}
+///
+/// The separator is semantic ("+X" a full standard plus the supplement,
+/// "/X" the supplement only, " X" the space spelling) and prints as
+/// captured; `==` skips it, so the same supplement written with another
+/// separator is the same supplement.
+#[derive(Debug, Clone)]
+pub struct EvsSupplement {
+    /// The printed separator (`+`, `/` or the space of the AMD/AC
+    /// spelling). Spelling only, so [`PartialEq`] skips it.
+    pub separator: Option<String>,
+    /// The printed supplement word (`A`, `AMD`, `AC`, `COR`, `IS`, `NA`).
+    pub kind: String,
+    /// The supplement ordinal, when printed.
+    pub number: Option<String>,
+    /// The supplement year, when printed.
+    pub year: Option<String>,
+}
+
+impl PartialEq for EvsSupplement {
+    fn eq(&self, other: &Self) -> bool {
+        self.kind == other.kind && self.number == other.number && self.year == other.year
+    }
+}
+
+impl Eq for EvsSupplement {}
+
+impl EvsSupplement {
+    /// The amendment words: "A" (the CEN-style face) and "AMD" (the EVS
+    /// list's own spelling, which alone takes the space separator).
+    fn amendment(&self) -> bool {
+        matches!(self.kind.as_str(), "A" | "AMD")
+    }
+
+    /// The corrigendum words: "AC" (the CEN-style face) and "COR".
+    fn corrigendum(&self) -> bool {
+        matches!(self.kind.as_str(), "AC" | "COR")
+    }
+
+    fn national_annex(&self) -> bool {
+        self.kind == "NA"
+    }
+
+    /// The printed face: the separator, the word, the ordinal, the date.
+    fn to_human(&self) -> String {
+        let mut face = format!("{}{}", self.separator.as_deref().unwrap_or(""), self.kind);
+        if let Some(number) = &self.number {
+            face.push_str(number);
+        }
+        if let Some(year) = &self.year {
+            face.push(':');
+            face.push_str(year);
+        }
+        face
+    }
+
+    fn to_hash(&self) -> Value {
+        let mut object = serde_json::Map::new();
+        if let Some(separator) = &self.separator {
+            object.insert("separator".into(), separator.clone().into());
+        }
+        object.insert("kind".into(), self.kind.clone().into());
+        if let Some(number) = &self.number {
+            object.insert("number".into(), number.clone().into());
+        }
+        if let Some(year) = &self.year {
+            object.insert("year".into(), year.clone().into());
+        }
+        Value::Object(object)
+    }
+
+    fn from_hash(hash: &Value) -> Self {
+        let read = |field: &'static str| optional_hash_str(hash, field).map(str::to_string);
+        Self {
+            separator: read("separator"),
+            kind: read("kind").unwrap_or_default(),
+            number: read("number"),
+            year: read("year"),
+        }
+    }
+}
+
 /// The evs identifier.
-#[derive(Debug, Clone, PartialEq, Eq)]
+#[derive(Debug, Clone)]
 pub struct EvsIdentifier {
     /// The concrete class (drives `_type` and the body shape).
     pub kind: EvsKind,
     /// The CEN adoption (national only).
     pub base: Option<CenIdentifier>,
-    /// The printed separator (`-` default, `EVS 811` the space form).
+    /// The printed separator (`-` default, `EVS 811` the space form,
+    /// `EVS/TS 1:2025` the slash).
     pub separator: Option<String>,
     /// The `prEVS` draft prefix.
     pub draft_prefix: bool,
@@ -70,28 +166,40 @@ pub struct EvsIdentifier {
     /// The document number (the direct adoption's, the plain
     /// standard's).
     pub number: Option<String>,
-    /// The direct adoption's part.
+    /// The part (`-1`).
     pub part: Option<String>,
-    /// The direct adoption's origin organization (`IEC`, `ISO`).
+    /// The direct adoption's origin organization (`IEC`, `ISO`, `ETS`,
+    /// `EN ISP`).
     pub intl_org: Option<String>,
     /// The year.
     pub year: Option<String>,
     /// The plain standard's type word (`TR`, `TS`).
     pub evs_type: Option<String>,
-    /// The national annex: separator (`+`/`/`) and optional year.
-    pub na_separator: Option<String>,
-    pub na_year: Option<String>,
-    /// The AMD amendment spelling.
-    pub amd_separator: Option<String>,
-    pub amd_kind: Option<String>,
-    pub amd_number: Option<String>,
-    pub amd_year: Option<String>,
-    /// The COR/AC corrigendum spelling.
-    pub cor_separator: Option<String>,
-    pub cor_kind: Option<String>,
-    pub cor_number: Option<String>,
-    pub cor_year: Option<String>,
+    /// The ETSI ordinal of the ETS face (`ed.1`).
+    pub edition: Option<String>,
+    /// The EVS-level supplement list, in printed order.
+    pub supplements: Vec<EvsSupplement>,
 }
+
+impl PartialEq for EvsIdentifier {
+    /// The reference marks `separator` equality-ignored: the printed
+    /// face is spelling, not identity.
+    fn eq(&self, other: &Self) -> bool {
+        self.kind == other.kind
+            && self.base == other.base
+            && self.draft_prefix == other.draft_prefix
+            && self.language == other.language
+            && self.number == other.number
+            && self.part == other.part
+            && self.intl_org == other.intl_org
+            && self.year == other.year
+            && self.evs_type == other.evs_type
+            && self.edition == other.edition
+            && self.supplements == other.supplements
+    }
+}
+
+impl Eq for EvsIdentifier {}
 
 /// The trailing language tail (` (et-en|et|en)$`).
 fn language_tail(input: &str) -> Option<(&str, &str)> {
@@ -156,6 +264,30 @@ impl EvsIdentifier {
                 part: read("part"),
                 intl_org: read("intl_org"),
                 year: read("year"),
+                separator,
+                draft_prefix,
+                ..empty(InternationalAdoption)
+            }
+        } else if let Some(ets) = bound.get("ets") {
+            let read = |key: &'static str| optional_at(ets, key).map(str::to_string);
+            Self {
+                number: read("number"),
+                part: read("part"),
+                edition: read("edition"),
+                year: read("year"),
+                intl_org: Some("ETS".to_string()),
+                separator,
+                draft_prefix,
+                ..empty(InternationalAdoption)
+            }
+        } else if let Some(isp) = bound.get("isp") {
+            let read = |key: &'static str| optional_at(isp, key).map(str::to_string);
+            Self {
+                number: read("number"),
+                part: read("part"),
+                year: read("year"),
+                intl_org: Some("EN ISP".to_string()),
+                separator,
                 draft_prefix,
                 ..empty(InternationalAdoption)
             }
@@ -164,6 +296,7 @@ impl EvsIdentifier {
             let read = |key: &'static str| optional_at(&plain, key).map(str::to_string);
             Self {
                 number: read("number"),
+                part: read("part"),
                 year: read("year"),
                 evs_type: read("evs_type"),
                 separator,
@@ -172,22 +305,22 @@ impl EvsIdentifier {
             }
         };
 
-        if let Some(na) = bound.get("na") {
-            identifier.na_separator = Some(supplement_separator(na).unwrap_or("+").to_string());
-            identifier.na_year = optional_at(na, "na_year").map(str::to_string);
+        // An amendment printed inside the ETS designation ("EVS-ETS
+        // 300 135/A1 ed.1:2006") precedes everything the run carries, so
+        // it opens the list.
+        if let Some(ets) = bound.get("ets") {
+            if let Some(amd) = ets.get("evs_amd") {
+                identifier.supplements.push(build_amendment_supplement(amd));
+            }
         }
-        if let Some(amd) = bound.get("evs_amd") {
-            identifier.amd_separator = Some(supplement_separator(amd).unwrap_or("+").to_string());
-            identifier.amd_kind = Some("AMD".to_string());
-            identifier.amd_number = optional_at(amd, "amd_number").map(str::to_string);
-            identifier.amd_year = optional_at(amd, "amd_year").map(str::to_string);
+        if let Some(items) = bound.get("supplements").and_then(Value::as_array) {
+            for entry in items {
+                if let Some(supplement) = build_supplement(entry) {
+                    identifier.supplements.push(supplement);
+                }
+            }
         }
-        if let Some(cor) = bound.get("evs_cor") {
-            identifier.cor_separator = Some(supplement_separator(cor).unwrap_or("+").to_string());
-            identifier.cor_kind = Some(optional_at(cor, "cor_kind").unwrap_or("COR").to_string());
-            identifier.cor_number = optional_at(cor, "cor_number").map(str::to_string);
-            identifier.cor_year = optional_at(cor, "cor_year").map(str::to_string);
-        }
+
         Ok(identifier)
     }
 
@@ -205,6 +338,11 @@ impl EvsIdentifier {
             Some(base) => Some(CenIdentifier::from_hash(&base)?),
             None => None,
         };
+        let supplements = hash
+            .get("supplements")
+            .and_then(Value::as_array)
+            .map(|items| items.iter().map(EvsSupplement::from_hash).collect())
+            .unwrap_or_default();
         Ok(Self {
             kind,
             base,
@@ -216,16 +354,8 @@ impl EvsIdentifier {
             intl_org: read("intl_org"),
             year: read("year"),
             evs_type: read("evs_type"),
-            na_separator: read("na_separator"),
-            na_year: read("na_year"),
-            amd_separator: read("amd_separator"),
-            amd_kind: read("amd_kind"),
-            amd_number: read("amd_number"),
-            amd_year: read("amd_year"),
-            cor_separator: read("cor_separator"),
-            cor_kind: read("cor_kind"),
-            cor_number: read("cor_number"),
-            cor_year: read("cor_year"),
+            edition: read("edition"),
+            supplements,
         })
     }
 
@@ -253,6 +383,20 @@ impl EvsIdentifier {
         if let Some(evs_type) = &self.evs_type {
             object.insert("evs_type".into(), evs_type.clone().into());
         }
+        if let Some(edition) = &self.edition {
+            object.insert("edition".into(), edition.clone().into());
+        }
+        if !self.supplements.is_empty() {
+            object.insert(
+                "supplements".into(),
+                Value::Array(
+                    self.supplements
+                        .iter()
+                        .map(EvsSupplement::to_hash)
+                        .collect(),
+                ),
+            );
+        }
         if let Some(separator) = &self.separator {
             if separator != "-" {
                 object.insert("separator".into(), separator.clone().into());
@@ -261,30 +405,14 @@ impl EvsIdentifier {
         if let Some(language) = &self.language {
             object.insert("language".into(), language.clone().into());
         }
-        for (key, value) in [
-            ("na_separator", &self.na_separator),
-            ("na_year", &self.na_year),
-            ("amd_separator", &self.amd_separator),
-            ("amd_kind", &self.amd_kind),
-            ("amd_number", &self.amd_number),
-            ("amd_year", &self.amd_year),
-            ("cor_separator", &self.cor_separator),
-            ("cor_kind", &self.cor_kind),
-            ("cor_number", &self.cor_number),
-            ("cor_year", &self.cor_year),
-        ] {
-            if let Some(value) = value {
-                object.insert(key.into(), value.clone().into());
-            }
-        }
         if self.draft_prefix {
             object.insert("draft_prefix".into(), Value::Bool(true));
         }
         Value::Object(object)
     }
 
-    /// The canonical human: `pr?EVS<separator>body` plus the
-    /// supplements and the language tail.
+    /// The canonical human: `pr?EVS<separator>body`, the supplement
+    /// list in printed order, and the language tail.
     pub fn to_human(&self) -> String {
         let mut result = String::new();
         if self.draft_prefix {
@@ -293,31 +421,8 @@ impl EvsIdentifier {
         result.push_str("EVS");
         result.push_str(self.separator.as_deref().unwrap_or("-"));
         result.push_str(&self.body());
-        if let Some(separator) = &self.amd_separator {
-            result.push_str(separator);
-            result.push_str("AMD");
-            result.push_str(self.amd_number.as_deref().unwrap_or(""));
-            if let Some(year) = &self.amd_year {
-                result.push(':');
-                result.push_str(year);
-            }
-        }
-        if let Some(separator) = &self.cor_separator {
-            result.push_str(separator);
-            result.push_str(self.cor_kind.as_deref().unwrap_or("COR"));
-            result.push_str(self.cor_number.as_deref().unwrap_or(""));
-            if let Some(year) = &self.cor_year {
-                result.push(':');
-                result.push_str(year);
-            }
-        }
-        if let Some(separator) = &self.na_separator {
-            result.push_str(separator);
-            result.push_str("NA");
-            if let Some(year) = &self.na_year {
-                result.push(':');
-                result.push_str(year);
-            }
+        for supplement in &self.supplements {
+            result.push_str(&supplement.to_human());
         }
         if let Some(language) = &self.language {
             result.push(' ');
@@ -327,73 +432,62 @@ impl EvsIdentifier {
     }
 
     /// The URN: `urn:evs:` over the shape's segments, then the
-    /// supplements and the language.
+    /// supplement chain and the language.
     pub fn to_urn(&self) -> String {
-        let mut segments: Vec<String> = Vec::new();
+        let mut body = String::new();
         if self.draft_prefix {
-            segments.push("pr".to_string());
+            body.push_str("pr:");
         }
         if let Some(base) = &self.base {
             let adopted_urn = base.to_urn();
             const CEN_NAMESPACE: &str = "urn:cen:";
-            if let Some(rest) = adopted_urn.strip_prefix(CEN_NAMESPACE) {
-                segments.extend(rest.split(':').map(str::to_string));
-            } else {
-                segments.push(adopted_urn);
+            match adopted_urn.strip_prefix(CEN_NAMESPACE) {
+                Some(rest) => body.push_str(rest),
+                None => body.push_str(&adopted_urn),
             }
         } else if self.kind == InternationalAdoption {
-            segments.push(self.intl_org.as_deref().unwrap_or("").to_lowercase());
-            let number = self.number.clone().unwrap_or_default();
-            segments.push(match &self.part {
-                Some(part) => format!("{number}-{part}"),
-                None => number,
-            });
+            let org = self
+                .intl_org
+                .as_deref()
+                .unwrap_or("")
+                .to_lowercase()
+                .replace(['/', ' '], "-");
+            body.push_str(&org);
+            body.push(':');
+            body.push_str(self.number.as_deref().unwrap_or(""));
+            if let Some(part) = &self.part {
+                body.push_str(&format!("-{part}"));
+            }
+            if let Some(edition) = &self.edition {
+                body.push_str(&format!(":ed:{edition}"));
+            }
             if let Some(year) = &self.year {
-                segments.push(year.clone());
+                body.push_str(&format!(":{year}"));
             }
         } else {
             if let Some(evs_type) = &self.evs_type {
-                segments.push(evs_type.to_lowercase());
+                body.push_str(&evs_type.to_lowercase());
+                body.push(':');
             }
-            segments.push(self.number.clone().unwrap_or_default());
+            body.push_str(self.number.as_deref().unwrap_or(""));
+            if let Some(part) = &self.part {
+                body.push_str(&format!("-{part}"));
+            }
             if let Some(year) = &self.year {
-                segments.push(year.clone());
+                body.push_str(&format!(":{year}"));
             }
         }
-        if self.na_separator.is_some() {
-            segments.push("na".to_string());
-            if let Some(year) = &self.na_year {
-                segments.push(year.clone());
-            }
-        }
-        if self.amd_separator.is_some() {
-            if self.amd_separator.as_deref() == Some("+") {
-                segments.push("plus".to_string());
-            }
-            segments.push("amd".to_string());
-            if let Some(number) = &self.amd_number {
-                segments.push(number.clone());
-            }
-            if let Some(year) = &self.amd_year {
-                segments.push(year.clone());
-            }
-        }
-        if self.cor_separator.is_some() {
-            if self.cor_separator.as_deref() == Some("+") {
-                segments.push("plus".to_string());
-            }
-            segments.push("cor".to_string());
-            if let Some(number) = &self.cor_number {
-                segments.push(number.clone());
-            }
-            if let Some(year) = &self.cor_year {
-                segments.push(year.clone());
+        for supplement in &self.supplements {
+            for segment in supplement_urn_segments(supplement) {
+                body.push(':');
+                body.push_str(&segment);
             }
         }
         if let Some(language) = &self.language {
-            segments.push(language.clone());
+            body.push(':');
+            body.push_str(language);
         }
-        format!("urn:evs:{}", segments.join(":"))
+        format!("urn:evs:{body}")
     }
 
     /// The shape's body between the separator and the supplements.
@@ -414,6 +508,9 @@ impl EvsIdentifier {
                     body.push('-');
                     body.push_str(part);
                 }
+                if let Some(edition) = &self.edition {
+                    body.push_str(&format!(" ed.{edition}"));
+                }
                 if let Some(year) = &self.year {
                     body.push(':');
                     body.push_str(year);
@@ -427,6 +524,10 @@ impl EvsIdentifier {
                     body.push(' ');
                 }
                 body.push_str(self.number.as_deref().unwrap_or(""));
+                if let Some(part) = &self.part {
+                    body.push('-');
+                    body.push_str(part);
+                }
                 if let Some(year) = &self.year {
                     body.push(':');
                     body.push_str(year);
@@ -435,6 +536,36 @@ impl EvsIdentifier {
             }
         }
     }
+}
+
+/// One supplement's URN segments, in the urn's own vocabulary: the
+/// consolidation marker ("+A1" is "plus:amd:1"; the slash and space
+/// spellings carry no marker), the column word, the ordinal and the
+/// date. A kind outside the three families (the IS face) carries its own
+/// printed word rather than an amd/cor column it does not belong to.
+fn supplement_urn_segments(supplement: &EvsSupplement) -> Vec<String> {
+    let mut segments = Vec::new();
+    if supplement.national_annex() {
+        segments.push("na".to_string());
+    } else {
+        if supplement.separator.as_deref() == Some("+") {
+            segments.push("plus".to_string());
+        }
+        if supplement.corrigendum() {
+            segments.push("cor".to_string());
+        } else if supplement.amendment() {
+            segments.push("amd".to_string());
+        } else {
+            segments.push(supplement.kind.to_lowercase());
+        }
+        if let Some(number) = &supplement.number {
+            segments.push(number.clone());
+        }
+    }
+    if let Some(year) = &supplement.year {
+        segments.push(year.clone());
+    }
+    segments
 }
 
 /// The EVS-list supplement separator capture (`supp_plus` / `supp_slash`
@@ -446,6 +577,53 @@ fn supplement_separator(node: &Value) -> Option<&str> {
         }
     }
     None
+}
+
+/// The amendment words of the list and of the ETS face: the "A" of the
+/// CEN-style face and the "AMD" of the EVS spelling, which alone takes
+/// the space separator.
+fn build_amendment_supplement(amd: &Value) -> EvsSupplement {
+    EvsSupplement {
+        separator: supplement_separator(amd).map(str::to_string),
+        kind: optional_at(amd, "amd_kind").unwrap_or("AMD").to_string(),
+        number: optional_at(amd, "amd_number").map(str::to_string),
+        year: optional_at(amd, "amd_year").map(str::to_string),
+    }
+}
+
+/// One item of the run. The grammar binds every item as
+/// `{supplement: {<wrapper> => {…}}}`, where the wrapper names the face
+/// the item was read with: `evs_amd` (the AMD and A spellings), `evs_cor`
+/// (the COR and AC spellings), `is` (the IS face) or `na`.
+fn build_supplement(entry: &Value) -> Option<EvsSupplement> {
+    let item = entry.get("supplement").unwrap_or(entry);
+    if let Some(amd) = item.get("evs_amd") {
+        Some(build_amendment_supplement(amd))
+    } else if let Some(cor) = item.get("evs_cor") {
+        Some(EvsSupplement {
+            separator: supplement_separator(cor).map(str::to_string),
+            kind: optional_at(cor, "cor_kind").unwrap_or("COR").to_string(),
+            number: optional_at(cor, "cor_number").map(str::to_string),
+            year: optional_at(cor, "cor_year").map(str::to_string),
+        })
+    } else if let Some(is) = item.get("is") {
+        // "/IS1:2009" — the IS face ("EVS-EN 50131-1:2006/IS1:2009"). The
+        // printed word is neither COR nor AC, so the kind is the word
+        // itself and renders as captured.
+        Some(EvsSupplement {
+            separator: supplement_separator(is).map(str::to_string),
+            kind: "IS".to_string(),
+            number: optional_at(is, "is_number").map(str::to_string),
+            year: optional_at(is, "is_year").map(str::to_string),
+        })
+    } else {
+        item.get("na").map(|na| EvsSupplement {
+            separator: supplement_separator(na).map(str::to_string),
+            kind: "NA".to_string(),
+            number: None,
+            year: optional_at(na, "na_year").map(str::to_string),
+        })
+    }
 }
 
 fn empty(kind: EvsKind) -> EvsIdentifier {
@@ -460,22 +638,14 @@ fn empty(kind: EvsKind) -> EvsIdentifier {
         intl_org: None,
         year: None,
         evs_type: None,
-        na_separator: None,
-        na_year: None,
-        amd_separator: None,
-        amd_kind: None,
-        amd_number: None,
-        amd_year: None,
-        cor_separator: None,
-        cor_kind: None,
-        cor_number: None,
-        cor_year: None,
+        edition: None,
+        supplements: Vec::new(),
     }
 }
 
 #[cfg(test)]
 mod tests {
-    use super::EvsIdentifier;
+    use super::{EvsIdentifier, EvsSupplement};
     use serde_json::json;
 
     #[test]
@@ -523,6 +693,11 @@ mod tests {
         );
         assert_eq!(tr.to_human(), "EVS-TR 1:2019");
         assert_eq!(tr.to_urn(), "urn:evs:tr:1:2019");
+
+        let slash = EvsIdentifier::parse("EVS/TS 1:2025").expect("parse");
+        assert_eq!(slash.separator.as_deref(), Some("/"));
+        assert_eq!(slash.to_human(), "EVS/TS 1:2025");
+        assert_eq!(slash.to_urn(), "urn:evs:ts:1:2025");
     }
 
     #[test]
@@ -568,7 +743,10 @@ mod tests {
     #[test]
     fn the_supplements_render_and_chain_the_urn() {
         let na = EvsIdentifier::parse("EVS-EN 1993-1-1:2005+NA").expect("parse");
-        assert_eq!(na.to_hash()["na_separator"], json!("+"));
+        assert_eq!(
+            na.to_hash()["supplements"],
+            json!([{ "separator": "+", "kind": "NA" }])
+        );
         assert_eq!(na.to_human(), "EVS-EN 1993-1-1:2005+NA");
         assert_eq!(na.to_urn(), "urn:evs:en:1993-1-1:2005:na");
 
@@ -577,9 +755,58 @@ mod tests {
         assert_eq!(cor.to_urn(), "urn:evs:en:50581:2012:cor:2015");
 
         let amd = EvsIdentifier::parse("EVS-EN 71-1:2011 AMD1:2014").expect("parse");
-        assert_eq!(amd.to_hash()["amd_separator"], json!(" "));
+        assert_eq!(
+            amd.to_hash()["supplements"],
+            json!([{ "separator": " ", "kind": "AMD", "number": "1", "year": "2014" }])
+        );
         assert_eq!(amd.to_human(), "EVS-EN 71-1:2011 AMD1:2014");
         assert_eq!(amd.to_urn(), "urn:evs:en:71-1:2011:amd:1:2014");
+    }
+
+    #[test]
+    fn the_supplement_chain_keeps_the_printed_order() {
+        let id = EvsIdentifier::parse("EVS 807:2016+A1+A2:2022").expect("parse");
+        assert_eq!(
+            id.to_hash(),
+            json!({
+                "_type": "pubid:evs:estonian-standard",
+                "number": "807",
+                "separator": " ",
+                "supplements": [
+                    { "separator": "+", "kind": "A", "number": "1" },
+                    { "separator": "+", "kind": "A", "number": "2", "year": "2022" },
+                ],
+                "year": "2016",
+            })
+        );
+        assert_eq!(id.to_human(), "EVS 807:2016+A1+A2:2022");
+        assert_eq!(id.to_urn(), "urn:evs:807:2016:plus:amd:1:plus:amd:2:2022");
+
+        let interleaved =
+            EvsIdentifier::parse("EVS-EN 1993-1-4:2006+A1+NA+A2:2021").expect("parse");
+        assert_eq!(interleaved.to_human(), "EVS-EN 1993-1-4:2006+A1+NA+A2:2021");
+        assert_eq!(
+            interleaved.to_hash()["supplements"],
+            json!([
+                { "separator": "+", "kind": "NA" },
+                { "separator": "+", "kind": "A", "number": "2", "year": "2021" },
+            ])
+        );
+    }
+
+    #[test]
+    fn the_supplement_separator_is_spelling_only() {
+        let plus = EvsSupplement {
+            separator: Some("+".into()),
+            kind: "A".into(),
+            number: Some("1".into()),
+            year: None,
+        };
+        let slash = EvsSupplement {
+            separator: Some("/".into()),
+            ..plus.clone()
+        };
+        assert_eq!(plus, slash);
     }
 
     #[test]
@@ -611,6 +838,7 @@ mod tests {
             "EVS-TR 1:2019",
             "EVS-EN 16798-1:2019",
             "EVS-EN 1993-1-1:2005+NA:2010 et",
+            "EVS 807:2016+A1+A2:2022",
             "prEVS-EN 100:2026",
         ] {
             let id = EvsIdentifier::parse(spelling).expect(spelling);

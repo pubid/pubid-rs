@@ -566,6 +566,12 @@
       year: '2025'
     adopted_identifiers:
     - _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '14988'
+          year: '2017'
       identifiers:
       - _type: pubid:cencenelec:european-norm
         number: '14988'
