@@ -37,6 +37,7 @@ use serde_json::Value;
 use crate::artifact::eu_artifact;
 use crate::bound::{bound_str, optional_bound_str, optional_hash_str};
 use crate::error::{Error, Result};
+use crate::relation::EqualityIgnored;
 
 /// What concrete EU act class an identifier belongs to.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -138,6 +139,11 @@ pub struct EuIdentifier {
     /// used the other order than the render rule (`None` applies the
     /// default rule). Spelling, not identity.
     pub number_first: Option<bool>,
+    /// The ELI type subtype (`impl`, `del`, `financ`), from an ELI such
+    /// as `…/eli/reg_impl/2016/1356/oj`. The subtype shares the type's
+    /// numbering, so it is spelling, not identity (the reference's
+    /// `equality_ignored :subtype`); `to_eli` reads it back.
+    pub subtype: EqualityIgnored<Option<String>>,
 }
 
 impl EuIdentifier {
@@ -155,7 +161,8 @@ impl EuIdentifier {
     /// reference builder's cast over the raw captures.
     pub fn parse(input: &str) -> Result<Self> {
         let artifact = eu_artifact()?;
-        let bound = artifact.parse_and_bind(Self::ENTRY, input)?;
+        let (stripped, subtype) = strip_eli_subtype(input);
+        let bound = artifact.parse_and_bind(Self::ENTRY, &stripped)?;
 
         // CELEX and ELI fix the order; the canonical and long forms
         // give the two numbers and the pair rule reads them.
@@ -253,6 +260,7 @@ impl EuIdentifier {
             year: Some(year),
             family,
             number_first,
+            subtype: EqualityIgnored(subtype),
         })
     }
 
@@ -280,6 +288,7 @@ impl EuIdentifier {
             year: optional_hash_str(hash, "year").map(str::to_string),
             family: optional_hash_str(hash, "family").map(str::to_string),
             number_first,
+            subtype: EqualityIgnored(optional_hash_str(hash, "subtype").map(str::to_string)),
         })
     }
 
@@ -304,6 +313,9 @@ impl EuIdentifier {
         }
         if let Some(number_first) = self.number_first {
             object.insert("number_first".into(), Value::Bool(number_first));
+        }
+        if let Some(subtype) = &self.subtype.0 {
+            object.insert("subtype".into(), subtype.clone().into());
         }
         Value::Object(object)
     }
@@ -360,9 +372,13 @@ impl EuIdentifier {
 
     /// The ELI of the act as published in the Official Journal.
     pub fn to_eli(&self) -> String {
+        let eli = match self.subtype.0.as_deref() {
+            Some(subtype) => format!("{}_{}", self.kind.eli(), subtype),
+            None => self.kind.eli().to_string(),
+        };
         format!(
             "http://data.europa.eu/eli/{}/{}/{}/oj",
-            self.kind.eli(),
+            eli,
             self.year.as_deref().unwrap_or(""),
             self.number
         )
@@ -379,6 +395,49 @@ impl EuIdentifier {
             self.number
         )
     }
+}
+
+/// The ELI type subtype CELLAR gives each type: implementing and
+/// delegated acts of every type, and the financial regulation. The
+/// subtype shares the type's numbering (an implementing act is cited as
+/// its type's regulation), so it is spelling, not identity.
+fn eli_subtype(input: &str) -> Option<&str> {
+    let rest = input
+        .strip_prefix("http://data.europa.eu/eli/")
+        .or_else(|| input.strip_prefix("https://data.europa.eu/eli/"))?;
+    let (segment, _) = rest.split_once('/')?;
+    let (kind, subtype) = segment.split_once('_')?;
+    let allowed: &[&str] = match kind {
+        "reg" => &["impl", "del", "financ"],
+        "dir" | "dec" => &["impl", "del"],
+        _ => return None,
+    };
+    allowed.contains(&subtype).then_some(subtype)
+}
+
+/// The ELI input without its known subtype segment (`reg_impl/` →
+/// `reg/`), for the grammar, which knows only reg/dir/dec; an input
+/// with no known subtype is returned unchanged.
+fn strip_eli_subtype(input: &str) -> (String, Option<String>) {
+    let Some(subtype) = eli_subtype(input) else {
+        return (input.to_string(), None);
+    };
+    let Some(marker) = input.find("/eli/") else {
+        return (input.to_string(), None);
+    };
+    let head_len = marker + "/eli/".len();
+    let (segment, tail) = match input[head_len..].split_once('/') {
+        Some(split) => split,
+        None => return (input.to_string(), None),
+    };
+    let kind = segment
+        .split_once('_')
+        .map(|(kind, _)| kind)
+        .unwrap_or(segment);
+    (
+        format!("{}{}/{}", &input[..head_len], kind, tail),
+        Some(subtype.to_string()),
+    )
 }
 
 /// The default print rule: from 2015 every act prints
@@ -614,5 +673,38 @@ mod tests {
         }))
         .expect("from_hash");
         assert_eq!(id.to_human(), "EU Regulation 1227");
+    }
+
+    #[test]
+    fn the_eli_subtype_is_spelling_not_identity() {
+        let id =
+            EuIdentifier::parse("http://data.europa.eu/eli/dec_impl/2026/732/oj").expect("parse");
+        assert_eq!(id.kind, EuKind::Decision);
+        assert_eq!(id.number, "732");
+        assert_eq!(id.year.as_deref(), Some("2026"));
+        assert_eq!(id.subtype.0.as_deref(), Some("impl"));
+        assert_eq!(id.to_human(), "EU Decision 2026/732");
+        assert_eq!(
+            id.to_eli(),
+            "http://data.europa.eu/eli/dec_impl/2026/732/oj"
+        );
+        assert_eq!(id.to_urn(), "urn:eu:dec:2026:732");
+        // The subtype is equality-ignored: the same act as its plain print.
+        let plain = EuIdentifier::parse("EU Decision 2026/732").expect("parse");
+        assert_eq!(id, plain);
+        assert_eq!(
+            id.to_hash(),
+            json!({
+                "_type": "pubid:eu:decision",
+                "number": "732",
+                "year": "2026",
+                "subtype": "impl",
+            })
+        );
+        let rebuilt = EuIdentifier::from_hash(&id.to_hash()).expect("from_hash");
+        assert_eq!(rebuilt.to_hash(), id.to_hash());
+        assert_eq!(rebuilt.to_eli(), id.to_eli());
+        // An unknown subtype is not stripped, so the grammar rejects it.
+        assert!(EuIdentifier::parse("http://data.europa.eu/eli/reg_extra/2016/1356/oj").is_err());
     }
 }

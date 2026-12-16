@@ -78,6 +78,24 @@ fn apply_update_codes(input: &str) -> String {
     }
 }
 
+/// The parse-entry ingestion: the glued corrigendum spelling (`Cor.1`)
+/// rewrites onto the spaced face the grammar reads (`Cor. 1`) — the
+/// reference's `Ccsds::Parser.normalize_input`.
+fn normalize_corrigendum(input: &str) -> String {
+    let mut out = String::with_capacity(input.len() + 1);
+    let mut rest = input;
+    while let Some(index) = rest.find("Cor.") {
+        out.push_str(&rest[..index + 4]);
+        let tail = &rest[index + 4..];
+        if tail.as_bytes().first().is_some_and(u8::is_ascii_digit) {
+            out.push(' ');
+        }
+        rest = tail;
+    }
+    out.push_str(rest);
+    out
+}
+
 impl CcsdsIdentifier {
     /// The artifact entry the grammar exposes.
     pub const ENTRY: &'static str = "identifier";
@@ -86,7 +104,7 @@ impl CcsdsIdentifier {
     /// corrigenda onto the base.
     pub fn parse(input: &str) -> Result<Self> {
         let artifact = ccsds_artifact()?;
-        let normalized = apply_update_codes(input);
+        let normalized = normalize_corrigendum(&apply_update_codes(input));
         let bound = artifact.parse_and_bind(Self::ENTRY, &normalized)?;
         Ok(build(&bound))
     }
@@ -299,6 +317,15 @@ mod tests {
             spelled.to_urn().as_deref(),
             Some("urn:ccsds:320.0-B-1-S:cor.1")
         );
+    }
+
+    #[test]
+    fn the_glued_corrigendum_reads_as_the_spaced_face() {
+        let glued = CcsdsIdentifier::parse("CCSDS 231.0-B-4 Cor.1").expect("parse");
+        let spaced = CcsdsIdentifier::parse("CCSDS 231.0-B-4 Cor. 1").expect("parse");
+        assert_eq!(glued.kind, CcsdsKind::Corrigendum);
+        assert_eq!(glued.to_human(), "CCSDS 231.0-B-4 Cor. 1");
+        assert_eq!(glued.to_hash(), spaced.to_hash());
     }
 
     #[test]

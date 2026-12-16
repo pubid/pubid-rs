@@ -77,6 +77,7 @@
       month: '08'
   representations:
     human: ETSI ETS 300 012/C1 ed.1 (1993-08)
+    urn: urn:etsi:ets:300 012:ed.1:1993-08
   style: v3
 - id: etsi.corrigendum.3070
   identifier:
@@ -367,6 +368,7 @@
       month: '08'
   representations:
     human: ETSI ETS 300 141-1/C1 ed.1 (1993-08)
+    urn: urn:etsi:ets:300 141-1:ed.1:1993-08
   style: v3
 - id: etsi.corrigendum.3250
   identifier:
@@ -402,6 +404,7 @@
       month: '09'
   representations:
     human: ETSI ETS 300 182-1/C1 ed.1 (1993-09)
+    urn: urn:etsi:ets:300 182-1:ed.1:1993-09
   style: v3
 - id: etsi.corrigendum.3306
   identifier:
@@ -435,6 +438,7 @@
       month: '09'
   representations:
     human: ETSI ETS 300 184/C1 ed.1 (1993-09)
+    urn: urn:etsi:ets:300 184:ed.1:1993-09
   style: v3
 - id: etsi.corrigendum.3318
   identifier:
@@ -452,6 +456,7 @@
       month: '09'
   representations:
     human: ETSI ETS 300 185-1/C1 ed.1 (1993-09)
+    urn: urn:etsi:ets:300 185-1:ed.1:1993-09
   style: v3
 - id: etsi.corrigendum.3319
   identifier:
@@ -773,6 +778,7 @@
       month: '08'
   representations:
     human: ETSI I-ETS 300 022/C1 ed.1 (1993-08)
+    urn: urn:etsi:i-ets:300 022:ed.1:1993-08
   style: v3
 - id: etsi.corrigendum.5163
   identifier:

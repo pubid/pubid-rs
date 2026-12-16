@@ -1,5 +1,39 @@
 ---
-- id: evs.national_adoption.0005
+- id: evs.national_adoption.0006
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '8'
+      base:
+        _type: pubid:cencenelec:consolidated-identifier
+        relations:
+        - type: consolidates
+          targets:
+          - _type: pubid:cencenelec:european-norm
+            number: '13480'
+            part: '2'
+            year: '2017'
+        identifiers:
+        - _type: pubid:cencenelec:european-norm
+          number: '13480'
+          part: '2'
+          year: '2017'
+        - _type: pubid:cencenelec:amendment
+          number: '1'
+        - _type: pubid:cencenelec:amendment
+          number: '2'
+        - _type: pubid:cencenelec:amendment
+          number: '3'
+        - _type: pubid:cencenelec:amendment
+          number: '7'
+          year: '2020'
+      year: '2021'
+  representations:
+    human: EVS-EN 13480-2:2017+A1+A2+A3+A7:2020/A8:2021
+    urn: urn:evs:en:13480-2:2017:plus:amd:1:plus:amd:2:plus:amd:3:plus:amd:7:2020:amd:8:2021
+  style: v3
+- id: evs.national_adoption.0007
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -11,10 +45,7 @@
     human: EVS-EN 16798-1:2019
     urn: urn:evs:en:16798-1:2019
   style: v3
-  non_normalized_aliases:
-  - spelling: EVS-EN TS 16798-1:2019
-    style: v3
-- id: evs.national_adoption.0006
+- id: evs.national_adoption.0008
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -25,7 +56,7 @@
     human: EVS-EN 18216:2026
     urn: urn:evs:en:18216:2026
   style: v3
-- id: evs.national_adoption.0007
+- id: evs.national_adoption.0009
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -37,7 +68,7 @@
     human: EVS-EN 18216:2026 et
     urn: urn:evs:en:18216:2026:et
   style: v3
-- id: evs.national_adoption.0008
+- id: evs.national_adoption.0010
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -48,7 +79,7 @@
     human: EVS-EN 18219:2026
     urn: urn:evs:en:18219:2026
   style: v3
-- id: evs.national_adoption.0009
+- id: evs.national_adoption.0011
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -59,7 +90,7 @@
     human: EVS-EN 18220:2026
     urn: urn:evs:en:18220:2026
   style: v3
-- id: evs.national_adoption.0010
+- id: evs.national_adoption.0012
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -70,7 +101,7 @@
     human: EVS-EN 18221:2026
     urn: urn:evs:en:18221:2026
   style: v3
-- id: evs.national_adoption.0011
+- id: evs.national_adoption.0013
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -81,7 +112,7 @@
     human: EVS-EN 18222:2026
     urn: urn:evs:en:18222:2026
   style: v3
-- id: evs.national_adoption.0012
+- id: evs.national_adoption.0014
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -92,47 +123,24 @@
     human: EVS-EN 18223:2026
     urn: urn:evs:en:18223:2026
   style: v3
-- id: evs.national_adoption.0013
-  identifier:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1993'
-      part: 1-1
-      year: '2005'
-    na_separator: "+"
-  representations:
-    human: EVS-EN 1993-1-1:2005+NA
-    urn: urn:evs:en:1993-1-1:2005:na
-  style: v3
-- id: evs.national_adoption.0014
-  identifier:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1993'
-      part: 1-1
-      year: '2005'
-    na_separator: "+"
-    na_year: '2010'
-  representations:
-    human: EVS-EN 1993-1-1:2005+NA:2010
-    urn: urn:evs:en:1993-1-1:2005:na:2010
-  style: v3
 - id: evs.national_adoption.0015
   identifier:
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
-      number: '1993'
-      part: 1-1
+      number: '1992'
+      part: 1-2
       year: '2005'
-    language: et
-    na_separator: "+"
-    na_year: '2010'
+    supplements:
+    - separator: "+"
+      kind: NA
+    - separator: "+"
+      kind: A
+      number: '1'
+      year: '2019'
   representations:
-    human: EVS-EN 1993-1-1:2005+NA:2010 et
-    urn: urn:evs:en:1993-1-1:2005:na:2010:et
+    human: EVS-EN 1992-1-2:2005+NA+A1:2019
+    urn: urn:evs:en:1992-1-2:2005:na:plus:amd:1:2019
   style: v3
 - id: evs.national_adoption.0016
   identifier:
@@ -142,12 +150,92 @@
       number: '1993'
       part: 1-1
       year: '2005'
-    na_separator: "/"
+    supplements:
+    - separator: "+"
+      kind: NA
+  representations:
+    human: EVS-EN 1993-1-1:2005+NA
+    urn: urn:evs:en:1993-1-1:2005:na
+  style: v3
+- id: evs.national_adoption.0017
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1993'
+      part: 1-1
+      year: '2005'
+    supplements:
+    - separator: "+"
+      kind: NA
+      year: '2010'
+  representations:
+    human: EVS-EN 1993-1-1:2005+NA:2010
+    urn: urn:evs:en:1993-1-1:2005:na:2010
+  style: v3
+- id: evs.national_adoption.0018
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1993'
+      part: 1-1
+      year: '2005'
+    language: et
+    supplements:
+    - separator: "+"
+      kind: NA
+      year: '2010'
+  representations:
+    human: EVS-EN 1993-1-1:2005+NA:2010 et
+    urn: urn:evs:en:1993-1-1:2005:na:2010:et
+  style: v3
+- id: evs.national_adoption.0019
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1993'
+      part: 1-1
+      year: '2005'
+    supplements:
+    - separator: "/"
+      kind: NA
   representations:
     human: EVS-EN 1993-1-1:2005/NA
     urn: urn:evs:en:1993-1-1:2005:na
   style: v3
-- id: evs.national_adoption.0017
+- id: evs.national_adoption.0020
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '1993'
+          part: 1-4
+          year: '2006'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '1993'
+        part: 1-4
+        year: '2006'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+    supplements:
+    - separator: "+"
+      kind: NA
+    - separator: "+"
+      kind: A
+      number: '2'
+      year: '2021'
+  representations:
+    human: EVS-EN 1993-1-4:2006+A1+NA+A2:2021
+    urn: urn:evs:en:1993-1-4:2006:plus:amd:1:na:plus:amd:2:2021
+  style: v3
+- id: evs.national_adoption.0021
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -160,7 +248,7 @@
     human: EVS-EN 301 406-1 V3.2.1:2026
     urn: urn:evs:en:301 406-1:2026
   style: v3
-- id: evs.national_adoption.0018
+- id: evs.national_adoption.0022
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -173,25 +261,32 @@
     human: EVS-EN 302 326-2 V2.2.1:2026
     urn: urn:evs:en:302 326-2:2026
   style: v3
-- id: evs.national_adoption.0019
+- id: evs.national_adoption.0023
   identifier:
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
       number: '50581'
       year: '2012'
-    cor_separator: " "
-    cor_kind: AC
-    cor_year: '2015'
+    supplements:
+    - separator: " "
+      kind: AC
+      year: '2015'
   representations:
     human: EVS-EN 50581:2012 AC:2015
     urn: urn:evs:en:50581:2012:cor:2015
   style: v3
-- id: evs.national_adoption.0020
+- id: evs.national_adoption.0024
   identifier:
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '50581'
+          year: '2012'
       identifiers:
       - _type: pubid:cencenelec:european-norm
         number: '50581'
@@ -202,35 +297,37 @@
     human: EVS-EN 50581:2012+AC:2015
     urn: urn:evs:en:50581:2012:plus:cor:2015
   style: v3
-- id: evs.national_adoption.0021
+- id: evs.national_adoption.0025
   identifier:
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
       number: '50581'
       year: '2012'
-    cor_separator: "+"
-    cor_kind: COR
-    cor_year: '2015'
+    supplements:
+    - separator: "+"
+      kind: COR
+      year: '2015'
   representations:
     human: EVS-EN 50581:2012+COR:2015
     urn: urn:evs:en:50581:2012:plus:cor:2015
   style: v3
-- id: evs.national_adoption.0022
+- id: evs.national_adoption.0026
   identifier:
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
       number: '50581'
       year: '2012'
-    cor_separator: "/"
-    cor_kind: COR
-    cor_year: '2015'
+    supplements:
+    - separator: "/"
+      kind: COR
+      year: '2015'
   representations:
     human: EVS-EN 50581:2012/COR:2015
     urn: urn:evs:en:50581:2012:cor:2015
   style: v3
-- id: evs.national_adoption.0023
+- id: evs.national_adoption.0027
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -238,19 +335,27 @@
       number: '71'
       part: '1'
       year: '2011'
-    amd_separator: " "
-    amd_kind: AMD
-    amd_number: '1'
-    amd_year: '2014'
+    supplements:
+    - separator: " "
+      kind: AMD
+      number: '1'
+      year: '2014'
   representations:
     human: EVS-EN 71-1:2011 AMD1:2014
     urn: urn:evs:en:71-1:2011:amd:1:2014
   style: v3
-- id: evs.national_adoption.0024
+- id: evs.national_adoption.0028
   identifier:
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '71'
+          part: '1'
+          year: '2011'
       identifiers:
       - _type: pubid:cencenelec:european-norm
         number: '71'
@@ -263,7 +368,7 @@
     human: EVS-EN 71-1:2011+A1:2014
     urn: urn:evs:en:71-1:2011:plus:amd:1:2014
   style: v3
-- id: evs.national_adoption.0025
+- id: evs.national_adoption.0029
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -279,7 +384,7 @@
     human: EVS-EN 71-1:2011/A1:2014
     urn: urn:evs:en:71-1:2011:amd:1:2014
   style: v3
-- id: evs.national_adoption.0026
+- id: evs.national_adoption.0030
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -294,7 +399,23 @@
     human: EVS-EN IEC 61000-4-30:2026
     urn: urn:evs:en:iec:61000-4-30:2026
   style: v3
-- id: evs.national_adoption.0027
+- id: evs.national_adoption.0031
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:corrigendum
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '13485'
+          year: '2016'
+      year: '2018'
+  representations:
+    human: EVS-EN ISO 13485:2016/AC:2018
+    urn: urn:evs:en:iso:13485:2016:cor:2018
+  style: v3
+- id: evs.national_adoption.0032
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -307,7 +428,7 @@
     human: EVS-EN ISO 14001:2026
     urn: urn:evs:en:iso:14001:2026
   style: v3
-- id: evs.national_adoption.0028
+- id: evs.national_adoption.0033
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -324,7 +445,7 @@
     human: EVS-EN ISO 9001:2015/A1:2024
     urn: urn:evs:en:iso:9001:2015:amd:1:2024
   style: v3
-- id: evs.national_adoption.0029
+- id: evs.national_adoption.0034
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -339,7 +460,7 @@
     human: EVS-EN ISO/IEC 27017:2026
     urn: urn:evs:en:iso-iec:27017:2026
   style: v3
-- id: evs.national_adoption.0030
+- id: evs.national_adoption.0035
   identifier:
     _type: pubid:evs:national-adoption
     base:
@@ -354,7 +475,89 @@
     human: EVS-EN ISO/IEC 27701:2025
     urn: urn:evs:en:iso-iec:27701:2025
   style: v3
-- id: evs.national_adoption.0035
+- id: evs.national_adoption.0036
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:harmonization-document
+      number: '120'
+      year: '2003'
+      sheet: '1'
+  representations:
+    human: EVS-HD 120 S1:2003
+    urn: urn:evs:hd:120:sheet:1:2003
+  style: v3
+- id: evs.national_adoption.0037
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:harmonization-document
+      number: '138'
+      year: '2003'
+      sheet: '2'
+  representations:
+    human: EVS-HD 138 S2:2003
+    urn: urn:evs:hd:138:sheet:2:2003
+  style: v3
+- id: evs.national_adoption.0038
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:harmonization-document
+      number: '21'
+      part: '11'
+      year: '2001'
+      sheet: '1'
+      part_separator: "."
+  representations:
+    human: EVS-HD 21.11 S1:2001
+    urn: urn:evs:hd:21-11:sheet:1:2001
+  style: v3
+- id: evs.national_adoption.0039
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:harmonization-document
+        number: '21'
+        part: '11'
+        year: '2001'
+        sheet: '1'
+        part_separator: "."
+      year: '2003'
+  representations:
+    human: EVS-HD 21.11 S1:2001/A1:2003
+    urn: urn:evs:hd:21-11:sheet:1:2001:amd:1:2003
+  style: v3
+- id: evs.national_adoption.0040
+  identifier:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:harmonization-document
+          number: '60364'
+          part: 4-42
+          year: '2011'
+      identifiers:
+      - _type: pubid:cencenelec:harmonization-document
+        number: '60364'
+        part: 4-42
+        year: '2011'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+      - _type: pubid:cencenelec:amendment
+        number: '11'
+        year: '2021'
+  representations:
+    human: EVS-HD 60364-4-42:2011+A1+A11:2021
+    urn: urn:evs:hd:60364-4-42:2011:plus:amd:1:plus:amd:11:2021
+  style: v3
+- id: evs.national_adoption.0053
   identifier:
     _type: pubid:evs:national-adoption
     base:

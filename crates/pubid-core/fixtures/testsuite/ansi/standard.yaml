@@ -1586,598 +1586,6 @@
 - id: ansi.standard.0133
   identifier:
     _type: pubid:ansi:standard
-    number: Y32.9
-    year: '1972'
-    publisher:
-      body: ANSI
-    date_separator: "-"
-  representations:
-    human: ANSI Y32.9-1972
-    urn: urn:ansi:Y32.9:1972
-  style: v3
-- id: ansi.standard.0134
-  identifier:
-    _type: pubid:ansi:standard
-    number: B16.5
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: ASME
-  representations:
-    human: ANSI/ASME B16.5
-    urn: urn:ansi-asme:B16.5
-  style: v3
-- id: ansi.standard.0135
-  identifier:
-    _type: pubid:ansi:standard
-    number: E1527
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: ASTM
-  representations:
-    human: ANSI/ASTM E1527
-    urn: urn:ansi-astm:E1527
-  style: v3
-- id: ansi.standard.0136
-  identifier:
-    _type: pubid:ansi:standard
-    number: '60601'
-    part: '1'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEC
-  representations:
-    human: ANSI/IEC 60601-1
-    urn: urn:ansi-iec:60601:-1
-  style: v3
-- id: ansi.standard.0137
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1'
-    year: '1986'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1-1986
-    urn: urn:ansi-ieee:1:1986
-  style: v3
-- id: ansi.standard.0138
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1000'
-    year: '1987'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1000-1987
-    urn: urn:ansi-ieee:1000:1987
-  style: v3
-- id: ansi.standard.0139
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1001'
-    year: '1988'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1001-1988
-    urn: urn:ansi-ieee:1001:1988
-  style: v3
-- id: ansi.standard.0140
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1004'
-    year: '1987'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1004-1987
-    urn: urn:ansi-ieee:1004:1987
-  style: v3
-- id: ansi.standard.0141
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1008'
-    year: '1987'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1008-1987
-    urn: urn:ansi-ieee:1008:1987
-  style: v3
-- id: ansi.standard.0142
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1010'
-    year: '1987'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1010-1987
-    urn: urn:ansi-ieee:1010:1987
-  style: v3
-- id: ansi.standard.0143
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1014'
-    year: '1987'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1014-1987
-    urn: urn:ansi-ieee:1014:1987
-  style: v3
-- id: ansi.standard.0144
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1021'
-    year: '1988'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1021-1988
-    urn: urn:ansi-ieee:1021:1988
-  style: v3
-- id: ansi.standard.0145
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1030'
-    year: '1987'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1030-1987
-    urn: urn:ansi-ieee:1030:1987
-  style: v3
-- id: ansi.standard.0146
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1035'
-    year: '1989'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1035-1989
-    urn: urn:ansi-ieee:1035:1989
-  style: v3
-- id: ansi.standard.0147
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1042'
-    year: '1987'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1042-1987
-    urn: urn:ansi-ieee:1042:1987
-  style: v3
-- id: ansi.standard.0148
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1051'
-    year: '1988'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1051-1988
-    urn: urn:ansi-ieee:1051:1988
-  style: v3
-- id: ansi.standard.0149
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1070'
-    year: '1988'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1070-1988
-    urn: urn:ansi-ieee:1070:1988
-  style: v3
-- id: ansi.standard.0150
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1076'
-    year: '1993'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1076-1993
-    urn: urn:ansi-ieee:1076:1993
-  style: v3
-- id: ansi.standard.0151
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1084'
-    year: '1986'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1084-1986
-    urn: urn:ansi-ieee:1084:1986
-  style: v3
-- id: ansi.standard.0152
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1096'
-    year: '1988'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1096-1988
-    urn: urn:ansi-ieee:1096:1988
-  style: v3
-- id: ansi.standard.0153
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1101'
-    year: '1987'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1101-1987
-    urn: urn:ansi-ieee:1101:1987
-  style: v3
-- id: ansi.standard.0154
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1106'
-    year: '1987'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1106-1987
-    urn: urn:ansi-ieee:1106:1987
-  style: v3
-- id: ansi.standard.0155
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1122'
-    year: '1987'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1122-1987
-    urn: urn:ansi-ieee:1122:1987
-  style: v3
-- id: ansi.standard.0156
-  identifier:
-    _type: pubid:ansi:standard
-    number: '113'
-    year: '1985'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 113-1985
-    urn: urn:ansi-ieee:113:1985
-  style: v3
-- id: ansi.standard.0157
-  identifier:
-    _type: pubid:ansi:standard
-    number: '1131'
-    year: '1987'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 1131-1987
-    urn: urn:ansi-ieee:1131:1987
-  style: v3
-- id: ansi.standard.0158
-  identifier:
-    _type: pubid:ansi:standard
-    number: '116'
-    year: '1975'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 116-1975
-    urn: urn:ansi-ieee:116:1975
-  style: v3
-- id: ansi.standard.0159
-  identifier:
-    _type: pubid:ansi:standard
-    number: '152'
-    year: '1953'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 152-1953
-    urn: urn:ansi-ieee:152:1953
-  style: v3
-- id: ansi.standard.0160
-  identifier:
-    _type: pubid:ansi:standard
-    number: '275'
-    year: '1981'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 275-1981
-    urn: urn:ansi-ieee:275:1981
-  style: v3
-- id: ansi.standard.0161
-  identifier:
-    _type: pubid:ansi:standard
-    number: '450'
-    year: '1980'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 450-1980
-    urn: urn:ansi-ieee:450:1980
-  style: v3
-- id: ansi.standard.0162
-  identifier:
-    _type: pubid:ansi:standard
-    number: 802.1b
-    year: '1995'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 802.1b-1995
-    urn: urn:ansi-ieee:802.1b:1995
-  style: v3
-- id: ansi.standard.0163
-  identifier:
-    _type: pubid:ansi:standard
-    number: 802.3j
-    year: '1993'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE 802.3j-1993
-    urn: urn:ansi-ieee:802.3j:1993
-  style: v3
-- id: ansi.standard.0164
-  identifier:
-    _type: pubid:ansi:standard
-    number: C37.012
-    year: '1979'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE C37.012-1979
-    urn: urn:ansi-ieee:C37.012:1979
-  style: v3
-- id: ansi.standard.0165
-  identifier:
-    _type: pubid:ansi:standard
-    number: C37.1
-    year: '1979'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE C37.1-1979
-    urn: urn:ansi-ieee:C37.1:1979
-  style: v3
-- id: ansi.standard.0166
-  identifier:
-    _type: pubid:ansi:standard
-    number: C37.101
-    year: '1985'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE C37.101-1985
-    urn: urn:ansi-ieee:C37.101:1985
-  style: v3
-- id: ansi.standard.0167
-  identifier:
-    _type: pubid:ansi:standard
-    number: C37.14
-    year: '1979'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE C37.14-1979
-    urn: urn:ansi-ieee:C37.14:1979
-  style: v3
-- id: ansi.standard.0168
-  identifier:
-    _type: pubid:ansi:standard
-    number: C37.60
-    year: '1981'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE C37.60-1981
-    urn: urn:ansi-ieee:C37.60:1981
-  style: v3
-- id: ansi.standard.0169
-  identifier:
-    _type: pubid:ansi:standard
-    number: C37.95
-    year: '1973'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE C37.95-1973
-    urn: urn:ansi-ieee:C37.95:1973
-  style: v3
-- id: ansi.standard.0170
-  identifier:
-    _type: pubid:ansi:standard
-    number: C57.12.00
-    year: '1980'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE C57.12.00-1980
-    urn: urn:ansi-ieee:C57.12.00:1980
-  style: v3
-- id: ansi.standard.0171
-  identifier:
-    _type: pubid:ansi:standard
-    number: C57.98
-    year: '1986'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE C57.98-1986
-    urn: urn:ansi-ieee:C57.98:1986
-  style: v3
-- id: ansi.standard.0172
-  identifier:
-    _type: pubid:ansi:standard
-    number: C62.32
-    year: '1981'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE C62.32-1981
-    urn: urn:ansi-ieee:C62.32:1981
-  style: v3
-- id: ansi.standard.0173
-  identifier:
-    _type: pubid:ansi:standard
-    number: C67.92
-    year: '1987'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: IEEE
-    date_separator: "-"
-  representations:
-    human: ANSI/IEEE C67.92-1987
-    urn: urn:ansi-ieee:C67.92:1987
-  style: v3
-- id: ansi.standard.0174
-  identifier:
-    _type: pubid:ansi:standard
-    number: '9899'
-    year: '1990'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: ISO
-  representations:
-    human: ANSI/ISO 9899:1990
-    urn: urn:ansi-iso:9899:1990
-  style: v3
-- id: ansi.standard.0175
-  identifier:
-    _type: pubid:ansi:standard
-    number: J1939
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: SAE
-  representations:
-    human: ANSI/SAE J1939
-    urn: urn:ansi-sae:J1939
-  style: v3
-- id: ansi.standard.0176
-  identifier:
-    _type: pubid:ansi:standard
     number: X9.62
     year: '2005'
     publisher:
@@ -2187,7 +1595,7 @@
     human: ANSI X9.62-2005
     urn: urn:ansi:X9.62:2005
   style: v3
-- id: ansi.standard.0177
+- id: ansi.standard.0134
   identifier:
     _type: pubid:ansi:standard
     number: X9.8
@@ -2199,7 +1607,7 @@
     human: ANSI X9.8-1:2007
     urn: urn:ansi:X9.8:-1:2007
   style: v3
-- id: ansi.standard.0178
+- id: ansi.standard.0135
   identifier:
     _type: pubid:ansi:standard
     number: X9.95
@@ -2211,7 +1619,59 @@
     human: ANSI X9.95-2022
     urn: urn:ansi:X9.95:2022
   style: v3
-- id: ansi.standard.0179
+- id: ansi.standard.0136
+  identifier:
+    _type: pubid:ansi:standard
+    number: Y32.9
+    year: '1972'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  representations:
+    human: ANSI Y32.9-1972
+    urn: urn:ansi:Y32.9:1972
+  style: v3
+- id: ansi.standard.0137
+  identifier:
+    _type: pubid:ansi:standard
+    number: Z535.1
+    year: '2022'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  representations:
+    human: ANSI Z535.1-2022
+    urn: urn:ansi:Z535.1:2022
+  style: v3
+- id: ansi.standard.0138
+  identifier:
+    _type: pubid:ansi:standard
+    number: ST79
+    year: '2017'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: AAMI
+  representations:
+    human: ANSI/AAMI ST79:2017
+    urn: urn:ansi-aami:ST79:2017
+  style: v3
+- id: ansi.standard.0139
+  identifier:
+    _type: pubid:ansi:standard
+    number: '8.1'
+    year: '2014'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: ANS
+    date_separator: "-"
+    number_separator: "-"
+  representations:
+    human: ANSI/ANS-8.1-2014
+    urn: urn:ansi-ans:8.1:2014
+  style: v3
+- id: ansi.standard.0140
   identifier:
     _type: pubid:ansi:standard
     number: X9.95
@@ -2225,63 +1685,7 @@
     human: ANSI/ASC X9.95-2022
     urn: urn:ansi-asc:X9.95:2022
   style: v3
-- id: ansi.standard.0180
-  identifier:
-    _type: pubid:ansi:standard
-    number: '359'
-    year: '2004'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: INCITS
-    date_separator: "-"
-  representations:
-    human: ANSI/INCITS 359-2004
-    urn: urn:ansi-incits:359:2004
-  style: v3
-- id: ansi.standard.0181
-  identifier:
-    _type: pubid:ansi:standard
-    number: '154'
-    year: '1988'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: INCITS
-    date_separator: "-"
-  representations:
-    human: ANSI/INCITS 154-1988
-    urn: urn:ansi-incits:154:1988
-  style: v3
-- id: ansi.standard.0182
-  identifier:
-    _type: pubid:ansi:standard
-    number: Z39.88
-    year: '2004'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: NISO
-    date_separator: "-"
-  representations:
-    human: ANSI/NISO Z39.88-2004
-    urn: urn:ansi-niso:Z39.88:2004
-  style: v3
-- id: ansi.standard.0183
-  identifier:
-    _type: pubid:ansi:standard
-    number: Z39.50
-    year: '2003'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: NISO
-    date_separator: "-"
-  representations:
-    human: ANSI/NISO Z39.50-2003
-    urn: urn:ansi-niso:Z39.50:2003
-  style: v3
-- id: ansi.standard.0184
+- id: ansi.standard.0141
   identifier:
     _type: pubid:ansi:standard
     number: '90.1'
@@ -2295,7 +1699,7 @@
     human: ANSI/ASHRAE 90.1-2019
     urn: urn:ansi-ashrae:90.1:2019
   style: v3
-- id: ansi.standard.0185
+- id: ansi.standard.0142
   identifier:
     _type: pubid:ansi:standard
     number: '90.1'
@@ -2310,35 +1714,45 @@
     human: ANSI/ASHRAE/IES 90.1-2019
     urn: urn:ansi-ashrae-ies:90.1:2019
   style: v3
-- id: ansi.standard.0186
+- id: ansi.standard.0143
   identifier:
     _type: pubid:ansi:standard
-    number: '94'
-    year: '2023'
+    number: B16.5
     publisher:
       body: ANSI
     copublishers:
-    - body: UL
-    date_separator: "-"
+    - body: ASME
   representations:
-    human: ANSI/UL 94-2023
-    urn: urn:ansi-ul:94:2023
+    human: ANSI/ASME B16.5
+    urn: urn:ansi-asme:B16.5
   style: v3
-- id: ansi.standard.0187
+- id: ansi.standard.0144
   identifier:
     _type: pubid:ansi:standard
-    number: '1449'
-    year: '2021'
+    number: Z359.1
+    year: '2020'
     publisher:
       body: ANSI
     copublishers:
-    - body: UL
+    - body: ASSP
     date_separator: "-"
   representations:
-    human: ANSI/UL 1449-2021
-    urn: urn:ansi-ul:1449:2021
+    human: ANSI/ASSP Z359.1-2020
+    urn: urn:ansi-assp:Z359.1:2020
   style: v3
-- id: ansi.standard.0188
+- id: ansi.standard.0145
+  identifier:
+    _type: pubid:ansi:standard
+    number: E1527
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: ASTM
+  representations:
+    human: ANSI/ASTM E1527
+    urn: urn:ansi-astm:E1527
+  style: v3
+- id: ansi.standard.0146
   identifier:
     _type: pubid:ansi:standard
     number: E1527
@@ -2352,18 +1766,608 @@
     human: ANSI/ASTM E1527-2013
     urn: urn:ansi-astm:E1527:2013
   style: v3
-- id: ansi.standard.0189
+- id: ansi.standard.0147
   identifier:
     _type: pubid:ansi:standard
-    number: ST79
-    year: '2017'
+    number: '60601'
+    part: '1'
     publisher:
       body: ANSI
     copublishers:
-    - body: AAMI
+    - body: IEC
   representations:
-    human: ANSI/AAMI ST79:2017
-    urn: urn:ansi-aami:ST79:2017
+    human: ANSI/IEC 60601-1
+    urn: urn:ansi-iec:60601:-1
+  style: v3
+- id: ansi.standard.0148
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1'
+    year: '1986'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1-1986
+    urn: urn:ansi-ieee:1:1986
+  style: v3
+- id: ansi.standard.0149
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1000'
+    year: '1987'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1000-1987
+    urn: urn:ansi-ieee:1000:1987
+  style: v3
+- id: ansi.standard.0150
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1001'
+    year: '1988'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1001-1988
+    urn: urn:ansi-ieee:1001:1988
+  style: v3
+- id: ansi.standard.0151
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1004'
+    year: '1987'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1004-1987
+    urn: urn:ansi-ieee:1004:1987
+  style: v3
+- id: ansi.standard.0152
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1008'
+    year: '1987'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1008-1987
+    urn: urn:ansi-ieee:1008:1987
+  style: v3
+- id: ansi.standard.0153
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1010'
+    year: '1987'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1010-1987
+    urn: urn:ansi-ieee:1010:1987
+  style: v3
+- id: ansi.standard.0154
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1014'
+    year: '1987'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1014-1987
+    urn: urn:ansi-ieee:1014:1987
+  style: v3
+- id: ansi.standard.0155
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1021'
+    year: '1988'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1021-1988
+    urn: urn:ansi-ieee:1021:1988
+  style: v3
+- id: ansi.standard.0156
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1030'
+    year: '1987'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1030-1987
+    urn: urn:ansi-ieee:1030:1987
+  style: v3
+- id: ansi.standard.0157
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1035'
+    year: '1989'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1035-1989
+    urn: urn:ansi-ieee:1035:1989
+  style: v3
+- id: ansi.standard.0158
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1042'
+    year: '1987'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1042-1987
+    urn: urn:ansi-ieee:1042:1987
+  style: v3
+- id: ansi.standard.0159
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1051'
+    year: '1988'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1051-1988
+    urn: urn:ansi-ieee:1051:1988
+  style: v3
+- id: ansi.standard.0160
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1070'
+    year: '1988'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1070-1988
+    urn: urn:ansi-ieee:1070:1988
+  style: v3
+- id: ansi.standard.0161
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1076'
+    year: '1993'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1076-1993
+    urn: urn:ansi-ieee:1076:1993
+  style: v3
+- id: ansi.standard.0162
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1084'
+    year: '1986'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1084-1986
+    urn: urn:ansi-ieee:1084:1986
+  style: v3
+- id: ansi.standard.0163
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1096'
+    year: '1988'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1096-1988
+    urn: urn:ansi-ieee:1096:1988
+  style: v3
+- id: ansi.standard.0164
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1101'
+    year: '1987'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1101-1987
+    urn: urn:ansi-ieee:1101:1987
+  style: v3
+- id: ansi.standard.0165
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1106'
+    year: '1987'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1106-1987
+    urn: urn:ansi-ieee:1106:1987
+  style: v3
+- id: ansi.standard.0166
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1122'
+    year: '1987'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1122-1987
+    urn: urn:ansi-ieee:1122:1987
+  style: v3
+- id: ansi.standard.0167
+  identifier:
+    _type: pubid:ansi:standard
+    number: '113'
+    year: '1985'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 113-1985
+    urn: urn:ansi-ieee:113:1985
+  style: v3
+- id: ansi.standard.0168
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1131'
+    year: '1987'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 1131-1987
+    urn: urn:ansi-ieee:1131:1987
+  style: v3
+- id: ansi.standard.0169
+  identifier:
+    _type: pubid:ansi:standard
+    number: '116'
+    year: '1975'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 116-1975
+    urn: urn:ansi-ieee:116:1975
+  style: v3
+- id: ansi.standard.0170
+  identifier:
+    _type: pubid:ansi:standard
+    number: '152'
+    year: '1953'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 152-1953
+    urn: urn:ansi-ieee:152:1953
+  style: v3
+- id: ansi.standard.0171
+  identifier:
+    _type: pubid:ansi:standard
+    number: '275'
+    year: '1981'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 275-1981
+    urn: urn:ansi-ieee:275:1981
+  style: v3
+- id: ansi.standard.0172
+  identifier:
+    _type: pubid:ansi:standard
+    number: '450'
+    year: '1980'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 450-1980
+    urn: urn:ansi-ieee:450:1980
+  style: v3
+- id: ansi.standard.0173
+  identifier:
+    _type: pubid:ansi:standard
+    number: 802.1b
+    year: '1995'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 802.1b-1995
+    urn: urn:ansi-ieee:802.1b:1995
+  style: v3
+- id: ansi.standard.0174
+  identifier:
+    _type: pubid:ansi:standard
+    number: 802.3j
+    year: '1993'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE 802.3j-1993
+    urn: urn:ansi-ieee:802.3j:1993
+  style: v3
+- id: ansi.standard.0175
+  identifier:
+    _type: pubid:ansi:standard
+    number: C37.012
+    year: '1979'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE C37.012-1979
+    urn: urn:ansi-ieee:C37.012:1979
+  style: v3
+- id: ansi.standard.0176
+  identifier:
+    _type: pubid:ansi:standard
+    number: C37.1
+    year: '1979'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE C37.1-1979
+    urn: urn:ansi-ieee:C37.1:1979
+  style: v3
+- id: ansi.standard.0177
+  identifier:
+    _type: pubid:ansi:standard
+    number: C37.101
+    year: '1985'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE C37.101-1985
+    urn: urn:ansi-ieee:C37.101:1985
+  style: v3
+- id: ansi.standard.0178
+  identifier:
+    _type: pubid:ansi:standard
+    number: C37.14
+    year: '1979'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE C37.14-1979
+    urn: urn:ansi-ieee:C37.14:1979
+  style: v3
+- id: ansi.standard.0179
+  identifier:
+    _type: pubid:ansi:standard
+    number: C37.60
+    year: '1981'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE C37.60-1981
+    urn: urn:ansi-ieee:C37.60:1981
+  style: v3
+- id: ansi.standard.0180
+  identifier:
+    _type: pubid:ansi:standard
+    number: C37.95
+    year: '1973'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE C37.95-1973
+    urn: urn:ansi-ieee:C37.95:1973
+  style: v3
+- id: ansi.standard.0181
+  identifier:
+    _type: pubid:ansi:standard
+    number: C57.12.00
+    year: '1980'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE C57.12.00-1980
+    urn: urn:ansi-ieee:C57.12.00:1980
+  style: v3
+- id: ansi.standard.0182
+  identifier:
+    _type: pubid:ansi:standard
+    number: C57.98
+    year: '1986'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE C57.98-1986
+    urn: urn:ansi-ieee:C57.98:1986
+  style: v3
+- id: ansi.standard.0183
+  identifier:
+    _type: pubid:ansi:standard
+    number: C62.32
+    year: '1981'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE C62.32-1981
+    urn: urn:ansi-ieee:C62.32:1981
+  style: v3
+- id: ansi.standard.0184
+  identifier:
+    _type: pubid:ansi:standard
+    number: C67.92
+    year: '1987'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: IEEE
+    date_separator: "-"
+  representations:
+    human: ANSI/IEEE C67.92-1987
+    urn: urn:ansi-ieee:C67.92:1987
+  style: v3
+- id: ansi.standard.0185
+  identifier:
+    _type: pubid:ansi:standard
+    number: '154'
+    year: '1988'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: INCITS
+    date_separator: "-"
+  representations:
+    human: ANSI/INCITS 154-1988
+    urn: urn:ansi-incits:154:1988
+  style: v3
+- id: ansi.standard.0186
+  identifier:
+    _type: pubid:ansi:standard
+    number: '359'
+    year: '2004'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: INCITS
+    date_separator: "-"
+  representations:
+    human: ANSI/INCITS 359-2004
+    urn: urn:ansi-incits:359:2004
+  style: v3
+- id: ansi.standard.0187
+  identifier:
+    _type: pubid:ansi:standard
+    number: '5.1'
+    year: '2009'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: ISA
+    date_separator: "-"
+    number_separator: "-"
+  representations:
+    human: ANSI/ISA-5.1-2009
+    urn: urn:ansi-isa:5.1:2009
+  style: v3
+- id: ansi.standard.0188
+  identifier:
+    _type: pubid:ansi:standard
+    number: '61511'
+    part: '1'
+    year: '2018'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: ISA
+    date_separator: "-"
+    number_separator: "-"
+  representations:
+    human: ANSI/ISA-61511-1-2018
+    urn: urn:ansi-isa:61511:-1:2018
+  style: v3
+- id: ansi.standard.0189
+  identifier:
+    _type: pubid:ansi:standard
+    number: '9899'
+    year: '1990'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: ISO
+  representations:
+    human: ANSI/ISO 9899:1990
+    urn: urn:ansi-iso:9899:1990
   style: v3
 - id: ansi.standard.0190
   identifier:
@@ -2382,26 +2386,82 @@
 - id: ansi.standard.0191
   identifier:
     _type: pubid:ansi:standard
-    number: Z359.1
-    year: '2020'
+    number: Z39.50
+    year: '2003'
     publisher:
       body: ANSI
     copublishers:
-    - body: ASSP
+    - body: NISO
     date_separator: "-"
   representations:
-    human: ANSI/ASSP Z359.1-2020
-    urn: urn:ansi-assp:Z359.1:2020
+    human: ANSI/NISO Z39.50-2003
+    urn: urn:ansi-niso:Z39.50:2003
   style: v3
 - id: ansi.standard.0192
   identifier:
     _type: pubid:ansi:standard
-    number: Z535.1
-    year: '2022'
+    number: Z39.88
+    year: '2004'
     publisher:
       body: ANSI
+    copublishers:
+    - body: NISO
     date_separator: "-"
   representations:
-    human: ANSI Z535.1-2022
-    urn: urn:ansi:Z535.1:2022
+    human: ANSI/NISO Z39.88-2004
+    urn: urn:ansi-niso:Z39.88:2004
+  style: v3
+- id: ansi.standard.0193
+  identifier:
+    _type: pubid:ansi:standard
+    number: J1939
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: SAE
+  representations:
+    human: ANSI/SAE J1939
+    urn: urn:ansi-sae:J1939
+  style: v3
+- id: ansi.standard.0194
+  identifier:
+    _type: pubid:ansi:standard
+    number: '568.2'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: TIA
+    number_separator: "-"
+    revision: D
+  representations:
+    human: ANSI/TIA-568.2-D
+    urn: urn:ansi-tia:568.2:rev-D
+  style: v3
+- id: ansi.standard.0195
+  identifier:
+    _type: pubid:ansi:standard
+    number: '1449'
+    year: '2021'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: UL
+    date_separator: "-"
+  representations:
+    human: ANSI/UL 1449-2021
+    urn: urn:ansi-ul:1449:2021
+  style: v3
+- id: ansi.standard.0196
+  identifier:
+    _type: pubid:ansi:standard
+    number: '94'
+    year: '2023'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: UL
+    date_separator: "-"
+  representations:
+    human: ANSI/UL 94-2023
+    urn: urn:ansi-ul:94:2023
   style: v3
