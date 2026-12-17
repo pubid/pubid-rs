@@ -1,11 +1,13 @@
 # Vendored fixture provenance
 
+
 The flavor directories beside this note hold the byte-copied
 pubid-testsuite corpora (see `/pins.yaml`, `testsuite_ref`). Every
-slice was copied from `pubid/pubid-testsuite@6392af1e10001524939f6d57183576885249a53e`
-(`tests/<flavor>/`) — testsuite main at the v2.0.76 release-tag corpus freeze (after
-the IEEE external-stage round, the EVS/CEN wave-2 reclassifications
-and the index-gap wave). `nesc` and `ire` are vendored-only (no
+slice was copied from `pubid/pubid-testsuite@0af193b8c55270c32b22b4503f66d584dacafac2`
+(`tests/<flavor>/`) — testsuite main at the CENELEC
+interpretation-sheet/FprAB round and the NEMA corpus round
+(pubid-testsuite#164), after the v2.0.76 freeze and the NIST
+handbook round. `nesc` and `ire` are vendored-only (no
 `tests/<flavor>/` corpus in the testsuite).
 
 The slices make the conformance runs self-contained (`cargo test` needs
@@ -44,24 +46,23 @@ File sha256s at the pinned ref:
   - `base.yaml` sha256 d209866cb1a21f6ad408a14017deda6d5c1ca33cf87c3d5b51201d907692ab0f
   - `corrigendum.yaml` sha256 2bd5f86db90ae2565f2e374faa0ec83c5ca1515886c6dc3ab2f4d2c44955f12b
 - cen_cenelec:
-  - `_negative.yaml` sha256 aa0ceac1c40f1046f3c1cdce67c99404df5f27aeef0782b04be03a9887a5cdb2
+  - `_negative.yaml` sha256 73d00c55de056ec4f1e258377e4da030ee42e26e381edbe1b240e7bd61e43e28
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
-  - `adopted_european_norm.yaml` sha256 358222bd8323cf39dcb3b7b60d7097065abb3e27ab479e2ab28d85299feb1220
-  - `amendment.yaml` sha256 bae0306da1d6d9293ecaf9a1535ceb1c497d64177a94ff699a23cec76c2ee546
-  - `cen_report.yaml` sha256 4293cd8cf3349fcead5b33298ae0968a83e330cb9f02915b91d854d69f41d2ab
-  - `cen_workshop_agreement.yaml` sha256 d768e1a466960d920e70d33b5cb58851e5377af61c1931f89a7ba38e037ccb2c
-  - `consolidated_identifier.yaml` sha256 0ad9b881b550fb04f13b937d69b8a787c23708e446478bfe031af9fb92b1cfa7
-  - `corrigendum.yaml` sha256 beb79e791d07e06957305c6293c4dbc0e39a3fef5c9c9250d65b436883802c62
-  - `european_norm.yaml` sha256 ce693ee1d14e77699179d1dd12020cfaadf864f804258fe17c79a5431a0f1d41
-  - `european_prestandard.yaml` sha256 fd466ebd7585590ba72be40c4f399c515572c605e6929e8d3e3bae475e878d9d
-  - `european_specification.yaml` sha256 a16bf003ea29580c7fdcfaa05e98fe63dc4dcaa56df93041095145f4a8e37be1
-  - `fragment.yaml` sha256 d4df6b2867072f07f5eafdc1373890be507dab1d411dd74f22c474ee265bfecc
+  - `adopted_european_norm.yaml` sha256 336166d21bd69de4431aa61ce2167ae9d8b16a9c71626b3a88ef22a3451f659a
+  - `amendment.yaml` sha256 b3f21703bea205227f03169e5245ee15bda8455135181adc54d611d724f988da
+  - `cen_report.yaml` sha256 06f4028021726101aa672bceb5203382b7628ef0ea1876159093088017cace95
+  - `cen_workshop_agreement.yaml` sha256 ea9cb8a9e5cbdfc0541dfdf89b6f7eb9e798c8f9a3f491db6840e645169324f0
+  - `consolidated_identifier.yaml` sha256 ab765b85bf97c3fc19e9ec181a5fe4e61b0b2149870f549a8968079b579782c0
+  - `corrigendum.yaml` sha256 5bbfeefda5485b977568ae371805732a82ed0b412239835e507adbace52b1bcf
+  - `european_norm.yaml` sha256 017c46f3dafa5633b3747e02764dd4c6f34e89f1cd4fd894deafe64a3cbe0a26
+  - `european_prestandard.yaml` sha256 5cf8b9acf8dee131f682817a476147d7b0db2d5e41eab378474ba7964ebc9982
+  - `european_specification.yaml` sha256 0dff3948b6452525bac13eeb2c992d2157a29741e7ab72ed4f7760c3c5e9951f
+  - `fragment.yaml` sha256 9956dcc5a43f54bd84a0742a85e0d65549ac2f453ee89d75043f594942ea8af3
   - `guide.yaml` sha256 c33884dc028dc4f63098b948a7e6a3e32704d1ea00c1276383e20de2956ae01f
-  - `harmonization_document.yaml` sha256 7e53001ceaebb2ebd82baf75f6b8bce968d8f007403fcf0e20567279f08c165b
+  - `harmonization_document.yaml` sha256 ce44ba370009a3c6db020bdcd4bfa8a1d5c636e72f96cac9747d41eaad9df537
   - `technical_report.yaml` sha256 d7f73dea933acf66c1c7b9db46f04c8b6b7746de14e918e004716da2f9ac2b5e
-  - `technical_specification.yaml` sha256 7e14414db57836767e9a8ee657d3d89cbd885e41a3c4178a8d5b9b9b9445a094
+  - `technical_specification.yaml` sha256 030b024c5a18c4a69e58da473189c74eb576dc4858272c24bcf168995b0dd1c7
 - doi:
-  - `VENDORED_FROM.md` sha256 1d73050698bd5f385c056067b6a2de42905050aec0a5f1a4bd57474bb4ac814d
   - `_negative.yaml` sha256 0a14710dcc63dfc47200fdd7d7b10bfd2e039a8ec52e748cffc78820adeaa44c
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `resource.yaml` sha256 31d7941c4e1465fde00e1ab92469a9a222bce84a214bf35f59fb9ad766e97878
@@ -142,6 +143,9 @@ File sha256s at the pinned ref:
   - `welding_engineering_standard.yaml` sha256 fb30d3e9201e04e12eec60727188b003cdfd6a8d00d8cfbb33527afc8473f439
   - `welding_engineering_technical_report.yaml` sha256 0ec0ae5400a66658821905e5402d15eb8ed1b41519dcdbea1d939b4889ee6699
   - `welding_engineering_technical_specification.yaml` sha256 b052559bca87779213b98e1ec46396cff8774f7d92b7e2386862226a083a927c
+- nema:
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `standard.yaml` sha256 73887c2c0559ad478beb7aa4078e72ef7269265ffe35409121479ef8a1a79b2c
 - nesc:
   - `nesc_edition.yaml` sha256 c19fd9149de109173f5b251a5d03073f16ef47670e92701573400e68b3be7bb9
   - `nesc_handbook.yaml` sha256 deb02c1c5008f6fbcf8ebb098c5454ce476c77d095fdf57a7955192614a13f55

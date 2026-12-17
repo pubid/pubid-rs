@@ -3,8 +3,8 @@
   "notes": [
     "Extracted from pubid/pubid-testsuite (see /pins.yaml, testsuite_ref_relations): the rows that attest the relations wire key (the document-graph round, pubid#806).",
     "Extraction: every identifier subtree node carrying a relations key becomes one entry; the holder materializes through the flavor's from_hash (the canonical human and URN are the chain lookup keys); entries dedup on the equality form of (holder, relations), first attested occurrence wins.",
-    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec); rows read: 15316; entries emitted: 1293",
-    "Skips (documented, never faked): cen_cenelec.adopted_european_norm.0157: target renders no keys (pubid:iso:international-standard); cen_cenelec.adopted_european_norm.0157: holder renders no keys (pubid:iso:amendment: invalid hash: unknown _type \"pubid:iso:amendment\")"
+    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec); rows read: 15322; entries emitted: 1293",
+    "Skips (documented, never faked): cen_cenelec.adopted_european_norm.0163: target renders no keys (pubid:iso:international-standard); cen_cenelec.adopted_european_norm.0163: holder renders no keys (pubid:iso:amendment: invalid hash: unknown _type \"pubid:iso:amendment\")"
   ],
   "entries": [
     {

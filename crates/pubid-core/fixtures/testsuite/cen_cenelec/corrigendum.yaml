@@ -1,5 +1,5 @@
 ---
-- id: cen_cenelec.corrigendum.0080
+- id: cen_cenelec.corrigendum.0083
   identifier:
     _type: pubid:cencenelec:corrigendum
     base:
@@ -11,7 +11,7 @@
     human: EN 13254:2000/AC:2003
     urn: urn:cen:en:13254:2000:cor:2003
   style: v3
-- id: cen_cenelec.corrigendum.0086
+- id: cen_cenelec.corrigendum.0089
   identifier:
     _type: pubid:cencenelec:corrigendum
     base:
@@ -23,7 +23,7 @@
     human: EN 13255:2000/AC:2003
     urn: urn:cen:en:13255:2000:cor:2003
   style: v3
-- id: cen_cenelec.corrigendum.0092
+- id: cen_cenelec.corrigendum.0095
   identifier:
     _type: pubid:cencenelec:corrigendum
     base:
@@ -35,7 +35,7 @@
     human: EN 13256:2000/AC:2003
     urn: urn:cen:en:13256:2000:cor:2003
   style: v3
-- id: cen_cenelec.corrigendum.0098
+- id: cen_cenelec.corrigendum.0101
   identifier:
     _type: pubid:cencenelec:corrigendum
     base:
@@ -47,7 +47,7 @@
     human: EN 13257:2000/AC:2003
     urn: urn:cen:en:13257:2000:cor:2003
   style: v3
-- id: cen_cenelec.corrigendum.0112
+- id: cen_cenelec.corrigendum.0115
   identifier:
     _type: pubid:cencenelec:corrigendum
     number: '2'
@@ -60,7 +60,7 @@
     human: EN 14891:2007/AC2:2009
     urn: urn:cen:en:14891:2007:cor:2:2009
   style: v3
-- id: cen_cenelec.corrigendum.0113
+- id: cen_cenelec.corrigendum.0116
   identifier:
     _type: pubid:cencenelec:corrigendum
     base:
@@ -72,7 +72,7 @@
     human: EN 14891:2012/AC:2012
     urn: urn:cen:en:14891:2012:cor:2012
   style: v3
-- id: cen_cenelec.corrigendum.0117
+- id: cen_cenelec.corrigendum.0120
   identifier:
     _type: pubid:cencenelec:corrigendum
     number: '2'
@@ -86,7 +86,7 @@
     human: EN 196-1:1987/AC2:1989
     urn: urn:cen:en:196-1:1987:cor:2:1989
   style: v3
-- id: cen_cenelec.corrigendum.0137
+- id: cen_cenelec.corrigendum.0143
   identifier:
     _type: pubid:cencenelec:corrigendum
     base:
@@ -99,7 +99,7 @@
     human: EN 60335-1:2012/AC:2014
     urn: urn:cen:en:60335-1:2012:cor:2014
   style: v3
-- id: cen_cenelec.corrigendum.0141
+- id: cen_cenelec.corrigendum.0147
   identifier:
     _type: pubid:cencenelec:corrigendum
     base:
@@ -113,7 +113,7 @@
     human: EN 61375-2-3:2015/AC:2016-11
     urn: urn:cen:en:61375-2-3:2015:cor:2016-11
   style: v3
-- id: cen_cenelec.corrigendum.0142
+- id: cen_cenelec.corrigendum.0148
   identifier:
     _type: pubid:cencenelec:corrigendum
     number: '2'
@@ -127,7 +127,7 @@
     human: EN 61375-2-3:2016/AC2:2017
     urn: urn:cen:en:61375-2-3:2016:cor:2:2017
   style: v3
-- id: cen_cenelec.corrigendum.0154
+- id: cen_cenelec.corrigendum.0160
   identifier:
     _type: pubid:cencenelec:corrigendum
     base:
@@ -144,7 +144,7 @@
   non_normalized_aliases:
   - spelling: EN ISO 13485:2016/AC:2016# (first corrigendum)
     style: v3
-- id: cen_cenelec.corrigendum.0155
+- id: cen_cenelec.corrigendum.0161
   identifier:
     _type: pubid:cencenelec:corrigendum
     base:
@@ -161,7 +161,7 @@
   non_normalized_aliases:
   - spelling: EN ISO 13485:2016/AC:2017# (second corrigendum)
     style: v3
-- id: cen_cenelec.corrigendum.0156
+- id: cen_cenelec.corrigendum.0162
   identifier:
     _type: pubid:cencenelec:corrigendum
     base:
@@ -178,7 +178,7 @@
   non_normalized_aliases:
   - spelling: EN ISO 13485:2016/AC:2018# (third corrigendum)
     style: v3
-- id: cen_cenelec.corrigendum.0176
+- id: cen_cenelec.corrigendum.0182
   identifier:
     _type: pubid:cencenelec:corrigendum
     number: '1'
