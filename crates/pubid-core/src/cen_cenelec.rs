@@ -475,21 +475,21 @@ impl CenIdentifier {
             edition: read("edition"),
             interpretation_sheet: read("interpretation_sheet"),
             interpretation_sheet_year: read("interpretation_sheet_year"),
-            interpretation_sheet_separator: crate::relation::EqualityIgnored(
-                read("interpretation_sheet_separator"),
-            ),
-            interpretation_sheet_year_separator: crate::relation::EqualityIgnored(
-                read("interpretation_sheet_year_separator"),
-            ),
+            interpretation_sheet_separator: crate::relation::EqualityIgnored(read(
+                "interpretation_sheet_separator",
+            )),
+            interpretation_sheet_year_separator: crate::relation::EqualityIgnored(read(
+                "interpretation_sheet_year_separator",
+            )),
             draft_amendment_stage: read("draft_amendment_stage"),
             draft_amendment_number: read("draft_amendment_number"),
             draft_amendment_year: read("draft_amendment_year"),
-            draft_amendment_separator: crate::relation::EqualityIgnored(
-                read("draft_amendment_separator"),
-            ),
-            draft_amendment_year_separator: crate::relation::EqualityIgnored(
-                read("draft_amendment_year_separator"),
-            ),
+            draft_amendment_separator: crate::relation::EqualityIgnored(read(
+                "draft_amendment_separator",
+            )),
+            draft_amendment_year_separator: crate::relation::EqualityIgnored(read(
+                "draft_amendment_year_separator",
+            )),
             stage: read("stage").and_then(|code| locate_stage_by_code(&code)),
             publisher: read("publisher"),
             copublishers: hash
@@ -552,7 +552,10 @@ impl CenIdentifier {
         }
         if let Some(sep) = &self.interpretation_sheet_year_separator.0 {
             if sep != ":" {
-                object.insert("interpretation_sheet_year_separator".into(), sep.clone().into());
+                object.insert(
+                    "interpretation_sheet_year_separator".into(),
+                    sep.clone().into(),
+                );
             }
         }
         if let Some(stage) = &self.draft_amendment_stage {
@@ -1264,7 +1267,11 @@ fn render_single(identifier: &CenIdentifier) -> String {
     // pubid#865) and the draft-amendment suffix ("EN 55013:2013/
     // FprAB:2015", pubid#866) print after the edition.
     if let Some(sheet) = &identifier.interpretation_sheet {
-        let sep = identifier.interpretation_sheet_separator.0.as_deref().unwrap_or("/");
+        let sep = identifier
+            .interpretation_sheet_separator
+            .0
+            .as_deref()
+            .unwrap_or("/");
         result.push_str(&format!("{sep}IS{sheet}"));
         if let Some(year) = &identifier.interpretation_sheet_year {
             let ysep = identifier
@@ -1276,7 +1283,11 @@ fn render_single(identifier: &CenIdentifier) -> String {
         }
     }
     if let Some(number) = &identifier.draft_amendment_number {
-        let sep = identifier.draft_amendment_separator.0.as_deref().unwrap_or("/");
+        let sep = identifier
+            .draft_amendment_separator
+            .0
+            .as_deref()
+            .unwrap_or("/");
         let stage = identifier.draft_amendment_stage.as_deref().unwrap_or("");
         result.push_str(&format!("{sep}{stage}{number}"));
         if let Some(year) = &identifier.draft_amendment_year {
@@ -1499,7 +1510,8 @@ fn base_urn(identifier: &CenIdentifier) -> String {
         if let Some(year) = &identifier.draft_amendment_year {
             parts.push(year.clone());
         }
-        if let Some(code) = draft_amendment_stage_code(identifier.draft_amendment_stage.as_deref()) {
+        if let Some(code) = draft_amendment_stage_code(identifier.draft_amendment_stage.as_deref())
+        {
             parts.push(format!("stage.{code}"));
         }
     }
@@ -1825,8 +1837,14 @@ mod tests {
         assert_eq!(id.to_urn(), "urn:cen:clc:50131-2-8:2012:is:1:2014");
 
         let hyphen = CenIdentifier::parse("CLC/TS 50131-2-8:2012 IS1-2014").expect("parse");
-        assert_eq!(hyphen.to_hash()["interpretation_sheet_separator"], json!(" "));
-        assert_eq!(hyphen.to_hash()["interpretation_sheet_year_separator"], json!("-"));
+        assert_eq!(
+            hyphen.to_hash()["interpretation_sheet_separator"],
+            json!(" ")
+        );
+        assert_eq!(
+            hyphen.to_hash()["interpretation_sheet_year_separator"],
+            json!("-")
+        );
         assert_eq!(hyphen.to_human(), "CLC/TS 50131-2-8:2012 IS1-2014");
 
         let draft = CenIdentifier::parse("EN 55013:2013/FprAB:2015").expect("parse");
@@ -1841,7 +1859,10 @@ mod tests {
 
         let space = CenIdentifier::parse("EN 55013:2013 FprAB").expect("parse");
         assert_eq!(space.to_human(), "EN 55013:2013 FprAB");
-        assert_eq!(space.to_urn(), "urn:cen:en:55013:2013:amd:AB:stage.final_proposal");
+        assert_eq!(
+            space.to_urn(),
+            "urn:cen:en:55013:2013:amd:AB:stage.final_proposal"
+        );
 
         for spelling in [
             "CLC/TS 50131-2-8:2012/IS1:2014",

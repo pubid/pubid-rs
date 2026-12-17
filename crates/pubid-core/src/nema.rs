@@ -83,9 +83,9 @@ impl NemaIdentifier {
                 items
                     .iter()
                     .filter_map(|item| {
-                        item.as_str()
-                            .map(str::to_string)
-                            .or_else(|| item.get("body").and_then(Value::as_str).map(str::to_string))
+                        item.as_str().map(str::to_string).or_else(|| {
+                            item.get("body").and_then(Value::as_str).map(str::to_string)
+                        })
                     })
                     .collect()
             })
@@ -227,7 +227,10 @@ mod tests {
         let id = NemaIdentifier::parse("ANSI NEMA MW 01000-2025").expect("parse");
         assert_eq!(id.copublishers, vec!["ANSI".to_string()]);
         assert_eq!(id.to_human(), "ANSI/NEMA MW 01000-2025");
-        assert_eq!(id.to_urn(), "urn:nema:01000:2025:series.MW:copub.ansi:standard");
+        assert_eq!(
+            id.to_urn(),
+            "urn:nema:01000:2025:series.MW:copub.ansi:standard"
+        );
     }
 
     #[test]
@@ -247,8 +250,12 @@ mod tests {
 
     #[test]
     fn co_publisher_chain_with_standard_word() {
-        let id = NemaIdentifier::parse("ANSI/ASHRAE/NEMA Standard 201-2016 (RA2020)").expect("parse");
-        assert_eq!(id.copublishers, vec!["ANSI".to_string(), "ASHRAE".to_string()]);
+        let id =
+            NemaIdentifier::parse("ANSI/ASHRAE/NEMA Standard 201-2016 (RA2020)").expect("parse");
+        assert_eq!(
+            id.copublishers,
+            vec!["ANSI".to_string(), "ASHRAE".to_string()]
+        );
         assert_eq!(id.standard_keyword.0.as_deref(), Some("Standard"));
         assert_eq!(id.affirmation_kind.as_deref(), Some("RA"));
         assert_eq!(id.to_human(), "ANSI/ASHRAE/NEMA Standard 201-2016 (RA2020)");

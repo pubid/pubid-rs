@@ -294,9 +294,9 @@ impl Identifier {
             _ if kind.starts_with("pubid:iec:") => {
                 Ok(Identifier::Iec(crate::iec::IecIdentifier::from_hash(hash)?))
             }
-            "pubid:nema:standard" => {
-                Ok(Identifier::Nema(crate::nema::NemaIdentifier::from_hash(hash)?))
-            }
+            "pubid:nema:standard" => Ok(Identifier::Nema(crate::nema::NemaIdentifier::from_hash(
+                hash,
+            )?)),
             IreIdentifier::TYPE => Ok(Identifier::Ire(IreIdentifier::from_hash(hash)?)),
             _ if kind.starts_with(ApiKind::KIND_PREFIX) => {
                 Ok(Identifier::Api(ApiIdentifier::from_hash(hash)?))
