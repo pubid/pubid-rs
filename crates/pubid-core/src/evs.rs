@@ -95,10 +95,11 @@ impl PartialEq for EvsSupplement {
 impl Eq for EvsSupplement {}
 
 impl EvsSupplement {
-    /// The amendment words: "A" (the CEN-style face) and "AMD" (the EVS
-    /// list's own spelling, which alone takes the space separator).
+    /// The amendment words: "A" (the CEN-style face), "AMD" (the EVS
+    /// list's own spelling, which alone takes the space separator) and
+    /// "prA" (the draft amendment, "EVS-ISO 6107:2021/prA1").
     fn amendment(&self) -> bool {
-        matches!(self.kind.as_str(), "A" | "AMD")
+        matches!(self.kind.as_str(), "A" | "AMD" | "prA")
     }
 
     /// The corrigendum words: "AC" (the CEN-style face) and "COR".
@@ -177,6 +178,8 @@ pub struct EvsIdentifier {
     pub evs_type: Option<String>,
     /// The ETSI ordinal of the ETS face (`ed.1`).
     pub edition: Option<String>,
+    /// The modified-adoption marker of "EVS-ISO 1928-MOD:2021".
+    pub modification: bool,
     /// The EVS-level supplement list, in printed order.
     pub supplements: Vec<EvsSupplement>,
 }
@@ -195,6 +198,7 @@ impl PartialEq for EvsIdentifier {
             && self.year == other.year
             && self.evs_type == other.evs_type
             && self.edition == other.edition
+            && self.modification == other.modification
             && self.supplements == other.supplements
     }
 }
@@ -261,9 +265,12 @@ impl EvsIdentifier {
             let read = |key: &'static str| optional_at(intl, key).map(str::to_string);
             Self {
                 number: read("number"),
-                part: read("part"),
+                // The IEV paragraph part prints in parentheses
+                // ("EVS-IEC 60050(161):2000"): the part is the ordinal alone.
+                part: read("part").or_else(|| read("part_paren")),
                 intl_org: read("intl_org"),
                 year: read("year"),
+                modification: optional_at(intl, "mod_mark").is_some(),
                 separator,
                 draft_prefix,
                 ..empty(InternationalAdoption)
@@ -275,7 +282,7 @@ impl EvsIdentifier {
                 part: read("part"),
                 edition: read("edition"),
                 year: read("year"),
-                intl_org: Some("ETS".to_string()),
+                intl_org: Some(optional_at(ets, "ets_kind").unwrap_or("ETS").to_string()),
                 separator,
                 draft_prefix,
                 ..empty(InternationalAdoption)
@@ -355,6 +362,7 @@ impl EvsIdentifier {
             year: read("year"),
             evs_type: read("evs_type"),
             edition: read("edition"),
+            modification: hash.get("modification") == Some(&Value::Bool(true)),
             supplements,
         })
     }
@@ -385,6 +393,9 @@ impl EvsIdentifier {
         }
         if let Some(edition) = &self.edition {
             object.insert("edition".into(), edition.clone().into());
+        }
+        if self.modification {
+            object.insert("modification".into(), Value::Bool(true));
         }
         if !self.supplements.is_empty() {
             object.insert(
@@ -507,6 +518,9 @@ impl EvsIdentifier {
                 if let Some(part) = &self.part {
                     body.push('-');
                     body.push_str(part);
+                }
+                if self.modification {
+                    body.push_str("-MOD");
                 }
                 if let Some(edition) = &self.edition {
                     body.push_str(&format!(" ed.{edition}"));
@@ -639,6 +653,7 @@ fn empty(kind: EvsKind) -> EvsIdentifier {
         year: None,
         evs_type: None,
         edition: None,
+        modification: false,
         supplements: Vec::new(),
     }
 }
@@ -832,6 +847,72 @@ mod tests {
     }
 
     #[test]
+    fn the_wave3_faces_parse_and_render() {
+        // The joint ISO/IEC/IEEE adoption.
+        let joint = EvsIdentifier::parse("EVS-ISO/IEC/IEEE 12207:2021").expect("parse");
+        assert_eq!(joint.intl_org.as_deref(), Some("ISO/IEC/IEEE"));
+        assert_eq!(joint.to_human(), "EVS-ISO/IEC/IEEE 12207:2021");
+        assert_eq!(joint.to_urn(), "urn:evs:iso-iec-ieee:12207:2021");
+
+        // The typed prefixes keep the printed prefix as the org token.
+        let tr = EvsIdentifier::parse("EVS-ISO/IEC TR 15271:1999").expect("parse");
+        assert_eq!(tr.intl_org.as_deref(), Some("ISO/IEC TR"));
+        assert_eq!(tr.to_human(), "EVS-ISO/IEC TR 15271:1999");
+        assert_eq!(tr.to_urn(), "urn:evs:iso-iec-tr:15271:1999");
+
+        // The IEV paragraph part in parentheses is the dash part.
+        let iev = EvsIdentifier::parse("EVS-IEC 60050(161):2000").expect("parse");
+        assert_eq!(iev.part.as_deref(), Some("161"));
+        assert_eq!(iev.to_human(), "EVS-IEC 60050-161:2000");
+
+        // The modified-adoption marker.
+        let modified = EvsIdentifier::parse("EVS-ISO 1928-MOD:2021").expect("parse");
+        assert!(modified.modification);
+        assert_eq!(modified.to_human(), "EVS-ISO 1928-MOD:2021");
+        assert_eq!(modified.to_hash()["modification"], json!(true));
+        assert_eq!(modified.to_urn(), "urn:evs:iso:1928:2021");
+        let plain = EvsIdentifier::parse("EVS-ISO 1928:2021").expect("parse");
+        assert!(!plain.modification);
+        assert!(plain.to_hash().get("modification").is_none());
+
+        // The draft amendment kind.
+        let draft_amd = EvsIdentifier::parse("EVS-ISO 6107:2021/prA1").expect("parse");
+        assert_eq!(draft_amd.supplements[0].kind, "prA");
+        assert_eq!(draft_amd.to_human(), "EVS-ISO 6107:2021/prA1");
+        assert_eq!(draft_amd.to_urn(), "urn:evs:iso:6107:2021:amd:1");
+
+        // The JUHEND guide plain standard.
+        let guide = EvsIdentifier::parse("EVS JUHEND 1:1998").expect("parse");
+        assert_eq!(guide.evs_type.as_deref(), Some("JUHEND"));
+        assert_eq!(guide.to_human(), "EVS JUHEND 1:1998");
+
+        // The TBR and I-ETS adoption kinds.
+        let tbr = EvsIdentifier::parse("EVS-TBR 031 ed.1:2005").expect("parse");
+        assert_eq!(tbr.intl_org.as_deref(), Some("TBR"));
+        assert_eq!(tbr.to_human(), "EVS-TBR 031 ed.1:2005");
+        assert_eq!(tbr.to_urn(), "urn:evs:tbr:031:ed:1:2005");
+        let iets = EvsIdentifier::parse("EVS-I-ETS 300 131:2001").expect("parse");
+        assert_eq!(iets.intl_org.as_deref(), Some("I-ETS"));
+        assert_eq!(iets.to_human(), "EVS-I-ETS 300 131:2001");
+
+        // The shop's ETS typos normalize through the grammar.
+        for (face, canonical) in [
+            ("EVS-ETS 300 213 ed.1:", "EVS-ETS 300 213 ed.1"),
+            ("EVS-ETS 300 332 ed.2 .2006", "EVS-ETS 300 332 ed.2:2006"),
+            (
+                "EVS-ETS 300 441 ed.1:1996:2005",
+                "EVS-ETS 300 441 ed.1:1996",
+            ),
+            ("EVS-ETS 300 607-3 ed.4:200", "EVS-ETS 300 607-3 ed.4:200"),
+            ("EVS-ETS 300 910 ed..7:2006", "EVS-ETS 300 910 ed.7:2006"),
+            ("EVS-ETS 300 392.10-14:2000", "EVS-ETS 300 392-10-14:2000"),
+        ] {
+            let id = EvsIdentifier::parse(face).expect(face);
+            assert_eq!(id.to_human(), canonical, "{face}");
+        }
+    }
+
+    #[test]
     fn round_trips_through_the_hash() {
         for spelling in [
             "EVS 811:2018 et-en",
@@ -840,6 +921,10 @@ mod tests {
             "EVS-EN 1993-1-1:2005+NA:2010 et",
             "EVS 807:2016+A1+A2:2022",
             "prEVS-EN 100:2026",
+            "EVS-ISO 1928-MOD:2021",
+            "EVS-ISO 6107:2021/prA1",
+            "EVS-ISO/IEC TR 15271:1999",
+            "EVS-IEC 60050(161):2000",
         ] {
             let id = EvsIdentifier::parse(spelling).expect(spelling);
             let rebuilt = EvsIdentifier::from_hash(&id.to_hash()).expect("from_hash");

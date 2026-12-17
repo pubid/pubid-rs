@@ -2,10 +2,10 @@
 
 The flavor directories beside this note hold the byte-copied
 pubid-testsuite corpora (see `/pins.yaml`, `testsuite_ref`). Every
-slice was copied from `pubid/pubid-testsuite@a220c652fb3846912d02675ae1b82c01d23c78f2`
-(`tests/<flavor>/`) — testsuite main after the IEEE external-stage
-round (pubid#846), the EVS/CEN wave-2 reclassifications and the
-index-gap wave. `nesc` and `ire` are vendored-only (no
+slice was copied from `pubid/pubid-testsuite@6392af1e10001524939f6d57183576885249a53e`
+(`tests/<flavor>/`) — testsuite main at the v2.0.76 release-tag corpus freeze (after
+the IEEE external-stage round, the EVS/CEN wave-2 reclassifications
+and the index-gap wave). `nesc` and `ire` are vendored-only (no
 `tests/<flavor>/` corpus in the testsuite).
 
 The slices make the conformance runs self-contained (`cargo test` needs

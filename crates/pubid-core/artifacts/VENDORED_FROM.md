@@ -1,11 +1,12 @@
 # Vendored artifact provenance
 
 The `*.json` envelopes in this directory are byte-copied from
-`pubid/pubid-grammar@835c8a1ab2b2205e2fb47c479fa0846a2f672c7d`,
+`pubid/pubid-grammar@a3abb2b819b1e6f9fe2882c2d56b3869bcfa3713`,
 `artifacts/<flavor>.json` (see `/pins.yaml`, `grammar_ref`). All
-envelopes come from that one grammar main snapshot (grammar #191, the
-IEEE joint draft external-stage round — after the EVS/CEN wave-2
-faces, the index-gap wave and the IEC title-bearing/gap rounds).
+envelopes come from that one grammar main snapshot (grammar #192,
+the EVS wave-3 tracker faces — after #191 the IEEE joint draft
+external-stage round, the EVS/CEN wave-2 faces, the index-gap wave
+and the IEC title-bearing/gap rounds).
 
 | flavor | sha256 (file) |
 | ------ | ------------- |
@@ -25,7 +26,7 @@ faces, the index-gap wave and the IEC title-bearing/gap rounds).
 | etsi | `b0b4d7409cfbfd2112504ddd694272627cb554b32341c5c3bbfa151485e6d8fe` |
 | etsi_pfs | `6c75bc61d61a3909fcea629a4dee3a65b24d9221cb985d02d34ed9f87e91e47a` |
 | eu | `451aebe27c5f41859237adc45681cc98ab9e570cb63b989dadfb8053b7ec870d` |
-| evs | `1fc38ee83d5c8332b9537ab32dd9fca3a9b90235bf39d635165871ba8e956474` |
+| evs | `cafd96d4961fbab3a3983f8211d677094462effef7653935d48a11cf7620b0fd` |
 | gb | `7724e6e1454eb7a680780e286a085049e85c1ef021ff5a35af16266c613d9b5f` |
 | gost | `830f339aa340cb2bf02687bc3d50a07a9f2946012f4f26aa7231080993b4ae50` |
 | iala | `6631e5e2e6cb9059c18778a1b8063e4b091591104e3f08e3daa602d8aadfe123` |
