@@ -1,12 +1,15 @@
 # Vendored artifact provenance
 
+
 The `*.json` envelopes in this directory are byte-copied from
-`pubid/pubid-grammar@a3abb2b819b1e6f9fe2882c2d56b3869bcfa3713`,
+`pubid/pubid-grammar@088af0011f9fc3c74049cc6ce5eb647280e4a700`,
 `artifacts/<flavor>.json` (see `/pins.yaml`, `grammar_ref`). All
-envelopes come from that one grammar main snapshot (grammar #192,
-the EVS wave-3 tracker faces — after #191 the IEEE joint draft
-external-stage round, the EVS/CEN wave-2 faces, the index-gap wave
-and the IEC title-bearing/gap rounds).
+envelopes come from that one grammar main snapshot (grammar #194,
+the cen_cenelec 0.4.0 interpretation-sheet + draft-amendment faces,
+the EVS spine retarget (`cen_cenelec.base_identifier`) and the new
+nema 0.1.0 grammar — after #193 the joint ISO/CIE identifier round,
+#192 the EVS wave-3 tracker faces and #191 the IEEE joint draft
+external-stage round).
 
 | flavor | sha256 (file) |
 | ------ | ------------- |
@@ -18,7 +21,7 @@ and the IEC title-bearing/gap rounds).
 | bsi_pfs | `7663b22e3f164e290596d2dcc554c271121e537e46721b8be9806f233b2525d0` |
 | calconnect_pfs | `c7dc1a203d4012a43c001dba32b49858f9a9473063f497f94e503c697648c9a7` |
 | ccsds | `b378059148e23ec1404e7143245f2cc775b8c6e5173c02b5fa367596a039b55a` |
-| cen_cenelec | `9374f7485af29a5545482e6920f115b39ff561f3a20b3a8d17ebb02758311630` |
+| cen_cenelec | `dbd03897f56d29f42632300dde0523b0468ef8013d65eff6c86380b629e074d9` |
 | cen_pfs | `4604d76dd2dbc2323f168cff937851563e113898b40047790d3458727976099d` |
 | doi | `448dba29b6222e87d41da3a06ae2cc23702822ff25a34dcece2b8215268efd6b` |
 | doi_pfs | `a9131d620659403a4ef7f1ac3c11c5d2b81dcafeac26265d07a350db2b731be9` |
@@ -26,7 +29,7 @@ and the IEC title-bearing/gap rounds).
 | etsi | `b0b4d7409cfbfd2112504ddd694272627cb554b32341c5c3bbfa151485e6d8fe` |
 | etsi_pfs | `6c75bc61d61a3909fcea629a4dee3a65b24d9221cb985d02d34ed9f87e91e47a` |
 | eu | `451aebe27c5f41859237adc45681cc98ab9e570cb63b989dadfb8053b7ec870d` |
-| evs | `cafd96d4961fbab3a3983f8211d677094462effef7653935d48a11cf7620b0fd` |
+| evs | `f85e9b1496cca980e4fb11cbdafad1ef3b6b12c5d05a85284a841c64086b6b9a` |
 | gb | `7724e6e1454eb7a680780e286a085049e85c1ef021ff5a35af16266c613d9b5f` |
 | gost | `830f339aa340cb2bf02687bc3d50a07a9f2946012f4f26aa7231080993b4ae50` |
 | iala | `6631e5e2e6cb9059c18778a1b8063e4b091591104e3f08e3daa602d8aadfe123` |
@@ -37,6 +40,7 @@ and the IEC title-bearing/gap rounds).
 | ire | `c5ce8862b73036a3bbee88c07dfbb7155e8e9a91e43a96907bd850456fa9f05f` |
 | isbn | `689da0c5fef122b99f1b5d6c02339e46c9443590b9ec9b6ce81ff1b9300e73a0` |
 | jis | `e06886e29d8b73b9492bc6d6146d8160485604568059c288c6fdfe9339c2a591` |
+| nema | `36e718cbe8c307912c8c5cdfdb0fecec82c5a6a2afc3032344e7f49368e2d516` |
 | nesc | `a5e97216ce732f27ed44a60e2430a47316c53ebecbcd0ff52615d400819d433a` |
 | oasis | `717fcfd6a61fc56c5f0dd33c181536e07e9bc16a511b415160af859bdea84cc5` |
 | ogc | `dc64972f391f51a537af35315c1954142e81c9b2810734745a92415576f3e3e9` |

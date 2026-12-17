@@ -40,11 +40,6 @@
     error:
       code: unclassified
 - id: cen_cenelec.neg.unknown.0009
-  input: EN 285:2015/FprA1
-  expect:
-    error:
-      code: unclassified
-- id: cen_cenelec.neg.unknown.0010
   input: prEN 285 rev
   expect:
     error:

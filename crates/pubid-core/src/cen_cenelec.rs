@@ -364,6 +364,21 @@ pub struct CenIdentifier {
     pub part_separator: crate::relation::EqualityIgnored<Option<String>>,
     /// The edition ordinal (`HD IEC 60364-8-81 ED1`).
     pub edition: Option<String>,
+    /// The interpretation sheet (pubid#865): `CLC/TS 50131-2-8:2012/
+    /// IS1:2014` — the ordinal, the sheet year and the printed
+    /// separators (spelling facets).
+    pub interpretation_sheet: Option<String>,
+    pub interpretation_sheet_year: Option<String>,
+    pub interpretation_sheet_separator: crate::relation::EqualityIgnored<Option<String>>,
+    pub interpretation_sheet_year_separator: crate::relation::EqualityIgnored<Option<String>>,
+    /// The draft-amendment suffix (pubid#866): `EN 55013:2013/FprAB:2015`
+    /// — the draft stage (`Fpr`/`pr`), the amendment designator, the
+    /// optional year and the separators (spelling facets).
+    pub draft_amendment_stage: Option<String>,
+    pub draft_amendment_number: Option<String>,
+    pub draft_amendment_year: Option<String>,
+    pub draft_amendment_separator: crate::relation::EqualityIgnored<Option<String>>,
+    pub draft_amendment_year_separator: crate::relation::EqualityIgnored<Option<String>>,
     /// The draft stage (prEN/FprEN forms).
     pub stage: Option<&'static CenStage>,
     /// The captured publisher (absent means the class default).
@@ -458,6 +473,23 @@ impl CenIdentifier {
             sheet: read("sheet"),
             part_separator: crate::relation::EqualityIgnored(read("part_separator")),
             edition: read("edition"),
+            interpretation_sheet: read("interpretation_sheet"),
+            interpretation_sheet_year: read("interpretation_sheet_year"),
+            interpretation_sheet_separator: crate::relation::EqualityIgnored(read(
+                "interpretation_sheet_separator",
+            )),
+            interpretation_sheet_year_separator: crate::relation::EqualityIgnored(read(
+                "interpretation_sheet_year_separator",
+            )),
+            draft_amendment_stage: read("draft_amendment_stage"),
+            draft_amendment_number: read("draft_amendment_number"),
+            draft_amendment_year: read("draft_amendment_year"),
+            draft_amendment_separator: crate::relation::EqualityIgnored(read(
+                "draft_amendment_separator",
+            )),
+            draft_amendment_year_separator: crate::relation::EqualityIgnored(read(
+                "draft_amendment_year_separator",
+            )),
             stage: read("stage").and_then(|code| locate_stage_by_code(&code)),
             publisher: read("publisher"),
             copublishers: hash
@@ -506,6 +538,44 @@ impl CenIdentifier {
         }
         if let Some(edition) = &self.edition {
             object.insert("edition".into(), edition.clone().into());
+        }
+        if let Some(sheet) = &self.interpretation_sheet {
+            object.insert("interpretation_sheet".into(), sheet.clone().into());
+        }
+        if let Some(year) = &self.interpretation_sheet_year {
+            object.insert("interpretation_sheet_year".into(), year.clone().into());
+        }
+        if let Some(sep) = &self.interpretation_sheet_separator.0 {
+            if sep != "/" {
+                object.insert("interpretation_sheet_separator".into(), sep.clone().into());
+            }
+        }
+        if let Some(sep) = &self.interpretation_sheet_year_separator.0 {
+            if sep != ":" {
+                object.insert(
+                    "interpretation_sheet_year_separator".into(),
+                    sep.clone().into(),
+                );
+            }
+        }
+        if let Some(stage) = &self.draft_amendment_stage {
+            object.insert("draft_amendment_stage".into(), stage.clone().into());
+        }
+        if let Some(number) = &self.draft_amendment_number {
+            object.insert("draft_amendment_number".into(), number.clone().into());
+        }
+        if let Some(year) = &self.draft_amendment_year {
+            object.insert("draft_amendment_year".into(), year.clone().into());
+        }
+        if let Some(sep) = &self.draft_amendment_separator.0 {
+            if sep != "/" {
+                object.insert("draft_amendment_separator".into(), sep.clone().into());
+            }
+        }
+        if let Some(sep) = &self.draft_amendment_year_separator.0 {
+            if sep != ":" {
+                object.insert("draft_amendment_year_separator".into(), sep.clone().into());
+            }
         }
         if let Some(stage) = &self.stage {
             object.insert("stage".into(), stage.code.into());
@@ -777,6 +847,23 @@ fn plain_fields(bound: &Value, kind: CenKind) -> Result<CenIdentifier> {
         sheet: read("sheet"),
         part_separator: crate::relation::EqualityIgnored(part_separator),
         edition: read("edition"),
+        interpretation_sheet: read("interpretation_sheet"),
+        interpretation_sheet_year: read("interpretation_sheet_year"),
+        interpretation_sheet_separator: crate::relation::EqualityIgnored(read(
+            "interpretation_sheet_separator",
+        )),
+        interpretation_sheet_year_separator: crate::relation::EqualityIgnored(read(
+            "interpretation_sheet_year_separator",
+        )),
+        draft_amendment_stage: read("draft_amendment_stage"),
+        draft_amendment_number: read("draft_amendment_number"),
+        draft_amendment_year: read("draft_amendment_year"),
+        draft_amendment_separator: crate::relation::EqualityIgnored(read(
+            "draft_amendment_separator",
+        )),
+        draft_amendment_year_separator: crate::relation::EqualityIgnored(read(
+            "draft_amendment_year_separator",
+        )),
         stage,
         publisher,
         copublishers,
@@ -923,6 +1010,15 @@ fn empty_identifier(kind: CenKind) -> CenIdentifier {
         sheet: None,
         part_separator: crate::relation::EqualityIgnored(None),
         edition: None,
+        interpretation_sheet: None,
+        interpretation_sheet_year: None,
+        interpretation_sheet_separator: crate::relation::EqualityIgnored(None),
+        interpretation_sheet_year_separator: crate::relation::EqualityIgnored(None),
+        draft_amendment_stage: None,
+        draft_amendment_number: None,
+        draft_amendment_year: None,
+        draft_amendment_separator: crate::relation::EqualityIgnored(None),
+        draft_amendment_year_separator: crate::relation::EqualityIgnored(None),
         stage: None,
         publisher: None,
         copublishers: Vec::new(),
@@ -1167,6 +1263,42 @@ fn render_single(identifier: &CenIdentifier) -> String {
     if let Some(edition) = &identifier.edition {
         result.push_str(&format!(" ED{edition}"));
     }
+    // The interpretation sheet ("CLC/TS 50131-2-8:2012/IS1:2014",
+    // pubid#865) and the draft-amendment suffix ("EN 55013:2013/
+    // FprAB:2015", pubid#866) print after the edition.
+    if let Some(sheet) = &identifier.interpretation_sheet {
+        let sep = identifier
+            .interpretation_sheet_separator
+            .0
+            .as_deref()
+            .unwrap_or("/");
+        result.push_str(&format!("{sep}IS{sheet}"));
+        if let Some(year) = &identifier.interpretation_sheet_year {
+            let ysep = identifier
+                .interpretation_sheet_year_separator
+                .0
+                .as_deref()
+                .unwrap_or(":");
+            result.push_str(&format!("{ysep}{year}"));
+        }
+    }
+    if let Some(number) = &identifier.draft_amendment_number {
+        let sep = identifier
+            .draft_amendment_separator
+            .0
+            .as_deref()
+            .unwrap_or("/");
+        let stage = identifier.draft_amendment_stage.as_deref().unwrap_or("");
+        result.push_str(&format!("{sep}{stage}{number}"));
+        if let Some(year) = &identifier.draft_amendment_year {
+            let ysep = identifier
+                .draft_amendment_year_separator
+                .0
+                .as_deref()
+                .unwrap_or(":");
+            result.push_str(&format!("{ysep}{year}"));
+        }
+    }
     result
 }
 
@@ -1365,7 +1497,36 @@ fn base_urn(identifier: &CenIdentifier) -> String {
             parts.push(format!("stage.{}", stage.stage_code));
         }
     }
+    if let Some(sheet) = &identifier.interpretation_sheet {
+        parts.push("is".to_string());
+        parts.push(sheet.clone());
+        if let Some(year) = &identifier.interpretation_sheet_year {
+            parts.push(year.clone());
+        }
+    }
+    if let Some(number) = &identifier.draft_amendment_number {
+        parts.push("amd".to_string());
+        parts.push(number.clone());
+        if let Some(year) = &identifier.draft_amendment_year {
+            parts.push(year.clone());
+        }
+        if let Some(code) = draft_amendment_stage_code(identifier.draft_amendment_stage.as_deref())
+        {
+            parts.push(format!("stage.{code}"));
+        }
+    }
     parts.join(":")
+}
+
+/// The stage code a draft-amendment prefix maps to (the document stage
+/// segment's vocabulary): Fpr is the final proposal stage (FprEN), pr
+/// the proposal stage (prEN).
+fn draft_amendment_stage_code(stage: Option<&str>) -> Option<&'static str> {
+    match stage {
+        Some("Fpr") => Some("final_proposal"),
+        Some("pr") => Some("proposal"),
+        _ => None,
+    }
 }
 
 /// The supplement URN segments (`amd`/`cor`/`frag` chains).
@@ -1662,6 +1823,57 @@ mod tests {
             let rebuilt = CenIdentifier::from_hash(&id.to_hash()).expect("from_hash");
             assert_eq!(rebuilt.to_hash(), id.to_hash(), "{spelling}");
             assert_eq!(rebuilt.to_human(), id.to_human(), "{spelling}");
+        }
+    }
+    #[test]
+    fn interpretation_sheet_and_draft_amendment_faces() {
+        let id = CenIdentifier::parse("CLC/TS 50131-2-8:2012/IS1:2014").expect("parse");
+        assert_eq!(id.interpretation_sheet.as_deref(), Some("1"));
+        assert_eq!(id.interpretation_sheet_year.as_deref(), Some("2014"));
+        assert_eq!(id.to_hash()["interpretation_sheet"], json!("1"));
+        assert_eq!(id.to_hash()["interpretation_sheet_year"], json!("2014"));
+        assert!(id.to_hash().get("interpretation_sheet_separator").is_none());
+        assert_eq!(id.to_human(), "CLC/TS 50131-2-8:2012/IS1:2014");
+        assert_eq!(id.to_urn(), "urn:cen:clc:50131-2-8:2012:is:1:2014");
+
+        let hyphen = CenIdentifier::parse("CLC/TS 50131-2-8:2012 IS1-2014").expect("parse");
+        assert_eq!(
+            hyphen.to_hash()["interpretation_sheet_separator"],
+            json!(" ")
+        );
+        assert_eq!(
+            hyphen.to_hash()["interpretation_sheet_year_separator"],
+            json!("-")
+        );
+        assert_eq!(hyphen.to_human(), "CLC/TS 50131-2-8:2012 IS1-2014");
+
+        let draft = CenIdentifier::parse("EN 55013:2013/FprAB:2015").expect("parse");
+        assert_eq!(draft.draft_amendment_stage.as_deref(), Some("Fpr"));
+        assert_eq!(draft.draft_amendment_number.as_deref(), Some("AB"));
+        assert_eq!(draft.draft_amendment_year.as_deref(), Some("2015"));
+        assert_eq!(draft.to_human(), "EN 55013:2013/FprAB:2015");
+        assert_eq!(
+            draft.to_urn(),
+            "urn:cen:en:55013:2013:amd:AB:2015:stage.final_proposal"
+        );
+
+        let space = CenIdentifier::parse("EN 55013:2013 FprAB").expect("parse");
+        assert_eq!(space.to_human(), "EN 55013:2013 FprAB");
+        assert_eq!(
+            space.to_urn(),
+            "urn:cen:en:55013:2013:amd:AB:stage.final_proposal"
+        );
+
+        for spelling in [
+            "CLC/TS 50131-2-8:2012/IS1:2014",
+            "CLC/TS 50131-2-8:2012 IS1-2014",
+            "EN 55013:2013/FprAB:2015",
+            "EN 55013:2013 FprAB",
+        ] {
+            let parsed = CenIdentifier::parse(spelling).expect(spelling);
+            let rebuilt = CenIdentifier::from_hash(&parsed.to_hash()).expect("from_hash");
+            assert_eq!(rebuilt.to_hash(), parsed.to_hash(), "{spelling}");
+            assert_eq!(rebuilt.to_human(), parsed.to_human(), "{spelling}");
         }
     }
 }

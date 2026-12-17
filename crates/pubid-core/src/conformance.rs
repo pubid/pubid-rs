@@ -115,6 +115,8 @@ pub enum Identifier {
     /// documents, the `+AMD+COR` chains, the VAP deliverable wrapper
     /// and the attached supplements).
     Iec(crate::iec::IecIdentifier),
+    /// A NEMA identifier (the single `pubid:nema:standard` leaf).
+    Nema(crate::nema::NemaIdentifier),
 }
 
 impl Identifier {
@@ -150,6 +152,7 @@ impl Identifier {
             Identifier::Iho(id) => id.to_hash(),
             Identifier::Iala(id) => id.to_hash(),
             Identifier::Iec(id) => id.to_hash(),
+            Identifier::Nema(id) => id.to_hash(),
         }
     }
 
@@ -185,6 +188,7 @@ impl Identifier {
             Identifier::Iho(id) => id.to_human(),
             Identifier::Iala(id) => id.to_human(),
             Identifier::Iec(id) => id.to_human(),
+            Identifier::Nema(id) => id.to_human(),
         }
     }
 
@@ -220,6 +224,7 @@ impl Identifier {
             Identifier::Iho(id) => id.to_urn().ok(),
             Identifier::Iala(id) => id.to_urn(),
             Identifier::Iec(id) => Some(id.to_urn()),
+            Identifier::Nema(id) => Some(id.to_urn()),
         }
     }
 
@@ -289,6 +294,9 @@ impl Identifier {
             _ if kind.starts_with("pubid:iec:") => {
                 Ok(Identifier::Iec(crate::iec::IecIdentifier::from_hash(hash)?))
             }
+            "pubid:nema:standard" => Ok(Identifier::Nema(crate::nema::NemaIdentifier::from_hash(
+                hash,
+            )?)),
             IreIdentifier::TYPE => Ok(Identifier::Ire(IreIdentifier::from_hash(hash)?)),
             _ if kind.starts_with(ApiKind::KIND_PREFIX) => {
                 Ok(Identifier::Api(ApiIdentifier::from_hash(hash)?))
@@ -380,6 +388,7 @@ flavor_impls!(
     "iho" => IhoImpl, Iho, crate::iho::IhoIdentifier,
     "iala" => IalaImpl, Iala, crate::iala::IalaIdentifier,
     "iec" => IecImpl, Iec, crate::iec::IecIdentifier,
+    "nema" => NemaImpl, Nema, crate::nema::NemaIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -689,6 +698,10 @@ vendored_corpora!(
         ("standard.yaml", IALA_STANDARD),
         ("_negative.yaml", IALA_NEGATIVE),
         ("_status.yaml", IALA_STATUS),
+    ],
+    "nema" => [
+        ("standard.yaml", NEMA_STANDARD),
+        ("_status.yaml", NEMA_STATUS),
     ],
 );
 

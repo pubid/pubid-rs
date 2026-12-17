@@ -33,6 +33,48 @@
 - id: cen_cenelec.technical_specification.0026
   identifier:
     _type: pubid:cencenelec:technical-specification
+    number: '50131'
+    part: 2-8
+    year: '2012'
+    publisher: CLC
+    interpretation_sheet: '1'
+    interpretation_sheet_year: '2014'
+    interpretation_sheet_separator: " "
+    interpretation_sheet_year_separator: "-"
+  representations:
+    human: CLC/TS 50131-2-8:2012 IS1-2014
+    urn: urn:cen:clc:50131-2-8:2012:is:1:2014
+  style: v3
+- id: cen_cenelec.technical_specification.0027
+  identifier:
+    _type: pubid:cencenelec:technical-specification
+    number: '50131'
+    part: 2-8
+    year: '2012'
+    publisher: CLC
+    interpretation_sheet: '1'
+    interpretation_sheet_year: '2014'
+    interpretation_sheet_separator: " "
+  representations:
+    human: CLC/TS 50131-2-8:2012 IS1:2014
+    urn: urn:cen:clc:50131-2-8:2012:is:1:2014
+  style: v3
+- id: cen_cenelec.technical_specification.0028
+  identifier:
+    _type: pubid:cencenelec:technical-specification
+    number: '50131'
+    part: 2-8
+    year: '2012'
+    publisher: CLC
+    interpretation_sheet: '1'
+    interpretation_sheet_year: '2014'
+  representations:
+    human: CLC/TS 50131-2-8:2012/IS1:2014
+    urn: urn:cen:clc:50131-2-8:2012:is:1:2014
+  style: v3
+- id: cen_cenelec.technical_specification.0029
+  identifier:
+    _type: pubid:cencenelec:technical-specification
     number: '50701'
     year: '2021'
     publisher: CLC

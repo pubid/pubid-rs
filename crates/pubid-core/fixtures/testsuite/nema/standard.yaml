@@ -1,0 +1,88 @@
+---
+- id: nema.standard.0001
+  identifier:
+    _type: pubid:nema:standard
+    number: '201'
+    copublishers:
+    - body: ANSI
+    - body: ASHRAE
+    year: '2016'
+    standard_keyword: Standard
+    affirmation_kind: RA
+    affirmation_year: '2020'
+  representations:
+    human: ANSI/ASHRAE/NEMA Standard 201-2016 (RA2020)
+    urn: urn:nema:201:2016:affirm.RA2020:copub.ansi-ashrae:stdword:standard
+  style: v3
+- id: nema.standard.0002
+  identifier:
+    _type: pubid:nema:standard
+    number: '377'
+    copublishers:
+    - body: ANSI
+    series: C78
+    series_separator: "."
+    year: '2017'
+  representations:
+    human: ANSI/NEMA C78.377-2017
+    urn: urn:nema:377:2017:series.C78:copub.ansi:standard
+  style: v3
+- id: nema.standard.0003
+  identifier:
+    _type: pubid:nema:standard
+    number: '377'
+    copublishers:
+    - body: ANSI
+    series: C78
+    series_separator: "."
+    year: '2017'
+    affirmation_kind: R
+    affirmation_year: '2024'
+  representations:
+    human: ANSI/NEMA C78.377-2017 (R2024)
+    urn: urn:nema:377:2017:series.C78:affirm.R2024:copub.ansi:standard
+  style: v3
+- id: nema.standard.0004
+  identifier:
+    _type: pubid:nema:standard
+    number: '01000'
+    copublishers:
+    - body: ANSI
+    series: MW
+    year: '2025'
+  representations:
+    human: ANSI/NEMA MW 01000-2025
+    urn: urn:nema:01000:2025:series.MW:copub.ansi:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI NEMA MW 01000-2025
+    style: v3
+- id: nema.standard.0005
+  identifier:
+    _type: pubid:nema:standard
+    number: '250'
+    year: '2014'
+  representations:
+    human: NEMA 250-2014
+    urn: urn:nema:250:2014:standard
+  style: v3
+- id: nema.standard.0006
+  identifier:
+    _type: pubid:nema:standard
+    number: '1'
+    series: MG
+    year: '2016'
+  representations:
+    human: NEMA MG 1-2016
+    urn: urn:nema:1:2016:series.MG:standard
+  style: v3
+- id: nema.standard.0007
+  identifier:
+    _type: pubid:nema:standard
+    number: '10070'
+    series: MG
+    year: '2026'
+  representations:
+    human: NEMA MG 10070-2026
+    urn: urn:nema:10070:2026:series.MG:standard
+  style: v3
