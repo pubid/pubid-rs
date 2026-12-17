@@ -141,22 +141,22 @@
       "urn": "urn:cen:cen:iso:ts:21003-7:2008:amd:1:2010"
     },
     {
-      "id": "cen_cenelec.amendment.0059",
+      "id": "cen_cenelec.amendment.0062",
       "input": "EN 13250:2000/A1:2005",
       "urn": "urn:cen:en:13250:2000:amd:1:2005"
     },
     {
-      "id": "cen_cenelec.amendment.0064",
+      "id": "cen_cenelec.amendment.0067",
       "input": "EN 13251:2000/A1:2005",
       "urn": "urn:cen:en:13251:2000:amd:1:2005"
     },
     {
-      "id": "cen_cenelec.amendment.0069",
+      "id": "cen_cenelec.amendment.0072",
       "input": "EN 13252:2000/A1:2005",
       "urn": "urn:cen:en:13252:2000:amd:1:2005"
     },
     {
-      "id": "cen_cenelec.amendment.0074",
+      "id": "cen_cenelec.amendment.0077",
       "input": "EN 13253:2000/A1:2005",
       "urn": "urn:cen:en:13253:2000:amd:1:2005"
     }
@@ -209,7 +209,7 @@
     {
       "id": "etsi.amendment.2728",
       "input": "ETSI ETR 108/A1 ed.1 (1995-08)",
-      "urn": null
+      "urn": "urn:etsi:etr:108:ed.1:1995-08"
     },
     {
       "id": "etsi.amendment.3017",
@@ -234,56 +234,56 @@
   ],
   "eu": [
     {
-      "id": "eu.regulation.0001",
+      "id": "eu.regulation.0008",
       "input": "EU Regulation 1227/2011",
       "urn": "urn:eu:reg:2011:1227"
     },
     {
-      "id": "eu.regulation.0002",
-      "input": "EU Regulation 2016/679",
-      "urn": "urn:eu:reg:2016:679"
-    },
-    {
-      "id": "eu.regulation.0003",
-      "input": "EU Regulation 2003/2003",
-      "urn": "urn:eu:reg:2003:2003"
-    },
-    {
-      "id": "eu.regulation.0004",
+      "id": "eu.regulation.0009",
       "input": "EU Regulation 1907/2006",
       "urn": "urn:eu:reg:2006:1907"
     },
     {
-      "id": "eu.regulation.0005",
-      "input": "EU Regulation No 2015/2014",
-      "urn": "urn:eu:reg:2014:2015"
+      "id": "eu.regulation.0010",
+      "input": "EU Regulation 2003/2003",
+      "urn": "urn:eu:reg:2003:2003"
+    },
+    {
+      "id": "eu.regulation.0011",
+      "input": "EU Regulation 2015/2014",
+      "urn": "urn:eu:reg:2015:2014"
+    },
+    {
+      "id": "eu.regulation.0012",
+      "input": "EU Regulation 2016/1356",
+      "urn": "urn:eu:reg:2016:1356"
     }
   ],
   "evs": [
     {
       "id": "evs.estonian_standard.0001",
+      "input": "EVS 807:2016+A1+A2:2022",
+      "urn": "urn:evs:807:2016:plus:amd:1:plus:amd:2:2022"
+    },
+    {
+      "id": "evs.estonian_standard.0002",
       "input": "EVS 811:2018 et-en",
       "urn": "urn:evs:811:2018:et-en"
     },
     {
-      "id": "evs.estonian_standard.0002",
+      "id": "evs.estonian_standard.0003",
       "input": "EVS 906:2026",
       "urn": "urn:evs:906:2026"
     },
     {
-      "id": "evs.estonian_standard.0003",
+      "id": "evs.estonian_standard.0004",
       "input": "EVS 921:2019",
       "urn": "urn:evs:921:2019"
     },
     {
-      "id": "evs.estonian_standard.0004",
+      "id": "evs.estonian_standard.0005",
       "input": "EVS 945:2023",
       "urn": "urn:evs:945:2023"
-    },
-    {
-      "id": "evs.estonian_standard.0033",
-      "input": "EVS-TR 1:2019",
-      "urn": "urn:evs:tr:1:2019"
     }
   ],
   "gb": [
@@ -497,6 +497,33 @@
       "id": "jis.japanese_industrial_standard.0004",
       "input": "JIS A 0016:1979",
       "urn": "urn:jis:A 0016:1979"
+    }
+  ],
+  "nema": [
+    {
+      "id": "nema.standard.0001",
+      "input": "ANSI/ASHRAE/NEMA Standard 201-2016 (RA2020)",
+      "urn": "urn:nema:201:2016:affirm.RA2020:copub.ansi-ashrae:stdword:standard"
+    },
+    {
+      "id": "nema.standard.0002",
+      "input": "ANSI/NEMA C78.377-2017",
+      "urn": "urn:nema:377:2017:series.C78:copub.ansi:standard"
+    },
+    {
+      "id": "nema.standard.0003",
+      "input": "ANSI/NEMA C78.377-2017 (R2024)",
+      "urn": "urn:nema:377:2017:series.C78:affirm.R2024:copub.ansi:standard"
+    },
+    {
+      "id": "nema.standard.0004",
+      "input": "ANSI/NEMA MW 01000-2025",
+      "urn": "urn:nema:01000:2025:series.MW:copub.ansi:standard"
+    },
+    {
+      "id": "nema.standard.0005",
+      "input": "NEMA 250-2014",
+      "urn": "urn:nema:250:2014:standard"
     }
   ],
   "nesc": [
