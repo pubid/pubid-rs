@@ -5,33 +5,34 @@
 # on any drift. Update both pins together when refreshing the vendored
 # copies, and record what changed in the pin comment.
 #
-# pubid-testsuite main (a220c652, the IEEE external-stage round, after
-# the EVS/CEN wave-2 reclassifications and the index-gap wave): every
-# ported flavor's slice is a byte copy of tests/<flavor>/ at this ref.
-# The testsuite-checkout conformance run passes for every ported flavor
-# but iec, whose port is the scoped surface (no corpus gate; its module
-# tests carry the gate).
-testsuite_ref: a220c652fb3846912d02675ae1b82c01d23c78f2
+# pubid-testsuite main (6392af1, the v2.0.76 release-tag corpus freeze,
+# after the IEEE external-stage round, the EVS/CEN wave-2
+# reclassifications and the index-gap wave): every ported flavor's slice
+# is a byte copy of tests/<flavor>/ at this ref. The testsuite-checkout
+# conformance run passes for every ported flavor but iec, whose port is
+# the scoped surface (no corpus gate; its module tests carry the gate).
+testsuite_ref: 6392af1e10001524939f6d57183576885249a53e
 # The same testsuite main ref for the flavors that carried a flavor-only
 # pin: the slices are all copies of main now (the wmo widening, the iho
 # B/C rename and the iala freeze are all in the corpus the pin names).
-testsuite_ref_wmo: a220c652fb3846912d02675ae1b82c01d23c78f2
-testsuite_ref_iho: a220c652fb3846912d02675ae1b82c01d23c78f2
-testsuite_ref_iala: a220c652fb3846912d02675ae1b82c01d23c78f2
-# pubid-testsuite main (a220c652): the relations-round source of the
+testsuite_ref_wmo: 6392af1e10001524939f6d57183576885249a53e
+testsuite_ref_iho: 6392af1e10001524939f6d57183576885249a53e
+testsuite_ref_iala: 6392af1e10001524939f6d57183576885249a53e
+# pubid-testsuite main (6392af1): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
 # bytes (the CI drift gate runs `extract-graph` and compares).
-testsuite_ref_relations: a220c652fb3846912d02675ae1b82c01d23c78f2
-# pubid-grammar main (835c8a1a, pubid-grammar#191 — the IEEE joint draft
-# external-stage round, after the EVS/CEN wave-2 faces, the index-gap
-# wave and the IEC title-bearing/gap rounds): every vendored artifact is
-# a byte copy of artifacts/<flavor>.json at this ref. The flavor-only
-# pins below are kept at the same ref (one grammar main snapshot).
-grammar_ref: 835c8a1ab2b2205e2fb47c479fa0846a2f672c7d
-grammar_ref_eu_arxiv: 835c8a1ab2b2205e2fb47c479fa0846a2f672c7d
-grammar_ref_ansi: 835c8a1ab2b2205e2fb47c479fa0846a2f672c7d
-grammar_ref_wmo: 835c8a1ab2b2205e2fb47c479fa0846a2f672c7d
-grammar_ref_iho: 835c8a1ab2b2205e2fb47c479fa0846a2f672c7d
-grammar_ref_iala: 835c8a1ab2b2205e2fb47c479fa0846a2f672c7d
-grammar_ref_iec: 835c8a1ab2b2205e2fb47c479fa0846a2f672c7d
+testsuite_ref_relations: 6392af1e10001524939f6d57183576885249a53e
+# pubid-grammar main (a3abb2b, pubid-grammar#192 — the EVS wave-3
+# tracker faces, after #191 the IEEE joint draft external-stage round,
+# the EVS/CEN wave-2 faces, the index-gap wave and the IEC
+# title-bearing/gap rounds): every vendored artifact is a byte copy of
+# artifacts/<flavor>.json at this ref. The flavor-only pins below are
+# kept at the same ref (one grammar main snapshot).
+grammar_ref: a3abb2b819b1e6f9fe2882c2d56b3869bcfa3713
+grammar_ref_eu_arxiv: a3abb2b819b1e6f9fe2882c2d56b3869bcfa3713
+grammar_ref_ansi: a3abb2b819b1e6f9fe2882c2d56b3869bcfa3713
+grammar_ref_wmo: a3abb2b819b1e6f9fe2882c2d56b3869bcfa3713
+grammar_ref_iho: a3abb2b819b1e6f9fe2882c2d56b3869bcfa3713
+grammar_ref_iala: a3abb2b819b1e6f9fe2882c2d56b3869bcfa3713
+grammar_ref_iec: a3abb2b819b1e6f9fe2882c2d56b3869bcfa3713
