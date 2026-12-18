@@ -1,12 +1,11 @@
 # Vendored fixture provenance
 
-
 The flavor directories beside this note hold the byte-copied
 pubid-testsuite corpora (see `/pins.yaml`, `testsuite_ref`). Every
-slice was copied from `pubid/pubid-testsuite@0af193b8c55270c32b22b4503f66d584dacafac2`
-(`tests/<flavor>/`) — testsuite main at the CENELEC
-interpretation-sheet/FprAB round and the NEMA corpus round
-(pubid-testsuite#164), after the v2.0.76 freeze and the NIST
+slice was copied from `pubid/pubid-testsuite@fc88de61eae843abd9e66dd460d0705189745dfd`
+(`tests/<flavor>/`) — testsuite main at the IEC corpus round for the
+doubled copublisher slash (pubid-testsuite#166), after the
+CENELEC/NEMA round, the v2.0.80/v2.0.82 freezes and the NIST
 handbook round. `nesc` and `ire` are vendored-only (no
 `tests/<flavor>/` corpus in the testsuite).
 
