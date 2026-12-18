@@ -2,14 +2,12 @@
 
 
 The `*.json` envelopes in this directory are byte-copied from
-`pubid/pubid-grammar@088af0011f9fc3c74049cc6ce5eb647280e4a700`,
+`pubid/pubid-grammar@c39127eab8e90ace7478b026a6a18e9c029d921b`,
 `artifacts/<flavor>.json` (see `/pins.yaml`, `grammar_ref`). All
-envelopes come from that one grammar main snapshot (grammar #194,
-the cen_cenelec 0.4.0 interpretation-sheet + draft-amendment faces,
-the EVS spine retarget (`cen_cenelec.base_identifier`) and the new
-nema 0.1.0 grammar — after #193 the joint ISO/CIE identifier round,
-#192 the EVS wave-3 tracker faces and #191 the IEEE joint draft
-external-stage round).
+envelopes come from that one grammar main snapshot (grammar #196,
+the IEC doubled copublisher slash — after #195 the SAE wave-4 faces,
+#194 the CENELEC interpretation-sheet/FprAB + nema round and #193
+the joint ISO/CIE identifier round).
 
 | flavor | sha256 (file) |
 | ------ | ------------- |
@@ -34,7 +32,7 @@ external-stage round).
 | gost | `830f339aa340cb2bf02687bc3d50a07a9f2946012f4f26aa7231080993b4ae50` |
 | iala | `6631e5e2e6cb9059c18778a1b8063e4b091591104e3f08e3daa602d8aadfe123` |
 | iana | `4eed6e4bc7585958653ac12df6395099a30126e259b54a1c70f88e1ca5f4aed0` |
-| iec | `dfaf56b6b62a29e101410a190437b4396e3f6bdb2cf405f975b83b8949c3f6c3` |
+| iec | `68259ffe3c5a7f781ac174c39980dfccf7fd287067a08a3e863fa955b0623e60` |
 | ietf | `ed459ebebc336daf1af9e1b9ae0f27f19c873ad00fe994165f9920d7de957825` |
 | iho | `2f61c05dd5b009288f33c327dd119dc8f8f447d484d54f1ab233c572b940fddb` |
 | ire | `c5ce8862b73036a3bbee88c07dfbb7155e8e9a91e43a96907bd850456fa9f05f` |

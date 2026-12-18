@@ -2422,4 +2422,32 @@ mod tests {
         let rebuilt = IecIdentifier::from_hash(&id.to_hash()).expect("from_hash");
         assert_eq!(rebuilt, id);
     }
+
+    #[test]
+    fn the_doubled_copublisher_slash_reads_as_the_joint_face() {
+        // The IEC webstore project pages print a doubled copublisher slash
+        // (owner ruling 2026-12-18): read it as the single-slash joint face.
+        for (input, human) in [
+            ("ISO//IEC// 14763-6 ED1", "ISO/IEC 14763-6 ED1"),
+            ("ISO//IEC// 30153 ED1", "ISO/IEC 30153 ED1"),
+            ("ISO//IEC// 30208 ED1", "ISO/IEC 30208 ED1"),
+            ("ISO//IEC// 40173 ED1", "ISO/IEC 40173 ED1"),
+            ("IEC//IEEE// 63195-2 ED2", "IEC/IEEE 63195-2 ED2"),
+            ("IEC//IEEE// 63195-3 ED1", "IEC/IEEE 63195-3 ED1"),
+            ("IEC//IEEE// 63195-4 ED1", "IEC/IEEE 63195-4 ED1"),
+            ("IEC//IEEE// 63480 ED1", "IEC/IEEE 63480 ED1"),
+            ("IEC//IEEE/// PAS 62209-5 ED1", "IEC/IEEE PAS 62209-5 ED1"),
+            (
+                "IEC//// 62920:2017+AMD1:2021 CSV",
+                "IEC 62920:2017+AMD1:2021 CSV",
+            ),
+        ] {
+            let id = IecIdentifier::parse(input).unwrap_or_else(|e| panic!("{input}: {e}"));
+            assert_eq!(id.to_human(), human, "human of {input}");
+            let rebuilt = IecIdentifier::from_hash(&id.to_hash()).expect("from_hash");
+            assert_eq!(rebuilt, id, "round trip of {input}");
+        }
+        let id = IecIdentifier::parse("IEC//IEEE// 63195-2 ED2").expect("parse");
+        assert_eq!(id.to_urn(), "urn:iec:std:iec-ieee:63195-2:::ed-2:");
+    }
 }
