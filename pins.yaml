@@ -5,14 +5,14 @@
 # on any drift. Update both pins together when refreshing the vendored
 # copies, and record what changed in the pin comment.
 #
-# pubid-testsuite main (fc88de61, pubid-testsuite#166): the IEC corpus
-# round for the doubled copublisher slash (relaton-data-iec#18 residual),
-# after the CENELEC/NEMA round and the v2.0.80/v2.0.82 freezes. Every
-# ported flavor's slice is a byte copy of tests/<flavor>/ at this ref.
-# The testsuite-checkout conformance run passes for every ported flavor
-# but iec, whose port is the scoped surface (no corpus gate; its module
-# tests carry the gate).
-testsuite_ref: fc88de61eae843abd9e66dd460d0705189745dfd
+# pubid-testsuite main (4d880765, pubid-testsuite#168): the implicit IEC
+# adoption printed EN face corpus round (pubid#874, gem pubid#875),
+# after the IEC doubled copublisher slash round and the CENELEC/NEMA
+# round. Every ported flavor's slice is a byte copy of tests/<flavor>/
+# at this ref. The testsuite-checkout conformance run passes for every
+# ported flavor but iec, whose port is the scoped surface (no corpus
+# gate; its module tests carry the gate).
+testsuite_ref: 4d88076528bd15416e6c10eef936ab764cd1319d
 # The same testsuite main ref for the flavors that carried a flavor-only
 # pin: the slices are all copies of main now.
 testsuite_ref_wmo: fc88de61eae843abd9e66dd460d0705189745dfd
@@ -23,12 +23,12 @@ testsuite_ref_iala: fc88de61eae843abd9e66dd460d0705189745dfd
 # recall). The extractor re-run at this ref reproduces the checked-in
 # bytes (the CI drift gate runs `extract-graph` and compares).
 testsuite_ref_relations: fc88de61eae843abd9e66dd460d0705189745dfd
-# pubid-grammar main (c39127ea, pubid-grammar#196 — the IEC doubled
-# copublisher slash, after #195 the SAE wave-4 faces and #194 the
-# CENELEC interpretation-sheet + nema round): every vendored artifact is
-# a byte copy of artifacts/<flavor>.json at this ref. The flavor-only
-# pins below are kept at the same ref (one grammar main snapshot).
-grammar_ref: c39127eab8e90ace7478b026a6a18e9c029d921b
+# pubid-grammar main (208cf484, pubid-grammar#197 — the PFS Ruby
+# generator's implicit_adoption printed-face facet, artifacts
+# byte-identical to #196 the IEC doubled copublisher slash): every
+# vendored artifact is a byte copy of artifacts/<flavor>.json at this
+# ref. The flavor-only pins below stay at their own snapshot refs.
+grammar_ref: 208cf484cfb6eeaf162b35c1ebeebbf93a25c5e5
 grammar_ref_eu_arxiv: c39127eab8e90ace7478b026a6a18e9c029d921b
 grammar_ref_ansi: c39127eab8e90ace7478b026a6a18e9c029d921b
 grammar_ref_wmo: c39127eab8e90ace7478b026a6a18e9c029d921b

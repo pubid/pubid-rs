@@ -2,7 +2,7 @@
 
 The flavor directories beside this note hold the byte-copied
 pubid-testsuite corpora (see `/pins.yaml`, `testsuite_ref`). Every
-slice was copied from `pubid/pubid-testsuite@fc88de61eae843abd9e66dd460d0705189745dfd`
+slice was copied from `pubid/pubid-testsuite@4d88076528bd15416e6c10eef936ab764cd1319d`
 (`tests/<flavor>/`) — testsuite main at the IEC corpus round for the
 doubled copublisher slash (pubid-testsuite#166), after the
 CENELEC/NEMA round, the v2.0.80/v2.0.82 freezes and the NIST
@@ -45,20 +45,22 @@ File sha256s at the pinned ref:
   - `base.yaml` sha256 d209866cb1a21f6ad408a14017deda6d5c1ca33cf87c3d5b51201d907692ab0f
   - `corrigendum.yaml` sha256 2bd5f86db90ae2565f2e374faa0ec83c5ca1515886c6dc3ab2f4d2c44955f12b
 - cen_cenelec:
+  - `_debt.yaml` sha256 5b3647cfe358700204f71ed8d6e4b4692512030915a3992f37b7fa28e36c5cc0
   - `_negative.yaml` sha256 73d00c55de056ec4f1e258377e4da030ee42e26e381edbe1b240e7bd61e43e28
+  - `_normalization.yaml` sha256 59e2961a79dcbb6db2502965518ee888ab475fbd6fc41afdb00d61680d53447a
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
-  - `adopted_european_norm.yaml` sha256 336166d21bd69de4431aa61ce2167ae9d8b16a9c71626b3a88ef22a3451f659a
-  - `amendment.yaml` sha256 b3f21703bea205227f03169e5245ee15bda8455135181adc54d611d724f988da
+  - `adopted_european_norm.yaml` sha256 3ac6a85771ed65e2b2afa9ea3f6001e4edf5d57757ca3e5f4089062f5e203929
+  - `amendment.yaml` sha256 69960dbd85d328a28ab013c7437babfe26a1c6d87ac305a6b067fbced14760a8
   - `cen_report.yaml` sha256 06f4028021726101aa672bceb5203382b7628ef0ea1876159093088017cace95
   - `cen_workshop_agreement.yaml` sha256 ea9cb8a9e5cbdfc0541dfdf89b6f7eb9e798c8f9a3f491db6840e645169324f0
-  - `consolidated_identifier.yaml` sha256 ab765b85bf97c3fc19e9ec181a5fe4e61b0b2149870f549a8968079b579782c0
-  - `corrigendum.yaml` sha256 5bbfeefda5485b977568ae371805732a82ed0b412239835e507adbace52b1bcf
-  - `european_norm.yaml` sha256 017c46f3dafa5633b3747e02764dd4c6f34e89f1cd4fd894deafe64a3cbe0a26
-  - `european_prestandard.yaml` sha256 5cf8b9acf8dee131f682817a476147d7b0db2d5e41eab378474ba7964ebc9982
-  - `european_specification.yaml` sha256 0dff3948b6452525bac13eeb2c992d2157a29741e7ab72ed4f7760c3c5e9951f
+  - `consolidated_identifier.yaml` sha256 959fe6d824f25d413d4d0f92d00785348b372bc185a574b6877f921ff21171f4
+  - `corrigendum.yaml` sha256 a5ef68c97c98a299c092e894fc503284c945386470371f7d8846697a3d08d890
+  - `european_norm.yaml` sha256 62d9bb8bb5fb0a4db19995c4ffecdc14daed2b1c439e1a7d9ecb1811c8cf3f7b
+  - `european_prestandard.yaml` sha256 196773ce4a00172c8f4a96edd15119704a55ba034e5e340b33b62512310d333a
+  - `european_specification.yaml` sha256 08b57fe33ba469d3de5692dcab51795b61c6273a04a3bc4f1c1bb4901f978696
   - `fragment.yaml` sha256 9956dcc5a43f54bd84a0742a85e0d65549ac2f453ee89d75043f594942ea8af3
   - `guide.yaml` sha256 c33884dc028dc4f63098b948a7e6a3e32704d1ea00c1276383e20de2956ae01f
-  - `harmonization_document.yaml` sha256 ce44ba370009a3c6db020bdcd4bfa8a1d5c636e72f96cac9747d41eaad9df537
+  - `harmonization_document.yaml` sha256 c1a5a88bfc609b6625a560a9b51911e5afd4664b91ba7962404801ddc726aaf6
   - `technical_report.yaml` sha256 d7f73dea933acf66c1c7b9db46f04c8b6b7746de14e918e004716da2f9ac2b5e
   - `technical_specification.yaml` sha256 030b024c5a18c4a69e58da473189c74eb576dc4858272c24bcf168995b0dd1c7
 - doi:

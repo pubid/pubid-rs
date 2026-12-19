@@ -2,12 +2,14 @@
 
 
 The `*.json` envelopes in this directory are byte-copied from
-`pubid/pubid-grammar@c39127eab8e90ace7478b026a6a18e9c029d921b`,
+`pubid/pubid-grammar@208cf484cfb6eeaf162b35c1ebeebbf93a25c5e5`,
 `artifacts/<flavor>.json` (see `/pins.yaml`, `grammar_ref`). All
-envelopes come from that one grammar main snapshot (grammar #196,
-the IEC doubled copublisher slash — after #195 the SAE wave-4 faces,
-#194 the CENELEC interpretation-sheet/FprAB + nema round and #193
-the joint ISO/CIE identifier round).
+envelopes come from that one grammar main snapshot (grammar #197,
+the PFS generator's implicit IEC adoption printed-face facet — the
+artifacts are byte-identical to #196, the IEC doubled copublisher slash
+round, after #195 the SAE wave-4 faces, #194 the CENELEC
+interpretation-sheet/FprAB + nema round and #193 the joint ISO/CIE
+identifier round).
 
 | flavor | sha256 (file) |
 | ------ | ------------- |
