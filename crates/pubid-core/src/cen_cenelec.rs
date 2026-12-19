@@ -390,6 +390,9 @@ pub struct CenIdentifier {
     /// The adopted ISO/IEC reference (adopted-european-norm, ENV
     /// adoption).
     pub adopted: Option<CenAdopted>,
+    /// The printed bare-EN face of an implicit IEC adoption (pubid#874):
+    /// spelling only (the reference's `equality_ignored` facet).
+    pub implicit_adoption: crate::relation::EqualityIgnored<bool>,
     /// The consolidated edition's members (base first).
     pub identifiers: Vec<CenIdentifier>,
     /// The document-graph edges (the `ConsolidatedEdge`: one
@@ -505,6 +508,11 @@ impl CenIdentifier {
                 .unwrap_or_default(),
             base,
             adopted,
+            implicit_adoption: crate::relation::EqualityIgnored(
+                hash.get("implicit_adoption")
+                    .and_then(Value::as_bool)
+                    .unwrap_or(false),
+            ),
             identifiers,
             relations: crate::relation::EqualityIgnored(relations),
         })
@@ -602,6 +610,9 @@ impl CenIdentifier {
         }
         if let Some(adopted) = &self.adopted {
             object.insert("adopted".into(), adopted.to_hash());
+        }
+        if self.implicit_adoption.0 {
+            object.insert("implicit_adoption".into(), true.into());
         }
         if !self.identifiers.is_empty() {
             object.insert(
@@ -767,9 +778,16 @@ fn build_base_document(bound: &Value) -> Result<CenIdentifier> {
         if let Some(number) = optional_at(bound, "number") {
             if let Ok(value) = number.parse::<u32>() {
                 if (60_000..=79_999).contains(&value) {
-                    let adopted = parse_adopted_string(&format!("IEC {number}"));
+                    let year = optional_at(bound, "year").map(str::trim).unwrap_or("");
+                    let reference = if year.is_empty() {
+                        format!("IEC {number}")
+                    } else {
+                        format!("IEC {number}:{year}")
+                    };
+                    let adopted = parse_adopted_string(&reference);
                     return Ok(CenIdentifier {
                         adopted: Some(adopted),
+                        implicit_adoption: crate::relation::EqualityIgnored(true),
                         ..adopted_fields(bound)?
                     });
                 }
@@ -869,6 +887,7 @@ fn plain_fields(bound: &Value, kind: CenKind) -> Result<CenIdentifier> {
         copublishers,
         base: None,
         adopted: None,
+        implicit_adoption: crate::relation::EqualityIgnored(false),
         identifiers: Vec::new(),
         relations: crate::relation::EqualityIgnored(Vec::new()),
     })
@@ -1024,6 +1043,7 @@ fn empty_identifier(kind: CenKind) -> CenIdentifier {
         copublishers: Vec::new(),
         base: None,
         adopted: None,
+        implicit_adoption: crate::relation::EqualityIgnored(false),
         identifiers: Vec::new(),
         relations: crate::relation::EqualityIgnored(Vec::new()),
     }
@@ -1331,7 +1351,14 @@ fn render_adopted(identifier: &CenIdentifier) -> String {
     let mut result = publishers.join("/");
     if let Some(adopted) = &identifier.adopted {
         result.push(' ');
-        result.push_str(&adopted.to_human());
+        let human = adopted.to_human();
+        // The implicit IEC adoption prints the bare EN face (pubid#874):
+        // "EN 60065:2014", without the IEC token of the explicit form.
+        if identifier.implicit_adoption.0 {
+            result.push_str(human.strip_prefix("IEC ").unwrap_or(&human));
+        } else {
+            result.push_str(&human);
+        }
     }
     if let Some(edition) = &identifier.edition {
         result.push_str(&format!(" ED{edition}"));
@@ -1663,6 +1690,32 @@ mod tests {
         );
         assert_eq!(id.to_human(), "EN 13250:2014");
         assert_eq!(id.to_urn(), "urn:cen:en:13250:2014");
+    }
+
+    #[test]
+    fn the_implicit_iec_adoption_prints_the_bare_en_face() {
+        let id = CenIdentifier::parse("EN 60065:2014").expect("parse");
+        assert_eq!(id.to_human(), "EN 60065:2014");
+        assert_eq!(id.to_urn(), "urn:cen:en:iec:60065:2014");
+        assert_eq!(
+            id.to_hash(),
+            json!({
+                "_type": "pubid:cencenelec:adopted-european-norm",
+                "adopted": {
+                    "_type": "pubid:iec:international-standard",
+                    "number": "60065",
+                    "year": "2014",
+                },
+                "implicit_adoption": true,
+            })
+        );
+
+        let rebuilt = CenIdentifier::from_hash(&id.to_hash()).expect("from_hash");
+        assert_eq!(rebuilt.to_human(), "EN 60065:2014");
+
+        let explicit = CenIdentifier::parse("EN IEC 60065:2014").expect("parse");
+        assert_eq!(explicit.to_human(), "EN IEC 60065:2014");
+        assert_eq!(id, explicit);
     }
 
     #[test]
