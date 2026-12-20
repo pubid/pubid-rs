@@ -746,9 +746,27 @@ fn adopted_fields(bound: &Value) -> Result<CenIdentifier> {
     fields.kind = kind;
     fields.number = None;
     fields.part = None;
+    fields.part_separator = crate::relation::EqualityIgnored(None);
     fields.year = None;
     fields.month = None;
     fields.version = None;
+    // The reference builder copies only the stage, version, edition,
+    // publisher and copublishers onto an adoption; the document faces
+    // the grammar also captured (sheet, interpretation sheet, draft
+    // amendment) stay off the wrapper's wire. Keeping them made the
+    // implicit-adoption hash diverge from the reference, and a captured
+    // draft-amendment suffix the adopted render then dropped (the
+    // nightly fuzz roundtrip).
+    fields.sheet = None;
+    fields.interpretation_sheet = None;
+    fields.interpretation_sheet_year = None;
+    fields.interpretation_sheet_separator = crate::relation::EqualityIgnored(None);
+    fields.interpretation_sheet_year_separator = crate::relation::EqualityIgnored(None);
+    fields.draft_amendment_stage = None;
+    fields.draft_amendment_number = None;
+    fields.draft_amendment_year = None;
+    fields.draft_amendment_separator = crate::relation::EqualityIgnored(None);
+    fields.draft_amendment_year_separator = crate::relation::EqualityIgnored(None);
     Ok(fields)
 }
 
@@ -1716,6 +1734,40 @@ mod tests {
         let explicit = CenIdentifier::parse("EN IEC 60065:2014").expect("parse");
         assert_eq!(explicit.to_human(), "EN IEC 60065:2014");
         assert_eq!(id, explicit);
+    }
+
+    #[test]
+    fn an_implicit_adoption_drops_the_draft_amendment_tail_like_the_reference() {
+        // The nightly fuzz input: the grammar captured the draft-amendment
+        // suffix beside the implicit IEC adoption, the hash carried it and
+        // the adopted render dropped it (render drift). The reference gem
+        // builds the adoption from the number and year only, so the suffix
+        // stays off the wrapper's wire.
+        let id = CenIdentifier::parse("EN 79713:2013/FprAB:2008").expect("parse");
+        assert_eq!(
+            id.to_hash(),
+            json!({
+                "_type": "pubid:cencenelec:adopted-european-norm",
+                "adopted": {
+                    "_type": "pubid:iec:international-standard",
+                    "number": "79713",
+                    "year": "2013",
+                },
+                "implicit_adoption": true,
+            })
+        );
+        assert_eq!(id.to_human(), "EN 79713:2013");
+        let reparsed = CenIdentifier::parse(&id.to_human()).expect("re-parse");
+        assert_eq!(reparsed.to_hash(), id.to_hash());
+
+        let a1 = CenIdentifier::parse("EN 60065:2014/FprA1").expect("parse");
+        assert_eq!(
+            a1.to_hash(),
+            CenIdentifier::parse("EN 60065:2014")
+                .expect("parse")
+                .to_hash()
+        );
+        assert_eq!(a1.to_human(), "EN 60065:2014");
     }
 
     #[test]
