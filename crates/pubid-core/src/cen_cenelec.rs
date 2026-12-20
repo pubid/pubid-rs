@@ -1393,11 +1393,14 @@ fn render_iso_iec_hash(hash: &Value) -> String {
             .get("base")
             .map(render_iso_iec_hash)
             .unwrap_or_default();
-        return format!(
-            "{base}/Amd {}:{}",
-            optional_hash_str(hash, "number").unwrap_or(""),
-            optional_hash_str(hash, "year").unwrap_or(""),
-        );
+        let number = optional_hash_str(hash, "number").unwrap_or("");
+        // A yearless amendment prints no trailing colon (the nightly
+        // fuzz roundtrip: "EN ISO 15:3248016/Amd eue-04" rendered a
+        // dangling ":").
+        return match optional_hash_str(hash, "year") {
+            Some(year) => format!("{base}/Amd {number}:{year}"),
+            None => format!("{base}/Amd {number}"),
+        };
     }
     let mut head = match type_tag {
         "pubid:iso:technical-specification" => "ISO/TS".to_string(),
@@ -1864,6 +1867,22 @@ mod tests {
             assert_eq!(id.to_human(), human, "{input}");
             assert_eq!(id.to_urn(), urn, "{input}");
         }
+    }
+
+    #[test]
+    fn a_yearless_iso_amendment_prints_no_trailing_colon() {
+        // The nightly fuzz input: the adopted ISO amendment without a
+        // year rendered "…/Amd n:" (a dangling colon) and broke the
+        // parse -> render -> parse closure.
+        let id = CenIdentifier::parse("EN ISO 136/Amd 1").expect("parse");
+        assert_eq!(id.to_human(), "EN ISO 136/Amd 1");
+        let reparsed = CenIdentifier::parse(&id.to_human()).expect("re-parse");
+        assert_eq!(reparsed.to_hash(), id.to_hash());
+
+        let loose = CenIdentifier::parse("EN ISO 15:3248016/Amd eue-04").expect("parse");
+        assert_eq!(loose.to_human(), "EN ISO 15:3248016/Amd eue-04");
+        let reparsed = CenIdentifier::parse(&loose.to_human()).expect("re-parse");
+        assert_eq!(reparsed.to_hash(), loose.to_hash());
     }
 
     #[test]
