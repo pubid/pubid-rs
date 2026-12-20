@@ -365,23 +365,20 @@ impl JisIdentifier {
         }
     }
 
-    /// The supplement notation (`AMD 1:2025`, `CORRIGENDUM 1:2025`,
-    /// `EXPL [n]`).
+    /// The supplement notation (`AMD 1:2025`, `AMD 1`,
+    /// `CORRIGENDUM 1:2025`, `EXPL [n]`).
     fn supplement_notation(&self) -> String {
-        let reaffirmed = if self.reaffirmed { "R" } else { "" };
+        // A yearless supplement prints no colon (pubid#745): the grammar
+        // rejects the dangling ":", and a yearless reaffirmation prints
+        // the bare "R".
+        let tail = match self.year {
+            Some(year) => format!(":{year}{}", if self.reaffirmed { "R" } else { "" }),
+            None if self.reaffirmed => "R".to_string(),
+            None => String::new(),
+        };
         match self.kind {
-            Amendment => Some(format!(
-                "AMD {}:{}{}",
-                self.number,
-                year_or_empty(self.year),
-                reaffirmed
-            )),
-            Corrigendum => Some(format!(
-                "CORRIGENDUM {}:{}{}",
-                self.number,
-                year_or_empty(self.year),
-                reaffirmed
-            )),
+            Amendment => Some(format!("AMD {}{tail}", self.number)),
+            Corrigendum => Some(format!("CORRIGENDUM {}{tail}", self.number)),
             Explanation => Some(match self.number.as_str() {
                 "" => "EXPL".to_string(),
                 number => format!("EXPL {number}"),
@@ -390,10 +387,6 @@ impl JisIdentifier {
         }
         .unwrap_or_default()
     }
-}
-
-fn year_or_empty(year: Option<i64>) -> String {
-    year.map(|year| year.to_string()).unwrap_or_default()
 }
 
 /// The single-document cast: WES marker or JIS code.
@@ -649,6 +642,45 @@ mod tests {
         );
         assert_eq!(amended.to_human(), "WES 3003(E):1995/AMD 1:2025");
         assert_eq!(amended.to_urn(), "urn:jis:WES 3003:2025:amd 1:2025");
+    }
+
+    #[test]
+    fn a_yearless_supplement_prints_no_dangling_colon() {
+        // The nightly fuzz input: "WES 3003(E):1995/AMD 5" rendered
+        // "…/AMD 5:" (a form the grammar rejects) and broke the
+        // parse -> render -> parse closure (pubid#745).
+        let amended = JisIdentifier::parse("WES 3003(E):1995/AMD 5").expect("parse");
+        assert_eq!(
+            amended.to_hash(),
+            json!({
+                "_type": "pubid:jis:amendment",
+                "number": 5,
+                "base": {
+                    "_type": "pubid:jis:welding-engineering-standard",
+                    "number": "3003",
+                    "year": 1995,
+                    "language": "E",
+                    "language_before_year": true,
+                },
+            })
+        );
+        assert_eq!(amended.to_human(), "WES 3003(E):1995/AMD 5");
+        assert_eq!(amended.to_urn(), "urn:jis:WES 3003:amd 5");
+        let reparsed = JisIdentifier::parse(&amended.to_human()).expect("re-parse");
+        assert_eq!(reparsed.to_hash(), amended.to_hash());
+
+        let corrigendum = JisIdentifier::parse("JIS A 0001:1999/CORRIGENDUM 2").expect("parse");
+        assert_eq!(corrigendum.to_human(), "JIS A 0001:1999/CORRIGENDUM 2");
+        assert_eq!(corrigendum.to_urn(), "urn:jis:A 0001:corrigendum 2");
+
+        let reaffirmed = JisIdentifier::parse("JIS A 0001:1999/AMD 1R").expect("parse");
+        assert_eq!(reaffirmed.to_hash()["reaffirmed"], json!(true));
+        assert_eq!(reaffirmed.to_human(), "JIS A 0001:1999/AMD 1R");
+        assert_eq!(reaffirmed.to_urn(), "urn:jis:A 0001:amd 1r");
+
+        let dated = JisIdentifier::parse("JIS A 0001:1999/AMD 1:2025R").expect("parse");
+        assert_eq!(dated.to_human(), "JIS A 0001:1999/AMD 1:2025R");
+        assert_eq!(dated.to_urn(), "urn:jis:A 0001:2025:amd 1:2025r");
     }
 
     #[test]
