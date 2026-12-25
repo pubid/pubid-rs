@@ -1,0 +1,103 @@
+---
+- id: nist.commercial_standard_emergency.2284
+  identifier:
+    _type: pubid:nist:commercial-standard-emergency
+    publisher: NBS
+    series: CS-E
+  representations:
+    human: NBS CS-E
+    urn: urn:nist:cs-e:supp
+  style: v3
+- id: nist.commercial_standard_emergency.2285
+  identifier:
+    _type: pubid:nist:commercial-standard-emergency
+    number: '104'
+    edition:
+      type: e
+      id: '1943'
+    publisher: NBS
+    series: CS-E
+  representations:
+    human: NBS CS-E 104e1943
+    urn: urn:nist:cs-e:104.e1943.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS CS e104-43
+    style: v3
+- id: nist.commercial_standard_emergency.2286
+  identifier:
+    _type: pubid:nist:commercial-standard-emergency
+    number: '106'
+    edition:
+      type: e
+      id: '1943'
+    publisher: NBS
+    series: CS-E
+  representations:
+    human: NBS CS-E 106e1943
+    urn: urn:nist:cs-e:106.e1943.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS CS e106-43
+    style: v3
+- id: nist.commercial_standard_emergency.2287
+  identifier:
+    _type: pubid:nist:commercial-standard-emergency
+    number: '107'
+    edition:
+      type: e
+      id: '1943'
+    publisher: NBS
+    series: CS-E
+  representations:
+    human: NBS CS-E 107e1943
+    urn: urn:nist:cs-e:107.e1943.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS CS e107-43
+    style: v3
+- id: nist.commercial_standard_emergency.2288
+  identifier:
+    _type: pubid:nist:commercial-standard-emergency
+    number: '119'
+    edition:
+      type: e
+      id: '1945'
+    publisher: NBS
+    series: CS-E
+  representations:
+    human: NBS CS-E 119e1945
+    urn: urn:nist:cs-e:119.e1945.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS CS e119-45
+    style: v3
+- id: nist.commercial_standard_emergency.2289
+  identifier:
+    _type: pubid:nist:commercial-standard-emergency
+    number: '124'
+    edition:
+      type: e
+      id: '1945'
+    publisher: NBS
+    series: CS-E
+  representations:
+    human: NBS CS-E 124e1945
+    urn: urn:nist:cs-e:124.e1945.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS CS e124-45
+    style: v3
+- id: nist.commercial_standard_emergency.2290
+  identifier:
+    _type: pubid:nist:commercial-standard-emergency
+    number: '15'
+    edition:
+      type: e
+      id: '1943'
+    publisher: NBS
+    series: CS-E
+  representations:
+    human: NBS CS-E 15e1943
+    urn: urn:nist:cs-e:15.e1943.supp
+  style: v3

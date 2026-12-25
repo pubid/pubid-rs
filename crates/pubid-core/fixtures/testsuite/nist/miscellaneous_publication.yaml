@@ -1,0 +1,3006 @@
+---
+- id: nist.miscellaneous_publication.7627
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '1'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 1
+    urn: urn:nist:mp:1.supp
+  style: v3
+- id: nist.miscellaneous_publication.7628
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '10'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 10
+    urn: urn:nist:mp:10.supp
+  style: v3
+- id: nist.miscellaneous_publication.7629
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '100'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 100
+    urn: urn:nist:mp:100.supp
+  style: v3
+- id: nist.miscellaneous_publication.7630
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '101'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 101
+    urn: urn:nist:mp:101.supp
+  style: v3
+- id: nist.miscellaneous_publication.7631
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '102'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 102
+    urn: urn:nist:mp:102.supp
+  style: v3
+- id: nist.miscellaneous_publication.7632
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '103'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 103
+    urn: urn:nist:mp:103.supp
+  style: v3
+- id: nist.miscellaneous_publication.7633
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '104'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 104
+    urn: urn:nist:mp:104.supp
+  style: v3
+- id: nist.miscellaneous_publication.7634
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '105'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 105
+    urn: urn:nist:mp:105.supp
+  style: v3
+- id: nist.miscellaneous_publication.7635
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '107'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 107
+    urn: urn:nist:mp:107.supp
+  style: v3
+- id: nist.miscellaneous_publication.7636
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '108'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 108
+    urn: urn:nist:mp:108.supp
+  style: v3
+- id: nist.miscellaneous_publication.7637
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '109'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 109
+    urn: urn:nist:mp:109.supp
+  style: v3
+- id: nist.miscellaneous_publication.7638
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '11'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 11
+    urn: urn:nist:mp:11.supp
+  style: v3
+- id: nist.miscellaneous_publication.7639
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '110'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 110
+    urn: urn:nist:mp:110.supp
+  style: v3
+- id: nist.miscellaneous_publication.7640
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '112'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 112
+    urn: urn:nist:mp:112.supp
+  style: v3
+- id: nist.miscellaneous_publication.7641
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '113'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 113
+    urn: urn:nist:mp:113.supp
+  style: v3
+- id: nist.miscellaneous_publication.7642
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '114'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 114
+    urn: urn:nist:mp:114.supp
+  style: v3
+- id: nist.miscellaneous_publication.7643
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '115'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 115
+    urn: urn:nist:mp:115.supp
+  style: v3
+- id: nist.miscellaneous_publication.7644
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '116'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 116
+    urn: urn:nist:mp:116.supp
+  style: v3
+- id: nist.miscellaneous_publication.7645
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '117'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 117
+    urn: urn:nist:mp:117.supp
+  style: v3
+- id: nist.miscellaneous_publication.7646
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '118'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 118
+    urn: urn:nist:mp:118.supp
+  style: v3
+- id: nist.miscellaneous_publication.7647
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '119'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 119
+    urn: urn:nist:mp:119.supp
+  style: v3
+- id: nist.miscellaneous_publication.7648
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '12'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 12
+    urn: urn:nist:mp:12.supp
+  style: v3
+- id: nist.miscellaneous_publication.7649
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '120'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 120
+    urn: urn:nist:mp:120.supp
+  style: v3
+- id: nist.miscellaneous_publication.7650
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '121'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 121
+    urn: urn:nist:mp:121.supp
+  style: v3
+- id: nist.miscellaneous_publication.7651
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '122'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 122
+    urn: urn:nist:mp:122.supp
+  style: v3
+- id: nist.miscellaneous_publication.7652
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '123'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 123
+    urn: urn:nist:mp:123.supp
+  style: v3
+- id: nist.miscellaneous_publication.7653
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '124'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 124
+    urn: urn:nist:mp:124.supp
+  style: v3
+- id: nist.miscellaneous_publication.7654
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '125'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 125
+    urn: urn:nist:mp:125.supp
+  style: v3
+- id: nist.miscellaneous_publication.7655
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '126'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 126
+    urn: urn:nist:mp:126.supp
+  style: v3
+- id: nist.miscellaneous_publication.7656
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '127'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 127
+    urn: urn:nist:mp:127.supp
+  style: v3
+- id: nist.miscellaneous_publication.7657
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '128'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 128
+    urn: urn:nist:mp:128.supp
+  style: v3
+- id: nist.miscellaneous_publication.7658
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '129'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 129
+    urn: urn:nist:mp:129.supp
+  style: v3
+- id: nist.miscellaneous_publication.7659
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '13'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 13
+    urn: urn:nist:mp:13.supp
+  style: v3
+- id: nist.miscellaneous_publication.7660
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '130'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 130
+    urn: urn:nist:mp:130.supp
+  style: v3
+- id: nist.miscellaneous_publication.7661
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '131'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 131
+    urn: urn:nist:mp:131.supp
+  style: v3
+- id: nist.miscellaneous_publication.7662
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '132'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 132
+    urn: urn:nist:mp:132.supp
+  style: v3
+- id: nist.miscellaneous_publication.7663
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '133'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 133
+    urn: urn:nist:mp:133.supp
+  style: v3
+- id: nist.miscellaneous_publication.7664
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '134'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 134
+    urn: urn:nist:mp:134.supp
+  style: v3
+- id: nist.miscellaneous_publication.7665
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '135'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 135
+    urn: urn:nist:mp:135.supp
+  style: v3
+- id: nist.miscellaneous_publication.7666
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '136'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 136
+    urn: urn:nist:mp:136.supp
+  style: v3
+- id: nist.miscellaneous_publication.7667
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '137'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 137
+    urn: urn:nist:mp:137.supp
+  style: v3
+- id: nist.miscellaneous_publication.7668
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '138'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 138
+    urn: urn:nist:mp:138.supp
+  style: v3
+- id: nist.miscellaneous_publication.7669
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '139'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 139
+    urn: urn:nist:mp:139.supp
+  style: v3
+- id: nist.miscellaneous_publication.7670
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '14'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 14
+    urn: urn:nist:mp:14.supp
+  style: v3
+- id: nist.miscellaneous_publication.7671
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '140'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 140
+    urn: urn:nist:mp:140.supp
+  style: v3
+- id: nist.miscellaneous_publication.7672
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '141'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 141
+    urn: urn:nist:mp:141.supp
+  style: v3
+- id: nist.miscellaneous_publication.7673
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '142'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 142
+    urn: urn:nist:mp:142.supp
+  style: v3
+- id: nist.miscellaneous_publication.7674
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '143'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 143
+    urn: urn:nist:mp:143.supp
+  style: v3
+- id: nist.miscellaneous_publication.7675
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '144'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 144
+    urn: urn:nist:mp:144.supp
+  style: v3
+- id: nist.miscellaneous_publication.7676
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '145'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 145
+    urn: urn:nist:mp:145.supp
+  style: v3
+- id: nist.miscellaneous_publication.7677
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '146'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 146
+    urn: urn:nist:mp:146.supp
+  style: v3
+- id: nist.miscellaneous_publication.7678
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '147'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 147
+    urn: urn:nist:mp:147.supp
+  style: v3
+- id: nist.miscellaneous_publication.7679
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '148'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 148
+    urn: urn:nist:mp:148.supp
+  style: v3
+- id: nist.miscellaneous_publication.7680
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '149'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 149
+    urn: urn:nist:mp:149.supp
+  style: v3
+- id: nist.miscellaneous_publication.7681
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '15'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 15
+    urn: urn:nist:mp:15.supp
+  style: v3
+- id: nist.miscellaneous_publication.7682
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '150'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 150
+    urn: urn:nist:mp:150.supp
+  style: v3
+- id: nist.miscellaneous_publication.7683
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '151'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 151
+    urn: urn:nist:mp:151.supp
+  style: v3
+- id: nist.miscellaneous_publication.7684
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '152'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 152
+    urn: urn:nist:mp:152.supp
+  style: v3
+- id: nist.miscellaneous_publication.7685
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '153'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 153
+    urn: urn:nist:mp:153.supp
+  style: v3
+- id: nist.miscellaneous_publication.7686
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '154'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 154
+    urn: urn:nist:mp:154.supp
+  style: v3
+- id: nist.miscellaneous_publication.7687
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '155'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 155
+    urn: urn:nist:mp:155.supp
+  style: v3
+- id: nist.miscellaneous_publication.7688
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '156'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 156
+    urn: urn:nist:mp:156.supp
+  style: v3
+- id: nist.miscellaneous_publication.7689
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '157'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 157
+    urn: urn:nist:mp:157.supp
+  style: v3
+- id: nist.miscellaneous_publication.7690
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '158'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 158
+    urn: urn:nist:mp:158.supp
+  style: v3
+- id: nist.miscellaneous_publication.7691
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '159'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 159
+    urn: urn:nist:mp:159.supp
+  style: v3
+- id: nist.miscellaneous_publication.7692
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '16'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 16
+    urn: urn:nist:mp:16.supp
+  style: v3
+- id: nist.miscellaneous_publication.7693
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '160'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 160
+    urn: urn:nist:mp:160.supp
+  style: v3
+- id: nist.miscellaneous_publication.7694
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '161'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 161
+    urn: urn:nist:mp:161.supp
+  style: v3
+- id: nist.miscellaneous_publication.7695
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '162'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 162
+    urn: urn:nist:mp:162.supp
+  style: v3
+- id: nist.miscellaneous_publication.7696
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '163'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 163
+    urn: urn:nist:mp:163.supp
+  style: v3
+- id: nist.miscellaneous_publication.7697
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '164'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 164
+    urn: urn:nist:mp:164.supp
+  style: v3
+- id: nist.miscellaneous_publication.7698
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '165'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 165
+    urn: urn:nist:mp:165.supp
+  style: v3
+- id: nist.miscellaneous_publication.7699
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '166'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 166
+    urn: urn:nist:mp:166.supp
+  style: v3
+- id: nist.miscellaneous_publication.7700
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '167'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 167
+    urn: urn:nist:mp:167.supp
+  style: v3
+- id: nist.miscellaneous_publication.7701
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '168'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 168
+    urn: urn:nist:mp:168.supp
+  style: v3
+- id: nist.miscellaneous_publication.7702
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '169'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 169
+    urn: urn:nist:mp:169.supp
+  style: v3
+- id: nist.miscellaneous_publication.7703
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '17'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 17
+    urn: urn:nist:mp:17.supp
+  style: v3
+- id: nist.miscellaneous_publication.7704
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '170'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 170
+    urn: urn:nist:mp:170.supp
+  style: v3
+- id: nist.miscellaneous_publication.7705
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '171'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 171
+    urn: urn:nist:mp:171.supp
+  style: v3
+- id: nist.miscellaneous_publication.7706
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '172'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 172
+    urn: urn:nist:mp:172.supp
+  style: v3
+- id: nist.miscellaneous_publication.7707
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '173'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 173
+    urn: urn:nist:mp:173.supp
+  style: v3
+- id: nist.miscellaneous_publication.7708
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '174'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 174
+    urn: urn:nist:mp:174.supp
+  style: v3
+- id: nist.miscellaneous_publication.7709
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '175'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 175
+    urn: urn:nist:mp:175.supp
+  style: v3
+- id: nist.miscellaneous_publication.7710
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '176'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 176
+    urn: urn:nist:mp:176.supp
+  style: v3
+- id: nist.miscellaneous_publication.7711
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '177'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 177
+    urn: urn:nist:mp:177.supp
+  style: v3
+- id: nist.miscellaneous_publication.7712
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '178'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 178
+    urn: urn:nist:mp:178.supp
+  style: v3
+- id: nist.miscellaneous_publication.7713
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: 178-2
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 178-2
+    urn: urn:nist:mp:178-2.supp
+  style: v3
+- id: nist.miscellaneous_publication.7714
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '179'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 179
+    urn: urn:nist:mp:179.supp
+  style: v3
+- id: nist.miscellaneous_publication.7715
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '18'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 18
+    urn: urn:nist:mp:18.supp
+  style: v3
+- id: nist.miscellaneous_publication.7716
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '180'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 180
+    urn: urn:nist:mp:180.supp
+  style: v3
+- id: nist.miscellaneous_publication.7717
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '181'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 181
+    urn: urn:nist:mp:181.supp
+  style: v3
+- id: nist.miscellaneous_publication.7718
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '182'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 182
+    urn: urn:nist:mp:182.supp
+  style: v3
+- id: nist.miscellaneous_publication.7719
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '183'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 183
+    urn: urn:nist:mp:183.supp
+  style: v3
+- id: nist.miscellaneous_publication.7720
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '184'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 184
+    urn: urn:nist:mp:184.supp
+  style: v3
+- id: nist.miscellaneous_publication.7721
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '185'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 185
+    urn: urn:nist:mp:185.supp
+  style: v3
+- id: nist.miscellaneous_publication.7722
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '186'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 186
+    urn: urn:nist:mp:186.supp
+  style: v3
+- id: nist.miscellaneous_publication.7723
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '187'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 187
+    urn: urn:nist:mp:187.supp
+  style: v3
+- id: nist.miscellaneous_publication.7724
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '188'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 188
+    urn: urn:nist:mp:188.supp
+  style: v3
+- id: nist.miscellaneous_publication.7725
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '189'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 189
+    urn: urn:nist:mp:189.supp
+  style: v3
+- id: nist.miscellaneous_publication.7726
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '19'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 19
+    urn: urn:nist:mp:19.supp
+  style: v3
+- id: nist.miscellaneous_publication.7727
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '190'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 190
+    urn: urn:nist:mp:190.supp
+  style: v3
+- id: nist.miscellaneous_publication.7728
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '191'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 191
+    urn: urn:nist:mp:191.supp
+  style: v3
+- id: nist.miscellaneous_publication.7729
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '192'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 192
+    urn: urn:nist:mp:192.supp
+  style: v3
+- id: nist.miscellaneous_publication.7730
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '193'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 193
+    urn: urn:nist:mp:193.supp
+  style: v3
+- id: nist.miscellaneous_publication.7731
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '194'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 194
+    urn: urn:nist:mp:194.supp
+  style: v3
+- id: nist.miscellaneous_publication.7732
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '195'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 195
+    urn: urn:nist:mp:195.supp
+  style: v3
+- id: nist.miscellaneous_publication.7733
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '196'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 196
+    urn: urn:nist:mp:196.supp
+  style: v3
+- id: nist.miscellaneous_publication.7734
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '197'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 197
+    urn: urn:nist:mp:197.supp
+  style: v3
+- id: nist.miscellaneous_publication.7735
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '198'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 198
+    urn: urn:nist:mp:198.supp
+  style: v3
+- id: nist.miscellaneous_publication.7736
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '199'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 199
+    urn: urn:nist:mp:199.supp
+  style: v3
+- id: nist.miscellaneous_publication.7737
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '2'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 2
+    urn: urn:nist:mp:2.supp
+  style: v3
+- id: nist.miscellaneous_publication.7738
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: 20-1
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 20-1
+    urn: urn:nist:mp:20-1.supp
+  style: v3
+- id: nist.miscellaneous_publication.7739
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: 20-2
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 20-2
+    urn: urn:nist:mp:20-2.supp
+  style: v3
+- id: nist.miscellaneous_publication.7740
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: 20-3
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 20-3
+    urn: urn:nist:mp:20-3.supp
+  style: v3
+- id: nist.miscellaneous_publication.7741
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '200'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 200
+    urn: urn:nist:mp:200.supp
+  style: v3
+- id: nist.miscellaneous_publication.7742
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '201'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 201
+    urn: urn:nist:mp:201.supp
+  style: v3
+- id: nist.miscellaneous_publication.7743
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '202'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 202
+    urn: urn:nist:mp:202.supp
+  style: v3
+- id: nist.miscellaneous_publication.7744
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '203'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 203
+    urn: urn:nist:mp:203.supp
+  style: v3
+- id: nist.miscellaneous_publication.7745
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '204'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 204
+    urn: urn:nist:mp:204.supp
+  style: v3
+- id: nist.miscellaneous_publication.7746
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '205'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 205
+    urn: urn:nist:mp:205.supp
+  style: v3
+- id: nist.miscellaneous_publication.7747
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '206'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 206
+    urn: urn:nist:mp:206.supp
+  style: v3
+- id: nist.miscellaneous_publication.7748
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '207'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 207
+    urn: urn:nist:mp:207.supp
+  style: v3
+- id: nist.miscellaneous_publication.7749
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '208'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 208
+    urn: urn:nist:mp:208.supp
+  style: v3
+- id: nist.miscellaneous_publication.7750
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '209'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 209
+    urn: urn:nist:mp:209.supp
+  style: v3
+- id: nist.miscellaneous_publication.7751
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '21'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 21
+    urn: urn:nist:mp:21.supp
+  style: v3
+- id: nist.miscellaneous_publication.7752
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '210'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 210
+    urn: urn:nist:mp:210.supp
+  style: v3
+- id: nist.miscellaneous_publication.7753
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '211'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 211
+    urn: urn:nist:mp:211.supp
+  style: v3
+- id: nist.miscellaneous_publication.7754
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '212'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 212
+    urn: urn:nist:mp:212.supp
+  style: v3
+- id: nist.miscellaneous_publication.7755
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '213'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 213
+    urn: urn:nist:mp:213.supp
+  style: v3
+- id: nist.miscellaneous_publication.7756
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '214'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 214
+    urn: urn:nist:mp:214.supp
+  style: v3
+- id: nist.miscellaneous_publication.7757
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '215'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 215
+    urn: urn:nist:mp:215.supp
+  style: v3
+- id: nist.miscellaneous_publication.7758
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '216'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 216
+    urn: urn:nist:mp:216.supp
+  style: v3
+- id: nist.miscellaneous_publication.7759
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '217'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 217
+    urn: urn:nist:mp:217.supp
+  style: v3
+- id: nist.miscellaneous_publication.7760
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '218'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 218
+    urn: urn:nist:mp:218.supp
+  style: v3
+- id: nist.miscellaneous_publication.7761
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '219'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 219
+    urn: urn:nist:mp:219.supp
+  style: v3
+- id: nist.miscellaneous_publication.7762
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '22'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 22
+    urn: urn:nist:mp:22.supp
+  style: v3
+- id: nist.miscellaneous_publication.7763
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '220'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 220
+    urn: urn:nist:mp:220.supp
+  style: v3
+- id: nist.miscellaneous_publication.7764
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '221'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 221
+    urn: urn:nist:mp:221.supp
+  style: v3
+- id: nist.miscellaneous_publication.7765
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '222'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 222
+    urn: urn:nist:mp:222.supp
+  style: v3
+- id: nist.miscellaneous_publication.7766
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '223'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 223
+    urn: urn:nist:mp:223.supp
+  style: v3
+- id: nist.miscellaneous_publication.7767
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '224'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 224
+    urn: urn:nist:mp:224.supp
+  style: v3
+- id: nist.miscellaneous_publication.7768
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '225'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 225
+    urn: urn:nist:mp:225.supp
+  style: v3
+- id: nist.miscellaneous_publication.7769
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '226'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 226
+    urn: urn:nist:mp:226.supp
+  style: v3
+- id: nist.miscellaneous_publication.7770
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '227'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 227
+    urn: urn:nist:mp:227.supp
+  style: v3
+- id: nist.miscellaneous_publication.7771
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '228'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 228
+    urn: urn:nist:mp:228.supp
+  style: v3
+- id: nist.miscellaneous_publication.7772
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '229'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 229
+    urn: urn:nist:mp:229.supp
+  style: v3
+- id: nist.miscellaneous_publication.7773
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '23'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 23
+    urn: urn:nist:mp:23.supp
+  style: v3
+- id: nist.miscellaneous_publication.7774
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '230'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 230
+    urn: urn:nist:mp:230.supp
+  style: v3
+- id: nist.miscellaneous_publication.7775
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '231'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 231
+    urn: urn:nist:mp:231.supp
+  style: v3
+- id: nist.miscellaneous_publication.7776
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '233'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 233
+    urn: urn:nist:mp:233.supp
+  style: v3
+- id: nist.miscellaneous_publication.7777
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '234'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 234
+    urn: urn:nist:mp:234.supp
+  style: v3
+- id: nist.miscellaneous_publication.7778
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '235'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 235
+    urn: urn:nist:mp:235.supp
+  style: v3
+- id: nist.miscellaneous_publication.7779
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '236'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 236
+    urn: urn:nist:mp:236.supp
+  style: v3
+- id: nist.miscellaneous_publication.7780
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '237'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 237
+    urn: urn:nist:mp:237.supp
+  style: v3
+- id: nist.miscellaneous_publication.7781
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '238'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 238
+    urn: urn:nist:mp:238.supp
+  style: v3
+- id: nist.miscellaneous_publication.7782
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '239'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 239
+    urn: urn:nist:mp:239.supp
+  style: v3
+- id: nist.miscellaneous_publication.7783
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '24'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 24
+    urn: urn:nist:mp:24.supp
+  style: v3
+- id: nist.miscellaneous_publication.7784
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '240'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 240
+    urn: urn:nist:mp:240.supp
+  style: v3
+- id: nist.miscellaneous_publication.7785
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: 240-2
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 240-2
+    urn: urn:nist:mp:240-2.supp
+  style: v3
+- id: nist.miscellaneous_publication.7786
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '241'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 241
+    urn: urn:nist:mp:241.supp
+  style: v3
+- id: nist.miscellaneous_publication.7787
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '242'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 242
+    urn: urn:nist:mp:242.supp
+  style: v3
+- id: nist.miscellaneous_publication.7788
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '243'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 243
+    urn: urn:nist:mp:243.supp
+  style: v3
+- id: nist.miscellaneous_publication.7789
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '244'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 244
+    urn: urn:nist:mp:244.supp
+  style: v3
+- id: nist.miscellaneous_publication.7790
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '245'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 245
+    urn: urn:nist:mp:245.supp
+  style: v3
+- id: nist.miscellaneous_publication.7791
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '246'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 246
+    urn: urn:nist:mp:246.supp
+  style: v3
+- id: nist.miscellaneous_publication.7792
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '247'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 247
+    urn: urn:nist:mp:247.supp
+  style: v3
+- id: nist.miscellaneous_publication.7793
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '248'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 248
+    urn: urn:nist:mp:248.supp
+  style: v3
+- id: nist.miscellaneous_publication.7794
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '249'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 249
+    urn: urn:nist:mp:249.supp
+  style: v3
+- id: nist.miscellaneous_publication.7795
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '25'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 25
+    urn: urn:nist:mp:25.supp
+  style: v3
+- id: nist.miscellaneous_publication.7796
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '250'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 250
+    urn: urn:nist:mp:250.supp
+  style: v3
+- id: nist.miscellaneous_publication.7797
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '251'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 251
+    urn: urn:nist:mp:251.supp
+  style: v3
+- id: nist.miscellaneous_publication.7798
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '252'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 252
+    urn: urn:nist:mp:252.supp
+  style: v3
+- id: nist.miscellaneous_publication.7799
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '253'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 253
+    urn: urn:nist:mp:253.supp
+  style: v3
+- id: nist.miscellaneous_publication.7800
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '254'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 254
+    urn: urn:nist:mp:254.supp
+  style: v3
+- id: nist.miscellaneous_publication.7801
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '255'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 255
+    urn: urn:nist:mp:255.supp
+  style: v3
+- id: nist.miscellaneous_publication.7802
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '256'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 256
+    urn: urn:nist:mp:256.supp
+  style: v3
+- id: nist.miscellaneous_publication.7803
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '257'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 257
+    urn: urn:nist:mp:257.supp
+  style: v3
+- id: nist.miscellaneous_publication.7804
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '258'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 258
+    urn: urn:nist:mp:258.supp
+  style: v3
+- id: nist.miscellaneous_publication.7805
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '259'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 259
+    urn: urn:nist:mp:259.supp
+  style: v3
+- id: nist.miscellaneous_publication.7806
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '26'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 26
+    urn: urn:nist:mp:26.supp
+  style: v3
+- id: nist.miscellaneous_publication.7807
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '260'
+    edition:
+      type: e
+      id: '1965'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 260e1965
+    urn: urn:nist:mp:260.e1965.supp
+  style: v3
+- id: nist.miscellaneous_publication.7808
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '260'
+    edition:
+      type: e
+      id: '1967'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 260e1967
+    urn: urn:nist:mp:260.e1967.supp
+  style: v3
+- id: nist.miscellaneous_publication.7809
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '260'
+    edition:
+      type: e
+      id: '1968'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 260e1968
+    urn: urn:nist:mp:260.e1968.supp
+  style: v3
+- id: nist.miscellaneous_publication.7810
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '261'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 261
+    urn: urn:nist:mp:261.supp
+  style: v3
+- id: nist.miscellaneous_publication.7811
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: 262-1
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 262-1
+    urn: urn:nist:mp:262-1.supp
+  style: v3
+- id: nist.miscellaneous_publication.7812
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: 262-2
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 262-2
+    urn: urn:nist:mp:262-2.supp
+  style: v3
+- id: nist.miscellaneous_publication.7813
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '263'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 263
+    urn: urn:nist:mp:263.supp
+  style: v3
+- id: nist.miscellaneous_publication.7814
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '264'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 264
+    urn: urn:nist:mp:264.supp
+  style: v3
+- id: nist.miscellaneous_publication.7815
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '265'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 265
+    urn: urn:nist:mp:265.supp
+  style: v3
+- id: nist.miscellaneous_publication.7816
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '266'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 266
+    urn: urn:nist:mp:266.supp
+  style: v3
+- id: nist.miscellaneous_publication.7817
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '267'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 267
+    urn: urn:nist:mp:267.supp
+  style: v3
+- id: nist.miscellaneous_publication.7818
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '268'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 268
+    urn: urn:nist:mp:268.supp
+  style: v3
+- id: nist.miscellaneous_publication.7819
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '269'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 269
+    urn: urn:nist:mp:269.supp
+  style: v3
+- id: nist.miscellaneous_publication.7820
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '27'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 27
+    urn: urn:nist:mp:27.supp
+  style: v3
+- id: nist.miscellaneous_publication.7821
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '270'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 270
+    urn: urn:nist:mp:270.supp
+  style: v3
+- id: nist.miscellaneous_publication.7822
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '271'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 271
+    urn: urn:nist:mp:271.supp
+  style: v3
+- id: nist.miscellaneous_publication.7823
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '272'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 272
+    urn: urn:nist:mp:272.supp
+  style: v3
+- id: nist.miscellaneous_publication.7824
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '273'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 273
+    urn: urn:nist:mp:273.supp
+  style: v3
+- id: nist.miscellaneous_publication.7825
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '274'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 274
+    urn: urn:nist:mp:274.supp
+  style: v3
+- id: nist.miscellaneous_publication.7826
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '275'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 275
+    urn: urn:nist:mp:275.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST MP 275
+    style: v3
+- id: nist.miscellaneous_publication.7827
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '276'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 276
+    urn: urn:nist:mp:276.supp
+  style: v3
+- id: nist.miscellaneous_publication.7828
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '277'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 277
+    urn: urn:nist:mp:277.supp
+  style: v3
+- id: nist.miscellaneous_publication.7829
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '277'
+    publisher: NBS
+    series: MP
+    supplement:
+      number: '1'
+  representations:
+    human: NBS MP 277sup1
+    urn: urn:nist:mp:277.supp-1
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS MP 277supp1
+    style: v3
+- id: nist.miscellaneous_publication.7830
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '278'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 278
+    urn: urn:nist:mp:278.supp
+  style: v3
+- id: nist.miscellaneous_publication.7831
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '278'
+    publisher: NBS
+    series: MP
+    supplement:
+      number: '1'
+  representations:
+    human: NBS MP 278sup1
+    urn: urn:nist:mp:278.supp-1
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS MP 278supp1
+    style: v3
+- id: nist.miscellaneous_publication.7832
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '279'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 279
+    urn: urn:nist:mp:279.supp
+  style: v3
+- id: nist.miscellaneous_publication.7833
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '28'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 28
+    urn: urn:nist:mp:28.supp
+  style: v3
+- id: nist.miscellaneous_publication.7834
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '280'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 280
+    urn: urn:nist:mp:280.supp
+  style: v3
+- id: nist.miscellaneous_publication.7835
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '281'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 281
+    urn: urn:nist:mp:281.supp
+  style: v3
+- id: nist.miscellaneous_publication.7836
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '282'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 282
+    urn: urn:nist:mp:282.supp
+  style: v3
+- id: nist.miscellaneous_publication.7837
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '283'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 283
+    urn: urn:nist:mp:283.supp
+  style: v3
+- id: nist.miscellaneous_publication.7838
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '284'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 284
+    urn: urn:nist:mp:284.supp
+  style: v3
+- id: nist.miscellaneous_publication.7839
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '285'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 285
+    urn: urn:nist:mp:285.supp
+  style: v3
+- id: nist.miscellaneous_publication.7840
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '286'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 286
+    urn: urn:nist:mp:286.supp
+  style: v3
+- id: nist.miscellaneous_publication.7841
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '287'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 287
+    urn: urn:nist:mp:287.supp
+  style: v3
+- id: nist.miscellaneous_publication.7842
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '288'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 288
+    urn: urn:nist:mp:288.supp
+  style: v3
+- id: nist.miscellaneous_publication.7843
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '289'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 289
+    urn: urn:nist:mp:289.supp
+  style: v3
+- id: nist.miscellaneous_publication.7844
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '29'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 29
+    urn: urn:nist:mp:29.supp
+  style: v3
+- id: nist.miscellaneous_publication.7845
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '290'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 290
+    urn: urn:nist:mp:290.supp
+  style: v3
+- id: nist.miscellaneous_publication.7846
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '291'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 291
+    urn: urn:nist:mp:291.supp
+  style: v3
+- id: nist.miscellaneous_publication.7847
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '292'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 292
+    urn: urn:nist:mp:292.supp
+  style: v3
+- id: nist.miscellaneous_publication.7848
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '293'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 293
+    urn: urn:nist:mp:293.supp
+  style: v3
+- id: nist.miscellaneous_publication.7849
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '294'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 294
+    urn: urn:nist:mp:294.supp
+  style: v3
+- id: nist.miscellaneous_publication.7850
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '3'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 3
+    urn: urn:nist:mp:3.supp
+  style: v3
+- id: nist.miscellaneous_publication.7851
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '30'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 30
+    urn: urn:nist:mp:30.supp
+  style: v3
+- id: nist.miscellaneous_publication.7852
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '31'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 31
+    urn: urn:nist:mp:31.supp
+  style: v3
+- id: nist.miscellaneous_publication.7853
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '32'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 32
+    urn: urn:nist:mp:32.supp
+  style: v3
+- id: nist.miscellaneous_publication.7854
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '33'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 33
+    urn: urn:nist:mp:33.supp
+  style: v3
+- id: nist.miscellaneous_publication.7855
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '34'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 34
+    urn: urn:nist:mp:34.supp
+  style: v3
+- id: nist.miscellaneous_publication.7856
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '35'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 35
+    urn: urn:nist:mp:35.supp
+  style: v3
+- id: nist.miscellaneous_publication.7857
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '36'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 36
+    urn: urn:nist:mp:36.supp
+  style: v3
+- id: nist.miscellaneous_publication.7858
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '37'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 37
+    urn: urn:nist:mp:37.supp
+  style: v3
+- id: nist.miscellaneous_publication.7859
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '38'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 38
+    urn: urn:nist:mp:38.supp
+  style: v3
+- id: nist.miscellaneous_publication.7860
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: 39-1
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 39-1
+    urn: urn:nist:mp:39-1.supp
+  style: v3
+- id: nist.miscellaneous_publication.7861
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: 39-2
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 39-2
+    urn: urn:nist:mp:39-2.supp
+  style: v3
+- id: nist.miscellaneous_publication.7862
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: 39-3
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 39-3
+    urn: urn:nist:mp:39-3.supp
+  style: v3
+- id: nist.miscellaneous_publication.7863
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '4'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 4
+    urn: urn:nist:mp:4.supp
+  style: v3
+- id: nist.miscellaneous_publication.7864
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '40'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 40
+    urn: urn:nist:mp:40.supp
+  style: v3
+- id: nist.miscellaneous_publication.7865
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '41'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 41
+    urn: urn:nist:mp:41.supp
+  style: v3
+- id: nist.miscellaneous_publication.7866
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '42'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 42
+    urn: urn:nist:mp:42.supp
+  style: v3
+- id: nist.miscellaneous_publication.7867
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '43'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 43
+    urn: urn:nist:mp:43.supp
+  style: v3
+- id: nist.miscellaneous_publication.7868
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '44'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 44
+    urn: urn:nist:mp:44.supp
+  style: v3
+- id: nist.miscellaneous_publication.7869
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '45'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 45
+    urn: urn:nist:mp:45.supp
+  style: v3
+- id: nist.miscellaneous_publication.7870
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '46'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 46
+    urn: urn:nist:mp:46.supp
+  style: v3
+- id: nist.miscellaneous_publication.7871
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '47'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 47
+    urn: urn:nist:mp:47.supp
+  style: v3
+- id: nist.miscellaneous_publication.7872
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '48'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 48
+    urn: urn:nist:mp:48.supp
+  style: v3
+- id: nist.miscellaneous_publication.7873
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '49'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 49
+    urn: urn:nist:mp:49.supp
+  style: v3
+- id: nist.miscellaneous_publication.7874
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '5'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 5
+    urn: urn:nist:mp:5.supp
+  style: v3
+- id: nist.miscellaneous_publication.7875
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '50'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 50
+    urn: urn:nist:mp:50.supp
+  style: v3
+- id: nist.miscellaneous_publication.7876
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '51'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 51
+    urn: urn:nist:mp:51.supp
+  style: v3
+- id: nist.miscellaneous_publication.7877
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '52'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 52
+    urn: urn:nist:mp:52.supp
+  style: v3
+- id: nist.miscellaneous_publication.7878
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '53'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 53
+    urn: urn:nist:mp:53.supp
+  style: v3
+- id: nist.miscellaneous_publication.7879
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '54'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 54
+    urn: urn:nist:mp:54.supp
+  style: v3
+- id: nist.miscellaneous_publication.7880
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '55'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 55
+    urn: urn:nist:mp:55.supp
+  style: v3
+- id: nist.miscellaneous_publication.7881
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '56'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 56
+    urn: urn:nist:mp:56.supp
+  style: v3
+- id: nist.miscellaneous_publication.7882
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '57'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 57
+    urn: urn:nist:mp:57.supp
+  style: v3
+- id: nist.miscellaneous_publication.7883
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '58'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 58
+    urn: urn:nist:mp:58.supp
+  style: v3
+- id: nist.miscellaneous_publication.7884
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '59'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 59
+    urn: urn:nist:mp:59.supp
+  style: v3
+- id: nist.miscellaneous_publication.7885
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '6'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 6
+    urn: urn:nist:mp:6.supp
+  style: v3
+- id: nist.miscellaneous_publication.7886
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '60'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 60
+    urn: urn:nist:mp:60.supp
+  style: v3
+- id: nist.miscellaneous_publication.7887
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '61'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 61
+    urn: urn:nist:mp:61.supp
+  style: v3
+- id: nist.miscellaneous_publication.7888
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '66'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 66
+    urn: urn:nist:mp:66.supp
+  style: v3
+- id: nist.miscellaneous_publication.7889
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '67'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 67
+    urn: urn:nist:mp:67.supp
+  style: v3
+- id: nist.miscellaneous_publication.7890
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '68'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 68
+    urn: urn:nist:mp:68.supp
+  style: v3
+- id: nist.miscellaneous_publication.7891
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '7'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 7
+    urn: urn:nist:mp:7.supp
+  style: v3
+- id: nist.miscellaneous_publication.7892
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '70'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 70
+    urn: urn:nist:mp:70.supp
+  style: v3
+- id: nist.miscellaneous_publication.7893
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '71'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 71
+    urn: urn:nist:mp:71.supp
+  style: v3
+- id: nist.miscellaneous_publication.7894
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '72'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 72
+    urn: urn:nist:mp:72.supp
+  style: v3
+- id: nist.miscellaneous_publication.7895
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '73'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 73
+    urn: urn:nist:mp:73.supp
+  style: v3
+- id: nist.miscellaneous_publication.7896
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '74'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 74
+    urn: urn:nist:mp:74.supp
+  style: v3
+- id: nist.miscellaneous_publication.7897
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '75'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 75
+    urn: urn:nist:mp:75.supp
+  style: v3
+- id: nist.miscellaneous_publication.7898
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '76'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 76
+    urn: urn:nist:mp:76.supp
+  style: v3
+- id: nist.miscellaneous_publication.7899
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '77'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 77
+    urn: urn:nist:mp:77.supp
+  style: v3
+- id: nist.miscellaneous_publication.7900
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '78'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 78
+    urn: urn:nist:mp:78.supp
+  style: v3
+- id: nist.miscellaneous_publication.7901
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '79'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 79
+    urn: urn:nist:mp:79.supp
+  style: v3
+- id: nist.miscellaneous_publication.7902
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '8'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 8
+    urn: urn:nist:mp:8.supp
+  style: v3
+- id: nist.miscellaneous_publication.7903
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '80'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 80
+    urn: urn:nist:mp:80.supp
+  style: v3
+- id: nist.miscellaneous_publication.7904
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '81'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 81
+    urn: urn:nist:mp:81.supp
+  style: v3
+- id: nist.miscellaneous_publication.7905
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '82'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 82
+    urn: urn:nist:mp:82.supp
+  style: v3
+- id: nist.miscellaneous_publication.7906
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '83'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 83
+    urn: urn:nist:mp:83.supp
+  style: v3
+- id: nist.miscellaneous_publication.7907
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '84'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 84
+    urn: urn:nist:mp:84.supp
+  style: v3
+- id: nist.miscellaneous_publication.7908
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '85'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 85
+    urn: urn:nist:mp:85.supp
+  style: v3
+- id: nist.miscellaneous_publication.7909
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '86'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 86
+    urn: urn:nist:mp:86.supp
+  style: v3
+- id: nist.miscellaneous_publication.7910
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '87'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 87
+    urn: urn:nist:mp:87.supp
+  style: v3
+- id: nist.miscellaneous_publication.7911
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '88'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 88
+    urn: urn:nist:mp:88.supp
+  style: v3
+- id: nist.miscellaneous_publication.7912
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '89'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 89
+    urn: urn:nist:mp:89.supp
+  style: v3
+- id: nist.miscellaneous_publication.7913
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '9'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 9
+    urn: urn:nist:mp:9.supp
+  style: v3
+- id: nist.miscellaneous_publication.7914
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '90'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 90
+    urn: urn:nist:mp:90.supp
+  style: v3
+- id: nist.miscellaneous_publication.7915
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '90'
+    edition:
+      type: e
+      id: '2'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 90e2
+    urn: urn:nist:mp:90.e2.supp
+  style: v3
+- id: nist.miscellaneous_publication.7916
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '91'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 91
+    urn: urn:nist:mp:91.supp
+  style: v3
+- id: nist.miscellaneous_publication.7917
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '92'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 92
+    urn: urn:nist:mp:92.supp
+  style: v3
+- id: nist.miscellaneous_publication.7918
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '93'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 93
+    urn: urn:nist:mp:93.supp
+  style: v3
+- id: nist.miscellaneous_publication.7919
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '94'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 94
+    urn: urn:nist:mp:94.supp
+  style: v3
+- id: nist.miscellaneous_publication.7920
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '95'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 95
+    urn: urn:nist:mp:95.supp
+  style: v3
+- id: nist.miscellaneous_publication.7921
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '96'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 96
+    urn: urn:nist:mp:96.supp
+  style: v3
+- id: nist.miscellaneous_publication.7922
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '97'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 97
+    urn: urn:nist:mp:97.supp
+  style: v3
+- id: nist.miscellaneous_publication.7923
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '98'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 98
+    urn: urn:nist:mp:98.supp
+  style: v3
+- id: nist.miscellaneous_publication.7924
+  identifier:
+    _type: pubid:nist:miscellaneous-publication
+    number: '99'
+    publisher: NBS
+    series: MP
+  representations:
+    human: NBS MP 99
+    urn: urn:nist:mp:99.supp
+  style: v3

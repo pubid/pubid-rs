@@ -286,7 +286,12 @@ Recommendations, the independently numbered Reports and Resolutions,
 the Handbooks, the Operational Bulletin, the Radio Regulations, the
 study-group Questions, the contributions, the combined designations,
 the five supplement types, the annex/appendix wrappers and the
-common-text twin).
+common-text twin), and the flavor-parity port `nist` (pubid#50: the
+21-class NIST surface — the series classes (SP, FIPS, IR, HB, TN,
+CIRC, CRPL, RPT, MONO, MP, GCR, NCSTAR, OWMWP, NSRDS, LCIRC, CS, CS-E,
+CSM), the supplement wrapper, the untyped base and the dated document,
+the NBS-era historical series, the `FIPS PUB` face, the `/Upd` update
+components, the MR form and the `sup` supplement markers).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -324,7 +329,8 @@ passes except the one api ledger row (below), nothing hidden:
 | iso    | 7,652       | 7,858  | 3                    | 7,858    | 7,652  | 7,652| 7,652        |
 | ieee   | 9,358       | 16,366 | 59                   | 16,363   | 9,358  | 9,358| 9,358        |
 | itu    | 2,756       | 2,756  | 0                    | 2,756    | 2,756  | 2,756| 2,756        |
-| **all**| **61,322**  | 68,877 | 148                  | 68,874   | 61,322 | 61,157 | 61,322  |
+| nist   | 19,833      | 22,259 | 0                    | 22,259   | 19,833 | 19,833 | 19,833      |
+| **all**| **81,155**  | 91,136 | 148                  | 91,133   | 81,155 | 80,990 | 81,155 |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -343,11 +349,12 @@ zero mismatches against the pinned slice (the testsuite's own
 `_status.yaml` documents residual reference divergences the frozen
 corpus no longer shares), under its ceiling, so the run exits green.
 The `itu` slice carries no `_negative.yaml` and a clean ledger, so all
-2,756 of its rows gate.
+2,756 of its rows gate. The `nist` slice is clean too (19,833 gated
+cases, no `_negative.yaml`) so every one of its rows gates.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 32 corpus slices measure 61,322 gated cases; `iec` is ported
+The 33 corpus slices measure 81,155 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe` and the five `_pfs`
 envelopes (`doi_pfs`, `calconnect_pfs`, `cen_pfs`, `etsi_pfs`,
 `bsi_pfs`) carry no conformance ground truth, so their artifacts are

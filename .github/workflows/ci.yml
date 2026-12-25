@@ -56,7 +56,7 @@ jobs:
           for flavor in doi isbn iana oasis xsf un ogc ietf w3c api amca \
             nesc ire ecma gb gost adobe plateau evs ccsds cen_cenelec nema \
             jis etsi doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs \
-            eu arxiv ansi wmo iho iala iec iso itu ieee; do
+            eu arxiv ansi wmo iho iala iec iso itu ieee nist; do
             cmp "pubid-grammar/artifacts/$flavor.json" \
                 "crates/pubid-core/artifacts/$flavor.json"
           done
@@ -151,6 +151,9 @@ jobs:
           cargo run -q -p pubid -- parse "ITU-T H.222.0 (1995) Technical Cor. 1 (02/1998)" --flavor itu
           cargo run -q -p pubid -- parse "Report ITU-R BT.2020-1 (2000)" --flavor itu
           cargo run -q -p pubid -- parse "Annex to ITU OB No. 1000-F" --flavor itu
+          cargo run -q -p pubid -- parse "NIST SP 800-53r5" --flavor nist
+          cargo run -q -p pubid -- parse "NBS CIRC 13e11sup1928" --flavor nist
+          cargo run -q -p pubid -- parse "NIST FIPS 140-3" --flavor nist
           # The URN surface, both namespace classes.
           cargo run -q -p pubid -- urn "XEP 0004"
           cargo run -q -p pubid -- urn "IHO B-12 2.0.3"
