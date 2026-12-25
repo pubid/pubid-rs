@@ -134,6 +134,33 @@
       "urn": "urn:asme:csa:asme:A112.18.1:2024"
     }
   ],
+  "astm": [
+    {
+      "id": "astm.adjunct.0001",
+      "input": "ADJF3504-EA",
+      "urn": "urn:astm:std:F3504"
+    },
+    {
+      "id": "astm.adjunct.0002",
+      "input": "ADJG0088DVD",
+      "urn": "urn:astm:std:G0088"
+    },
+    {
+      "id": "astm.adjunct.0014",
+      "input": "ASTM ADJC062702",
+      "urn": "urn:astm:std:C062702"
+    },
+    {
+      "id": "astm.adjunct.0015",
+      "input": "ASTM ADJD2148",
+      "urn": "urn:astm:std:D2148"
+    },
+    {
+      "id": "astm.data_series.0036",
+      "input": "ASTM DS11-S1-EB",
+      "urn": "urn:astm:std:11-S1"
+    }
+  ],
   "bsi": [
     {
       "id": "bsi.addendum_document.0115",

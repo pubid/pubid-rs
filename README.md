@@ -310,7 +310,7 @@ space-separated numbers, the `(Rnn)` reaffirmations, the draft years
 (`20XX`/`202X`) with their parenthetical revisions and bracketed notes,
 the `Handbook` flag, the CSA dual-publication numbers and the
 `CSA …/ASME …`, `API …/ASME …`, `ISO/ASME` and `ASME/ANS` joint
-publications), and the flavor-parity port `jcgm` (pubid#50: the
+publications), the flavor-parity port `jcgm` (pubid#50: the
 five-class JCGM surface — the numbered and named guides (`JCGM 100:2008`,
 `JCGM VIM-3`), the GUM series (`JCGM GUM-6:2020`, the `gum.N` URN
 number form), the numbered committee meetings with their naive ordinals
@@ -319,11 +319,11 @@ corrigenda as supplement chains over their guide (`JCGM 100:2008/Amd 1:2026`
 with its dotted input-only spelling, `JCGM 101:2008/Cor 1:2009` and the
 word-form `JCGM 200:2008 Corrigendum`), with the base rebuilt from the
 artifact's flat `supp_*` captures, the date serialized flat as
-`year`/`month`/`day`, and the single-letter language faces `(E/F)`), and the flavor-parity port `omg`
-(pubid#50: the single `pubid:omg:specification` leaf — the spec-family
-acronym as the URL segment (`UML`, `DDS-XTypes`, `EDMC-FIBO/BE`,
-`VSIPL++`, `smartant`), the loose versions (`1.0`, `2.5.1`, `5 beta 3`,
-`2.5 beta`), and the document part (`Superstructure`, `PDF`) that prints
+`year`/`month`/`day`, and the single-letter language faces `(E/F)`), and
+the flavor-parity port `omg` (pubid#50: the single
+`pubid:omg:specification` leaf — the spec-family acronym as the URL
+segment (`UML`, `DDS-XTypes`, `EDMC-FIBO/BE`, `VSIPL++`, `smartant`), the
+loose versions (`1.0`, `2.5.1`, `5 beta 3`, `2.5 beta`), and the document part (`Superstructure`, `PDF`) that prints
 behind a space and makes the slash spelling a normalizing parse), and the
 flavor-parity port `sae` (pubid#50: the single `pubid:sae:identifier`
 class that IS the document type — the family table (`AMS`, `AS`, `J`,
@@ -336,7 +336,18 @@ amendment tail, the `_YYYYMM` / `:YYYY` edition dates, the supplemental
 designations folded into the designation (`SUP1` supplements,
 `-APPNDX1` appendices, the AMS material parts, the sections, the
 certified-power programme codes, the underscore marks and the lettered
-legacy families)).
+legacy families)), and the flavor-parity port `astm` (pubid#50: the
+9-class `pubid:astm:` surface — the lettered `A`–`G` standards with the
+`A240/A240M` dual-unit face and the 2-or-more-digit year read through the
+reference's `<= 24` pivot, the digit-only `5xxxx` ISO/ASTM dual-published
+series, the research reports whose numbers restart per committee, the
+manuals with the `TP` designation and the `-SUP-` supplement, the
+monographs, the data series with their letter suffix / `S` subseries /
+`HOL` marker, the technical reports with the no-separator `ISO/ASTMTR…`
+face, the adjuncts whose designation IS the index number, and the work
+items in progress; identity is kept in the flat code columns the gem's
+`Identifiers::CodeNumber` installs, so the composed `code` component is
+re-derived and never serialized).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -380,7 +391,8 @@ passes except the one api ledger row (below), nothing hidden:
 | jcgm   | 31          | 33     | 0                    | 33       | 31     | 31     | 31          |
 | omg   | 21          | 21     | 5                    | 21       | 21     | 21     | 21          |
 | sae   | 15          | 15     | 3                    | 15       | 15     | 15     | 15          |
-| **all**| **83,569**  | 93,682 | 204                  | 93,679   | 83,569 | 83,404 | 83,569      |
+| astm   | 248         | 260    | 0                    | 260      | 248    | 248    | 248         |
+| **all**| **83,817**  | 93,942 | 204                  | 93,939   | 83,817 | 83,652 | 83,817      |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -402,14 +414,15 @@ The `itu` slice carries no `_negative.yaml` and a clean ledger, so all
 2,756 of its rows gate. The `nist` slice is clean too (19,833 gated
 cases, no `_negative.yaml`) so every one of its rows gates. The `bsi`
 slice is clean too — 1,620 gated cases plus 48 `_negative.yaml` rows
-rejected — so every one of its rows gates. The `asme` and `jcgm` slices
-are clean and carry no `_negative.yaml` (727 and 31 gated cases); the
-`omg` slice is clean with 21 gated cases plus 5 `_negative.yaml` rows;
-the `sae` slice is clean with 15 gated cases plus 3 negatives.
+rejected — so every one of its rows gates. The `asme`, `jcgm` and
+`astm` slices are clean and carry no `_negative.yaml` (727, 31 and 248
+gated cases), so all of their rows gate; the `omg` slice is clean with 21
+gated cases plus 5 `_negative.yaml` rows; the `sae` slice is clean with 15
+gated cases plus 3 negatives.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 38 corpus slices measure 83,569 gated cases; `iec` is ported
+The 39 corpus slices measure 83,817 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe` and the five `_pfs`
 envelopes (`doi_pfs`, `calconnect_pfs`, `cen_pfs`, `etsi_pfs`,
 `bsi_pfs`) carry no conformance ground truth, so their artifacts are

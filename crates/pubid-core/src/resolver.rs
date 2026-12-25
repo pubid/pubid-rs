@@ -350,8 +350,16 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         "iec" => matches!(head, "IEC" | "CISPR" | "IECEE" | "IECEX" | "IECQ"),
         // The ISO heads: the bare publisher, every `ISO/…` type or
         // copublisher head (`ISO/IEC`, `ISO/TS`, `ISO/R`), and the
-        // workshop agreement's publisher-less head.
-        "iso" => word == "ISO" || word.starts_with("ISO/") || word == "IWA",
+        // workshop agreement's publisher-less head. The GLUED
+        // `ISO/ASTMTR…` Technical Report face is ASTM's own spelling — its
+        // type token welded onto the co-publisher — so that one is the
+        // astm head's; the spaced copublisher form (`ISO/ASTM 52303:2024`)
+        // stays here.
+        "iso" => {
+            word == "ISO"
+                || word == "IWA"
+                || (word.starts_with("ISO/") && !word.starts_with("ISO/ASTMTR"))
+        }
         // The IEEE heads: the publisher and its joint forms
         // (`IEEE/ISO/IEC`, `IEEE/IEC`, `IEEE/CSA`, ...). A line without an
         // IEEE leading token (the AIEE / IRE / NESC historical series)
@@ -485,6 +493,18 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         // publisher token; the document families — AMS / AIR / ARP / AS /
         // J / MA — follow it and are excluded).
         "sae" => word == "SAE",
+        // The ASTM head (the gem's `Pubid::Astm::PREFIXES`, the sole
+        // publisher token) plus the glued `ISO/ASTMTR…` Technical Report
+        // face, whose ASTM token sits welded to the type token after the
+        // slash — the gem's `prefix_token_occurs?` accepts a prefix with no
+        // trailing boundary for exactly this spelling, and its dispatch
+        // resolves the input to astm rather than to the co-publisher. The
+        // publisher-less faces the corpus normalizes to (`TR1-EB`,
+        // `ADJD2148`, `MNL15-EB`) carry no ASTM token at all, so the vote
+        // names no owner there — they stay ambiguous, exactly as before the
+        // port, rather than this table claiming a bare series token
+        // (`TR`, `MONO`, `DS`) that other flavors print too.
+        "astm" => word == "ASTM" || word.starts_with("ISO/ASTMTR"),
         _ => false,
     }
 }

@@ -1,0 +1,326 @@
+---
+- id: astm.data_series.0036
+  identifier:
+    _type: pubid:astm:data-series
+    number: '11'
+    format_suffix: "-EB"
+    subseries: '1'
+  representations:
+    human: ASTM DS11-S1-EB
+    urn: urn:astm:std:11-S1
+  style: v3
+- id: astm.data_series.0037
+  identifier:
+    _type: pubid:astm:data-series
+    number: '25'
+    format_suffix: "-EB"
+    suffix: A
+  representations:
+    human: ASTM DS25A-EB
+    urn: urn:astm:std:25A
+  style: v3
+- id: astm.data_series.0038
+  identifier:
+    _type: pubid:astm:data-series
+    number: '37'
+    format_suffix: "-EB"
+    suffix: A
+  representations:
+    human: ASTM DS37A-EB
+    urn: urn:astm:std:37A
+  style: v3
+- id: astm.data_series.0039
+  identifier:
+    _type: pubid:astm:data-series
+    number: '39'
+    format_suffix: "-EB"
+    suffix: B
+  representations:
+    human: ASTM DS39B-EB
+    urn: urn:astm:std:39B
+  style: v3
+- id: astm.data_series.0040
+  identifier:
+    _type: pubid:astm:data-series
+    number: '40'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS40-EB
+    urn: urn:astm:std:40
+  style: v3
+- id: astm.data_series.0041
+  identifier:
+    _type: pubid:astm:data-series
+    number: '45'
+    format_suffix: "-EB"
+    suffix: A
+  representations:
+    human: ASTM DS45A-EB
+    urn: urn:astm:std:45A
+  style: v3
+- id: astm.data_series.0042
+  identifier:
+    _type: pubid:astm:data-series
+    number: '46'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS46-EB
+    urn: urn:astm:std:46
+  style: v3
+- id: astm.data_series.0043
+  identifier:
+    _type: pubid:astm:data-series
+    number: '47'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS47-EB
+    urn: urn:astm:std:47
+  style: v3
+- id: astm.data_series.0044
+  identifier:
+    _type: pubid:astm:data-series
+    number: '48'
+    format_suffix: "-EB"
+    suffix: A
+  representations:
+    human: ASTM DS48A-EB
+    urn: urn:astm:std:48A
+  style: v3
+- id: astm.data_series.0045
+  identifier:
+    _type: pubid:astm:data-series
+    number: '4'
+    format_suffix: "-EB"
+    suffix: B
+  representations:
+    human: ASTM DS4B-EB
+    urn: urn:astm:std:4B
+  style: v3
+- id: astm.data_series.0046
+  identifier:
+    _type: pubid:astm:data-series
+    number: '50'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS50-EB
+    urn: urn:astm:std:50
+  style: v3
+- id: astm.data_series.0047
+  identifier:
+    _type: pubid:astm:data-series
+    number: '51'
+    format_suffix: "-EB"
+    hol_suffix: true
+  representations:
+    human: ASTM DS51HOL-EB
+    urn: urn:astm:std:51
+  style: v3
+- id: astm.data_series.0048
+  identifier:
+    _type: pubid:astm:data-series
+    number: '52'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS52-EB
+    urn: urn:astm:std:52
+  style: v3
+- id: astm.data_series.0049
+  identifier:
+    _type: pubid:astm:data-series
+    number: '53'
+    format_suffix: "-EB"
+    suffix: A
+  representations:
+    human: ASTM DS53A-EB
+    urn: urn:astm:std:53A
+  style: v3
+- id: astm.data_series.0050
+  identifier:
+    _type: pubid:astm:data-series
+    number: '54'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS54-EB
+    urn: urn:astm:std:54
+  style: v3
+- id: astm.data_series.0051
+  identifier:
+    _type: pubid:astm:data-series
+    number: '55'
+    format_suffix: "-EB"
+    suffix: S
+    subseries: '1'
+  representations:
+    human: ASTM DS55S-S1-EB
+    urn: urn:astm:std:55S-S1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM DS55S1-EB
+    style: v3
+- id: astm.data_series.0052
+  identifier:
+    _type: pubid:astm:data-series
+    number: '55'
+    format_suffix: "-EB"
+    suffix: S
+    subseries: '10'
+  representations:
+    human: ASTM DS55S-S10-EB
+    urn: urn:astm:std:55S-S10
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM DS55S10-EB
+    style: v3
+- id: astm.data_series.0053
+  identifier:
+    _type: pubid:astm:data-series
+    number: '55'
+    format_suffix: "-EB"
+    suffix: S
+    subseries: '4'
+  representations:
+    human: ASTM DS55S-S4-EB
+    urn: urn:astm:std:55S-S4
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM DS55S4-EB
+    style: v3
+- id: astm.data_series.0054
+  identifier:
+    _type: pubid:astm:data-series
+    number: '57'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS57-EB
+    urn: urn:astm:std:57
+  style: v3
+- id: astm.data_series.0055
+  identifier:
+    _type: pubid:astm:data-series
+    number: '58'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS58-EB
+    urn: urn:astm:std:58
+  style: v3
+- id: astm.data_series.0056
+  identifier:
+    _type: pubid:astm:data-series
+    number: '59'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS59-EB
+    urn: urn:astm:std:59
+  style: v3
+- id: astm.data_series.0057
+  identifier:
+    _type: pubid:astm:data-series
+    number: '60'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS60-EB
+    urn: urn:astm:std:60
+  style: v3
+- id: astm.data_series.0058
+  identifier:
+    _type: pubid:astm:data-series
+    number: '61'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS61-EB
+    urn: urn:astm:std:61
+  style: v3
+- id: astm.data_series.0059
+  identifier:
+    _type: pubid:astm:data-series
+    number: '62'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS62-EB
+    urn: urn:astm:std:62
+  style: v3
+- id: astm.data_series.0060
+  identifier:
+    _type: pubid:astm:data-series
+    number: '63'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS63-EB
+    urn: urn:astm:std:63
+  style: v3
+- id: astm.data_series.0061
+  identifier:
+    _type: pubid:astm:data-series
+    number: '64'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS64-EB
+    urn: urn:astm:std:64
+  style: v3
+- id: astm.data_series.0062
+  identifier:
+    _type: pubid:astm:data-series
+    number: '65'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS65-EB
+    urn: urn:astm:std:65
+  style: v3
+- id: astm.data_series.0063
+  identifier:
+    _type: pubid:astm:data-series
+    number: '67'
+    format_suffix: "-EB"
+    suffix: C
+  representations:
+    human: ASTM DS67C-EB
+    urn: urn:astm:std:67C
+  style: v3
+- id: astm.data_series.0064
+  identifier:
+    _type: pubid:astm:data-series
+    number: '67'
+    format_suffix: "-EB"
+    suffix: D
+  representations:
+    human: ASTM DS67D-EB
+    urn: urn:astm:std:67D
+  style: v3
+- id: astm.data_series.0065
+  identifier:
+    _type: pubid:astm:data-series
+    number: '68'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS68-EB
+    urn: urn:astm:std:68
+  style: v3
+- id: astm.data_series.0066
+  identifier:
+    _type: pubid:astm:data-series
+    number: '7'
+    format_suffix: "-EB"
+    subseries: '1'
+  representations:
+    human: ASTM DS7-S1-EB
+    urn: urn:astm:std:7-S1
+  style: v3
+- id: astm.data_series.0067
+  identifier:
+    _type: pubid:astm:data-series
+    number: '71'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM DS71-EB
+    urn: urn:astm:std:71
+  style: v3
+- id: astm.data_series.0068
+  identifier:
+    _type: pubid:astm:data-series
+    number: '9'
+    format_suffix: "-EB"
+    suffix: E
+  representations:
+    human: ASTM DS9E-EB
+    urn: urn:astm:std:9E
+  style: v3

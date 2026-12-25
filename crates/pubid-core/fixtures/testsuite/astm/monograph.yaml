@@ -1,0 +1,102 @@
+---
+- id: astm.monograph.0164
+  identifier:
+    _type: pubid:astm:monograph
+    number: '1'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MONO1-EB
+    urn: urn:astm:std:1
+  style: v3
+- id: astm.monograph.0165
+  identifier:
+    _type: pubid:astm:monograph
+    number: '10'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MONO10-EB
+    urn: urn:astm:std:10
+  style: v3
+- id: astm.monograph.0166
+  identifier:
+    _type: pubid:astm:monograph
+    number: '11'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MONO11-EB
+    urn: urn:astm:std:11
+  style: v3
+- id: astm.monograph.0167
+  identifier:
+    _type: pubid:astm:monograph
+    number: '12'
+    edition: 4TH
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MONO12-4TH-EB
+    urn: urn:astm:std:12:e4TH
+  style: v3
+- id: astm.monograph.0168
+  identifier:
+    _type: pubid:astm:monograph
+    number: '2'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MONO2-EB
+    urn: urn:astm:std:2
+  style: v3
+- id: astm.monograph.0169
+  identifier:
+    _type: pubid:astm:monograph
+    number: '3'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MONO3-EB
+    urn: urn:astm:std:3
+  style: v3
+- id: astm.monograph.0170
+  identifier:
+    _type: pubid:astm:monograph
+    number: '4'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MONO4-EB
+    urn: urn:astm:std:4
+  style: v3
+- id: astm.monograph.0171
+  identifier:
+    _type: pubid:astm:monograph
+    number: '5'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MONO5-EB
+    urn: urn:astm:std:5
+  style: v3
+- id: astm.monograph.0172
+  identifier:
+    _type: pubid:astm:monograph
+    number: '6'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MONO6-2ND-EB
+    urn: urn:astm:std:6:e2ND
+  style: v3
+- id: astm.monograph.0173
+  identifier:
+    _type: pubid:astm:monograph
+    number: '7'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MONO7-EB
+    urn: urn:astm:std:7
+  style: v3
+- id: astm.monograph.0174
+  identifier:
+    _type: pubid:astm:monograph
+    number: '9'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MONO9-EB
+    urn: urn:astm:std:9
+  style: v3

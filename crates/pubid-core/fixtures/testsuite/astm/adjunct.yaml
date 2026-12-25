@@ -1,0 +1,41 @@
+---
+- id: astm.adjunct.0001
+  identifier:
+    _type: pubid:astm:adjunct
+    number: F3504
+    ea_suffix: true
+  representations:
+    human: ADJF3504-EA
+    urn: urn:astm:std:F3504
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM ADJF3504-EA
+    style: v3
+- id: astm.adjunct.0002
+  identifier:
+    _type: pubid:astm:adjunct
+    number: G0088
+    dvd_suffix: true
+  representations:
+    human: ADJG0088DVD
+    urn: urn:astm:std:G0088
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASTM ADJG0088DVD
+    style: v3
+- id: astm.adjunct.0014
+  identifier:
+    _type: pubid:astm:adjunct
+    number: C062702
+  representations:
+    human: ASTM ADJC062702
+    urn: urn:astm:std:C062702
+  style: v3
+- id: astm.adjunct.0015
+  identifier:
+    _type: pubid:astm:adjunct
+    number: D2148
+  representations:
+    human: ASTM ADJD2148
+    urn: urn:astm:std:D2148
+  style: v3
