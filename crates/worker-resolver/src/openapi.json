@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "The pubid resolution service",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "summary": "Standards identifier (PubID) resolution: typed parse, URN/MRN forms, flavor detection, canonical publisher URL and attested DOI.",
     "description": "pubid as an HTTP service, deployable to Cloudflare Workers (the relaton-api-js pattern: self-deployable, any org can run it). Every identifier runs through the same checksum-verified PARG artifacts and the same flavor layer as the pubid CLI, the MCP server, the wasm bundle and the conformance runner — one contract, four surfaces. The JSON shapes mirror the pubid-cli `--json` output and the pubid MCP tools verbatim. Unparseable identifiers are structured 400 errors whose `position` carries Integer offset/line/column (the #804 retention contract), and each grammar-level rejection emits a `pubid-grammar-miss/v1` telemetry event (Workers Logpush captures the JSONL lines; the intake pipeline triages them into the grammar-round loop). The live-edition chain (v2) is live at `/chain/{identifier}`: the document graph (pubid/pubid#806) answers through the parse-time derivation plus the embedded attested dataset; where the endpoint cannot answer it carries the structured rejection (a 400, never a fake empty answer for an unparseable input).",
     "license": { "name": "MIT" }
