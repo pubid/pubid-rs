@@ -31,11 +31,11 @@ use crate::nesc::NescKind;
 use crate::plateau::PlateauKind;
 pub use crate::wmo::WmoKind;
 pub use crate::{
-    AmcaIdentifier, AnsiIdentifier, ApiIdentifier, ArxivIdentifier, CcsdsIdentifier, CenIdentifier,
-    EcmaIdentifier, EtsiIdentifier, EuIdentifier, EvsIdentifier, GbIdentifier, GostIdentifier,
-    IanaIdentifier, IeeeIdentifier, IetfIdentifier, IreIdentifier, IsbnIdentifier, JisIdentifier,
-    NescIdentifier, OasisIdentifier, OgcIdentifier, PlateauIdentifier, UnIdentifier, W3cIdentifier,
-    WmoIdentifier, XsfIdentifier,
+    AmcaIdentifier, AnsiIdentifier, ApiIdentifier, ArxivIdentifier, AsmeIdentifier,
+    CcsdsIdentifier, CenIdentifier, EcmaIdentifier, EtsiIdentifier, EuIdentifier, EvsIdentifier,
+    GbIdentifier, GostIdentifier, IanaIdentifier, IeeeIdentifier, IetfIdentifier, IreIdentifier,
+    IsbnIdentifier, JisIdentifier, NescIdentifier, OasisIdentifier, OgcIdentifier,
+    PlateauIdentifier, UnIdentifier, W3cIdentifier, WmoIdentifier, XsfIdentifier,
 };
 
 // ---------------------------------------------------------------------------
@@ -139,6 +139,10 @@ pub enum Identifier {
     /// adopted norms, the national annex, the supplement/addendum
     /// documents, the bundles, the sets and the consolidated editions).
     Bsi(crate::bsi::BsiIdentifier),
+    /// An ASME identifier (the single `pubid:asme:standard` leaf: the
+    /// standards, the Boiler and Pressure Vessel Code family, the PTC/TR
+    /// numbers, the reaffirmations and the joint publications).
+    Asme(crate::asme::AsmeIdentifier),
 }
 
 impl Identifier {
@@ -180,6 +184,7 @@ impl Identifier {
             Identifier::Itu(id) => id.to_hash(),
             Identifier::Nist(id) => id.to_hash(),
             Identifier::Bsi(id) => id.to_hash(),
+            Identifier::Asme(id) => id.to_hash(),
         }
     }
 
@@ -221,6 +226,7 @@ impl Identifier {
             Identifier::Itu(id) => id.to_human(),
             Identifier::Nist(id) => id.to_human(),
             Identifier::Bsi(id) => id.to_human(),
+            Identifier::Asme(id) => id.to_human(),
         }
     }
 
@@ -262,6 +268,7 @@ impl Identifier {
             Identifier::Itu(id) => Some(id.to_urn()),
             Identifier::Nist(id) => Some(id.to_urn()),
             Identifier::Bsi(id) => Some(id.to_urn()),
+            Identifier::Asme(id) => Some(id.to_urn()),
         }
     }
 
@@ -359,6 +366,9 @@ impl Identifier {
             _ if kind.starts_with(crate::bsi::KIND_PREFIX) => {
                 Ok(Identifier::Bsi(crate::bsi::BsiIdentifier::from_hash(hash)?))
             }
+            _ if kind.starts_with(crate::asme::KIND_PREFIX) => Ok(Identifier::Asme(
+                crate::asme::AsmeIdentifier::from_hash(hash)?,
+            )),
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -464,6 +474,7 @@ flavor_impls!(
     "itu" => ItuImpl, Itu, crate::itu::ItuIdentifier,
     "nist" => NistImpl, Nist, crate::nist::NistIdentifier,
     "bsi" => BsiImpl, Bsi, crate::bsi::BsiIdentifier, entry = crate::bsi::parse_entry,
+    "asme" => AsmeImpl, Asme, crate::asme::AsmeIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -893,6 +904,10 @@ vendored_corpora!(
         ("technical_specification.yaml", BSI_TECHNICAL_SPECIFICATION),
         ("test_method.yaml", BSI_TEST_METHOD),
         ("value_added_publication.yaml", BSI_VALUE_ADDED_PUBLICATION),
+    ],
+    "asme" => [
+        ("_status.yaml", ASME_STATUS),
+        ("standard.yaml", ASME_STANDARD),
     ],
 );
 

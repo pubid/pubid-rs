@@ -16,7 +16,8 @@ copublisher slash round, #195 the SAE wave-4 faces and #194 the
 CENELEC interpretation-sheet/FprAB + nema round. At this ref only
 `bsi.json` differs from the previous pin (ef9ae519, #198) — the bsi
 envelope is NEW (the bsi port, pubid-rs#50); every other envelope is
-byte-identical.
+byte-identical. The `asme` envelope was already on that snapshot: the
+asme port (pubid-rs#50) vendors it at the unchanged pin.
 
 | flavor | sha256 (file) |
 | ------ | ------------- |
@@ -24,6 +25,7 @@ byte-identical.
 | amca | `51ec2c39eae0e18e03bafbb4e34084053cfb64edab0a48fc959734b3e0200364` |
 | ansi | `90feedfaada002fc0c70ebab2790c74da4767e13f6216d764e455f6fe5848d5a` |
 | api | `870fb6cfd0d3b567dda4f453864cb57f5fb9ab4a8db85992e80c8ac2720a3acb` |
+| asme | `1e81dea03755c1090093fd4a57a8d965aaacd5c44d0f9615151aa0735ccc3fcd` |
 | arxiv | `4141a4489eff22ed82e64c46ab3d7b444fa694c75e53b622c6ee7b428ca20c31` |
 | bsi | `1e8e1377dfe8bea4cfe234e2ae5b523ab3889cad84ea3889834e92f5e7f55cd3` |
 | bsi_pfs | `7663b22e3f164e290596d2dcc554c271121e537e46721b8be9806f233b2525d0` |
@@ -106,6 +108,17 @@ Notes:
   iterations, the addendum/word-supplement documents, the bundles and
   sets, the `adopted_string` face) the flavor layer casts to the 30
   BSI classes.
+- `asme` is the flavor-parity port that followed (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/asme.json` at the same
+  `grammar_ref` snapshot (grammar main 1c8dc6ca — the envelope predates
+  the pin move and is unchanged by it). Its single `identifier` entry
+  binds the flat captures of `lib/pubid/asme/parser.rb`'s PEG port (the
+  BPVC subdivision family, the multi-char designators, the PTC/TR
+  space-separated numbers, the CSA/API/ISO/ASME-ANS joint publishers,
+  the draft years, the reaffirmations, the parenthetical revisions and
+  the bracketed notes) plus the two `(raw)` bindings the flavor layer
+  walks itself: `designator_code` (the BPVC composite) and
+  `reaffirmation` (`{year}`).
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.
