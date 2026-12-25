@@ -437,6 +437,11 @@ fn health_endpoint_carries_the_metadata() {
     assert_eq!(reply.status, 200);
     assert_eq!(health["service"], "pubid-resolver");
     assert_eq!(health["version"], env!("CARGO_PKG_VERSION"));
+    assert_eq!(
+        health["build_sha"].as_str(),
+        option_env!("PUBID_BUILD_SHA").filter(|sha| !sha.is_empty()),
+        "the commit stamp is carried (null when built without it)"
+    );
     assert_eq!(health["resolver_table_version"], "1.0.0");
     assert!(!health["flavors"].as_array().expect("flavors").is_empty());
     let doi = &health["artifact_receipts"]["doi"];

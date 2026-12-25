@@ -43,8 +43,9 @@
 //! - `GET /flavors` — the flavor inventory
 //! - `GET /openapi.json` — this service's OpenAPI 3.1 document
 //! - `GET /health` (and `GET /`) — service metadata: the crate
-//!   version, the resolver table version, the flavor inventory and
-//!   the vendored-artifact receipts (the corpus provenance)
+//!   version, the commit it was built from, the resolver table
+//!   version, the flavor inventory and the vendored-artifact receipts
+//!   (the corpus provenance)
 //! - `GET /chain/{identifier}` — the **v2 contract, live**: the
 //!   live-edition chain over the document graph (pubid#806) — the
 //!   edges the identifier states itself (the parse-time derivation)
@@ -564,10 +565,20 @@ fn flavors_endpoint() -> Reply {
     )
 }
 
+/// The commit this worker was built from: `build.sh` (the wrangler
+/// build command) stamps `PUBID_BUILD_SHA` at compile time, with a
+/// `-dirty` suffix when the tree carried changes. `None` when the
+/// crate was built without the stamp (the test build, a plain
+/// `cargo build`), so a deployed service always names its commit and
+/// a local one says so.
+fn build_sha() -> Option<&'static str> {
+    option_env!("PUBID_BUILD_SHA").filter(|sha| !sha.is_empty())
+}
+
 /// `GET /health` (and `GET /`): the service metadata — the version,
-/// the resolver table version, the flavor inventory and the
-/// vendored-artifact receipts (the corpus provenance), plus the v2
-/// seam declaration.
+/// the commit it was built from, the resolver table version, the
+/// flavor inventory and the vendored-artifact receipts (the corpus
+/// provenance), plus the v2 seam declaration.
 fn health() -> Reply {
     let mut receipts = serde_json::Map::new();
     for flavor in implemented_flavors() {
@@ -589,6 +600,7 @@ fn health() -> Reply {
         &json!({
             "service": CONSUMER,
             "version": env!("CARGO_PKG_VERSION"),
+            "build_sha": build_sha(),
             "resolver_table_version": pubid::resolver_version(),
             "flavors": implemented_flavors()
                 .into_iter()
