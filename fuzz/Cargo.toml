@@ -1,6 +1,6 @@
 [package]
 name = "pubid-fuzz"
-description = "cargo-fuzz targets over the pubid-core grammar runtime"
+description = "cargo-fuzz targets over the pubid grammar runtime"
 publish = false
 edition = "2021"
 
@@ -9,7 +9,7 @@ cargo-fuzz = true
 
 [dependencies]
 libfuzzer-sys = "0.4"
-pubid-core = { path = "../crates/pubid-core" }
+pubid = { path = "../crates/pubid-core" }
 
 # The pubid workspace does not own this crate; cargo-fuzz builds it standalone.
 [workspace]

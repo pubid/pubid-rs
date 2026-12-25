@@ -20,7 +20,7 @@ fn examples_parse_and_reemit_their_recorded_forms() {
 
     let mut total = 0;
     for (flavor, rows) in flavors {
-        let impl_ = pubid_core::conformance::flavor_impl(flavor)
+        let impl_ = pubid::conformance::flavor_impl(flavor)
             .unwrap_or_else(|| panic!("example flavor {flavor} is not ported"));
         let rows = rows
             .as_array()
@@ -69,8 +69,8 @@ fn examples_parse_and_reemit_their_recorded_forms() {
 fn every_ported_flavor_with_a_slice_is_represented() {
     let set: Value = serde_json::from_str(EXAMPLES_JSON).expect("examples fixture is valid JSON");
     let flavors = set.as_object().expect("flavor-keyed object");
-    for name in pubid_core::conformance::implemented_flavors() {
-        if pubid_core::vendored_corpus(name).is_some() {
+    for name in pubid::conformance::implemented_flavors() {
+        if pubid::vendored_corpus(name).is_some() {
             assert!(
                 flavors.contains_key(name),
                 "ported flavor {name} has a vendored slice but no example rows"

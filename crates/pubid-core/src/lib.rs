@@ -1,4 +1,4 @@
-//! pubid-core: the Rust PubID models over parsanol PARG artifacts.
+//! `pubid`: the Rust PubID models over parsanol PARG artifacts.
 //!
 //! The artifact is the contract. Grammars live in pubid-grammar and are
 //! baked into checksummed PARG envelopes; this crate loads them through
@@ -51,6 +51,9 @@ pub mod iho;
 pub mod ire;
 pub mod isbn;
 pub mod jis;
+/// The Model Context Protocol server (feature `mcp`).
+#[cfg(feature = "mcp")]
+pub mod mcp;
 pub mod nema;
 pub mod nesc;
 pub mod oasis;

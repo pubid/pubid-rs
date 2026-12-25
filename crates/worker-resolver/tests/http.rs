@@ -567,7 +567,7 @@ fn chain_endpoint_answers_the_live_edition_chain() {
     assert_eq!(chain["origin"]["human"], "IEC 60335-1:2001");
     assert_eq!(
         chain["graph_version"],
-        pubid_core::graph_version(),
+        pubid::graph_version(),
         "the receipt names the dataset version"
     );
     let incoming = chain["incoming"].as_array().expect("incoming");
@@ -705,8 +705,8 @@ fn multibyte_identifiers_round_trip() {
 fn the_corpus_sweeps_through_the_endpoint_layer() {
     let mut walked_accepts = 0usize;
     let mut walked_rejects = 0usize;
-    for flavor in pubid_core::conformance::VENDORED_CORPORA {
-        let Some(Ok(corpus)) = pubid_core::conformance::vendored_corpus(flavor) else {
+    for flavor in pubid::conformance::VENDORED_CORPORA {
+        let Some(Ok(corpus)) = pubid::conformance::vendored_corpus(flavor) else {
             continue;
         };
         let mut flavor_accepts = 0usize;

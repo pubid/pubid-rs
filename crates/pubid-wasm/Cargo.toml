@@ -1,6 +1,6 @@
 [package]
 name = "pubid-wasm"
-description = "WebAssembly bindings for pubid-core: the parse/detect/URN surface for the playground"
+description = "WebAssembly bindings for the pubid crate: the parse/detect/URN surface for the playground"
 # wasm-pack's own manifest reader cannot parse workspace inheritance (it sees
 # `{ workspace = true }` maps where it expects strings) — the package fields
 # are inlined on purpose; keep them in sync with [workspace.package].
@@ -15,7 +15,7 @@ publish = false
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-pubid-core.workspace = true
+pubid.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 serde-wasm-bindgen = "0.6"

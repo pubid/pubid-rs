@@ -13,10 +13,10 @@
 use std::path::PathBuf;
 use std::process::ExitCode;
 
-use pubid_core::conformance::{
+use pubid::conformance::{
     flavor_impl, implemented_flavors, run_flavor, unimplemented_report, PendingRegistry,
 };
-use pubid_core::{Error, FlavorCorpus, Outcome, VENDORED_FLAVORS};
+use pubid::{Error, FlavorCorpus, Outcome, VENDORED_FLAVORS};
 
 /// The implementation-side pending markers (the gem's
 /// `conformance/pending.yaml`): corpus cases this implementation
@@ -115,8 +115,8 @@ fn main() -> ExitCode {
             .as_ref()
             .map(|root| root.join(flavor).exists())
             .unwrap_or(false);
-        if pubid_core::flavor_impl(flavor).is_some()
-            && pubid_core::vendored_corpus(flavor).is_none()
+        if pubid::flavor_impl(flavor).is_some()
+            && pubid::vendored_corpus(flavor).is_none()
             && !checkout_has_corpus
         {
             println!("flavor {flavor} outcome pass (ported; no corpus slice yet — skipped)");
@@ -184,7 +184,7 @@ fn run_one(
     opts: &Options,
     flavor: &str,
     pending: Option<&PendingRegistry>,
-) -> Result<pubid_core::FlavorReport, Error> {
+) -> Result<pubid::FlavorReport, Error> {
     // A flavor without a testsuite corpus dir (e.g. ire) runs its
     // vendored slice only — the checkout does not carry every flavor.
     let corpus = match &opts.testsuite {
@@ -200,7 +200,7 @@ fn run_one(
 /// The vendored corpus for a flavor; an unknown flavor name is a usage
 /// error listing what the crate carries.
 fn vendored_corpus_or_report(flavor: &str) -> Result<FlavorCorpus, Error> {
-    match pubid_core::vendored_corpus(flavor) {
+    match pubid::vendored_corpus(flavor) {
         Some(corpus) => corpus,
         None => Err(Error::Corpus {
             path: flavor.to_string(),
@@ -230,7 +230,7 @@ const EXAMPLES_PER_FLAVOR: usize = 5;
 /// The pubid-wasm example gate test re-parses every emitted row, so a
 /// slice refresh that drifts a row fails the suite.
 fn emit_examples() -> ExitCode {
-    use pubid_core::conformance::CorpusCase;
+    use pubid::conformance::CorpusCase;
 
     let mut set = serde_json::Map::new();
     for flavor in implemented_flavors() {

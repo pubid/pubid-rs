@@ -3,12 +3,12 @@
 //! (pubid-rs#31, the relaton-api-js deployment pattern: any org can
 //! self-deploy the worker, no central service to depend on).
 //!
-//! A thin HTTP layer over pubid-core — every parse runs through the
+//! A thin HTTP layer over `pubid` — every parse runs through the
 //! same checksum-verified PARG artifacts and the same flavor layer the
 //! CLI, the MCP server, the wasm target and the conformance runner
 //! use. No grammar logic lives here: the artifact is the contract
-//! (the embedded, checksum-verified envelopes pubid-core vendors, see
-//! `/pins.yaml`), the resolver mappings are pubid-core's embedded
+//! (the embedded, checksum-verified envelopes `pubid` vendors, see
+//! `/pins.yaml`), the resolver mappings are `pubid`'s embedded
 //! `data/resolver.json` table, and the JSON shapes are the MCP tool
 //! shapes verbatim (one contract, four surfaces: CLI `--json` / MCP /
 //! wasm / HTTP).
@@ -93,7 +93,7 @@
 //! miss: an empty hit list is its documented answer, not a resolution
 //! failure.
 
-use pubid_core::conformance::{flavor_impl, implemented_flavors, Identifier};
+use pubid::conformance::{flavor_impl, implemented_flavors, Identifier};
 use serde_json::{json, Value};
 
 use parsanol::PargError;
@@ -301,7 +301,7 @@ fn urn_endpoint(input: &str, flavor: Option<&str>, scheme: Option<&str>, now: &s
 /// input (empty is an answer; no telemetry — nothing was unresolved,
 /// the caller asked for the hit list).
 fn detect_endpoint(input: &str) -> Reply {
-    let hits: Vec<String> = pubid_core::accepting_flavors(input)
+    let hits: Vec<String> = pubid::accepting_flavors(input)
         .into_iter()
         .map(str::to_string)
         .collect();
@@ -321,7 +321,7 @@ fn validate_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
 /// `GET /resolve/{identifier}`: the CLI `resolve --json` shape. A
 /// parsed input the table does not map is a 404 (`unmapped`).
 fn resolve_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
-    match pubid_core::resolve(input, flavor) {
+    match pubid::resolve(input, flavor) {
         Ok(resolved) => Reply::json(
             200,
             &json!({
@@ -335,7 +335,7 @@ fn resolve_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
                 "source": resolved.source,
             }),
         ),
-        Err(pubid_core::ResolveError::UnknownFlavor { name }) => Reply::json(
+        Err(pubid::ResolveError::UnknownFlavor { name }) => Reply::json(
             400,
             &json!({
                 "input": input,
@@ -351,14 +351,14 @@ fn resolve_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
                     .collect::<Vec<_>>(),
             }),
         ),
-        Err(pubid_core::ResolveError::Rejected { error, .. }) => rejected(
+        Err(pubid::ResolveError::Rejected { error, .. }) => rejected(
             input,
             None,
             parse_failure(input, None, &error),
             "resolve",
             now,
         ),
-        Err(pubid_core::ResolveError::Ambiguous { flavors }) => Reply::json(
+        Err(pubid::ResolveError::Ambiguous { flavors }) => Reply::json(
             400,
             &json!({
                 "input": input,
@@ -370,9 +370,9 @@ fn resolve_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
                 "flavors": flavors,
             }),
         ),
-        Err(err @ pubid_core::ResolveError::Unmapped { .. }) => {
+        Err(err @ pubid::ResolveError::Unmapped { .. }) => {
             let message = err.to_string();
-            let pubid_core::ResolveError::Unmapped { flavor, type_tag } = err else {
+            let pubid::ResolveError::Unmapped { flavor, type_tag } = err else {
                 unreachable!("the pattern bound the Unmapped variant")
             };
             Reply::json(
@@ -407,7 +407,7 @@ fn document_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
     };
     let mut document = parse_report(input, flavor.clone(), identifier);
     document["parse_ok"] = json!(true);
-    match pubid_core::resolve(input, Some(&flavor)) {
+    match pubid::resolve(input, Some(&flavor)) {
         Ok(resolved) => {
             document["resolve"] = json!({
                 "url": resolved.url,
@@ -418,9 +418,9 @@ fn document_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
             });
             document["resolve_error"] = json!(null);
         }
-        Err(err @ pubid_core::ResolveError::Unmapped { .. }) => {
+        Err(err @ pubid::ResolveError::Unmapped { .. }) => {
             let message = err.to_string();
-            let pubid_core::ResolveError::Unmapped { flavor, type_tag } = err else {
+            let pubid::ResolveError::Unmapped { flavor, type_tag } = err else {
                 unreachable!("the pattern bound the Unmapped variant")
             };
             document["resolve"] = json!(null);
@@ -455,7 +455,7 @@ fn document_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
 /// grammar-miss telemetry, never a silent empty answer for an
 /// unparseable input.
 fn chain_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
-    match pubid_core::graph::chain(input, flavor) {
+    match pubid::graph::chain(input, flavor) {
         Ok(doc) => Reply::json(
             200,
             &json!({
@@ -501,10 +501,10 @@ fn chain_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
                     "human": doc.current.human,
                     "urn": doc.current.urn,
                 },
-                "graph_version": pubid_core::graph_version(),
+                "graph_version": pubid::graph_version(),
             }),
         ),
-        Err(pubid_core::ResolveError::UnknownFlavor { name }) => Reply::json(
+        Err(pubid::ResolveError::UnknownFlavor { name }) => Reply::json(
             400,
             &json!({
                 "input": input,
@@ -520,14 +520,14 @@ fn chain_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
                     .collect::<Vec<_>>(),
             }),
         ),
-        Err(pubid_core::ResolveError::Rejected { error, .. }) => rejected(
+        Err(pubid::ResolveError::Rejected { error, .. }) => rejected(
             input,
             flavor,
             parse_failure(input, flavor.map(str::to_string), &error),
             "chain",
             now,
         ),
-        Err(pubid_core::ResolveError::Ambiguous { flavors }) => Reply::json(
+        Err(pubid::ResolveError::Ambiguous { flavors }) => Reply::json(
             400,
             &json!({
                 "input": input,
@@ -571,7 +571,7 @@ fn flavors_endpoint() -> Reply {
 fn health() -> Reply {
     let mut receipts = serde_json::Map::new();
     for flavor in implemented_flavors() {
-        let Some(Ok(artifact)) = pubid_core::artifact::flavor_artifact(flavor) else {
+        let Some(Ok(artifact)) = pubid::artifact::flavor_artifact(flavor) else {
             continue;
         };
         receipts.insert(
@@ -589,7 +589,7 @@ fn health() -> Reply {
         &json!({
             "service": CONSUMER,
             "version": env!("CARGO_PKG_VERSION"),
-            "resolver_table_version": pubid_core::resolver_version(),
+            "resolver_table_version": pubid::resolver_version(),
             "flavors": implemented_flavors()
                 .into_iter()
                 .map(str::to_string)
@@ -598,8 +598,8 @@ fn health() -> Reply {
             "live_edition_chain": {
                 "status": "live",
                 "endpoint": "/chain/{identifier}",
-                "graph_version": pubid_core::graph_version(),
-                "graph_entries": pubid_core::graph_entry_count(),
+                "graph_version": pubid::graph_version(),
+                "graph_entries": pubid::graph_entry_count(),
             },
         }),
     )
@@ -650,7 +650,7 @@ fn verdict(input: &str, flavor: Option<&str>, now: &str) -> (Value, Vec<Value>) 
                 }
             }
         }
-        None => match pubid_core::detect_identifier(input) {
+        None => match pubid::detect_identifier(input) {
             Ok((flavor, _)) => (
                 json!({
                     "input": input,
@@ -661,7 +661,7 @@ fn verdict(input: &str, flavor: Option<&str>, now: &str) -> (Value, Vec<Value>) 
             ),
             // Detection is ambiguous but the input parses: still
             // valid, the owner is just not unique.
-            Err(pubid_core::ResolveError::Ambiguous { flavors }) => (
+            Err(pubid::ResolveError::Ambiguous { flavors }) => (
                 json!({
                     "input": input,
                     "flavor": Value::Null,
@@ -670,7 +670,7 @@ fn verdict(input: &str, flavor: Option<&str>, now: &str) -> (Value, Vec<Value>) 
                 }),
                 Vec::new(),
             ),
-            Err(pubid_core::ResolveError::Rejected { flavor: None, .. }) => {
+            Err(pubid::ResolveError::Rejected { flavor: None, .. }) => {
                 match deepest_failure(input) {
                     Some((flavor, err)) => {
                         let payload = parse_failure_verdict(input, &flavor, &err);
@@ -689,7 +689,7 @@ fn verdict(input: &str, flavor: Option<&str>, now: &str) -> (Value, Vec<Value>) 
                     }
                 }
             }
-            Err(pubid_core::ResolveError::Rejected {
+            Err(pubid::ResolveError::Rejected {
                 flavor: Some(flavor),
                 error,
             }) => {
@@ -725,7 +725,7 @@ fn verdict_miss(payload: &Value, input: &str, context: &str, now: &str) -> Vec<V
 /// The invalid verdict payload: the error class plus the position
 /// when the grammar names one (Integers per the #804 retention
 /// contract).
-fn parse_failure_verdict(input: &str, flavor: &str, err: &pubid_core::Error) -> Value {
+fn parse_failure_verdict(input: &str, flavor: &str, err: &pubid::Error) -> Value {
     let mut payload = json!({
         "input": input,
         "flavor": flavor,
@@ -761,7 +761,7 @@ fn rejected(input: &str, flavor: Option<&str>, payload: Value, context: &str, no
 
 /// The failure payload for a parse-path error, with the stable class
 /// and the engine position when one exists.
-fn parse_failure(input: &str, flavor: Option<String>, err: &pubid_core::Error) -> Value {
+fn parse_failure(input: &str, flavor: Option<String>, err: &pubid::Error) -> Value {
     let mut payload = json!({
         "input": input,
         "flavor": flavor,
@@ -774,16 +774,14 @@ fn parse_failure(input: &str, flavor: Option<String>, err: &pubid_core::Error) -
     payload
 }
 
-/// The stable failure class of a pubid-core error (the wasm verdict
+/// The stable failure class of a `pubid` error (the wasm verdict
 /// classes).
-fn error_code(err: &pubid_core::Error) -> &'static str {
+fn error_code(err: &pubid::Error) -> &'static str {
     match err {
-        pubid_core::Error::Artifact(_) | pubid_core::Error::Io(_) => "artifact",
-        pubid_core::Error::Parse(_) => "parse",
-        pubid_core::Error::MissingAttribute { .. } | pubid_core::Error::InvalidHash { .. } => {
-            "invalid"
-        }
-        pubid_core::Error::Corpus { .. } => "corpus",
+        pubid::Error::Artifact(_) | pubid::Error::Io(_) => "artifact",
+        pubid::Error::Parse(_) => "parse",
+        pubid::Error::MissingAttribute { .. } | pubid::Error::InvalidHash { .. } => "invalid",
+        pubid::Error::Corpus { .. } => "corpus",
         _ => "internal",
     }
 }
@@ -792,8 +790,8 @@ fn error_code(err: &pubid_core::Error) -> &'static str {
 /// names one: the `PargError::ParseWire` mirror. Integers per the gem
 /// #804 retention contract (`Errors::ParseError` carries an optional
 /// Integer position).
-fn failure_position(err: &pubid_core::Error) -> Option<Value> {
-    let pubid_core::Error::Parse(err) = err else {
+fn failure_position(err: &pubid::Error) -> Option<Value> {
+    let pubid::Error::Parse(err) = err else {
         return None;
     };
     match err {
@@ -817,8 +815,8 @@ fn failure_position(err: &pubid_core::Error) -> Option<Value> {
 /// attempt (the grammar that got furthest into the string), first in
 /// canonical flavor order on ties. `None` when no rejection carries a
 /// position (all rejections are semantic).
-fn deepest_failure(input: &str) -> Option<(String, pubid_core::Error)> {
-    let mut best: Option<(usize, String, pubid_core::Error)> = None;
+fn deepest_failure(input: &str) -> Option<(String, pubid::Error)> {
+    let mut best: Option<(usize, String, pubid::Error)> = None;
     for flavor in implemented_flavors() {
         let Some(impl_) = flavor_impl(flavor) else {
             continue;
@@ -866,9 +864,9 @@ fn parse_input(input: &str, flavor: Option<&str>) -> Result<(String, Identifier)
                 .map(|identifier| (name.to_string(), identifier))
                 .map_err(|err| parse_failure(input, Some(name.to_string()), &err))
         }
-        None => match pubid_core::detect_identifier(input) {
+        None => match pubid::detect_identifier(input) {
             Ok((flavor, identifier)) => Ok((flavor, identifier)),
-            Err(pubid_core::ResolveError::Ambiguous { flavors }) => Err(json!({
+            Err(pubid::ResolveError::Ambiguous { flavors }) => Err(json!({
                 "input": input,
                 "error_class": "ambiguous",
                 "error": format!(
@@ -877,10 +875,10 @@ fn parse_input(input: &str, flavor: Option<&str>) -> Result<(String, Identifier)
                 ),
                 "flavors": flavors,
             })),
-            Err(pubid_core::ResolveError::Rejected { error, .. }) => {
+            Err(pubid::ResolveError::Rejected { error, .. }) => {
                 Err(parse_failure(input, None, &error))
             }
-            Err(pubid_core::ResolveError::UnknownFlavor { name }) => Err(json!({
+            Err(pubid::ResolveError::UnknownFlavor { name }) => Err(json!({
                 "input": input,
                 "flavor": name,
                 "error_class": "unknown_flavor",

@@ -1,4 +1,4 @@
-//! Errors raised across pubid-core.
+//! Errors raised across `pubid`.
 //!
 //! Match with a catch-all arm: new variants arrive as flavors and
 //! corpus contracts grow.

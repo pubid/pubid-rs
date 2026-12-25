@@ -11,14 +11,14 @@
 #![no_main]
 
 use libfuzzer_sys::fuzz_target;
-use pubid_core::flavor_impl;
+use pubid::flavor_impl;
 
 fuzz_target!(|data: &[u8]| {
     // The input is arbitrary bytes; lossy UTF-8 keeps the flavor
     // parsers in their string-shaped input space while every byte
     // pattern still lands (invalid sequences survive as U+FFFD).
     let input = String::from_utf8_lossy(data);
-    for name in pubid_core::implemented_flavors() {
+    for name in pubid::implemented_flavors() {
         let Some(impl_) = flavor_impl(name) else {
             continue;
         };

@@ -9,11 +9,11 @@
 //! ```
 //!
 //! The grammar artifacts are bundled (embedded, checksum-verified
-//! envelopes through pubid-core — the same discipline as the CLI and
+//! envelopes through `pubid` — the same discipline as the CLI and
 //! the wasm target); no external artifact path is consulted at
 //! runtime.
 
-use pubid_mcp::PubidMcpServer;
+use pubid::mcp::PubidMcpServer;
 use rmcp::{transport::stdio, ServiceExt};
 
 #[tokio::main]

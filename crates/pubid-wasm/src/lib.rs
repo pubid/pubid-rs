@@ -1,4 +1,4 @@
-//! pubid-wasm: the WebAssembly bindings over pubid-core.
+//! pubid-wasm: the WebAssembly bindings over `pubid`.
 //!
 //! A thin JS-facing shim — every parse runs through the same
 //! checksum-verified PARG artifacts and the same flavor layer the CLI
@@ -36,11 +36,11 @@
 //! ported flavors total a few hundred kilobytes of JSON text — smaller
 //! than any realistic engine build — and bundling keeps the playground
 //! a fully client-side, zero-round-trip parse. The envelopes are the
-//! *vendored, checksummed* ones from `pubid-core` (see `/pins.yaml`);
+//! *vendored, checksummed* ones from `pubid` (see `/pins.yaml`);
 //! no artifact is authored in this crate, and a corrupted envelope
 //! fails its checksum at first use rather than parsing through it.
 
-use pubid_core::conformance::{flavor_impl, implemented_flavors, Identifier};
+use pubid::conformance::{flavor_impl, implemented_flavors, Identifier};
 use serde::Serialize;
 use serde_json::Value;
 use wasm_bindgen::prelude::*;
@@ -132,9 +132,9 @@ pub struct ExampleRow {
 // Helpers
 // ---------------------------------------------------------------------------
 
-/// The stable failure class for a pubid-core error.
-fn error_code(err: &pubid_core::Error) -> &'static str {
-    use pubid_core::Error as E;
+/// The stable failure class for a `pubid` error.
+fn error_code(err: &pubid::Error) -> &'static str {
+    use pubid::Error as E;
     match err {
         E::Artifact(_) | E::Io(_) => "artifact",
         E::Parse(_) => "parse",
@@ -211,7 +211,7 @@ fn start() {
     console_error_panic_hook::set_once();
 }
 
-/// The pubid-core version this bundle was built from.
+/// The `pubid` version this bundle was built from.
 #[wasm_bindgen]
 pub fn pubid_version() -> String {
     env!("CARGO_PKG_VERSION").to_string()
@@ -234,7 +234,7 @@ pub fn pubid_flavors() -> Result<JsValue, JsError> {
 pub fn pubid_artifacts() -> Result<JsValue, JsError> {
     let mut receipts = serde_json::Map::new();
     for flavor in implemented_flavors() {
-        let Some(Ok(artifact)) = pubid_core::artifact::flavor_artifact(flavor) else {
+        let Some(Ok(artifact)) = pubid::artifact::flavor_artifact(flavor) else {
             continue;
         };
         receipts.insert(
@@ -310,7 +310,7 @@ pub fn pubid_detect(input: &str) -> Result<JsValue, JsError> {
 #[wasm_bindgen]
 pub fn pubid_chain(input: &str, flavor: &str) -> Result<JsValue, JsError> {
     let flavor = (!flavor.is_empty()).then_some(flavor);
-    match pubid_core::graph::chain(input, flavor) {
+    match pubid::graph::chain(input, flavor) {
         Ok(doc) => to_js(&serde_json::json!({
             "input": input,
             "flavor": doc.flavor,
@@ -354,7 +354,7 @@ pub fn pubid_chain(input: &str, flavor: &str) -> Result<JsValue, JsError> {
                 "human": doc.current.human,
                 "urn": doc.current.urn,
             },
-            "graph_version": pubid_core::graph_version(),
+            "graph_version": pubid::graph_version(),
         })),
         Err(err) => Err(JsError::new(&err.to_string())),
     }

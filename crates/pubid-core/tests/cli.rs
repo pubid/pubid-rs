@@ -2,6 +2,8 @@
 //! covering the output shapes and the exit-code contract (0 parse_ok,
 //! 1 invalid, 2 unknown_flavor, 3 artifact, 4 unmapped).
 
+#![cfg(feature = "cli")]
+
 use std::process::Command;
 
 fn pubid(args: &[&str]) -> (String, String, i32) {

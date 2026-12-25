@@ -2,8 +2,8 @@
 //! renders and round-trips, the embedded suite is green, and the
 //! vendored corpus slice passes conformance.
 
-use pubid_core::conformance::{run_flavor, DoiImpl, Identifier, Outcome};
-use pubid_core::{doi_vendored, DoiIdentifier, Pubid};
+use pubid::conformance::{run_flavor, DoiImpl, Identifier, Outcome};
+use pubid::{doi_vendored, DoiIdentifier, Pubid};
 use serde_json::json;
 
 #[test]
@@ -166,7 +166,7 @@ fn wave2_flavors_parse_render_and_round_trip() {
         ),
     ];
     for (flavor, input, hash, human, urn) in cases {
-        let impl_ = pubid_core::flavor_impl(flavor).expect("ported flavor");
+        let impl_ = pubid::flavor_impl(flavor).expect("ported flavor");
         let identifier = impl_
             .parse(input)
             .unwrap_or_else(|err| panic!("{flavor}: {err}"));
@@ -189,10 +189,10 @@ fn wave2_flavors_parse_render_and_round_trip() {
 #[test]
 fn wave2_negative_rows_are_rejected() {
     for flavor in ["isbn", "iana", "un", "ogc"] {
-        let corpus = pubid_core::vendored_corpus(flavor)
+        let corpus = pubid::vendored_corpus(flavor)
             .expect("vendored slice")
             .expect("corpus loads");
-        let impl_ = pubid_core::flavor_impl(flavor).expect("ported flavor");
+        let impl_ = pubid::flavor_impl(flavor).expect("ported flavor");
         let report = run_flavor(&corpus, impl_, None);
         assert_eq!(
             report.outcome,

@@ -13,7 +13,7 @@ and the same flavor layer as the CLI, the MCP server, the wasm bundle
 and the conformance runner — no grammar logic lives here, and the
 JSON shapes are the pubid-cli `--json` output and the pubid MCP tool
 payloads verbatim (**one contract, four surfaces: CLI / MCP / wasm /
-HTTP**). The resolver mappings are pubid-core's embedded
+HTTP**). The resolver mappings are `pubid`'s embedded
 `data/resolver.json` table; a landing page that cannot be attested
 never resolves to an invented link.
 

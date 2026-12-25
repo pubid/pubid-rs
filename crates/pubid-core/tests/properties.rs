@@ -1,7 +1,7 @@
 //! Property tests: `parse(render(x)) == x` over the attested corpus and
 //! over randomized facet recombinations mined from it.
 //!
-//! Three layers, all seeded by [`pubid_core::generators::attested_universe`]
+//! Three layers, all seeded by [`pubid::generators::attested_universe`]
 //! (the same rows the conformance gate checks):
 //!
 //! 1. The attested universe — sampled canonical rows must be fixed
@@ -25,8 +25,8 @@
 use proptest::prelude::*;
 use proptest::test_runner::TestCaseError;
 
-use pubid_core::conformance::{flavor_impl, Identifier};
-use pubid_core::generators::{attested_universe, mutate_row, AliasSpelling, FlavorUniverse};
+use pubid::conformance::{flavor_impl, Identifier};
+use pubid::generators::{attested_universe, mutate_row, AliasSpelling, FlavorUniverse};
 
 /// A flavored input under test.
 #[derive(Clone, Debug)]

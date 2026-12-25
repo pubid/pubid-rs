@@ -1,12 +1,12 @@
 //! pubid-mcp: pubid as [Model Context Protocol](https://modelcontextprotocol.io)
 //! tools.
 //!
-//! A thin protocol layer over pubid-core — every parse runs through the
+//! A thin protocol layer over `pubid` — every parse runs through the
 //! same checksum-verified PARG artifacts and the same flavor layer the
 //! CLI, the wasm target and the conformance runner use. No grammar
 //! logic lives here: the artifact is the contract, the envelopes are
-//! the embedded, checksum-verified ones pubid-core vendors (see
-//! `/pins.yaml`), the resolver mappings are pubid-core's embedded
+//! the embedded, checksum-verified ones `pubid` vendors (see
+//! `/pins.yaml`), the resolver mappings are `pubid`'s embedded
 //! `data/resolver.json` table, and each load re-verifies the envelope's
 //! canonical sha256 through the parsanol engine.
 //!
@@ -63,7 +63,7 @@
 //!   `PargError::ParseWire` mirror): `{offset, line, column}` as
 //!   Integers plus the `expected` labels at that position
 //!
-//! The stdio binary lives in `src/main.rs` (`pubid-mcp`); the Workers
+//! The stdio binary lives in `src/bin/pubid-mcp.rs` (`pubid-mcp`); the Workers
 //! HTTP transport rides the resolution service (a later round).
 
 use rmcp::handler::server::wrapper::Parameters;
@@ -72,8 +72,8 @@ use rmcp::{schemars, tool, tool_handler, tool_router, ErrorData as McpError, Ser
 use serde::Deserialize;
 use serde_json::{json, Value};
 
-use pubid_core::conformance::{flavor_impl, implemented_flavors, Identifier};
-use pubid_core::{detect_identifier, resolve, ResolveError};
+use crate::conformance::{flavor_impl, implemented_flavors, Identifier};
+use crate::{detect_identifier, resolve, ResolveError};
 
 // ---------------------------------------------------------------------------
 // The tool parameter types (the JSON Schema carries the field docs)
@@ -148,16 +148,14 @@ fn urn_scheme(urn: &str) -> &'static str {
     }
 }
 
-/// The stable failure class of a pubid-core error (the wasm verdict
+/// The stable failure class of a `pubid` error (the wasm verdict
 /// classes).
-fn error_code(err: &pubid_core::Error) -> &'static str {
+fn error_code(err: &crate::Error) -> &'static str {
     match err {
-        pubid_core::Error::Artifact(_) | pubid_core::Error::Io(_) => "artifact",
-        pubid_core::Error::Parse(_) => "parse",
-        pubid_core::Error::MissingAttribute { .. } | pubid_core::Error::InvalidHash { .. } => {
-            "invalid"
-        }
-        pubid_core::Error::Corpus { .. } => "corpus",
+        crate::Error::Artifact(_) | crate::Error::Io(_) => "artifact",
+        crate::Error::Parse(_) => "parse",
+        crate::Error::MissingAttribute { .. } | crate::Error::InvalidHash { .. } => "invalid",
+        crate::Error::Corpus { .. } => "corpus",
         _ => "internal",
     }
 }
@@ -166,8 +164,8 @@ fn error_code(err: &pubid_core::Error) -> &'static str {
 /// names one: the `PargError::ParseWire` mirror. Integers per the gem
 /// #804 retention contract (`Errors::ParseError` carries an optional
 /// Integer position).
-fn failure_position(err: &pubid_core::Error) -> Option<Value> {
-    let pubid_core::Error::Parse(err) = err else {
+fn failure_position(err: &crate::Error) -> Option<Value> {
+    let crate::Error::Parse(err) = err else {
         return None;
     };
     match err {
@@ -191,8 +189,8 @@ fn failure_position(err: &pubid_core::Error) -> Option<Value> {
 /// attempt (the grammar that got furthest into the string), first in
 /// canonical flavor order on ties. `None` when no rejection carries a
 /// position (all rejections are semantic).
-fn deepest_failure(input: &str) -> Option<(String, pubid_core::Error)> {
-    let mut best: Option<(usize, String, pubid_core::Error)> = None;
+fn deepest_failure(input: &str) -> Option<(String, crate::Error)> {
+    let mut best: Option<(usize, String, crate::Error)> = None;
     for flavor in implemented_flavors() {
         let Some(impl_) = flavor_impl(flavor) else {
             continue;
@@ -267,7 +265,7 @@ fn tool_json(payload: Value) -> Result<CallToolResult, McpError> {
 
 /// The failure payload for a parse-path error, with the stable class
 /// and the engine position when one exists.
-fn parse_failure(input: &str, flavor: Option<String>, err: &pubid_core::Error) -> Value {
+fn parse_failure(input: &str, flavor: Option<String>, err: &crate::Error) -> Value {
     let mut payload = json!({
         "input": input,
         "flavor": flavor,
@@ -337,7 +335,7 @@ fn parse_input(input: &str, flavor: Option<&str>) -> Result<(String, Identifier)
 // The server
 // ---------------------------------------------------------------------------
 
-/// The pubid MCP server: the seven read-only tools over pubid-core.
+/// The pubid MCP server: the seven read-only tools over `pubid`.
 #[derive(Clone)]
 pub struct PubidMcpServer;
 
@@ -427,7 +425,7 @@ impl PubidMcpServer {
         &self,
         Parameters(params): Parameters<DetectParams>,
     ) -> Result<CallToolResult, McpError> {
-        let hits: Vec<String> = pubid_core::accepting_flavors(&params.input)
+        let hits: Vec<String> = crate::accepting_flavors(&params.input)
             .into_iter()
             .map(str::to_string)
             .collect();
@@ -504,7 +502,7 @@ impl PubidMcpServer {
         &self,
         Parameters(params): Parameters<ParseParams>,
     ) -> Result<CallToolResult, McpError> {
-        match pubid_core::graph::chain(&params.input, params.flavor.as_deref()) {
+        match crate::graph::chain(&params.input, params.flavor.as_deref()) {
             Ok(doc) => tool_json(json!({
                 "input": params.input,
                 "flavor": doc.flavor,
@@ -548,7 +546,7 @@ impl PubidMcpServer {
                     "human": doc.current.human,
                     "urn": doc.current.urn,
                 },
-                "graph_version": pubid_core::graph_version(),
+                "graph_version": crate::graph_version(),
             })),
             Err(ResolveError::UnknownFlavor { name }) => tool_error(json!({
                 "input": params.input,
@@ -674,7 +672,7 @@ impl PubidMcpServer {
 
 /// The invalid verdict payload: the error class plus the position when
 /// the grammar names one (Integers per the #804 retention contract).
-fn parse_failure_verdict(input: &str, flavor: &str, err: &pubid_core::Error) -> Value {
+fn parse_failure_verdict(input: &str, flavor: &str, err: &crate::Error) -> Value {
     let mut payload = json!({
         "input": input,
         "flavor": flavor,

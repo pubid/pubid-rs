@@ -1,18 +1,57 @@
 [package]
-name = "pubid-core"
-description = "Core PubID models: PARG-artifact parsing, flavors and the conformance checker"
+name = "pubid"
+description = "PubID: parse, detect, resolve and render standards identifiers (ISO, IEC, IEEE, NIST, BSI, ...) over checksummed PARG artifacts — the library, the `pubid` CLI and the `pubid-mcp` server"
+default-run = "pubid"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
 authors.workspace = true
-publish = false
+readme = "README.md"
+keywords = ["pubid", "standards", "identifier", "parser", "normalization"]
+categories = ["parser-implementations", "text-processing"]
+
+# One published crate (pubid/pubid-rs#49): `cargo add pubid` is the
+# library, `cargo install pubid` installs the `pubid` CLI (the default
+# `cli` feature), `cargo install pubid --features mcp` also installs the
+# `pubid-mcp` server. The support crates of the workspace (conformance,
+# differential, worker-resolver, pubid-wasm) stay unpublished.
 
 [dependencies]
 parsanol.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 yaml-rust2.workspace = true
+clap = { workspace = true, optional = true }
+rmcp = { workspace = true, optional = true }
+tokio = { workspace = true, optional = true }
 
 [dev-dependencies]
 proptest = "1.12"
+# The in-memory client the protocol tests drive the server through;
+# dev-only (the resolver keeps the client feature out of the release build).
+rmcp = { workspace = true, features = ["client"] }
+tokio-stream = "0.1"
+
+[features]
+default = ["cli"]
+cli = ["dep:clap"]
+mcp = ["dep:rmcp", "dep:tokio"]
+# The repository's maintenance tools (the graph-dataset extractor); never
+# part of an install.
+internal = []
+
+[[bin]]
+name = "pubid"
+path = "src/bin/pubid.rs"
+required-features = ["cli"]
+
+[[bin]]
+name = "pubid-mcp"
+path = "src/bin/pubid-mcp.rs"
+required-features = ["mcp"]
+
+[[bin]]
+name = "extract-graph"
+path = "src/bin/extract-graph.rs"
+required-features = ["internal"]
