@@ -1929,7 +1929,7 @@ impl NistBuilder {
                     _ => None,
                 });
             if let Some((name, text)) = &single_text {
-                if supp.capture(&name, &CastValue::Text(text.clone())) {
+                if supp.capture(name, &CastValue::Text(text.clone())) {
                     continue;
                 }
             }

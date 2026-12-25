@@ -253,7 +253,7 @@ fn attached_additional_text(text: &str) -> String {
 fn month_year_text(text: &str) -> bool {
     let digits = text.chars().filter(|c| c.is_ascii_digit()).count();
     let letters = text.chars().filter(|c| c.is_ascii_alphabetic()).count();
-    digits == 4 && letters >= 3 && letters <= 9 && text.len() == digits + letters
+    digits == 4 && (3..=9).contains(&letters) && text.len() == digits + letters
 }
 
 /// Whether the text is exactly four ASCII digits.
@@ -314,22 +314,17 @@ impl NistUpdate {
             return String::new();
         }
         let year_month = self.year_month();
-        if self.prefix == "dash" {
-            if year_month.is_empty() {
-                format!("-upd{}", self.number)
-            } else {
-                format!("-upd{}-{}", self.number, year_month)
-            }
-        } else if mr {
-            if year_month.is_empty() {
-                format!("-upd{}", self.number)
-            } else {
-                format!("-upd{}-{}", self.number, year_month)
-            }
-        } else if year_month.is_empty() {
-            format!("/Upd{}", self.number)
+        // The dash prefix (`-upd`) is the spelled form and the MR face; the
+        // slash (`/Upd`) is the short face of a parsed `/Upd`.
+        let head = if self.prefix == "dash" || mr {
+            "-upd"
         } else {
-            format!("/Upd{}-{}", self.number, year_month)
+            "/Upd"
+        };
+        if year_month.is_empty() {
+            format!("{head}{}", self.number)
+        } else {
+            format!("{head}{}-{}", self.number, year_month)
         }
     }
 
@@ -1771,7 +1766,7 @@ impl NistIdentifier {
         let tag = hash
             .get("_type")
             .and_then(Value::as_str)
-            .ok_or_else(|| crate::error::Error::MissingAttribute { capture: "_type" })?;
+            .ok_or(crate::error::Error::MissingAttribute { capture: "_type" })?;
         let kind =
             NistKind::from_type_tag(tag).ok_or_else(|| crate::error::Error::InvalidHash {
                 detail: format!("unknown nist type tag {tag:?}"),

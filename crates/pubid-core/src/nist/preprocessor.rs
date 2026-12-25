@@ -203,7 +203,7 @@ fn apply_update_codes(input: &str) -> String {
             ),
             UpdateCode::Pattern(pattern, replacement) => {
                 let regex = re(pattern);
-                gsub(&code, &regex, replacement)
+                gsub(&code, regex, replacement)
             }
         };
     }
