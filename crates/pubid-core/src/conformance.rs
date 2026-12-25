@@ -134,6 +134,11 @@ pub enum Identifier {
     /// A NIST identifier (the 21-class surface: the series classes, the
     /// supplement wrapper, the editable base, and the dated document).
     Nist(crate::nist::NistIdentifier),
+    /// A BSI identifier (the 30-class catalogue surface: the British
+    /// Standard series, the aerospace prefixes, the Flex forms, the
+    /// adopted norms, the national annex, the supplement/addendum
+    /// documents, the bundles, the sets and the consolidated editions).
+    Bsi(crate::bsi::BsiIdentifier),
 }
 
 impl Identifier {
@@ -174,6 +179,7 @@ impl Identifier {
             Identifier::Ieee(id) => id.to_hash(),
             Identifier::Itu(id) => id.to_hash(),
             Identifier::Nist(id) => id.to_hash(),
+            Identifier::Bsi(id) => id.to_hash(),
         }
     }
 
@@ -214,6 +220,7 @@ impl Identifier {
             Identifier::Ieee(id) => id.to_human(),
             Identifier::Itu(id) => id.to_human(),
             Identifier::Nist(id) => id.to_human(),
+            Identifier::Bsi(id) => id.to_human(),
         }
     }
 
@@ -254,6 +261,7 @@ impl Identifier {
             Identifier::Ieee(id) => Some(id.to_urn()),
             Identifier::Itu(id) => Some(id.to_urn()),
             Identifier::Nist(id) => Some(id.to_urn()),
+            Identifier::Bsi(id) => Some(id.to_urn()),
         }
     }
 
@@ -348,6 +356,9 @@ impl Identifier {
             _ if kind.starts_with("pubid:nist:") => Ok(Identifier::Nist(
                 crate::nist::NistIdentifier::from_hash(hash)?,
             )),
+            _ if kind.starts_with(crate::bsi::KIND_PREFIX) => {
+                Ok(Identifier::Bsi(crate::bsi::BsiIdentifier::from_hash(hash)?))
+            }
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -364,11 +375,29 @@ pub trait FlavorImpl: Sync {
     fn parse(&self, input: &str) -> Result<Identifier>;
 }
 
+/// The generated `parse` body: the row's own `entry` (a flavor that
+/// hands some inputs to another flavor's parser and returns that flavor's
+/// identifier), or the wrapped identifier-type parse.
+macro_rules! flavor_parse {
+    (entry = $entry:path, $variant:ident, $identifier:ty, $input:ident) => {
+        $entry($input)
+    };
+    ($variant:ident, $identifier:ty, $input:ident) => {
+        Ok(Identifier::$variant(<$identifier>::parse($input)?))
+    };
+}
+
 /// Macro: one `FlavorImpl` struct per flavor, the implemented-flavor
 /// table, and the name -> implementation lookup. Adding a flavor means
 /// adding its module and one row here.
+///
+/// A row may name the flavor's own parse entry (`entry = path`): when the
+/// reference hands some inputs to another flavor's parser and returns that
+/// flavor's identifier (the bsi bare adopted string), the entry is the
+/// whole parse, returning the [`Identifier`] itself instead of the
+/// wrapped flavor parse.
 macro_rules! flavor_impls {
-    ($( $name:literal => $struct_name:ident, $variant:ident, $identifier:ty ),* $(,)?) => {
+    ($( $name:literal => $struct_name:ident, $variant:ident, $identifier:ty $( , entry = $entry:path )? ),* $(,)?) => {
         $(
             #[doc = concat!("The ", $name, " flavor implementation.")]
             pub struct $struct_name;
@@ -379,7 +408,7 @@ macro_rules! flavor_impls {
                 }
 
                 fn parse(&self, input: &str) -> Result<Identifier> {
-                    Ok(Identifier::$variant(<$identifier>::parse(input)?))
+                    flavor_parse!($( entry = $entry, )? $variant, $identifier, input)
                 }
             }
         )*
@@ -434,6 +463,7 @@ flavor_impls!(
     "ieee" => IeeeImpl, Ieee, crate::ieee::IeeeIdentifier,
     "itu" => ItuImpl, Itu, crate::itu::ItuIdentifier,
     "nist" => NistImpl, Nist, crate::nist::NistIdentifier,
+    "bsi" => BsiImpl, Bsi, crate::bsi::BsiIdentifier, entry = crate::bsi::parse_entry,
 );
 
 // ---------------------------------------------------------------------------
@@ -832,6 +862,37 @@ vendored_corpora!(
         ("report.yaml", NIST_REPORT),
         ("special_publication.yaml", NIST_SPECIAL_PUBLICATION),
         ("technical_note.yaml", NIST_TECHNICAL_NOTE),
+    ],
+    "bsi" => [
+        ("_negative.yaml", BSI_NEGATIVE),
+        ("_status.yaml", BSI_STATUS),
+        ("addendum_document.yaml", BSI_ADDENDUM_DOCUMENT),
+        ("adopted_european_norm.yaml", BSI_ADOPTED_EUROPEAN_NORM),
+        ("adopted_international_standard.yaml", BSI_ADOPTED_INTERNATIONAL_STANDARD),
+        ("aerospace_standard.yaml", BSI_AEROSPACE_STANDARD),
+        ("british_standard.yaml", BSI_BRITISH_STANDARD),
+        ("bundled_identifier.yaml", BSI_BUNDLED_IDENTIFIER),
+        ("committee_document.yaml", BSI_COMMITTEE_DOCUMENT),
+        ("consolidated_identifier.yaml", BSI_CONSOLIDATED_IDENTIFIER),
+        ("detailed_specification.yaml", BSI_DETAILED_SPECIFICATION),
+        ("disc.yaml", BSI_DISC),
+        ("draft_document.yaml", BSI_DRAFT_DOCUMENT),
+        ("expert_commentary.yaml", BSI_EXPERT_COMMENTARY),
+        ("explanatory_supplement.yaml", BSI_EXPLANATORY_SUPPLEMENT),
+        ("flex.yaml", BSI_FLEX),
+        ("index.yaml", BSI_INDEX),
+        ("method.yaml", BSI_METHOD),
+        ("national_annex.yaml", BSI_NATIONAL_ANNEX),
+        ("publicly_available_specification.yaml", BSI_PUBLICLY_AVAILABLE_SPECIFICATION),
+        ("published_document.yaml", BSI_PUBLISHED_DOCUMENT),
+        ("section.yaml", BSI_SECTION),
+        ("set.yaml", BSI_SET),
+        ("standalone_amendment.yaml", BSI_STANDALONE_AMENDMENT),
+        ("supplement_document.yaml", BSI_SUPPLEMENT_DOCUMENT),
+        ("supplementary_index.yaml", BSI_SUPPLEMENTARY_INDEX),
+        ("technical_specification.yaml", BSI_TECHNICAL_SPECIFICATION),
+        ("test_method.yaml", BSI_TEST_METHOD),
+        ("value_added_publication.yaml", BSI_VALUE_ADDED_PUBLICATION),
     ],
 );
 
