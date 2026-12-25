@@ -59,15 +59,14 @@ pub mod preprocessor;
 
 use serde_json::Value;
 
+use crate::artifact::nist_artifact;
+use crate::error::{Error, Result};
 pub use builder::{artifact_to_tree, NistBuilder, NistFailure, Tree};
 pub use model::{
     NistCode, NistEdition, NistIdentifier, NistKind, NistPart, NistStage, NistSupplement,
     NistUpdate, SP_SUBSERIES,
 };
 pub use preprocessor::{preprocess, Preprocessed};
-use crate::artifact::nist_artifact;
-use crate::error::{Error, Result};
-
 
 /// The compiled-pattern cache: the reference builds a handful of fixed
 /// regexes per call site; compiling them on every row is the difference
@@ -112,7 +111,11 @@ fn parse_impl(input: &str) -> std::result::Result<NistIdentifier, NistFailure> {
     // preprocessor runs first and would swallow it — strip before it.
     let (stripped, all_parts) = match input.find("(all parts)") {
         Some(position) => (
-            format!("{}{}", &input[..position], &input[position + "(all parts)".len()..]),
+            format!(
+                "{}{}",
+                &input[..position],
+                &input[position + "(all parts)".len()..]
+            ),
             true,
         ),
         None => (input.to_string(), false),
@@ -695,7 +698,10 @@ mod tests {
 
     #[test]
     fn rejected_input_is_an_error() {
-        assert!(parse("NIST").is_err(), "a bare publisher is not an identifier");
+        assert!(
+            parse("NIST").is_err(),
+            "a bare publisher is not an identifier"
+        );
         assert!(parse("zzqx-nonsense-9714").is_err());
     }
 }

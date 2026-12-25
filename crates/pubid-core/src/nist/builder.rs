@@ -164,11 +164,7 @@ fn extract_embedded_edition_with_year(hash: &mut Tree) {
                 hash.insert("second_number".to_string(), captures[1].to_string().into());
                 hash.insert(
                     "edition_with_year".to_string(),
-                    edition_value(
-                        &captures[2].to_lowercase(),
-                        &captures[3],
-                        None,
-                    ),
+                    edition_value(&captures[2].to_lowercase(), &captures[3], None),
                 );
             }
         }
@@ -230,7 +226,11 @@ fn split_second_number_edition_year(hash: &mut Tree) {
         hash.insert("second_number".to_string(), second.into());
     }
     let four_digits = re(r"^\d{4}$");
-    if is_handbook && dash_year.as_deref().is_some_and(|y| four_digits.is_match(y)) {
+    if is_handbook
+        && dash_year
+            .as_deref()
+            .is_some_and(|y| four_digits.is_match(y))
+    {
         hash.insert(
             "edition_from_year".to_string(),
             edition_value("e", dash_year.as_deref().unwrap_or_default(), None),
@@ -299,14 +299,8 @@ fn disambiguate_ir_compound_vs_edition(hash: &mut Tree) {
     let is_valid_year = (VALID_YEAR_MIN..=VALID_YEAR_MAX).contains(&year);
     let has_embedded_edition = hash.contains_key("edition_e");
     if is_valid_year && !has_embedded_edition {
-        hash.insert(
-            "first_number".to_string(),
-            Value::String(first_num.clone()),
-        );
-        hash.insert(
-            "edition".to_string(),
-            edition_value("e", &dash_year, None),
-        );
+        hash.insert("first_number".to_string(), Value::String(first_num.clone()));
+        hash.insert("edition".to_string(), edition_value("e", &dash_year, None));
     } else {
         hash.insert(
             "first_number".to_string(),
@@ -324,9 +318,7 @@ fn disambiguate_dash_year(hash: &mut Tree) {
     let Some(first) = hash.get("first_number").and_then(s) else {
         return;
     };
-    if re(r"^[0-9]+[a-zA-Z]\d+$")
-        .is_match(&first)
-    {
+    if re(r"^[0-9]+[a-zA-Z]\d+$").is_match(&first) {
         return;
     }
     let Some(dash_year) = hash
@@ -395,7 +387,9 @@ pub(super) fn month_number(month: &str) -> Option<u32> {
 
 /// `Caster#month_name_to_number`: 1 when unrecognized.
 fn month_name_to_number(month: &str) -> u32 {
-    month_number(month).filter(|number| *number > 0).unwrap_or(1)
+    month_number(month)
+        .filter(|number| *number > 0)
+        .unwrap_or(1)
 }
 
 // ---------------------------------------------------------------------------
@@ -412,8 +406,9 @@ fn kind_for_series(series: &str) -> NistKind {
         "HB" | "NIST HB" | "NBS HB" => NistKind::Handbook,
         "TN" | "NIST TN" | "NBS TN" => NistKind::TechnicalNote,
         "CIRC" | "NBS CIRC" | "LCIRC" => NistKind::Circular,
-        "CRPL" | "NBS CRPL" | "CRPL-F-A" | "CRPL-F-B" | "NBS CRPL-F-A"
-        | "NBS CRPL-F-B" => NistKind::CrplReport,
+        "CRPL" | "NBS CRPL" | "CRPL-F-A" | "CRPL-F-B" | "NBS CRPL-F-A" | "NBS CRPL-F-B" => {
+            NistKind::CrplReport
+        }
         "RPT" | "NBS RPT" => NistKind::Report,
         "MONO" | "NBS MONO" | "NIST MONO" => NistKind::Monograph,
         "MP" | "NBS MP" => NistKind::MiscellaneousPublication,
@@ -431,9 +426,14 @@ fn kind_for_series(series: &str) -> NistKind {
 /// Whether the parsed hash carries a supplement indicator (`Router
 /// #has_supplement?`).
 fn has_supplement(hash: &Tree) -> bool {
-    ["supplement", "supplement_date_range", "supplement_date", "supplement_slash_year"]
-        .iter()
-        .any(|key| hash.contains_key(*key))
+    [
+        "supplement",
+        "supplement_date_range",
+        "supplement_date",
+        "supplement_slash_year",
+    ]
+    .iter()
+    .any(|key| hash.contains_key(*key))
 }
 
 /// `Router#locate_identifier_klass`.
@@ -654,7 +654,10 @@ fn cast(key: &str, value: &Value, hash: &Tree, policy: SeriesPolicy, mr: bool) -
             let node = node(value)?;
             Cast::pairs(vec![
                 ("date_year", Text(at(node, "date_year").unwrap_or_default())),
-                ("date_month", Text(at(node, "date_month").unwrap_or_default())),
+                (
+                    "date_month",
+                    Text(at(node, "date_month").unwrap_or_default()),
+                ),
                 ("date_day", Text(at(node, "date_day").unwrap_or_default())),
             ])
         }
@@ -676,14 +679,20 @@ fn cast(key: &str, value: &Value, hash: &Tree, policy: SeriesPolicy, mr: bool) -
                 None => Cast::pair("series", Code(folded)),
             }
         }
-        "volume_number" => s(value).map(|_| Cast::pair("volume", Volume(s(value).unwrap())).unwrap()),
-        "issue_number" => s(value).map(|text| Cast::pair("part", Part(NistPart::new("n", text))).unwrap()),
+        "volume_number" => {
+            s(value).map(|_| Cast::pair("volume", Volume(s(value).unwrap())).unwrap())
+        }
+        "issue_number" => {
+            s(value).map(|text| Cast::pair("part", Part(NistPart::new("n", text))).unwrap())
+        }
         "part_number" => s(value).map(|text| Cast::pair("part_number", Text(text)).unwrap()),
         "letter_number" => {
             let inner = node(value)?;
             cast_letter_number(inner, policy)
         }
-        "fips_part" => s(value).map(|text| Cast::pair("part", Part(NistPart::new("pt", text))).unwrap()),
+        "fips_part" => {
+            s(value).map(|text| Cast::pair("part", Part(NistPart::new("pt", text))).unwrap())
+        }
         "owmwp_date_number" => {
             let outer = node(value)?;
             let inner = outer
@@ -811,9 +820,15 @@ fn cast(key: &str, value: &Value, hash: &Tree, policy: SeriesPolicy, mr: bool) -
             }
         }
         "revision_month" => s(value).map(|text| Cast::pair("revision_month", Text(text)).unwrap()),
-        "edition_year_separate" => s(value).map(|text| Cast::pair("edition_year_separate", Text(text)).unwrap()),
-        "historical_month" => s(value).map(|text| Cast::pair("historical_month", Text(text)).unwrap()),
-        "historical_year" => s(value).map(|text| Cast::pair("historical_year", Text(text)).unwrap()),
+        "edition_year_separate" => {
+            s(value).map(|text| Cast::pair("edition_year_separate", Text(text)).unwrap())
+        }
+        "historical_month" => {
+            s(value).map(|text| Cast::pair("historical_month", Text(text)).unwrap())
+        }
+        "historical_year" => {
+            s(value).map(|text| Cast::pair("historical_year", Text(text)).unwrap())
+        }
         "supplement_year" => s(value).map(|text| Cast::pair("supplement", Text(text)).unwrap()),
         "supplement" => {
             if value.is_array() && value.as_array().is_some_and(Vec::is_empty) {
@@ -825,7 +840,8 @@ fn cast(key: &str, value: &Value, hash: &Tree, policy: SeriesPolicy, mr: bool) -
         }
         "supplement_date_range" => {
             let inner = node(value)?;
-            let start = fused_month_year(at(inner, "supp_month_start"), at(inner, "supp_year_start"));
+            let start =
+                fused_month_year(at(inner, "supp_month_start"), at(inner, "supp_year_start"));
             let end = fused_month_year(at(inner, "supp_month_end"), at(inner, "supp_year_end"));
             Cast::pairs(vec![
                 ("supplement_date_range_start", Text(start)),
@@ -837,7 +853,9 @@ fn cast(key: &str, value: &Value, hash: &Tree, policy: SeriesPolicy, mr: bool) -
             let month = at(inner, "supp_month");
             let year = at(inner, "supp_year");
             match (month, year) {
-                (Some(month), Some(year)) => Cast::pair("supplement", Text(format!("{month}{year}"))),
+                (Some(month), Some(year)) => {
+                    Cast::pair("supplement", Text(format!("{month}{year}")))
+                }
                 _ => Cast::none(),
             }
         }
@@ -875,8 +893,11 @@ fn cast(key: &str, value: &Value, hash: &Tree, policy: SeriesPolicy, mr: bool) -
             Cast::pair(
                 "edition",
                 Edition(
-                    NistEdition::new("r", at(inner, "edition_id")?)
-                        .with_additional_text(at(inner, "edition_letter").unwrap_or_default().to_lowercase()),
+                    NistEdition::new("r", at(inner, "edition_id")?).with_additional_text(
+                        at(inner, "edition_letter")
+                            .unwrap_or_default()
+                            .to_lowercase(),
+                    ),
                 ),
             )
         }
@@ -884,12 +905,18 @@ fn cast(key: &str, value: &Value, hash: &Tree, policy: SeriesPolicy, mr: bool) -
             let inner = node(value)?;
             Cast::pair(
                 "edition",
-                Edition(NistEdition::new("r", at(inner, "edition_letter")?.to_lowercase())),
+                Edition(NistEdition::new(
+                    "r",
+                    at(inner, "edition_letter")?.to_lowercase(),
+                )),
             )
         }
         "edition_historical" => {
             let inner = node(value)?;
-            Cast::pair("edition", Edition(NistEdition::new("-", at(inner, "edition_id")?)))
+            Cast::pair(
+                "edition",
+                Edition(NistEdition::new("-", at(inner, "edition_id")?)),
+            )
         }
         "edition_r_with_space_letter" | "edition_r_no_space_letter" => {
             let inner = node(value)?;
@@ -959,7 +986,9 @@ fn cast(key: &str, value: &Value, hash: &Tree, policy: SeriesPolicy, mr: bool) -
                 Cast::pair("addendum_number", Text(text))
             }
         }
-        "addendum_number" => s(value).map(|text| Cast::pair("addendum_number", Text(text)).unwrap()),
+        "addendum_number" => {
+            s(value).map(|text| Cast::pair("addendum_number", Text(text)).unwrap())
+        }
         "addendum_marker" => Cast::none(),
         "supplement_suffix" => s(value).map(|text| Cast::pair("supplement", Text(text)).unwrap()),
         "date" => {
@@ -968,10 +997,14 @@ fn cast(key: &str, value: &Value, hash: &Tree, policy: SeriesPolicy, mr: bool) -
             let year = at(inner, "date_year");
             // A month word plus a year is the historical edition format.
             if let (Some(month), Some(year)) = (month, year) {
-                if !inner.contains_key("date_day") && month.chars().all(|c| c.is_ascii_alphabetic()) {
+                if !inner.contains_key("date_day") && month.chars().all(|c| c.is_ascii_alphabetic())
+                {
                     return Cast::pair(
                         "edition",
-                        Edition(NistEdition::new("-", "").with_additional_text(format!("{month}{year}"))),
+                        Edition(
+                            NistEdition::new("-", "")
+                                .with_additional_text(format!("{month}{year}")),
+                        ),
                     );
                 }
             }
@@ -1013,7 +1046,10 @@ fn cast_letter_number(value: &Map<String, Value>, policy: SeriesPolicy) -> Optio
         if letter.is_empty() {
             return None;
         }
-        return Cast::pair("part", CastValue::Part(NistPart::new("n", letter.to_uppercase())));
+        return Cast::pair(
+            "part",
+            CastValue::Part(NistPart::new("n", letter.to_uppercase())),
+        );
     }
     let full = combine_letter_suffix(value);
     if full.is_empty() {
@@ -1023,11 +1059,17 @@ fn cast_letter_number(value: &Map<String, Value>, policy: SeriesPolicy) -> Optio
         // IR keeps `R` / `Ur` for its compound-number handler; MONO and
         // NCSTAR keep any letter in the number.
         SeriesPolicy::Ir if full == "R" || full == "Ur" => Some(Cast {
-            assignments: vec![("letter_number".to_string(), CastValue::Raw(letter_number_with(value, &full)))],
+            assignments: vec![(
+                "letter_number".to_string(),
+                CastValue::Raw(letter_number_with(value, &full)),
+            )],
         }),
         SeriesPolicy::Ir => letter_part(&full),
         SeriesPolicy::Mono | SeriesPolicy::Ncstar => Some(Cast {
-            assignments: vec![("letter_number".to_string(), CastValue::Raw(letter_number_with(value, &full)))],
+            assignments: vec![(
+                "letter_number".to_string(),
+                CastValue::Raw(letter_number_with(value, &full)),
+            )],
         }),
         _ => letter_part(&full),
     }
@@ -1036,7 +1078,10 @@ fn cast_letter_number(value: &Map<String, Value>, policy: SeriesPolicy) -> Optio
 /// A `letter_number` subtree with the combined suffix written back.
 fn letter_number_with(value: &Map<String, Value>, suffix: &str) -> Value {
     let mut out = value.clone();
-    out.insert("letter_suffix".to_string(), Value::String(suffix.to_string()));
+    out.insert(
+        "letter_suffix".to_string(),
+        Value::String(suffix.to_string()),
+    );
     Value::Object(out)
 }
 
@@ -1052,7 +1097,10 @@ fn cast_revision(value: &Value) -> Option<Cast> {
     if let Some(inner) = node(value) {
         if inner.contains_key("revision_prefix") {
             let prefix = raw_at(inner, "revision_prefix").unwrap_or_default();
-            let mut id = at(inner, "revision_id").unwrap_or_default().trim().to_string();
+            let mut id = at(inner, "revision_id")
+                .unwrap_or_default()
+                .trim()
+                .to_string();
             let digits = re(r"^(\d+[a-z]?)$");
             if id.is_empty() || id == "r" || id == "R" {
                 id = "1".to_string();
@@ -1108,7 +1156,8 @@ fn cast_edition_year(value: &Value, hash: &Tree, policy: SeriesPolicy) -> Option
             (
                 "edition",
                 CastValue::Edition(
-                    NistEdition::new("-", "").with_additional_text(format!("{month_str}{year_value}")),
+                    NistEdition::new("-", "")
+                        .with_additional_text(format!("{month_str}{year_value}")),
                 ),
             ),
             ("edition_year", CastValue::Text(year_value)),
@@ -1124,7 +1173,10 @@ fn cast_edition_year(value: &Value, hash: &Tree, policy: SeriesPolicy) -> Option
         }
     }
     Cast::pairs(vec![
-        ("edition", CastValue::Edition(NistEdition::new("e", edition_id))),
+        (
+            "edition",
+            CastValue::Edition(NistEdition::new("e", edition_id)),
+        ),
         ("edition_year", CastValue::Text(year_value)),
     ])
 }
@@ -1153,7 +1205,10 @@ fn cast_number(
                 ),
                 (
                     "edition",
-                    Edition(NistEdition::new("e", at(owmwp, "owmwp_year").unwrap_or_default())),
+                    Edition(NistEdition::new(
+                        "e",
+                        at(owmwp, "owmwp_year").unwrap_or_default(),
+                    )),
                 ),
             ]);
         }
@@ -1166,7 +1221,10 @@ fn cast_number(
             if let Some(simple) = inner.get("revision_simple").and_then(node) {
                 return Cast::pair(
                     "edition",
-                    Edition(NistEdition::new("r", at(simple, "edition_id").unwrap_or_default())),
+                    Edition(NistEdition::new(
+                        "r",
+                        at(simple, "edition_id").unwrap_or_default(),
+                    )),
                 );
             }
             if let Some(revision) = inner.get("revision_letter").and_then(node) {
@@ -1188,7 +1246,10 @@ fn cast_number(
                     ("first_number", Code(at(data, "number").unwrap_or_default())),
                     (
                         "edition",
-                        Edition(NistEdition::new("rv", at(data, "revision_year").unwrap_or_default())),
+                        Edition(NistEdition::new(
+                            "rv",
+                            at(data, "revision_year").unwrap_or_default(),
+                        )),
                     ),
                 ]);
             }
@@ -1197,11 +1258,17 @@ fn cast_number(
                     ("first_number", Code(at(data, "number").unwrap_or_default())),
                     (
                         "part",
-                        Part(NistPart::new("", at(data, "letter_suffix").unwrap_or_default().to_uppercase())),
+                        Part(NistPart::new(
+                            "",
+                            at(data, "letter_suffix").unwrap_or_default().to_uppercase(),
+                        )),
                     ),
                     (
                         "edition",
-                        Edition(NistEdition::new("r", at(data, "revision_id").unwrap_or_default())),
+                        Edition(NistEdition::new(
+                            "r",
+                            at(data, "revision_id").unwrap_or_default(),
+                        )),
                     ),
                 ]);
             }
@@ -1211,8 +1278,14 @@ fn cast_number(
                     .trim()
                     .to_lowercase();
                 return Cast::pairs(vec![
-                    ("first_number", Code(at(inner, "number").unwrap_or_default())),
-                    ("translation_component", Translation(normalize_translation(&language))),
+                    (
+                        "first_number",
+                        Code(at(inner, "number").unwrap_or_default()),
+                    ),
+                    (
+                        "translation_component",
+                        Translation(normalize_translation(&language)),
+                    ),
                 ]);
             }
             if inner.contains_key("number")
@@ -1220,9 +1293,15 @@ fn cast_number(
                 && inner.contains_key("edition_year")
             {
                 return Cast::pairs(vec![
-                    ("first_number", Code(at(inner, "number").unwrap_or_default())),
+                    (
+                        "first_number",
+                        Code(at(inner, "number").unwrap_or_default()),
+                    ),
                     ("part", Part(NistPart::new("pt", at(inner, "part_number")?))),
-                    ("edition", Edition(NistEdition::new("e", at(inner, "edition_year")?))),
+                    (
+                        "edition",
+                        Edition(NistEdition::new("e", at(inner, "edition_year")?)),
+                    ),
                 ]);
             }
             if let Some(data) = inner.get("number_with_volume").and_then(node) {
@@ -1237,14 +1316,23 @@ fn cast_number(
         // `800-57pt1r4`: a hash carrying its own first number.
         if !first && inner.contains_key("first_number") {
             return Cast::pairs(vec![
-                ("first_number", Code(at(inner, "first_number").unwrap_or_default())),
+                (
+                    "first_number",
+                    Code(at(inner, "first_number").unwrap_or_default()),
+                ),
                 (
                     "part",
-                    Part(NistPart::new("", at(inner, "part_value").unwrap_or_default())),
+                    Part(NistPart::new(
+                        "",
+                        at(inner, "part_value").unwrap_or_default(),
+                    )),
                 ),
                 (
                     "edition",
-                    Edition(NistEdition::new("r", at(inner, "revision_value").unwrap_or_default())),
+                    Edition(NistEdition::new(
+                        "r",
+                        at(inner, "revision_value").unwrap_or_default(),
+                    )),
                 ),
             ]);
         }
@@ -1262,7 +1350,11 @@ fn cast_number(
     let part_revision = re(r"^(.+?)pt(\d+)r(\d+[a-z]?)$");
     let part = re(r"^(.+?)pt(\d+)$");
     if let Some(captures) = part_revision.captures(&text) {
-        let key = if first { "first_number" } else { "second_number" };
+        let key = if first {
+            "first_number"
+        } else {
+            "second_number"
+        };
         return Cast::pairs(vec![
             (key, Code(captures[1].to_string())),
             ("part", Part(NistPart::new("pt", &captures[2]))),
@@ -1270,7 +1362,11 @@ fn cast_number(
         ]);
     }
     if let Some(captures) = part.captures(&text) {
-        let key = if first { "first_number" } else { "second_number" };
+        let key = if first {
+            "first_number"
+        } else {
+            "second_number"
+        };
         return Cast::pairs(vec![
             (key, Code(captures[1].to_string())),
             ("part", Part(NistPart::new("pt", &captures[2]))),
@@ -1280,14 +1376,22 @@ fn cast_number(
     // A volume suffix (`539v10`).
     let volume = re(r"^(\d+)v(\d+)$");
     if let Some(captures) = volume.captures(&text) {
-        let key = if first { "first_number" } else { "second_number" };
+        let key = if first {
+            "first_number"
+        } else {
+            "second_number"
+        };
         return Cast::pairs(vec![
             (key, Code(captures[1].to_string())),
             ("volume", Volume(captures[2].to_string())),
         ]);
     }
 
-    let key = if first { "first_number" } else { "second_number" };
+    let key = if first {
+        "first_number"
+    } else {
+        "second_number"
+    };
     // The revision patterns, in the reference's order.
     static REVISION_PATTERNS: LazyLock<Vec<Regex>> = LazyLock::new(|| {
         vec![
@@ -1345,7 +1449,11 @@ fn cast_number(
     let bare_r = re(r"(?i)^(.+?)(r)$");
     if let Some(captures) = bare_r.captures(&text) {
         let head = &captures[1];
-        if !head.chars().next_back().is_some_and(|c| c.is_ascii_alphabetic()) {
+        if !head
+            .chars()
+            .next_back()
+            .is_some_and(|c| c.is_ascii_alphabetic())
+        {
             return Cast::pairs(vec![
                 (key, Code(head.to_string())),
                 ("edition", Edition(NistEdition::new("r", "1"))),
@@ -1402,8 +1510,7 @@ fn first_number_cast(text: &str, hash: &Tree) -> Option<Cast> {
     }
 
     // The historical month+year edition (`-April1909`).
-    if let (Some(month), Some(year)) = (at(hash, "historical_month"), at(hash, "historical_year"))
-    {
+    if let (Some(month), Some(year)) = (at(hash, "historical_month"), at(hash, "historical_year")) {
         let only_digits = re(r"^\d+$");
         let edition = NistEdition::new("-", "").with_additional_text(format!("{month}{year}"));
         if only_digits.is_match(text) {
@@ -1442,7 +1549,8 @@ fn first_number_cast(text: &str, hash: &Tree) -> Option<Cast> {
             (
                 "edition",
                 Edition(
-                    NistEdition::new("e", &captures[2]).with_additional_text(captures[3].to_string()),
+                    NistEdition::new("e", &captures[2])
+                        .with_additional_text(captures[3].to_string()),
                 ),
             ),
         ]);
@@ -1489,13 +1597,13 @@ fn first_number_cast(text: &str, hash: &Tree) -> Option<Cast> {
             (
                 "edition",
                 Edition(
-                    NistEdition::new("e", &captures[2]).with_additional_text(captures[3].to_string()),
+                    NistEdition::new("e", &captures[2])
+                        .with_additional_text(captures[3].to_string()),
                 ),
             ),
         ]);
     }
-    let revision_month_year =
-        re(r"^(\d+)e(\d+)(rev.+)$");
+    let revision_month_year = re(r"^(\d+)e(\d+)(rev.+)$");
     if let Some(captures) = revision_month_year.captures(text) {
         let additional = captures[3][3..].to_string();
         return Cast::pairs(vec![
@@ -1507,8 +1615,7 @@ fn first_number_cast(text: &str, hash: &Tree) -> Option<Cast> {
         ]);
     }
     // Supplements with a month+year, a year, or a dash-year.
-    let supp_month_year =
-        re(r"^(\d+)supp([A-Za-z]{3,9})(\d{4})$");
+    let supp_month_year = re(r"^(\d+)supp([A-Za-z]{3,9})(\d{4})$");
     if let Some(captures) = supp_month_year.captures(text) {
         return Cast::pairs(vec![
             ("first_number", Code(captures[1].to_string())),
@@ -1583,15 +1690,48 @@ impl SupplementSignals {
 /// .attributes.key?` gate — an undeclared key is silently skipped).
 fn attribute_declared(key: &str) -> bool {
     match key {
-        "publisher" | "series" | "subseries" | "number" | "edition" | "volume" | "part"
-        | "stage" | "version_component" | "update_component" | "translation_component"
-        | "issue_number" | "parsed_format" | "publisher_was_parsed" | "supplement" | "errata"
-        | "index" | "insert" | "section" | "appendix" | "translation" | "draft" | "draft_number"
-        | "edition_year" | "version" | "update" | "year" | "addendum" | "addendum_number"
-        | "revised_date" | "range_notation" | "prefix" | "date_year" | "date_month"
-        | "date_day" | "dated_seq" | "supplement_date_range_start"
-        | "supplement_date_range_end" | "implicit_supplement" | "base"
-        | "revision_year" | "revision_month" => true,
+        "publisher"
+        | "series"
+        | "subseries"
+        | "number"
+        | "edition"
+        | "volume"
+        | "part"
+        | "stage"
+        | "version_component"
+        | "update_component"
+        | "translation_component"
+        | "issue_number"
+        | "parsed_format"
+        | "publisher_was_parsed"
+        | "supplement"
+        | "errata"
+        | "index"
+        | "insert"
+        | "section"
+        | "appendix"
+        | "translation"
+        | "draft"
+        | "draft_number"
+        | "edition_year"
+        | "version"
+        | "update"
+        | "year"
+        | "addendum"
+        | "addendum_number"
+        | "revised_date"
+        | "range_notation"
+        | "prefix"
+        | "date_year"
+        | "date_month"
+        | "date_day"
+        | "dated_seq"
+        | "supplement_date_range_start"
+        | "supplement_date_range_end"
+        | "implicit_supplement"
+        | "base"
+        | "revision_year"
+        | "revision_month" => true,
         other => {
             let _ = other;
             false
@@ -1677,9 +1817,7 @@ impl NistBuilder {
         let mut letter_suffix_part: Option<NistPart> = None;
         let mut edition_from_dash_year: Option<NistEdition> = None;
         if let Some(first) = hash.get("first_number").and_then(s) {
-            if let Some(captures) = re(r"^([0-9]+)([a-zA-Z])$")
-                .captures(&first)
-            {
+            if let Some(captures) = re(r"^([0-9]+)([a-zA-Z])$").captures(&first) {
                 if let Some(dash_year) = hash
                     .get("edition_dash_year")
                     .and_then(|value| node(value))
@@ -1697,13 +1835,9 @@ impl NistBuilder {
         // An edition embedded in the second number (`53e5`).
         let mut edition_from_embedded: Option<NistEdition> = None;
         if let Some(second) = hash.get("second_number").and_then(s) {
-            if let Some(captures) = re(r"^(\d+)([a-zA-Z])(\d+)$")
-                .captures(&second)
-            {
-                edition_from_embedded = Some(NistEdition::new(
-                    &captures[2],
-                    captures[3].to_string(),
-                ));
+            if let Some(captures) = re(r"^(\d+)([a-zA-Z])(\d+)$").captures(&second) {
+                edition_from_embedded =
+                    Some(NistEdition::new(&captures[2], captures[3].to_string()));
                 hash.insert("second_number".to_string(), captures[1].to_string().into());
             }
         }
@@ -1744,10 +1878,7 @@ impl NistBuilder {
         }
         // The n+UPPERCASE annex part (`NCSTAR 1nA`).
         if let Some(letter) = hash.get("n_letter_part").and_then(s) {
-            let letter = letter
-                .strip_prefix('n')
-                .unwrap_or(&letter)
-                .to_uppercase();
+            let letter = letter.strip_prefix('n').unwrap_or(&letter).to_uppercase();
             identifier.part = Some(NistPart::new("n", letter));
         }
         if let Some(edition) = edition_from_dash_year {
@@ -1967,26 +2098,37 @@ impl NistBuilder {
 
         // Fold the accumulated supplement signals into the one component.
         if supp.present || supp.has_revision {
-            identifier.supplement = Some(if supp.range_start.is_some() || supp.range_end.is_some() {
-                let mut component = NistSupplement::default();
-                let fused = re(r"^([A-Za-z]{3,9})?(\d{4})$");
-                if let Some(start) = supp.range_start.as_deref() {
-                    if let Some(captures) = fused.captures(start) {
-                        component.month = captures.get(1).map(|m| m.as_str()).unwrap_or_default().to_string();
-                        component.year = captures[2].to_string();
+            identifier.supplement =
+                Some(if supp.range_start.is_some() || supp.range_end.is_some() {
+                    let mut component = NistSupplement::default();
+                    let fused = re(r"^([A-Za-z]{3,9})?(\d{4})$");
+                    if let Some(start) = supp.range_start.as_deref() {
+                        if let Some(captures) = fused.captures(start) {
+                            component.month = captures
+                                .get(1)
+                                .map(|m| m.as_str())
+                                .unwrap_or_default()
+                                .to_string();
+                            component.year = captures[2].to_string();
+                        }
                     }
-                }
-                if let Some(end) = supp.range_end.as_deref() {
-                    if let Some(captures) = fused.captures(end) {
-                        component.month_end =
-                            captures.get(1).map(|m| m.as_str()).unwrap_or_default().to_string();
-                        component.year_end = captures[2].to_string();
+                    if let Some(end) = supp.range_end.as_deref() {
+                        if let Some(captures) = fused.captures(end) {
+                            component.month_end = captures
+                                .get(1)
+                                .map(|m| m.as_str())
+                                .unwrap_or_default()
+                                .to_string();
+                            component.year_end = captures[2].to_string();
+                        }
                     }
-                }
-                component
-            } else {
-                NistSupplement::from_raw(supp.value.as_deref().unwrap_or_default(), supp.has_revision)
-            });
+                    component
+                } else {
+                    NistSupplement::from_raw(
+                        supp.value.as_deref().unwrap_or_default(),
+                        supp.has_revision,
+                    )
+                });
         }
 
         // TN's dash-prefix update with no year takes the default Feb-2021
@@ -1994,12 +2136,8 @@ impl NistBuilder {
         if identifier.kind == NistKind::TechnicalNote {
             if let Some(update) = &identifier.update_component {
                 if update.prefix == "dash" && update.year.is_empty() {
-                    let defaulted = NistUpdate::new(
-                        update.number.clone(),
-                        "2021",
-                        "slash",
-                    )
-                    .with_month("02");
+                    let defaulted =
+                        NistUpdate::new(update.number.clone(), "2021", "slash").with_month("02");
                     identifier.update_component = Some(defaulted.clone());
                     identifier.update = Some(defaulted);
                 }
@@ -2041,14 +2179,9 @@ impl NistBuilder {
             let mut identifier = self.build(&base, false)?;
             let mut component = NistSupplement::default();
             let fused = re(r"^([A-Za-z]{3,9})?(\d{4})$");
-            let start = fused_month_year(
-                at(range, "supp_month_start"),
-                at(range, "supp_year_start"),
-            );
-            let end = fused_month_year(
-                at(range, "supp_month_end"),
-                at(range, "supp_year_end"),
-            );
+            let start =
+                fused_month_year(at(range, "supp_month_start"), at(range, "supp_year_start"));
+            let end = fused_month_year(at(range, "supp_month_end"), at(range, "supp_year_end"));
             if let Some(captures) = fused.captures(&start) {
                 component.month = captures
                     .get(1)
@@ -2112,9 +2245,9 @@ impl NistBuilder {
             .unwrap_or_default();
         let letter_suffix = at(base_portion, "letter_suffix").map(|letter| letter.to_uppercase());
         let publisher_value = match hash.get("circ_series").and_then(node) {
-            Some(inner) => at(inner, "series").filter(|series| series.contains(' ')).and_then(
-                |series| series.split(' ').next().map(str::to_string),
-            ),
+            Some(inner) => at(inner, "series")
+                .filter(|series| series.contains(' '))
+                .and_then(|series| series.split(' ').next().map(str::to_string)),
             None => None,
         };
         let has_edition = base_portion.contains_key("edition_number");
@@ -2124,8 +2257,10 @@ impl NistBuilder {
             base_number_with_suffix.push_str(letter);
         }
         if has_edition {
-            base_number_with_suffix
-                .push_str(&format!("e{}", at(base_portion, "edition_number").unwrap_or_default()));
+            base_number_with_suffix.push_str(&format!(
+                "e{}",
+                at(base_portion, "edition_number").unwrap_or_default()
+            ));
         }
 
         let mut base = Tree::new();
@@ -2162,14 +2297,9 @@ impl NistBuilder {
 
         // A date-range supplement carries no base document.
         if let Some(range) = hash.get("supplement_date_range").and_then(node) {
-            let start = fused_month_year(
-                at(range, "supp_month_start"),
-                at(range, "supp_year_start"),
-            );
-            let end = fused_month_year(
-                at(range, "supp_month_end"),
-                at(range, "supp_year_end"),
-            );
+            let start =
+                fused_month_year(at(range, "supp_month_start"), at(range, "supp_year_start"));
+            let end = fused_month_year(at(range, "supp_month_end"), at(range, "supp_year_end"));
             if !start.is_empty() {
                 supplement.supplement_date_range_start = Some(start);
             }
@@ -2187,9 +2317,9 @@ impl NistBuilder {
             let letter_suffix =
                 at(base_portion, "letter_suffix").map(|letter| letter.to_uppercase());
             let publisher_value = match hash.get("circ_series").and_then(node) {
-                Some(inner) => at(inner, "series").filter(|series| series.contains(' ')).and_then(
-                    |series| series.split(' ').next().map(str::to_string),
-                ),
+                Some(inner) => at(inner, "series")
+                    .filter(|series| series.contains(' '))
+                    .and_then(|series| series.split(' ').next().map(str::to_string)),
                 None => None,
             };
             let has_revision = base_portion.contains_key("revision_letter")
@@ -2201,8 +2331,10 @@ impl NistBuilder {
                 base_number_with_suffix.push_str(letter);
             }
             if has_edition {
-                base_number_with_suffix
-                    .push_str(&format!("e{}", at(base_portion, "edition_number").unwrap_or_default()));
+                base_number_with_suffix.push_str(&format!(
+                    "e{}",
+                    at(base_portion, "edition_number").unwrap_or_default()
+                ));
             }
 
             let mut base = Tree::new();
@@ -2356,10 +2488,9 @@ fn build_compound(
         // `e104-43`: the emergency edition, the year from the tail.
         identifier.number = Some(captures[1].to_string());
         identifier.edition = Some(NistEdition::new("e", format!("19{second}")));
-    } else if let (Some(captures), true) = (
-        edition_head.captures(&first),
-        two_or_four.is_match(second),
-    ) {
+    } else if let (Some(captures), true) =
+        (edition_head.captures(&first), two_or_four.is_match(second))
+    {
         // `11e2-1915` / `123e2-50`: the year is the edition's additional text.
         let year = if second.len() == 2 {
             format!("19{second}")
@@ -2368,9 +2499,10 @@ fn build_compound(
         };
         identifier.number = Some(captures[1].to_string());
         identifier.edition = Some(NistEdition::new("e", &captures[2]).with_additional_text(year));
-    } else if let (Some(captures), true) =
-        (supplement_head.captures(&first), four_digits.is_match(second))
-    {
+    } else if let (Some(captures), true) = (
+        supplement_head.captures(&first),
+        four_digits.is_match(second),
+    ) {
         // `25supp-1924`: the tail is the supplement's year.
         identifier.number = Some(captures[1].to_string());
         supp.value = Some(second.to_string());

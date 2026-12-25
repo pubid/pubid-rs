@@ -179,7 +179,11 @@ impl NistEdition {
             // (`-April1909`, never `-.April1909`).
             if self.kind == "-"
                 && month_year_text(&self.additional_text)
-                && self.additional_text.chars().next().is_some_and(char::is_uppercase)
+                && self
+                    .additional_text
+                    .chars()
+                    .next()
+                    .is_some_and(char::is_uppercase)
             {
                 result = format!("-{}", self.additional_text);
             } else {
@@ -514,10 +518,7 @@ impl NistSupplement {
             );
         }
         if !self.year_end.is_empty() {
-            object.insert(
-                "year_end".to_string(),
-                Value::String(self.year_end.clone()),
-            );
+            object.insert("year_end".to_string(), Value::String(self.year_end.clone()));
         }
         if self.has_revision {
             object.insert("has_revision".to_string(), Value::Bool(true));
@@ -751,8 +752,14 @@ impl NistKind {
     /// string means "none" (FIPS prints no default prefix).
     pub fn default_publisher(self) -> &'static str {
         match self {
-            Circular | CircularSupplement | CrplReport | Report
-            | MiscellaneousPublication | Nsrds | LetterCircular | CommercialStandard => "NBS",
+            Circular
+            | CircularSupplement
+            | CrplReport
+            | Report
+            | MiscellaneousPublication
+            | Nsrds
+            | LetterCircular
+            | CommercialStandard => "NBS",
             Fips => "",
             CommercialStandardsMonthly => "NBS",
             other => {
@@ -980,7 +987,14 @@ impl NistIdentifier {
             ""
         };
         let rendered = supplement.render();
-        format!("{prefix}{}", if rendered.is_empty() { "sup" } else { &rendered })
+        format!(
+            "{prefix}{}",
+            if rendered.is_empty() {
+                "sup"
+            } else {
+                &rendered
+            }
+        )
     }
 
     /// `#append_short_components`: the optional component tail of the short
@@ -995,8 +1009,7 @@ impl NistIdentifier {
             result.push_str(&format!(" v{volume}{}", part.render()));
         } else if let Some(part) = effective_part {
             result.push_str(&part.render());
-        } else if let (Some(volume), true) = (self.volume.as_deref(), self.issue_number.is_none())
-        {
+        } else if let (Some(volume), true) = (self.volume.as_deref(), self.issue_number.is_none()) {
             result.push_str(&format!("v{volume}"));
         } else if let (Some(volume), Some(issue)) =
             (self.volume.as_deref(), self.issue_number.as_deref())
@@ -1080,8 +1093,7 @@ impl NistIdentifier {
             result.push_str(&format!("v{volume}{}", part.render()));
         } else if let Some(part) = effective_part {
             result.push_str(&part.render());
-        } else if let (Some(volume), true) = (self.volume.as_deref(), self.issue_number.is_none())
-        {
+        } else if let (Some(volume), true) = (self.volume.as_deref(), self.issue_number.is_none()) {
             result.push_str(&format!("v{volume}"));
         } else if let (Some(volume), Some(issue)) =
             (self.volume.as_deref(), self.issue_number.as_deref())
@@ -1188,10 +1200,7 @@ impl NistIdentifier {
 
     /// `CommercialStandardEmergency#to_short_style`.
     fn emergency_short_style(&self) -> String {
-        let publisher = self
-            .publisher
-            .clone()
-            .unwrap_or_else(|| "NBS".to_string());
+        let publisher = self.publisher.clone().unwrap_or_else(|| "NBS".to_string());
         let mut result = format!("{publisher} CS-E");
         if let Some(number) = &self.number {
             result.push_str(&format!(" {number}"));
@@ -1239,10 +1248,7 @@ impl NistIdentifier {
             _ => {}
         }
 
-        let mut result = self
-            .publisher
-            .clone()
-            .unwrap_or_else(|| "NIST".to_string());
+        let mut result = self.publisher.clone().unwrap_or_else(|| "NIST".to_string());
         if let Some(series) = self.effective_series() {
             result.push_str(&format!(".{}", mr_series_face(&series)));
         }
@@ -1303,10 +1309,7 @@ impl NistIdentifier {
             // (`14-1971` → `14e1971`); a part keeps its dash (`140-3`).
             let year_form = re(r"^(\d{1,3})-(\d{4})$");
             match year_form.captures(number) {
-                Some(captures) => result.push_str(&format!(
-                    " {}e{}",
-                    &captures[1], &captures[2]
-                )),
+                Some(captures) => result.push_str(&format!(" {}e{}", &captures[1], &captures[2])),
                 None => result.push_str(&format!(" {number}")),
             }
         }
@@ -1338,9 +1341,7 @@ impl NistIdentifier {
     /// number and the shared tail, then the range notation.
     fn crpl_render(&self) -> String {
         let series_to_render = match self.series.as_ref() {
-            Some(series) if series.value.contains("CRPL-F-") => {
-                series.value.replace("NBS ", "")
-            }
+            Some(series) if series.value.contains("CRPL-F-") => series.value.replace("NBS ", ""),
             _ => self.series_code().to_string(),
         };
         let mut result = format!("{} {}", self.kind.default_publisher(), series_to_render);
@@ -1376,12 +1377,9 @@ impl NistIdentifier {
         let mut result = self.to_short_style();
         if self.edition.is_none() && self.edition_year.is_some() {
             let year_form = re(r"-(\d{4})$");
-            let month_year_form =
-                re(r"-([A-Za-z]{3,9})(\d{4})$");
+            let month_year_form = re(r"-([A-Za-z]{3,9})(\d{4})$");
             result = year_form.replace_all(&result, "e$1").to_string();
-            result = month_year_form
-                .replace_all(&result, "e$1$2")
-                .to_string();
+            result = month_year_form.replace_all(&result, "e$1$2").to_string();
         }
         result
     }
@@ -1426,7 +1424,10 @@ impl NistIdentifier {
                 if edition.kind == "e" && is_four_digits(&edition.additional_text) {
                     let tail = re(r"e(\d{4})$");
                     result = tail
-                        .replace_all(&result, format!("e{}.{}", edition.id, edition.additional_text))
+                        .replace_all(
+                            &result,
+                            format!("e{}.{}", edition.id, edition.additional_text),
+                        )
                         .to_string();
                 }
             }
@@ -1436,10 +1437,8 @@ impl NistIdentifier {
         if self.kind == Handbook {
             if let Some(edition) = &self.edition {
                 if !edition.additional_text.is_empty() {
-                    let from = format!(
-                        "{}{}.{}",
-                        edition.kind, edition.id, edition.additional_text
-                    );
+                    let from =
+                        format!("{}{}.{}", edition.kind, edition.id, edition.additional_text);
                     let to = format!("{}{}-{}", edition.kind, edition.id, edition.additional_text);
                     result = result.replace(&from, &to);
                 }
@@ -1695,18 +1694,21 @@ impl NistIdentifier {
             object.insert("parsed_format".to_string(), Value::String(format.clone()));
         }
         if !self.publisher_was_parsed {
-            object.insert(
-                "publisher_was_parsed".to_string(),
-                Value::Bool(false),
-            );
+            object.insert("publisher_was_parsed".to_string(), Value::Bool(false));
         }
         if let Some(translation) = &self.translation_component {
             let mut component = Map::new();
             component.insert("code".to_string(), Value::String(translation.clone()));
-            object.insert("translation_component".to_string(), Value::Object(component));
+            object.insert(
+                "translation_component".to_string(),
+                Value::Object(component),
+            );
         }
         if let Some(translation) = &self.translation {
-            object.insert("translation".to_string(), Value::String(translation.clone()));
+            object.insert(
+                "translation".to_string(),
+                Value::String(translation.clone()),
+            );
         }
         if let Some(stage) = &self.stage {
             object.insert("stage".to_string(), stage.to_hash());
@@ -1741,7 +1743,10 @@ impl NistIdentifier {
             (&self.revision_month, "revision_month"),
             (&self.range_notation, "range_notation"),
             (&self.prefix, "prefix"),
-            (&self.supplement_date_range_start, "supplement_date_range_start"),
+            (
+                &self.supplement_date_range_start,
+                "supplement_date_range_start",
+            ),
             (&self.supplement_date_range_end, "supplement_date_range_end"),
             (&self.date_year, "date_year"),
             (&self.date_month, "date_month"),
@@ -1767,11 +1772,10 @@ impl NistIdentifier {
             .get("_type")
             .and_then(Value::as_str)
             .ok_or_else(|| crate::error::Error::MissingAttribute { capture: "_type" })?;
-        let kind = NistKind::from_type_tag(tag).ok_or_else(|| {
-            crate::error::Error::InvalidHash {
+        let kind =
+            NistKind::from_type_tag(tag).ok_or_else(|| crate::error::Error::InvalidHash {
                 detail: format!("unknown nist type tag {tag:?}"),
-            }
-        })?;
+            })?;
 
         let mut identifier = NistIdentifier::new(kind);
         let text = |field: &str| -> Option<String> {
@@ -1858,11 +1862,7 @@ impl NistIdentifier {
         // parse always recomputes, so a row written before the derivation
         // existed still rebuilds the same value.
         if identifier.kind == SpecialPublication && identifier.subseries.is_none() {
-            if let Some(code) = identifier
-                .number
-                .as_deref()
-                .and_then(derive_subseries_code)
-            {
+            if let Some(code) = identifier.number.as_deref().and_then(derive_subseries_code) {
                 identifier.subseries = Some(NistCode::new(code));
             }
         }
@@ -1900,6 +1900,6 @@ pub(super) fn derive_subseries_code(number: &str) -> Option<&str> {
 
 /// `Identifiers::SpecialPublication::SP_SUBSERIES`.
 pub const SP_SUBSERIES: &[&str] = &[
-    "250", "260", "300", "400", "480", "500", "700", "800", "823", "960", "1190GB", "1200",
-    "1500", "1800", "1900", "2000", "2100",
+    "250", "260", "300", "400", "480", "500", "700", "800", "823", "960", "1190GB", "1200", "1500",
+    "1800", "1900", "2000", "2100",
 ];

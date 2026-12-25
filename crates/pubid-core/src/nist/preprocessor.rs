@@ -54,10 +54,7 @@ const UPDATE_CODES: &[UpdateCode] = &[
     UpdateCode::CommaBeforeLongPrefix,
     UpdateCode::Line("NIST MP", "NBS MP"),
     UpdateCode::Line("NIST SP 260-162 2006ed.", "NIST SP 260-162e2006"),
-    UpdateCode::Line(
-        "NIST AI NIST AI 100-2e2023 ipd",
-        "NIST AI 100-2e2023 ipd",
-    ),
+    UpdateCode::Line("NIST AI NIST AI 100-2e2023 ipd", "NIST AI 100-2e2023 ipd"),
     UpdateCode::Line("NBS CIRC 154suprev", "NBS CIRC 154r1sup"),
     UpdateCode::Line("NBS CIRC supJun1925-Jun1926", "NBS CIRC 24e7sup2"),
     UpdateCode::Line("NBS CIRC supJun1925-Jun1927", "NBS CIRC 24e7sup3"),
@@ -128,21 +125,12 @@ const UPDATE_CODES: &[UpdateCode] = &[
     UpdateCode::Line("NISTPUB 0413171251", "NIST TN 1648-2009"),
     UpdateCode::Pattern(r"\-draft$", " (Draft)"),
     UpdateCode::Pattern(r"\-draft2$", " 2pd"),
-    UpdateCode::Line(
-        "NIST HB 135e2022-upd1",
-        "NIST HB 135e2022/Upd1-202205",
-    ),
-    UpdateCode::Line(
-        "NIST SP 1900-206-upd1",
-        "NIST SP 1900-206/Upd1-202202",
-    ),
+    UpdateCode::Line("NIST HB 135e2022-upd1", "NIST HB 135e2022/Upd1-202205"),
+    UpdateCode::Line("NIST SP 1900-206-upd1", "NIST SP 1900-206/Upd1-202202"),
     UpdateCode::Line("NIST TN 2207-upd1", "NIST TN 2207/Upd1-202205"),
     UpdateCode::Line("NIST IR 8290-upd1", "NIST IR 8290/Upd1-202205"),
     UpdateCode::Line("NIST IR 8413-upd1", "NIST IR 8413/Upd1-202207"),
-    UpdateCode::Line(
-        "NIST IR 85-3273-37-upd1",
-        "NIST IR 85-3273-37/Upd1-202205",
-    ),
+    UpdateCode::Line("NIST IR 85-3273-37-upd1", "NIST IR 85-3273-37/Upd1-202205"),
     // `/NBS CRPL-F-B(?=\d+)/` — the space only when a digit follows.
     UpdateCode::CrplBandSpace,
     UpdateCode::Line("NIST.AMS.300-8r1/upd", "NIST.AMS.300-8r1-upd1"),
@@ -163,10 +151,8 @@ const UPDATE_CODES: &[UpdateCode] = &[
 fn apply_update_codes(input: &str) -> String {
     static COMMA_PREFIX: LazyLock<Regex> =
         LazyLock::new(|| Regex::new(r",\s+(Rev\.|Part\.|Vol\.|Revision|Volume|Part)").unwrap());
-    static CRPL_BAND: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"NBS CRPL-F-B").unwrap());
-    static PT_AFTER_DIGIT: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(\d)pt").unwrap());
+    static CRPL_BAND: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"NBS CRPL-F-B").unwrap());
+    static PT_AFTER_DIGIT: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(\d)pt").unwrap());
 
     let mut code = input.to_string();
     for entry in UPDATE_CODES {
@@ -242,10 +228,7 @@ fn expand(replacement: &str, captures: &Captures) -> String {
             out.push_str(resolved.map(|m| m.as_str()).unwrap_or(""));
             rest = &braced[end + 1..];
         } else {
-            let digits: String = rest
-                .chars()
-                .take_while(|c| c.is_ascii_digit())
-                .collect();
+            let digits: String = rest.chars().take_while(|c| c.is_ascii_digit()).collect();
             if digits.is_empty() {
                 out.push('$');
             } else {
@@ -288,7 +271,12 @@ fn gsub_guarded(
 
 /// A plain `gsub` (no assertion).
 fn gsub(input: &str, pattern: &Regex, replacement: &str) -> String {
-    gsub_guarded(input, pattern, |captures| expand(replacement, captures), |_, _| true)
+    gsub_guarded(
+        input,
+        pattern,
+        |captures| expand(replacement, captures),
+        |_, _| true,
+    )
 }
 
 /// A `gsub` with a callback (no assertion).
@@ -297,11 +285,7 @@ fn gsub_cb(input: &str, pattern: &Regex, replacement: impl Fn(&Captures) -> Stri
 }
 
 /// `String#sub`: the first occurrence only.
-fn sub_cb(
-    input: &str,
-    pattern: &Regex,
-    replacement: impl Fn(&Captures) -> String,
-) -> String {
+fn sub_cb(input: &str, pattern: &Regex, replacement: impl Fn(&Captures) -> String) -> String {
     match pattern.captures(input) {
         Some(captures) => {
             let matched = captures.get(0).expect("group 0");
@@ -454,11 +438,9 @@ pub fn preprocess(input: &str) -> Preprocessed {
     );
 
     // normalize_fips_pub_alias!
-    cleaned = sub_cb(
-        &cleaned,
-        re(r"(?i)^(?:NIST )?FIPS PUB\b"),
-        |_| "NIST FIPS".to_string(),
-    );
+    cleaned = sub_cb(&cleaned, re(r"(?i)^(?:NIST )?FIPS PUB\b"), |_| {
+        "NIST FIPS".to_string()
+    });
 
     // normalize_lcirc_supplement_contexts!
     cleaned = gsub_guarded(
@@ -467,8 +449,7 @@ pub fn preprocess(input: &str) -> Preprocessed {
         |_| "NBS.LCIRC".to_string(),
         |text, matched| {
             let tail = &text[matched.end()..];
-            re(r"\b(?:supp?|sup\+|r\d+/)\d")
-                .is_match(tail)
+            re(r"\b(?:supp?|sup\+|r\d+/)\d").is_match(tail)
         },
     );
     cleaned = gsub(&cleaned, &LCIRC_MR_SLASH_YEAR, "NBS LCIRC $1");
@@ -481,9 +462,7 @@ pub fn preprocess(input: &str) -> Preprocessed {
         &REV_YEAR,
         |captures| format!("{} {}", &captures[1], &captures[2]),
         // `(?<!e)` — the digit the revision follows is not an edition's `e`.
-        |text, matched| {
-            matched.start() == 0 || text.as_bytes()[matched.start() - 1] != b'e'
-        },
+        |text, matched| matched.start() == 0 || text.as_bytes()[matched.start() - 1] != b'e',
     );
     cleaned = gsub(&cleaned, &DOTTED_EDITION_DATE, "${1}rev$2");
     // normalize_ir_slash_year_to_update!
@@ -527,10 +506,7 @@ pub fn preprocess(input: &str) -> Preprocessed {
         &cleaned,
         &TRAILING_LETTER_TAIL,
         |captures| format!("{}{}", &captures[1], captures[2].to_uppercase()),
-        |text, matched| {
-            re(r"^\s*[-.\s]\s*[aA]dd")
-                .is_match(&text[matched.end()..])
-        },
+        |text, matched| re(r"^\s*[-.\s]\s*[aA]dd").is_match(&text[matched.end()..]),
     );
     cleaned = gsub_cb(&cleaned, &REVISION_LETTER, |captures| {
         format!(
@@ -757,7 +733,12 @@ pub fn preprocess(input: &str) -> Preprocessed {
     cleaned = gsub_guarded(
         &cleaned,
         &OWMWP_DATE,
-        |captures| format!("{}{}-{}-{}", &captures[1], &captures[2], &captures[3], &captures[4]),
+        |captures| {
+            format!(
+                "{}{}-{}-{}",
+                &captures[1], &captures[2], &captures[3], &captures[4]
+            )
+        },
         ends_stage,
     );
     cleaned = gsub_guarded(
@@ -767,7 +748,10 @@ pub fn preprocess(input: &str) -> Preprocessed {
             let first: u32 = captures[3].parse().unwrap_or(0);
             let second: u32 = captures[4].parse().unwrap_or(0);
             if first < second {
-                format!("{}{}{}-{}", &captures[1], &captures[2], &captures[3], &captures[4])
+                format!(
+                    "{}{}{}-{}",
+                    &captures[1], &captures[2], &captures[3], &captures[4]
+                )
             } else {
                 captures[0].to_string()
             }
@@ -778,7 +762,12 @@ pub fn preprocess(input: &str) -> Preprocessed {
         cleaned = gsub_guarded(
             &cleaned,
             &CIRC_SUPPLEMENT_RANGE,
-            |captures| format!("{}{}{}-{}", &captures[1], &captures[2], &captures[3], &captures[4]),
+            |captures| {
+                format!(
+                    "{}{}{}-{}",
+                    &captures[1], &captures[2], &captures[3], &captures[4]
+                )
+            },
             ends_stage,
         );
     }
@@ -843,8 +832,7 @@ fn ends_stage(text: &str, matched: &Match) -> bool {
 
 /// Whether a draft-stage token (`pd`, `wd`, `prd`) follows the match.
 fn draft_stage_follows(tail: &str) -> bool {
-    re(r"(?i)^(?:pd|wd|prd)\b")
-        .is_match(tail)
+    re(r"(?i)^(?:pd|wd|prd)\b").is_match(tail)
 }
 
 /// `Preprocessor#roman_to_arabic`.
