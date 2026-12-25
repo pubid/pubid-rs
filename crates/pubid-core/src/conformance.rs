@@ -143,6 +143,10 @@ pub enum Identifier {
     /// standards, the Boiler and Pressure Vessel Code family, the PTC/TR
     /// numbers, the reaffirmations and the joint publications).
     Asme(crate::asme::AsmeIdentifier),
+    /// A JCGM identifier (the five-class surface: the guides, the GUM
+    /// series, the numbered meetings, the amendments and the
+    /// corrigenda).
+    Jcgm(crate::jcgm::JcgmIdentifier),
 }
 
 impl Identifier {
@@ -185,6 +189,7 @@ impl Identifier {
             Identifier::Nist(id) => id.to_hash(),
             Identifier::Bsi(id) => id.to_hash(),
             Identifier::Asme(id) => id.to_hash(),
+            Identifier::Jcgm(id) => id.to_hash(),
         }
     }
 
@@ -227,6 +232,7 @@ impl Identifier {
             Identifier::Nist(id) => id.to_human(),
             Identifier::Bsi(id) => id.to_human(),
             Identifier::Asme(id) => id.to_human(),
+            Identifier::Jcgm(id) => id.to_human(),
         }
     }
 
@@ -269,6 +275,7 @@ impl Identifier {
             Identifier::Nist(id) => Some(id.to_urn()),
             Identifier::Bsi(id) => Some(id.to_urn()),
             Identifier::Asme(id) => Some(id.to_urn()),
+            Identifier::Jcgm(id) => Some(id.to_urn()),
         }
     }
 
@@ -368,6 +375,9 @@ impl Identifier {
             }
             _ if kind.starts_with(crate::asme::KIND_PREFIX) => Ok(Identifier::Asme(
                 crate::asme::AsmeIdentifier::from_hash(hash)?,
+            )),
+            _ if kind.starts_with(crate::jcgm::KIND_PREFIX) => Ok(Identifier::Jcgm(
+                crate::jcgm::JcgmIdentifier::from_hash(hash)?,
             )),
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
@@ -475,6 +485,7 @@ flavor_impls!(
     "nist" => NistImpl, Nist, crate::nist::NistIdentifier,
     "bsi" => BsiImpl, Bsi, crate::bsi::BsiIdentifier, entry = crate::bsi::parse_entry,
     "asme" => AsmeImpl, Asme, crate::asme::AsmeIdentifier,
+    "jcgm" => JcgmImpl, Jcgm, crate::jcgm::JcgmIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -908,6 +919,14 @@ vendored_corpora!(
     "asme" => [
         ("_status.yaml", ASME_STATUS),
         ("standard.yaml", ASME_STANDARD),
+    ],
+    "jcgm" => [
+        ("_status.yaml", JCGM_STATUS),
+        ("amendment.yaml", JCGM_AMENDMENT),
+        ("corrigendum.yaml", JCGM_CORRIGENDUM),
+        ("guide.yaml", JCGM_GUIDE),
+        ("gum_guide.yaml", JCGM_GUM_GUIDE),
+        ("meeting.yaml", JCGM_MEETING),
     ],
 );
 

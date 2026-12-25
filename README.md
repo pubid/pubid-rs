@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Thirty-five flavors are ported: `doi` (bootstrap), the
+Thirty-six flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -310,7 +310,16 @@ space-separated numbers, the `(Rnn)` reaffirmations, the draft years
 (`20XX`/`202X`) with their parenthetical revisions and bracketed notes,
 the `Handbook` flag, the CSA dual-publication numbers and the
 `CSA …/ASME …`, `API …/ASME …`, `ISO/ASME` and `ASME/ANS` joint
-publications).
+publications), and the flavor-parity port `jcgm` (pubid#50: the
+five-class JCGM surface — the numbered and named guides (`JCGM 100:2008`,
+`JCGM VIM-3`), the GUM series (`JCGM GUM-6:2020`, the `gum.N` URN
+number form), the numbered committee meetings with their naive ordinals
+(`JCGM 11st Meeting (2006)`, the date optional), and the amendments and
+corrigenda as supplement chains over their guide (`JCGM 100:2008/Amd 1:2026`
+with its dotted input-only spelling, `JCGM 101:2008/Cor 1:2009` and the
+word-form `JCGM 200:2008 Corrigendum`), with the base rebuilt from the
+artifact's flat `supp_*` captures, the date serialized flat as
+`year`/`month`/`day`, and the single-letter language faces `(E/F)`).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -351,7 +360,8 @@ passes except the one api ledger row (below), nothing hidden:
 | nist   | 19,833      | 22,259 | 0                    | 22,259   | 19,833 | 19,833 | 19,833      |
 | bsi    | 1,620       | 1,702  | 48                   | 1,702    | 1,620  | 1,620  | 1,620       |
 | asme   | 727         | 775    | 0                    | 775      | 727    | 727    | 727         |
-| **all**| **83,502**  | 93,613 | 196                  | 93,610   | 83,502 | 83,337 | 83,502      |
+| jcgm   | 31          | 33     | 0                    | 33       | 31     | 31     | 31          |
+| **all**| **83,533**  | 93,646 | 196                  | 93,643   | 83,533 | 83,368 | 83,533      |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -373,11 +383,12 @@ The `itu` slice carries no `_negative.yaml` and a clean ledger, so all
 2,756 of its rows gate. The `nist` slice is clean too (19,833 gated
 cases, no `_negative.yaml`) so every one of its rows gates. The `bsi`
 slice is clean too — 1,620 gated cases plus 48 `_negative.yaml` rows
-rejected — so every one of its rows gates.
+rejected — so every one of its rows gates. The `asme` and `jcgm` slices
+are clean and carry no `_negative.yaml` (727 and 31 gated cases).
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 35 corpus slices measure 83,502 gated cases; `iec` is ported
+The 36 corpus slices measure 83,533 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe` and the five `_pfs`
 envelopes (`doi_pfs`, `calconnect_pfs`, `cen_pfs`, `etsi_pfs`,
 `bsi_pfs`) carry no conformance ground truth, so their artifacts are
