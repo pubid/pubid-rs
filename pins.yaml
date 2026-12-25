@@ -5,33 +5,36 @@
 # on any drift. Update both pins together when refreshing the vendored
 # copies, and record what changed in the pin comment.
 #
-# pubid-testsuite main (4d880765, pubid-testsuite#168): the implicit IEC
-# adoption printed EN face corpus round (pubid#874, gem pubid#875),
-# after the IEC doubled copublisher slash round and the CENELEC/NEMA
-# round. Every ported flavor's slice is a byte copy of tests/<flavor>/
-# at this ref. The testsuite-checkout conformance run passes for every
-# ported flavor but iec, whose port is the scoped surface (no corpus
-# gate; its module tests carry the gate).
-testsuite_ref: 4d88076528bd15416e6c10eef936ab764cd1319d
-# The same testsuite main ref for the flavors that carried a flavor-only
-# pin: the slices are all copies of main now.
-testsuite_ref_wmo: fc88de61eae843abd9e66dd460d0705189745dfd
-testsuite_ref_iho: fc88de61eae843abd9e66dd460d0705189745dfd
-testsuite_ref_iala: fc88de61eae843abd9e66dd460d0705189745dfd
-# pubid-testsuite main (fc88de61): the relations-round source of the
+# pubid-testsuite main (12ae8809, pubid-testsuite#178 — the v2.0.88
+# corpus freeze), after the cen_pfs tail-facets freeze (#177) and the
+# IEC flywheel corpus rounds (#172 2026-12-19, #174 2026-12-20).
+# Only tests/iec and tests/cen_pfs changed since the previous pin
+# (4d880765, #168), and neither carries a vendored slice (iec is the
+# scoped port, cen_pfs is vendored-only): every ported flavor's slice
+# is a byte copy of tests/<flavor>/ at this ref — including the ansi,
+# wmo, iho and iala slices, whose flavor-only pins collapsed into this
+# ref because the bytes are identical to main. The testsuite-checkout
+# conformance run passes for every ported flavor but iec, whose port
+# is the scoped surface (no corpus gate; its module tests carry the
+# gate).
+testsuite_ref: 12ae880953d113372daadb71b2c50ed7cb7f0072
+# pubid-testsuite main (12ae8809): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
-# bytes (the CI drift gate runs `extract-graph` and compares).
-testsuite_ref_relations: fc88de61eae843abd9e66dd460d0705189745dfd
-# pubid-grammar main (208cf484, pubid-grammar#197 — the PFS Ruby
-# generator's implicit_adoption printed-face facet, artifacts
-# byte-identical to #196 the IEC doubled copublisher slash): every
-# vendored artifact is a byte copy of artifacts/<flavor>.json at this
-# ref. The flavor-only pins below stay at their own snapshot refs.
-grammar_ref: 208cf484cfb6eeaf162b35c1ebeebbf93a25c5e5
-grammar_ref_eu_arxiv: c39127eab8e90ace7478b026a6a18e9c029d921b
-grammar_ref_ansi: c39127eab8e90ace7478b026a6a18e9c029d921b
-grammar_ref_wmo: c39127eab8e90ace7478b026a6a18e9c029d921b
-grammar_ref_iho: c39127eab8e90ace7478b026a6a18e9c029d921b
-grammar_ref_iala: c39127eab8e90ace7478b026a6a18e9c029d921b
-grammar_ref_iec: c39127eab8e90ace7478b026a6a18e9c029d921b
+# bytes (the CI drift gate runs `extract-graph` and compares). Moved
+# from fc88de61: rows read 15331 -> 16331, entries 1293 -> 1297 (four
+# new attested IEC consolidated chains from the flywheel rounds; the
+# skip ledger is the same two documented cen_cenelec rows, their row
+# index shifted .0163 -> .0164).
+testsuite_ref_relations: 12ae880953d113372daadb71b2c50ed7cb7f0072
+# pubid-grammar main (ef9ae519, pubid-grammar#198 — the CEN tail facets
+# of the cen_pfs definition: the sheet column, the dotted part
+# separator, the interpretation sheet, the draft amendment and the
+# adopted-ED face; the commit after it is a README-only render-coverage
+# note): every vendored artifact is a byte copy of
+# artifacts/<flavor>.json at this ref. Only cen_pfs.json differs from
+# the previous pin (208cf484, #197); every other envelope is
+# byte-identical, and the flavor-only grammar pins (eu, arxiv, ansi,
+# wmo, iho, iala, iec) collapsed into this ref because their blobs are
+# identical to main here.
+grammar_ref: ef9ae519116682677677d4f11964073adca793da

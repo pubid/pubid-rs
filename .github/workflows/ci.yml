@@ -19,16 +19,7 @@ jobs:
         id: pins
         run: |
           echo "grammar_ref=$(sed -n 's/^grammar_ref: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
-          echo "grammar_ref_eu_arxiv=$(sed -n 's/^grammar_ref_eu_arxiv: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
-          echo "grammar_ref_ansi=$(sed -n 's/^grammar_ref_ansi: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
-          echo "grammar_ref_wmo=$(sed -n 's/^grammar_ref_wmo: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
-          echo "grammar_ref_iho=$(sed -n 's/^grammar_ref_iho: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
-          echo "grammar_ref_iala=$(sed -n 's/^grammar_ref_iala: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
-          echo "grammar_ref_iec=$(sed -n 's/^grammar_ref_iec: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
           echo "testsuite_ref=$(sed -n 's/^testsuite_ref: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
-          echo "testsuite_ref_wmo=$(sed -n 's/^testsuite_ref_wmo: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
-          echo "testsuite_ref_iho=$(sed -n 's/^testsuite_ref_iho: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
-          echo "testsuite_ref_iala=$(sed -n 's/^testsuite_ref_iala: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
 
       - name: Checkout pinned pubid-grammar
         uses: actions/checkout@v4
@@ -37,75 +28,12 @@ jobs:
           ref: ${{ steps.pins.outputs.grammar_ref }}
           path: pubid-grammar
 
-      - name: Checkout pinned pubid-grammar (the eu/arxiv flavor ref)
-        uses: actions/checkout@v4
-        with:
-          repository: pubid/pubid-grammar
-          ref: ${{ steps.pins.outputs.grammar_ref_eu_arxiv }}
-          path: pubid-grammar-eu-arxiv
-
-      - name: Checkout pinned pubid-grammar (the ansi flavor ref)
-        uses: actions/checkout@v4
-        with:
-          repository: pubid/pubid-grammar
-          ref: ${{ steps.pins.outputs.grammar_ref_ansi }}
-          path: pubid-grammar-ansi
-
-      - name: Checkout pinned pubid-grammar (the wmo flavor ref)
-        uses: actions/checkout@v4
-        with:
-          repository: pubid/pubid-grammar
-          ref: ${{ steps.pins.outputs.grammar_ref_wmo }}
-          path: pubid-grammar-wmo
-
-      - name: Checkout pinned pubid-grammar (the iho flavor ref)
-        uses: actions/checkout@v4
-        with:
-          repository: pubid/pubid-grammar
-          ref: ${{ steps.pins.outputs.grammar_ref_iho }}
-          path: pubid-grammar-iho
-
-      - name: Checkout pinned pubid-grammar (the iala flavor ref)
-        uses: actions/checkout@v4
-        with:
-          repository: pubid/pubid-grammar
-          ref: ${{ steps.pins.outputs.grammar_ref_iala }}
-          path: pubid-grammar-iala
-
-      - name: Checkout pinned pubid-grammar (the iec flavor ref)
-        uses: actions/checkout@v4
-        with:
-          repository: pubid/pubid-grammar
-          ref: ${{ steps.pins.outputs.grammar_ref_iec }}
-          path: pubid-grammar-iec
-
       - name: Checkout pinned pubid-testsuite
         uses: actions/checkout@v4
         with:
           repository: pubid/pubid-testsuite
           ref: ${{ steps.pins.outputs.testsuite_ref }}
           path: pubid-testsuite
-
-      - name: Checkout pinned pubid-testsuite (the wmo flavor ref)
-        uses: actions/checkout@v4
-        with:
-          repository: pubid/pubid-testsuite
-          ref: ${{ steps.pins.outputs.testsuite_ref_wmo }}
-          path: pubid-testsuite-wmo
-
-      - name: Checkout pinned pubid-testsuite (the iho flavor ref)
-        uses: actions/checkout@v4
-        with:
-          repository: pubid/pubid-testsuite
-          ref: ${{ steps.pins.outputs.testsuite_ref_iho }}
-          path: pubid-testsuite-iho
-
-      - name: Checkout pinned pubid-testsuite (the iala flavor ref)
-        uses: actions/checkout@v4
-        with:
-          repository: pubid/pubid-testsuite
-          ref: ${{ steps.pins.outputs.testsuite_ref_iala }}
-          path: pubid-testsuite-iala
 
       - name: Read the relations-round testsuite ref (the graph dataset source)
         id: pins_relations
@@ -122,128 +50,31 @@ jobs:
 
       - name: Vendored artifacts match the pinned grammar ref (drift gate)
         run: |
+          # Every vendored envelope is a byte copy of artifacts/<flavor>.json
+          # at the single grammar_ref pin (the flavor-only grammar pins
+          # collapsed here: their blobs are identical to main).
           for flavor in doi isbn iana oasis xsf un ogc ietf w3c api amca \
             nesc ire ecma gb gost adobe plateau evs ccsds cen_cenelec nema \
-            jis etsi doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs; do
+            jis etsi doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs \
+            eu arxiv ansi wmo iho iala iec; do
             cmp "pubid-grammar/artifacts/$flavor.json" \
                 "crates/pubid-core/artifacts/$flavor.json"
           done
 
-      - name: Vendored eu/arxiv artifacts match their pinned grammar ref (drift gate)
-        run: |
-          # The eu/arxiv flavors postdate the grammar_ref pin, and the
-          # same commits carry the open bsi_pfs rebake round - they
-          # carry their own flavor-only pin (see /pins.yaml).
-          for flavor in eu arxiv; do
-            cmp "pubid-grammar-eu-arxiv/artifacts/$flavor.json" \
-                "crates/pubid-core/artifacts/$flavor.json"
-          done
-
-      - name: Vendored ansi artifact matches its pinned grammar ref (drift gate)
-        run: |
-          # The ansi co-publisher rebake (grammar #139) postdates the
-          # grammar_ref pin and rides with the itu flavor round and the
-          # open bsi_pfs rebake - it carries its own flavor-only pin
-          # (see /pins.yaml).
-          cmp "pubid-grammar-ansi/artifacts/ansi.json" \
-              "crates/pubid-core/artifacts/ansi.json"
-
-      - name: Vendored wmo artifact matches its pinned grammar ref (drift gate)
-        run: |
-          # The wmo flavor (grammar at pubid#763) postdates the
-          # grammar_ref pin - it carries its own flavor-only pin (see
-          # /pins.yaml).
-          cmp "pubid-grammar-wmo/artifacts/wmo.json" \
-              "crates/pubid-core/artifacts/wmo.json"
-
-      - name: Vendored iho artifact matches its pinned grammar ref (drift gate)
-        run: |
-          # The iho flavor (grammar_ref_iho) carries its own
-          # flavor-only pin, like the eu/arxiv, ansi and wmo ones (see
-          # /pins.yaml): the B/C MRN-guidance emission rebake (the
-          # bathy/cb codes, grammar #149) moves the pin in the same
-          # change that re-vendors the envelope.
-          cmp "pubid-grammar-iho/artifacts/iho.json" \
-              "crates/pubid-core/artifacts/iho.json"
-
-      - name: Vendored iala artifact matches its pinned grammar ref (drift gate)
-        run: |
-          # The iala flavor (grammar_ref_iala) carries its own
-          # flavor-only pin, like the eu/arxiv/ansi/wmo/iho ones (see
-          # /pins.yaml): the slug + S-2xx grammar round moves the pin
-          # in the same change that re-vendors the envelope.
-          cmp "pubid-grammar-iala/artifacts/iala.json" \
-              "crates/pubid-core/artifacts/iala.json"
-
-      - name: Vendored iec artifact matches its pinned grammar ref (drift gate)
-        run: |
-          # The iec flavor (grammar_ref_iec) carries its own flavor-only
-          # pin, like the eu/arxiv/ansi/wmo/iho/iala ones (see
-          # /pins.yaml): the title-bearing publications rebake (grammar
-          # #184, pubid#830) postdates the grammar_ref pin and rides with
-          # other flavors' own rounds - the pin moves in the same change
-          # that re-vendors the envelope.
-          cmp "pubid-grammar-iec/artifacts/iec.json" \
-              "crates/pubid-core/artifacts/iec.json"
-
       - name: Vendored slices match the pinned testsuite ref (drift gate)
         run: |
+          # Every vendored slice is a byte copy of tests/<flavor>/ at the
+          # single testsuite_ref pin (the flavor-only testsuite pins
+          # collapsed here: the ansi, wmo, iho and iala slices are
+          # byte-identical to main).
           for dir in crates/pubid-core/fixtures/testsuite/*/; do
             flavor=$(basename "$dir")
-            # The ansi slice is regenerated ahead of the testsuite (the
-            # reference's #760 expectations; see the fixtures
-            # VENDORED_FROM.md) - fold back when the testsuite exports
-            # the ANSI year round.
-            [ "$flavor" = "ansi" ] && continue
-            # The iho slice is a byte copy of the B/C rename round
-            # (the bathymetric/capacity_building rows re-frozen onto
-            # the bathy/cb expectations), which postdates the
-            # testsuite_ref pin - it carries its own flavor-only gate
-            # below (see the fixtures VENDORED_FROM.md).
-            [ "$flavor" = "iho" ] && continue
-            # The iala slice is a byte copy of the iala round freeze
-            # (the #772/#777 rows), which postdates the testsuite_ref
-            # pin - it carries its own flavor-only gate below (see the
-            # fixtures VENDORED_FROM.md).
-            [ "$flavor" = "iala" ] && continue
             for file in "$dir"*.yaml; do
-              # Vendored-only flavors (e.g. ire) carry no tests/<flavor>/
+              # Vendored-only flavors (e.g. ire, nesc) carry no tests/<flavor>/
               # corpus in the testsuite checkout — nothing to drift against.
               [ -f "pubid-testsuite/tests/$flavor/$(basename "$file")" ] || continue
               cmp "$file" "pubid-testsuite/tests/$flavor/$(basename "$file")"
             done
-          done
-
-      - name: Vendored wmo slice matches its pinned testsuite ref (drift gate)
-        run: |
-          # The wmo corpus (the #763 round freeze) postdates the
-          # testsuite_ref pin and rides with the ansi re-export and the
-          # new eu/arxiv corpora, which the regenerated slices do not
-          # fold back yet - it carries its own flavor-only pin (see
-          # /pins.yaml).
-          for file in crates/pubid-core/fixtures/testsuite/wmo/*.yaml; do
-            cmp "$file" "pubid-testsuite-wmo/tests/wmo/$(basename "$file")"
-          done
-
-      - name: Vendored iho slice matches its pinned testsuite ref (drift gate)
-        run: |
-          # The iho corpus (the B/C rename round: the bathymetric/
-          # capacity_building rows re-frozen onto the bathy/cb MRN
-          # expectations) postdates the testsuite_ref pin and rides
-          # with the iala freeze - it carries its own flavor-only pin
-          # (see /pins.yaml).
-          for file in crates/pubid-core/fixtures/testsuite/iho/*.yaml; do
-            cmp "$file" "pubid-testsuite-iho/tests/iho/$(basename "$file")"
-          done
-
-      - name: Vendored iala slice matches its pinned testsuite ref (drift gate)
-        run: |
-          # The iala corpus (the #772/#777 round freeze at pubid
-          # acae7a620e95) postdates the testsuite_ref pin and the
-          # generic tests/iala rows there record the pre-round corpus -
-          # it carries its own flavor-only pin (see /pins.yaml).
-          for file in crates/pubid-core/fixtures/testsuite/iala/*.yaml; do
-            cmp "$file" "pubid-testsuite-iala/tests/iala/$(basename "$file")"
           done
 
       - name: Graph dataset matches its pinned testsuite relations ref (drift gate)
@@ -280,45 +111,17 @@ jobs:
 
       - name: Conformance (pinned testsuite checkout, every ported flavor)
         run: |
-          # The iho flavor is gated at its own flavor-only testsuite
-          # ref (the step below): tests/iho at THIS ref carries the
-          # pre-S-158-re-key rows, so the generic run skips it
-          # (visible skip line, never a silent pass). The iala flavor
-          # is the same shape: tests/iala at THIS ref records the
-          # pre-round corpus (no publication or product_specification
-          # files), so the generic run skips it too - the same shape
-          # the wmo flavor gets from its dir being absent here.
-          # The iec flavor carries NO corpus gate at any ref: the
+          # Every ported flavor's tests/<flavor>/ corpus at the pinned ref
+          # is byte-identical to its vendored slice (the drift gate above),
+          # so this run gates the same rows from the checkout - except
+          # the iec flavor, which carries NO corpus gate at any ref: the
           # port is the scoped surface (the consolidated-chain
           # composition, pubid#788) and the full tests/iec corpus
-          # exercises faces the port deliberately rejects - the
-          # flavor's module tests carry the gate, the relations rows
-          # gate through the graph.json drift check below.
-          cargo run -q -p conformance -- --testsuite pubid-testsuite/tests --all --skip-flavor iho --skip-flavor iala --skip-flavor iec
-
-      - name: Conformance (wmo, the pinned testsuite flavor ref)
-        run: |
-          # The testsuite_ref checkout predates the wmo round, so the
-          # --all run above falls back to the vendored slice for wmo;
-          # this run gates the flavor against its own pinned corpus.
-          cargo run -q -p conformance -- --testsuite pubid-testsuite-wmo/tests --flavor wmo
-
-      - name: Conformance (iho, the pinned testsuite flavor ref)
-        run: |
-          # The testsuite_ref checkout predates the B/C rename
-          # round, so the --all run above falls back to the vendored
-          # slice for iho; this run gates the flavor against its own
-          # pinned corpus (the renamed bathymetric/capacity_building
-          # rows, unmarked pendings).
-          cargo run -q -p conformance -- --testsuite pubid-testsuite-iho/tests --flavor iho
-
-      - name: Conformance (iala, the pinned testsuite flavor ref)
-        run: |
-          # The testsuite_ref checkout predates the iala round freeze,
-          # so the --all run above falls back to the vendored slice for
-          # iala; this run gates the flavor against its own pinned
-          # corpus (the #772/#777 rows, unmarked pendings).
-          cargo run -q -p conformance -- --testsuite pubid-testsuite-iala/tests --flavor iala
+          # exercises faces the port deliberately rejects (visible skip
+          # line, never a silent pass) - the flavor's module tests carry
+          # the gate, the relations rows gate through the graph.json
+          # drift check above.
+          cargo run -q -p conformance -- --testsuite pubid-testsuite/tests --all --skip-flavor iec
 
       - name: CLI smoke
         run: |
