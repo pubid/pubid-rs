@@ -1,0 +1,188 @@
+---
+- id: iso.international_workshop_agreement.0001
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '36'
+    stage: awiiwa
+  representations:
+    human: AWI IWA 36
+    urn: urn:iso:std:iso:iwa:36:stage-10.99
+  style: v3
+- id: iso.international_workshop_agreement.0002
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '39'
+    stage: awiiwa
+  representations:
+    human: AWI IWA 39
+    urn: urn:iso:std:iso:iwa:39:stage-10.99
+  style: v3
+- id: iso.international_workshop_agreement.0003
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '41'
+    stage: awiiwa
+  representations:
+    human: AWI IWA 41
+    urn: urn:iso:std:iso:iwa:41:stage-10.99
+  style: v3
+- id: iso.international_workshop_agreement.0004
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '37'
+    stage: cdiwa
+  representations:
+    human: CD IWA 37
+    urn: urn:iso:std:iso:iwa:37:stage-30.00
+  style: v3
+- id: iso.international_workshop_agreement.0005
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '37'
+    part: '1'
+    stage: cdiwa
+  representations:
+    human: CD IWA 37-1
+    urn: urn:iso:std:iso:iwa:37:-1:stage-30.00
+  style: v3
+- id: iso.international_workshop_agreement.0006
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '37'
+    part: '2'
+    stage: cdiwa
+  representations:
+    human: CD IWA 37-2
+    urn: urn:iso:std:iso:iwa:37:-2:stage-30.00
+  style: v3
+- id: iso.international_workshop_agreement.0007
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '37'
+    part: '3'
+    stage: cdiwa
+  representations:
+    human: CD IWA 37-3
+    urn: urn:iso:std:iso:iwa:37:-3:stage-30.00
+  style: v3
+- id: iso.international_workshop_agreement.7638
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '14'
+    part: '1'
+    year: '2013'
+  representations:
+    human: IWA 14-1:2013
+    urn: urn:iso:std:iso:iwa:14:-1
+  style: v3
+- id: iso.international_workshop_agreement.7639
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '19'
+    year: '2017'
+  representations:
+    human: IWA 19:2017
+    urn: urn:iso:std:iso:iwa:19
+  style: v3
+- id: iso.international_workshop_agreement.7640
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '1'
+    year: '2001'
+  representations:
+    human: IWA 1:2001
+    urn: urn:iso:std:iso:iwa:1
+  style: v3
+- id: iso.international_workshop_agreement.7641
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '1'
+    year: '2005'
+  representations:
+    human: IWA 1:2005
+    urn: urn:iso:std:iso:iwa:1
+  style: v3
+- id: iso.international_workshop_agreement.7642
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '24'
+    year: '2016'
+  representations:
+    human: IWA 24:2016
+    urn: urn:iso:std:iso:iwa:24
+  style: v3
+- id: iso.international_workshop_agreement.7643
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '2'
+    year: '2003'
+  representations:
+    human: IWA 2:2003
+    urn: urn:iso:std:iso:iwa:2
+  style: v3
+- id: iso.international_workshop_agreement.7644
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '31'
+    year: '2020'
+  representations:
+    human: IWA 31:2020
+    urn: urn:iso:std:iso:iwa:31
+  style: v3
+- id: iso.international_workshop_agreement.7645
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '34'
+    year: '2021'
+  representations:
+    human: IWA 34:2021
+    urn: urn:iso:std:iso:iwa:34
+  style: v3
+- id: iso.international_workshop_agreement.7646
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '35'
+    year: '2020'
+  representations:
+    human: IWA 35:2020
+    urn: urn:iso:std:iso:iwa:35
+  style: v3
+- id: iso.international_workshop_agreement.7647
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '8'
+    year: '2009'
+  representations:
+    human: IWA 8:2009
+    urn: urn:iso:std:iso:iwa:8
+  style: v3
+- id: iso.international_workshop_agreement.7650
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '36'
+    stage: prfiwa
+  representations:
+    human: PRF IWA 36
+    urn: urn:iso:std:iso:iwa:36:stage-50.00
+  style: v3
+- id: iso.international_workshop_agreement.7651
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '40'
+    stage: prfiwa
+  representations:
+    human: PRF IWA 40
+    urn: urn:iso:std:iso:iwa:40:stage-50.00
+  style: v3
+- id: iso.international_workshop_agreement.7652
+  identifier:
+    _type: pubid:iso:international-workshop-agreement
+    number: '19'
+    stage: wdiwa
+  representations:
+    human: WD IWA 19
+    urn: urn:iso:std:iso:iwa:19:stage-20.20
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/WD IWA 19
+    style: v3

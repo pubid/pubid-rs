@@ -1,0 +1,303 @@
+---
+- id: iso.guide.6178
+  identifier:
+    _type: pubid:iso:guide
+    number: '1'
+    year: '1972'
+  representations:
+    human: ISO Guide 1:1972
+    urn: urn:iso:std:iso:guide:1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO GUIDE 1:1972
+    style: v3
+  - spelling: ISO/GUIDE 1:1972
+    style: v3
+- id: iso.guide.6179
+  identifier:
+    _type: pubid:iso:guide
+    number: '2'
+  representations:
+    human: ISO Guide 2
+    urn: urn:iso:std:iso:guide:2
+  style: v3
+  non_normalized_aliases:
+  - spelling: Руководства ИСО 2
+    style: v3
+- id: iso.guide.6180
+  identifier:
+    _type: pubid:iso:guide
+    number: '2'
+    year: '1976'
+  representations:
+    human: ISO Guide 2:1976
+    urn: urn:iso:std:iso:guide:2
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO GUIDE 2:1976
+    style: v3
+  - spelling: ISO/GUIDE 2:1976
+    style: v3
+- id: iso.guide.6181
+  identifier:
+    _type: pubid:iso:guide
+    number: '2'
+    year: '1978'
+  representations:
+    human: ISO Guide 2:1978
+    urn: urn:iso:std:iso:guide:2
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO GUIDE 2:1978
+    style: v3
+  - spelling: ISO/GUIDE 2:1978
+    style: v3
+- id: iso.guide.6182
+  identifier:
+    _type: pubid:iso:guide
+    number: '34'
+    year: '2009'
+  representations:
+    human: ISO Guide 34:2009
+    urn: urn:iso:std:iso:guide:34
+  style: v3
+  non_normalized_aliases:
+  - spelling: Guide ISO 34:2009
+    style: v3
+- id: iso.guide.6183
+  identifier:
+    _type: pubid:iso:guide
+    number: '73'
+    year: '2009'
+    languages:
+    - code: fr
+      original_code: fr
+  representations:
+    human: ISO Guide 73:2009(fr)
+    urn: urn:iso:std:iso:guide:73:fr
+  style: v3
+- id: iso.guide.6184
+  identifier:
+    _type: pubid:iso:guide
+    number: '82'
+  representations:
+    human: ISO Guide 82
+    urn: urn:iso:std:iso:guide:82
+  style: v3
+  non_normalized_aliases:
+  - spelling: Руководства ИСО 82
+    style: v3
+- id: iso.guide.6244
+  identifier:
+    _type: pubid:iso:guide
+    number: '37'
+    year: '1995'
+    copublishers:
+    - CEI
+  representations:
+    human: ISO/CEI Guide 37:1995
+    urn: urn:iso:std:iso-cei:guide:37
+  style: v3
+  non_normalized_aliases:
+  - spelling: Guide ISO/CEI 37:1995
+    style: v3
+- id: iso.guide.6245
+  identifier:
+    _type: pubid:iso:guide
+    number: '50'
+    copublishers:
+    - CEI
+  representations:
+    human: ISO/CEI Guide 50
+    urn: urn:iso:std:iso-cei:guide:50
+  style: v3
+  non_normalized_aliases:
+  - spelling: Guide ISO/CEI 50
+    style: v3
+- id: iso.guide.6246
+  identifier:
+    _type: pubid:iso:guide
+    number: '51'
+    year: '1999'
+    copublishers:
+    - CEI
+  representations:
+    human: ISO/CEI Guide 51:1999
+    urn: urn:iso:std:iso-cei:guide:51
+  style: v3
+  non_normalized_aliases:
+  - spelling: Guide ISO/CEI 51:1999
+    style: v3
+- id: iso.guide.6247
+  identifier:
+    _type: pubid:iso:guide
+    number: '71'
+    year: '2001'
+    languages:
+    - code: fr
+      original_code: F
+    copublishers:
+    - CEI
+  representations:
+    human: ISO/CEI Guide 71:2001(F)
+    urn: urn:iso:std:iso-cei:guide:71:fr
+  style: v3
+  non_normalized_aliases:
+  - spelling: GUIDE ISO/CEI 71:2001(F)
+    style: v3
+- id: iso.guide.6866
+  identifier:
+    _type: pubid:iso:guide
+    number: '17'
+    year: '2016'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC Guide 17:2016
+    urn: urn:iso:std:iso-iec:guide:17
+  style: v3
+- id: iso.guide.6867
+  identifier:
+    _type: pubid:iso:guide
+    number: '2'
+    year: '2004'
+    languages:
+    - code: en
+      original_code: E
+    - code: fr
+      original_code: F
+    - code: ru
+      original_code: R
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC Guide 2:2004(E/F/R)
+    urn: urn:iso:std:iso-iec:guide:2:en,fr,ru
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC GUIDE 2:2004(E/F/R)
+    style: v3
+- id: iso.guide.6868
+  identifier:
+    _type: pubid:iso:guide
+    number: '38'
+    year: '1983'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC Guide 38:1983
+    urn: urn:iso:std:iso-iec:guide:38
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC GUIDE 38:1983
+    style: v3
+- id: iso.guide.6869
+  identifier:
+    _type: pubid:iso:guide
+    number: '39'
+    year: '1988'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC Guide 39:1988
+    urn: urn:iso:std:iso-iec:guide:39
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC GUIDE 39:1988
+    style: v3
+- id: iso.guide.6870
+  identifier:
+    _type: pubid:iso:guide
+    number: '41'
+    year: '2003'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC Guide 41:2003
+    urn: urn:iso:std:iso-iec:guide:41
+  style: v3
+- id: iso.guide.6871
+  identifier:
+    _type: pubid:iso:guide
+    number: '46'
+    year: '2017'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC Guide 46:2017
+    urn: urn:iso:std:iso-iec:guide:46
+  style: v3
+- id: iso.guide.6872
+  identifier:
+    _type: pubid:iso:guide
+    number: '51'
+    year: '2014'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC Guide 51:2014
+    urn: urn:iso:std:iso-iec:guide:51
+  style: v3
+- id: iso.guide.6873
+  identifier:
+    _type: pubid:iso:guide
+    number: '59'
+    year: '1994'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC Guide 59:1994
+    urn: urn:iso:std:iso-iec:guide:59
+  style: v3
+  non_normalized_aliases:
+  - spelling: Guide ISO/IEC 59:1994
+    style: v3
+- id: iso.guide.6874
+  identifier:
+    _type: pubid:iso:guide
+    number: '63'
+    year: '2019'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC Guide 63:2019
+    urn: urn:iso:std:iso-iec:guide:63
+  style: v3
+- id: iso.guide.6875
+  identifier:
+    _type: pubid:iso:guide
+    number: '71'
+    year: '2014'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC Guide 71:2014
+    urn: urn:iso:std:iso-iec:guide:71
+  style: v3
+- id: iso.guide.6876
+  identifier:
+    _type: pubid:iso:guide
+    number: '76'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC Guide 76
+    urn: urn:iso:std:iso-iec:guide:76
+  style: v3
+  non_normalized_aliases:
+  - spelling: Руководство ИСО/МЭК 76
+    style: v3
+- id: iso.guide.6877
+  identifier:
+    _type: pubid:iso:guide
+    number: '99'
+    year: '2007'
+    languages:
+    - code: ru
+      original_code: ru
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC Guide 99:2007(ru)
+    urn: urn:iso:std:iso-iec:guide:99:ru
+  style: v3

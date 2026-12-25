@@ -472,6 +472,33 @@
       "urn": "urn:isbn"
     }
   ],
+  "iso": [
+    {
+      "id": "iso.amendment.0009",
+      "input": "IEC 62304:2006/Amd 1:2015",
+      "urn": "urn:iso:std:iec:62304:amd:1:2015:v1"
+    },
+    {
+      "id": "iso.amendment.0010",
+      "input": "IEC 62366-1:2015/Amd 1:2020",
+      "urn": "urn:iso:std:iec:62366:-1:amd:1:2020:v1"
+    },
+    {
+      "id": "iso.amendment.0060",
+      "input": "ISO 10231:2003/Amd 1:2015",
+      "urn": "urn:iso:std:iso:10231:amd:1:2015:v1"
+    },
+    {
+      "id": "iso.amendment.0196",
+      "input": "ISO 105-B01:1994/AMD 1:1998",
+      "urn": "urn:iso:std:iso:105:-B01:amd:1:1998:v1"
+    },
+    {
+      "id": "iso.amendment.0199",
+      "input": "ISO 105-B02:1994/AMD 1:1998",
+      "urn": "urn:iso:std:iso:105:-B02:amd:1:1998:v1"
+    }
+  ],
   "jis": [
     {
       "id": "jis.amendment.10564",

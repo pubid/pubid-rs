@@ -50,6 +50,7 @@ pub mod ietf;
 pub mod iho;
 pub mod ire;
 pub mod isbn;
+pub mod iso;
 pub mod jis;
 /// The Model Context Protocol server (feature `mcp`).
 #[cfg(feature = "mcp")]
@@ -102,6 +103,7 @@ pub use ietf::{IetfIdentifier, IetfKind};
 pub use iho::{IhoIdentifier, IhoKind};
 pub use ire::IreIdentifier;
 pub use isbn::IsbnIdentifier;
+pub use iso::{IsoDate, IsoEdition, IsoIdentifier, IsoKind, IsoLanguage, IsoPublisher};
 pub use jis::JisIdentifier;
 pub use nema::NemaIdentifier;
 pub use nesc::{NescIdentifier, NescKind};

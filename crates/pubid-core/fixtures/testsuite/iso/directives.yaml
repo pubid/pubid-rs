@@ -1,0 +1,126 @@
+---
+- id: iso.directives.6836
+  identifier:
+    _type: pubid:iso:directives
+    number: '1'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC DIR 1
+    urn: urn:iso:doc:iso-iec:dir:1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC Directives Part 1
+    style: v3
+  - spelling: ISO/IEC Directives, Part 1
+    style: v3
+- id: iso.directives.6842
+  identifier:
+    _type: pubid:iso:directives
+    number: '1'
+    year: '2022'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC DIR 1:2022
+    urn: urn:iso:doc:iso-iec:dir:1:2022
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC Directives, Part 1:2022
+    style: v3
+- id: iso.directives.6844
+  identifier:
+    _type: pubid:iso:directives
+    number: '2'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC DIR 2
+    urn: urn:iso:doc:iso-iec:dir:2
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC Directives Part 2
+    style: v3
+  - spelling: ISO/IEC Directives, Part 2
+    style: v3
+- id: iso.directives.6845
+  identifier:
+    _type: pubid:iso:directives
+    number: '2'
+    part: IEC
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC DIR 2 IEC
+    urn: urn:iso:doc:iso-iec:dir:2:iec
+  style: v3
+- id: iso.directives.6846
+  identifier:
+    _type: pubid:iso:directives
+    number: '2'
+    part: IEC
+    year: '2022'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC DIR 2 IEC:2022
+    urn: urn:iso:doc:iso-iec:dir:2:iec:2022
+  style: v3
+- id: iso.directives.6847
+  identifier:
+    _type: pubid:iso:directives
+    number: '2'
+    part: ISO
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC DIR 2 ISO
+    urn: urn:iso:doc:iso-iec:dir:2:iso
+  style: v3
+- id: iso.directives.6848
+  identifier:
+    _type: pubid:iso:directives
+    number: '2'
+    part: ISO
+    year: '2022'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC DIR 2 ISO:2022
+    urn: urn:iso:doc:iso-iec:dir:2:iso:2022
+  style: v3
+- id: iso.directives.6849
+  identifier:
+    _type: pubid:iso:directives
+    number: '2'
+    year: '2021'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC DIR 2:2021
+    urn: urn:iso:doc:iso-iec:dir:2:2021
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC Directives, Part 2:2021
+    style: v3
+- id: iso.directives.6892
+  identifier:
+    _type: pubid:iso:directives
+    copublishers:
+    - IEC
+    subgroup: JTC 1
+  representations:
+    human: ISO/IEC JTC 1 DIR
+    urn: urn:iso:doc:iso-iec:jtc:1:dir
+  style: v3
+- id: iso.directives.6893
+  identifier:
+    _type: pubid:iso:directives
+    year: '2004'
+    copublishers:
+    - IEC
+    subgroup: JTC 1
+  representations:
+    human: ISO/IEC JTC 1 DIR:2004
+    urn: urn:iso:doc:iso-iec:jtc:1:dir:2004
+  style: v3

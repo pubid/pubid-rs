@@ -115,6 +115,10 @@ pub enum Identifier {
     /// documents, the `+AMD+COR` chains, the VAP deliverable wrapper
     /// and the attached supplements).
     Iec(crate::iec::IecIdentifier),
+    /// An ISO identifier (the 19-class surface: the document types, the
+    /// draft ladder, the supplement chains, the directives documents and
+    /// the bundled `+` face).
+    Iso(crate::iso::IsoIdentifier),
     /// A NEMA identifier (the single `pubid:nema:standard` leaf).
     Nema(crate::nema::NemaIdentifier),
 }
@@ -152,6 +156,7 @@ impl Identifier {
             Identifier::Iho(id) => id.to_hash(),
             Identifier::Iala(id) => id.to_hash(),
             Identifier::Iec(id) => id.to_hash(),
+            Identifier::Iso(id) => id.to_hash(),
             Identifier::Nema(id) => id.to_hash(),
         }
     }
@@ -188,6 +193,7 @@ impl Identifier {
             Identifier::Iho(id) => id.to_human(),
             Identifier::Iala(id) => id.to_human(),
             Identifier::Iec(id) => id.to_human(),
+            Identifier::Iso(id) => id.to_human(),
             Identifier::Nema(id) => id.to_human(),
         }
     }
@@ -224,6 +230,7 @@ impl Identifier {
             Identifier::Iho(id) => id.to_urn().ok(),
             Identifier::Iala(id) => id.to_urn(),
             Identifier::Iec(id) => Some(id.to_urn()),
+            Identifier::Iso(id) => Some(id.to_urn()),
             Identifier::Nema(id) => Some(id.to_urn()),
         }
     }
@@ -293,6 +300,9 @@ impl Identifier {
             )),
             _ if kind.starts_with("pubid:iec:") => {
                 Ok(Identifier::Iec(crate::iec::IecIdentifier::from_hash(hash)?))
+            }
+            _ if kind.starts_with(crate::iso::IsoKind::KIND_PREFIX) => {
+                Ok(Identifier::Iso(crate::iso::IsoIdentifier::from_hash(hash)?))
             }
             "pubid:nema:standard" => Ok(Identifier::Nema(crate::nema::NemaIdentifier::from_hash(
                 hash,
@@ -388,6 +398,7 @@ flavor_impls!(
     "iho" => IhoImpl, Iho, crate::iho::IhoIdentifier,
     "iala" => IalaImpl, Iala, crate::iala::IalaIdentifier,
     "iec" => IecImpl, Iec, crate::iec::IecIdentifier,
+    "iso" => IsoImpl, Iso, crate::iso::IsoIdentifier,
     "nema" => NemaImpl, Nema, crate::nema::NemaIdentifier,
 );
 
@@ -698,6 +709,26 @@ vendored_corpora!(
         ("standard.yaml", IALA_STANDARD),
         ("_negative.yaml", IALA_NEGATIVE),
         ("_status.yaml", IALA_STATUS),
+    ],
+    "iso" => [
+        ("amendment.yaml", ISO_AMENDMENT),
+        ("bundled_identifier.yaml", ISO_BUNDLED_IDENTIFIER),
+        ("corrigendum.yaml", ISO_CORRIGENDUM),
+        ("data.yaml", ISO_DATA),
+        ("directives.yaml", ISO_DIRECTIVES),
+        ("directives_supplement.yaml", ISO_DIRECTIVES_SUPPLEMENT),
+        ("guide.yaml", ISO_GUIDE),
+        ("international_standard.yaml", ISO_INTERNATIONAL_STANDARD),
+        ("international_standardized_profile.yaml", ISO_INTERNATIONAL_STANDARDIZED_PROFILE),
+        ("international_workshop_agreement.yaml", ISO_INTERNATIONAL_WORKSHOP_AGREEMENT),
+        ("pas.yaml", ISO_PAS),
+        ("recommendation.yaml", ISO_RECOMMENDATION),
+        ("tc_document.yaml", ISO_TC_DOCUMENT),
+        ("technical_report.yaml", ISO_TECHNICAL_REPORT),
+        ("technical_specification.yaml", ISO_TECHNICAL_SPECIFICATION),
+        ("technology_trends_assessments.yaml", ISO_TECHNOLOGY_TRENDS_ASSESSMENTS),
+        ("_negative.yaml", ISO_NEGATIVE),
+        ("_status.yaml", ISO_STATUS),
     ],
     "nema" => [
         ("standard.yaml", NEMA_STANDARD),

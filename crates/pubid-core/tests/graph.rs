@@ -90,9 +90,10 @@ fn the_dataset_matches_by_human_and_urn() {
 }
 
 /// `amends`: the cen adopted EN carries the ISO amendment's edge on
-/// its own hash (the derivation), while the dataset's attested amends
-/// rows target ISO identifiers no ported flavor parses — the entry is
-/// the documented skip, never a faked edge.
+/// its own hash (the derivation); the amends target is an ISO
+/// identifier the iso port keys, so the extract no longer documents an
+/// unmaterializable-target skip — and the edge still names the ISO
+/// base, never the EN wrapper, so no incoming receipt exists.
 #[test]
 fn the_amends_edge_rides_the_origin_hash() {
     let doc = chain("EN ISO 13485:2016/Amd 1:2016", None).expect("chain");
@@ -107,16 +108,21 @@ fn the_amends_edge_rides_the_origin_hash() {
         "pubid:iso:international-standard"
     );
     assert_eq!(edge["targets"][0]["number"], "13485");
-    // The amends target is an ISO identifier: no ported flavor keys
-    // it, so no incoming receipt exists (the dataset documents the
-    // skip class).
+    // The amends target is an ISO identifier: the iso flavor keys it,
+    // but the edge names the ISO base, not the EN wrapper, so the
+    // wrapper's own chain carries no incoming receipt.
     assert!(doc.incoming.is_empty());
+    assert!(
+        pubid::conformance::Identifier::from_hash(&edge["targets"][0]).is_ok(),
+        "the amends target materializes through the fleet dispatch"
+    );
     assert!(
         graph_table()
             .notes
             .iter()
-            .any(|note| note.contains("target renders no keys")),
-        "the extract documents the unmaterializable amends targets"
+            .any(|note| note.contains("Skips (documented, never faked): none")),
+        "the extract carries no unmaterializable target any more: {:?}",
+        graph_table().notes
     );
 }
 
@@ -166,16 +172,19 @@ fn the_rejection_contract_is_unchanged() {
     }
 }
 
-/// The motivating example: `ISO 4507:2007` parses under the iec
-/// flavor's ISO-published head (the gem 2.0.60 oracle agrees — same
-/// hash), and the chain answers honestly: no attested edge names it,
-/// so the walk is the origin alone.
+/// The motivating example: `ISO 4507:2007` parses under the iso flavor
+/// (the ISO-published head the iec artifact also accepts loses the
+/// detection vote to the flavor that owns the `ISO` leading token), and
+/// the chain answers honestly: no attested edge names it, so the walk
+/// is the origin alone.
 #[test]
 fn the_motivating_example_answers_from_the_parse() {
     let doc = chain("ISO 4507:2007", None).expect("chain");
-    assert_eq!(doc.flavor, "iec");
-    assert_eq!(doc.type_tag, "pubid:iec:international-standard");
-    assert_eq!(doc.hash["publisher"], "ISO");
+    assert_eq!(doc.flavor, "iso");
+    assert_eq!(doc.type_tag, "pubid:iso:international-standard");
+    // The ISO class default publisher stays off the wire (the iec hash
+    // spells it out).
+    assert!(doc.hash.get("publisher").is_none(), "{:?}", doc.hash);
     assert_eq!(doc.hash["number"], "4507");
     assert_eq!(doc.origin.human, "ISO 4507:2007");
     assert!(doc.relations.is_empty());
