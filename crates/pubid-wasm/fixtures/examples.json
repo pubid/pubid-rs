@@ -607,6 +607,33 @@
       "urn": "urn:itu:t:Q.1400:1993:1:02/1995"
     }
   ],
+  "jcgm": [
+    {
+      "id": "jcgm.amendment.0004",
+      "input": "JCGM 100:2008/Amd 1",
+      "urn": "urn:jcgm:100:2008:amendment:1"
+    },
+    {
+      "id": "jcgm.amendment.0005",
+      "input": "JCGM 100:2008/Amd 1:2025-07-25",
+      "urn": "urn:jcgm:100:2008:amendment:1:2025"
+    },
+    {
+      "id": "jcgm.amendment.0006",
+      "input": "JCGM 100:2008/Amd 1:2026",
+      "urn": "urn:jcgm:100:2008:amendment:1:2026"
+    },
+    {
+      "id": "jcgm.corrigendum.0007",
+      "input": "JCGM 101:2008/Cor 1:2009",
+      "urn": "urn:jcgm:101:2008:corrigendum:1:2009"
+    },
+    {
+      "id": "jcgm.corrigendum.0017",
+      "input": "JCGM 200:2008 Corrigendum",
+      "urn": "urn:jcgm:200:2008:corrigendum"
+    }
+  ],
   "jis": [
     {
       "id": "jis.amendment.10564",

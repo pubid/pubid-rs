@@ -474,6 +474,10 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         // `ISO/ASME …`); those stay unowned here, so an input only the
         // asme grammar parses resolves to asme by its single hit.
         "asme" => word == "ASME" || word.starts_with("ASME/"),
+        // The JCGM head (the gem's `Pubid::Jcgm::PREFIXES`, the sole
+        // publisher token; every JCGM face — the guides, the GUM series,
+        // the meetings and the supplements — prints it first).
+        "jcgm" => word == "JCGM",
         _ => false,
     }
 }

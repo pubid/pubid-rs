@@ -42,6 +42,16 @@ space-separated `ASME PTC n` → `ASME PTCn` joins, the `ASME V V n` →
 `ASME V&Vn` fold, the `(SPANISH)-year` → `year (SPANISH)` reorder, the
 `Proposed revision of` → `Revision of` fold and the `…/ASME …` →
 `… /ASME …` space; exporter metadata, not corpus rows).
+The `jcgm` slice is the port that followed: a byte copy of `tests/jcgm/`
+(7 files — the five class fixtures `guide`, `gum_guide`, `meeting`,
+`amendment`, `corrigendum`, `_status.yaml`, plus the exporter's
+`_normalization.yaml` metadata) at the same ref — its `_status.yaml` is
+clean (0 known mismatches) and it carries no `_negative.yaml`, so all 31
+gated rows count. The `_normalization.yaml` records the two dotted
+supplement spellings the corpus attests as normalizing pairs
+(`JCGM 100:2008/Amd.1:2026` → `…/Amd 1:2026`,
+`JCGM 101:2008/Cor.1:2009` → `…/Cor 1:2009`; exporter metadata, not
+corpus rows — the aliases ride on their class fixtures).
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -272,6 +282,14 @@ File sha256s at the pinned ref:
   - `_negative.yaml` sha256 9373315c983fd1b9b9dac2a39112c79bc98192086d7c0bb6f4e4d1c706f4fe89
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `book.yaml` sha256 6fad7222912f582f7a099382d969debf6e9f368946d27663a61be502422e5e84
+- jcgm:
+  - `_normalization.yaml` sha256 10d8816c6612a4c29da7735fc9f4b1cec6134ccd66b8ff6dd3abb5ca21efeaa5
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `amendment.yaml` sha256 9df5c7bc61425cac44dfcc2960879815eae9a8dcb98bc5c5f8bedad73102bb27
+  - `corrigendum.yaml` sha256 6a6fb916d8325e9dd0dd5a8e76f9ce89e25d4d0b84bb3338f7c59a27824ac548
+  - `guide.yaml` sha256 3e1d5a6d108f6e7ae2dcd0adc061fcd91c3224975b7ef4930ce83f5bfb800b03
+  - `gum_guide.yaml` sha256 b6a69daf3c7bcd878b55597aa3d043217bf72c04d17085e384773174d2b3f389
+  - `meeting.yaml` sha256 c6e20922bd81fe49dfcbd6ccef9760164cf6b7f4260086aaed1865c245912a8d
 - jis:
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `amendment.yaml` sha256 298dd02bf2fced7a25b498198e22833d10348bfde126ba20c6f385d9a23eb7d9

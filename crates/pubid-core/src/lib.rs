@@ -55,6 +55,7 @@ pub mod ire;
 pub mod isbn;
 pub mod iso;
 pub mod itu;
+pub mod jcgm;
 pub mod jis;
 /// The Model Context Protocol server (feature `mcp`).
 #[cfg(feature = "mcp")]
@@ -113,6 +114,7 @@ pub use ire::IreIdentifier;
 pub use isbn::IsbnIdentifier;
 pub use iso::{IsoDate, IsoEdition, IsoIdentifier, IsoKind, IsoLanguage, IsoPublisher};
 pub use itu::{ItuCode, ItuDate, ItuDesignation, ItuIdentifier, ItuKind, ItuTwin};
+pub use jcgm::{JcgmDate, JcgmIdentifier, JcgmKind, JcgmLanguage};
 pub use jis::JisIdentifier;
 pub use nema::NemaIdentifier;
 pub use nesc::{NescIdentifier, NescKind};

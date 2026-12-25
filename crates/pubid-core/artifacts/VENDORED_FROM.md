@@ -52,6 +52,7 @@ asme port (pubid-rs#50) vendors it at the unchanged pin.
 | itu | `aee73ef0599b2b01139df8418b25aa7082b708e92a94c1b22d616ca4f5d9c62c` |
 | ire | `c5ce8862b73036a3bbee88c07dfbb7155e8e9a91e43a96907bd850456fa9f05f` |
 | isbn | `689da0c5fef122b99f1b5d6c02339e46c9443590b9ec9b6ce81ff1b9300e73a0` |
+| jcgm | `81e20a59a6f9245ba39b8b27e0a6d6f02ceb5e0e864c8f7c099862bb806d62ff` |
 | jis | `e06886e29d8b73b9492bc6d6146d8160485604568059c288c6fdfe9339c2a591` |
 | nema | `36e718cbe8c307912c8c5cdfdb0fecec82c5a6a2afc3032344e7f49368e2d516` |
 | nesc | `a5e97216ce732f27ed44a60e2430a47316c53ebecbcd0ff52615d400819d433a` |
@@ -119,6 +120,17 @@ Notes:
   the bracketed notes) plus the two `(raw)` bindings the flavor layer
   walks itself: `designator_code` (the BPVC composite) and
   `reaffirmation` (`{year}`).
+- `jcgm` is the flavor-parity port that followed (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/jcgm.json` at the same
+  `grammar_ref` snapshot (grammar main 1c8dc6ca — the envelope predates
+  the pin move and is unchanged by it). Its single `identifier` entry
+  binds the flat string captures of the `lib/pubid/jcgm/parser.rb` PEG
+  port (`publisher`, `number`, `gum_number`, `date`, `supp_number`,
+  `supp_date`, `languages`, `type_with_stage`): the amendment /
+  corrigendum base wrapper capture is dropped at bake time, so the base
+  keeps the canonical number/date captures and the supplement layer
+  rides as `supp_number` / `supp_date` (the flavor layer rebuilds the
+  nested base).
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

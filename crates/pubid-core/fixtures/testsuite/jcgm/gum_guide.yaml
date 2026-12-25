@@ -1,0 +1,21 @@
+---
+- id: jcgm.gum_guide.0029
+  identifier:
+    _type: pubid:jcgm:gum-guide
+    number: '1'
+    year: '2022'
+    month: '11'
+    day: '28'
+  representations:
+    human: JCGM GUM-1:2022-11-28
+    urn: urn:jcgm:gum.1:2022
+  style: v3
+- id: jcgm.gum_guide.0030
+  identifier:
+    _type: pubid:jcgm:gum-guide
+    number: '6'
+    year: '2020'
+  representations:
+    human: JCGM GUM-6:2020
+    urn: urn:jcgm:gum.6:2020
+  style: v3

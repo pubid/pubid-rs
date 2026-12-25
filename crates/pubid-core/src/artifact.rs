@@ -92,6 +92,7 @@ vendored_artifacts!(
     "cen_pfs" => CEN_PFS_ARTIFACT, cen_pfs_artifact,
     "etsi_pfs" => ETSI_PFS_ARTIFACT, etsi_pfs_artifact,
     "bsi_pfs" => BSI_PFS_ARTIFACT, bsi_pfs_artifact,
+    "jcgm" => JCGM_ARTIFACT, jcgm_artifact,
 );
 
 /// A flavor's artifact by name; `None` when the crate carries no
@@ -140,6 +141,7 @@ pub fn flavor_artifact(flavor: &str) -> Option<Result<&'static PargArtifact>> {
         "cen_pfs" => Some(cen_pfs_artifact()),
         "etsi_pfs" => Some(etsi_pfs_artifact()),
         "bsi_pfs" => Some(bsi_pfs_artifact()),
+        "jcgm" => Some(jcgm_artifact()),
         _ => None,
     }
 }
