@@ -1,0 +1,1881 @@
+---
+- id: ieee.adopted_standard.0003
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:ire
+      number: '2'
+      year: '1955'
+      parts:
+      - S1
+      separator: "."
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '147'
+      stage: Std
+  representations:
+    human: 55 IRE 2.S1 (IEEE Std 147)
+    urn: urn:ieee:ire:2.S1:1955
+  style: v3
+- id: ieee.adopted_standard.0004
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:ire
+      number: '15'
+      year: '1961'
+      parts:
+      - S1
+      separator: "."
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '182'
+      stage: Std
+  representations:
+    human: 61 IRE 15.S1 (IEEE Std 182)
+    urn: urn:ieee:ire:15.S1:1961
+  style: v3
+- id: ieee.adopted_standard.0005
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:ire
+      number: 28 S1
+      year: '1961'
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '216'
+      stage: Std
+  representations:
+    human: 61 IRE 28 S1 (IEEE Std 216)
+    urn: urn:ieee:ire:28 S1:1961
+  style: v3
+- id: ieee.adopted_standard.0006
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:ire
+      number: '12'
+      year: '1962'
+      parts:
+      - S1
+      separator: "."
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '174'
+      stage: Std
+  representations:
+    human: 62 IRE 12.S1 (IEEE Std 174)
+    urn: urn:ieee:ire:12.S1:1962
+  style: v3
+- id: ieee.adopted_standard.0007
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:ire
+      number: '7'
+      year: '1962'
+      parts:
+      - S2
+      separator: "."
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '161'
+      stage: Std
+  representations:
+    human: 62 IRE 7.S2 (IEEE Std 161)
+    urn: urn:ieee:ire:7.S2:1962
+  style: v3
+- id: ieee.adopted_standard.0013
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '14'
+      year: '1925'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '22'
+      publisher: AESC
+      year: '1925'
+      prefix: C
+      stage: Std
+  representations:
+    human: AIEE 14-1925 (AESC C22-1925)
+    urn: urn:ieee:aiee:14:1925
+  style: v3
+- id: ieee.adopted_standard.0015
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '18'
+      year: '1934'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '55'
+      publisher: ASA
+      year: '1934'
+      prefix: C
+      stage: Std
+  representations:
+    human: AIEE 18-1934 (ASA C55-1934)
+    urn: urn:ieee:aiee:18:1934
+  style: v3
+  non_normalized_aliases:
+  - spelling: AIEE 18-1934 (ASA C55 1934)
+    style: v3
+- id: ieee.adopted_standard.0106
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '12'
+      type: 'No'
+      year: '1934'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '57'
+      publisher: ASA
+      year: '1933'
+      prefix: C
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: AIEE No 12-1934 (ASA C57.1-1933)
+    urn: urn:ieee:aiee:12:1934
+  style: v3
+- id: ieee.adopted_standard.0108
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '14'
+      type: 'No'
+      year: '1925'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '22'
+      publisher: AESC
+      year: '1925'
+      prefix: C
+      stage: Std
+  representations:
+    human: AIEE No 14-1925 (AESC C22-1925)
+    urn: urn:ieee:aiee:14:1925
+  style: v3
+- id: ieee.adopted_standard.0110
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '15'
+      type: 'No'
+      year: '1944'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '19'
+      publisher: ASA
+      year: '1943'
+      prefix: C
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: AIEE No 15-1944 (ASA C19.1-1943)
+    urn: urn:ieee:aiee:15:1944
+  style: v3
+- id: ieee.adopted_standard.0111
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '15'
+      type: 'No'
+      year: '1959'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '19'
+      publisher: ASA
+      year: '1959'
+      prefix: C
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: AIEE No 15-1959 (ASA C19.1-1959)
+    urn: urn:ieee:aiee:15:1959
+  style: v3
+- id: ieee.adopted_standard.0112
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '18'
+      type: 'No'
+      year: '1934'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '55'
+      publisher: ASA
+      year: '1934'
+      prefix: C
+      stage: Std
+  representations:
+    human: AIEE No 18-1934 (ASA C55-1934)
+    urn: urn:ieee:aiee:18:1934
+  style: v3
+- id: ieee.adopted_standard.0139
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '30'
+      type: 'No'
+      year: '1937'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '8'
+      publisher: ASA
+      year: '1932'
+      prefix: C
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: AIEE No 30-1937 (ASA C8.1-1932)
+    urn: urn:ieee:aiee:30:1937
+  style: v3
+- id: ieee.adopted_standard.0145
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '41'
+      type: 'No'
+      year: '1930'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: 29A
+      publisher: ASA
+      year: '1930'
+      prefix: C
+      stage: Std
+  representations:
+    human: AIEE No 41-1930 (ASA C29A-1930)
+    urn: urn:ieee:aiee:41:1930
+  style: v3
+- id: ieee.adopted_standard.0146
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '41'
+      type: 'No'
+      year: '1944'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '29'
+      publisher: ASA
+      year: '1944'
+      prefix: C
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: AIEE No 41-1944 (ASA C29.1-1944)
+    urn: urn:ieee:aiee:41:1944
+  style: v3
+- id: ieee.adopted_standard.0147
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '42'
+      type: 'No'
+      year: '1923'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '10'
+      publisher: ASA
+      year: '1924'
+      prefix: C
+      stage: Std
+  representations:
+    human: AIEE No 42-1923 (ASA C10-1924)
+    urn: urn:ieee:aiee:42:1923
+  style: v3
+- id: ieee.adopted_standard.0161
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '511'
+      type: 'No'
+      year: '1956'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '275'
+      stage: Std
+  representations:
+    human: AIEE No 511-1956 (IEEE Std 275)
+    urn: urn:ieee:aiee:511:1956
+  style: v3
+- id: ieee.adopted_standard.0174
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '750'
+      type: 'No'
+      year: '1947'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '127'
+      stage: Std
+  representations:
+    human: AIEE No 750-1947 (IEEE Std 127)
+    urn: urn:ieee:aiee:750:1947
+  style: v3
+- id: ieee.adopted_standard.0189
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '91'
+      type: 'No'
+      year: '1962'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '32'
+      publisher: ASA
+      year: '1962'
+      prefix: "Y"
+      parts:
+      - '14'
+      separator: "."
+      stage: Std
+  representations:
+    human: AIEE No 91-1962 (ASA Y32.14-1962)
+    urn: urn:ieee:aiee:91:1962
+  style: v3
+- id: ieee.adopted_standard.0192
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '950'
+      type: 'No'
+      year: '1952'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '139'
+      stage: Std
+  representations:
+    human: AIEE No 950-1952 (IEEE Std 139)
+    urn: urn:ieee:aiee:950:1952
+  style: v3
+- id: ieee.adopted_standard.0197
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '12'
+      type: No.
+      year: '1934'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '57'
+      publisher: ASA
+      year: '1933'
+      prefix: C
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: AIEE No. 12-1934 (ASA C57.1-1933)
+    urn: urn:ieee:aiee:12:1934
+  style: v3
+- id: ieee.adopted_standard.0213
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '12'
+      type: Std
+      year: '1934'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '57'
+      publisher: ASA
+      year: '1933'
+      prefix: C
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: AIEE Std 12-1934 (ASA C57.1-1933)
+    urn: urn:ieee:aiee:12:1934
+  style: v3
+- id: ieee.adopted_standard.0214
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '15'
+      type: Std
+      year: '1944'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '19'
+      publisher: ASA
+      year: '1943'
+      prefix: C
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: AIEE Std 15-1944 (ASA C19.1-1943)
+    urn: urn:ieee:aiee:15:1944
+  style: v3
+- id: ieee.adopted_standard.0215
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '15'
+      type: Std
+      year: '1959'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '19'
+      publisher: ASA
+      year: '1959'
+      prefix: C
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: AIEE Std 15-1959 (ASA C19.1-1959)
+    urn: urn:ieee:aiee:15:1959
+  style: v3
+- id: ieee.adopted_standard.0216
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '30'
+      type: Std
+      year: '1937'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '8'
+      publisher: ASA
+      year: '1932'
+      prefix: C
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: AIEE Std 30-1937 (ASA C8.1-1932)
+    urn: urn:ieee:aiee:30:1937
+  style: v3
+- id: ieee.adopted_standard.0217
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '41'
+      type: Std
+      year: '1930'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: 29A
+      publisher: ASA
+      year: '1930'
+      prefix: C
+      stage: Std
+  representations:
+    human: AIEE Std 41-1930 (ASA C29A-1930)
+    urn: urn:ieee:aiee:41:1930
+  style: v3
+- id: ieee.adopted_standard.0218
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '41'
+      type: Std
+      year: '1944'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '29'
+      publisher: ASA
+      year: '1944'
+      prefix: C
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: AIEE Std 41-1944 (ASA C29.1-1944)
+    urn: urn:ieee:aiee:41:1944
+  style: v3
+- id: ieee.adopted_standard.0219
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '42'
+      type: Std
+      year: '1923'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '10'
+      publisher: ASA
+      year: '1924'
+      prefix: C
+      stage: Std
+  representations:
+    human: AIEE Std 42-1923 (ASA C10-1924)
+    urn: urn:ieee:aiee:42:1923
+  style: v3
+- id: ieee.adopted_standard.0220
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '511'
+      type: Std
+      year: '1956'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '275'
+      stage: Std
+  representations:
+    human: AIEE Std 511-1956 (IEEE Std 275)
+    urn: urn:ieee:aiee:511:1956
+  style: v3
+  non_normalized_aliases:
+  - spelling: AIEE Std 511-1956 (IEEE 275)
+    style: v3
+- id: ieee.adopted_standard.0221
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '750'
+      type: Std
+      year: '1947'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '127'
+      stage: Std
+  representations:
+    human: AIEE Std 750-1947 (IEEE Std 127)
+    urn: urn:ieee:aiee:750:1947
+  style: v3
+  non_normalized_aliases:
+  - spelling: AIEE Std 750-1947 (IEEE 127)
+    style: v3
+- id: ieee.adopted_standard.0226
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '91'
+      type: Std
+      year: '1962'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '32'
+      publisher: ASA
+      year: '1962'
+      prefix: "Y"
+      parts:
+      - '14'
+      separator: "."
+      stage: Std
+  representations:
+    human: AIEE Std 91-1962 (ASA Y32.14-1962)
+    urn: urn:ieee:aiee:91:1962
+  style: v3
+- id: ieee.adopted_standard.0227
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:aiee
+      number: '950'
+      type: Std
+      year: '1952'
+      original_format: short
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '139'
+      stage: Std
+  representations:
+    human: AIEE Std 950-1952 (IEEE Std 139)
+    urn: urn:ieee:aiee:950:1952
+  style: v3
+  non_normalized_aliases:
+  - spelling: AIEE Std 950-1952 (IEEE 139)
+    style: v3
+- id: ieee.adopted_standard.0245
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '37'
+      publisher: ANSI
+      year: '1973'
+      prefix: C
+      parts:
+      - '13'
+      separator: "."
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '20'
+      year: '1973'
+      stage: Std
+  representations:
+    human: ANSI C37.13-1973 (IEEE Std 20-1973)
+    urn: urn:ieee:ansi:C37.13:1973
+  style: v3
+- id: ieee.adopted_standard.0250
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '37'
+      publisher: ANSI
+      year: '1972'
+      prefix: C
+      parts:
+      - '27'
+      separator: "."
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '331'
+      year: '1972'
+      stage: Std
+  representations:
+    human: ANSI C37.27-1972 (IEEE Std 331-1972)
+    urn: urn:ieee:ansi:C37.27:1972
+  style: v3
+- id: ieee.adopted_standard.0672
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      publisher: ANSI/IEEE
+      year: '1992'
+      parts:
+      - '5'
+      separator: "."
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '8802'
+      publisher: ISO
+      copublisher:
+      - IEC
+      parts:
+      - '5'
+      separator: "-"
+      stage: Std
+  representations:
+    human: ANSI/IEEE 802.5-1992 (ISO/IEC 8802-5)
+    urn: urn:ieee:ansi/ieee:802.5:1992
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/IEEE Std 802.5-1992 (ISO/IEC 8802-5)
+    style: v3
+- id: ieee.adopted_standard.0673
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      publisher: ANSI/IEEE
+      year: '1998'
+      parts:
+      - '5'
+      separator: "."
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '8802'
+      publisher: ISO
+      copublisher:
+      - IEC
+      parts:
+      - '5'
+      separator: "-"
+      stage: Std
+  representations:
+    human: ANSI/IEEE 802.5-1998 (ISO/IEC 8802-5)
+    urn: urn:ieee:ansi/ieee:802.5:1998
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/IEEE Std 802.5-1998 (ISO/IEC 8802-5)
+    style: v3
+- id: ieee.adopted_standard.0759
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '37'
+      publisher: ANSI/IEEE
+      year: '1969'
+      prefix: C
+      parts:
+      - '92'
+      separator: "."
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '288'
+      year: '1969'
+      stage: Std
+  representations:
+    human: ANSI/IEEE C37.92-1969 (IEEE Std 288-1969)
+    urn: urn:ieee:ansi/ieee:C37.92:1969
+  style: v3
+- id: ieee.adopted_standard.0823
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '61523'
+      edition: '1.0'
+      publisher: IEC
+      year: '2015'
+      edition_month: '03'
+      parts:
+      - '4'
+      separator: "-"
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '1801'
+      year: '2013'
+      stage: Std
+  representations:
+    human: IEC 61523-4 Edition 1.0 2015-03 (IEEE Std 1801-2013)
+    urn: urn:ieee:iec:61523-4:2015
+  style: v3
+- id: ieee.adopted_standard.0831
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '62271'
+      publisher: IEC
+      parts:
+      - '111'
+      separator: "-"
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '37'
+      year: '2018'
+      prefix: C
+      parts:
+      - '60'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEC 62271-111 (IEEE Std C37.60-2018)
+    urn: urn:ieee:iec:62271-111
+  style: v3
+- id: ieee.adopted_standard.4455
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: C37
+      draft: D4, Jan 2012
+      prefix: P
+      parts:
+      - '111'
+      separator: "."
+      stage: D4
+    adopted_identifiers:
+    - _type: pubid:iec:international-standard
+      edition: '2'
+      number: '60255'
+      part: '24'
+  representations:
+    human: IEEE PC37.111/D4, Jan, 2012 (IEC 60255-24 ED2)
+    urn: urn:ieee:ieee:PC37.111
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC37.111/D4, January 2012 (IEC 60255-24 ED2)
+    style: v3
+- id: ieee.adopted_standard.5464
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '144'
+      year: '1971'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C37.24
+      year: '1971'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 144-1971 (ANSI C37.24-1971)
+    urn: urn:ieee:ieee:144:1971
+  style: v3
+- id: ieee.adopted_standard.5555
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '149'
+      year: '1955'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C16.11
+      year: '1971'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 149-1955 (ANSI C16.11-1971)
+    urn: urn:ieee:ieee:149:1955
+  style: v3
+- id: ieee.adopted_standard.5700
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '159'
+      year: '1972'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:ire
+      number: 7 S2
+      year: '1952'
+  representations:
+    human: IEEE Std 159-1972 (52 IRE 7 S2)
+    urn: urn:ieee:ieee:159:1972
+  style: v3
+- id: ieee.adopted_standard.5879
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '167'
+      year: '1966'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C16.37
+      year: '1971'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 167-1966 (ANSI C16.37-1971)
+    urn: urn:ieee:ieee:167:1966
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE 167-1966 (ANSI C16.37-1971)
+    style: v3
+- id: ieee.adopted_standard.5955
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '172'
+      year: '1971'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C16.26
+      year: '1972'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 172-1971 (ANSI C16.26-1972)
+    urn: urn:ieee:ieee:172:1971
+  style: v3
+- id: ieee.adopted_standard.5978
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '175'
+      year: '1960'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:ire
+      number: 13 S1
+      year: '1960'
+  representations:
+    human: IEEE Std 175-1960 (60 IRE 13 S1)
+    urn: urn:ieee:ieee:175:1960
+  style: v3
+- id: ieee.adopted_standard.5981
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '176'
+      year: '1949'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C83.3
+      year: '1951'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 176-1949 (ANSI C83.3-1951)
+    urn: urn:ieee:ieee:176:1949
+  style: v3
+- id: ieee.adopted_standard.5986
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '178'
+      year: '1958'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C83.23
+      year: '1960'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 178-1958 (ANSI C83.23-1960)
+    urn: urn:ieee:ieee:178:1958
+  style: v3
+- id: ieee.adopted_standard.5996
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '179'
+      year: '1961'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C83.24
+      year: '1962'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 179-1961 (ANSI C83.24-1962)
+    urn: urn:ieee:ieee:179:1961
+  style: v3
+- id: ieee.adopted_standard.6004
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '18'
+      year: '1968'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C55.1
+      year: '1968'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 18-1968 (ANSI C55.1-1968)
+    urn: urn:ieee:ieee:18:1968
+  style: v3
+- id: ieee.adopted_standard.6164
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '20'
+      year: '1973'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C37.13
+      year: '1973'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 20-1973 (ANSI C37.13-1973)
+    urn: urn:ieee:ieee:20:1973
+  style: v3
+- id: ieee.adopted_standard.6208
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '21'
+      year: '1964'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '76'
+      publisher: ASA
+      year: '1964'
+      prefix: C
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 21-1964 (ASA C76.1-1964)
+    urn: urn:ieee:ieee:21:1964
+  style: v3
+- id: ieee.adopted_standard.6209
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '211'
+      year: '1969'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C16.40
+      year: '1972'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 211-1969 (ANSI C16.40-1972)
+    urn: urn:ieee:ieee:211:1969
+  style: v3
+- id: ieee.adopted_standard.6222
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '219'
+      year: '1961'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: S1.5
+      year: '1963'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 219-1961 (ANSI S1.5-1963)
+    urn: urn:ieee:ieee:219:1961
+  style: v3
+- id: ieee.adopted_standard.6229
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '24'
+      year: '1977'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C76.2
+      year: '1977'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 24-1977 (ANSI C76.2-1977)
+    urn: urn:ieee:ieee:24:1977
+  style: v3
+- id: ieee.adopted_standard.6314
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '273'
+      year: '1967'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C36.91
+      year: '1972'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 273-1967 (ANSI C36.91-1972)
+    urn: urn:ieee:ieee:273:1967
+  style: v3
+- id: ieee.adopted_standard.6356
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '285'
+      year: '1968'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C16.42
+      year: '1972'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 285-1968 (ANSI C16.42-1972)
+    urn: urn:ieee:ieee:285:1968
+  style: v3
+- id: ieee.adopted_standard.6409
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '301'
+      year: '1969'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: N42.2
+      year: '1969'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 301-1969 (ANSI N42.2-1969)
+    urn: urn:ieee:ieee:301:1969
+  style: v3
+- id: ieee.adopted_standard.6434
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '315'
+      year: '1971'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: Y32.2
+      year: '1970'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 315-1971 (ANSI Y32.2-1970)
+    urn: urn:ieee:ieee:315:1971
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE 315-1971 (ANSI Y32.2-1970)
+    style: v3
+- id: ieee.adopted_standard.6438
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '317'
+      year: '1972'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: N45.3
+      year: '1973'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 317-1972 (ANSI N45.3-1973)
+    urn: urn:ieee:ieee:317:1972
+  style: v3
+- id: ieee.adopted_standard.6446
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '320'
+      year: '1972'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C37.010
+      year: '1972'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 320-1972 (ANSI C37.010-1972)
+    urn: urn:ieee:ieee:320:1972
+  style: v3
+- id: ieee.adopted_standard.6447
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '321'
+      year: '1973'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C37.61
+      year: '1973'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 321-1973 (ANSI C37.61-1973)
+    urn: urn:ieee:ieee:321:1973
+  style: v3
+- id: ieee.adopted_standard.6448
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '322'
+      year: '1971'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: Z210.2
+      year: '1972'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 322-1971 (ANSI Z210.2-1972)
+    urn: urn:ieee:ieee:322:1971
+  style: v3
+- id: ieee.adopted_standard.6453
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '325'
+      year: '1971'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: N42.8
+      year: '1972'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 325-1971 (ANSI N42.8-1972)
+    urn: urn:ieee:ieee:325:1971
+  style: v3
+- id: ieee.adopted_standard.6455
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '328'
+      year: '1971'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C37.0721
+      year: '1971'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 328-1971 (ANSI C37.0721-1971)
+    urn: urn:ieee:ieee:328:1971
+  style: v3
+- id: ieee.adopted_standard.6456
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '331'
+      year: '1972'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C37.27
+      year: '1972'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 331-1972 (ANSI C37.27-1972)
+    urn: urn:ieee:ieee:331:1972
+  style: v3
+- id: ieee.adopted_standard.6470
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '338'
+      year: '1971'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: N41.3
+      publisher:
+        body: ANSI
+  representations:
+    human: IEEE Std 338-1971 (ANSI N41.3)
+    urn: urn:ieee:ieee:338:1971
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 338-1971/ANSI N41.3
+    style: v3
+- id: ieee.adopted_standard.6475
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '339'
+      year: '1972'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C37.074
+      year: '1972'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 339-1972 (ANSI C37.074-1972)
+    urn: urn:ieee:ieee:339:1972
+  style: v3
+- id: ieee.adopted_standard.6476
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '340'
+      year: '1972'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C37.076
+      year: '1972'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 340-1972 (ANSI C37.076-1972)
+    urn: urn:ieee:ieee:340:1972
+  style: v3
+- id: ieee.adopted_standard.6477
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '341'
+      year: '1972'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C37.073
+      year: '1972'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 341-1972 (ANSI C37.073-1972)
+    urn: urn:ieee:ieee:341:1972
+  style: v3
+- id: ieee.adopted_standard.6478
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '342'
+      year: '1973'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C37.0731
+      year: '1973'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 342-1973 (ANSI C37.0731-1973)
+    urn: urn:ieee:ieee:342:1973
+  style: v3
+- id: ieee.adopted_standard.6479
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '343'
+      year: '1972'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C37.078
+      year: '1972'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 343-1972 (ANSI C37.078-1972)
+    urn: urn:ieee:ieee:343:1972
+  style: v3
+- id: ieee.adopted_standard.6480
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '344'
+      year: '1971'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: N41.7
+      publisher:
+        body: ANSI
+  representations:
+    human: IEEE Std 344-1971 (ANSI N41.7)
+    urn: urn:ieee:ieee:344:1971
+  style: v3
+- id: ieee.adopted_standard.6484
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '345'
+      year: '1972'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C57.100
+      year: '1974'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 345-1972 (ANSI C57.100-1974)
+    urn: urn:ieee:ieee:345:1972
+  style: v3
+- id: ieee.adopted_standard.6486
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '347'
+      year: '1972'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: S4.6
+      year: '1973'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 347-1972 (ANSI S4.6-1973)
+    urn: urn:ieee:ieee:347:1972
+  style: v3
+- id: ieee.adopted_standard.6496
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '357'
+      year: '1973'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C37.95
+      year: '1974'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 357-1973 (ANSI C37.95-1974)
+    urn: urn:ieee:ieee:357:1973
+  style: v3
+- id: ieee.adopted_standard.6504
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '379'
+      year: '1972'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: N41.2
+      year: '1972'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 379-1972 (ANSI N41.2-1972)
+    urn: urn:ieee:ieee:379:1972
+  style: v3
+- id: ieee.adopted_standard.6523
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '386'
+      year: '1974'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C119.2
+      year: '1974'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 386-1974 (ANSI C119.2-1974)
+    urn: urn:ieee:ieee:386:1974
+  style: v3
+- id: ieee.adopted_standard.6569
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '420'
+      year: '1973'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: N41.17
+      publisher:
+        body: ANSI
+  representations:
+    human: IEEE Std 420-1973 (ANSI N41.17)
+    urn: urn:ieee:ieee:420:1973
+  style: v3
+- id: ieee.adopted_standard.6599
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '430'
+      year: '1972'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C63.11
+      publisher:
+        body: ANSI
+  representations:
+    human: IEEE Std 430-1972 (ANSI C63.11)
+    urn: urn:ieee:ieee:430:1972
+  style: v3
+- id: ieee.adopted_standard.6785
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '588'
+      year: '1976'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: C37.86
+      year: '1975'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 588-1976 (ANSI C37.86-1975)
+    urn: urn:ieee:ieee:588:1976
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 588-1976 (ANSI C37.86-1975) (Revision of IEEE Std 288-1969
+      and IEEE Std 328-1971)
+    style: v3
+- id: ieee.adopted_standard.7415
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '91'
+      year: '1973'
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ansi:standard
+      number: Y32.14
+      year: '1973'
+      publisher:
+        body: ANSI
+      date_separator: "-"
+  representations:
+    human: IEEE Std 91-1973 (ANSI Y32.14-1973)
+    urn: urn:ieee:ieee:91:1973
+  style: v3
+- id: ieee.adopted_standard.7597
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2013'
+      prefix: C
+      parts:
+      - '111'
+      separator: "."
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:iec:international-standard
+      edition: '2'
+      number: '60255'
+      part: '24'
+      year: '2013'
+      month: '04'
+  representations:
+    human: IEEE Std C37.111-2013 (IEC 60255-24:2013-04 ED2)
+    urn: urn:ieee:ieee:C37.111:2013
+  style: v3
+- id: ieee.adopted_standard.7598
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2013'
+      prefix: C
+      parts:
+      - '111'
+      separator: "."
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:iec:international-standard
+      edition: '2.0'
+      number: '60255'
+      part: '24'
+      year: '2013'
+      month: '04'
+  representations:
+    human: IEEE Std C37.111-2013 (IEC 60255-24:2013-04 ED2.0)
+    urn: urn:ieee:ieee:C37.111:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C37.111-2013 (IEC 60255-24 Edition 2.0 2013-04) - Redline
+    style: v3
+- id: ieee.adopted_standard.8499
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '1635'
+      draft_status: Unapproved
+      draft: D4 Jan 2010
+      prefix: P
+      stage: D4
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '21'
+      publisher: ASHRAE
+      stage: Std
+  representations:
+    human: IEEE Unapproved P1635/D4 Jan 2010 (ASHRAE 21)
+    urn: urn:ieee:ieee:P1635
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P1635/ASHRAE 21_D4, Jan 2010
+    style: v3
+- id: ieee.adopted_standard.8817
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2008'
+      draft_status: Unapproved
+      draft: D1.1-2009-01
+      prefix: P
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      parts:
+      - 3bb
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE Unapproved P802.3-2008/D1.1-2009-01 (IEEE P802.3bb)
+    urn: urn:ieee:ieee:P802.3:2008
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P802.3-2008 (P802.3bb)/Cor 1/D1.1, Jan 2009
+    style: v3
+    rounds: 2
+  - spelling: IEEE Unapproved P802.3-2008/D1.1-2009-01 (IEEE P802.3bb)/Cor. 1
+    style: v3
+- id: ieee.adopted_standard.8818
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2008'
+      draft_status: Unapproved
+      draft: D2.0-2009-07
+      prefix: P
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      parts:
+      - 3bb
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE Unapproved P802.3-2008/D2.0-2009-07 (IEEE P802.3bb)
+    urn: urn:ieee:ieee:P802.3:2008
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P802.3-2008 (P802.3bb)/Cor 1/D2.0, Jul 2009
+    style: v3
+    rounds: 2
+  - spelling: IEEE Unapproved P802.3-2008/D2.0-2009-07 (IEEE P802.3bb)/Cor. 1
+    style: v3
+- id: ieee.adopted_standard.8872
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: C37
+      draft_status: Unapproved
+      draft: D2, Jan 2010
+      prefix: P
+      parts:
+      - '082'
+      separator: "."
+      stage: D2
+    adopted_identifiers:
+    - _type: pubid:iec:international-standard
+      number: '62271'
+      part: '113'
+  representations:
+    human: IEEE Unapproved PC37.082/D2, Jan 2010 (IEC 62271-113)
+    urn: urn:ieee:ieee:PC37.082
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std PC37.082_IEC62271-113/D2, Jan 2010
+    style: v3
+- id: ieee.adopted_standard.9353
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: P0215
+      publisher: NACE
+      year: '2015'
+      prefix: S
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '1839'
+      year: '2014'
+      stage: Std
+  representations:
+    human: NACE SP0215-2015 (IEEE Std 1839-2014)
+    urn: urn:ieee:nace:SP0215:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: NACE SP0215-2015/IEEE Std 1839-2014
+    style: v3
+- id: ieee.adopted_standard.9354
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: P0315
+      publisher: NACE
+      year: '2015'
+      prefix: S
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '1835'
+      year: '2014'
+      stage: Std
+  representations:
+    human: NACE SP0315-2015 (IEEE Std 1835-2014)
+    urn: urn:ieee:nace:SP0315:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: NACE SP0315-2015/IEEE Std 1835-2014
+    style: v3
+- id: ieee.adopted_standard.9355
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: P0415
+      publisher: NACE
+      year: '2015'
+      prefix: S
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:ieee:standard
+      number: '1895'
+      year: '2014'
+      stage: Std
+  representations:
+    human: NACE SP0415-2015 (IEEE Std 1895-2014)
+    urn: urn:ieee:nace:SP0415:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: NACE SP0415-2015/IEEE Std 1895-2014
+    style: v3

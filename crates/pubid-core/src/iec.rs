@@ -574,7 +574,7 @@ impl IecSupplement {
         object.insert("_type".into(), self.kind.type_tag().into());
         object.insert("number".into(), self.number.clone().into());
         if let Some(date) = &self.date {
-            object.insert("year".into(), date.clone().into());
+            insert_date(&mut object, date);
         }
         Value::Object(object)
     }
@@ -757,7 +757,7 @@ impl IecIdentifier {
                 number: read("number").ok_or(Error::MissingAttribute { capture: "number" })?,
                 part: read("part"),
                 subpart: read("subpart"),
-                date: read("year"),
+                date: read_date(hash),
                 edition: read("edition"),
                 // The gem's `database` boolean: the wire carries the
                 // flag, never the marker text.
@@ -778,7 +778,7 @@ impl IecIdentifier {
                         kind,
                         number: read("number")
                             .ok_or(Error::MissingAttribute { capture: "number" })?,
-                        date: read("year"),
+                        date: read_date(hash),
                         edition: None,
                     },
                     base: Box::new(base),
@@ -801,7 +801,7 @@ impl IecIdentifier {
                         number: read("fragment_number").ok_or(Error::MissingAttribute {
                             capture: "fragment_number",
                         })?,
-                        date: read("year"),
+                        date: read_date(hash),
                         edition: read("edition"),
                     },
                     base: Box::new(base),
@@ -920,12 +920,14 @@ impl IecIdentifier {
                 for (field, value) in [
                     ("part", &document.part),
                     ("subpart", &document.subpart),
-                    ("year", &document.date),
                     ("edition", &document.edition),
                 ] {
                     if let Some(value) = value {
                         object.insert(field.into(), value.clone().into());
                     }
+                }
+                if let Some(date) = &document.date {
+                    insert_date(&mut object, date);
                 }
                 // The Webstore's database marker: a boolean facet (the
                 // gem's `database` attribute).
@@ -944,7 +946,7 @@ impl IecIdentifier {
                 };
                 object.insert(number_key.into(), supplement.number.clone().into());
                 if let Some(date) = &supplement.date {
-                    object.insert("year".into(), date.clone().into());
+                    insert_date(&mut object, date);
                 }
                 if let Some(edition) = &supplement.edition {
                     object.insert("edition".into(), edition.clone().into());
@@ -1521,9 +1523,37 @@ fn supplement_from_member_hash(hash: &Value) -> Result<IecSupplement> {
         number: optional_hash_str(hash, "number")
             .map(str::to_string)
             .ok_or(Error::MissingAttribute { capture: "number" })?,
-        date: optional_hash_str(hash, "year").map(str::to_string),
+        date: read_date(hash),
         edition: optional_hash_str(hash, "edition").map(str::to_string),
     })
+}
+
+/// Serialize a date under its wire keys: a `YYYY-MM` date rides `year`
+/// plus `month` (the gem's `Components::Date`), anything else rides
+/// `year` alone.
+fn insert_date(object: &mut serde_json::Map<String, Value>, date: &str) {
+    if let Some((year, month)) = date.split_once('-') {
+        if year.len() == 4
+            && month.len() == 2
+            && year.bytes().all(|byte| byte.is_ascii_digit())
+            && month.bytes().all(|byte| byte.is_ascii_digit())
+        {
+            object.insert("year".into(), year.into());
+            object.insert("month".into(), month.into());
+            return;
+        }
+    }
+    object.insert("year".into(), date.into());
+}
+
+/// The date off a wire hash: `year` plus its `-month` when the row
+/// carries one.
+fn read_date(hash: &Value) -> Option<String> {
+    let year = hash.get("year").and_then(Value::as_str)?;
+    match hash.get("month").and_then(Value::as_str) {
+        Some(month) => Some(format!("{year}-{month}")),
+        None => Some(year.to_string()),
+    }
 }
 
 /// The bound-hash reads: shapes outside the consolidated-chain scope

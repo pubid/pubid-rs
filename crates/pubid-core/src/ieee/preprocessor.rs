@@ -1,0 +1,1169 @@
+//! The IEEE pre-parser and the parser's cleaning pipeline.
+//!
+//! Port of pubid-ts `flavors/ieee/preprocessor.ts` (itself the mirror of
+//! the gem's `lib/pubid/ieee/pre_parser.rb` dispatch and
+//! `Parser.parse`'s `normalize_*` stages), in the same order:
+//!
+//! - [`pre_parse`] decides the construction route (`aiee_simple`, the
+//!   IEC/IEEE copublished form, the dual-publication splits, the
+//!   adoption wrapper) and hands back the (possibly rewritten) input;
+//! - [`preprocess_ieee`] runs the string-cleaning stages the artifact
+//!   grammar expects (the relaton suffix repositioning, the revision
+//!   notation, the joint-stage respellings, the paren rebalance, ...).
+
+use std::sync::LazyLock;
+
+use regex::Regex;
+
+/// The construction route the pre-parser elected.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Dispatch {
+    /// The plain route: one identifier through the artifact.
+    Standard,
+    /// An `AIEE …` line with no parenthetical: the AIEE sub-grammar.
+    AieeSimple,
+    /// An `IEC/IEEE …` line: the copublished wrapper.
+    IecIeeeCopublished,
+    /// Two designations split on `; `.
+    DualSemicolon,
+    /// A `(R1990) (Revision of …)` pair: the reaffirmation rides the id.
+    DualReaffirmed,
+    /// A `(R1955) (7 IRE …)` pair: the IEEE/IRE dual with a reaffirmation.
+    DualIre,
+    /// Two designations split on the second publisher token.
+    DualSpaceSeparated,
+    /// Two designations joined by a top-level ` and `.
+    DualAnd,
+    /// Two designations joined by ` & `.
+    DualAmpersand,
+    /// An `AIEE … (ASA …)` adoption.
+    AieeAsaAdoption,
+    /// An `… (ANSI …)`-shaped adoption.
+    Adopted,
+}
+
+/// The pre-parse result.
+#[derive(Debug, Clone)]
+pub struct PreParseResult {
+    /// The elected route.
+    pub dispatch: Dispatch,
+    /// The (possibly rewritten) input the route parses.
+    pub input: String,
+    /// The split parts (the dual routes).
+    pub parts: Vec<String>,
+    /// The reaffirmation year the reaffirmed routes carry.
+    pub reaffirmed: String,
+}
+
+const PUBLISHERS: &[&str] = &[
+    "IEEE", "AIEE", "ANSI", "ASA", "IEC", "ISO", "ASTM", "NACE", "NSF", "ASHRAE", "NCTA", "AESC",
+];
+
+const ADOPTION_PREFIXES: &[&str] = &[
+    "ANSI", "ISO", "IEC", "IEEE", "AIEE", "IRE", "ASA", "ASTM", "CSA", "ASME", "NACE", "NSF",
+    "ASHRAE", "NCTA", "AESC",
+];
+
+const NON_ADOPTION_KEYWORDS: &[&str] = &[
+    "Revision",
+    "Revison",
+    "Amendment",
+    "Corrigendum",
+    "Corrigenda",
+    "incorporates",
+    "Incorporating",
+    "Includes",
+    "Incorporates",
+    "Adoption",
+    "Supplement",
+    "Draft Amendment",
+    "DRAFT Amendment",
+    "Draft Revision",
+    "Reaffirmation",
+    "Redesignation",
+    "redesignated as",
+    "Supersedes",
+    "Supercedes",
+    "Includes",
+    "Previously designated as",
+    "Notebooks",
+    "Standard Newspaper",
+];
+
+fn paren_depth(text: &str) -> i32 {
+    text.chars()
+        .map(|c| match c {
+            '(' => 1,
+            ')' => -1,
+            _ => 0,
+        })
+        .sum()
+}
+
+/// The first top-level (paren-depth-zero) occurrence of `marker`.
+fn find_top_level_position(input: &str, marker: &str) -> Option<usize> {
+    let mut depth = 0i32;
+    for (index, char) in input.char_indices() {
+        match char {
+            '(' => depth += 1,
+            ')' => depth -= 1,
+            _ => {}
+        }
+        if depth == 0 && input[index..].starts_with(marker) {
+            return Some(index);
+        }
+    }
+    None
+}
+
+fn find_top_level(input: &str, marker: &str) -> bool {
+    find_top_level_position(input, marker).is_some()
+}
+
+fn publisher_regexes() -> &'static [Regex] {
+    static RES: LazyLock<Vec<Regex>> = LazyLock::new(|| {
+        PUBLISHERS
+            .iter()
+            .map(|publisher| {
+                Regex::new(&format!(r"(?:^|\s)({})(?:\s|/)", regex::escape(publisher)))
+                    .expect("publisher position regex")
+            })
+            .collect()
+    });
+    &RES
+}
+
+fn publisher_positions(input: &str) -> Vec<(usize, &'static str)> {
+    let mut positions = Vec::new();
+    for (regex, publisher) in publisher_regexes().iter().zip(PUBLISHERS) {
+        for captures in regex.captures_iter(input) {
+            let whole = captures.get(0).expect("whole match");
+            let token = captures.get(1).expect("publisher token");
+            let match_pos = whole.start() + whole.as_str().find(token.as_str()).unwrap_or(0);
+            if paren_depth(&input[..match_pos]) > 0 {
+                continue;
+            }
+            positions.push((match_pos, *publisher));
+        }
+    }
+    positions.sort_by_key(|(pos, _)| *pos);
+    positions
+}
+
+fn non_adoption_keyword_re() -> &'static Regex {
+    static RE: LazyLock<Regex> = LazyLock::new(|| {
+        let alternation = NON_ADOPTION_KEYWORDS
+            .iter()
+            .map(|keyword| regex::escape(keyword))
+            .collect::<Vec<_>>()
+            .join("|");
+        Regex::new(&format!(r"(?i)^\s*({alternation})")).expect("non-adoption keyword regex")
+    });
+    &RE
+}
+
+fn non_adoption_keyword(adoption_part: &str) -> bool {
+    non_adoption_keyword_re().is_match(adoption_part)
+}
+
+fn adoption_prefix_res() -> &'static [Regex; 3] {
+    static RES: LazyLock<[Regex; 3]> = LazyLock::new(|| {
+        let prefixes = ADOPTION_PREFIXES.join("|");
+        [
+            Regex::new(&format!(r"\b({prefixes})\s")).expect("adoption prefix regex"),
+            Regex::new(&format!(r"^\s*({prefixes})\b")).expect("adoption prefix regex"),
+            Regex::new(r"\bStd\s+\d+").expect("adoption std regex"),
+        ]
+    });
+    &RES
+}
+
+fn adoption_pattern(input: &str) -> bool {
+    if !input.contains('(') || !input.contains(')') {
+        return false;
+    }
+    if input.starts_with("IEC/IEEE ") {
+        return false;
+    }
+    let main_part = input.split('(').next().unwrap_or("").trim();
+    let adoption_match = first_paren_group(input);
+    let Some(adoption_part) = adoption_match else {
+        return false;
+    };
+    if main_part.is_empty() {
+        return false;
+    }
+    if non_adoption_keyword(adoption_part) {
+        return false;
+    }
+    let [prefix_space, prefix_head, std_number] = adoption_prefix_res();
+    prefix_space.is_match(adoption_part)
+        || prefix_head.is_match(adoption_part)
+        || std_number.is_match(adoption_part)
+}
+
+/// The content of the first `(...)` group.
+fn first_paren_group(input: &str) -> Option<&str> {
+    static RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\(([^)]+)\)").expect("paren group"));
+    RE.captures(input)
+        .and_then(|captures| captures.get(1))
+        .map(|m| m.as_str())
+}
+
+fn dual_reaffirmed_res() -> &'static [Regex; 2] {
+    static RES: LazyLock<[Regex; 2]> = LazyLock::new(|| {
+        [
+            Regex::new(r"\(R(\d{4})\)\s*\(Revision of ([^)]+)\)").expect("reaffirmed regex"),
+            Regex::new(r"\(Reaffirmed\s+(\d{4})\)\s*\(Revision of ([^)]+)\)")
+                .expect("reaffirmed regex"),
+        ]
+    });
+    &RES
+}
+
+fn detect_dispatch(input: &str) -> Option<Dispatch> {
+    if input.starts_with("AIEE ") && !input.contains('(') {
+        return Some(Dispatch::AieeSimple);
+    }
+    if input.starts_with("IEC/IEEE ") {
+        return Some(Dispatch::IecIeeeCopublished);
+    }
+    if input.contains("; ") {
+        return Some(Dispatch::DualSemicolon);
+    }
+    if dual_reaffirmed_res().iter().any(|re| re.is_match(input)) {
+        return Some(Dispatch::DualReaffirmed);
+    }
+    static DUAL_IRE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\(R\d{4}\)\s*\((\d+\s+IRE[^)]+)\)").expect("dual ire"));
+    if DUAL_IRE.is_match(input) {
+        return Some(Dispatch::DualIre);
+    }
+    let positions = publisher_positions(input);
+    if positions.len() >= 2 {
+        let between = &input[positions[0].0..positions[1].0];
+        if !between.contains('/') && !between.contains(" and ") && !between.contains(" & ") {
+            return Some(Dispatch::DualSpaceSeparated);
+        }
+    }
+    if input.contains(" and ") && find_top_level(input, " and ") {
+        return Some(Dispatch::DualAnd);
+    }
+    if input.contains(" & ") && find_top_level(input, " & ") {
+        return Some(Dispatch::DualAmpersand);
+    }
+    static AIEE_HEAD: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^AIEE\s+").expect("aiee head"));
+    if AIEE_HEAD.is_match(input) && input.contains('(') && input.contains("ASA") {
+        return Some(Dispatch::AieeAsaAdoption);
+    }
+    if adoption_pattern(input) {
+        return Some(Dispatch::Adopted);
+    }
+    None
+}
+
+/// The `(\d{4}), Std ` → `(\d{4}) and IEEE Std ` rewrite the dual
+/// routes read.
+fn comma_dual(input: &str) -> String {
+    static RE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"(\d{4}),\s+Std\s").expect("comma dual regex"));
+    RE.replace(input, "$1 and IEEE Std ").into_owned()
+}
+
+fn standard_result(input: &str) -> PreParseResult {
+    PreParseResult {
+        dispatch: Dispatch::Standard,
+        input: input.to_string(),
+        parts: Vec::new(),
+        reaffirmed: String::new(),
+    }
+}
+
+fn build_dual_semicolon(input: &str) -> PreParseResult {
+    let parts: Vec<&str> = input.split("; ").collect();
+    if parts.len() != 2 {
+        return standard_result(input);
+    }
+    PreParseResult {
+        dispatch: Dispatch::DualSemicolon,
+        input: input.to_string(),
+        parts: vec![parts[0].trim().to_string(), parts[1].trim().to_string()],
+        reaffirmed: String::new(),
+    }
+}
+
+fn build_dual_reaffirmed(input: &str) -> PreParseResult {
+    static RE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"\((?:R|Reaffirmed\s+)(\d{4})\)\s*\(Revision of ([^)]+)\)")
+            .expect("reaffirmed build regex")
+    });
+    let Some(captures) = RE.captures(input) else {
+        return standard_result(input);
+    };
+    let reaffirmed = captures
+        .get(1)
+        .map(|m| m.as_str().to_string())
+        .unwrap_or_default();
+    let rewritten = RE.replace(input, "(Revision of $2)").into_owned();
+    PreParseResult {
+        dispatch: Dispatch::DualReaffirmed,
+        input: rewritten,
+        parts: Vec::new(),
+        reaffirmed,
+    }
+}
+
+fn build_dual_ire(input: &str) -> PreParseResult {
+    let main_part = input.split(" (R").next().unwrap_or("").trim().to_string();
+    static REAFFIRMED: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\(R(\d{4})\)").expect("reaffirmed regex"));
+    static IRE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\((\d+\s+IRE[^)]+)\)").expect("ire regex"));
+    let Some(reaffirmed) = REAFFIRMED
+        .captures(input)
+        .and_then(|captures| captures.get(1))
+        .map(|m| m.as_str().to_string())
+    else {
+        return standard_result(input);
+    };
+    let Some(ire) = IRE
+        .captures(input)
+        .and_then(|captures| captures.get(1))
+        .map(|m| m.as_str().to_string())
+    else {
+        return standard_result(input);
+    };
+    if main_part.is_empty() {
+        return standard_result(input);
+    }
+    PreParseResult {
+        dispatch: Dispatch::DualIre,
+        input: input.to_string(),
+        parts: vec![main_part, ire],
+        reaffirmed,
+    }
+}
+
+fn build_dual_space_separated(input: &str) -> PreParseResult {
+    let positions = publisher_positions(input);
+    if positions.len() < 2 {
+        return standard_result(input);
+    }
+    let between = &input[positions[0].0..positions[1].0];
+    if between.contains('/') || between.contains(" and ") {
+        return standard_result(input);
+    }
+    let mut split_pos = positions[1].0;
+    while split_pos > 0 && input.as_bytes().get(split_pos.wrapping_sub(1)) == Some(&b' ') {
+        split_pos -= 1;
+    }
+    PreParseResult {
+        dispatch: Dispatch::DualSpaceSeparated,
+        input: input.to_string(),
+        parts: vec![
+            input[..split_pos].trim().to_string(),
+            input[split_pos..].trim().to_string(),
+        ],
+        reaffirmed: String::new(),
+    }
+}
+
+fn build_dual_and(input: &str) -> PreParseResult {
+    let Some(position) = find_top_level_position(input, " and ") else {
+        return standard_result(input);
+    };
+    PreParseResult {
+        dispatch: Dispatch::DualAnd,
+        input: input.to_string(),
+        parts: vec![
+            input[..position].trim().to_string(),
+            input[position + 5..].trim().to_string(),
+        ],
+        reaffirmed: String::new(),
+    }
+}
+
+fn build_dual_ampersand(input: &str) -> PreParseResult {
+    let parts: Vec<&str> = input.split(" & ").collect();
+    if parts.len() != 2 {
+        return standard_result(input);
+    }
+    PreParseResult {
+        dispatch: Dispatch::DualAmpersand,
+        input: input.to_string(),
+        parts: vec![parts[0].trim().to_string(), parts[1].trim().to_string()],
+        reaffirmed: String::new(),
+    }
+}
+
+fn build_aiee_asa_adoption(input: &str) -> PreParseResult {
+    static ASA: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\((ASA[^)]+)\)").expect("asa regex"));
+    let main_part = input.split('(').next().unwrap_or("").trim().to_string();
+    let Some(adoption) = ASA
+        .captures(input)
+        .and_then(|captures| captures.get(1))
+        .map(|m| m.as_str().to_string())
+    else {
+        return standard_result(input);
+    };
+    if main_part.is_empty() {
+        return standard_result(input);
+    }
+    PreParseResult {
+        dispatch: Dispatch::AieeAsaAdoption,
+        input: input.to_string(),
+        parts: vec![main_part, adoption],
+        reaffirmed: String::new(),
+    }
+}
+
+fn build_adopted(input: &str) -> PreParseResult {
+    let main_part = input.split('(').next().unwrap_or("").trim().to_string();
+    let Some(adoption_part) = first_paren_group(input).map(str::to_string) else {
+        return standard_result(input);
+    };
+    if main_part.is_empty() {
+        return standard_result(input);
+    }
+    PreParseResult {
+        dispatch: Dispatch::Adopted,
+        input: input.to_string(),
+        parts: vec![main_part, adoption_part],
+        reaffirmed: String::new(),
+    }
+}
+
+/// `preParse(input)`: the dispatch decision and its split parts.
+pub fn pre_parse(input: &str) -> PreParseResult {
+    let comma_dual = comma_dual(input);
+    match detect_dispatch(&comma_dual) {
+        Some(Dispatch::AieeSimple) => PreParseResult {
+            dispatch: Dispatch::AieeSimple,
+            input: comma_dual,
+            parts: Vec::new(),
+            reaffirmed: String::new(),
+        },
+        Some(Dispatch::IecIeeeCopublished) => PreParseResult {
+            dispatch: Dispatch::IecIeeeCopublished,
+            input: comma_dual,
+            parts: Vec::new(),
+            reaffirmed: String::new(),
+        },
+        Some(Dispatch::DualSemicolon) => build_dual_semicolon(&comma_dual),
+        Some(Dispatch::DualReaffirmed) => build_dual_reaffirmed(&comma_dual),
+        Some(Dispatch::DualIre) => build_dual_ire(&comma_dual),
+        Some(Dispatch::DualSpaceSeparated) => build_dual_space_separated(&comma_dual),
+        Some(Dispatch::DualAnd) => build_dual_and(&comma_dual),
+        Some(Dispatch::DualAmpersand) => build_dual_ampersand(&comma_dual),
+        Some(Dispatch::AieeAsaAdoption) => build_aiee_asa_adoption(&comma_dual),
+        Some(Dispatch::Adopted) => build_adopted(&comma_dual),
+        _ => standard_result(&comma_dual),
+    }
+}
+
+// ---------------------------------------------------------------------------
+// suffix / revision / joint-stage normalization (parser.rb)
+// ---------------------------------------------------------------------------
+
+fn replace_first(input: &str, regex: &Regex, replacement: &str) -> String {
+    regex.replace(input, replacement).into_owned()
+}
+
+fn replace_all(input: &str, regex: &Regex, replacement: &str) -> String {
+    regex.replace_all(input, replacement).into_owned()
+}
+
+fn replace_all_with(
+    input: &str,
+    regex: &Regex,
+    render: impl Fn(&regex::Captures) -> String,
+) -> String {
+    regex.replace_all(input, render).into_owned()
+}
+
+/// Replace every `needle` not followed by `forbidden` (the JS `(?!…)`
+/// lookahead the regex crate cannot spell).
+fn replace_not_followed(input: &str, needle: &str, replacement: &str, forbidden: char) -> String {
+    let mut out = String::with_capacity(input.len());
+    let mut rest = input;
+    while let Some(index) = rest.find(needle) {
+        let (head, tail) = rest.split_at(index);
+        out.push_str(head);
+        let after = &tail[needle.len()..];
+        if after.starts_with(forbidden) {
+            out.push_str(needle);
+        } else {
+            out.push_str(replacement);
+        }
+        rest = after;
+    }
+    out.push_str(rest);
+    out
+}
+
+fn normalize_relaton_suffixes(input: &str) -> String {
+    static COMBINED: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(.*?)/D-([0-9A-Za-z.+]*)/R-([0-9A-Za-z]+)(?:-((?:19|20)\d\d)(?:-(0[1-9]|1[0-2]))?)?$")
+            .expect("combined draft+revision regex")
+    });
+    static EDITION: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(.*?)/E-(\d+)(?:-((?:19|20)\d\d)(?:-(0[1-9]|1[0-2]))?)?$")
+            .expect("edition suffix regex")
+    });
+    static REVISION: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(.*?)/R-([0-9A-Za-z]+)(?:-((?:19|20)\d\d))?$").expect("revision suffix regex")
+    });
+
+    let mut cleaned = input.to_string();
+    // Combined draft + revision and the empty-draft revision-only form.
+    if let Some(captures) = COMBINED.captures(&cleaned) {
+        let group = |n: usize| captures.get(n).map(|m| m.as_str().to_string());
+        let date = match group(4) {
+            Some(year) => match group(5) {
+                Some(month) => format!("-{year}-{month}"),
+                None => format!("-{year}"),
+            },
+            None => String::new(),
+        };
+        let draft_part = match group(2) {
+            Some(draft) if !draft.is_empty() => format!("/D{draft}"),
+            _ => String::new(),
+        };
+        cleaned = format!(
+            "{}{date}{draft_part}/R-{}",
+            group(1).unwrap_or_default(),
+            group(3).unwrap_or_default()
+        );
+    }
+    // /E-N editions: "/E-2-2023-02" → "Edition 2.0 2023-02".
+    if let Some(captures) = EDITION.captures(&cleaned) {
+        let group = |n: usize| captures.get(n).map(|m| m.as_str().to_string());
+        let date = match group(3) {
+            Some(year) => match group(4) {
+                Some(month) => format!(" {year}-{month}"),
+                None => format!(" {year}"),
+            },
+            None => String::new(),
+        };
+        cleaned = format!(
+            "{} Edition {}.0{date}",
+            group(1).unwrap_or_default(),
+            group(2).unwrap_or_default()
+        );
+    }
+    // /R-N revisions: reposition a trailing year onto the number.
+    if let Some(captures) = REVISION.captures(&cleaned) {
+        let group = |n: usize| captures.get(n).map(|m| m.as_str().to_string());
+        let head = match group(3) {
+            Some(year) => format!("{}-{year}", group(1).unwrap_or_default()),
+            None => group(1).unwrap_or_default(),
+        };
+        cleaned = format!("{head}/R-{}", group(2).unwrap_or_default());
+    }
+    cleaned
+}
+
+/// The month-name → zero-padded month table of the corrigendum reorder.
+fn cor_month(mon: &str) -> Option<&'static str> {
+    const MONTHS: &[(&str, &str)] = &[
+        ("January", "01"),
+        ("February", "02"),
+        ("March", "03"),
+        ("April", "04"),
+        ("May", "05"),
+        ("June", "06"),
+        ("July", "07"),
+        ("August", "08"),
+        ("September", "09"),
+        ("Sept", "09"),
+        ("October", "10"),
+        ("November", "11"),
+        ("December", "12"),
+        ("Jan", "01"),
+        ("Feb", "02"),
+        ("Mar", "03"),
+        ("Apr", "04"),
+        ("Jun", "06"),
+        ("Jul", "07"),
+        ("Aug", "08"),
+        ("Sep", "09"),
+        ("Oct", "10"),
+        ("Nov", "11"),
+        ("Dec", "12"),
+    ];
+    let mut chars = mon.chars();
+    let capitalized = match chars.next() {
+        Some(first) => first.to_uppercase().collect::<String>() + &chars.as_str().to_lowercase(),
+        None => String::new(),
+    };
+    MONTHS
+        .iter()
+        .find(|(month, _)| *month == capitalized)
+        .map(|(_, number)| *number)
+}
+
+fn normalize_revision_notation(input: &str) -> String {
+    static REV_BEFORE_SEP: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"(REV|Rev|rev)[.\-]([A-Za-z])").expect("rev before separator regex")
+    });
+    static DIGIT_REV: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"(\d)(REV|Rev|rev)").expect("digit-glued rev regex"));
+    static CSA_DRAFT: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"IEEE/CSA Draft (P[A-Z0-9])").expect("csa draft regex"));
+    static JOINT_DRAFT: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r"((?:IEEE|ISO|IEC)(?:/(?:IEEE|ISO|IEC|CSA))+)\s+Draft\s+(P[A-Z0-9][A-Z0-9.-]*/D=[A-Z])",
+        )
+        .expect("joint draft regex")
+    });
+    static DOUBLE_SLASH: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"(IEEE|ISO|IEC)//").expect("double slash regex"));
+    static COR_DRAFT_SLASH: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"/Cor(?:rigendum)? (\d+(?:-[0-9xX]{4})?)/(D[A-Z0-9][^,]*), ([A-Za-z]+) (\d{4})")
+            .expect("cor draft slash regex")
+    });
+    static COR_DRAFT_COMMA: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"/Cor(?:rigendum)? (\d+), (D[A-Z0-9][^,]*), ([A-Za-z]+) (\d{4})")
+            .expect("cor draft comma regex")
+    });
+
+    let mut cleaned = input.to_string();
+    // The glue-normalizing rewrites (parser.rb): a "REV.x"/"REV-x"
+    // after-word separator and a digit-glued "2rev1" normalize to a
+    // spaced boundary; the render keeps the glued face.
+    cleaned = replace_all(&cleaned, &REV_BEFORE_SEP, "$1$2");
+    cleaned = replace_all(&cleaned, &DIGIT_REV, "$1 $2");
+    // The joint IEEE/CSA catalogue spells the type word before the
+    // project number: the P already carries the project semantics.
+    cleaned = replace_all(&cleaned, &CSA_DRAFT, "IEEE/CSA $1");
+    cleaned = replace_all(&cleaned, &JOINT_DRAFT, "$1 $2");
+    cleaned = replace_all(&cleaned, &DOUBLE_SLASH, "$1/");
+    cleaned = replace_all(&cleaned, &REV_BEFORE_SEP, "$1$2");
+    cleaned = replace_all(&cleaned, &DIGIT_REV, "$1 $2");
+    // The corrigendum's own draft rides before the ordinal in the house
+    // order, with the draft's date glued -YYYY-MM.
+    cleaned = replace_all_with(&cleaned, &COR_DRAFT_SLASH, |captures| {
+        let whole = captures.get(0).map(|m| m.as_str()).unwrap_or("");
+        let cor = captures.get(1).map(|m| m.as_str()).unwrap_or("");
+        let draft = captures.get(2).map(|m| m.as_str()).unwrap_or("");
+        let mon = captures.get(3).map(|m| m.as_str()).unwrap_or("");
+        let year = captures.get(4).map(|m| m.as_str()).unwrap_or("");
+        match cor_month(mon) {
+            Some(month) => format!("/{draft}-{year}-{month}/Cor. {cor}"),
+            None => whole.to_string(),
+        }
+    });
+    cleaned = replace_all_with(&cleaned, &COR_DRAFT_COMMA, |captures| {
+        let whole = captures.get(0).map(|m| m.as_str()).unwrap_or("");
+        let cor = captures.get(1).map(|m| m.as_str()).unwrap_or("");
+        let draft = captures.get(2).map(|m| m.as_str()).unwrap_or("");
+        let mon = captures.get(3).map(|m| m.as_str()).unwrap_or("");
+        let year = captures.get(4).map(|m| m.as_str()).unwrap_or("");
+        match cor_month(mon) {
+            Some(month) => format!("/{draft}-{year}-{month}/Cor. {cor}"),
+            None => whole.to_string(),
+        }
+    });
+    cleaned
+}
+
+/// The stage-month table of the joint-stage respellings.
+fn stage_month(mon: &str) -> Option<&'static str> {
+    cor_month(mon)
+}
+
+fn normalize_joint_stage_spellings(input: &str) -> String {
+    static THREE_WAY_E: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO)\s+[^()]+?[^()\s])\(E\)$")
+            .expect("three-way (E) regex")
+    });
+    static STAGE_FIRST_COMMA: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^((?:IEC/IEEE|IEEE/IEC)\s+(?:FDIS|FCD|CDV|DIS|CD|WD|PWI|NP)\s+P\d+(?:-\d+)+),\s+\d{4}$")
+            .expect("stage-first comma regex")
+    });
+    static IEEE_LED_DASH_STAGE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r"^(IEEE(?:/(?:IEEE|ISO|IEC)){2,})\s+(P[A-Z0-9][A-Z0-9.-]*?)[-_](FDIS|FCD|CDV|DIS|CD|WD|PWI|NP)(\d*),\s+([A-Za-z]+)\s+(\d{4})$",
+        )
+        .expect("ieee-led dash stage regex")
+    });
+    static GLUED_MONTH_STAGE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r"^((?:IEEE|ISO|IEC)(?:/(?:IEEE|ISO|IEC))*\s+(?:Draft\s+)?P?[A-Z0-9][A-Z0-9.-]*/)(FDIS|FCD|CDV|DIS|CD|WD|PWI|NP)_([A-Za-z]+),?\s+(\d{4})$",
+        )
+        .expect("glued month stage regex")
+    });
+    static DASH_STAGE_WITH_PART: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))P?(\d+)-(FDIS|DIS|CDV|CD|WD)(\d*)-(\d+(?:\.\d+)*)((?:, [A-Za-z]+ \d{4})?)$")
+            .expect("dash stage with part regex")
+    });
+
+    static DRAFT_SLASH_STAGE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(P?\d+(?:[.-]\d+)?)/(D[\d.]+)/ ?(FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP)\b",
+        )
+        .expect("draft slash stage regex")
+    });
+    static SLASH_STAGE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(P?\d+(?:[.-]\d+)?)/ (FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP)(,? (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]* \d{4}|$|-\d{4}(?:-\d\d)?)",
+        )
+        .expect("slash stage regex")
+    });
+    static SLASH_STAGE_YEAR: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(P?\d+(?:[.-]\d+)?)/(FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP) (\d{4})\b",
+        )
+        .expect("slash stage year regex")
+    });
+    static SPACE_STAGE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(P?\d+(?:[.-]\d+)?) (FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP)(,? (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]* \d{4}|$|-\d{4}(?:-\d\d)?)",
+        )
+        .expect("space stage regex")
+    });
+    static SPACE_STAGE_DRAFT: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(P?\d+(?:[.-]\d+)?) (FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP) (D\d+)\b",
+        )
+        .expect("space stage draft regex")
+    });
+    static SLASH_STAGE_DASH_DATE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(P?\d+(?:[.-]\d+)?)/ ?(FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP)(-(?:19|20)\d\d(?:-\d\d)?)",
+        )
+        .expect("slash stage dash date regex")
+    });
+    static STAGE_FIRST_DRAFT: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP) (P?\d+(?:[.-]\d+))?/? ?(D\d+)\b",
+        )
+        .expect("stage first draft regex")
+    });
+
+    let mut cleaned = input.to_string();
+    // The three-way ISO-led list glues the language marker to the year:
+    // re-spell the spaced boundary.
+    cleaned = replace_first(&cleaned, &THREE_WAY_E, "$1 (E)");
+    // The stage-first joint draft's dash part carries a bare comma year:
+    // drop the non-identity year.
+    cleaned = replace_first(&cleaned, &STAGE_FIRST_COMMA, "$1");
+    // The IEEE-led joint list's dash/underscore stage tail carries a
+    // month-name date: re-spell the stage as the D= designator.
+    cleaned = replace_first_with(&cleaned, &IEEE_LED_DASH_STAGE, |captures| {
+        let whole = captures.get(0).map(|m| m.as_str()).unwrap_or("");
+        let pubs = captures.get(1).map(|m| m.as_str()).unwrap_or("");
+        let number = captures.get(2).map(|m| m.as_str()).unwrap_or("");
+        let stage = captures.get(3).map(|m| m.as_str()).unwrap_or("");
+        let iter = captures.get(4).map(|m| m.as_str()).unwrap_or("");
+        let mon = captures.get(5).map(|m| m.as_str()).unwrap_or("");
+        let year = captures.get(6).map(|m| m.as_str()).unwrap_or("");
+        match stage_month(mon) {
+            Some(month) => format!("{pubs} {number}/D={stage}{iter}-{year}{month}"),
+            None => whole.to_string(),
+        }
+    });
+    // The crawl glues the month onto the stage after the code's slash.
+    cleaned = replace_first_with(&cleaned, &GLUED_MONTH_STAGE, |captures| {
+        let whole = captures.get(0).map(|m| m.as_str()).unwrap_or("");
+        let head = captures.get(1).map(|m| m.as_str()).unwrap_or("");
+        let stage = captures.get(2).map(|m| m.as_str()).unwrap_or("");
+        let mon = captures.get(3).map(|m| m.as_str()).unwrap_or("");
+        let year = captures.get(4).map(|m| m.as_str()).unwrap_or("");
+        match stage_month(mon) {
+            Some(month) => format!("{head}D={stage}-{year}{month}"),
+            None => whole.to_string(),
+        }
+    });
+    cleaned = replace_first(&cleaned, &DRAFT_SLASH_STAGE, "$1$4 $2/$3");
+    cleaned = replace_first(&cleaned, &SLASH_STAGE, "$1$3 $2$4");
+    cleaned = replace_first(&cleaned, &SLASH_STAGE_YEAR, "$1$3 $2-$4");
+    cleaned = replace_first(&cleaned, &SPACE_STAGE, "$1$3 $2$4");
+    cleaned = replace_first(&cleaned, &SPACE_STAGE_DRAFT, "$1$3 $2/$4");
+    cleaned = replace_first(&cleaned, &SLASH_STAGE_DASH_DATE, "$1$3 $2$4");
+    cleaned = replace_first(&cleaned, &STAGE_FIRST_DRAFT, "$1$2 $3/$4");
+    cleaned = replace_first(&cleaned, &DASH_STAGE_WITH_PART, "$1$3$4 P$2.$5$6");
+    cleaned
+}
+
+/// `String.replace` with a callback, first occurrence.
+fn replace_first_with(
+    input: &str,
+    regex: &Regex,
+    render: impl Fn(&regex::Captures) -> String,
+) -> String {
+    regex.replace(input, render).into_owned()
+}
+
+/// The Parser.parse cleaning pipeline, in Ruby order.
+pub fn preprocess_ieee(input: &str) -> String {
+    static PDF: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)\.pdf$").expect("pdf regex"));
+    static WS: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").expect("ws regex"));
+    static JOINT_HEAD: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r"\b(ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)/ ?(FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP)\b",
+        )
+        .expect("joint head regex")
+    });
+    static SPACE_DASH_YEAR: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"(\d)\s+-(\d{4})\b").expect("space dash year regex"));
+    static DASH_SPACE_YEAR: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"(\d)-\s+(\d{4})\b").expect("dash space year regex"));
+    static BANG_IEEE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^!IEEE ").expect("bang ieee regex"));
+    static DOT_SPACE_DOT: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"(\d+\.\d+)\s+(\d+\.)").expect("dot space dot regex"));
+    static ONE_TWO_THREE_DIGITS: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\b(1|2)\s+(\d{3})\b").expect("one two three regex"));
+    static EIGHT_O_TWO: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^IEEE/ISO/IEC\s+(8802[\w.-]+)").expect("8802 regex"));
+    static IEC_IEEE_SEMI: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(
+            r"(IEC\s+\d+(?:-\d+)?(?::\d{4})?(?:\s+(?:First\s+)?[Ee]dition\s+\d+(?:\.\d+)?\s+\d{4}-\d{2})?)\s+(IEEE\s+Std\s+\S+|IEEE\s+\S+)",
+        )
+        .expect("iec ieee semicolon regex")
+    });
+    static IEC_EDITION_HEAD: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(IEC\s+\d+(?:-\d+)?):\d{4}(\s+(?:First\s+)?[Ee]dition\s+\d+(?:\.\d+)?\s+\d{4}-\d{2})")
+            .expect("iec edition head regex")
+    });
+    static NINETEEN_SIXTY_NINE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\b19969\b").expect("1969 regex"));
+    static YEAR_COMMA_THREE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"(\d{4}),(\d{3})").expect("year comma three regex"));
+    static I99O: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\bI99O\b").expect("I99O regex"));
+    static EEE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^EEE ").expect("EEE regex"));
+    static I_EEE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^I EEE ").expect("I EEE regex"));
+    static LEEE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^lEEE ").expect("lEEE regex"));
+    static COMMA_STANDARD: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r",\s*Standard\s*$").expect("comma standard regex"));
+    static TRAILING_PUNCT: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"[,:]\s*$").expect("trailing punct regex"));
+    static AND_IEEE_STD: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r",\s+and\s+IEEE\s+Std\s").expect("and ieee std regex"));
+    static DIGIT_SPACE_YEAR_PAREN: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"(\d)\s+(\d{4})(\s*\(|\s*$)").expect("digit space year regex")
+    });
+    static SPACE_MINUS_YEAR: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\s+-\s+(\d{4})\b").expect("space minus year regex"));
+    static IEEE_NO_DOT: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^IEEE\s+No\.\s*").expect("ieee no dot regex"));
+    static IEEE_NO: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^IEEE\s+No\s").expect("ieee no regex"));
+    static SPACE_SLASH: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\s+/").expect("space slash regex"));
+    static COMMA_YEAR_EDITION: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r",\s+(\d{4})\s+Edition").expect("comma year edition regex"));
+    static ISO_IEC_DIGIT: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"(ISO/IEC)(\d)").expect("iso iec digit regex"));
+    static IEEE_STD_ANSI_IEEE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^IEEE\s+Std\s+(ANSI/IEEE)").expect("ieee std ansi ieee regex")
+    });
+    static SEMI_UPPER: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r";\s+[A-Z]{2,}").expect("semi upper regex"));
+    static SEMI_TAIL: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r";\s+([A-Z][^;]+)$").expect("semi tail regex"));
+    static EDN_REAFF: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r",\s+(\d{4})\s+Edn\.\s+\(Reaff\s+(\d{4})\)").expect("edn reaff regex")
+    });
+    static EDN_REAFF_BARE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"(\d{4})\s+Edn\.\s+\(Reaff\s+(\d{4})\)").expect("edn reaff bare regex")
+    });
+    static REAFFIRMED_IRE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"\(Reaffirmed\s+(\d{4}),\s+(\d+\s+IRE[^)]+)\)").expect("reaffirmed ire regex")
+    });
+    static YEAR_ANSI: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"(\d{4})/ANSI\s+([^(]+)(\s*\(|$)").expect("year ansi regex"));
+    static ISO_IEC_TR: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"(ISO/IEC\s+TR)(\d)").expect("iso iec tr regex"));
+    static STAD: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\bStad\b").expect("stad regex"));
+    static LOWER_STD: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\b(IEEE|ANSI|AIEE)\s+std\b").expect("lower std regex"));
+    static LEADING_DRAFT: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^(\d+[-.]\d+)/D\d+").expect("leading draft regex"));
+    static AMMENDED: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"(?i)\bammended\b").expect("ammended regex"));
+    static INT_COR_DOT: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"(\/INT|\/Cor\s+\d+-\d{4})\.").expect("int cor dot regex"));
+    static INT_EDITION: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"(\/INT),\s+([A-Z][a-z]+)\s+(\d{4})\s+Edition").expect("int edition regex")
+    });
+    static TRAILING_ED: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\s+Ed\.\s*$").expect("trailing ed regex"));
+    static STD_DOT: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\bStd\.\s+").expect("std dot regex"));
+    static STANDARD_FOR: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"(\d{4})(\s+\([^)]+\))?\s+-\s+IEEE\s+Standard\s+for.*$")
+            .expect("standard for regex")
+    });
+    static IEEE_PC: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^IEEE\s+PC(\d)").expect("ieee pc regex"));
+    static IEEE_UNAPPROVED_PC: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^IEEE\s+Unapproved\s+Draft\s+Std\s+PC(\d)").expect("unapproved pc regex")
+    });
+    static IEEE_P_AND_ASHRAE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^IEEE\s+P(\d+)\s+and\s+ASHRAE").expect("p and ashrae regex"));
+    static ISO_IEC_DATED: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(ISO/IEC \d+[-.]\d+-\d{4}):.*$").expect("iso iec dated regex")
+    });
+    static ISO_IEC_YEAR: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^(ISO/IEC \d+-\d{4}):.*$").expect("iso iec year regex"));
+    static ISO_IEC_COLON_A: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(ISO/IEC \d+[-.]\d*)\s*:\s*(\d{4})").expect("iso iec colon a regex")
+    });
+    static ISO_IEC_COLON_B: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(ISO/IEC \d+)\s*:\s*(\d{4})").expect("iso iec colon b regex")
+    });
+    static IEC_IEEE_UNDERSCORE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^(IEC/IEEE P[\w.-]+)_D").expect("iec ieee underscore regex"));
+    static IEEE_IEEE_SPACE_D: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(IEEE/IEC P[\w.-]+)\s+D(\d)").expect("ieee iec space d regex")
+    });
+    static IEEE_IEEE_STAGE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(IEEE/IEC P[\w.-]+)\s+(CDV|FDIS|CD|DIS|ED\d)").expect("ieee iec stage regex")
+    });
+    static ISO_SPACE_IEEE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^ISO\s+/IEC/IEEE").expect("iso space ieee regex"));
+    static ISO_SPACE_IEC: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^ISO\s+/IEC").expect("iso space iec regex"));
+    static IS0: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^IS0/").expect("IS0 regex"));
+    static IEEE_DASH_P: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^IEEE-P(\d+)-(\d+)-DIS-(.*)").expect("ieee dash p regex"));
+    static CSA_DRAFT_NUM: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^IEEE/CSA\s+(P[\d.]+)/([\d.]+)/D(\d+)").expect("csa draft num regex")
+    });
+    static APPROVED_DRAFT_P: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^IEEE\s+Approved\s+Draft\s+Std\s+(P\d)").expect("approved draft p regex")
+    });
+    static APPROVED_DRAFT_SLASH: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(IEEE Approved Draft Std P[\w.-]+)\s+/\s*D")
+            .expect("approved draft slash regex")
+    });
+    static AIEE_NO_DOT: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^AIEE\s+No\.\s*(\d)").expect("aiee no dot regex"));
+    static AIEE_NO_LOWER: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^AIEE\s+no\s").expect("aiee no lower regex"));
+    static AIEE_STD_NO: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^AIEE\s+Std\s+No\.\s*").expect("aiee std no regex"));
+    static IEEE_PSI: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^IEEE\s+PSI\s+(\d)").expect("ieee psi regex"));
+    static IEEE_IEEE_PC_UNDERSCORE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(IEEE/IEC P[\d.-]+/PC[\d.]+)_D").expect("ieee iec pc underscore regex")
+    });
+    static IEC_P_IEEE_PC: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^IEC\s+(P[\d.-]+)/IEEE\s+(PC[\d.]+)_D").expect("iec p ieee pc regex")
+    });
+    static IEC_IEC_P: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^IEC/IEC\s+(P\d)").expect("iec iec p regex"));
+    static NACE_IEEE: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(NACE\s+SP\d+-\d+)/(IEEE\s+Std\s+\d+-\d+)$").expect("nace ieee regex")
+    });
+    static LEADING_PC: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^PC(\d)").expect("leading pc regex"));
+    static TWO_DIGIT_DRAFT: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^IEEE\s+(P[\d.-]+)/(\d{2}),\s+([A-Za-z]+)\s+(\d{4})$")
+            .expect("two digit draft regex")
+    });
+    static DRAFT_GLUED_MONTH: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(IEEE\s+C?\d[\d.]*/D\d+)([A-Z][a-z]+\s+\d{4})")
+            .expect("draft glued month regex")
+    });
+    static ANSI_IEEE_STD_COLON: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^(ANSI/IEEE Std):\s+.*$").expect("ansi ieee std colon regex")
+    });
+    static IEEE_IEC_EDITION: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"(?i)^(IEEE\s+[\d.]+)\s+(IEC\s+\d+[-\d]*\s+.*edition\s+\d{4}-\d{2})$")
+            .expect("ieee iec edition regex")
+    });
+    static IEEE_NO_ASA: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"^IEEE\s+No\s+(\d+-\d+)\s+/\s+ASA\s+(.*)").expect("ieee no asa regex")
+    });
+
+    let mut cleaned = replace_first(input, &PDF, "");
+    cleaned = replace_all(&cleaned, &WS, " ");
+    cleaned = replace_all(&cleaned, &JOINT_HEAD, "$1 $2");
+    cleaned = normalize_revision_notation(&cleaned);
+    cleaned = normalize_relaton_suffixes(&cleaned);
+    cleaned = replace_all(&cleaned, &SPACE_DASH_YEAR, "$1-$2");
+    cleaned = replace_all(&cleaned, &DASH_SPACE_YEAR, "$1-$2");
+    cleaned = replace_not_followed(&cleaned, "&#x2013;", "-", '-');
+    cleaned = cleaned.replace("&#x2013;-", "-");
+    cleaned = replace_first(&cleaned, &BANG_IEEE, "IEEE ");
+    cleaned = cleaned.replace("IEEE/ ASTM", "IEEE/ASTM");
+    cleaned = cleaned.replace("&#x2122;", "\u{2122}");
+    cleaned = cleaned.replace("&#x2019;", "'");
+    cleaned = cleaned.replace("&amp;amp;", "&");
+    cleaned = cleaned.replace("&amp;", "&");
+    // The "P&V" print tail is NOT parenthesized: the artifact captures it
+    // and the builder discards it.
+    cleaned = replace_all(&cleaned, &DOT_SPACE_DOT, "$1$2");
+    cleaned = replace_all(&cleaned, &ONE_TWO_THREE_DIGITS, "$1$2");
+    // The 8802-family IEEE-led joint prefix reorders to the ISO/IEC/IEEE
+    // label.
+    cleaned = replace_first(&cleaned, &EIGHT_O_TWO, "ISO/IEC/IEEE $1");
+    cleaned = normalize_joint_stage_spellings(&cleaned);
+    cleaned = replace_all(&cleaned, &IEC_IEEE_SEMI, "$1; $2");
+    cleaned = replace_first(&cleaned, &IEC_EDITION_HEAD, "$1$2");
+    cleaned = cleaned.replace('\u{2122}', "");
+    cleaned = cleaned.replace('\u{00AE}', "");
+    cleaned = replace_all(&cleaned, &NINETEEN_SIXTY_NINE, "1969");
+    cleaned = replace_all(&cleaned, &YEAR_COMMA_THREE, "$1, $2");
+    cleaned = cleaned.replace("/lNT", "/INT");
+    cleaned = cleaned.replace(".l/", ".1/");
+    cleaned = replace_all(&cleaned, &I99O, "1990");
+    cleaned = replace_first(&cleaned, &EEE, "IEEE ");
+    cleaned = replace_first(&cleaned, &I_EEE, "IEEE ");
+    cleaned = replace_first(&cleaned, &LEEE, "IEEE ");
+    {
+        let open = cleaned.matches('(').count() as i32;
+        let close = cleaned.matches(')').count() as i32;
+        if open == close + 1 && !cleaned.ends_with(')') {
+            cleaned.push(')');
+        }
+    }
+    cleaned = replace_first(&cleaned, &COMMA_STANDARD, "");
+    cleaned = replace_first(&cleaned, &TRAILING_PUNCT, "");
+    cleaned = replace_first(&cleaned, &AND_IEEE_STD, " and ");
+    {
+        let open = cleaned.matches('(').count() as i32;
+        let close = cleaned.matches(')').count() as i32;
+        if open > close {
+            cleaned.push_str(&")".repeat((open - close) as usize));
+        } else if close > open {
+            let extra = (close - open) as usize;
+            if cleaned.len() >= extra && cleaned.ends_with(&")".repeat(extra)) {
+                cleaned.truncate(cleaned.len() - extra);
+            }
+        }
+    }
+    cleaned = replace_all(&cleaned, &DIGIT_SPACE_YEAR_PAREN, "$1-$2$3");
+    cleaned = replace_all(&cleaned, &SPACE_MINUS_YEAR, "-$1");
+    cleaned = ieee_std_insertion(&cleaned);
+    cleaned = replace_first(&cleaned, &IEEE_NO_DOT, "IEEE Std ");
+    cleaned = replace_first(&cleaned, &IEEE_NO, "IEEE Std ");
+    cleaned = replace_all(&cleaned, &SPACE_SLASH, "/");
+    cleaned = replace_first(&cleaned, &COMMA_YEAR_EDITION, "-$1");
+    cleaned = replace_all(&cleaned, &ISO_IEC_DIGIT, "$1 $2");
+    cleaned = replace_first(&cleaned, &IEEE_STD_ANSI_IEEE, "$1 Std");
+    if SEMI_UPPER.is_match(&cleaned) {
+        cleaned = replace_first(&cleaned, &SEMI_TAIL, " ($1)");
+    }
+    cleaned = replace_all(&cleaned, &EDN_REAFF, "-$1 (R$2)");
+    cleaned = replace_all(&cleaned, &EDN_REAFF_BARE, "$1 (R$2");
+    cleaned = replace_all(&cleaned, &REAFFIRMED_IRE, "(R$1) ($2)");
+    cleaned = replace_all(&cleaned, &YEAR_ANSI, "$1 (ANSI $2)$3");
+    cleaned = replace_all(&cleaned, &ISO_IEC_TR, "$1 $2");
+    cleaned = replace_all(&cleaned, &STAD, "Std");
+    cleaned = replace_all(&cleaned, &LOWER_STD, "$1 Std");
+    cleaned = cleaned.replace("(TM)", "");
+    if LEADING_DRAFT.is_match(&cleaned) {
+        cleaned = format!("IEEE P{cleaned}");
+    }
+    cleaned = cleaned.replace("Proposed Revision of", "Revision of");
+    cleaned = replace_all(&cleaned, &AMMENDED, "amended");
+    cleaned = replace_all(&cleaned, &INT_COR_DOT, "$1");
+    cleaned = replace_first(&cleaned, &INT_EDITION, "$1, $2 $3");
+    cleaned = replace_first(&cleaned, &TRAILING_ED, "");
+    cleaned = replace_all(&cleaned, &STD_DOT, "Std ");
+    cleaned = replace_first(&cleaned, &STANDARD_FOR, "$1$2");
+    cleaned = replace_first(&cleaned, &IEEE_PC, "IEEE Std PC$1");
+    cleaned = replace_first(
+        &cleaned,
+        &IEEE_UNAPPROVED_PC,
+        "IEEE Unapproved Draft Std PC$1",
+    );
+    cleaned = replace_first(&cleaned, &IEEE_P_AND_ASHRAE, "IEEE Std P$1 and ASHRAE");
+    cleaned = replace_first(&cleaned, &ISO_IEC_DATED, "$1");
+    cleaned = replace_first(&cleaned, &ISO_IEC_YEAR, "$1");
+    cleaned = replace_first(&cleaned, &ISO_IEC_COLON_A, "$1:$2");
+    cleaned = replace_first(&cleaned, &ISO_IEC_COLON_B, "$1:$2");
+    cleaned = replace_first(&cleaned, &IEC_IEEE_UNDERSCORE, "$1/D");
+    // The printed publisher order is identity (pubid#469): no
+    // IEEE/ISO/IEC or IEEE/IEC/ISO rewrites.
+    cleaned = replace_first(&cleaned, &IEEE_IEEE_SPACE_D, "$1/D$2");
+    cleaned = replace_first(&cleaned, &IEEE_IEEE_STAGE, "$1/$2");
+    cleaned = replace_first(&cleaned, &ISO_SPACE_IEEE, "ISO/IEC/IEEE");
+    cleaned = replace_first(&cleaned, &ISO_SPACE_IEC, "ISO/IEC");
+    cleaned = replace_first(&cleaned, &IS0, "ISO/");
+    cleaned = replace_first(&cleaned, &IEEE_DASH_P, "ISO/IEC/IEEE P$1-$2/DIS, $3");
+    cleaned = replace_first(&cleaned, &CSA_DRAFT_NUM, "IEEE/CSA $1/D$3");
+    cleaned = replace_first(&cleaned, &APPROVED_DRAFT_P, "IEEE Approved Draft Std $1");
+    cleaned = replace_first(&cleaned, &APPROVED_DRAFT_SLASH, "$1/D");
+    cleaned = replace_first(&cleaned, &AIEE_NO_DOT, "AIEE No. $1");
+    cleaned = replace_first(&cleaned, &AIEE_NO_LOWER, "AIEE No ");
+    cleaned = replace_first(&cleaned, &AIEE_STD_NO, "AIEE Standard No ");
+    cleaned = replace_first(&cleaned, &IEEE_PSI, "IEEE/ASTM PSI $1");
+    cleaned = replace_first(&cleaned, &IEEE_IEEE_PC_UNDERSCORE, "$1/D");
+    cleaned = replace_first(&cleaned, &IEC_P_IEEE_PC, "IEC/IEEE $2/D");
+    cleaned = replace_first(&cleaned, &IEC_IEC_P, "IEC/IEEE $1");
+    cleaned = replace_first(&cleaned, &NACE_IEEE, "$1 ($2)");
+    cleaned = cleaned.replace("Edn.", "Edition");
+    cleaned = cleaned.replace("ASHARE", "ASHRAE");
+    cleaned = replace_first(&cleaned, &LEADING_PC, "P$1");
+    // A two-digit draft designator spelled without its D.
+    cleaned = replace_first(&cleaned, &TWO_DIGIT_DRAFT, "IEEE $1/D$2, $3 $4");
+    cleaned = replace_first(&cleaned, &DRAFT_GLUED_MONTH, "$1, $2");
+    cleaned = replace_first(&cleaned, &ANSI_IEEE_STD_COLON, "$1");
+    cleaned = replace_first(&cleaned, &IEEE_IEC_EDITION, "$1; $2");
+    cleaned = replace_first(&cleaned, &IEEE_NO_ASA, "IEEE Std $1 (ASA $2)");
+    cleaned
+}
+
+/// The bare-IEEE Std insertion, with its two negative lookaheads spelled
+/// out: the `IEEE <digit>` head gains `Std` unless it already prints
+/// `Std`, or prints the ISO-style colon-year form.
+fn ieee_std_insertion(cleaned: &str) -> String {
+    static COLON_YEAR: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"^[\dA-Za-z.-]+:\d{4}\b").expect("colon year regex"));
+    let Some(rest) = cleaned.strip_prefix("IEEE ") else {
+        return cleaned.to_string();
+    };
+    // `(?!Std\b)`
+    if let Some(after) = rest.strip_prefix("Std") {
+        let std_word_boundary = after
+            .chars()
+            .next()
+            .is_none_or(|c| !(c.is_ascii_alphanumeric() || c == '_'));
+        if std_word_boundary {
+            return cleaned.to_string();
+        }
+    }
+    // `(?![\dA-Za-z.-]+:\d{4}\b)`
+    if COLON_YEAR.is_match(rest) {
+        return cleaned.to_string();
+    }
+    if !rest.starts_with(|c: char| c.is_ascii_digit()) {
+        return cleaned.to_string();
+    }
+    format!("IEEE Std {rest}")
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn dispatches_the_aiee_and_copublished_routes() {
+        let aiee = pre_parse("AIEE No 1-1962");
+        assert_eq!(aiee.dispatch, Dispatch::AieeSimple);
+        let copublished = pre_parse("IEC/IEEE 60076-16 Edition 2.0 2018-09");
+        assert_eq!(copublished.dispatch, Dispatch::IecIeeeCopublished);
+        let standard = pre_parse("IEEE Std 802.3-2022");
+        assert_eq!(standard.dispatch, Dispatch::Standard);
+    }
+
+    #[test]
+    fn inserts_the_std_word_on_a_bare_ieee_head() {
+        assert_eq!(preprocess_ieee("IEEE 802.3-2022"), "IEEE Std 802.3-2022");
+        assert_eq!(
+            preprocess_ieee("IEEE Std 802.3-2022"),
+            "IEEE Std 802.3-2022"
+        );
+        assert_eq!(
+            preprocess_ieee("IEEE 8802-1AE:2013/Amd.1-2015"),
+            "IEEE 8802-1AE:2013/Amd.1-2015"
+        );
+    }
+}

@@ -1,0 +1,1083 @@
+---
+- id: ieee.debt.cdaf77bd6141
+  input: IEEE Std 2017 National Electrical Safety Code(R) (NESC(R)) - Redline
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Handbook'', ''Redline''] at line 1 char 60.'
+- id: ieee.debt.470ea824e493
+  input: IEEE Std 3006HistoricalData-2012 Historical Reliability Data for IEEE 3006
+    Standards
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', '' '', '', '', ''/'', ''_'',
+    ''REV'', ''Rev'', ''rev'', '','', ''('', ''P&V'', '':''] at line 1 char 16.'
+- id: ieee.debt.2dd24ddf81fb
+  input: IEEE Std 52 IRE 7.S2
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Edition '', ''Cor'', ''INT'',
+    ''Conformance'', ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'',
+    ''rev'', ''_'', '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''D'
+- id: ieee.debt.17113461cc22
+  input: IEEE Std 61 IRE 15.S1 (IEEE 182)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Edition '', ''Cor'', ''INT'',
+    ''Conformance'', ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'',
+    ''rev'', ''_'', '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''D'
+- id: ieee.debt.72f82a5767db
+  input: IEEE Std 61 IRE 28 S1 (IEEE 216)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Edition '', ''Cor'', ''INT'',
+    ''Conformance'', ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'',
+    ''rev'', ''_'', '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''D'
+- id: ieee.debt.e82b5964dc5f
+  input: IEEE Std 62 IRE 12.S1 (IEEE 174)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Edition '', ''Cor'', ''INT'',
+    ''Conformance'', ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'',
+    ''rev'', ''_'', '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''D'
+- id: ieee.debt.32825b1a245b
+  input: IEEE Std 62 IRE 7.S2 (IEEE 161)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Edition '', ''Cor'', ''INT'',
+    ''Conformance'', ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'',
+    ''rev'', ''_'', '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''D'
+- id: ieee.debt.b5269f51f8d4
+  input: 'IEEE Std 802.11ba Battery Life Improvement: IEEE Technology Report on Wake-Up
+    Radio'
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Cor'', ''INT'', ''Conformance'',
+    ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'', ''rev'', ''_'',
+    '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'''
+- id: ieee.debt.09abc7112853
+  input: Electrical Safety Manual for Power and Communications Industries [Adapted
+    from the 2017 IEEE NESC(R) Handbook Premier Edition] - Chinese Edition
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x41-\x5a], [\x30-\x39]] at line 1 char 2.'
+- id: ieee.debt.16da31376480
+  input: IEC/IEEE PC37.60/P62271-111/D6.1, August 2016
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 30.'
+- id: ieee.debt.ff1311f56b0b
+  input: IEC/IEEE PC37.60/P62271-111/D9, September 2018
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 30.'
+- id: ieee.debt.ad85433572d0
+  input: IEEE P1904.1_Conf3/D3.4, August 2014
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 21.'
+- id: ieee.debt.60508aa33022
+  input: IEEE P2418.10/D2/December 2021
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 19.'
+- id: ieee.debt.7ec77aeccdff
+  input: IEEE P802.1QREVD2.2, July 2014 (Incorporating IEEE 802.1Q-2011, IEEE 802.1Qbe,
+    IEEE 802.1Qbc, IEEE 802.1Qbb-2011, IEEE 802.1Qaz-2011, IEEE 802.1Qbf-2011, IEEE
+    802.1Qbg-2012, IEEE 802.1aq-2012, and IEEE 802.1Q-2011/Cor 2-2012)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', [\x30-\x39], ''/'', ''_'', ''-'', ''&#x2013;'', ''–'',
+    ''.'', ''REV'', ''Rev'', ''rev'', '','', ''('', ''P&V'', '', '', '':''] at line
+    1 char 16.'
+- id: ieee.debt.9b57e7204a73
+  input: IEEE PC62.11/D9.0 (Feb 4, 2020) (Revision of IEEE Std C62.11-2012)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''['', ''-'', ''&#x2013;'', ''–'', ''Redline'', ''REDLINE'',
+    ''redline'', ''- (Approved Draft)'', ''(Approved Draft)''] at line 1 char 37.'
+- id: ieee.debt.256ba95bb34c
+  input: IEEE Std IEEE Std 1205&#x2122;-2014 (Revision of IEEE Std 1205-2000) (Revision
+    of IEEE Std 1205-2000)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x41-\x5a], [\x30-\x39]] at line 1 char 14.'
+- id: ieee.debt.d7f3219f246e
+  input: IEEE Draft Std P650/D9. Feb 2006
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39], ''e'', ''19'', ''20'', [\x41-\x5a], [\x61-\x7a],
+    ''.'', ''REV'', ''Rev'', ''rev''] at line 1 char 24.'
+- id: ieee.debt.b479b255c186
+  input: IEEE Draft Std P738-2012 Draft 09 (Revision of IEEE Std 738-2006)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Cor'', ''INT'', ''Conformance'', ''Corrigendum'', ''Amendment'',
+    ''Amd'', ''/'', ''REV'', ''Rev'', ''rev'', ''_'', ''-'', ''&#x2013;'', ''–'',
+    '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Fe'
+- id: ieee.debt.607589790b91
+  input: IEEE Draft Std P802.11z/D8.0_Apr2010 (Amendment to IEEE Std 802.11-2007)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''REV'', ''Rev'', ''rev'', ''Corrigendum'', ''Cor''] at line
+    1 char 30.'
+- id: ieee.debt.8349188d415a
+  input: IEEE Draft Std P802.14/D3, R2
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.4730d485c33c
+  input: IEEE Draft Std P802.16-Conformance04/D7
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 39.'
+- id: ieee.debt.34545dd160ff
+  input: IEEE Draft Std P802.16/Conformance04/D6
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 39.'
+- id: ieee.debt.f9085160b32a
+  input: IEEE Draft Std P802.1w/D10/Mar
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''R'', ''D'', ''REV'', ''Rev'', ''rev'', ''ASHRAE'', ''Corrigendum'',
+    ''Cor''] at line 1 char 28.'
+- id: ieee.debt.b64bdfed04f1
+  input: IEEE Draft Std P802.3REVam/D2.2 Part 1/Apr
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.ecfac7431c15
+  input: IEEE Draft Std P802.3REVam/D2.2 Part 2/Apr
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.b1ef0acc1144
+  input: IEEE Draft Std P802.3REVam/D2.2 Part 3/Apr
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.e60c53b0dc70
+  input: IEEE Draft Std P802.3REVam/D2.2 Part 4/Apr
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.43bf16ccf0b0
+  input: IEEE Draft Std P802.3REVam/D2.2 Part 5/Apr
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.5295a18d5a9a
+  input: IEEE Draft Std P802.3ap/Draft 3.1
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.1e2dce0df954
+  input: IEEE Draft Std P802.3ba/D3.2, Mar2010, (Amendment to IEEE Std 802.3-2005)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.2610c67faa08
+  input: IEEE Draft Std P802/D27/Mar
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''R'', ''D'', ''REV'', ''Rev'', ''rev'', ''ASHRAE'', ''Corrigendum'',
+    ''Cor''] at line 1 char 25.'
+- id: ieee.debt.e97fd7d9e941
+  input: IEEE Draft Std P930/D5-2004/May
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''R'', ''D'', ''REV'', ''Rev'', ''rev'', ''ASHRAE'', ''Corrigendum'',
+    ''Cor''] at line 1 char 29.'
+- id: ieee.debt.7046f02f300f
+  input: IEEE Draft Std PC57.106/D5 Dec
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', '', '', ''19'', ''20'', ''0'', ''1''] at line 1 char 31.'
+- id: ieee.debt.4cce16d0d732
+  input: IEEE Draft Std PC57.106/D6 Oct
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', '', '', ''19'', ''20'', ''0'', ''1''] at line 1 char 31.'
+- id: ieee.debt.298626fef4f5
+  input: IEEE Draft Std PC57.19.03/cor1/D2.2
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 33.'
+- id: ieee.debt.4ab279a945a6
+  input: IEEE/IEC P62271-111/PC37.60/D9
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 30.'
+- id: ieee.debt.97911928fe1a
+  input: NESC Handbook (sixth edition)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x41-\x5a], [\x30-\x39]] at line 1 char 5.'
+- id: ieee.debt.02cfe735ed4f
+  input: NESC Handbook, Premier Edition ??? Spanish version - A Discussion of the
+    National Electrical Safety Code(R) + COMENTARIOS EN ESPA??OL
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x41-\x5a], [\x30-\x39]] at line 1 char 5.'
+- id: ieee.debt.0a79b9c8987d
+  input: National Electrical Safety Code (NESC) Handbook, Eighth Edition
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''(R)'', '',''] at line 1 char 32.'
+- id: ieee.debt.2f6fa361c232
+  input: IEC 61523-4:2015-03, ED1 (IEEE Std 1801-2013)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 13.'
+- id: ieee.debt.bf31a8783ed8
+  input: IEC 61671-2:2016-04, ED1
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 13.'
+- id: ieee.debt.f2754ea682c2
+  input: IEC 61671-4:2016-04, ED1
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 13.'
+- id: ieee.debt.11057dd540f2
+  input: IEC 61671-5:2016-04, ED1
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 13.'
+- id: ieee.debt.518d45d850c1
+  input: IEC 61671-6:2016-04, ED1
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 13.'
+- id: ieee.debt.0e47052e6a55
+  input: IEC 62525:2007, ED1
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.15eddd50af05
+  input: IEEE 29-1941 / ASA C77.1-1943 (Reaffirmed 1971)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''C'', ''CSA'', ''Cor'', ''INT'', ''Conformance'', ''Corrigendum'',
+    ''Amendment'', ''Amd'', ''ASHRAE'', ''REV'', ''Rev'', ''rev'', ''R'', ''D'', [\x30-\x39],
+    ''.'', ''-'', ''&#x2013;'', ''–'', [\x41-\x5'
+- id: ieee.debt.bc023474c25f
+  input: IEC P62271-111/IEEE PC37.60/D5, February 2018
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.f366af8580e8
+  input: IEC P62271-111/IEEE PC37.60/D5, May 2015
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.22829cc86e31
+  input: IEEE PC37.60/IEC 62271-111/D10, February 2012
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.117976556b38
+  input: IEEE PC37.60/IEC 62271-111/D6, June 2009
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.6c6460faf27a
+  input: NACE SP0XXX-2011/IEEE P1835/D1a, 2011
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.2dd68bf213d1
+  input: NACE SP0XXX-2011/IEEE P1839/D1a, 2011
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.6e8523f181f2
+  input: NACE SP0XXX-2011/IEEE P1839/D2, 2014
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.bb0fa44994c0
+  input: IEC 62527:2007(E)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.024f6887f3ae
+  input: IEC 62528:2007(E)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.7d8389f99233
+  input: IEC 62529:2007(E)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.98e52f711152
+  input: IEC 62530:2007(E)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.ddb1ac2b5226
+  input: IEC 62531:2007(E)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.82fb49eeb614
+  input: IEC 62659:2011 ED1, October 2011
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.49311e64c0d1
+  input: IEC 62529:2012(E) (IEEE Std 1641-2010)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.4a936214c76a
+  input: IEC 62529:2012(E) (IEEE Std 1641-2010) - Redline
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.aae82f338ea7
+  input: IEC 62526:2007(E) (IEEE 1450.1-2005)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.d35282e1e915
+  input: IEEE PC57-15 D2.0, September 2016
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Cor'', ''INT'', ''Conformance'',
+    ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'', ''rev'', ''_'',
+    '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'''
+- id: ieee.debt.9638b0f410b8
+  input: AIEE 72 and 73-1932
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39]] at line 1 char 15.'
+- id: ieee.debt.62fc31f23c39
+  input: IEEE P1936.1, 2020
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x61-\x7a], [\x30-\x39], '' Edition''] at line 1 char 19.'
+- id: ieee.debt.66508327624a
+  input: IEC/IEEE P61886-1_FDIS/D3.1, November 2020
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 25.'
+- id: ieee.debt.97b7f6b5272f
+  input: IEEE Unapproved Draft Std P802.11k/D13.0_Mar 2008
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''REV'', ''Rev'', ''rev'', ''Corrigendum'', ''Cor''] at line
+    1 char 42.'
+- id: ieee.debt.e71fdcded0c9
+  input: IEEE Unapproved Draft Std PC37.27/D16/Dec 2007
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 40.'
+- id: ieee.debt.2f6fa361c232
+  input: IEC 61523-4:2015-03, ED1 (IEEE Std 1801-2013)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 13.'
+- id: ieee.debt.bf31a8783ed8
+  input: IEC 61671-2:2016-04, ED1
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 13.'
+- id: ieee.debt.f2754ea682c2
+  input: IEC 61671-4:2016-04, ED1
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 13.'
+- id: ieee.debt.11057dd540f2
+  input: IEC 61671-5:2016-04, ED1
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 13.'
+- id: ieee.debt.518d45d850c1
+  input: IEC 61671-6:2016-04, ED1
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 13.'
+- id: ieee.debt.0e47052e6a55
+  input: IEC 62525:2007, ED1
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.15eddd50af05
+  input: IEEE 29-1941 / ASA C77.1-1943 (Reaffirmed 1971)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''C'', ''CSA'', ''Cor'', ''INT'', ''Conformance'', ''Corrigendum'',
+    ''Amendment'', ''Amd'', ''ASHRAE'', ''REV'', ''Rev'', ''rev'', ''R'', ''D'', [\x30-\x39],
+    ''.'', ''-'', ''&#x2013;'', ''–'', [\x41-\x5'
+- id: ieee.debt.bc023474c25f
+  input: IEC P62271-111/IEEE PC37.60/D5, February 2018
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.f366af8580e8
+  input: IEC P62271-111/IEEE PC37.60/D5, May 2015
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.22829cc86e31
+  input: IEEE PC37.60/IEC 62271-111/D10, February 2012
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.117976556b38
+  input: IEEE PC37.60/IEC 62271-111/D6, June 2009
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.6c6460faf27a
+  input: NACE SP0XXX-2011/IEEE P1835/D1a, 2011
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.2dd68bf213d1
+  input: NACE SP0XXX-2011/IEEE P1839/D1a, 2011
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.6e8523f181f2
+  input: NACE SP0XXX-2011/IEEE P1839/D2, 2014
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.bb0fa44994c0
+  input: IEC 62527:2007(E)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.024f6887f3ae
+  input: IEC 62528:2007(E)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.7d8389f99233
+  input: IEC 62529:2007(E)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.98e52f711152
+  input: IEC 62530:2007(E)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.ddb1ac2b5226
+  input: IEC 62531:2007(E)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.82fb49eeb614
+  input: IEC 62659:2011 ED1, October 2011
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.49311e64c0d1
+  input: IEC 62529:2012(E) (IEEE Std 1641-2010)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.4a936214c76a
+  input: IEC 62529:2012(E) (IEEE Std 1641-2010) - Redline
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.aae82f338ea7
+  input: IEC 62526:2007(E) (IEEE 1450.1-2005)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' ''] at line 1 char 11.'
+- id: ieee.debt.d35282e1e915
+  input: IEEE PC57-15 D2.0, September 2016
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Cor'', ''INT'', ''Conformance'',
+    ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'', ''rev'', ''_'',
+    '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'''
+- id: ieee.debt.9638b0f410b8
+  input: AIEE 72 and 73-1932
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39]] at line 1 char 15.'
+- id: ieee.debt.62fc31f23c39
+  input: IEEE P1936.1, 2020
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x61-\x7a], [\x30-\x39], '' Edition''] at line 1 char 19.'
+- id: ieee.debt.66508327624a
+  input: IEC/IEEE P61886-1_FDIS/D3.1, November 2020
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 25.'
+- id: ieee.debt.97b7f6b5272f
+  input: IEEE Unapproved Draft Std P802.11k/D13.0_Mar 2008
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''REV'', ''Rev'', ''rev'', ''Corrigendum'', ''Cor''] at line
+    1 char 42.'
+- id: ieee.debt.e71fdcded0c9
+  input: IEEE Unapproved Draft Std PC37.27/D16/Dec 2007
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 40.'
+- id: ieee.debt.cdaf77bd6141
+  input: IEEE Std 2017 National Electrical Safety Code(R) (NESC(R)) - Redline
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Handbook'', ''Redline''] at line 1 char 60.'
+- id: ieee.debt.470ea824e493
+  input: IEEE Std 3006HistoricalData-2012 Historical Reliability Data for IEEE 3006
+    Standards
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', '' '', '', '', ''/'', ''_'',
+    ''REV'', ''Rev'', ''rev'', '','', ''('', ''P&V'', '':''] at line 1 char 16.'
+- id: ieee.debt.2dd24ddf81fb
+  input: IEEE Std 52 IRE 7.S2
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Edition '', ''Cor'', ''INT'',
+    ''Conformance'', ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'',
+    ''rev'', ''_'', '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''D'
+- id: ieee.debt.17113461cc22
+  input: IEEE Std 61 IRE 15.S1 (IEEE 182)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Edition '', ''Cor'', ''INT'',
+    ''Conformance'', ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'',
+    ''rev'', ''_'', '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''D'
+- id: ieee.debt.72f82a5767db
+  input: IEEE Std 61 IRE 28 S1 (IEEE 216)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Edition '', ''Cor'', ''INT'',
+    ''Conformance'', ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'',
+    ''rev'', ''_'', '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''D'
+- id: ieee.debt.e82b5964dc5f
+  input: IEEE Std 62 IRE 12.S1 (IEEE 174)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Edition '', ''Cor'', ''INT'',
+    ''Conformance'', ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'',
+    ''rev'', ''_'', '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''D'
+- id: ieee.debt.32825b1a245b
+  input: IEEE Std 62 IRE 7.S2 (IEEE 161)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Edition '', ''Cor'', ''INT'',
+    ''Conformance'', ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'',
+    ''rev'', ''_'', '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''D'
+- id: ieee.debt.b5269f51f8d4
+  input: 'IEEE Std 802.11ba Battery Life Improvement: IEEE Technology Report on Wake-Up
+    Radio'
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Cor'', ''INT'', ''Conformance'',
+    ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'', ''rev'', ''_'',
+    '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'''
+- id: ieee.debt.09abc7112853
+  input: Electrical Safety Manual for Power and Communications Industries [Adapted
+    from the 2017 IEEE NESC(R) Handbook Premier Edition] - Chinese Edition
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x41-\x5a], [\x30-\x39]] at line 1 char 2.'
+- id: ieee.debt.16da31376480
+  input: IEC/IEEE PC37.60/P62271-111/D6.1, August 2016
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 30.'
+- id: ieee.debt.ff1311f56b0b
+  input: IEC/IEEE PC37.60/P62271-111/D9, September 2018
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 30.'
+- id: ieee.debt.ad85433572d0
+  input: IEEE P1904.1_Conf3/D3.4, August 2014
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 21.'
+- id: ieee.debt.60508aa33022
+  input: IEEE P2418.10/D2/December 2021
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 19.'
+- id: ieee.debt.7ec77aeccdff
+  input: IEEE P802.1QREVD2.2, July 2014 (Incorporating IEEE 802.1Q-2011, IEEE 802.1Qbe,
+    IEEE 802.1Qbc, IEEE 802.1Qbb-2011, IEEE 802.1Qaz-2011, IEEE 802.1Qbf-2011, IEEE
+    802.1Qbg-2012, IEEE 802.1aq-2012, and IEEE 802.1Q-2011/Cor 2-2012)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', [\x30-\x39], ''/'', ''_'', ''-'', ''&#x2013;'', ''–'',
+    ''.'', ''REV'', ''Rev'', ''rev'', '','', ''('', ''P&V'', '', '', '':''] at line
+    1 char 16.'
+- id: ieee.debt.9b57e7204a73
+  input: IEEE PC62.11/D9.0 (Feb 4, 2020) (Revision of IEEE Std C62.11-2012)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''['', ''-'', ''&#x2013;'', ''–'', ''Redline'', ''REDLINE'',
+    ''redline'', ''- (Approved Draft)'', ''(Approved Draft)''] at line 1 char 37.'
+- id: ieee.debt.256ba95bb34c
+  input: IEEE Std IEEE Std 1205&#x2122;-2014 (Revision of IEEE Std 1205-2000) (Revision
+    of IEEE Std 1205-2000)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x41-\x5a], [\x30-\x39]] at line 1 char 14.'
+- id: ieee.debt.d7f3219f246e
+  input: IEEE Draft Std P650/D9. Feb 2006
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39], ''e'', ''19'', ''20'', [\x41-\x5a], [\x61-\x7a],
+    ''.'', ''REV'', ''Rev'', ''rev''] at line 1 char 24.'
+- id: ieee.debt.b479b255c186
+  input: IEEE Draft Std P738-2012 Draft 09 (Revision of IEEE Std 738-2006)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Cor'', ''INT'', ''Conformance'', ''Corrigendum'', ''Amendment'',
+    ''Amd'', ''/'', ''REV'', ''Rev'', ''rev'', ''_'', ''-'', ''&#x2013;'', ''–'',
+    '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Fe'
+- id: ieee.debt.607589790b91
+  input: IEEE Draft Std P802.11z/D8.0_Apr2010 (Amendment to IEEE Std 802.11-2007)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''REV'', ''Rev'', ''rev'', ''Corrigendum'', ''Cor''] at line
+    1 char 30.'
+- id: ieee.debt.8349188d415a
+  input: IEEE Draft Std P802.14/D3, R2
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.4730d485c33c
+  input: IEEE Draft Std P802.16-Conformance04/D7
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 39.'
+- id: ieee.debt.34545dd160ff
+  input: IEEE Draft Std P802.16/Conformance04/D6
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 39.'
+- id: ieee.debt.f9085160b32a
+  input: IEEE Draft Std P802.1w/D10/Mar
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''R'', ''D'', ''REV'', ''Rev'', ''rev'', ''ASHRAE'', ''Corrigendum'',
+    ''Cor''] at line 1 char 28.'
+- id: ieee.debt.b64bdfed04f1
+  input: IEEE Draft Std P802.3REVam/D2.2 Part 1/Apr
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.ecfac7431c15
+  input: IEEE Draft Std P802.3REVam/D2.2 Part 2/Apr
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.b1ef0acc1144
+  input: IEEE Draft Std P802.3REVam/D2.2 Part 3/Apr
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.e60c53b0dc70
+  input: IEEE Draft Std P802.3REVam/D2.2 Part 4/Apr
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.43bf16ccf0b0
+  input: IEEE Draft Std P802.3REVam/D2.2 Part 5/Apr
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.5295a18d5a9a
+  input: IEEE Draft Std P802.3ap/Draft 3.1
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.1e2dce0df954
+  input: IEEE Draft Std P802.3ba/D3.2, Mar2010, (Amendment to IEEE Std 802.3-2005)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'', ''Feb.'',
+    ''Mar.'', ''Apr.'', ''Jun.'', ''Jul.'', ''Aug.'', ''September'', ''November'',
+    ''December'', ''February'', ''August'', ''June'', ''January'','
+- id: ieee.debt.2610c67faa08
+  input: IEEE Draft Std P802/D27/Mar
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''R'', ''D'', ''REV'', ''Rev'', ''rev'', ''ASHRAE'', ''Corrigendum'',
+    ''Cor''] at line 1 char 25.'
+- id: ieee.debt.e97fd7d9e941
+  input: IEEE Draft Std P930/D5-2004/May
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''R'', ''D'', ''REV'', ''Rev'', ''rev'', ''ASHRAE'', ''Corrigendum'',
+    ''Cor''] at line 1 char 29.'
+- id: ieee.debt.7046f02f300f
+  input: IEEE Draft Std PC57.106/D5 Dec
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', '', '', ''19'', ''20'', ''0'', ''1''] at line 1 char 31.'
+- id: ieee.debt.4cce16d0d732
+  input: IEEE Draft Std PC57.106/D6 Oct
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', '', '', ''19'', ''20'', ''0'', ''1''] at line 1 char 31.'
+- id: ieee.debt.298626fef4f5
+  input: IEEE Draft Std PC57.19.03/cor1/D2.2
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 33.'
+- id: ieee.debt.4ab279a945a6
+  input: IEEE/IEC P62271-111/PC37.60/D9
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''-'', ''&#x2013;'', ''–''] at line 1 char 30.'
+- id: ieee.debt.97911928fe1a
+  input: NESC Handbook (sixth edition)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x41-\x5a], [\x30-\x39]] at line 1 char 5.'
+- id: ieee.debt.02cfe735ed4f
+  input: NESC Handbook, Premier Edition ??? Spanish version - A Discussion of the
+    National Electrical Safety Code(R) + COMENTARIOS EN ESPA??OL
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x41-\x5a], [\x30-\x39]] at line 1 char 5.'
+- id: ieee.debt.0a79b9c8987d
+  input: National Electrical Safety Code (NESC) Handbook, Eighth Edition
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''(R)'', '',''] at line 1 char 32.'

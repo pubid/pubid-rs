@@ -1,0 +1,9 @@
+---
+clean: false
+known_mismatches: 6
+known_schema_errors: 0
+# Residual divergences after the render-fidelity heal round: the
+# joint-development month face closes the bare ISO/IEC joint rows and
+# the two-round alias chains, and the count drops 25 -> 6. Remaining:
+# the two adopted Cor-1 draft-date aliases, the DED designator pair
+# and the two P42010 dot/WD spellings. Documented, not gated.

@@ -42,6 +42,7 @@ pins (eu, arxiv, ansi, wmo, iho, iala, iec) collapsed into
 | iana | `4eed6e4bc7585958653ac12df6395099a30126e259b54a1c70f88e1ca5f4aed0` |
 | iec | `68259ffe3c5a7f781ac174c39980dfccf7fd287067a08a3e863fa955b0623e60` |
 | ietf | `ed459ebebc336daf1af9e1b9ae0f27f19c873ad00fe994165f9920d7de957825` |
+| ieee | `82a7148686c2203c47781709f2243166f1e47fa20800b3219d1b997e8a9280ba` |
 | iho | `2f61c05dd5b009288f33c327dd119dc8f8f447d484d54f1ab233c572b940fddb` |
 | iso | `7b214a5b381a92e01ad43d89a0a47c4e156fee1165a0053c43f59d2462bac346` |
 | ire | `c5ce8862b73036a3bbee88c07dfbb7155e8e9a91e43a96907bd850456fa9f05f` |
@@ -68,6 +69,13 @@ Notes:
 - `iso` is the flavor-parity port (pubid/pubid-rs#50): its envelope is
   a byte copy of `artifacts/iso.json` at the same `grammar_ref`
   snapshot (grammar main ef9ae519).
+- `ieee` is the flavor-parity port that followed (pubid/pubid-rs#50):
+  its envelope is a byte copy of `artifacts/ieee.json` at the same
+  `grammar_ref` snapshot (grammar main ef9ae519). The envelope bakes
+  the `aiee` / `ire` / `nesc` sub-grammars beside the default
+  `identifier` entry (their `use` imports merge at bake time), so the
+  one artifact is the whole ieee grammar; the `ire` and `nesc`
+  envelopes beside it are the standalone flavors' own.
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

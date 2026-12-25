@@ -971,6 +971,7 @@ dependencies = [
  "clap",
  "parsanol",
  "proptest",
+ "regex",
  "rmcp",
  "serde",
  "serde_json",

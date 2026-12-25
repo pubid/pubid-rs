@@ -345,6 +345,23 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         // copublisher head (`ISO/IEC`, `ISO/TS`, `ISO/R`), and the
         // workshop agreement's publisher-less head.
         "iso" => word == "ISO" || word.starts_with("ISO/") || word == "IWA",
+        // The IEEE heads: the publisher and its joint forms
+        // (`IEEE/ISO/IEC`, `IEEE/IEC`, `IEEE/CSA`, ...). A line without an
+        // IEEE leading token (the AIEE / IRE / NESC historical series)
+        // keeps its own flavor's parse: the leading-token vote names no
+        // owner there.
+        "ieee" => word == "IEEE" || word.starts_with("IEEE/"),
+        // The IRE prints the year first ("52 IRE 7.S2"): the IRE token is
+        // the anchor, not the leading year.
+        "ire" => word == "IRE" || upper.split_whitespace().nth(1) == Some("IRE"),
+        // The NESC code/name heads ("C2-2012 National …", "2012 NESC
+        // Redline"): the IEEE-led rows stay with ieee.
+        "nesc" => {
+            word == "NESC"
+                || word.starts_with("C2-")
+                || word.starts_with("C2.")
+                || upper.split_whitespace().nth(1) == Some("NESC")
+        }
         "wmo" => word == "WMO" || upper.starts_with("WMO-"),
         "gb" => word == "GB" || word == "GB/T" || word == "GB/Z",
         "ansi" => word == "ANSI",
