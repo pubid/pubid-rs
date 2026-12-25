@@ -10,12 +10,12 @@
 #![no_main]
 
 use libfuzzer_sys::fuzz_target;
-use pubid_core::conformance::Identifier;
-use pubid_core::flavor_impl;
+use pubid::conformance::Identifier;
+use pubid::flavor_impl;
 
 fuzz_target!(|data: &[u8]| {
     let input = String::from_utf8_lossy(data);
-    for name in pubid_core::implemented_flavors() {
+    for name in pubid::implemented_flavors() {
         let Some(impl_) = flavor_impl(name) else {
             continue;
         };

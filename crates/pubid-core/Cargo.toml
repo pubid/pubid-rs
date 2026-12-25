@@ -1,6 +1,7 @@
 [package]
 name = "pubid"
 description = "PubID: parse, detect, resolve and render standards identifiers (ISO, IEC, IEEE, NIST, BSI, ...) over checksummed PARG artifacts — the library, the `pubid` CLI and the `pubid-mcp` server"
+default-run = "pubid"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

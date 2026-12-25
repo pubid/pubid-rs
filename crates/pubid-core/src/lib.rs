@@ -1,4 +1,4 @@
-//! pubid-core: the Rust PubID models over parsanol PARG artifacts.
+//! `pubid`: the Rust PubID models over parsanol PARG artifacts.
 //!
 //! The artifact is the contract. Grammars live in pubid-grammar and are
 //! baked into checksummed PARG envelopes; this crate loads them through

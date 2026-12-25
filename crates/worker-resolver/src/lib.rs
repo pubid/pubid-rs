@@ -3,12 +3,12 @@
 //! (pubid-rs#31, the relaton-api-js deployment pattern: any org can
 //! self-deploy the worker, no central service to depend on).
 //!
-//! A thin HTTP layer over pubid-core — every parse runs through the
+//! A thin HTTP layer over `pubid` — every parse runs through the
 //! same checksum-verified PARG artifacts and the same flavor layer the
 //! CLI, the MCP server, the wasm target and the conformance runner
 //! use. No grammar logic lives here: the artifact is the contract
-//! (the embedded, checksum-verified envelopes pubid-core vendors, see
-//! `/pins.yaml`), the resolver mappings are pubid-core's embedded
+//! (the embedded, checksum-verified envelopes `pubid` vendors, see
+//! `/pins.yaml`), the resolver mappings are `pubid`'s embedded
 //! `data/resolver.json` table, and the JSON shapes are the MCP tool
 //! shapes verbatim (one contract, four surfaces: CLI `--json` / MCP /
 //! wasm / HTTP).
@@ -774,7 +774,7 @@ fn parse_failure(input: &str, flavor: Option<String>, err: &pubid::Error) -> Val
     payload
 }
 
-/// The stable failure class of a pubid-core error (the wasm verdict
+/// The stable failure class of a `pubid` error (the wasm verdict
 /// classes).
 fn error_code(err: &pubid::Error) -> &'static str {
     match err {

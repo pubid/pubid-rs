@@ -1,12 +1,12 @@
 //! pubid-mcp: pubid as [Model Context Protocol](https://modelcontextprotocol.io)
 //! tools.
 //!
-//! A thin protocol layer over pubid-core — every parse runs through the
+//! A thin protocol layer over `pubid` — every parse runs through the
 //! same checksum-verified PARG artifacts and the same flavor layer the
 //! CLI, the wasm target and the conformance runner use. No grammar
 //! logic lives here: the artifact is the contract, the envelopes are
-//! the embedded, checksum-verified ones pubid-core vendors (see
-//! `/pins.yaml`), the resolver mappings are pubid-core's embedded
+//! the embedded, checksum-verified ones `pubid` vendors (see
+//! `/pins.yaml`), the resolver mappings are `pubid`'s embedded
 //! `data/resolver.json` table, and each load re-verifies the envelope's
 //! canonical sha256 through the parsanol engine.
 //!
@@ -148,7 +148,7 @@ fn urn_scheme(urn: &str) -> &'static str {
     }
 }
 
-/// The stable failure class of a pubid-core error (the wasm verdict
+/// The stable failure class of a `pubid` error (the wasm verdict
 /// classes).
 fn error_code(err: &crate::Error) -> &'static str {
     match err {
@@ -335,7 +335,7 @@ fn parse_input(input: &str, flavor: Option<&str>) -> Result<(String, Identifier)
 // The server
 // ---------------------------------------------------------------------------
 
-/// The pubid MCP server: the seven read-only tools over pubid-core.
+/// The pubid MCP server: the seven read-only tools over `pubid`.
 #[derive(Clone)]
 pub struct PubidMcpServer;
 

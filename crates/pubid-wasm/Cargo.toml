@@ -1,6 +1,6 @@
 [package]
 name = "pubid-wasm"
-description = "WebAssembly bindings for pubid-core: the parse/detect/URN surface for the playground"
+description = "WebAssembly bindings for the pubid crate: the parse/detect/URN surface for the playground"
 # wasm-pack's own manifest reader cannot parse workspace inheritance (it sees
 # `{ workspace = true }` maps where it expects strings) — the package fields
 # are inlined on purpose; keep them in sync with [workspace.package].

@@ -1,4 +1,4 @@
-//! pubid-wasm: the WebAssembly bindings over pubid-core.
+//! pubid-wasm: the WebAssembly bindings over `pubid`.
 //!
 //! A thin JS-facing shim — every parse runs through the same
 //! checksum-verified PARG artifacts and the same flavor layer the CLI
@@ -36,7 +36,7 @@
 //! ported flavors total a few hundred kilobytes of JSON text — smaller
 //! than any realistic engine build — and bundling keeps the playground
 //! a fully client-side, zero-round-trip parse. The envelopes are the
-//! *vendored, checksummed* ones from `pubid-core` (see `/pins.yaml`);
+//! *vendored, checksummed* ones from `pubid` (see `/pins.yaml`);
 //! no artifact is authored in this crate, and a corrupted envelope
 //! fails its checksum at first use rather than parsing through it.
 
@@ -132,7 +132,7 @@ pub struct ExampleRow {
 // Helpers
 // ---------------------------------------------------------------------------
 
-/// The stable failure class for a pubid-core error.
+/// The stable failure class for a `pubid` error.
 fn error_code(err: &pubid::Error) -> &'static str {
     use pubid::Error as E;
     match err {
@@ -211,7 +211,7 @@ fn start() {
     console_error_panic_hook::set_once();
 }
 
-/// The pubid-core version this bundle was built from.
+/// The `pubid` version this bundle was built from.
 #[wasm_bindgen]
 pub fn pubid_version() -> String {
     env!("CARGO_PKG_VERSION").to_string()
