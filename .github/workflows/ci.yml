@@ -185,7 +185,10 @@ jobs:
 
       - uses: jetli/wasm-pack-action@v0.4.0
         with:
-          version: latest
+          # The action (unmaintained since 2022) resolves "latest" to v0.9.1,
+          # whose bundled wasm-opt cannot parse the wasm rustc emits (CI flake:
+          # "Fatal: error in parsing input"); pin the version explicitly.
+          version: v0.15.2
 
       - name: The wasm-facing API (wasm-bindgen-test, node backend)
         run: |
