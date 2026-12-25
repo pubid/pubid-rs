@@ -85,7 +85,13 @@ impl IeeeIdentifier {
 fn parse_impl(input: &str) -> IeeeResult<IeeeIdentifier> {
     match parse_dispatched(input) {
         Ok(identifier) => Ok(identifier),
-        Err(IeeeFailure::Rejected(detail)) => Err(builder::parse_failure(&detail)),
+        Err(IeeeFailure::Rejected(input)) => {
+            Err(IeeeFailure::Failed(crate::error::Error::InvalidHash {
+                detail: format!(
+                    "the AIEE sub-grammar and the generic lane both rejected {input:?}"
+                ),
+            }))
+        }
         Err(IeeeFailure::Failed(_)) => parse_single(input),
     }
 }

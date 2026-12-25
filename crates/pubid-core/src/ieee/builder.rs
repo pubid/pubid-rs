@@ -2807,8 +2807,3 @@ fn copublished_structured(identifier: &mut IeeeIdentifier, copublished_number: O
         }
     }
 }
-
-/// A parse failure detail for the artifact lane.
-pub(super) fn parse_failure(input: &str) -> IeeeFailure {
-    failed(&format!("no artifact parse for {input:?}"))
-}
