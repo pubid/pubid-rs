@@ -60,6 +60,7 @@ asme port (pubid-rs#50) vendors it at the unchanged pin.
 | oasis | `717fcfd6a61fc56c5f0dd33c181536e07e9bc16a511b415160af859bdea84cc5` |
 | ogc | `dc64972f391f51a537af35315c1954142e81c9b2810734745a92415576f3e3e9` |
 | omg | `8d439ce0f77d98a408a6a8e824d5752f9715575a4fbe74a2269f18507f3e773d` |
+| sae | `fe6cb574076c070174aff5cf0707803e55711b78442183ed3ec07c2857e0023b` |
 | plateau | `1ab98d21716e79a656fa055e920439285b78ed76076ce52ebbf2d3de2c7f9cd6` |
 | un | `d201ee6387c0d45f84f18cb995a669d6d0f2d32a0b63f1627173623b0344c88a` |
 | w3c | `38fe8a4edcfa43b2f4d64f04187abaf40666439d7e1ad437ca3d1e3cdd8b6264` |
@@ -139,6 +140,18 @@ Notes:
   binds the three flat string captures of the `lib/pubid/omg/parser.rb`
   PEG port (`acronym`, `version`, `part`); the beta-label word-boundary
   guards and the acronym charset live in the grammar.
+- `sae` is the flavor-parity port that followed (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/sae.json` (grammar 0.3.0 — the
+  index-gap wave, pubid-grammar#187) at the same `grammar_ref` snapshot.
+  Its single `identifier` entry binds the flat string captures of the
+  `lib/pubid/sae/builder.rb` segmentation (`type`, `number`, `dash`,
+  `tail`, `part`, `part_tail`, `amendment`, `year`, `month`, plus the 0.3.0
+  faces `supplement` / `supplement_revision`, `appendix` /
+  `appendix_revision`, `material_number` / `material_part` /
+  `material_part_revision`, `section`, `project_code`, `mark`, `dot_mark`);
+  the family table (the `doc_type` alternatives, their separators and the
+  lettered legacy families) is the gem's `Components::Type::TYPES` /
+  `LEGACY_TYPES`, mirrored in the flavor layer.
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

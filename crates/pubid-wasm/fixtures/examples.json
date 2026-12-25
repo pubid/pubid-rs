@@ -850,6 +850,33 @@
       "urn": "urn:plateau:handbook:00"
     }
   ],
+  "sae": [
+    {
+      "id": "sae.identifier.0001",
+      "input": "SAE AMS-QQ-A-250/4B",
+      "urn": "urn:sae:ams-qq-a:250/4B"
+    },
+    {
+      "id": "sae.identifier.0002",
+      "input": "SAE AMS-STD-595",
+      "urn": "urn:sae:ams-std:595"
+    },
+    {
+      "id": "sae.identifier.0003",
+      "input": "SAE AMS2430",
+      "urn": "urn:sae:ams:2430"
+    },
+    {
+      "id": "sae.identifier.0004",
+      "input": "SAE AMS4121J",
+      "urn": "urn:sae:ams:4121J"
+    },
+    {
+      "id": "sae.identifier.0005",
+      "input": "SAE AMS5622/H1025",
+      "urn": "urn:sae:ams:5622/H1025"
+    }
+  ],
   "un": [
     {
       "id": "un.document.0001",
