@@ -52,6 +52,11 @@ supplement spellings the corpus attests as normalizing pairs
 (`JCGM 100:2008/Amd.1:2026` → `…/Amd 1:2026`,
 `JCGM 101:2008/Cor.1:2009` → `…/Cor 1:2009`; exporter metadata, not
 corpus rows — the aliases ride on their class fixtures).
+The `omg` slice is the port that followed: a byte copy of `tests/omg/`
+(3 files — the single `specification.yaml` class fixture (21 rows),
+`_negative.yaml` (5 rows), `_status.yaml`) at the same ref — its
+`_status.yaml` is clean (0 known mismatches), so all 21 gated rows and
+the 5 negatives gate.
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -335,6 +340,10 @@ File sha256s at the pinned ref:
   - `_negative.yaml` sha256 93443b8089887f56af615bf5f44f7f43805c2b0da5433b2e8d18380e22d67815
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `document.yaml` sha256 ed599cc8b90aa9dff82787271aea54b2516c90331cc6f8d125a21a96f4ca7cd3
+- omg:
+  - `_negative.yaml` sha256 d00c8f683b0ddb83f4eb8888fc8fb5af4cb733bb80afa52677e9ef97a832a53f
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `specification.yaml` sha256 737519fbe621d61799f1a4334fb5320f80b627a7ad10c02a5f0e9bd64ecfed4a
 - plateau:
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `handbook.yaml` sha256 f66c0dc26a14b56ef0bdff6313bf9d8121ad69527b8986935aef5d5d4ddc4d75
