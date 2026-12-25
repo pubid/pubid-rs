@@ -57,6 +57,16 @@ The `omg` slice is the port that followed: a byte copy of `tests/omg/`
 `_negative.yaml` (5 rows), `_status.yaml`) at the same ref — its
 `_status.yaml` is clean (0 known mismatches), so all 21 gated rows and
 the 5 negatives gate.
+The `sae` slice is the port that followed: a byte copy of `tests/sae/`
+(4 files — the single `identifier.yaml` class fixture (15 rows),
+`_negative.yaml` (3 rows), `_status.yaml`, plus the exporter's
+`_normalization.yaml` metadata) at the same ref — its `_status.yaml` is
+clean (0 known mismatches), so all 15 gated rows and the 3 negatives
+gate. The `_normalization.yaml` records the four spelling normalizations
+the corpus attests (`SAE J 3016` → `SAE J3016`, the hyphen-free DOI
+spellings `SAE AMSQQA250/4B` → `SAE AMS-QQ-A-250/4B`, `SAE EIA649_1A` →
+`SAE EIA-649-1A`, `SAE AMSSTD595` → `SAE AMS-STD-595`; exporter metadata,
+not corpus rows).
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -348,6 +358,11 @@ File sha256s at the pinned ref:
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `handbook.yaml` sha256 f66c0dc26a14b56ef0bdff6313bf9d8121ad69527b8986935aef5d5d4ddc4d75
   - `technical_report.yaml` sha256 cb4bab1b5862b65a2754742a24b7e7f9abef233953d3779db30cef98b2249f6e
+- sae:
+  - `_negative.yaml` sha256 749860e3def590242e3fa7a0599dbabc2ebb02ac0d68d096cd471feba4175851
+  - `_normalization.yaml` sha256 262eed9d53518da13a76535ec7111730f1b86badf718e827e428116280559c9a
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `identifier.yaml` sha256 74597d149a6aeddd685aab4fc7edca2597d40e16a9d83886d2bc14893bf7b33e
 - un:
   - `_negative.yaml` sha256 cdc4f70c96b63573f51c24431364cffa981b46b846926f7197aac2e2d7c99c8f
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f

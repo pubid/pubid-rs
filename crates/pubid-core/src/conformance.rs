@@ -150,6 +150,10 @@ pub enum Identifier {
     /// An OMG identifier (the single `pubid:omg:specification` leaf: the
     /// spec-family acronym, its loose version and its document part).
     Omg(crate::omg::OmgIdentifier),
+    /// A SAE identifier (the single `pubid:sae:identifier` class that IS
+    /// the document type: the family code, the designation, the revision,
+    /// the part, the amendment and the edition date).
+    Sae(crate::sae::SaeIdentifier),
 }
 
 impl Identifier {
@@ -194,6 +198,7 @@ impl Identifier {
             Identifier::Asme(id) => id.to_hash(),
             Identifier::Jcgm(id) => id.to_hash(),
             Identifier::Omg(id) => id.to_hash(),
+            Identifier::Sae(id) => id.to_hash(),
         }
     }
 
@@ -238,6 +243,7 @@ impl Identifier {
             Identifier::Asme(id) => id.to_human(),
             Identifier::Jcgm(id) => id.to_human(),
             Identifier::Omg(id) => id.to_human(),
+            Identifier::Sae(id) => id.to_human(),
         }
     }
 
@@ -282,6 +288,7 @@ impl Identifier {
             Identifier::Asme(id) => Some(id.to_urn()),
             Identifier::Jcgm(id) => Some(id.to_urn()),
             Identifier::Omg(id) => Some(id.to_urn()),
+            Identifier::Sae(id) => Some(id.to_urn()),
         }
     }
 
@@ -387,6 +394,9 @@ impl Identifier {
             )),
             _ if kind.starts_with(crate::omg::KIND_PREFIX) => {
                 Ok(Identifier::Omg(crate::omg::OmgIdentifier::from_hash(hash)?))
+            }
+            _ if kind.starts_with(crate::sae::KIND_PREFIX) => {
+                Ok(Identifier::Sae(crate::sae::SaeIdentifier::from_hash(hash)?))
             }
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
@@ -496,6 +506,7 @@ flavor_impls!(
     "asme" => AsmeImpl, Asme, crate::asme::AsmeIdentifier,
     "jcgm" => JcgmImpl, Jcgm, crate::jcgm::JcgmIdentifier,
     "omg" => OmgImpl, Omg, crate::omg::OmgIdentifier,
+    "sae" => SaeImpl, Sae, crate::sae::SaeIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -942,6 +953,11 @@ vendored_corpora!(
         ("_negative.yaml", OMG_NEGATIVE),
         ("_status.yaml", OMG_STATUS),
         ("specification.yaml", OMG_SPECIFICATION),
+    ],
+    "sae" => [
+        ("_status.yaml", SAE_STATUS),
+        ("identifier.yaml", SAE_IDENTIFIER),
+        ("_negative.yaml", SAE_NEGATIVE),
     ],
 );
 

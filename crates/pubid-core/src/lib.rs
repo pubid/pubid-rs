@@ -69,6 +69,7 @@ pub mod omg;
 pub mod plateau;
 pub mod relation;
 pub mod resolver;
+pub mod sae;
 pub mod un;
 pub mod w3c;
 pub mod wmo;
@@ -135,6 +136,7 @@ pub use resolver::{
     accepting_flavors, detect_identifier, resolve, resolver_table, resolver_version, ResolveError,
     Resolved, ResolverEntry, ResolverExample, ResolverTable,
 };
+pub use sae::{SaeDate, SaeIdentifier, SaeType};
 pub use un::UnIdentifier;
 pub use w3c::{W3cIdentifier, W3cKind};
 pub use wmo::{WmoIdentifier, WmoKind};

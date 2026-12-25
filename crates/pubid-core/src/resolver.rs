@@ -481,6 +481,10 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         // The OMG head (the gem's `Pubid::Omg::PREFIXES`, the sole
         // publisher token; the parser also accepts no other leading word).
         "omg" => word == "OMG",
+        // The SAE head (the gem's `Pubid::Sae::PREFIXES`, the sole
+        // publisher token; the document families — AMS / AIR / ARP / AS /
+        // J / MA — follow it and are excluded).
+        "sae" => word == "SAE",
         _ => false,
     }
 }
