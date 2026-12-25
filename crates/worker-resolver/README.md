@@ -49,7 +49,7 @@ The focused endpoints answer the CLI shapes alone:
 | `GET /resolve/{identifier}` | the `resolve --json` shape |
 | `GET /flavors` | the flavor inventory |
 | `GET /openapi.json` | this service's OpenAPI 3.1 document |
-| `GET /health` (`GET /`) | service metadata: versions, flavors, the vendored-artifact receipts (the corpus provenance) |
+| `GET /health` (`GET /`) | service metadata: versions, the commit it was built from, flavors, the vendored-artifact receipts (the corpus provenance) |
 | `GET /chain/{identifier}` | the **v2 contract, live**: the live-edition chain over the document graph (pubid#806) — the edges the identifier states itself (`relations`), the attested edges the embedded dataset recalls (`incoming`), the ordered walk and the edition it names current; an edge-less input answers an empty chain |
 
 Query parameter `?flavor=<name>` pins the flavor (skipping
@@ -112,9 +112,12 @@ npx wrangler login                         # once
 npx wrangler deploy                        # from crates/worker-resolver
 ```
 
-`wrangler.jsonc` compiles the crate with `worker-build --release`
-(wasm32-unknown-unknown → `build/index_bg.wasm` + the glue, `main` =
-`build/worker/shim.mjs`) and ships it to the workerd runtime. The
+`wrangler.jsonc` runs `build.sh`, which stamps the worker with the
+commit it is built from (`PUBID_BUILD_SHA`, a `-dirty` suffix for a
+tree with uncommitted changes; `/health`'s `build_sha` reads it) and
+runs `worker-build --release` (wasm32-unknown-unknown →
+`build/index_bg.wasm` + the glue, `main` = `build/worker/shim.mjs`);
+wrangler ships it to the workerd runtime. The
 service name is `pubid-resolver`; rename it in `wrangler.jsonc` for a
 private deployment. Local receipt (no account needed):
 
@@ -155,5 +158,6 @@ src/lib.rs         the pure HTTP core (router, endpoints, error shaping, telemet
 src/openapi.json   the served OpenAPI 3.1 document (the suite keeps it in lockstep)
 src/worker_glue    the #[event(fetch)] wrapper (Request → handle → Response + console.log)
 tests/http.rs      the endpoint suite (native, corpus-fed)
-wrangler.jsonc     the deployment manifest (worker-build --release)
+wrangler.jsonc     the deployment manifest (build.sh: the commit stamp + worker-build --release)
+build.sh           the wrangler build command: stamps the commit, runs worker-build
 ```

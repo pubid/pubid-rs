@@ -162,7 +162,7 @@
       "get": {
         "operationId": "getHealth",
         "summary": "Service metadata",
-        "description": "The crate version, the resolver table version, the flavor inventory and the vendored-artifact receipts (checksums and semantics hashes — the corpus provenance), plus the live-edition-chain declaration. `GET /` answers the same document.",
+        "description": "The crate version, the commit it was built from, the resolver table version, the flavor inventory and the vendored-artifact receipts (checksums and semantics hashes — the corpus provenance), plus the live-edition-chain declaration. `GET /` answers the same document.",
         "responses": {
           "200": {
             "description": "The service metadata.",
@@ -321,6 +321,7 @@
         "properties": {
           "service": { "const": "pubid-resolver" },
           "version": { "type": "string", "description": "The service crate version." },
+          "build_sha": { "type": ["string", "null"], "description": "The commit the worker was built from, stamped at the deploy build (`-dirty` when the tree carried changes); null when built without the stamp." },
           "resolver_table_version": { "type": "string", "description": "The embedded resolver.json table version." },
           "flavors": { "type": "array", "items": { "type": "string" } },
           "artifact_receipts": {
@@ -347,7 +348,7 @@
             "required": ["status", "endpoint", "graph_version", "graph_entries"]
           }
         },
-        "required": ["service", "version", "resolver_table_version", "flavors", "artifact_receipts", "live_edition_chain"]
+        "required": ["service", "version", "build_sha", "resolver_table_version", "flavors", "artifact_receipts", "live_edition_chain"]
       },
       "ChainReport": {
         "type": "object",
