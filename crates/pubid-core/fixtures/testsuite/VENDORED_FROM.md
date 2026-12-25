@@ -14,6 +14,8 @@ across the refresh — including the ansi, wmo, iho and iala slices,
 which are byte copies of `tests/<flavor>/` at this same ref (their
 flavor-only pins collapsed into `testsuite_ref`). `nesc` and `ire`
 are vendored-only (no `tests/<flavor>/` corpus in the testsuite).
+The `iso` slice is the flavor-parity port (pubid/pubid-rs#50): a byte
+copy of `tests/iso/` at this same ref.
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -137,6 +139,27 @@ File sha256s at the pinned ref:
   - `miscellaneous.yaml` sha256 70083ab4527a143a2576c66dba18455b4058b6fcc962f561479b41f660067f14
   - `publication.yaml` sha256 e2bf0f978e20c68e8a1d3d881b969c0f34b58864c303bc59475808ccd101d5b5
   - `standard.yaml` sha256 946767690892542b96854cb4491a497d1146bebff1e82440a448af13131e8575
+- iso:
+  - `_debt.yaml` sha256 2d0d74f8ef7e66a4362ef04056479234ef9cc0959ce3925fa054c921bece3474
+  - `_negative.yaml` sha256 dc6c35d0837383783077cc50039465730b14d0682e7cd4df9d337e99669b7c72
+  - `_normalization.yaml` sha256 491d8d3949c93fe137b1c485f7b44f1d8dff917a6f18e6e840533989a4aaac67
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `amendment.yaml` sha256 b26ea9fa40e9bd7d189e722000b8faab2de64c367b080b0dd8ddc378b7255405
+  - `bundled_identifier.yaml` sha256 b65350c2d79792c9c388dacc61a856964c198882a5948fc60c2983d7ddd9269e
+  - `corrigendum.yaml` sha256 baae37907f9ff05b327035235cba87c4ec8acee6e14130b8d57e3a7b2b7f56df
+  - `data.yaml` sha256 d88cbf9cf9b596cedcef79ad27bfd1ea2a5cb0f0bcf30a3e3a2fe35022b83230
+  - `directives.yaml` sha256 4ea337ec3f4f058cabac98c2341707689f1c306280b0a36606dceea9b2295eba
+  - `directives_supplement.yaml` sha256 790d310cd73dcdf19f5039d03c3b9af2590d115aca8ecf8f378ffdcc2fe2b91d
+  - `guide.yaml` sha256 ca02444de7e6dc6a6ad816eeaee172a87449f61ef3101f4bed246694d8b5c9f8
+  - `international_standard.yaml` sha256 8fbb7cd6e597769b844c825f54222e6b4c465ed8caa2bbabe1b2305aebc64bfa
+  - `international_standardized_profile.yaml` sha256 a8dec21f453a340c83dbfc8eee1d8dd6a1a9b146adeb946b060cb3aa7d958305
+  - `international_workshop_agreement.yaml` sha256 9cc609f9119f8e9ba86a88133afb99e42aab2070a126c4d1a4a8d408bd8af63b
+  - `pas.yaml` sha256 86ebc7c8b7a5f60984fa4c132b9b0dbd937f140930d2061dab337f0a7efedb36
+  - `recommendation.yaml` sha256 c5f30951ac38e8fbf3dce994463e3722da13ca07e43438784f7ea075ff1ed2f5
+  - `tc_document.yaml` sha256 623087bce541899908044d2a3b749355717284ae736e416e9638b0ad65704428
+  - `technical_report.yaml` sha256 ae5da6ceca262537e7f8d7e319943b77f0dfe1764947f0285804e36c05015159
+  - `technical_specification.yaml` sha256 d3ce9d656e52eff8bf56efbab4c5ea6779ee18ffa4c2b35176276540bd132b69
+  - `technology_trends_assessments.yaml` sha256 3c9c482f1cf9e8aa7b6fb6339163712373c24bdd55243692c640b28b97507eeb
 - ire:
   - `ire.yaml` sha256 5b214f2ca0fe688fa24e8199946dbd176bfb8556575bc08fbf40fd138a5ac287
 - isbn:

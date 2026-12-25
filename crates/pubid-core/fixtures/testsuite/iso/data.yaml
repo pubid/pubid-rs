@@ -1,0 +1,64 @@
+---
+- id: iso.data.6257
+  identifier:
+    _type: pubid:iso:data
+    number: '1'
+    year: '1978'
+  representations:
+    human: ISO/DATA 1:1978
+    urn: urn:iso:std:iso:data:1
+  style: v3
+- id: iso.data.6258
+  identifier:
+    _type: pubid:iso:data
+    number: '3'
+    year: '1977'
+  representations:
+    human: ISO/DATA 3:1977
+    urn: urn:iso:std:iso:data:3
+  style: v3
+- id: iso.data.6259
+  identifier:
+    _type: pubid:iso:data
+    number: '4'
+    year: '1977'
+  representations:
+    human: ISO/DATA 4:1977
+    urn: urn:iso:std:iso:data:4
+  style: v3
+- id: iso.data.6260
+  identifier:
+    _type: pubid:iso:data
+    number: '5'
+    year: '1978'
+  representations:
+    human: ISO/DATA 5:1978
+    urn: urn:iso:std:iso:data:5
+  style: v3
+- id: iso.data.6261
+  identifier:
+    _type: pubid:iso:data
+    number: '6'
+    year: '1974'
+  representations:
+    human: ISO/DATA 6:1974
+    urn: urn:iso:std:iso:data:6
+  style: v3
+- id: iso.data.6262
+  identifier:
+    _type: pubid:iso:data
+    number: '7'
+    year: '1979'
+  representations:
+    human: ISO/DATA 7:1979
+    urn: urn:iso:std:iso:data:7
+  style: v3
+- id: iso.data.6263
+  identifier:
+    _type: pubid:iso:data
+    number: '8'
+    year: '1979'
+  representations:
+    human: ISO/DATA 8:1979
+    urn: urn:iso:std:iso:data:8
+  style: v3

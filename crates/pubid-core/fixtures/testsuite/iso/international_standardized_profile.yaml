@@ -1,0 +1,154 @@
+---
+- id: iso.international_standardized_profile.6878
+  identifier:
+    _type: pubid:iso:international-standardized-profile
+    number: '10611'
+    part: '3'
+    year: '2003'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC ISP 10611-3:2003
+    urn: urn:iso:std:iso-iec:isp:10611:-3
+  style: v3
+- id: iso.international_standardized_profile.6880
+  identifier:
+    _type: pubid:iso:international-standardized-profile
+    number: '10611'
+    part: '4'
+    year: '2003'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC ISP 10611-4:2003
+    urn: urn:iso:std:iso-iec:isp:10611:-4
+  style: v3
+- id: iso.international_standardized_profile.6881
+  identifier:
+    _type: pubid:iso:international-standardized-profile
+    number: '10613'
+    part: '5'
+    year: '1994'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC ISP 10613-5:1994
+    urn: urn:iso:std:iso-iec:isp:10613:-5
+  style: v3
+- id: iso.international_standardized_profile.6882
+  identifier:
+    _type: pubid:iso:international-standardized-profile
+    number: '11186'
+    part: '3'
+    year: '2000'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC ISP 11186-3:2000
+    urn: urn:iso:std:iso-iec:isp:11186:-3
+  style: v3
+- id: iso.international_standardized_profile.6883
+  identifier:
+    _type: pubid:iso:international-standardized-profile
+    number: '11188'
+    part: '1'
+    year: '1995'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC ISP 11188-1:1995
+    urn: urn:iso:std:iso-iec:isp:11188:-1
+  style: v3
+- id: iso.international_standardized_profile.6884
+  identifier:
+    _type: pubid:iso:international-standardized-profile
+    number: '12062'
+    part: '1'
+    year: '1995'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC ISP 12062-1:1995
+    urn: urn:iso:std:iso-iec:isp:12062:-1
+  style: v3
+- id: iso.international_standardized_profile.6885
+  identifier:
+    _type: pubid:iso:international-standardized-profile
+    number: '12062'
+    part: '1'
+    year: '2003'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC ISP 12062-1:2003
+    urn: urn:iso:std:iso-iec:isp:12062:-1
+  style: v3
+- id: iso.international_standardized_profile.6886
+  identifier:
+    _type: pubid:iso:international-standardized-profile
+    number: '12062'
+    part: '2'
+    year: '2003'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC ISP 12062-2:2003
+    urn: urn:iso:std:iso-iec:isp:12062:-2
+  style: v3
+- id: iso.international_standardized_profile.6887
+  identifier:
+    _type: pubid:iso:international-standardized-profile
+    number: '12062'
+    part: '3'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC ISP 12062-3
+    urn: urn:iso:std:iso-iec:isp:12062:-3
+  style: v3
+- id: iso.international_standardized_profile.6888
+  identifier:
+    _type: pubid:iso:international-standardized-profile
+    number: '12062'
+    part: '4'
+    year: '2003'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC ISP 12062-4:2003
+    urn: urn:iso:std:iso-iec:isp:12062:-4
+  style: v3
+- id: iso.international_standardized_profile.6889
+  identifier:
+    _type: pubid:iso:international-standardized-profile
+    number: '12062'
+    part: '5'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC ISP 12062-5
+    urn: urn:iso:std:iso-iec:isp:12062:-5
+  style: v3
+- id: iso.international_standardized_profile.6890
+  identifier:
+    _type: pubid:iso:international-standardized-profile
+    number: '12062'
+    part: '5'
+    year: '2003'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC ISP 12062-5:2003
+    urn: urn:iso:std:iso-iec:isp:12062:-5
+  style: v3
+- id: iso.international_standardized_profile.6891
+  identifier:
+    _type: pubid:iso:international-standardized-profile
+    number: '12063'
+    part: '3'
+    copublishers:
+    - IEC
+  representations:
+    human: ISO/IEC ISP 12063-3
+    urn: urn:iso:std:iso-iec:isp:12063:-3
+  style: v3

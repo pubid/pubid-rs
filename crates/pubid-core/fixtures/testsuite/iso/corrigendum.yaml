@@ -1,0 +1,1880 @@
+---
+- id: iso.corrigendum.0011
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    year: '2021'
+    languages:
+    - code: en
+      original_code: en
+    - code: fr
+      original_code: fr
+    publisher: IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '80369'
+      part: '5'
+      year: '2016'
+      publisher: IEC
+  representations:
+    human: IEC 80369-5:2016/Cor 2:2021(en,fr)
+    urn: urn:iso:std:iec:80369:-5:cor:2:2021:v1:en,fr
+  style: v3
+- id: iso.corrigendum.0083
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage: npcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '10303'
+      part: '111'
+      year: '2007'
+  representations:
+    human: ISO 10303-111:2007/NP Cor 2
+    urn: urn:iso:std:iso:10303:-111:stage-10.00:cor:2:v1
+  style: v3
+- id: iso.corrigendum.0118
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2002'
+    base:
+      _type: pubid:iso:international-standard
+      number: '10360'
+      part: '1'
+      year: '2000'
+  representations:
+    human: ISO 10360-1:2000/Cor 1:2002
+    urn: urn:iso:std:iso:10360:-1:cor:1:2002:v1
+  style: v3
+- id: iso.corrigendum.0150
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage: npcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '10414'
+      part: '2'
+      year: '2011'
+  representations:
+    human: ISO 10414-2:2011/NP Cor 1
+    urn: urn:iso:std:iso:10414:-2:stage-10.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.0249
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '1995'
+    base:
+      _type: pubid:iso:international-standard
+      number: '105'
+      part: G01
+      year: '1993'
+  representations:
+    human: ISO 105-G01:1993/COR 1:1995
+    urn: urn:iso:std:iso:105:-G01:cor:1:1995:v1
+  style: v3
+- id: iso.corrigendum.0251
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    year: '2009'
+    base:
+      _type: pubid:iso:international-standard
+      number: '105'
+      part: G02
+      year: '1993'
+  representations:
+    human: ISO 105-G02:1993/COR 2:2009
+    urn: urn:iso:std:iso:105:-G02:cor:2:2009:v1
+  style: v3
+- id: iso.corrigendum.0256
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '1998'
+    base:
+      _type: pubid:iso:international-standard
+      number: '105'
+      part: J02
+      year: '1997'
+  representations:
+    human: ISO 105-J02:1997/COR 1:1998
+    urn: urn:iso:std:iso:105:-J02:cor:1:1998:v1
+  style: v3
+- id: iso.corrigendum.0261
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '1999'
+    base:
+      _type: pubid:iso:international-standard
+      number: '105'
+      part: P02
+      year: '1993'
+  representations:
+    human: ISO 105-P02:1993/COR 1:1999
+    urn: urn:iso:std:iso:105:-P02:cor:1:1999:v1
+  style: v3
+- id: iso.corrigendum.0789
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2012'
+    languages:
+    - code: fr
+      original_code: fr
+    base:
+      _type: pubid:iso:international-standard
+      number: '11783'
+      part: '2'
+      year: '2012'
+  representations:
+    human: ISO 11783-2:2012/Cor 1:2012(fr)
+    urn: urn:iso:std:iso:11783:-2:cor:1:2012:v1:fr
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 11783-2:2012/Cor.1:2012(fr)
+    style: v2
+- id: iso.corrigendum.0873
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '12128'
+      year: '1995'
+  representations:
+    human: ISO 12128:1995/CD Cor 1
+    urn: urn:iso:std:iso:12128:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.1175
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage: awicor
+    base:
+      _type: pubid:iso:international-standard
+      number: '13431'
+      year: '1999'
+  representations:
+    human: ISO 13431:1999/AWI Cor 1
+    urn: urn:iso:std:iso:13431:stage-10.99:cor:1:v1
+  style: v3
+- id: iso.corrigendum.1176
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage: wdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '13431'
+      year: '1999'
+  representations:
+    human: ISO 13431:1999/WD Cor 1
+    urn: urn:iso:std:iso:13431:stage-20.20:cor:1:v1
+  style: v3
+- id: iso.corrigendum.1427
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2010'
+    languages:
+    - code: ru
+      original_code: ru
+    base:
+      _type: pubid:iso:international-standard
+      number: '1436'
+      year: '2009'
+  representations:
+    human: ISO 1436:2009/Cor 1:2010(ru)
+    urn: urn:iso:std:iso:1436:cor:1:2010:v1:ru
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 1436:2009/Cor.1:2010(ru)
+    style: v2
+- id: iso.corrigendum.1553
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2001'
+    languages:
+    - code: fr
+      original_code: fr
+    base:
+      _type: pubid:iso:international-standard
+      number: '14687'
+      part: '1'
+      year: '1999'
+  representations:
+    human: ISO 14687-1:1999/Cor 1:2001(fr)
+    urn: urn:iso:std:iso:14687:-1:cor:1:2001:v1:fr
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 14687-1:1999/Cor.1:2001(fr)
+    style: v2
+- id: iso.corrigendum.1683
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '1999'
+    base:
+      _type: pubid:iso:international-standard
+      number: '15022'
+      part: '2'
+      year: '1999'
+  representations:
+    human: ISO 15022-2:1999/Cor 1:1999
+    urn: urn:iso:std:iso:15022:-2:cor:1:1999:v1
+  style: v3
+- id: iso.corrigendum.2455
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '2'
+    stage: awicor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/AWI Cor 1.2
+    urn: urn:iso:std:iso:17301:-1:stage-10.99:cor:1:v1.2
+  style: v3
+- id: iso.corrigendum.2456
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '2'
+    year: '2022'
+    stage: awicor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/AWI Cor 1.2:2022
+    urn: urn:iso:std:iso:17301:-1:stage-10.99:cor:1:2022:v1.2
+  style: v3
+- id: iso.corrigendum.2457
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '2'
+    stage: awicor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/AWI Cor 2.2
+    urn: urn:iso:std:iso:17301:-1:stage-10.99:cor:2:v1.2
+  style: v3
+- id: iso.corrigendum.2458
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '2'
+    year: '2022'
+    stage: awicor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/AWI Cor 2.2:2022
+    urn: urn:iso:std:iso:17301:-1:stage-10.99:cor:2:2022:v1.2
+  style: v3
+- id: iso.corrigendum.2464
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '3'
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/CD Cor 1.3
+    urn: urn:iso:std:iso:17301:-1:stage-30.00:cor:1:v1.3
+  style: v3
+- id: iso.corrigendum.2465
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '3'
+    year: '2022'
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/CD Cor 1.3:2022
+    urn: urn:iso:std:iso:17301:-1:stage-30.00:cor:1:2022:v1.3
+  style: v3
+- id: iso.corrigendum.2466
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '3'
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/CD Cor 2.3
+    urn: urn:iso:std:iso:17301:-1:stage-30.00:cor:2:v1.3
+  style: v3
+- id: iso.corrigendum.2467
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '3'
+    year: '2022'
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/CD Cor 2.3:2022
+    urn: urn:iso:std:iso:17301:-1:stage-30.00:cor:2:2022:v1.3
+  style: v3
+- id: iso.corrigendum.2468
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '3'
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/COR 2.3
+    urn: urn:iso:std:iso:17301:-1:cor:2:v1.3
+  style: v3
+- id: iso.corrigendum.2469
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '3'
+    year: '2002'
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/COR 2.3:2002
+    urn: urn:iso:std:iso:17301:-1:cor:2:2002:v1.3
+  style: v3
+- id: iso.corrigendum.2474
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '3'
+    stage: dcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/DCOR 1.3
+    urn: urn:iso:std:iso:17301:-1:stage-40.00:cor:1:v1.3
+  style: v3
+- id: iso.corrigendum.2475
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '3'
+    year: '2002'
+    stage: dcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/DCOR 1.3:2002
+    urn: urn:iso:std:iso:17301:-1:stage-40.00:cor:1:2002:v1.3
+  style: v3
+- id: iso.corrigendum.2476
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '3'
+    stage: dcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/DCor 1.3
+    urn: urn:iso:std:iso:17301:-1:stage-40.00:cor:1:v1.3
+  style: v3
+- id: iso.corrigendum.2477
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '3'
+    year: '2002'
+    stage: dcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/DCor 1.3:2002
+    urn: urn:iso:std:iso:17301:-1:stage-40.00:cor:1:2002:v1.3
+  style: v3
+- id: iso.corrigendum.2478
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '3'
+    stage: dcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/DCor 2.3
+    urn: urn:iso:std:iso:17301:-1:stage-40.00:cor:2:v1.3
+  style: v3
+- id: iso.corrigendum.2479
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '3'
+    year: '2002'
+    stage: dcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/DCor 2.3:2002
+    urn: urn:iso:std:iso:17301:-1:stage-40.00:cor:2:2002:v1.3
+  style: v3
+- id: iso.corrigendum.2484
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '3'
+    stage: fdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/FDCOR 1.3
+    urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:1:v1.3
+  style: v3
+- id: iso.corrigendum.2485
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '3'
+    year: '2022'
+    stage: fdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/FDCOR 1.3:2022
+    urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:1:2022:v1.3
+  style: v3
+- id: iso.corrigendum.2486
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '3'
+    stage: fdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/FDCOR 2.3
+    urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:2:v1.3
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 17301-1:2016/FCOR 2.3
+    style: v3
+- id: iso.corrigendum.2487
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '3'
+    year: '2022'
+    stage: fdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/FDCOR 2.3:2022
+    urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:2:2022:v1.3
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 17301-1:2016/FCOR 2.3:2022
+    style: v3
+- id: iso.corrigendum.2488
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '3'
+    stage: fdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/FDCor 1.3
+    urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:1:v1.3
+  style: v3
+- id: iso.corrigendum.2489
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '3'
+    year: '2022'
+    stage: fdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/FDCor 1.3:2022
+    urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:1:2022:v1.3
+  style: v3
+- id: iso.corrigendum.2490
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '3'
+    stage: fdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/FDCor 2.3
+    urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:2:v1.3
+  style: v3
+- id: iso.corrigendum.2491
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '3'
+    year: '2022'
+    stage: fdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/FDCor 2.3:2022
+    urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:2:2022:v1.3
+  style: v3
+- id: iso.corrigendum.2496
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '2'
+    stage: npcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/NP Cor 1.2
+    urn: urn:iso:std:iso:17301:-1:stage-10.00:cor:1:v1.2
+  style: v3
+- id: iso.corrigendum.2497
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '2'
+    year: '2022'
+    stage: npcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/NP Cor 1.2:2022
+    urn: urn:iso:std:iso:17301:-1:stage-10.00:cor:1:2022:v1.2
+  style: v3
+- id: iso.corrigendum.2498
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '2'
+    stage: npcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/NP Cor 2.2
+    urn: urn:iso:std:iso:17301:-1:stage-10.00:cor:2:v1.2
+  style: v3
+- id: iso.corrigendum.2499
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '2'
+    year: '2022'
+    stage: npcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/NP Cor 2.2:2022
+    urn: urn:iso:std:iso:17301:-1:stage-10.00:cor:2:2022:v1.2
+  style: v3
+- id: iso.corrigendum.2504
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '2'
+    stage: wdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/WD Cor 1.2
+    urn: urn:iso:std:iso:17301:-1:stage-20.20:cor:1:v1.2
+  style: v3
+- id: iso.corrigendum.2505
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage_iteration: '2'
+    year: '2022'
+    stage: wdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/WD Cor 1.2:2022
+    urn: urn:iso:std:iso:17301:-1:stage-20.20:cor:1:2022:v1.2
+  style: v3
+- id: iso.corrigendum.2506
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '2'
+    stage: wdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/WD Cor 2.2
+    urn: urn:iso:std:iso:17301:-1:stage-20.20:cor:2:v1.2
+  style: v3
+- id: iso.corrigendum.2507
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    stage_iteration: '2'
+    year: '2022'
+    stage: wdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '17301'
+      part: '1'
+      year: '2016'
+  representations:
+    human: ISO 17301-1:2016/WD Cor 2.2:2022
+    urn: urn:iso:std:iso:17301:-1:stage-20.20:cor:2:2022:v1.2
+  style: v3
+- id: iso.corrigendum.2581
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2008'
+    base:
+      _type: pubid:iso:international-standard
+      number: '17615'
+      year: '2007'
+  representations:
+    human: ISO 17615:2007/Cor 1:2008
+    urn: urn:iso:std:iso:17615:cor:1:2008:v1
+  style: v3
+- id: iso.corrigendum.3986
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2009'
+    base:
+      _type: pubid:iso:international-standard
+      number: '22958'
+      year: '2005'
+  representations:
+    human: ISO 22958:2005/Cor 1:2009
+    urn: urn:iso:std:iso:22958:cor:1:2009:v1
+  style: v3
+- id: iso.corrigendum.4423
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2007'
+    base:
+      _type: pubid:iso:international-standard
+      number: '2818'
+      year: '1994'
+  representations:
+    human: ISO 2818:1994/Cor 1:2007
+    urn: urn:iso:std:iso:2818:cor:1:2007:v1
+  style: v3
+- id: iso.corrigendum.4510
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2007'
+    base:
+      _type: pubid:iso:international-standard
+      number: '294'
+      part: '4'
+      year: '2001'
+  representations:
+    human: ISO 294-4:2001/Cor 1:2007
+    urn: urn:iso:std:iso:294:-4:cor:1:2007:v1
+  style: v3
+- id: iso.corrigendum.4760
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage: pwi_cor
+    base:
+      _type: pubid:iso:international-standard
+      number: '3822'
+      part: '3'
+      year: '1997'
+  representations:
+    human: ISO 3822-3:1997/PWI Cor 1
+    urn: urn:iso:std:iso:3822:-3:stage-00.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.4768
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2007'
+    base:
+      _type: pubid:iso:international-standard
+      number: '3834'
+      part: '5'
+      year: '2005'
+  representations:
+    human: ISO 3834-5:2005/Cor 1:2007
+    urn: urn:iso:std:iso:3834:-5:cor:1:2007:v1
+  style: v3
+- id: iso.corrigendum.4772
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '3864'
+      part: '2'
+      year: '2004'
+  representations:
+    human: ISO 3864-2:2004/CD Cor 1
+    urn: urn:iso:std:iso:3864:-2:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.5089
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2006'
+    base:
+      _type: pubid:iso:international-standard
+      number: '5495'
+      year: '2005'
+  representations:
+    human: ISO 5495:2005/Cor 1:2006
+    urn: urn:iso:std:iso:5495:cor:1:2006:v1
+  style: v3
+- id: iso.corrigendum.5122
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2002'
+    base:
+      _type: pubid:iso:international-standard
+      number: '5725'
+      part: '2'
+      year: '1994'
+  representations:
+    human: ISO 5725-2:1994/Cor 1:2002
+    urn: urn:iso:std:iso:5725:-2:cor:1:2002:v1
+  style: v3
+- id: iso.corrigendum.5123
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2005'
+    base:
+      _type: pubid:iso:international-standard
+      number: '5725'
+      part: '5'
+      year: '1998'
+  representations:
+    human: ISO 5725-5:1998/Cor 1:2005
+    urn: urn:iso:std:iso:5725:-5:cor:1:2005:v1
+  style: v3
+- id: iso.corrigendum.5316
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2009'
+    base:
+      _type: pubid:iso:international-standard
+      number: '6709'
+      year: '2008'
+  representations:
+    human: ISO 6709:2008/Cor 1:2009
+    urn: urn:iso:std:iso:6709:cor:1:2009:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 6709:2008/Cor. 1:2009
+    style: v3
+- id: iso.corrigendum.5865
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2011'
+    base:
+      _type: pubid:iso:international-standard
+      number: '8968'
+      part: '3'
+      year: '2004'
+  representations:
+    human: ISO 8968-3:2004/Cor 1:2011
+    urn: urn:iso:std:iso:8968:-3:cor:1:2011:v1
+  style: v3
+- id: iso.corrigendum.6077
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    year: '2013'
+    languages:
+    - code: fr
+      original_code: F
+    base:
+      _type: pubid:iso:international-standard
+      number: '9606'
+      part: '1'
+      year: '2012'
+  representations:
+    human: ISO 9606-1:2012/Cor 2:2013(F)
+    urn: urn:iso:std:iso:9606:-1:cor:2:2013:v1:fr
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 9606-1:2012/Cor.2:2013(F)
+    style: v2
+- id: iso.corrigendum.6078
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    year: '2013'
+    languages:
+    - code: fr
+      original_code: fr
+    base:
+      _type: pubid:iso:international-standard
+      number: '9606'
+      part: '1'
+      year: '2012'
+  representations:
+    human: ISO 9606-1:2012/Cor 2:2013(fr)
+    urn: urn:iso:std:iso:9606:-1:cor:2:2013:v1:fr
+  style: v3
+- id: iso.corrigendum.6236
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '1996'
+    languages:
+    - code: fr
+      original_code: fr
+    copublishers:
+    - CEI
+    base:
+      _type: pubid:iso:amendment
+      number: '1'
+      year: '1995'
+      copublishers:
+      - CEI
+      relations:
+      - type: amends
+        targets:
+        - _type: pubid:iso:international-standard
+          number: '10164'
+          part: '5'
+          year: '1993'
+          copublishers:
+          - CEI
+      base:
+        _type: pubid:iso:international-standard
+        number: '10164'
+        part: '5'
+        year: '1993'
+        copublishers:
+        - CEI
+  representations:
+    human: ISO/CEI 10164-5:1993/Amd 1:1995/Cor 1:1996(fr)
+    urn: urn:iso:std:iso-cei:10164:-5:amd:1:1995:v1:cor:1:1996:v1:fr
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/CEI 10164-5:1993/Amd.1:1995/Cor.1:1996(fr)
+    style: v2
+- id: iso.corrigendum.6239
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2006'
+    languages:
+    - code: fr
+      original_code: F
+    copublishers:
+    - CEI
+    base:
+      _type: pubid:iso:international-standard
+      number: '17025'
+      year: '2005'
+      copublishers:
+      - CEI
+  representations:
+    human: ISO/CEI 17025:2005/Cor 1:2006(F)
+    urn: urn:iso:std:iso-cei:17025:cor:1:2006:v1:fr
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/CEI 17025:2005/Cor.1:2006(F)
+    style: v2
+- id: iso.corrigendum.6313
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '10646'
+      part: '1'
+      year: '1993'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 10646-1:1993/CD Cor 2
+    urn: urn:iso:std:iso-iec:10646:-1:stage-30.00:cor:2:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC 10646-1:1993/pDCOR.2
+    style: v3
+- id: iso.corrigendum.6335
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2017'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:amendment
+      number: '3'
+      year: '2016'
+      copublishers:
+      - IEC
+      relations:
+      - type: amends
+        targets:
+        - _type: pubid:iso:international-standard
+          number: '13818'
+          part: '1'
+          year: '2015'
+          copublishers:
+          - IEC
+      base:
+        _type: pubid:iso:international-standard
+        number: '13818'
+        part: '1'
+        year: '2015'
+        copublishers:
+        - IEC
+  representations:
+    human: ISO/IEC 13818-1:2015/Amd 3:2016/Cor 1:2017
+    urn: urn:iso:std:iso-iec:13818:-1:amd:3:2016:v1:cor:1:2017:v1
+  style: v3
+- id: iso.corrigendum.6336
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    year: '2017'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '13818'
+      part: '1'
+      year: '2015'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 13818-1:2015/Cor 2:2017
+    urn: urn:iso:std:iso-iec:13818:-1:cor:2:2017:v1
+  style: v3
+- id: iso.corrigendum.6338
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2020'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '13818'
+      part: '1'
+      year: '2019'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 13818-1:2019/Cor 1:2020
+    urn: urn:iso:std:iso-iec:13818:-1:cor:1:2020:v1
+  style: v3
+- id: iso.corrigendum.6339
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2020'
+    languages:
+    - code: en
+      original_code: en
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '13818'
+      part: '1'
+      year: '2019'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 13818-1:2019/Cor 1:2020(en)
+    urn: urn:iso:std:iso-iec:13818:-1:cor:1:2020:v1:en
+  style: v3
+- id: iso.corrigendum.6341
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    year: '2010'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '13818'
+      part: '7'
+      year: '2006'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 13818-7:2006/Cor 2:2010
+    urn: urn:iso:std:iso-iec:13818:-7:cor:2:2010:v1
+  style: v3
+- id: iso.corrigendum.6352
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: dcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '14496'
+      part: '12'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 14496-12/DCOR 1
+    urn: urn:iso:std:iso-iec:14496:-12:stage-40.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6355
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2011'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '14496'
+      part: '15'
+      year: '2010'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 14496-15:2010/Cor 1:2011
+    urn: urn:iso:std:iso-iec:14496:-15:cor:1:2011:v1
+  style: v3
+- id: iso.corrigendum.6357
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2010'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '14496'
+      part: '20'
+      year: '2008'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 14496-20:2008/Cor 1:2010
+    urn: urn:iso:std:iso-iec:14496:-20:cor:1:2010:v1
+  style: v3
+- id: iso.corrigendum.6358
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2007'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '14496'
+      part: '21'
+      year: '2006'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 14496-21:2006/Cor 1:2007
+    urn: urn:iso:std:iso-iec:14496:-21:cor:1:2007:v1
+  style: v3
+- id: iso.corrigendum.6384
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2021'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '1539'
+      part: '1'
+      year: '2018'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 1539-1:2018/Cor 1:2021
+    urn: urn:iso:std:iso-iec:1539:-1:cor:1:2021:v1
+  style: v3
+- id: iso.corrigendum.6386
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '15408'
+      part: '2'
+      year: '1999'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 15408-2:1999/CD Cor 1
+    urn: urn:iso:std:iso-iec:15408:-2:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6422
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:amendment
+      number: '5'
+      year: '2010'
+      copublishers:
+      - IEC
+      relations:
+      - type: amends
+        targets:
+        - _type: pubid:iso:international-standard
+          number: '15938'
+          part: '7'
+          year: '2003'
+          copublishers:
+          - IEC
+      base:
+        _type: pubid:iso:international-standard
+        number: '15938'
+        part: '7'
+        year: '2003'
+        copublishers:
+        - IEC
+  representations:
+    human: ISO/IEC 15938-7:2003/AMD 5:2010/CD Cor 1
+    urn: urn:iso:std:iso-iec:15938:-7:amd:5:2010:v1:stage-30.00:cor:1:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC 15938-7:2003/Amd 5:2010/CD Cor 1
+    style: v3
+- id: iso.corrigendum.6454
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2006'
+    languages:
+    - code: fr
+      original_code: F
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '17025'
+      year: '2005'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 17025:2005/Cor 1:2006(F)
+    urn: urn:iso:std:iso-iec:17025:cor:1:2006:v1:fr
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC 17025:2005/Cor.1:2006(F)
+    style: v2
+- id: iso.corrigendum.6455
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2006'
+    languages:
+    - code: fr
+      original_code: fr
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '17025'
+      year: '2005'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 17025:2005/Cor 1:2006(fr)
+    urn: urn:iso:std:iso-iec:17025:cor:1:2006:v1:fr
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC 17025:2005/Cor.1:2006(fr)
+    style: v2
+- id: iso.corrigendum.6502
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2012'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '19752'
+      year: '2004'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 19752:2004/Cor 1:2012
+    urn: urn:iso:std:iso-iec:19752:cor:1:2012:v1
+  style: v3
+- id: iso.corrigendum.6520
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:amendment
+      number: '1'
+      year: '2015'
+      copublishers:
+      - IEC
+      relations:
+      - type: amends
+        targets:
+        - _type: pubid:iso:international-standard
+          number: '19794'
+          part: '7'
+          year: '2014'
+          copublishers:
+          - IEC
+      base:
+        _type: pubid:iso:international-standard
+        number: '19794'
+        part: '7'
+        year: '2014'
+        copublishers:
+        - IEC
+  representations:
+    human: ISO/IEC 19794-7:2014/AMD 1:2015/CD Cor 1
+    urn: urn:iso:std:iso-iec:19794:-7:amd:1:2015:v1:stage-30.00:cor:1:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC 19794-7:2014/Amd 1:2015/CD Cor 1
+    style: v3
+- id: iso.corrigendum.6521
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2012'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '19794'
+      part: '9'
+      year: '2011'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 19794-9:2011/Cor 1:2012
+    urn: urn:iso:std:iso-iec:19794:-9:cor:1:2012:v1
+  style: v3
+- id: iso.corrigendum.6550
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '1999'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '2022'
+      year: '1994'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 2022:1994/Cor 1:1999
+    urn: urn:iso:std:iso-iec:2022:cor:1:1999:v1
+  style: v3
+- id: iso.corrigendum.6564
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '21122'
+      part: '3'
+      year: '2019'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 21122-3:2019/CD Cor 1
+    urn: urn:iso:std:iso-iec:21122:-3:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6613
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '23009'
+      part: '5'
+      year: '2017'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 23009-5:2017/CD Cor 1
+    urn: urn:iso:std:iso-iec:23009:-5:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6666
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '24824'
+      part: '3'
+      year: '2008'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 24824-3:2008/CD Cor 1
+    urn: urn:iso:std:iso-iec:24824:-3:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6689
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    copublishers:
+    - IEC
+    stage: dcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '26300'
+      year: '2006'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 26300:2006/DCOR 2
+    urn: urn:iso:std:iso-iec:26300:stage-40.00:cor:2:v1
+  style: v3
+- id: iso.corrigendum.6705
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2014'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '27001'
+      year: '2013'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 27001:2013/Cor 1:2014
+    urn: urn:iso:std:iso-iec:27001:cor:1:2014:v1
+  style: v3
+- id: iso.corrigendum.6714
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '27019'
+      year: '2017'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 27019:2017/CD Cor 1
+    urn: urn:iso:std:iso-iec:27019:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6743
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '29120'
+      part: '1'
+      year: '2015'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 29120-1:2015/CD Cor 1
+    urn: urn:iso:std:iso-iec:29120:-1:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6746
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '29134'
+      year: '2017'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 29134:2017/CD Cor 1
+    urn: urn:iso:std:iso-iec:29134:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6750
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2015'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '29180'
+      year: '2012'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 29180:2012/Cor 1:2015
+    urn: urn:iso:std:iso-iec:29180:cor:1:2015:v1
+  style: v3
+- id: iso.corrigendum.6790
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '3'
+    copublishers:
+    - IEC
+    stage: dcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '8825'
+      part: '1'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 8825-1/DCOR 3
+    urn: urn:iso:std:iso-iec:8825:-1:stage-40.00:cor:3:v1
+  style: v3
+- id: iso.corrigendum.6791
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '8825'
+      part: '5'
+      year: '2015'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 8825-5:2015/CD Cor 1
+    urn: urn:iso:std:iso-iec:8825:-5:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6795
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '9075'
+      part: '10'
+      year: '2016'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 9075-10:2016/CD Cor 1
+    urn: urn:iso:std:iso-iec:9075:-10:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6796
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '9075'
+      part: '13'
+      year: '2016'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 9075-13:2016/CD Cor 2
+    urn: urn:iso:std:iso-iec:9075:-13:stage-30.00:cor:2:v1
+  style: v3
+- id: iso.corrigendum.6797
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    year: '2015'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '9075'
+      part: '14'
+      year: '2011'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 9075-14:2011/Cor 2:2015
+    urn: urn:iso:std:iso-iec:9075:-14:cor:2:2015:v1
+  style: v3
+- id: iso.corrigendum.6798
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '9075'
+      part: '14'
+      year: '2016'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 9075-14:2016/CD Cor 2
+    urn: urn:iso:std:iso-iec:9075:-14:stage-30.00:cor:2:v1
+  style: v3
+- id: iso.corrigendum.6799
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2019'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '9075'
+      part: '14'
+      year: '2016'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 9075-14:2016/Cor 1:2019
+    urn: urn:iso:std:iso-iec:9075:-14:cor:1:2019:v1
+  style: v3
+- id: iso.corrigendum.6800
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '9075'
+      part: '15'
+      year: '2019'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 9075-15:2019/CD Cor 1
+    urn: urn:iso:std:iso-iec:9075:-15:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6801
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    copublishers:
+    - IEC
+    stage: npcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '9075'
+      part: '1'
+      year: '2011'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 9075-1:2011/NP Cor 2
+    urn: urn:iso:std:iso-iec:9075:-1:stage-10.00:cor:2:v1
+  style: v3
+- id: iso.corrigendum.6802
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '9075'
+      part: '1'
+      year: '2016'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 9075-1:2016/CD Cor 1
+    urn: urn:iso:std:iso-iec:9075:-1:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6803
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '9075'
+      part: '2'
+      year: '2016'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 9075-2:2016/CD Cor 2
+    urn: urn:iso:std:iso-iec:9075:-2:stage-30.00:cor:2:v1
+  style: v3
+- id: iso.corrigendum.6804
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '9075'
+      part: '3'
+      year: '2016'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 9075-3:2016/CD Cor 1
+    urn: urn:iso:std:iso-iec:9075:-3:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6805
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2019'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '9075'
+      part: '4'
+      year: '2016'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 9075-4:2016/Cor 1:2019
+    urn: urn:iso:std:iso-iec:9075:-4:cor:1:2019:v1
+  style: v3
+- id: iso.corrigendum.6812
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standard
+      number: '9594'
+      part: '8'
+      year: '2017'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 9594-8:2017/CD Cor 1
+    urn: urn:iso:std:iso-iec:9594:-8:stage-30.00:cor:1:v1
+  style: v3
+- id: iso.corrigendum.6879
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    copublishers:
+    - IEC
+    stage: cdcor
+    base:
+      _type: pubid:iso:international-standardized-profile
+      number: '10611'
+      part: '4'
+      year: '1997'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC ISP 10611-4:1997/CD Cor 2
+    urn: urn:iso:std:iso-iec:isp:10611:-4:stage-30.00:cor:2:v1
+  style: v3
+- id: iso.corrigendum.7068
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2018'
+    copublishers:
+    - IEC
+    - IEEE
+    base:
+      _type: pubid:iso:international-standard
+      number: '8802'
+      part: '21'
+      year: '2018'
+      copublishers:
+      - IEC
+      - IEEE
+  representations:
+    human: ISO/IEC/IEEE 8802-21:2018/Cor 1:2018
+    urn: urn:iso:std:iso-iec-ieee:8802:-21:cor:1:2018:v1
+  style: v3
+- id: iso.corrigendum.7077
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2016'
+    copublishers:
+    - IEEE
+    base:
+      _type: pubid:iso:international-standard
+      number: '11073'
+      part: '10418'
+      year: '2014'
+      copublishers:
+      - IEEE
+  representations:
+    human: ISO/IEEE 11073-10418:2014/Cor 1:2016
+    urn: urn:iso:std:iso-ieee:11073:-10418:cor:1:2016:v1
+  style: v3
+- id: iso.corrigendum.7348
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    stage: fdcor
+    base:
+      _type: pubid:iso:technical-report
+      number: '23455'
+      year: '2019'
+  representations:
+    human: ISO/TR 23455:2019/FDCor 1
+    urn: urn:iso:std:iso:tr:23455:stage-50.00:cor:1:v1
+  style: v3

@@ -43,6 +43,7 @@ pins (eu, arxiv, ansi, wmo, iho, iala, iec) collapsed into
 | iec | `68259ffe3c5a7f781ac174c39980dfccf7fd287067a08a3e863fa955b0623e60` |
 | ietf | `ed459ebebc336daf1af9e1b9ae0f27f19c873ad00fe994165f9920d7de957825` |
 | iho | `2f61c05dd5b009288f33c327dd119dc8f8f447d484d54f1ab233c572b940fddb` |
+| iso | `7b214a5b381a92e01ad43d89a0a47c4e156fee1165a0053c43f59d2462bac346` |
 | ire | `c5ce8862b73036a3bbee88c07dfbb7155e8e9a91e43a96907bd850456fa9f05f` |
 | isbn | `689da0c5fef122b99f1b5d6c02339e46c9443590b9ec9b6ce81ff1b9300e73a0` |
 | jis | `e06886e29d8b73b9492bc6d6146d8160485604568059c288c6fdfe9339c2a591` |
@@ -64,6 +65,9 @@ Notes:
 - `iec` is ported as the scoped surface (no corpus gate — its module
   tests carry the gate); the other slices are byte copies of testsuite
   main.
+- `iso` is the flavor-parity port (pubid/pubid-rs#50): its envelope is
+  a byte copy of `artifacts/iso.json` at the same `grammar_ref`
+  snapshot (grammar main ef9ae519).
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

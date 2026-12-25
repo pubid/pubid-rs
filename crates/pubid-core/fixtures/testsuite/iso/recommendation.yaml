@@ -1,0 +1,401 @@
+---
+- id: iso.recommendation.7171
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '101'
+    year: '1959'
+  representations:
+    human: ISO/R 101:1959
+    urn: urn:iso:std:iso:r:101
+  style: v1
+- id: iso.recommendation.7172
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '105'
+    part: '1'
+    year: '1959'
+  representations:
+    human: ISO/R 105-1:1959
+    urn: urn:iso:std:iso:r:105:-1
+  style: v1
+- id: iso.recommendation.7173
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '105'
+    part: '2'
+    year: '1963'
+  representations:
+    human: ISO/R 105-2:1963
+    urn: urn:iso:std:iso:r:105:-2
+  style: v1
+- id: iso.recommendation.7174
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '105'
+    part: '3'
+    year: '1963'
+  representations:
+    human: ISO/R 105-3:1963
+    urn: urn:iso:std:iso:r:105:-3
+  style: v1
+- id: iso.recommendation.7175
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '105'
+    part: '6'
+    year: '1972'
+  representations:
+    human: ISO/R 105-6:1972
+    urn: urn:iso:std:iso:r:105:-6
+  style: v1
+- id: iso.recommendation.7176
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '105'
+    part: '7'
+    year: '1975'
+  representations:
+    human: ISO/R 105-7:1975
+    urn: urn:iso:std:iso:r:105:-7
+  style: v1
+- id: iso.recommendation.7177
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '106'
+    year: '1959'
+  representations:
+    human: ISO/R 106:1959
+    urn: urn:iso:std:iso:r:106
+  style: v1
+- id: iso.recommendation.7178
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '107'
+    year: '1959'
+  representations:
+    human: ISO/R 107:1959
+    urn: urn:iso:std:iso:r:107
+  style: v1
+- id: iso.recommendation.7179
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '1156'
+    year: '1969'
+  representations:
+    human: ISO/R 1156:1969
+    urn: urn:iso:std:iso:r:1156
+  style: v1
+- id: iso.recommendation.7180
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '117'
+    year: '1959'
+  representations:
+    human: ISO/R 117:1959
+    urn: urn:iso:std:iso:r:117
+  style: v1
+- id: iso.recommendation.7181
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '152'
+    year: '1960'
+  representations:
+    human: ISO/R 152:1960
+    urn: urn:iso:std:iso:r:152
+  style: v1
+- id: iso.recommendation.7182
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '153'
+    year: '1960'
+  representations:
+    human: ISO/R 153:1960
+    urn: urn:iso:std:iso:r:153
+  style: v1
+- id: iso.recommendation.7183
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '158'
+    year: '1960'
+  representations:
+    human: ISO/R 158:1960
+    urn: urn:iso:std:iso:r:158
+  style: v1
+- id: iso.recommendation.7184
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '1592'
+    year: '1970'
+  representations:
+    human: ISO/R 1592:1970
+    urn: urn:iso:std:iso:r:1592
+  style: v1
+- id: iso.recommendation.7185
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '159'
+    year: '1960'
+  representations:
+    human: ISO/R 159:1960
+    urn: urn:iso:std:iso:r:159
+  style: v1
+- id: iso.recommendation.7186
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '170'
+    year: '1960'
+  representations:
+    human: ISO/R 170:1960
+    urn: urn:iso:std:iso:r:170
+  style: v1
+  non_normalized_aliases:
+  - spelling: ISO/R 170-1960
+    style: v1
+- id: iso.recommendation.7187
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '19'
+    year: '1956'
+  representations:
+    human: ISO/R 19:1956
+    urn: urn:iso:std:iso:r:19
+  style: v1
+- id: iso.recommendation.7188
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '1'
+    year: '1951'
+  representations:
+    human: ISO/R 1:1951
+    urn: urn:iso:std:iso:r:1
+  style: v1
+- id: iso.recommendation.7189
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '20'
+    year: '1956'
+  representations:
+    human: ISO/R 20:1956
+    urn: urn:iso:std:iso:r:20
+  style: v1
+- id: iso.recommendation.7190
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '290'
+    year: '1963'
+  representations:
+    human: ISO/R 290:1963
+    urn: urn:iso:std:iso:r:290
+  style: v1
+- id: iso.recommendation.7191
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '2'
+    year: '1951'
+  representations:
+    human: ISO/R 2:1951
+    urn: urn:iso:std:iso:r:2
+  style: v1
+- id: iso.recommendation.7192
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '300'
+    part: '3'
+    year: '1968'
+  representations:
+    human: ISO/R 300-3:1968
+    urn: urn:iso:std:iso:r:300:-3
+  style: v1
+- id: iso.recommendation.7193
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '345'
+    year: '1963'
+  representations:
+    human: ISO/R 345:1963
+    urn: urn:iso:std:iso:r:345
+  style: v1
+- id: iso.recommendation.7194
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '346'
+    year: '1963'
+  representations:
+    human: ISO/R 346:1963
+    urn: urn:iso:std:iso:r:346
+  style: v1
+- id: iso.recommendation.7195
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '347'
+    year: '1963'
+  representations:
+    human: ISO/R 347:1963
+    urn: urn:iso:std:iso:r:347
+  style: v1
+- id: iso.recommendation.7196
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '355'
+    part: '8'
+    year: '1973'
+  representations:
+    human: ISO/R 355-8:1973
+    urn: urn:iso:std:iso:r:355:-8
+  style: v1
+- id: iso.recommendation.7197
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '369'
+    year: '1964'
+  representations:
+    human: ISO/R 369:1964
+    urn: urn:iso:std:iso:r:369
+  style: v1
+- id: iso.recommendation.7198
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '38'
+    year: '1957'
+  representations:
+    human: ISO/R 38:1957
+    urn: urn:iso:std:iso:r:38
+  style: v1
+- id: iso.recommendation.7199
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '39'
+    year: '1957'
+  representations:
+    human: ISO/R 39:1957
+    urn: urn:iso:std:iso:r:39
+  style: v1
+- id: iso.recommendation.7200
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '3'
+    year: '1953'
+  representations:
+    human: ISO/R 3:1953
+    urn: urn:iso:std:iso:r:3
+  style: v1
+- id: iso.recommendation.7201
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '40'
+    year: '1957'
+  representations:
+    human: ISO/R 40:1957
+    urn: urn:iso:std:iso:r:40
+  style: v1
+- id: iso.recommendation.7202
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '458'
+    year: '1965'
+  representations:
+    human: ISO/R 458:1965
+    urn: urn:iso:std:iso:r:458
+  style: v1
+- id: iso.recommendation.7203
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '499'
+    year: '1966'
+  representations:
+    human: ISO/R 499:1966
+    urn: urn:iso:std:iso:r:499
+  style: v1
+- id: iso.recommendation.7204
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '4'
+    year: '1953'
+  representations:
+    human: ISO/R 4:1953
+    urn: urn:iso:std:iso:r:4
+  style: v1
+- id: iso.recommendation.7205
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '51'
+    year: '1957'
+  representations:
+    human: ISO/R 51:1957
+    urn: urn:iso:std:iso:r:51
+  style: v1
+- id: iso.recommendation.7206
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '5'
+    year: '1954'
+  representations:
+    human: ISO/R 5:1954
+    urn: urn:iso:std:iso:r:5
+  style: v1
+- id: iso.recommendation.7207
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '6'
+    year: '1954'
+  representations:
+    human: ISO/R 6:1954
+    urn: urn:iso:std:iso:r:6
+  style: v1
+- id: iso.recommendation.7208
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '773'
+    year: '1969'
+  representations:
+    human: ISO/R 773:1969
+    urn: urn:iso:std:iso:r:773
+  style: v1
+- id: iso.recommendation.7209
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '879'
+    year: '1968'
+  representations:
+    human: ISO/R 879:1968
+    urn: urn:iso:std:iso:r:879
+  style: v1
+- id: iso.recommendation.7210
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '93'
+    part: '1'
+    year: '1963'
+  representations:
+    human: ISO/R 93-1:1963
+    urn: urn:iso:std:iso:r:93:-1
+  style: v1
+- id: iso.recommendation.7211
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '93'
+    part: '2'
+    year: '1969'
+  representations:
+    human: ISO/R 93-2:1969
+    urn: urn:iso:std:iso:r:93:-2
+  style: v1
+- id: iso.recommendation.7212
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '93'
+    part: '3'
+    year: '1969'
+  representations:
+    human: ISO/R 93-3:1969
+    urn: urn:iso:std:iso:r:93:-3
+  style: v1
+- id: iso.recommendation.7213
+  identifier:
+    _type: pubid:iso:recommendation
+    number: '964'
+    year: '1969'
+  representations:
+    human: ISO/R 964:1969
+    urn: urn:iso:std:iso:r:964
+  style: v1

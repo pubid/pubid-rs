@@ -1,0 +1,476 @@
+---
+- id: iso.pas.6206
+  identifier:
+    _type: pubid:iso:pas
+    number: '14018'
+    stage: awipas
+  representations:
+    human: ISO/AWI PAS 14018
+    urn: urn:iso:std:iso:pas:14018:stage-10.99
+  style: v3
+- id: iso.pas.6207
+  identifier:
+    _type: pubid:iso:pas
+    number: '24499'
+    stage: awipas
+  representations:
+    human: ISO/AWI PAS 24499
+    urn: urn:iso:std:iso:pas:24499:stage-10.99
+  style: v3
+- id: iso.pas.6208
+  identifier:
+    _type: pubid:iso:pas
+    number: '5672'
+    stage: awipas
+  representations:
+    human: ISO/AWI PAS 5672
+    urn: urn:iso:std:iso:pas:5672:stage-10.99
+  style: v3
+- id: iso.pas.6209
+  identifier:
+    _type: pubid:iso:pas
+    number: '8329'
+    stage: awipas
+  representations:
+    human: ISO/AWI PAS 8329
+    urn: urn:iso:std:iso:pas:8329:stage-10.99
+  style: v3
+- id: iso.pas.6210
+  identifier:
+    _type: pubid:iso:pas
+    number: '8800'
+    stage: awipas
+  representations:
+    human: ISO/AWI PAS 8800
+    urn: urn:iso:std:iso:pas:8800:stage-10.99
+  style: v3
+- id: iso.pas.6211
+  identifier:
+    _type: pubid:iso:pas
+    number: '8926'
+    stage: awipas
+  representations:
+    human: ISO/AWI PAS 8926
+    urn: urn:iso:std:iso:pas:8926:stage-10.99
+  style: v3
+- id: iso.pas.6234
+  identifier:
+    _type: pubid:iso:pas
+    number: '22399'
+    stage: cdpas
+  representations:
+    human: ISO/CD PAS 22399
+    urn: urn:iso:std:iso:pas:22399:stage-30.00
+  style: v3
+- id: iso.pas.6235
+  identifier:
+    _type: pubid:iso:pas
+    number: '24019'
+    stage: cdpas
+  representations:
+    human: ISO/CD PAS 24019
+    urn: urn:iso:std:iso:pas:24019:stage-30.00
+  style: v3
+- id: iso.pas.7094
+  identifier:
+    _type: pubid:iso:pas
+    number: '11856'
+    year: '2003'
+  representations:
+    human: ISO/PAS 11856:2003
+    urn: urn:iso:std:iso:pas:11856
+  style: v3
+- id: iso.pas.7095
+  identifier:
+    _type: pubid:iso:pas
+    number: '12868'
+    year: '2009'
+  representations:
+    human: ISO/PAS 12868:2009
+    urn: urn:iso:std:iso:pas:12868
+  style: v3
+- id: iso.pas.7096
+  identifier:
+    _type: pubid:iso:pas
+    number: '13396'
+    year: '2009'
+  representations:
+    human: ISO/PAS 13396:2009
+    urn: urn:iso:std:iso:pas:13396
+  style: v3
+- id: iso.pas.7097
+  identifier:
+    _type: pubid:iso:pas
+    number: '13613'
+    year: '2010'
+  representations:
+    human: ISO/PAS 13613:2010
+    urn: urn:iso:std:iso:pas:13613
+  style: v3
+- id: iso.pas.7098
+  identifier:
+    _type: pubid:iso:pas
+    number: '16739'
+    year: '2005'
+  representations:
+    human: ISO/PAS 16739:2005
+    urn: urn:iso:std:iso:pas:16739
+  style: v3
+- id: iso.pas.7099
+  identifier:
+    _type: pubid:iso:pas
+    number: '17001'
+    year: '2005'
+  representations:
+    human: ISO/PAS 17001:2005
+    urn: urn:iso:std:iso:pas:17001
+  style: v3
+- id: iso.pas.7100
+  identifier:
+    _type: pubid:iso:pas
+    number: '17005'
+    year: '2008'
+  representations:
+    human: ISO/PAS 17005:2008
+    urn: urn:iso:std:iso:pas:17005
+  style: v3
+- id: iso.pas.7101
+  identifier:
+    _type: pubid:iso:pas
+    number: '17208'
+    part: '1'
+    year: '2012'
+  representations:
+    human: ISO/PAS 17208-1:2012
+    urn: urn:iso:std:iso:pas:17208:-1
+  style: v3
+- id: iso.pas.7102
+  identifier:
+    _type: pubid:iso:pas
+    number: '17506'
+    year: '2012'
+  representations:
+    human: ISO/PAS 17506:2012
+    urn: urn:iso:std:iso:pas:17506
+  style: v3
+- id: iso.pas.7103
+  identifier:
+    _type: pubid:iso:pas
+    number: '18761'
+    year: '2013'
+  representations:
+    human: ISO/PAS 18761:2013
+    urn: urn:iso:std:iso:pas:18761
+  style: v3
+- id: iso.pas.7104
+  identifier:
+    _type: pubid:iso:pas
+    number: '19363'
+    year: '2017'
+  representations:
+    human: ISO/PAS 19363:2017
+    urn: urn:iso:std:iso:pas:19363
+  style: v3
+- id: iso.pas.7105
+  identifier:
+    _type: pubid:iso:pas
+    number: '19450'
+  representations:
+    human: ISO/PAS 19450
+    urn: urn:iso:std:iso:pas:19450
+  style: v3
+- id: iso.pas.7106
+  identifier:
+    _type: pubid:iso:pas
+    number: '19450'
+    year: '2015'
+  representations:
+    human: ISO/PAS 19450:2015
+    urn: urn:iso:std:iso:pas:19450
+  style: v3
+- id: iso.pas.7107
+  identifier:
+    _type: pubid:iso:pas
+    number: '19695'
+    year: '2015'
+  representations:
+    human: ISO/PAS 19695:2015
+    urn: urn:iso:std:iso:pas:19695
+  style: v3
+- id: iso.pas.7108
+  identifier:
+    _type: pubid:iso:pas
+    number: '19891'
+    part: '1'
+    year: '2016'
+  representations:
+    human: ISO/PAS 19891-1:2016
+    urn: urn:iso:std:iso:pas:19891:-1
+  style: v3
+- id: iso.pas.7109
+  identifier:
+    _type: pubid:iso:pas
+    number: '20065'
+    year: '2016'
+  representations:
+    human: ISO/PAS 20065:2016
+    urn: urn:iso:std:iso:pas:20065
+  style: v3
+- id: iso.pas.7110
+  identifier:
+    _type: pubid:iso:pas
+    number: '20282'
+    part: '4'
+    year: '2007'
+  representations:
+    human: ISO/PAS 20282-4:2007
+    urn: urn:iso:std:iso:pas:20282:-4
+  style: v3
+- id: iso.pas.7111
+  identifier:
+    _type: pubid:iso:pas
+    number: '21448'
+    year: '2019'
+  representations:
+    human: ISO/PAS 21448:2019
+    urn: urn:iso:std:iso:pas:21448
+  style: v3
+- id: iso.pas.7112
+  identifier:
+    _type: pubid:iso:pas
+    number: '22241'
+    part: '1'
+    year: '2005'
+  representations:
+    human: ISO/PAS 22241-1:2005
+    urn: urn:iso:std:iso:pas:22241:-1
+  style: v3
+- id: iso.pas.7113
+  identifier:
+    _type: pubid:iso:pas
+    number: '22241'
+    part: '2'
+    year: '2005'
+  representations:
+    human: ISO/PAS 22241-2:2005
+    urn: urn:iso:std:iso:pas:22241:-2
+  style: v3
+- id: iso.pas.7114
+  identifier:
+    _type: pubid:iso:pas
+    number: '23263'
+    year: '2019'
+    languages:
+    - code: en
+      original_code: en
+  representations:
+    human: ISO/PAS 23263:2019(en)
+    urn: urn:iso:std:iso:pas:23263:en
+  style: v3
+- id: iso.pas.7115
+  identifier:
+    _type: pubid:iso:pas
+    number: '23678'
+    part: '1'
+  representations:
+    human: ISO/PAS 23678-1
+    urn: urn:iso:std:iso:pas:23678:-1
+  style: v3
+- id: iso.pas.7116
+  identifier:
+    _type: pubid:iso:pas
+    number: '23678'
+    part: '2'
+  representations:
+    human: ISO/PAS 23678-2
+    urn: urn:iso:std:iso:pas:23678:-2
+  style: v3
+- id: iso.pas.7117
+  identifier:
+    _type: pubid:iso:pas
+    number: '23678'
+    part: '3'
+  representations:
+    human: ISO/PAS 23678-3
+    urn: urn:iso:std:iso:pas:23678:-3
+  style: v3
+- id: iso.pas.7118
+  identifier:
+    _type: pubid:iso:pas
+    number: '23678'
+    part: '4'
+  representations:
+    human: ISO/PAS 23678-4
+    urn: urn:iso:std:iso:pas:23678:-4
+  style: v3
+- id: iso.pas.7119
+  identifier:
+    _type: pubid:iso:pas
+    number: '23678'
+    part: '4'
+    year: '2020'
+  representations:
+    human: ISO/PAS 23678-4:2020
+    urn: urn:iso:std:iso:pas:23678:-4
+  style: v3
+- id: iso.pas.7120
+  identifier:
+    _type: pubid:iso:pas
+    number: '24019'
+  representations:
+    human: ISO/PAS 24019
+    urn: urn:iso:std:iso:pas:24019
+  style: v3
+- id: iso.pas.7121
+  identifier:
+    _type: pubid:iso:pas
+    number: '24019'
+    year: '2020'
+  representations:
+    human: ISO/PAS 24019:2020
+    urn: urn:iso:std:iso:pas:24019
+  style: v3
+- id: iso.pas.7122
+  identifier:
+    _type: pubid:iso:pas
+    number: '27145'
+    part: '1'
+    year: '2006'
+  representations:
+    human: ISO/PAS 27145-1:2006
+    urn: urn:iso:std:iso:pas:27145:-1
+  style: v3
+- id: iso.pas.7123
+  identifier:
+    _type: pubid:iso:pas
+    number: '27145'
+    part: '2'
+    year: '2006'
+  representations:
+    human: ISO/PAS 27145-2:2006
+    urn: urn:iso:std:iso:pas:27145:-2
+  style: v3
+- id: iso.pas.7124
+  identifier:
+    _type: pubid:iso:pas
+    number: '27145'
+    part: '3'
+    year: '2006'
+  representations:
+    human: ISO/PAS 27145-3:2006
+    urn: urn:iso:std:iso:pas:27145:-3
+  style: v3
+- id: iso.pas.7125
+  identifier:
+    _type: pubid:iso:pas
+    number: '27145'
+    part: '4'
+    year: '2006'
+  representations:
+    human: ISO/PAS 27145-4:2006
+    urn: urn:iso:std:iso:pas:27145:-4
+  style: v3
+- id: iso.pas.7126
+  identifier:
+    _type: pubid:iso:pas
+    number: '28000'
+    year: '2005'
+  representations:
+    human: ISO/PAS 28000:2005
+    urn: urn:iso:std:iso:pas:28000
+  style: v3
+- id: iso.pas.7127
+  identifier:
+    _type: pubid:iso:pas
+    number: '28002'
+    year: '2010'
+  representations:
+    human: ISO/PAS 28002:2010
+    urn: urn:iso:std:iso:pas:28002
+  style: v3
+- id: iso.pas.7128
+  identifier:
+    _type: pubid:iso:pas
+    number: '28005'
+    part: '2'
+    year: '2009'
+  representations:
+    human: ISO/PAS 28005-2:2009
+    urn: urn:iso:std:iso:pas:28005:-2
+  style: v3
+- id: iso.pas.7129
+  identifier:
+    _type: pubid:iso:pas
+    number: '3930'
+    year: '2009'
+  representations:
+    human: ISO/PAS 3930:2009
+    urn: urn:iso:std:iso:pas:3930
+  style: v3
+- id: iso.pas.7130
+  identifier:
+    _type: pubid:iso:pas
+    number: '45005'
+    year: '2020'
+  representations:
+    human: ISO/PAS 45005:2020
+    urn: urn:iso:std:iso:pas:45005
+  style: v3
+- id: iso.pas.7131
+  identifier:
+    _type: pubid:iso:pas
+    number: '45005'
+    year: '2020'
+    languages:
+    - code: en
+      original_code: en
+  representations:
+    human: ISO/PAS 45005:2020(en)
+    urn: urn:iso:std:iso:pas:45005:en
+  style: v3
+- id: iso.pas.7132
+  identifier:
+    _type: pubid:iso:pas
+    number: '5101'
+    year: '2021'
+  representations:
+    human: ISO/PAS 5101:2021
+    urn: urn:iso:std:iso:pas:5101
+  style: v3
+- id: iso.pas.7133
+  identifier:
+    _type: pubid:iso:pas
+    number: '5112'
+  representations:
+    human: ISO/PAS 5112
+    urn: urn:iso:std:iso:pas:5112
+  style: v3
+- id: iso.pas.7134
+  identifier:
+    _type: pubid:iso:pas
+    number: '5643'
+    year: '2021'
+  representations:
+    human: ISO/PAS 5643:2021
+    urn: urn:iso:std:iso:pas:5643
+  style: v3
+- id: iso.pas.7162
+  identifier:
+    _type: pubid:iso:pas
+    number: '22596'
+    stage: prfpas
+  representations:
+    human: ISO/PRF PAS 22596
+    urn: urn:iso:std:iso:pas:22596:stage-60.00
+  style: v3
+- id: iso.pas.7214
+  identifier:
+    _type: pubid:iso:pas
+    number: '22736'
+    year: '2021'
+    copublishers:
+    - SAE
+  representations:
+    human: ISO/SAE PAS 22736:2021
+    urn: urn:iso:std:iso-sae:pas:22736
+  style: v3

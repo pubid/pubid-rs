@@ -294,7 +294,15 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         "eu" => word == "EU",
         "iho" => word == "IHO",
         "iala" => word == "IALA",
-        "iec" => word == "IEC" || word == "ISO/IEC",
+        // The iec flavor keeps the IEC-printed heads; an ISO-printed
+        // one belongs to the iso flavor (which parses the joint
+        // ISO/IEC faces as copublished ISO documents), so `ISO/IEC`
+        // moved with the iso port.
+        "iec" => word == "IEC",
+        // The ISO heads: the bare publisher, every `ISO/…` type or
+        // copublisher head (`ISO/IEC`, `ISO/TS`, `ISO/R`), and the
+        // workshop agreement's publisher-less head.
+        "iso" => word == "ISO" || word.starts_with("ISO/") || word == "IWA",
         "wmo" => word == "WMO" || upper.starts_with("WMO-"),
         "gb" => word == "GB" || word == "GB/T" || word == "GB/Z",
         "ansi" => word == "ANSI",

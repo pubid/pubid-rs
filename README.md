@@ -253,9 +253,9 @@ wrangler deploy`); `npx wrangler dev` serves it locally. The crate
 README carries the full contract, the status-code table and the
 local receipt round.
 
-## Conformance status (waves 1–3, measured)
+## Conformance status (measured)
 
-Twenty-nine flavors are ported: `doi` (bootstrap), the
+Thirty-one flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -263,9 +263,12 @@ wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 big-corpus flavors — `etsi` alone is 24,718 rows), the new-flavor
 round `eu`, `arxiv` (pubid#752/#753, the EU legal acts and the arXiv
 e-prints), the S-158 round `iho` (pubid#774/#775), the `wmo` widening
-(pubid#763), the `iala` S-100 family (pubid#772/#777), and the IEC
+(pubid#763), the `iala` S-100 family (pubid#772/#777), the IEC
 rounds (`iec` — the scoped port, no corpus gate: its module tests
-carry the gate). Measured against the testsuite at the pinned ref —
+carry the gate), `nema`, and the flavor-parity port `iso` (pubid#50:
+the 19-class ISO surface — the document types, the typed-stage draft
+ladder, the supplement chains, the directives and their supplies, the
+bundled `+` face). Measured against the testsuite at the pinned ref —
 every gated case passes except the one api ledger row (below),
 nothing hidden:
 
@@ -291,7 +294,7 @@ nothing hidden:
 | plateau| 118         | 119    | 0                    | 119      | 118    | 118  | 118          |
 | evs    | 53          | 53     | 0                    | 53       | 53     | 53   | 53           |
 | ccsds  | 491         | 492    | 0                    | 492      | 491    | 488  | 491          |
-| cen_cenelec | 193    | 202    | 10                   | 202      | 193    | 193  | 193          |
+| cen_cenelec | 200    | 209    | 9                    | 209      | 200    | 200  | 200          |
 | jis    | 10,575      | 10,576 | 0                    | 10,576   | 10,575 | 10,575 | 10,575     |
 | etsi   | 24,718      | 24,718 | 0                    | 24,718   | 24,718 | 24,718 | 24,718     |
 | eu     | 15          | 35     | 7                    | 35       | 15     | 15   | 15           |
@@ -299,7 +302,9 @@ nothing hidden:
 | wmo    | 40          | 58     | 12                   | 58       | 40     | 40   | 40           |
 | iho    | 184         | 214    | 4                    | 214      | 184    | 184  | 184          |
 | iala   | 880         | 900    | 6                    | 900      | 880    | 718  | 880          |
-| **all**| **41,542**  | 41,882 | 87                   | 41,882   | 41,542 | 41,377 | 41,542   |
+| nema   | 7           | 8      | 0                    | 8        | 7      | 7    | 7            |
+| iso    | 7,652       | 7,858  | 3                    | 7,858    | 7,652  | 7,652| 7,652        |
+| **all**| **49,208**  | 49,755 | 89                   | 49,755   | 49,208 | 49,043 | 49,208   |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -315,7 +320,7 @@ documents one known alias mismatch (the slash-combined
 green. The embedded artifact suites (the envelopes' own accept/reject
 tests) are green for every vendored envelope.
 
-The 28 corpus slices measure 41,542 gated cases; `iec` is ported
+The 30 corpus slices measure 49,208 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe` and the five `_pfs`
 envelopes (`doi_pfs`, `calconnect_pfs`, `cen_pfs`, `etsi_pfs`,
 `bsi_pfs`) carry no conformance ground truth, so their artifacts are

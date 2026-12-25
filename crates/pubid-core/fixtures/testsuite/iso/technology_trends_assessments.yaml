@@ -1,0 +1,90 @@
+---
+- id: iso.technology_trends_assessments.7617
+  identifier:
+    _type: pubid:iso:technology-trends-assessments
+    number: '1'
+    year: '1994'
+  representations:
+    human: ISO/TTA 1:1994
+    urn: urn:iso:std:iso:tta:1
+  style: v3
+- id: iso.technology_trends_assessments.7618
+  identifier:
+    _type: pubid:iso:technology-trends-assessments
+    number: '1'
+    year: '1994'
+    languages:
+    - code: en
+      original_code: en
+  representations:
+    human: ISO/TTA 1:1994(en)
+    urn: urn:iso:std:iso:tta:1:en
+  style: v3
+- id: iso.technology_trends_assessments.7619
+  identifier:
+    _type: pubid:iso:technology-trends-assessments
+    number: '2'
+  representations:
+    human: ISO/TTA 2
+    urn: urn:iso:std:iso:tta:2
+  style: v3
+- id: iso.technology_trends_assessments.7620
+  identifier:
+    _type: pubid:iso:technology-trends-assessments
+    number: '2'
+    year: '1997'
+  representations:
+    human: ISO/TTA 2:1997
+    urn: urn:iso:std:iso:tta:2
+  style: v3
+- id: iso.technology_trends_assessments.7621
+  identifier:
+    _type: pubid:iso:technology-trends-assessments
+    number: '2'
+    year: '1997'
+    languages:
+    - code: en
+      original_code: en
+  representations:
+    human: ISO/TTA 2:1997(en)
+    urn: urn:iso:std:iso:tta:2:en
+  style: v3
+- id: iso.technology_trends_assessments.7622
+  identifier:
+    _type: pubid:iso:technology-trends-assessments
+    number: '3'
+    year: '2001'
+    languages:
+    - code: en
+      original_code: en
+  representations:
+    human: ISO/TTA 3:2001(en)
+    urn: urn:iso:std:iso:tta:3:en
+  style: v3
+- id: iso.technology_trends_assessments.7623
+  identifier:
+    _type: pubid:iso:technology-trends-assessments
+    number: '4'
+    year: '2002'
+  representations:
+    human: ISO/TTA 4:2002
+    urn: urn:iso:std:iso:tta:4
+  style: v3
+- id: iso.technology_trends_assessments.7624
+  identifier:
+    _type: pubid:iso:technology-trends-assessments
+    number: '5'
+    year: '2006'
+  representations:
+    human: ISO/TTA 5:2006
+    urn: urn:iso:std:iso:tta:5
+  style: v3
+- id: iso.technology_trends_assessments.7625
+  identifier:
+    _type: pubid:iso:technology-trends-assessments
+    number: '5'
+    year: '2007'
+  representations:
+    human: ISO/TTA 5:2007
+    urn: urn:iso:std:iso:tta:5
+  style: v3
