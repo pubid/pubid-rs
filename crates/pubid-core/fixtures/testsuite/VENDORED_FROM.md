@@ -84,6 +84,19 @@ The `tgpp` slice is the port that followed: a byte copy of `tests/tgpp/`
 `technical_specification` (20 rows), plus `_status.yaml`) at the same ref
 — its `_status.yaml` is clean (0 known mismatches) and it carries no
 `_negative.yaml`, so all 32 gated rows count.
+The `idf` slice is the port that followed: a byte copy of `tests/idf/`
+(9 files — the five class fixtures `international_standard` (44 rows),
+`reviewed_method` (25), `amendment` (6), `corrigendum` (1), `all_parts`
+(1), `_negative.yaml` (9 rows), `_status.yaml`, plus the exporter's
+`_debt.yaml` / `_normalization.yaml` metadata) at the same ref — its
+`_status.yaml` is clean (0 known mismatches), so all 77 gated rows and
+the 9 negatives gate. The `_normalization.yaml` records the 50 spelling
+normalizations the corpus attests (the space-separated stage words
+`IDF PWI 150:2023` → `IDF/PWI 150:2023`, `IDF RM 254:2022` →
+`IDF/RM 254:2022`; the spaced supplement separator `… / AMD 1:2023` →
+`…/AMD 1:2023`; the glued `AMD1` → `AMD 1`; the dated all-parts form
+`IDF 146:2003 (all parts)` → `IDF 146 (all parts)`; exporter metadata,
+not corpus rows — the aliases ride on their class fixtures).
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -334,6 +347,16 @@ File sha256s at the pinned ref:
   - `guide.yaml` sha256 3e1d5a6d108f6e7ae2dcd0adc061fcd91c3224975b7ef4930ce83f5bfb800b03
   - `gum_guide.yaml` sha256 b6a69daf3c7bcd878b55597aa3d043217bf72c04d17085e384773174d2b3f389
   - `meeting.yaml` sha256 c6e20922bd81fe49dfcbd6ccef9760164cf6b7f4260086aaed1865c245912a8d
+- idf:
+  - `_debt.yaml` sha256 a118ff5b05502b712a2a9636e0412f427a5ab585cb7e66417152e38dd1c4a246
+  - `_negative.yaml` sha256 fec98300dae73cdde1b585ca0a1bab8d73e23be3cff406414cd0e0ec37d5678a
+  - `_normalization.yaml` sha256 3d8f394af75c510a11b63075f2366c8f25aa58a29aae2dad314fdf3e7c5e9630
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `all_parts.yaml` sha256 4f9686f6b46b79b875d8e894e85c1d2fcd8ee6b864fef2cd01ab5a1f615fde1c
+  - `amendment.yaml` sha256 4b694c3e39a3b90afe195cb1205d66c77f11bcf3d4514d4bc3108a46daaa83cb
+  - `corrigendum.yaml` sha256 216aa92f0e8ce94100e3b6808fbac75560e872804b5003211d88d9eba125387f
+  - `international_standard.yaml` sha256 0de0ac543a64742856c5d4a44357e30709f780dec3946bbbfd8d696bde86e4c3
+  - `reviewed_method.yaml` sha256 93c40c4fc0e6fdf6358fffe1a7ea0b914825b6b127ed3d43a31d6cd93bb6622c
 - jis:
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `amendment.yaml` sha256 298dd02bf2fced7a25b498198e22833d10348bfde126ba20c6f385d9a23eb7d9

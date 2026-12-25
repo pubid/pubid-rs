@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Forty flavors are ported: `doi` (bootstrap), the
+Forty-one flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -355,7 +355,17 @@ the hyphen parts (`29.198-04-1`), the verbatim release tokens (`REL-4`,
 optional (the bare `3GPP TS 23.207` partial reference); the canonical
 render omits the `3GPP ` token, the URN drops only its trailing empty
 segments; the `_type` / URN namespaces spell `3gpp` while the module and
-the testsuite directory spell `tgpp`).
+the testsuite directory spell `tgpp`)., and the flavor-parity port `idf` (pubid#50: the
+five-class IDF surface — the International Standards and the Reviewed
+Methods on the 25-row typed-stage registry (the `PWI` … `FDIS` and
+`PWI RM` … `PRF RM` ladders, the withdrawal stages, `NWIP` / `FPD` /
+`Fpr` as aliases), the stage iterations (`IDF/CD 123.2:2010`), the
+dash parts and subparts, the amendments / corrigenda as supplements over
+their base (rebuilt from the artifact's flat `base_*` captures), the
+`(E/F)` language tail and the `(all parts)` wrapper; the `type` / `stage`
+/ `typed_stage` components serialize with every nil or EMPTY field
+dropped, which is why the published International Standard's empty type
+segment stays in the URN — `urn:idf:117:2016:`).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -401,7 +411,8 @@ passes except the one api ledger row (below), nothing hidden:
 | sae   | 15          | 15     | 3                    | 15       | 15     | 15     | 15          |
 | astm   | 248         | 260    | 0                    | 260      | 248    | 248    | 248         |
 | tgpp  | 32          | 32     | 0                    | 32       | 32     | 32     | 32          |
-| **all**| **83,849**  | 93,974 | 204                  | 93,971   | 83,849 | 83,684 | 83,849      |
+| idf   | 77          | 127    | 9                    | 127      | 77     | 77     | 77          |
+| **all**| **83,926**  | 94,101 | 213                  | 94,098   | 83,926 | 83,761 | 83,926      |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -428,11 +439,12 @@ rejected — so every one of its rows gates. The `asme`, `jcgm` and
 gated cases), so all of their rows gate; the `omg` slice is clean with 21
 gated cases plus 5 `_negative.yaml` rows; the `sae` slice is clean with 15
 gated cases plus 3 negatives; the `tgpp` slice is clean with 32 gated
-cases and no negatives.
+cases and no negatives; the `idf` slice is clean with 77 gated cases (127
+parses incl. its 50 aliases) plus 9 `_negative.yaml` rows.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 40 corpus slices measure 83,849 gated cases; `iec` is ported
+The 41 corpus slices measure 83,926 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe` and the five `_pfs`
 envelopes (`doi_pfs`, `calconnect_pfs`, `cen_pfs`, `etsi_pfs`,
 `bsi_pfs`) carry no conformance ground truth, so their artifacts are

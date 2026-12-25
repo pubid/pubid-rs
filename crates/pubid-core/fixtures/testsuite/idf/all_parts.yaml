@@ -1,0 +1,35 @@
+---
+- id: idf.all_parts.0009
+  identifier:
+    _type: pubid:idf:all-parts
+    identifiers:
+    - _type: pubid:idf:international-standard
+      number: '146'
+      publisher:
+        body: IDF
+      type:
+        name: International Standard
+        type_code: is
+      stage:
+        name: International Standard
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+      typed_stage:
+        name: International Standard
+        code: is
+        type_code: is
+        stage_code: published
+        abbr:
+        - ''
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+  representations:
+    human: IDF 146 (all parts)
+    urn: 'urn:idf:146:'
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF 146:2003 (all parts)
+    style: v3
