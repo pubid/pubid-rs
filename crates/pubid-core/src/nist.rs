@@ -61,7 +61,7 @@ use serde_json::Value;
 
 use crate::artifact::nist_artifact;
 use crate::error::{Error, Result};
-pub use builder::{artifact_to_tree, NistBuilder, NistFailure, Tree};
+use builder::NistFailure;
 pub use model::{
     NistCode, NistEdition, NistIdentifier, NistKind, NistPart, NistStage, NistSupplement,
     NistUpdate, SP_SUBSERIES,

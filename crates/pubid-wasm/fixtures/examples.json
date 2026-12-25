@@ -634,6 +634,33 @@
       "urn": "urn:ieee:ieee:C2:2007:preprint"
     }
   ],
+  "nist": [
+    {
+      "id": "nist.circular.0711",
+      "input": "NBS CIRC 1",
+      "urn": "urn:nist:circ:1.supp"
+    },
+    {
+      "id": "nist.circular.0712",
+      "input": "NBS CIRC 10",
+      "urn": "urn:nist:circ:10.supp"
+    },
+    {
+      "id": "nist.circular.0713",
+      "input": "NBS CIRC 100",
+      "urn": "urn:nist:circ:100.supp"
+    },
+    {
+      "id": "nist.circular.0714",
+      "input": "NBS CIRC 100e2",
+      "urn": "urn:nist:circ:100.e2.supp"
+    },
+    {
+      "id": "nist.circular.0715",
+      "input": "NBS CIRC 101",
+      "urn": "urn:nist:circ:101.supp"
+    }
+  ],
   "oasis": [
     {
       "id": "oasis.standard.0001",
