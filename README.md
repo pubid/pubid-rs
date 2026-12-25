@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Thirty-four flavors are ported: `doi` (bootstrap), the
+Thirty-five flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -299,7 +299,18 @@ aerospace prefixes, the `DD`/`PD`/`PAS`/`TS` typed-stage heads, the
 `BSI Flex` version/month forms, the addendum and word-supplement
 documents, the bundles and sets, the consolidated editions, the
 adopted European norms and international standards and the national
-annex, with the Ruby-side `preparse` folds mirrored).
+annex, with the Ruby-side `preparse` folds mirrored), and the
+flavor-parity port `asme` (pubid#50: the single `pubid:asme:standard`
+leaf — the standards, the multi-char designators (`BTH-1`, `PASE`,
+`V&V`), the Boiler and Pressure Vessel Code family (`BPVC COMPLETE CODE
+BIND`, the dotted `BPVC.CC.BPV` / `BPVC.SSC.XI.II.V.IX` / `BPVC.II.D.C`
+/ `BPVC.VIII.1_ES` forms and the dashed `BPVC-CC-BPV` code-case
+supplements, which the catalogue lists as separate documents), the PTC/TR
+space-separated numbers, the `(Rnn)` reaffirmations, the draft years
+(`20XX`/`202X`) with their parenthetical revisions and bracketed notes,
+the `Handbook` flag, the CSA dual-publication numbers and the
+`CSA …/ASME …`, `API …/ASME …`, `ISO/ASME` and `ASME/ANS` joint
+publications).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -339,7 +350,8 @@ passes except the one api ledger row (below), nothing hidden:
 | itu    | 2,756       | 2,756  | 0                    | 2,756    | 2,756  | 2,756| 2,756        |
 | nist   | 19,833      | 22,259 | 0                    | 22,259   | 19,833 | 19,833 | 19,833      |
 | bsi    | 1,620       | 1,702  | 48                   | 1,702    | 1,620  | 1,620  | 1,620       |
-| **all**| **82,775**  | 92,838 | 196                  | 92,835   | 82,775 | 82,610 | 82,775 |
+| asme   | 727         | 775    | 0                    | 775      | 727    | 727    | 727         |
+| **all**| **83,502**  | 93,613 | 196                  | 93,610   | 83,502 | 83,337 | 83,502      |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -365,7 +377,7 @@ rejected — so every one of its rows gates.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 34 corpus slices measure 82,775 gated cases; `iec` is ported
+The 35 corpus slices measure 83,502 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe` and the five `_pfs`
 envelopes (`doi_pfs`, `calconnect_pfs`, `cen_pfs`, `etsi_pfs`,
 `bsi_pfs`) carry no conformance ground truth, so their artifacts are

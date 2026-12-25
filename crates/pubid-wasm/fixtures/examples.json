@@ -107,6 +107,33 @@
       "urn": "urn:pubid:arxiv:eprint:2023:1:00001"
     }
   ],
+  "asme": [
+    {
+      "id": "asme.standard.0001",
+      "input": "API 579-2 /ASME PTB-14-2009",
+      "urn": "urn:asme:api/asme:PTB-14:2009:pub1.api:code1.579-2:pub2.asme"
+    },
+    {
+      "id": "asme.standard.0002",
+      "input": "API 579-2 /ASME PTB-14-2023",
+      "urn": "urn:asme:api/asme:PTB-14:2023:pub1.api:code1.579-2:pub2.asme"
+    },
+    {
+      "id": "asme.standard.0003",
+      "input": "ASME A112.18.1/CSA B125.1-2012",
+      "urn": "urn:asme:csa:asme:A112.18.1:2012"
+    },
+    {
+      "id": "asme.standard.0004",
+      "input": "ASME A112.18.1/CSA B125.1-2018",
+      "urn": "urn:asme:csa:asme:A112.18.1:2018"
+    },
+    {
+      "id": "asme.standard.0005",
+      "input": "ASME A112.18.1/CSA B125.1-2024",
+      "urn": "urn:asme:csa:asme:A112.18.1:2024"
+    }
+  ],
   "bsi": [
     {
       "id": "bsi.addendum_document.0115",

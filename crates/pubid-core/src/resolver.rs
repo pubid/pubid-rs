@@ -467,6 +467,13 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
                     | "DISC"
             ) || word.starts_with("NA+")
         }
+        // The ASME head (the gem's `Pubid::Asme::PREFIXES`, the sole
+        // publisher token) plus its `ASME/ANS` joint face. The other
+        // joint shapes the asme grammar accepts print another
+        // publisher's token first (`CSA …/ASME …`, `API …/ASME …`,
+        // `ISO/ASME …`); those stay unowned here, so an input only the
+        // asme grammar parses resolves to asme by its single hit.
+        "asme" => word == "ASME" || word.starts_with("ASME/"),
         _ => false,
     }
 }

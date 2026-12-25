@@ -56,7 +56,7 @@ jobs:
           for flavor in doi isbn iana oasis xsf un ogc ietf w3c api amca \
             nesc ire ecma gb gost adobe plateau evs ccsds cen_cenelec nema \
             jis etsi doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs \
-            eu arxiv ansi wmo iho iala iec iso itu ieee nist bsi; do
+            eu arxiv ansi wmo iho iala iec iso itu ieee nist bsi asme; do
             cmp "pubid-grammar/artifacts/$flavor.json" \
                 "crates/pubid-core/artifacts/$flavor.json"
           done
@@ -157,6 +157,9 @@ jobs:
           cargo run -q -p pubid -- parse "BS 5950-1:2000" --flavor bsi
           cargo run -q -p pubid -- parse "BS EN ISO 10993-1:2009-06" --flavor bsi
           cargo run -q -p pubid -- parse "BS 1000[64]:1984" --flavor bsi
+          cargo run -q -p pubid -- parse "ASME B16.5-2020" --flavor asme
+          cargo run -q -p pubid -- parse "ASME BPVC.CC.BPV-2023" --flavor asme --json
+          cargo run -q -p pubid -- parse "ASME A17.1/CSA B44 Handbook-2019" --flavor asme
           # The URN surface, both namespace classes.
           cargo run -q -p pubid -- urn "XEP 0004"
           cargo run -q -p pubid -- urn "IHO B-12 2.0.3"

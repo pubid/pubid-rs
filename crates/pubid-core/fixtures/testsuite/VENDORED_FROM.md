@@ -32,6 +32,16 @@ The `bsi` slice is the port that followed: a byte copy of `tests/bsi/`
 the exporter's `_debt.yaml` / `_normalization.yaml` metadata) at this
 ref — its `_status.yaml` is clean (0 known mismatches), so all 1,620
 gated rows and the 48 negatives gate.
+The `asme` slice is the port that followed: a byte copy of `tests/asme/`
+(3 files — the single `standard.yaml` class fixture, `_status.yaml`, plus
+the exporter's `_normalization.yaml` metadata) at the same ref — its
+`_status.yaml` is clean (0 known mismatches) and it carries no
+`_negative.yaml`, so all 727 gated rows count. The `_normalization.yaml`
+records the 48 spelling normalizations the corpus re-export attests (the
+space-separated `ASME PTC n` → `ASME PTCn` joins, the `ASME V V n` →
+`ASME V&Vn` fold, the `(SPANISH)-year` → `year (SPANISH)` reorder, the
+`Proposed revision of` → `Revision of` fold and the `…/ASME …` →
+`… /ASME …` space; exporter metadata, not corpus rows).
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -64,6 +74,10 @@ File sha256s at the pinned ref:
   - `_negative.yaml` sha256 33259bc818f41ea3650bdf26565ae8694a34c096ec30c7fadc32f44042b209fd
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `eprint.yaml` sha256 65041d54df527948f3d9b1853ecefaffb96893de2a13113c830ebb37cb5609b1
+- asme:
+  - `_normalization.yaml` sha256 32c6a39d0625c74550004ea8d726527c85c4288d6078db6b1705a4f766389854
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `standard.yaml` sha256 662fc8295b76181f6106e95bc95a0ffae2162a79b776de460c7a80500fe06715
 - bsi:
   - `_debt.yaml` sha256 36c2a617b9111c69e9e5e535d5fc06c93e77c9619ce32d5c070e4fe5fa85ef8c
   - `_negative.yaml` sha256 2b6a70fbe9e00862d6e654b8f2950b905e12796af55fb88134a95b3bb425c9ea
