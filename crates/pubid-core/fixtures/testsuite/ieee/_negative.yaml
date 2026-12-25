@@ -1,0 +1,298 @@
+---
+- id: ieee.neg.base.0001
+  input: 3006HistoricalData-2012 Historical Reliability Data for IEEE 3006 Standards
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0002
+  input: '802.11ba Battery Life Improvement: IEEE Technology Report on Wake-Up Radio'
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0003
+  input: IEEE Approved Draft Std P1234 / D12, Feb 2007
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0004
+  input: IEEE Approved Draft Std P48/ D5.4, Apr 2009
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0005
+  input: IEEE P18/D3, Oct ober 2012
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0006
+  input: IEEE P1815/D11, April 2012 - Approved Draft
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0007
+  input: IEEE P802.1QREVD2.2, July 2014 (Incorporating IEEE 802.1Q-2011, IEEE 802.1Qbe,
+    IEEE 802.1Qbc, IEEE 802.1Qbb-2011, IEEE 802.1Qaz-2011, IEEE 802.1Qbf-2011, IEEE
+    802.1Qbg-2012, IEEE 802.1aq-2012, and IEEE 802.1Q-2011/Cor2-2012)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0008
+  input: IEEE PC57.637/D6.2. March 2014
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0009
+  input: IEEE PC93.4/D14, Sept ember 2011
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0010
+  input: IEEE/IEC P62271-111/PC37.60_D9
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0011
+  input: IEEE No 29-1941 / ASA C77.1-1943 (Reaffirmed 1971)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0012
+  input: IEEE Approved Draft Std C57.12.35/D7, 07
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0013
+  input: IEEE Approved Draft Std PC37.101-2006/Cor 1/D2, 07
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0014
+  input: IEEE PC37.60/IEC 62271-111_D10, February 2012
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0015
+  input: IEEE PC37.60/IEC 62271-111_D6, June 2009
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0016
+  input: NACE SP0XXX-2011/IEEE P1835_D1a, 2011
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0017
+  input: NACE SP0XXX-2011/IEEE P1839_D1a, 2011
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0018
+  input: NACE SP0XXX-2011/IEEE P1839_D2, 2014
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0019
+  input: IEC 62526:2007(E) IEEE 1450.1-2005(E)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0020
+  input: IEEE Unapproved Draft Std PC57.12.31 D4, Sept 2009
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0021
+  input: ISO/IEC/IEEE 8802-3:2017/Amd. 2:2017(E)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0022
+  input: IEC/IEEE P61886-1_FDIS_D3.1, November 2020
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.base.0023
+  input: IEEE PC37.244/D5.0 ,Dec 2012
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0001
+  input: 2017 National Electrical Safety Code(R) (NESC(R)) - Redline
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0002
+  input: IEEE P802.1AE-2018-Rev/Cor1/D1.0, August 2019 (Corrigendum to IEEE Std 802.1AE-2018)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0003
+  input: IEEE PC62.11/D9.0 (Feb 4, 2020) (Revision o f IEEE Std C62.11-2012)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0004
+  input: IEEE Std IEEE Std 1205&
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0005
+  input: IEEE Std P650/D9. Feb 2006
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0006
+  input: IEEE Std P738-2012 Draft 09 (Revision of IEEE Std 738-2006)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0007
+  input: IEEE Std P802.11z_D8.0_Apr2010 (Amendment to IEEE Std 802.11-2007)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0008
+  input: IEEE Std P802.14/D3, R2
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0009
+  input: IEEE Std P802.16-Conformance04/D7
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0010
+  input: IEEE Std P802.16/Conformance04/D6
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0011
+  input: IEEE Std P802.1w/D10/Mar
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0012
+  input: IEEE Std P802.3REVam_D2.2 Part 1/Apr
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0013
+  input: IEEE Std P802.3REVam_D2.2 Part 2/Apr
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0014
+  input: IEEE Std P802.3REVam_D2.2 Part 3/Apr
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0015
+  input: IEEE Std P802.3REVam_D2.2 Part 4/Apr
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0016
+  input: IEEE Std P802.3REVam_D2.2 Part 5/Apr
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0017
+  input: IEEE Std P802.3ap/Draft 3.1
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0018
+  input: IEEE Std P802.3ba/D3.2, Mar2010, (Amendment to IEEE Std 802.3-2005)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0019
+  input: IEEE Std P802/D27/Mar
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0020
+  input: IEEE Std P930/D5-2004/May
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0021
+  input: IEEE Std PC57.106/D5 Dec
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0022
+  input: IEEE Std PC57.106/D6 Oct
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0023
+  input: IEEE Std PC57.19.03/cor1/D2.2
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0024
+  input: IEC 62525-Edition 1.0 - 2007
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0025
+  input: C63.19-2011(Revision of ANSI C63.19-2007) - Redline
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0026
+  input: IEC 62527:2007 (E)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0027
+  input: IEC 62528:2007 (E)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0028
+  input: IEC 62529:2007 (E)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0029
+  input: IEC 62530:2007 (E)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0030
+  input: IEC 62531:2007 (E)
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0031
+  input: IEC 62659 Ed.1, October 2011
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0032
+  input: IEC 62529:2012(E) (IEEE Std 1641-2010
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0033
+  input: IEC 62529:2012(E) (IEEE Std 1641-2010 - Redline
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0034
+  input: PC57-15 D2.0, September 2016
+  expect:
+    error:
+      code: unclassified
+- id: ieee.neg.standard.0035
+  input: AIEE Nos 72 and 73 - 1932
+  expect:
+    error:
+      code: invalid_argument
+- id: ieee.neg.standard.0036
+  input: ISO/IEC 14515-2_2003 IEEE Std 2003.2-1996
+  expect:
+    error:
+      code: unclassified

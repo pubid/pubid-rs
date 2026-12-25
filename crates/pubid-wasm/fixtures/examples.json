@@ -394,6 +394,33 @@
       "urn": "urn:iana:_6tisch"
     }
   ],
+  "ieee": [
+    {
+      "id": "ieee.adopted_standard.0003",
+      "input": "55 IRE 2.S1 (IEEE Std 147)",
+      "urn": "urn:ieee:ire:2.S1:1955"
+    },
+    {
+      "id": "ieee.adopted_standard.0004",
+      "input": "61 IRE 15.S1 (IEEE Std 182)",
+      "urn": "urn:ieee:ire:15.S1:1961"
+    },
+    {
+      "id": "ieee.adopted_standard.0005",
+      "input": "61 IRE 28 S1 (IEEE Std 216)",
+      "urn": "urn:ieee:ire:28 S1:1961"
+    },
+    {
+      "id": "ieee.adopted_standard.0006",
+      "input": "62 IRE 12.S1 (IEEE Std 174)",
+      "urn": "urn:ieee:ire:12.S1:1962"
+    },
+    {
+      "id": "ieee.adopted_standard.0007",
+      "input": "62 IRE 7.S2 (IEEE Std 161)",
+      "urn": "urn:ieee:ire:7.S2:1962"
+    }
+  ],
   "ietf": [
     {
       "id": "ietf.bcp.0001",

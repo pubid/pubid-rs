@@ -255,7 +255,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Thirty-one flavors are ported: `doi` (bootstrap), the
+Thirty-two flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -268,9 +268,12 @@ rounds (`iec` — the scoped port, no corpus gate: its module tests
 carry the gate), `nema`, and the flavor-parity port `iso` (pubid#50:
 the 19-class ISO surface — the document types, the typed-stage draft
 ladder, the supplement chains, the directives and their supplies, the
-bundled `+` face). Measured against the testsuite at the pinned ref —
-every gated case passes except the one api ledger row (below),
-nothing hidden:
+bundled `+` face), and the flavor-parity port `ieee` (pubid#50: the
+23-class IEEE surface — the standards, the project drafts, the
+typed-stage ladder, the supplement chains, the multi-designation
+wrappers, the joint developments and the AIEE/IRE/NESC series).
+Measured against the testsuite at the pinned ref — every gated case
+passes except the one api ledger row (below), nothing hidden:
 
 | flavor | gated cases | parsed | rejected (negatives) | rendered | hashes | urns | deserializes |
 | ------ | ----------: | -----: | -------------------: | -------: | -----: | ---: | -----------: |
@@ -304,7 +307,8 @@ nothing hidden:
 | iala   | 880         | 900    | 6                    | 900      | 880    | 718  | 880          |
 | nema   | 7           | 8      | 0                    | 8        | 7      | 7    | 7            |
 | iso    | 7,652       | 7,858  | 3                    | 7,858    | 7,652  | 7,652| 7,652        |
-| **all**| **49,208**  | 49,755 | 89                   | 49,755   | 49,208 | 49,043 | 49,208   |
+| ieee   | 9,358       | 16,366 | 59                   | 16,363   | 9,358  | 9,358| 9,358        |
+| **all**| **58,566**  | 66,121 | 148                  | 66,118   | 58,566 | 58,401 | 58,566  |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -314,13 +318,18 @@ comparisons against the corpus (a flavor emits no URN where the
 reference emits none — the ccsds language rows the reference's own
 `to_urn` raises on, and the iala slug publications with `to_urn = nil`);
 `deserializes` the `from_hash(to_hash())` round-trips. All ledgers
-except `api` are `clean: true`, so every flavor gates; the api ledger
-documents one known alias mismatch (the slash-combined
+except `api` and `ieee` are `clean: true`, so every flavor gates; the
+api ledger documents one known alias mismatch (the slash-combined
 `API COS 1-07/RP 75` chain), under its ceiling, so the run exits
-green. The embedded artifact suites (the envelopes' own accept/reject
-tests) are green for every vendored envelope.
+green. The `ieee` ledger is dirty at the pinned testsuite ref
+(`clean: false`, 6 documented known mismatches); the port measures
+zero mismatches against the pinned slice (the testsuite's own
+`_status.yaml` documents residual reference divergences the frozen
+corpus no longer shares), under its ceiling, so the run exits green.
+The embedded artifact suites (the envelopes' own accept/reject tests)
+are green for every vendored envelope.
 
-The 30 corpus slices measure 49,208 gated cases; `iec` is ported
+The 31 corpus slices measure 58,566 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe` and the five `_pfs`
 envelopes (`doi_pfs`, `calconnect_pfs`, `cen_pfs`, `etsi_pfs`,
 `bsi_pfs`) carry no conformance ground truth, so their artifacts are

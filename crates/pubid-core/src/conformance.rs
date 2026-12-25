@@ -33,9 +33,9 @@ pub use crate::wmo::WmoKind;
 pub use crate::{
     AmcaIdentifier, AnsiIdentifier, ApiIdentifier, ArxivIdentifier, CcsdsIdentifier, CenIdentifier,
     EcmaIdentifier, EtsiIdentifier, EuIdentifier, EvsIdentifier, GbIdentifier, GostIdentifier,
-    IanaIdentifier, IetfIdentifier, IreIdentifier, IsbnIdentifier, JisIdentifier, NescIdentifier,
-    OasisIdentifier, OgcIdentifier, PlateauIdentifier, UnIdentifier, W3cIdentifier, WmoIdentifier,
-    XsfIdentifier,
+    IanaIdentifier, IeeeIdentifier, IetfIdentifier, IreIdentifier, IsbnIdentifier, JisIdentifier,
+    NescIdentifier, OasisIdentifier, OgcIdentifier, PlateauIdentifier, UnIdentifier, W3cIdentifier,
+    WmoIdentifier, XsfIdentifier,
 };
 
 // ---------------------------------------------------------------------------
@@ -121,6 +121,10 @@ pub enum Identifier {
     Iso(crate::iso::IsoIdentifier),
     /// A NEMA identifier (the single `pubid:nema:standard` leaf).
     Nema(crate::nema::NemaIdentifier),
+    /// An IEEE identifier (the 23-class surface: the standards, the
+    /// project drafts, the supplements, the multi-designation wrappers,
+    /// the joint developments and the AIEE/IRE/NESC historical series).
+    Ieee(crate::ieee::IeeeIdentifier),
 }
 
 impl Identifier {
@@ -158,6 +162,7 @@ impl Identifier {
             Identifier::Iec(id) => id.to_hash(),
             Identifier::Iso(id) => id.to_hash(),
             Identifier::Nema(id) => id.to_hash(),
+            Identifier::Ieee(id) => id.to_hash(),
         }
     }
 
@@ -195,6 +200,7 @@ impl Identifier {
             Identifier::Iec(id) => id.to_human(),
             Identifier::Iso(id) => id.to_human(),
             Identifier::Nema(id) => id.to_human(),
+            Identifier::Ieee(id) => id.to_human(),
         }
     }
 
@@ -232,6 +238,7 @@ impl Identifier {
             Identifier::Iec(id) => Some(id.to_urn()),
             Identifier::Iso(id) => Some(id.to_urn()),
             Identifier::Nema(id) => Some(id.to_urn()),
+            Identifier::Ieee(id) => Some(id.to_urn()),
         }
     }
 
@@ -317,6 +324,9 @@ impl Identifier {
             _ if kind.starts_with(NescKind::KIND_PREFIX) => {
                 Ok(Identifier::Nesc(NescIdentifier::from_hash(hash)?))
             }
+            _ if kind.starts_with(crate::ieee::IeeeKind::KIND_PREFIX) => Ok(Identifier::Ieee(
+                crate::ieee::IeeeIdentifier::from_hash(hash)?,
+            )),
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -400,6 +410,7 @@ flavor_impls!(
     "iec" => IecImpl, Iec, crate::iec::IecIdentifier,
     "iso" => IsoImpl, Iso, crate::iso::IsoIdentifier,
     "nema" => NemaImpl, Nema, crate::nema::NemaIdentifier,
+    "ieee" => IeeeImpl, Ieee, crate::ieee::IeeeIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -733,6 +744,30 @@ vendored_corpora!(
     "nema" => [
         ("standard.yaml", NEMA_STANDARD),
         ("_status.yaml", NEMA_STATUS),
+    ],
+    "ieee" => [
+        ("adopted_standard.yaml", IEEE_ADOPTED_STANDARD),
+        ("aiee.yaml", IEEE_AIEE),
+        ("amendment.yaml", IEEE_AMENDMENT),
+        ("conformance_identifier.yaml", IEEE_CONFORMANCE_IDENTIFIER),
+        ("corrigendum.yaml", IEEE_CORRIGENDUM),
+        ("csa_dual_published.yaml", IEEE_CSA_DUAL_PUBLISHED),
+        ("dual_published.yaml", IEEE_DUAL_PUBLISHED),
+        ("iec_ieee_copublished.yaml", IEEE_IEC_IEEE_COPUBLISHED),
+        ("interpretation_identifier.yaml", IEEE_INTERPRETATION_IDENTIFIER),
+        ("ire.yaml", IEEE_IRE),
+        ("joint_development.yaml", IEEE_JOINT_DEVELOPMENT),
+        ("multi_numbered_identifier.yaml", IEEE_MULTI_NUMBERED_IDENTIFIER),
+        ("nesc_edition.yaml", IEEE_NESC_EDITION),
+        ("nesc_handbook.yaml", IEEE_NESC_HANDBOOK),
+        ("nesc_preprint.yaml", IEEE_NESC_PREPRINT),
+        ("nesc_redline.yaml", IEEE_NESC_REDLINE),
+        ("nesc_standard.yaml", IEEE_NESC_STANDARD),
+        ("project_draft_identifier.yaml", IEEE_PROJECT_DRAFT_IDENTIFIER),
+        ("si_standard.yaml", IEEE_SI_STANDARD),
+        ("standard.yaml", IEEE_STANDARD),
+        ("_negative.yaml", IEEE_NEGATIVE),
+        ("_status.yaml", IEEE_STATUS),
     ],
 );
 

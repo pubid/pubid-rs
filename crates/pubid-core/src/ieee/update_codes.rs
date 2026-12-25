@@ -1,0 +1,221 @@
+//! The IEEE pre-parse update codes (`data/ieee/update_codes.yaml`).
+//!
+//! Port of pubid-ts `flavors/ieee/update_codes.ts`: the plain keys are
+//! anchored full-string substitutions (an exact match rewrites the whole
+//! line), the patterned keys are global regex rewrites. Applied BEFORE
+//! the parser's cleaning stages, in table order (a rewrite may feed a
+//! later rule).
+
+use std::sync::LazyLock;
+
+use regex::Regex;
+
+/// The plain (anchored) substitutions, in table order.
+const PLAIN_CODES: &[(&str, &str)] = &[
+    ("IEEE Unapproved Draft Std PC37.110/D911Oct 07", "IEEE Unapproved Draft Std PC37.110/D711, Oct 07"),
+    ("IEEE Unapproved Draft Std P15289, 06", "IEEE Unapproved Draft Std P15289/D6"),
+    ("IEEE C57.139/D14June 2010", "IEEE C57.139/D14, June 2010"),
+    ("IEEE P1653.5/D7d1 November, 2019", "IEEE P1653.5/D7.1 November, 2019"),
+    ("IEEE P1017/D062012", "P1017/D062012, Jun 2012"),
+    ("IEEP62.42.1/D3, October 2014", "IEEE P62.42.1/D3, October 2014"),
+    ("IEEE P802.11ajD8.0, August 2017", "IEEE P802.11aj/D8.0, August 2017"),
+    ("IEEE P802.11ajD9.0, November 2017", "IEEE P802.11aj/D9.0, November 2017"),
+    ("IEC 62529:2012(E) (IEEE Std 1641-2010", "IEC 62529:2012(E) (IEEE Std 1641-2010)"),
+    ("IEC 62529:2012(E) (IEEE Std 1641-2010 - Redline", "IEC 62529:2012(E) (IEEE Std 1641-2010) - Redline"),
+    ("IEEE IEEE P1453/D3, June 2011", "IEEE P1453/D3, June 2011"),
+    ("AIEE No 1E -1957", "AIEE No 1E-1957"),
+    ("A.I.E.E. No. 15 May-1928", "AIEE No 15-192805"),
+    ("AIEE No 45 -1951", "AIEE No 45-1951"),
+    ("AIEE No. 2-June 1929", "AIEE No 2-192906"),
+    ("AIEE No. 25-1952 (Supercedes AIEE No. 25-1945)", "AIEE No 25-1952 (Supercedes AIEE No. 25-1945)"),
+    ("AIEE No.1-1962 (Supersedes June 1957 issue)", "AIEE No 1-1962 (Supersedes AIEE No 1-195706)"),
+    ("AIEE Nos 72 and 73 - 1932", "AIEE No 72-1932 and AIEE No 73-1932"),
+    ("EEE Std 1671.1-2017 (Revision of IEEE Std 1671.1&amp;#8208;2009)", "IEEE Std 1671.1-2017 (Revision of IEEE Std 1671.1-2009)"),
+    ("EEE Std 1671.1-2017 (Revision of IEEE Std 1671.1-2009)", "IEEE Std 1671.1-2017 (Revision of IEEE Std 1671.1-2009)"),
+    ("EEE Std 488.2-1992", "IEEE Std 488.2-1992"),
+    ("EEE Std 802.3br-2016 (Amendment to IEEE Std 802.3-2015 as amended by IEEE St802.3bw-2015, IEEE Std 802.3by-2016, IEEE Std 802.3bq-2016, and IEEE Std 802.3bp-2016)", "IEEE Std 802.3br-2016 (Amendment to IEEE Std 802.3-2015 as amended by IEEE Std 802.3bw-2015, IEEE Std 802.3by-2016, IEEE Std 802.3bq-2016, and IEEE Std 802.3bp-2016)"),
+    ("IEEE Std 336-2010 (Revision of EEE Std 336-2005)", "IEEE Std 336-2010 (Revision of IEEE Std 336-2005)"),
+    ("IEEE Std 356-2020 (Revision of IEEE Std 356?2010)", "IEEE Std 356-2020 (Revision of IEEE Std 356-2010)"),
+    ("IEEE Std 356-2020 (Revision of IEEE Std 356?2010) - Redline", "IEEE Std 356-2020 (Revision of IEEE Std 356-2010) - Redline"),
+    ("IEEE Std Std 1139-2008", "IEEE Std 1139-2008"),
+    ("IEEE/ ASTM SI 10-2010 (Revision of IEEE/ASTM SI 10-2002)", "IEEE/ASTM SI 10-2010 (Revision of IEEE/ASTM SI 10-2002)"),
+    ("IEEE Std 24748-3:2012", "IEEE 24748-3:2012"),
+    ("ISO/IEC/IEEE P24765/D3:2017", "ISO/IEC/IEEE P24765:2017/D3"),
+    ("ISO/IEC/IEEE FDIS P24765 FDIS, October 2016", "ISO/IEC/IEEE FDIS P24765, October 2016"),
+    ("ISO/IEC/IEEE P15289 FDIS, February 2019", "ISO/IEC/IEEE FDIS P15289, February 2019"),
+    ("ISO/IEC/IEEE P26515 FDIS, May 2018", "ISO/IEC/IEEE FDIS P26515, May 2018"),
+    ("IEC/IEEE P60214-2, FDIS 2018", "IEC/IEEE FDIS P60214-2-2018(E)"),
+    ("IEC/IEEE P62582-6, FDIS 2018", "IEC/IEEE FDIS P62582-6-2018(E)"),
+    ("ISO/IEC DIS P26511.2, May 2017", "ISO/IEC DIS 26511.2:2017"),
+    ("ISO/IEC/IEEE P90003_FDIS, August 2018", "ISO/IEC/IEEE FDIS P90003, August 2018"),
+    ("ISO/IEC/IEEE&#xA0;P29119-1/FDIS, September 2021", "ISO/IEC/IEEE FDIS P29119-1, September 2021"),
+    ("ISO/IEC/IEEE/ P12207-2/D3_FDIS, July 2020", "ISO/IEC/IEEE FDIS P12207-2/D3, July 2020"),
+    ("ISO/IEC/IEEE/ P21841/FDIS, April 2019", "ISO/IEC/IEEE FDIS P21841, April 2019"),
+    ("ISO/IEC/IEEE/ P24748-3/DIS, August 2019", "ISO/IEC/IEEE DIS P24748-3, August 2019"),
+    ("IEEE Std 1018-2013 (Revison of IEEE Std 1018-2004)", "IEEE Std 1018-2013 (Revision of IEEE Std 1018-2004)"),
+    ("IEEE Std 1018-2013 (Revison of IEEE Std 1018-2004) - Redline", "IEEE Std 1018-2013 (Revision of IEEE Std 1018-2004) - Redline"),
+    ("IEEE SId 342-1973 (ANSI C37.0731-1973)", "IEEE Std 342-1973 (ANSI C37.0731-1973)"),
+    ("P1484.12.3/D1, September2019", "IEEE P1484.12.3/D1, September 2019"),
+    ("P1073.1.3.4/D3.0", "IEEE P1073.1.3.4/D3.0"),
+    ("P1936.1, 2020", "IEEE P1936.1, January 2020"),
+    ("P20000-2, D1 December 2012", "IEEE P20000-2/D1, December 2012"),
+    ("ISO/IEC/IEEE 8802-22.2:2015/Amd.2:2017(E)", "ISO/IEC/IEEE 8802-22:2015/Amd.2:2017(E)"),
+    ("IEEE 1070-1995", "IEEE No 1070-1995"),
+    ("IEEE 278-1967", "IEEE No 278-1967"),
+    ("IEEE 730-1989", "IEEE No 730-1989"),
+    ("IEEE 751-1991", "IEEE No 751-1991"),
+    ("IEEE 1023-2020 (Revision of IEEE Std 1023-2004)", "IEEE No 1023-2020 (Revision of IEEE Std 1023-2004)"),
+    ("IEEE P90003-2014, April 2015", "IEEE P90003, April 2015"),
+    ("IEC/IEEE P61886-1_D2_May2020", "IEC/IEEE P61886-1_D2, May 2020"),
+    ("IEEE Unapproved P1076.1/D-3.3-07-Feb20", "IEEE Unapproved P1076.1/D-3.3-2007-02"),
+    ("IEEE Unapproved P11073.10407/D-09-08-Sep20", "IEEE Unapproved P11073.10407/D-09-2008-09"),
+    ("IEEE Unapproved P1597.2/D-7.1-09-Oct20", "IEEE Unapproved P1597.2/D7.1-2009-10"),
+    ("IEEE Unapproved P7.4.3.2/D-3-2010-01", "IEEE Unapproved P7-4.3.2/D-3-2010-01"),
+    ("IEEE Unapproved P802.11k/D-13.0_Mar-08-20", "IEEE Unapproved P802.11k/D-13.0-2008-03"),
+    ("IEEE Unapproved P802.16g/D-8-07-Feb20", "IEEE Unapproved P802.16g/D-8-2007-02"),
+    ("IEEE Unapproved P802.1ah/D-4.-2008-02", "IEEE Unapproved P802.1ah/D-4-2008-02"),
+    ("IEEE Unapproved P802.20.2/D-2.0-09-Oct20", "IEEE Unapproved P802.20.2/D-2.0-2009-10"),
+    ("IEEE Unapproved P802.3/D-D1.1/Cor1-2009", "IEEE Unapproved P802.3/D1.1/Cor1-2009"),
+    ("IEEE Unapproved Std PC57.129_D9, Mar07", "IEEE Unapproved Std PC57.129_D9, Mar 07"),
+    ("IEEE Unapproved Draft Std PC62.21_D3, Sep07", "IEEE Unapproved Draft Std PC62.21_D3, Sep 07"),
+    ("IEEE Unapproved Draft Std P2600.2/D41b, Jan09", "IEEE Unapproved Draft Std P2600.2/D41b, Jan 09"),
+    ("IEEE Active Unapproved Draft Std IEEE PC37.06/D8.3, July 2007", "IEEE Active Unapproved Draft Std PC37.06/D8.3, July 2007"),
+    ("IEEE Unapproved Draft Std PC57.21/D14, Dec. 2007", "IEEE Unapproved Draft Std PC57.21/D14, Dec 2007"),
+    ("IEEE Unapproved Draft Std P802.1AB/REVD2.2, Dec 2007", "IEEE Unapproved Draft Std P802.1AB/D2.2, Dec 2007"),
+    ("IEEE Unapproved Draft Std PC37.301/D3 R1, Feb 2008", "IEEE Unapproved Draft Std PC37.301/D3.1, Feb 2008"),
+    ("IEEE Unapproved Draft Std PC37.27/D16_Dec 2007", "IEEE Unapproved Draft Std PC37.27/D16, Dec 2007"),
+    ("IEEE Unapproved Draft Std PC37.13 / D21, Dec 2007", "IEEE Unapproved Draft Std PC37.13/D21, Dec 2007"),
+    ("IEEE Unapproved Draft Std P802.1ah/D4., Feb 2008", "IEEE Unapproved Draft Std P802.1ah/D4, Feb 2008"),
+    ("IEEE Unapproved Draft Std P802.11k_D13.0_Mar 2008", "IEEE Unapproved Draft Std P802.11k_D13.0, Mar 2008"),
+    ("IEEE Unapproved Draft Std P1776/D9b, Feb. 2008", "IEEE Unapproved Draft Std P1776/D9b, Feb 2008"),
+    ("IEEE Unapproved Draft Std PC62.21-2003-Cor_1/D5, Mar 2008", "IEEE Unapproved Draft Std PC62.21-2003-Cor1/D5, Mar 2008"),
+    ("IEEE Unapproved Draft Std P1003.1 Draft 5.1, May 2008", "IEEE Unapproved Draft Std P1003.1/D5.1, May 2008"),
+    ("IEEE Unapproved Draft Std P802-1Qay/D5-0, Jan 09", "IEEE Unapproved Draft Std P802-1Qay/D5.0, Jan 09"),
+    ("IEEE Unapproved Draft Std P1775/1.9.7, Mar 2009", "IEEE Unapproved Draft Std P1775/D1.9.7, Mar 2009"),
+    ("IEEE Unapproved Draft Std P1044/D00005, Aug-2009", "IEEE Unapproved Draft Std P1044/D5, Aug 2009"),
+    ("IEEE Unapproved Draft Std P1584b/ D2, Jul 2009", "IEEE Unapproved Draft Std P1584b/D2, Jul 2009"),
+    ("IEEE Unapproved Draft Std P11073-10421, D6, Oct 2009", "IEEE Unapproved Draft Std P11073-10421/D6, Oct 2009"),
+    ("IEEE Unapproved Draft Std PC37.13.1a/D3. Nov 2009", "IEEE Unapproved Draft Std PC37.13.1a/D3, Nov 2009"),
+    ("IEEE Unapproved Draft Std PC37.082_IEC62271-113/D2, Jan 2010", "IEEE Unapproved Draft Std PC37.082/D2, Jan 2010 (IEC 62271-113)"),
+    ("IEEE Unapproved Draft Std PC37.20.7-2001 Cor 1/D3, Aug 2009", "IEEE Unapproved Draft Std PC37.20.7-2001/Cor 1/D3, Aug 2009"),
+    ("IEEE Unapproved Draft Std PC37.20.7-2007 Cor 1/D4", "IEEE Unapproved Draft Std PC37.20.7-2007/Cor 1/D4"),
+    ("IEEE Unapproved Draft Std P802.3-2008 (P802.3bb)/Cor 1/D1.1, Jan 2009", "IEEE Unapproved Draft Std P802.3-2008/Cor 1/D1.1, Jan 2009 (IEEE P802.3bb)"),
+    ("IEEE Unapproved Draft Std P802.3-2008 (P802.3bb)/Cor 1/D2.0, Jul 2009", "IEEE Unapproved Draft Std P802.3-2008/Cor 1/D2.0, Jul 2009 (IEEE P802.3bb)"),
+    ("IEEE Unapproved Draft Std P16326:2008/CD2, Sep 2008", "IEEE P16326:2008/CD2, Sep 2008"),
+    ("IEEE Unapproved Draft Std 16326:2009", "IEEE 16326:2009"),
+    ("Unapproved Draft Std ISO/IEC FDIS 15288:2007(E) IEEE P15288/D3", "IEEE Unapproved Draft Std P15288/D3 (ISO/IEC FDIS 15288:2007(E))"),
+    ("IEEE Unapproved Draft Std P1635/ASHRAE 21_D4, Jan 2010", "IEEE Unapproved Draft Std P1635/D4, January 2010 (ASHRAE 21)"),
+    ("IEC/IEEE 62582-1:2011 Edition 1.0 2011-08", "IEC/IEEE 62582-1-2011 Edition 1.0 2011-08"),
+    ("ISO/IEC/IEEE CD P26513/D1, August 2015", "ISO/IEC/IEEE P26513/D1, August 2015"),
+    ("IEEE Std P1073.1.3.4/D3.0", "IEEE Std P11073.00101"),
+    ("IEEE P802.1Qbu/03.0, July 2015", "IEEE P802.1Qbu/D-3.0-2015"),
+    ("IEC/IEEE P62271-37-013:2015 D13.4", "IEC/IEEE P62271.37-013/D-13.4-2015"),
+    ("ISO/IEC/IEEE DIS P42020:201x(E), June 2017", "ISO/IEC/IEEE DIS P42020-2017-06"),
+    ("ISO/IEC/IEEE DIS P16326/201x, December 2018", "ISO/IEC/IEEE DIS P16326-2018-12"),
+    ("ISO/IEC/IEEE/P21839, 2019(E)", "ISO/IEC/IEEE P21839-2019"),
+    ("ISO/IEC/IEEE CD2 P12207-2: 201x(E), February 2019", "ISO/IEC/IEEE CD2 P12207.2-2019-02"),
+    ("ISO/IEC/IEEE P42010.WD4:2019(E)", "ISO/IEC/IEEE P42010.2019/D4"),
+    ("ISO/IEC/IEEE/P16085_DIS, March 2020", "ISO/IEC/IEEE DIS P16085-2020-03"),
+    ("ANSI/IEEE Std: Outdoor Apparatus Bushings", "ANSI/IEEE Std 21-1976-11"),
+    ("Draft National Electrical Safety Code, January 2016", "IEEE PC2-2016-01"),
+    ("International Standard ISO/IEC 8802-9: 1996(E) ANSI/IEEE Std 802.9, 1996 Edition", "ISO/IEC 8802-9:1996(E); ANSI/IEEE Std 802.9, 1996 Edition"),
+    ("ISO/IEC13210: 1994 (E) ANSI/IEEE Std 1003.3-1991", "ISO/IEC 13210:1994 (E); ANSI/IEEE Std 1003.3-1991"),
+    ("J-STD-016-1995", "IEEE 016-1995"),
+    ("Nuclear EQ Sourcebook and Supplement", "IEEE 7438946"),
+    ("PC37.30.2/D043 Rev 18, May 2015", "IEEE PC37.30.2/D-043/R-18-2015"),
+    ("IEEE/IEC P62582 CD2 proposal, May 2017", "IEEE/IEC CD2 P62582-2017-05"),
+    ("ISO/IEC/IEEE P16326:201x WD.4a, July 2017", "ISO/IEC/IEEE P16326:2017/D=WD.4a"),
+    ("ISO/IEC/IEEE CD.1 P21839, October 2017", "ISO/IEC/IEEE CD1 P21839-2017-10"),
+    ("ISO/IEC/IEEE P16326:201x WD5, December 2017", "ISO/IEC/IEEE P16326:2017/D=WD.5"),
+    ("IEEE/ISO/IEC P42010.CD1-V1.0, April 2020", "IEEE/ISO/IEC CD1 P42010-2020-04"),
+    ("Unapproved Draft Std ISO/IEC FDIS 15288:2007(E) IEEE P15288/D3,", "ISO/IEC/IEEE FDIS Std P15288/D-3-2007"),
+    ("IS0/IEC/IEEE 8802-11:2012/Amd.5:2015(E) (Adoption of IEEE Std 802.11af-2014)", "ISO/IEC/IEEE 802.11/Amd5-2012"),
+    ("IEEE Approved Std P1609.3/D-23.pdf-2007-02", "IEEE Approved Std P1609.3/D23, 02 2007"),
+    ("IEEE P3004.5/D-6.2.", "IEEE P3004.5/D6.2"),
+    ("IEEE P730/D-0.16.-2025", "IEEE P730/D0.16-2025"),
+    ("IEEE PC37.107/D-4.-2023-11", "IEEE PC37.107/D4, 11 2023"),
+    ("IEEE PC37.113/D-8.0.-2015-08", "IEEE PC37.113/D8.0, 08 2015"),
+    ("IEEE PC37.98/D-5.1D-2013", "IEEE PC37.98/D5.1D-2013"),
+    ("IEEE PC57.637/D-6.2.-2014-03", "IEEE PC57.637/D6.2, 03 2014"),
+    ("IEEE Std P650/D-9.-2006", "IEEE Std P650/D9-2006"),
+    ("IEC/IEEE P63198.2775/D-6.1_CDV_March-2022", "IEC/IEEE CDV P63198.2775/D6.1, March 2022"),
+    ("IEEE 3.Rev.B/D-4.0-2023-01", "IEEE P3/D4.0, 01 2023"),
+    ("IEEE 3.Rev.B/D-5.0-2023-03", "IEEE P3/D5.0, 03 2023"),
+    ("IEEE P1003.1/D-5/Cor1-201x-2012-04", "IEEE P1003.1/Cor 1/D5, 04 2012"),
+    ("IEEE P1003.1/D-5/Cor1-201x-2012-08", "IEEE P1003.1/Cor 1/D5, 08 2012"),
+    ("IEEE P1127/D-4.1_July-2023", "IEEE P1127/D4.1, July 2023"),
+    ("IEEE P2660_1/D-2-2020-06", "IEEE P2660.1/D2, 06 2020"),
+    ("IEEE P802.1AE/D-1.0/R-/Cor1", "IEEE P802.1AE/Cor 1/D1.0"),
+    ("IEEE P802.1AE_Rev/D-1.2-2018", "IEEE P802.1AE/D1.2-2018"),
+    ("IEEE P802.1AE_Rev/D-1.3-2018", "IEEE P802.1AE/D1.3-2018"),
+    ("IEEE Unapproved Std P802.16Rev2/D-9-2009-01", "IEEE Unapproved Std P802.16Rev2/D9-2009"),
+    ("IEEE Unapproved Std P802.1X_REV/D-4.5-2009", "IEEE Unapproved Std P802.1X/D4.5-2009"),
+    ("IEEE Unapproved Std PC37.91/D-8-2007-20", "IEEE Unapproved Std PC37.91/D8-2007"),
+    ("IEEEE P1243/D-3-2023-02", "IEEE P1243/D3, 02 2023"),
+    ("ISO/IEC/IEEE FDIS P15289./E-3/D-2-2016", "ISO/IEC/IEEE FDIS P15289-2016/D2"),
+    ("ISO/IEC/IEEE P24641/D-2_CD-2020", "ISO/IEC/IEEE CD P24641-2020/D2"),
+    ("ISO/IEC/IEEE P24641/D-3_CD2", "ISO/IEC/IEEE CD2 P24641/D3"),
+    ("ISO/IEC/IEEE P24748.3/D-3_FDIS-2020", "ISO/IEC/IEEE FDIS P24748.3-2020/D3"),
+    ("ISO/IEC/IEEE/ P12207.2/D-3_FDIS-2020", "ISO/IEC/IEEE FDIS P12207.2-2020/D3"),
+    ("ISO/IEC/IEEE/ P24748.3/D-IS-2019", "ISO/IEC/IEEE DIS P24748.3-2019"),
+    ("P1635/D10/ASHARE 21/D-10-2016", "IEEE P1635/D10-2016"),
+];
+
+/// The patterned rewrites, in table order: the pattern and its
+/// replacement (Ruby `\\1` backrefs map to the regex crate's `$1`).
+const PATTERN_CODES: &[(&str, &str)] = &[
+    (
+        "\\b(ISO ?\\/ ?IEC ?\\/ ?IEEE|IEC ?\\/ ?IEEE) (P\\d+)_D(\\d+), ([A-Z][a-z]+.?) (\\d{4})\\b",
+        "$1 $2/D$3, $4, $5",
+    ),
+    (
+        "\\b(ISO ?\\/ ?IEC ?\\/ ?IEEE|IEC ?\\/ ?IEEE) (P\\d+)_D(\\d+)\\b",
+        "$1 $2/D$3",
+    ),
+    (", (\\w{3,4})(\\d{4,4})$", ", $1 $2"),
+    ("C37.0I0d-1984", "C37.010d-1984"),
+    ("\\bSept\\b", "Sep"),
+    ("\\bFeburary\\b", "Feb"),
+    ("\\bNovemer\\b", "Nov"),
+    ("\\bOctobor\\b", "Oct"),
+    ("\\bJanurary\\b", "Jan"),
+    ("\\bjanuary\\b", "January"),
+    ("\\bfebruary\\b", "February"),
+    ("\\bmarch\\b", "March"),
+    ("\\bapril\\b", "April"),
+    ("\\bjune\\b", "June"),
+    ("\\bjuly\\b", "July"),
+    ("\\baugust\\b", "August"),
+    ("\\bseptember\\b", "September"),
+    ("\\boctober\\b", "October"),
+    ("\\bnovember\\b", "November"),
+    ("\\bdecember\\b", "December"),
+];
+
+/// The compiled patterned rewrites (compiled once, in table order).
+fn compiled_patterns() -> &'static Vec<Regex> {
+    static PATTERNS: LazyLock<Vec<Regex>> = LazyLock::new(|| {
+        PATTERN_CODES
+            .iter()
+            .map(|(pattern, _)| Regex::new(pattern).expect("a valid update-codes pattern"))
+            .collect()
+    });
+    &PATTERNS
+}
+
+/// `applyUpdateCodes(input)`: the table, in order.
+pub fn apply_update_codes(input: &str) -> String {
+    let mut code = input.to_string();
+    for (plain, replacement) in PLAIN_CODES {
+        if code == *plain {
+            code = (*replacement).to_string();
+        }
+    }
+    for (regex, (_, replacement)) in compiled_patterns().iter().zip(PATTERN_CODES) {
+        let rewritten = regex.replace_all(&code, *replacement);
+        if rewritten != code {
+            code = rewritten.into_owned();
+        }
+    }
+    code
+}

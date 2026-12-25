@@ -1,0 +1,72 @@
+---
+- id: ieee.interpretation_identifier.4762
+  identifier:
+    _type: pubid:ieee:interpretation-identifier
+    year: '1992'
+    base:
+      _type: pubid:ieee:standard
+      number: '1003'
+      year: '1988'
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 1003.1-1988/INT-1992
+    urn: urn:ieee:ieee:interpretation:1003.1:1992
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1003.1-1988/INT, 1992 Edition
+    style: v3
+- id: ieee.interpretation_identifier.4779
+  identifier:
+    _type: pubid:ieee:interpretation-identifier
+    year: '1994'
+    base:
+      _type: pubid:ieee:standard
+      number: '1003'
+      year: '1992'
+      parts:
+      - '2'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 1003.2-1992/INT-1994
+    urn: urn:ieee:ieee:interpretation:1003.2:1994
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1003.2-1992/INT, Dec. 1994 Ed.
+    style: v3
+  - spelling: IEEE Std 1003.2-1992/INT, March 1994 Edition
+    style: v3
+- id: ieee.interpretation_identifier.4785
+  identifier:
+    _type: pubid:ieee:interpretation-identifier
+    year: '1994'
+    base:
+      _type: pubid:ieee:standard
+      number: '1003'
+      year: '1992'
+      parts:
+      - '5'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 1003.5-1992/INT-1994
+    urn: urn:ieee:ieee:interpretation:1003.5:1994
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1003.5-1992/INT Mar 1994
+    style: v3
+- id: ieee.interpretation_identifier.4946
+  identifier:
+    _type: pubid:ieee:interpretation-identifier
+    year: '1991'
+    base:
+      _type: pubid:ieee:standard
+      number: '1076'
+      stage: Std
+  representations:
+    human: IEEE Std 1076/INT-1991
+    urn: urn:ieee:ieee:interpretation:1076:1991
+  style: v3

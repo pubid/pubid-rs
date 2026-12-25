@@ -1,0 +1,5075 @@
+---
+- id: ieee.corrigendum.0338
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2019'
+    base:
+      _type: pubid:ieee:standard
+      number: '63'
+      publisher: ANSI
+      year: '2017'
+      prefix: C
+      parts:
+      - '5'
+      separator: "."
+      stage: Std
+  representations:
+    human: ANSI C63.5-2017/Cor. 1-2019
+    urn: urn:ieee:ansi:2019
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI C63.5-2017/Cor 1-2019 (Corrigendum to ANSI C63.5-2017)
+    style: v3
+- id: ieee.corrigendum.0963
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '1015'
+      draft_status: Approved
+      draft: D1, Jan 2007
+      prefix: P
+      stage: D1
+  representations:
+    human: IEEE Approved P1015/D1, Jan 2007/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Approved Std P1015_Cor 1/D1, Jan 2007
+    style: v3
+- id: ieee.corrigendum.0964
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      year: '2006'
+      draft_status: Approved
+      draft: D2, 2007
+      prefix: P
+      parts:
+      - '101'
+      separator: "."
+      stage: D2
+  representations:
+    human: IEEE Approved PC37.101-2006/D2, 2007/Cor. 1
+    urn: urn:ieee:ieee:2006
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Approved Draft Std PC37.101-2006/Cor 1/D2, 2007
+    style: v3
+- id: ieee.corrigendum.0966
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      year: '1999'
+      draft_status: Approved
+      draft: D7.2, Nov 2006
+      prefix: P
+      parts:
+      - '09'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Approved Std PC37.09-1999/D7.2, Nov 2006/Cor. 1
+    urn: urn:ieee:ieee:1999
+  style: v3
+- id: ieee.corrigendum.0967
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      year: '1999'
+      draft_status: Approved
+      draft: D7.2-2006-11
+      prefix: P
+      parts:
+      - '09'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Approved Std PC37.09-1999/D7.2-2006-11/Cor. 1
+    urn: urn:ieee:ieee:1999
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Approved Std PC37.09-1999/Cor 1/D7.2, Nov 2006
+    style: v3
+- id: ieee.corrigendum.1131
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '1815'
+      year: '2015'
+      draft: D3.0-2016-07
+      prefix: P
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Draft P1815.1-2015/D3.0-2016-07/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: P1815.1-2015/Cor 1/D3.0, July 2016
+    style: v3
+- id: ieee.corrigendum.1259
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2014'
+      draft: D0.5 Apr 27 2016
+      prefix: P
+      parts:
+      - 1AX
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Draft P802.1AX-2014/D0.5 Apr 27 2016/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: P802.1AX-2014_Cor 1/D0.5 April 27, 2016
+    style: v3
+- id: ieee.corrigendum.1279
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2015'
+      draft: D2.0, Dec 2016
+      prefix: P
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Draft P802.3-2015/D2.0, Dec, 2016/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: P802.3-2015_Cor 1/D2.0, December 2016
+    style: v3
+- id: ieee.corrigendum.1334
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      year: '1999'
+      draft: D7.2-2006-11
+      prefix: P
+      parts:
+      - '09'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Draft PC37.09-1999/D7.2-2006-11/Cor. 1
+    urn: urn:ieee:ieee:1999
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Draft Std PC37.09-1999/Cor 1/D7.2, Nov 2006
+    style: v3
+- id: ieee.corrigendum.1335
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      draft: D1.3, Nov 2020
+      prefix: P
+      parts:
+      - '09'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Draft PC37.09/D1.3, Nov, 2020/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC37.09_Cor 1/D1.3, November 2020
+    style: v3
+- id: ieee.corrigendum.1471
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      draft: D1.2-2018-10
+      prefix: P
+      parts:
+      - '24'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Draft PC37.24/D1.2-2018-10/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC37.24/Cor 1/D1.2, October 2018
+    style: v3
+- id: ieee.corrigendum.1473
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      draft: D2.0-2018-12
+      prefix: P
+      parts:
+      - '24'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Draft PC37.24/D2.0-2018-12/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC37.24/Cor 1/D2.0, December 2018
+    style: v3
+- id: ieee.corrigendum.1588
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C57
+      year: '2015'
+      draft: D3.1-2016-09
+      prefix: P
+      parts:
+      - '12'
+      - '90'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Draft PC57.12.90-2015/D3.1-2016-09/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC57.12.90-2015/Cor 1/D3.1, September 2016
+    style: v3
+- id: ieee.corrigendum.1653
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C57
+      year: '2015'
+      draft: D1.1-2016-07
+      prefix: P
+      parts:
+      - '163'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Draft PC57.163-2015/D1.1-2016-07/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC57.163-2015/Cor 1/D1.1, July 2016
+    style: v3
+- id: ieee.corrigendum.1740
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1003'
+      type: P
+      year: '2008'
+      draft: D3-2016-01
+      parts:
+      - '1'
+      separator: "."
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P1003.1-2008/D3-2016-01/Cor. 2
+    urn: urn:ieee:ieee:2008
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1003.1-2008/Cor 2/D3, January 2016
+    style: v3
+- id: ieee.corrigendum.1741
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1003'
+      type: P
+      year: '2008'
+      draft: D4-2016-05
+      parts:
+      - '1'
+      separator: "."
+      project_marker: true
+      stage: D4
+  representations:
+    human: IEEE P1003.1-2008/D4-2016-05/Cor. 2
+    urn: urn:ieee:ieee:2008
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1003.1-2008/Cor 2/D4, May 2016
+    style: v3
+- id: ieee.corrigendum.1742
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: 201x
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1003'
+      type: P
+      year: '2008'
+      draft: D5-2012-04
+      parts:
+      - '1'
+      separator: "."
+      project_marker: true
+      stage: D4
+  representations:
+    human: IEEE P1003.1-2008/D5-2012-04/Cor. 1-201x
+    urn: urn:ieee:ieee:201x
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1003.1-2008/Cor 1-201x/D5, April 2012
+    style: v3
+- id: ieee.corrigendum.1743
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: 201x
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1003'
+      type: P
+      year: '2008'
+      draft: D5-2012-08
+      parts:
+      - '1'
+      separator: "."
+      project_marker: true
+      stage: D4
+  representations:
+    human: IEEE P1003.1-2008/D5-2012-08/Cor. 1-201x
+    urn: urn:ieee:ieee:201x
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1003.1-2008/Cor 1-201x/D5, August 2012
+    style: v3
+- id: ieee.corrigendum.1898
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2011'
+      parts:
+      - '10418'
+      separator: "-"
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P11073-10418-2011/Cor. 1
+    urn: urn:ieee:ieee:2011
+  style: v3
+- id: ieee.corrigendum.1899
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2011'
+      draft: D2-2015-01
+      parts:
+      - '10418'
+      separator: "-"
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P11073-10418-2011/D2-2015-01/Cor. 1
+    urn: urn:ieee:ieee:2011
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10418-2011/Cor 1/D2, January 2015
+    style: v3
+- id: ieee.corrigendum.1900
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2011'
+      draft: D4-2015-07
+      parts:
+      - '10418'
+      separator: "-"
+      project_marker: true
+      stage: D4
+  representations:
+    human: IEEE P11073-10418-2011/D4-2015-07/Cor. 1
+    urn: urn:ieee:ieee:2011
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10418-2011/Cor 1, D4, July 2015 (Corrigendum to IEEE Std
+      11073-10418-2011)
+    style: v3
+- id: ieee.corrigendum.1901
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2015'
+      parts:
+      - '10419'
+      separator: "-"
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P11073-10419-2015/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+- id: ieee.corrigendum.1902
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2015'
+      draft: D10-2016-06
+      parts:
+      - '10419'
+      separator: "-"
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P11073-10419-2015/D10-2016-06/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10419-2015/Cor 1/D10, June 2016
+    style: v3
+- id: ieee.corrigendum.1903
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2015'
+      draft: D3-2016-01
+      parts:
+      - '10419'
+      separator: "-"
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P11073-10419-2015/D3-2016-01/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10419-2015/Cor 1/D3, January 2016
+    style: v3
+- id: ieee.corrigendum.1904
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2015'
+      draft: D4-2016-01
+      parts:
+      - '10419'
+      separator: "-"
+      project_marker: true
+      stage: D4
+  representations:
+    human: IEEE P11073-10419-2015/D4-2016-01/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10419-2015/Cor 1/D4, January 2016
+    style: v3
+- id: ieee.corrigendum.1905
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2015'
+      draft: D8-2016-04
+      parts:
+      - '10419'
+      separator: "-"
+      project_marker: true
+      stage: D7
+  representations:
+    human: IEEE P11073-10419-2015/D8-2016-04/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10419-2015/Cor 1/D8, April 2016
+    style: v3
+- id: ieee.corrigendum.1906
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2015'
+      draft: D9-2016-05
+      parts:
+      - '10419'
+      separator: "-"
+      project_marker: true
+      stage: D7
+  representations:
+    human: IEEE P11073-10419-2015/D9-2016-05/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10419-2015/Cor 1/D9, May 2016
+    style: v3
+- id: ieee.corrigendum.1929
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2014'
+      parts:
+      - '10424'
+      separator: "-"
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P11073-10424-2014/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+- id: ieee.corrigendum.1930
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2014'
+      draft: D3-2016-02
+      parts:
+      - '10424'
+      separator: "-"
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P11073-10424-2014/D3-2016-02/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10424-2014/Cor 1/D3, February 2016
+    style: v3
+- id: ieee.corrigendum.1931
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2014'
+      draft: D4-2016-12
+      parts:
+      - '10424'
+      separator: "-"
+      project_marker: true
+      stage: D4
+  representations:
+    human: IEEE P11073-10424-2014/D4-2016-12/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10424-2014/Cor 1/D4, December 2016
+    style: v3
+- id: ieee.corrigendum.1935
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2014'
+      parts:
+      - '10425'
+      separator: "-"
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P11073-10425-2014/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+- id: ieee.corrigendum.1936
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2014'
+      draft: D3-2016-01
+      parts:
+      - '10425'
+      separator: "-"
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P11073-10425-2014/D3-2016-01/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10425-2014/Cor 1/D3, January 2016
+    style: v3
+- id: ieee.corrigendum.1937
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2014'
+      draft: D4-2016-01
+      parts:
+      - '10425'
+      separator: "-"
+      project_marker: true
+      stage: D4
+  representations:
+    human: IEEE P11073-10425-2014/D4-2016-01/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10425-2014/Cor 1/D4, January 2016
+    style: v3
+- id: ieee.corrigendum.1938
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2014'
+      draft: D7-2016-04
+      parts:
+      - '10425'
+      separator: "-"
+      project_marker: true
+      stage: D7
+  representations:
+    human: IEEE P11073-10425-2014/D7-2016-04/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10425-2014/Cor 1/D7, April 2016
+    style: v3
+- id: ieee.corrigendum.1939
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2014'
+      draft: D8-2016-05
+      parts:
+      - '10425'
+      separator: "-"
+      project_marker: true
+      stage: D7
+  representations:
+    human: IEEE P11073-10425-2014/D8-2016-05/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10425-2014/Cor 1/D8, May 2016
+    style: v3
+- id: ieee.corrigendum.1940
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2014'
+      draft: D9-2016-06
+      parts:
+      - '10425'
+      separator: "-"
+      project_marker: true
+      stage: D7
+  representations:
+    human: IEEE P11073-10425-2014/D9-2016-06/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-10425-2014/Cor 1/D9, June 2016
+    style: v3
+- id: ieee.corrigendum.1967
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2014'
+      parts:
+      - '20601'
+      separator: "-"
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P11073-20601-2014/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+- id: ieee.corrigendum.1968
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2014'
+      draft: D4-2015-02
+      parts:
+      - '20601'
+      separator: "-"
+      project_marker: true
+      stage: D4
+  representations:
+    human: IEEE P11073-20601-2014/D4-2015-02/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-20601-2014/Cor 1/D4, February 2015
+    style: v3
+- id: ieee.corrigendum.1969
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      year: '2014'
+      draft: D6-2015-07
+      parts:
+      - '20601'
+      separator: "-"
+      project_marker: true
+      stage: D4
+  representations:
+    human: IEEE P11073-20601-2014/D6-2015-07/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-20601-2014/Cor 1, D6, July 2015 (Corrigendum to IEEE Std
+      11073-20601-2014)
+    style: v3
+- id: ieee.corrigendum.1970
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      parts:
+      - '20601'
+      separator: "-"
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P11073-20601/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.1981
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '11073'
+      type: P
+      draft: D5-2015-03
+      parts:
+      - '20601'
+      separator: "-"
+      project_marker: true
+      stage: D4
+  representations:
+    human: IEEE P11073-20601/D5-2015-03/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P11073-20601/Cor 1/D5, March 2015
+    style: v3
+- id: ieee.corrigendum.2016
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1138'
+      type: P
+      year: '2009'
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P1138-2009/Cor. 1
+    urn: urn:ieee:ieee:2009
+  style: v3
+- id: ieee.corrigendum.2017
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1138'
+      type: P
+      year: '2009'
+      draft: D1-2014-03
+      project_marker: true
+      stage: D1
+  representations:
+    human: IEEE P1138-2009/D1-2014-03/Cor. 1
+    urn: urn:ieee:ieee:2009
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1138-2009/Cor 1/D1, March 2014
+    style: v3
+- id: ieee.corrigendum.2065
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1202'
+      type: P
+      draft: D2, Feb 2012
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P1202/D2, Feb, 2012/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.2066
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1202'
+      type: P
+      draft: D2-2012-02
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P1202/D2-2012-02/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1202/Cor 1/D2, February 2012
+    style: v3
+- id: ieee.corrigendum.2071
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1210'
+      type: P
+      year: '2004'
+      draft: D2-2013-08
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P1210-2004/D2-2013-08/Cor. 1
+    urn: urn:ieee:ieee:2004
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1210-2004/Cor 1/D2, August 2013
+    style: v3
+- id: ieee.corrigendum.2338
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1549'
+      type: P
+      year: '2015'
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P1549-2015/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+- id: ieee.corrigendum.2339
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1549'
+      type: P
+      year: '2015'
+      draft: D2-2015-12
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P1549-2015/D2-2015-12/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1549-2015/Cor 1/D2, December 2015
+    style: v3
+- id: ieee.corrigendum.2340
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1549'
+      type: P
+      year: '2015'
+      draft: D3-2017-09
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P1549-2015/D3-2017-09/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1549-2015/Cor 1/D3, September 2017
+    style: v3
+- id: ieee.corrigendum.2388
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2025'
+    month: '05'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1591'
+      type: P
+      draft: D1
+      parts:
+      - '1'
+      separator: "."
+      project_marker: true
+      stage: D1
+  representations:
+    human: IEEE P1591.1/D1/Cor. 1-2025-05
+    urn: urn:ieee:ieee:2025:05
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1591.1/D-1/Cor1-2025-05
+    style: v3
+- id: ieee.corrigendum.2451
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1609'
+      type: P
+      year: '2010'
+      parts:
+      - '3'
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P1609.3-2010/Cor. 2
+    urn: urn:ieee:ieee:2010
+  style: v3
+- id: ieee.corrigendum.2452
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1609'
+      type: P
+      year: '2010'
+      draft: D1-2011-10
+      parts:
+      - '3'
+      separator: "."
+      project_marker: true
+      stage: D1
+  representations:
+    human: IEEE P1609.3-2010/D1-2011-10/Cor. 1
+    urn: urn:ieee:ieee:2010
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1609.3-2010/Cor 1/D1, October 2011
+    style: v3
+- id: ieee.corrigendum.2453
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1609'
+      type: P
+      year: '2010'
+      draft: D4-2014-05
+      parts:
+      - '3'
+      separator: "."
+      project_marker: true
+      stage: D4
+  representations:
+    human: IEEE P1609.3-2010/D4-2014-05/Cor. 2
+    urn: urn:ieee:ieee:2010
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1609.3-2010/Cor 2/D4, May 2014
+    style: v3
+- id: ieee.corrigendum.2465
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1609'
+      type: P
+      year: '2010'
+      parts:
+      - '4'
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P1609.4-2010/Cor. 1
+    urn: urn:ieee:ieee:2010
+  style: v3
+- id: ieee.corrigendum.2466
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1609'
+      type: P
+      year: '2010'
+      draft: D2-2014-06
+      parts:
+      - '4'
+      separator: "."
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P1609.4-2010/D2-2014-06/Cor. 1
+    urn: urn:ieee:ieee:2010
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1609.4-2010/Cor 1/D2, June 2014
+    style: v3
+- id: ieee.corrigendum.2467
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1609'
+      type: P
+      year: '2010'
+      draft: D4-2014-08
+      parts:
+      - '4'
+      separator: "."
+      project_marker: true
+      stage: D4
+  representations:
+    human: IEEE P1609.4-2010/D4-2014-08/Cor. 1
+    urn: urn:ieee:ieee:2010
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1609.4-2010/Cor 1/D4, August 2014
+    style: v3
+- id: ieee.corrigendum.2468
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1609'
+      type: P
+      year: '2016'
+      parts:
+      - '4'
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P1609.4-2016/Cor. 1
+    urn: urn:ieee:ieee:2016
+  style: v3
+- id: ieee.corrigendum.2469
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1609'
+      type: P
+      year: '2016'
+      draft: D3-2019-04
+      parts:
+      - '4'
+      separator: "."
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P1609.4-2016/D3-2019-04/Cor. 1
+    urn: urn:ieee:ieee:2016
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1609.4-2016/Cor 1/D3, April 2019
+    style: v3
+- id: ieee.corrigendum.2478
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1613'
+      type: P
+      draft: D1
+      project_marker: true
+      stage: D1
+  representations:
+    human: IEEE P1613/D1/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Draft Std P1613/Cor 1/D1
+    style: v3
+- id: ieee.corrigendum.2704
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1722'
+      type: P
+      year: '2016'
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P1722-2016/Cor. 1
+    urn: urn:ieee:ieee:2016
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1722-2016-Cor 1/D0, June 2016
+    style: v3
+- id: ieee.corrigendum.2705
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1722'
+      type: P
+      year: '2013'
+      parts:
+      - '1'
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P1722.1-2013/Cor. 1
+    urn: urn:ieee:ieee:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1722.1-2013/Cor 1/D9-2018
+    style: v3
+- id: ieee.corrigendum.2706
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2018'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1722'
+      type: P
+      year: '2013'
+      parts:
+      - '1'
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P1722.1-2013/Cor. 1-2018
+    urn: urn:ieee:ieee:2018
+  style: v3
+- id: ieee.corrigendum.2707
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1722'
+      type: P
+      year: '2013'
+      draft: D7-2016-01
+      parts:
+      - '1'
+      separator: "."
+      project_marker: true
+      stage: D7
+  representations:
+    human: IEEE P1722.1-2013/D7-2016-01/Cor. 1
+    urn: urn:ieee:ieee:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1722.1-2013/Cor 1/D7, January 2016
+    style: v3
+- id: ieee.corrigendum.2708
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1722'
+      type: P
+      year: '2013'
+      draft: D8-2016-03
+      parts:
+      - '1'
+      separator: "."
+      project_marker: true
+      stage: D7
+  representations:
+    human: IEEE P1722.1-2013/D8-2016-03/Cor. 1
+    urn: urn:ieee:ieee:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1722.1-2013/Cor 1/D8, March 2016
+    style: v3
+- id: ieee.corrigendum.2728
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1727'
+      type: P
+      year: '2013'
+      draft: D1-2014-10
+      project_marker: true
+      stage: D1
+  representations:
+    human: IEEE P1727-2013/D1-2014-10/Cor. 1
+    urn: urn:ieee:ieee:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1727-2013/Cor 1/D1, October 2014
+    style: v3
+- id: ieee.corrigendum.2737
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1735'
+      type: P
+      draft: D2, Apr 2015
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P1735/D2, Apr, 2015/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: P1735_Cor 1/D2, April 2015
+    style: v3
+- id: ieee.corrigendum.2877
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1858'
+      type: P
+      year: '2016'
+      draft: D2, Dec 2016
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P1858-2016/D2, Dec, 2016/Cor. 1
+    urn: urn:ieee:ieee:2016
+  style: v3
+  non_normalized_aliases:
+  - spelling: P1858-2016_Cor 1/D2, December 2016
+    style: v3
+- id: ieee.corrigendum.2950
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1900'
+      type: P
+      year: '2011'
+      draft: D3-2015-08
+      parts:
+      - '6'
+      separator: "."
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P1900.6-2011/D3-2015-08/Cor. 1
+    urn: urn:ieee:ieee:2011
+  style: v3
+  non_normalized_aliases:
+  - spelling: P1900.6-2011/Cor 1/D3, August 2015
+    style: v3
+- id: ieee.corrigendum.2952
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1900'
+      type: P
+      draft: D2, Jun 2015
+      parts:
+      - '6'
+      separator: "."
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P1900.6/D2, Jun, 2015/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.2953
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1900'
+      type: P
+      draft: D2-2015-06
+      parts:
+      - '6'
+      separator: "."
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P1900.6/D2-2015-06/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P1900.6/Cor 1/D2, June 2015
+    style: v3
+- id: ieee.corrigendum.3393
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '37'
+      type: P
+      year: '2014'
+      draft: D1, Jun 2015
+      parts:
+      - '012'
+      separator: "."
+      project_marker: true
+      stage: D1
+  representations:
+    human: IEEE P37.012-2014/D1, Jun, 2015/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: PC37.012-2014_Cor 1/D1, June 2015
+    style: v3
+- id: ieee.corrigendum.3551
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '529'
+      type: P
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P529/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.3552
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '529'
+      type: P
+      draft: D06-2017-02
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P529/D06-2017-02/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P529/Cor 1/D06, February 2017
+    style: v3
+- id: ieee.corrigendum.3571
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '57'
+      type: P
+      year: '2010'
+      parts:
+      - '12'
+      - '10'
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P57.12.10-2010/Cor. 2
+    urn: urn:ieee:ieee:2010
+  style: v3
+- id: ieee.corrigendum.3572
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '57'
+      type: P
+      year: '2010'
+      draft: D1-2013-06
+      parts:
+      - '12'
+      - '10'
+      separator: "."
+      project_marker: true
+      stage: D1
+  representations:
+    human: IEEE P57.12.10-2010/D1-2013-06/Cor. 2
+    urn: urn:ieee:ieee:2010
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P57.12.10-2010/Cor 2/D1, June 2013 (Corrigendum to IEEE Std C57.12.10-2010)
+    style: v3
+- id: ieee.corrigendum.3573
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '57'
+      type: P
+      draft: D2, Aug 2013
+      parts:
+      - '12'
+      - '10'
+      separator: "."
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P57.12.10/D2, Aug, 2013/Cor. 2
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.3574
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '57'
+      type: P
+      draft: D2-2013-08
+      parts:
+      - '12'
+      - '10'
+      separator: "."
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P57.12.10/D2-2013-08/Cor. 2
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P57.12.10/Cor 2/D2, August 2013
+    style: v3
+- id: ieee.corrigendum.3576
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '57'
+      type: P
+      year: '2009'
+      draft: D1-2012-12
+      parts:
+      - '12'
+      - '60'
+      separator: "."
+      project_marker: true
+      stage: D1
+  representations:
+    human: IEEE P57.12.60-2009/D1-2012-12/Cor. 1
+    urn: urn:ieee:ieee:2009
+  style: v3
+  non_normalized_aliases:
+  - spelling: PC57.12.60-2009/Cor 1/D1, December 2012
+    style: v3
+- id: ieee.corrigendum.3625
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '62271'
+      type: P
+      year: '2015'
+      draft: D2-2017-02
+      parts:
+      - '37'
+      - '013'
+      separator: "-"
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P62271-37-013-2015/D2-2017-02/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P62271-37-013-2015/Cor 1/D2, February 2017
+    style: v3
+- id: ieee.corrigendum.3637
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '643'
+      type: P
+      year: '2004'
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P643-2004/Cor. 1
+    urn: urn:ieee:ieee:2004
+  style: v3
+- id: ieee.corrigendum.3638
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '643'
+      type: P
+      year: '2004'
+      draft: D3-2013-08
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P643-2004/D3-2013-08/Cor. 1
+    urn: urn:ieee:ieee:2004
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P643-2004/Cor 1/D3, August 2013
+    style: v3
+- id: ieee.corrigendum.3685
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2013'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '738'
+      type: P
+      year: '2012'
+      draft: D2, Aug 2013
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P738-2012/D2, Aug, 2013/Cor. 1-2013
+    urn: urn:ieee:ieee:2013
+  style: v3
+- id: ieee.corrigendum.3686
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2013'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '738'
+      type: P
+      year: '2012'
+      draft: D2-2013-08
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P738-2012/D2-2013-08/Cor. 1-2013
+    urn: urn:ieee:ieee:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P738-2012/Cor 1-2013/D2, August 2013
+    style: v3
+- id: ieee.corrigendum.3708
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '80'
+      type: P
+      year: '2013'
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P80-2013/Cor. 1
+    urn: urn:ieee:ieee:2013
+  style: v3
+- id: ieee.corrigendum.3709
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '80'
+      type: P
+      year: '2013'
+      draft: D1-2014-08
+      project_marker: true
+      stage: D1
+  representations:
+    human: IEEE P80-2013/D1-2014-08/Cor. 1
+    urn: urn:ieee:ieee:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P80-2013/Cor 1/D1, August 2014
+    style: v3
+- id: ieee.corrigendum.3710
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '80'
+      type: P
+      year: '2013'
+      draft: D3-2014-12
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P80-2013/D3-2014-12/Cor. 1
+    urn: urn:ieee:ieee:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P80-2013/Cor 1/D3, December 2014
+    style: v3
+- id: ieee.corrigendum.3856
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D3, Nov 2017
+      parts:
+      - '15'
+      - '4'
+      separator: "."
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P802.15.4/D3, Nov, 2017/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.3857
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D3-2017-11
+      parts:
+      - '15'
+      - '4'
+      separator: "."
+      project_marker: true
+      stage: D2
+  representations:
+    human: IEEE P802.15.4/D3-2017-11/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.15.4/Cor 1/D3, Nov 2017
+    style: v3
+- id: ieee.corrigendum.3935
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2004'
+      draft: D1, 2004
+      parts:
+      - '16'
+      separator: "."
+      project_marker: true
+      stage: D1
+  representations:
+    human: IEEE P802.16-2004/D1, 2004/Cor. 1
+    urn: urn:ieee:ieee:2004
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Draft Std P802.16-2004/Cor 1/D5, 2005
+    style: v3
+- id: ieee.corrigendum.3947
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D1
+      parts:
+      - '16'
+      separator: "."
+      project_marker: true
+      stage: D1
+  representations:
+    human: IEEE P802.16/D1/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Draft Std P802.16/Cor 1/D2
+    style: v3
+  - spelling: IEEE Draft Std P802.16/Cor 1/D3
+    style: v3
+  - spelling: IEEE Draft Std P802.16/Cor 1/D5
+    style: v3
+- id: ieee.corrigendum.4002
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      parts:
+      - 1AB
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AB/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1AB-Cor-1/D2.0, January 2013
+    style: v3
+  - spelling: IEEE P802.1AB-Cor-1/D2.1, April 2013
+    style: v3
+- id: ieee.corrigendum.4003
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      parts:
+      - 1AB
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AB/Cor. 2
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1AB-Cor-2/D1.1, November 2014
+    style: v3
+- id: ieee.corrigendum.4004
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D1.0, Aug 2014
+      parts:
+      - 1AB
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AB/D1.0, Aug, 2014/Cor. 2
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1AB_Cor-2/D1.0, August 2014
+    style: v3
+- id: ieee.corrigendum.4011
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2016'
+      draft: D2.0, Feb 2018
+      parts:
+      - 1AC
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AC-2016/D2.0, Feb, 2018/Cor. 1
+    urn: urn:ieee:ieee:2016
+  style: v3
+- id: ieee.corrigendum.4012
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2016'
+      draft: D2.0-2018-02
+      parts:
+      - 1AC
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AC-2016/D2.0-2018-02/Cor. 1
+    urn: urn:ieee:ieee:2016
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1AC-2016/Cor 1/D2.0, February 2018
+    style: v3
+- id: ieee.corrigendum.4020
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2018'
+      draft: D1.0-2019-08
+      rev_sep: "-"
+      rev_bare: true
+      parts:
+      - 1AE
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AE-2018-Rev/D1.0-2019-08/Cor. 1
+    urn: urn:ieee:ieee:2018
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1AE-2018-Rev/Cor 1/D1.0, August 2019 (Corrigendum to IEEE
+      Std 802.1AE-2018)
+    style: v3
+- id: ieee.corrigendum.4032
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2020'
+      parts:
+      - 1AS
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AS-2020/Cor. 1
+    urn: urn:ieee:ieee:2020
+  style: v3
+- id: ieee.corrigendum.4033
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2020'
+      draft: D3.0-2021-07
+      parts:
+      - 1AS
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AS-2020/D3.0-2021-07/Cor. 1
+    urn: urn:ieee:ieee:2020
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1AS&#x2013;2020/Cor 1/D3.0, July 2021 (Corrigendum to IEEE
+      Std 802.1AS-2020)
+    style: v3
+- id: ieee.corrigendum.4034
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2020'
+      draft: D4.0-2021-09
+      parts:
+      - 1AS
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AS-2020/D4.0-2021-09/Cor. 1
+    urn: urn:ieee:ieee:2020
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1AS-2020/Cor 1/D4.0, September 2021
+    style: v3
+- id: ieee.corrigendum.4040
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      parts:
+      - 1AS
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AS/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1AS-Cor-1/D3.0, January 2013
+    style: v3
+  - spelling: IEEE P802.1AS-Cor-1/D3.1, April 2013
+    style: v3
+- id: ieee.corrigendum.4041
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      parts:
+      - 1AS
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AS/Cor. 2
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1AS-Cor-2/D2.0, March 2015
+    style: v3
+  - spelling: IEEE P802.1AS/Cor 2/D3.0 July 2015
+    style: v3
+- id: ieee.corrigendum.4042
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D3.0 Jul 2015
+      parts:
+      - 1AS
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AS/D3.0 Jul 2015/Cor. 2
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.4046
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2014'
+      draft: D0.6, Oct 2016
+      parts:
+      - 1AX
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AX-2014/D0.6, Oct, 2016/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+- id: ieee.corrigendum.4047
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2014'
+      draft: D0.6-2016-10
+      parts:
+      - 1AX
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1AX-2014/D0.6-2016-10/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1AX-2014/Cor 1/D0.6, October 2016
+    style: v3
+- id: ieee.corrigendum.4056
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2011'
+      parts:
+      - 1BA
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1BA-2011/Cor. 1
+    urn: urn:ieee:ieee:2011
+  style: v3
+- id: ieee.corrigendum.4057
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2011'
+      draft: D0.0-2015-11
+      parts:
+      - 1BA
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1BA-2011/D0.0-2015-11/Cor. 1
+    urn: urn:ieee:ieee:2011
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1BA-2011/Cor 1/D0.0, November 2015
+    style: v3
+- id: ieee.corrigendum.4085
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2014'
+      draft: D1.1, Sept 2015
+      parts:
+      - 1Q
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1Q-2014/D1.1, Sept, 2015/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+- id: ieee.corrigendum.4086
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2014'
+      draft: D1.1-2015-09
+      parts:
+      - 1Q
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1Q-2014/D1.1-2015-09/Cor. 1
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1Q-2014/Cor 1/D1.1, September 2015
+    style: v3
+- id: ieee.corrigendum.4094
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      parts:
+      - 1Q
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1Q/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1Q/Cor 1/D1.0 July 2015
+    style: v3
+- id: ieee.corrigendum.4095
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D1.0 Jul 2015
+      parts:
+      - 1Q
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1Q/D1.0 Jul 2015/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.4096
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D2.0, May 2012
+      parts:
+      - 1Q
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1Q/D2.0, May, 2012/Cor. 2
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.4097
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D2.0-2012-05
+      parts:
+      - 1Q
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1Q/D2.0-2012-05/Cor. 2
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1Q/Cor 2/D2.0, May 2012
+    style: v3
+- id: ieee.corrigendum.4098
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D2.1, Aug 2012
+      parts:
+      - 1Q
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.1Q/D2.1, Aug, 2012/Cor. 2
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.1Q_Cor-2/D2.1, August 2012
+    style: v3
+- id: ieee.corrigendum.4154
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2017'
+      parts:
+      - '21'
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.21-2017/Cor. 1
+    urn: urn:ieee:ieee:2017
+  style: v3
+- id: ieee.corrigendum.4155
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2017'
+      draft: D02-2017-07
+      parts:
+      - '21'
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.21-2017/D02-2017-07/Cor. 1
+    urn: urn:ieee:ieee:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.21-2017/Cor 1/D02, July 2017
+    style: v3
+- id: ieee.corrigendum.4189
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      year: '2015'
+      draft: D2.1, Jan 2017
+      parts:
+      - '3'
+      separator: "."
+      project_marker: true
+      stage: P
+  representations:
+    human: IEEE P802.3-2015/D2.1, Jan, 2017/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P802.3-2015_Cor 1/D2.1, January 2017 (Corrigendum to IEEE Std 802.3-2015)
+    style: v3
+- id: ieee.corrigendum.4199
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D1
+      parts:
+      - '3'
+      separator: "."
+      project_marker: true
+      stage: D1
+  representations:
+    human: IEEE P802.3/D1/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Draft Std P802.3/Cor 1/D2.0
+    style: v3
+- id: ieee.corrigendum.4384
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '952'
+      type: P
+      draft: D9-2016-06
+      project_marker: true
+      stage: D7
+  representations:
+    human: IEEE P952/D9-2016-06/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE P952/Cor 1/D9, June 2016
+    style: v3
+- id: ieee.corrigendum.4398
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C135
+      year: '2012'
+      draft: D1-2018-12
+      prefix: P
+      parts:
+      - '80'
+      separator: "."
+      stage: D1
+  representations:
+    human: IEEE PC135.80-2012/D1-2018-12/Cor. 1
+    urn: urn:ieee:ieee:2012
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC135.80-2012/Cor 1/D1, December 2018
+    style: v3
+- id: ieee.corrigendum.4429
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      year: '1999'
+      draft: D1, 1999
+      prefix: P
+      parts:
+      - '09'
+      separator: "."
+      stage: D1
+  representations:
+    human: IEEE PC37.09-1999/D1, 1999/Cor. 1
+    urn: urn:ieee:ieee:1999
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Draft Std PC37.09-1999/Cor 1/D6.6
+    style: v3
+- id: ieee.corrigendum.4453
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      year: '2007'
+      draft: D1-2010-08
+      prefix: P
+      parts:
+      - '110'
+      separator: "."
+      stage: D1
+  representations:
+    human: IEEE PC37.110-2007/D1-2010-08/Cor. 1
+    urn: urn:ieee:ieee:2007
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC37.110-2007/Cor 1/D1, August 2010
+    style: v3
+- id: ieee.corrigendum.4499
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      draft: D3-2021-01
+      prefix: P
+      parts:
+      - '20'
+      - '7'
+      separator: "."
+      stage: D2
+  representations:
+    human: IEEE PC37.20.7/D3-2021-01/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC37.20.7/Cor 1/D3, January 2021
+    style: v3
+- id: ieee.corrigendum.4533
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      draft: D3, Aug 2017
+      prefix: P
+      parts:
+      - '41'
+      separator: "."
+      stage: D2
+  representations:
+    human: IEEE PC37.41/D3, Aug, 2017/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC37.41_Cor 1/D3, August 2017
+    style: v3
+- id: ieee.corrigendum.4546
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      draft: D1
+      prefix: P
+      parts:
+      - '60'
+      separator: "."
+      stage: D1
+  representations:
+    human: IEEE PC37.60/D1/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Draft Std PC37.60/Cor 1/D2
+    style: v3
+- id: ieee.corrigendum.4579
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C57
+      year: '2010'
+      draft: D1-2012-09
+      prefix: P
+      parts:
+      - '12'
+      - '10'
+      separator: "."
+      stage: D1
+  representations:
+    human: IEEE PC57.12.10-2010/D1-2012-09/Cor. 1
+    urn: urn:ieee:ieee:2010
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC57.12.10-2010/Cor 1/D1, September 2012
+    style: v3
+- id: ieee.corrigendum.4589
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C57
+      draft: D3
+      prefix: P
+      parts:
+      - '12'
+      - '31'
+      separator: "."
+      stage: D2
+  representations:
+    human: IEEE PC57.12.31/D3/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC57.12.31_Cor 1/D3
+    style: v3
+- id: ieee.corrigendum.4682
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C62
+      year: '2002'
+      draft: D2-2012-06
+      prefix: P
+      parts:
+      - '41'
+      - '2'
+      separator: "."
+      stage: D2
+  representations:
+    human: IEEE PC62.41.2-2002/D2-2012-06/Cor. 1
+    urn: urn:ieee:ieee:2002
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC62.41.2-2002/Cor 1/D2, June 2012
+    style: v3
+- id: ieee.corrigendum.4721
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C95
+      year: '2019'
+      draft: D1-2019-06
+      prefix: P
+      parts:
+      - '1'
+      separator: "."
+      stage: D1
+  representations:
+    human: IEEE PC95.1-2019/D1-2019-06/Cor. 1
+    urn: urn:ieee:ieee:2019
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC95.1-2019/Cor 1/D1, June 2019
+    style: v3
+- id: ieee.corrigendum.4722
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2019'
+    base:
+      _type: pubid:ieee:standard
+      number: C95
+      year: '2019'
+      draft: D2-2019-07
+      prefix: P
+      parts:
+      - '1'
+      separator: "."
+      stage: D2
+  representations:
+    human: IEEE PC95.1-2019/D2-2019-07/Cor. 1-2019
+    urn: urn:ieee:ieee:2019
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC95.1-2019/Cor 1-2019/D2, July 2019
+    style: v3
+- id: ieee.corrigendum.4723
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:standard
+      number: C95
+      year: '2019'
+      draft: D2-2020-07
+      prefix: P
+      parts:
+      - '1'
+      separator: "."
+      stage: D2
+  representations:
+    human: IEEE PC95.1-2019/D2-2020-07/Cor. 2
+    urn: urn:ieee:ieee:2019
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC95.1-2019/Cor 2/D2, July 2020
+    style: v3
+- id: ieee.corrigendum.4734
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2009'
+    base:
+      _type: pubid:ieee:standard
+      number: '1137'
+      type: STD
+      year: '1991'
+      stage: Std
+  representations:
+    human: IEEE STD 1137-1991/Cor. 1-2009
+    urn: urn:ieee:ieee:2009
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE STD 1137-1991/Cor 1-2009
+    style: v3
+- id: ieee.corrigendum.4764
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    year: '2004'
+    base:
+      _type: pubid:ieee:standard
+      number: '1003'
+      year: '2001'
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 1003.1-2001/Cor. 2-2004
+    urn: urn:ieee:ieee:2004
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1003.1-2001/Cor 2-2004
+    style: v3
+- id: ieee.corrigendum.4767
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2013'
+    base:
+      _type: pubid:ieee:standard
+      number: '1003'
+      year: '2008'
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 1003.1-2008/Cor. 1-2013
+    urn: urn:ieee:ieee:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1003.1-2008/Cor 1-2013 (Corrigendum to IEEE Std 1003.1-2008)
+    style: v3
+- id: ieee.corrigendum.4810
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2007'
+    base:
+      _type: pubid:ieee:standard
+      number: '1015'
+      year: '2006'
+      stage: Std
+  representations:
+    human: IEEE Std 1015-2006/Cor. 1-2007
+    urn: urn:ieee:ieee:2007
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1015-2006/Cor 1-2007 (Corrigendum to IEEE Std 1015-2006)
+    style: v3
+- id: ieee.corrigendum.5006
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2015'
+    base:
+      _type: pubid:ieee:standard
+      number: '11073'
+      year: '2011'
+      parts:
+      - '10418'
+      separator: "-"
+      stage: Std
+  representations:
+    human: IEEE Std 11073-10418-2011/Cor. 1-2015
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 11073-10418-2011/Cor 1-2015 (Corrigendum to IEEE Std 11073-10418-2011)
+    style: v3
+- id: ieee.corrigendum.5016
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2017'
+    base:
+      _type: pubid:ieee:standard
+      number: '11073'
+      year: '2014'
+      parts:
+      - '10424'
+      separator: "-"
+      stage: Std
+  representations:
+    human: IEEE Std 11073-10424-2014/Cor. 1-2017
+    urn: urn:ieee:ieee:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 11073-10424-2014/Cor 1-2017 (Corrigendum to IEEE Std 11073-10424-2014)
+    style: v3
+- id: ieee.corrigendum.5029
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2015'
+    base:
+      _type: pubid:ieee:standard
+      number: '11073'
+      year: '2014'
+      parts:
+      - '20601'
+      separator: "-"
+      stage: Std
+  representations:
+    human: IEEE Std 11073-20601-2014/Cor. 1-2015
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 11073-20601-2014/Cor 1-2015 (Corrigendum to IEEE Std 11073-20601-2014)
+    style: v3
+- id: ieee.corrigendum.5075
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2014'
+    base:
+      _type: pubid:ieee:standard
+      number: '1138'
+      year: '2009'
+      stage: Std
+  representations:
+    human: IEEE Std 1138-2009/Cor. 1-2014
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1138-2009/Cor 1-2014 (Corrigendum to IEEE Std 1138-2009)
+    style: v3
+- id: ieee.corrigendum.5174
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2012'
+    base:
+      _type: pubid:ieee:standard
+      number: '1202'
+      year: '2006'
+      stage: Std
+  representations:
+    human: IEEE Std 1202-2006/Cor. 1-2012
+    urn: urn:ieee:ieee:2012
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1202-2006_Cor 1-2012 (Corrigendum to IEEE Std 1202-2006)
+    style: v3
+- id: ieee.corrigendum.5178
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2006'
+    base:
+      _type: pubid:ieee:standard
+      number: '1205'
+      year: '2000'
+      stage: Std
+  representations:
+    human: IEEE Std 1205-2000/Cor. 1-2006
+    urn: urn:ieee:ieee:2006
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1205-2000/Cor 1-2006 (Corrigendum to IEEE Std 1205-2000)
+    style: v3
+- id: ieee.corrigendum.5186
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2014'
+    base:
+      _type: pubid:ieee:standard
+      number: '1210'
+      year: '2004'
+      stage: Std
+  representations:
+    human: IEEE Std 1210-2004/Cor. 1-2014
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1210-2004/Cor 1-2014 (Corrigendum to IEEE Std 1210-2004)
+    style: v3
+- id: ieee.corrigendum.5315
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2008'
+    base:
+      _type: pubid:ieee:standard
+      number: '1293'
+      year: '1998'
+      stage: Std
+  representations:
+    human: IEEE Std 1293-1998/Cor. 1-2008
+    urn: urn:ieee:ieee:2008
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1293-1998/Cor 1-2008 (Corrigendum to IEEE Std 1293-1998)
+    style: v3
+- id: ieee.corrigendum.5539
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2011'
+    base:
+      _type: pubid:ieee:standard
+      number: '1484'
+      year: '2002'
+      parts:
+      - '12'
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 1484.12.1-2002/Cor. 1-2011
+    urn: urn:ieee:ieee:2011
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1484.12.1-2002/Cor 1-2011 (Corrigendum to IEEE Std 1484.12.1-2002)
+    style: v3
+- id: ieee.corrigendum.5661
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2017'
+    base:
+      _type: pubid:ieee:standard
+      number: '1549'
+      year: '2011'
+      stage: Std
+  representations:
+    human: IEEE Std 1549-2011/Cor. 1-2017
+    urn: urn:ieee:ieee:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1549-2011/Cor 1-2017 (Corrigendum to IEEE Std 1549-2011)
+    style: v3
+- id: ieee.corrigendum.5745
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2012'
+    base:
+      _type: pubid:ieee:standard
+      number: '1609'
+      year: '2010'
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 1609.3-2010/Cor. 1-2012
+    urn: urn:ieee:ieee:2012
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1609.3-2010/Cor 1-2012 (Corrigendum to IEEE Std 1609.3-2010)
+    style: v3
+- id: ieee.corrigendum.5746
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    year: '2014'
+    base:
+      _type: pubid:ieee:standard
+      number: '1609'
+      year: '2010'
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 1609.3-2010/Cor. 2-2014
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1609.3-2010/Cor 2-2014 (Corrigendum to IEEE Std 1609.3-2010)
+    style: v3
+- id: ieee.corrigendum.5753
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2014'
+    base:
+      _type: pubid:ieee:standard
+      number: '1609'
+      year: '2010'
+      parts:
+      - '4'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 1609.4-2010/Cor. 1-2014
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1609.4-2010/Cor 1-2014 (Corrigendum to IEEE Std 1609.4-2010)
+    style: v3
+- id: ieee.corrigendum.5756
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2019'
+    base:
+      _type: pubid:ieee:standard
+      number: '1609'
+      year: '2016'
+      parts:
+      - '4'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 1609.4-2016/Cor. 1-2019
+    urn: urn:ieee:ieee:2019
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1609.4-2016/Cor 1-2019 (Corrigendum to IEEE Std 1609.4-2016)
+    style: v3
+- id: ieee.corrigendum.5762
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2006'
+    base:
+      _type: pubid:ieee:standard
+      number: '1613'
+      year: '2003'
+      stage: Std
+  representations:
+    human: IEEE Std 1613-2003/Cor. 1-2006
+    urn: urn:ieee:ieee:2006
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1613-2003/Cor 1-2006 (Corrigendum to IEEE Std 1613-2003)
+    style: v3
+- id: ieee.corrigendum.5902
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2008'
+    base:
+      _type: pubid:ieee:standard
+      number: '1672'
+      year: '2006'
+      stage: Std
+  representations:
+    human: IEEE Std 1672-2006/Cor. 1-2008
+    urn: urn:ieee:ieee:2008
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE 1672-2006/Cor 1-2008 (Corrigendum to IEEE Std 1672-2006)
+    style: v3
+- id: ieee.corrigendum.5961
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2018'
+    base:
+      _type: pubid:ieee:standard
+      number: '1722'
+      year: '2013'
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 1722.1-2013/Cor. 1-2018
+    urn: urn:ieee:ieee:2018
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1722.1-2013/Cor 1-2018 (Corrigendum to IEEE Std 1722.1-2013)
+    style: v3
+- id: ieee.corrigendum.5970
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2015'
+    base:
+      _type: pubid:ieee:standard
+      number: '1727'
+      year: '2013'
+      stage: Std
+  representations:
+    human: IEEE Std 1727-2013/Cor. 1-2015
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1727-2013/Cor 1-2015 (Corrigendum to IEEE Std 1727-2013)
+    style: v3
+- id: ieee.corrigendum.6124
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2015'
+    base:
+      _type: pubid:ieee:standard
+      number: '1900'
+      year: '2011'
+      parts:
+      - '6'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 1900.6-2011/Cor. 1-2015
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 1900.6-2011/Cor 1-2015 (Corrigendum to IEEE Std 1900.6-2011)
+    style: v3
+- id: ieee.corrigendum.6368
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2014'
+    base:
+      _type: pubid:ieee:standard
+      number: '293'
+      year: '1969'
+      stage: Std
+  representations:
+    human: IEEE Std 293-1969/Cor. 1-2014
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 293-1969/Cor 1-2014 (Corrigendum to IEEE Std 293-1969)
+    style: v3
+- id: ieee.corrigendum.6686
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2007'
+    base:
+      _type: pubid:ieee:standard
+      number: '497'
+      year: '2002'
+      stage: Std
+  representations:
+    human: IEEE Std 497-2002/Cor. 1-2007
+    urn: urn:ieee:ieee:2007
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 497-2002/Cor 1-2007(Corrigendum to IEEE Std 497-2002)
+    style: v3
+- id: ieee.corrigendum.6747
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2017'
+    base:
+      _type: pubid:ieee:standard
+      number: '529'
+      year: '1980'
+      stage: Std
+  representations:
+    human: IEEE Std 529-1980/Cor. 1-2017
+    urn: urn:ieee:ieee:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 529-1980/Cor 1-2017
+    style: v3
+- id: ieee.corrigendum.6759
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2017'
+    base:
+      _type: pubid:ieee:standard
+      number: '535'
+      year: '2013'
+      stage: Std
+  representations:
+    human: IEEE Std 535-2013/Cor. 1-2017
+    urn: urn:ieee:ieee:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 535-2013/Cor. 1-2017 (Corrigenda of IEEE Std 535-2013)
+    style: v3
+- id: ieee.corrigendum.6854
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2013'
+    base:
+      _type: pubid:ieee:standard
+      number: '643'
+      year: '2004'
+      stage: Std
+  representations:
+    human: IEEE Std 643-2004/Cor. 1-2013
+    urn: urn:ieee:ieee:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 643-2004/Cor 1-2013 (Corrigendum to IEEE Std 643-2004)
+    style: v3
+- id: ieee.corrigendum.6881
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2010'
+    base:
+      _type: pubid:ieee:standard
+      number: '671'
+      year: '1985'
+      nickname: Corrigendum to IEEE Std 671-1985 (Reaff 2008)
+      stage: Std
+  representations:
+    human: IEEE Std 671-1985 [Corrigendum to IEEE Std 671-1985 (Reaff 2008)]/Cor.
+      1-2010
+    urn: urn:ieee:ieee:2010
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 671-1985/Cor 1-2010 [Corrigendum to IEEE Std 671-1985 (Reaff
+      2008)]
+    style: v3
+- id: ieee.corrigendum.7011
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2001'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '1999'
+      parts:
+      - 11b
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.11b-1999/Cor. 1-2001
+    urn: urn:ieee:ieee:2001
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.11b-1999/Cor 1-2001
+    style: v3
+- id: ieee.corrigendum.7043
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2018'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2015'
+      parts:
+      - '15'
+      - '4'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.15.4-2015/Cor. 1-2018
+    urn: urn:ieee:ieee:2018
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.15.4-2015/Cor 1-2018 (Amendment to IEEE Std 802.15.4-2015
+      as amended by IEEE Std 802.15.4n-2016, IEEE Std 802.15.4q-2016, IEEE Std 802.15.4u-2016,
+      IEEE Std 802.15.4t-2017 and IEEE Std 802.15.4v-2017)
+    style: v3
+- id: ieee.corrigendum.7112
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2013'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2009'
+      parts:
+      - 1AB
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.1AB-2009/Cor. 1-2013
+    urn: urn:ieee:ieee:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.1AB-2009/Cor 1-2013 (Corrigendum to IEEE Std 802.1AB-2009)
+    style: v3
+- id: ieee.corrigendum.7113
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    year: '2015'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2009'
+      parts:
+      - 1AB
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.1AB-2009/Cor. 2-2015
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.1AB-2009/Cor 2-2015 (Corrigendum to IEEE Std 802.1AB-2009)
+    style: v3
+- id: ieee.corrigendum.7118
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2018'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2016'
+      parts:
+      - 1AC
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.1AC-2016/Cor. 1-2018
+    urn: urn:ieee:ieee:2018
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.1AC-2016/Cor 1-2018 (Corrigenda to IEEE Std 802.1AC-2016)
+    style: v3
+- id: ieee.corrigendum.7122
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2020'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2018'
+      parts:
+      - 1AE
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.1AE-2018/Cor. 1-2020
+    urn: urn:ieee:ieee:2020
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.1AE-2018/Cor 1-2020 (Corrigendum to IEEE Std 802.1AE-2018)
+    style: v3
+- id: ieee.corrigendum.7130
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2013'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2011'
+      parts:
+      - 1AS
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.1AS-2011/Cor. 1-2013
+    urn: urn:ieee:ieee:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.1AS-2011/Cor 1-2013 (Corrigendum to IEEE Std 802.1AS-2011)
+    style: v3
+- id: ieee.corrigendum.7131
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    year: '2015'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2011'
+      parts:
+      - 1AS
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.1AS-2011/Cor. 2-2015
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.1AS-2011/Cor 2-2015 (Corrigendum to IEEE Std 802.1AS-2011)
+    style: v3
+- id: ieee.corrigendum.7135
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2017'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2014'
+      parts:
+      - 1AX
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.1AX-2014/Cor. 1-2017
+    urn: urn:ieee:ieee:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.1AX-2014/Cor 1-2017 (Corrigendum to IEEE Std 802.1AX-2014)
+    style: v3
+- id: ieee.corrigendum.7140
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2016'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2011'
+      parts:
+      - 1BA
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.1BA-2011/Cor. 1-2016
+    urn: urn:ieee:ieee:2016
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.1BA-2011/Cor 1-2016 (Corrigendum to IEEE Std 802.1BA-2011)
+    style: v3
+- id: ieee.corrigendum.7158
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2008'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2005'
+      parts:
+      - 1Q
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.1Q-2005/Cor. 1-2008
+    urn: urn:ieee:ieee:2008
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.1Q-2005/Cor 1-2008 (Corrigendum to IEEE Std 802.1Q-2005)
+    style: v3
+- id: ieee.corrigendum.7160
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    year: '2012'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2011'
+      parts:
+      - 1Q
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.1Q-2011/Cor. 2-2012
+    urn: urn:ieee:ieee:2012
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.1Q-2011/Cor 2-2012 (Corrigendum to IEEE Std 802.1Q-2011)
+    style: v3
+- id: ieee.corrigendum.7162
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2015'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2014'
+      parts:
+      - 1Q
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.1Q-2014/Cor. 1-2015
+    urn: urn:ieee:ieee:2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.1Q-2014/Cor 1-2015 (Corrigendum to IEEE Std 802.1Q-2014)
+    style: v3
+- id: ieee.corrigendum.7217
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2017'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2017'
+      parts:
+      - '21'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.21-2017/Cor. 1-2017
+    urn: urn:ieee:ieee:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.21-2017/Cor 1-2017 (Corrigendum to IEEE Std 802.21-2017)
+    style: v3
+- id: ieee.corrigendum.7233
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2006'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2005'
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.3-2005/Cor. 1-2006
+    urn: urn:ieee:ieee:2006
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.3-2005/Cor 1-2006 (Corrigendum to IEEE Std 802.3-2005)
+    style: v3
+- id: ieee.corrigendum.7234
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    year: '2007'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2005'
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.3-2005/Cor. 2-2007
+    urn: urn:ieee:ieee:2007
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.3-2005/Cor 2-2007 (Corrigendum to IEEE Std 802.3-2005)
+    style: v3
+- id: ieee.corrigendum.7236
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2009'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2008'
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.3-2008/Cor. 1-2009
+    urn: urn:ieee:ieee:2009
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.3-2008/Cor 1-2009 (Corrigendum to IEEE Std 802.3-2008)
+    style: v3
+- id: ieee.corrigendum.7241
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2019'
+    month: '05'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2018'
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.3-2018/Cor. 1-2019-05
+    urn: urn:ieee:ieee:2019:05
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 802.3-2018/Cor 1-2019-05
+    style: v3
+- id: ieee.corrigendum.7440
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2016'
+    base:
+      _type: pubid:ieee:standard
+      number: '952'
+      year: '1997'
+      stage: Std
+  representations:
+    human: IEEE Std 952-1997/Cor. 1-2016
+    urn: urn:ieee:ieee:2016
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std 952-1997/Cor 1-2016 (Corrigendum to IEEE Std 952-1997)
+    style: v3
+- id: ieee.corrigendum.7493
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2020'
+    base:
+      _type: pubid:ieee:standard
+      number: '135'
+      year: '2012'
+      prefix: C
+      parts:
+      - '80'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C135.80-2012/Cor. 1-2020
+    urn: urn:ieee:ieee:2020
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C135.80-2012/Cor 1-2020 (Corrigendum to IEEE Std C135.80-2012)
+    style: v3
+- id: ieee.corrigendum.7512
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2016'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2014'
+      prefix: C
+      parts:
+      - '012'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C37.012-2014/Cor. 1-2016
+    urn: urn:ieee:ieee:2016
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C37.012-2014/Cor 1-2016 (Corrigendum to IEEE Std C37.012-2014)
+    style: v3
+- id: ieee.corrigendum.7525
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2021'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2018'
+      prefix: C
+      parts:
+      - '016'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C37.016-2018/Cor. 1-2021
+    urn: urn:ieee:ieee:2021
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C37.016-2018/Cor 1-2021 (Corrigendum to IEEE Std C37.016-2018)
+    style: v3
+- id: ieee.corrigendum.7529
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2009'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '1999'
+      prefix: C
+      parts:
+      - '04'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C37.04-1999/Cor. 1-2009
+    urn: urn:ieee:ieee:2009
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C37.04-1999/Cor 1-2009 (Corrigendum to IEEE Std C37.04-1999)
+    style: v3
+- id: ieee.corrigendum.7532
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2021'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2018'
+      prefix: C
+      parts:
+      - '04'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C37.04-2018/Cor. 1-2021
+    urn: urn:ieee:ieee:2021
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C37.04-2018/Cor 1-2021 (Corrigendum to IEEE Std C37.04-2018)
+    style: v3
+- id: ieee.corrigendum.7543
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2007'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '1999'
+      prefix: C
+      parts:
+      - '09'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C37.09-1999/Cor. 1-2007
+    urn: urn:ieee:ieee:2007
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C37.09-1999/Cor 1-2007 (Corrigendum to IEEE Std C37.09-1999)
+    style: v3
+- id: ieee.corrigendum.7546
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2021'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2018'
+      prefix: C
+      parts:
+      - '09'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C37.09-2018/Cor. 1-2021
+    urn: urn:ieee:ieee:2021
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C37.09-2018 Cor 1-2021
+    style: v3
+- id: ieee.corrigendum.7594
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2010'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2007'
+      prefix: C
+      parts:
+      - '110'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C37.110-2007/Cor. 1-2010
+    urn: urn:ieee:ieee:2010
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C37.110-2007/Cor 1-2010 (Corrigendum to IEEE Std C37.110-2007)
+    style: v3
+- id: ieee.corrigendum.7697
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2010'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2007'
+      prefix: C
+      parts:
+      - '20'
+      - '7'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C37.20.7-2007/Cor. 1-2010
+    urn: urn:ieee:ieee:2010
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C37.20.7-2007/Cor 1-2010 (Corrigendum to IEEE Std C37.20.7-2007)
+    style: v3
+- id: ieee.corrigendum.7699
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2021'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2017'
+      prefix: C
+      parts:
+      - '20'
+      - '7'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C37.20.7-2017/Cor. 1-2021
+    urn: urn:ieee:ieee:2021
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C37.20.7-2017/Cor 1-2021 (Corrigendum to IEEE Std C37.20.7-2017)
+    style: v3
+- id: ieee.corrigendum.7724
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2019'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2017'
+      prefix: C
+      parts:
+      - '24'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C37.24-2017/Cor. 1-2019
+    urn: urn:ieee:ieee:2019
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C37.24-2017/Cor 1-2019 (Corrigendum to IEEE Std C37.24-2017)
+    style: v3
+- id: ieee.corrigendum.7771
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2017'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2016'
+      prefix: C
+      parts:
+      - '41'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C37.41-2016/Cor. 1-2017
+    urn: urn:ieee:ieee:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C37.41-2016/Cor 1-2017 (Corrigenda to IEEE Std C37.41-2016)
+    style: v3
+- id: ieee.corrigendum.7801
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2004'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2003'
+      prefix: C
+      parts:
+      - '60'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C37.60-2003/Cor. 1-2004
+    urn: urn:ieee:ieee:2004
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C37.60-2003/Cor 1-2004 (Corrigendum to IEEE Std C37.60-2003)
+    style: v3
+- id: ieee.corrigendum.7898
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2012'
+    base:
+      _type: pubid:ieee:standard
+      number: '57'
+      year: '2010'
+      prefix: C
+      parts:
+      - '12'
+      - '10'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C57.12.10-2010/Cor. 1-2012
+    urn: urn:ieee:ieee:2012
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C57.12.10-2010/Cor 1-2012 (Corrigendum to IEEE Std C57.12.10-2010)
+    style: v3
+- id: ieee.corrigendum.7925
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2014'
+    base:
+      _type: pubid:ieee:standard
+      number: '57'
+      year: '2010'
+      prefix: C
+      parts:
+      - '12'
+      - '31'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C57.12.31-2010/Cor. 1-2014
+    urn: urn:ieee:ieee:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C57.12.31-2010-Cor 1-2014 (Corrigendum to IEEE Std C57.12.31-2010)
+    style: v3
+- id: ieee.corrigendum.7972
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2013'
+    base:
+      _type: pubid:ieee:standard
+      number: '57'
+      year: '2009'
+      prefix: C
+      parts:
+      - '12'
+      - '60'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C57.12.60-2009/Cor. 1-2013
+    urn: urn:ieee:ieee:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C57.12.60-2009/Cor 1-2013 (Corrigendum to IEEE Std C57.12.60-2009)
+    style: v3
+- id: ieee.corrigendum.7987
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2017'
+    base:
+      _type: pubid:ieee:standard
+      number: '57'
+      year: '2015'
+      prefix: C
+      parts:
+      - '12'
+      - '90'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C57.12.90-2015/Cor. 1-2017
+    urn: urn:ieee:ieee:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C57.12.90-2015/Cor 1-2017 (Corrigendum to IEEE Std C57.12.90-2015)
+    style: v3
+- id: ieee.corrigendum.8074
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2016'
+    base:
+      _type: pubid:ieee:standard
+      number: '57'
+      year: '2015'
+      prefix: C
+      parts:
+      - '163'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C57.163-2015/Cor. 1-2016
+    urn: urn:ieee:ieee:2016
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C57.163-2015/Cor 1-2016 (Corrigendum to IEEE Std C57.163-2015)
+    style: v3
+- id: ieee.corrigendum.8100
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2002'
+    base:
+      _type: pubid:ieee:standard
+      number: '57'
+      year: '1995'
+      prefix: C
+      parts:
+      - '91'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C57.91-1995/Cor. 1-2002
+    urn: urn:ieee:ieee:2002
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C57.91-1995/Cor 1-2002
+    style: v3
+- id: ieee.corrigendum.8124
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2008'
+    base:
+      _type: pubid:ieee:standard
+      number: '62'
+      year: '2003'
+      prefix: C
+      parts:
+      - '21'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C62.21-2003/Cor. 1-2008
+    urn: urn:ieee:ieee:2008
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std. C62.21-2003/Cor 1-2008 (Corrigendum to IEEE Std C62.21-2003)
+    style: v3
+- id: ieee.corrigendum.8143
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2018'
+    base:
+      _type: pubid:ieee:standard
+      number: '62'
+      year: '2010'
+      prefix: C
+      parts:
+      - '35'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C62.35-2010/Cor. 1-2018
+    urn: urn:ieee:ieee:2018
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C62.35-2010/Cor 1-2018 (Corrigendum to IEEE Std C62.35-2010)
+    style: v3
+- id: ieee.corrigendum.8159
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2012'
+    base:
+      _type: pubid:ieee:standard
+      number: '62'
+      year: '2002'
+      prefix: C
+      parts:
+      - '41'
+      - '2'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C62.41.2-2002/Cor. 1-2012
+    urn: urn:ieee:ieee:2012
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C62.41.2-2002_Cor 1-2012 (Corrigendum to IEEE Std C62.41.2-2002)
+    style: v3
+- id: ieee.corrigendum.8182
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2018'
+    base:
+      _type: pubid:ieee:standard
+      number: '62'
+      year: '2017'
+      prefix: C
+      parts:
+      - '55'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C62.55-2017/Cor. 1-2018
+    urn: urn:ieee:ieee:2018
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C62.55-2017/Cor 1-2018 (Corrigendum to IEEE Std C62.55-2017)
+    style: v3
+- id: ieee.corrigendum.8228
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    year: '2020'
+    base:
+      _type: pubid:ieee:standard
+      number: '95'
+      year: '2019'
+      prefix: C
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std C95.1-2019/Cor. 2-2020
+    urn: urn:ieee:ieee:2020
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Std C95.1-2019/Cor 2-2020 (Corrigenda to IEEE Std C95.1-2019)
+    style: v3
+- id: ieee.corrigendum.8262
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '1613'
+      prefix: P
+      stage: Std
+  representations:
+    human: IEEE Std P1613/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.8263
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '1815'
+      year: '2015'
+      prefix: P
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std P1815.1-2015/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+- id: ieee.corrigendum.8264
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '1900'
+      year: '2011'
+      prefix: P
+      parts:
+      - '6'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std P1900.6-2011/Cor. 1
+    urn: urn:ieee:ieee:2011
+  style: v3
+- id: ieee.corrigendum.8266
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2004'
+      prefix: P
+      parts:
+      - '16'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std P802.16-2004/Cor. 1
+    urn: urn:ieee:ieee:2004
+  style: v3
+- id: ieee.corrigendum.8267
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      prefix: P
+      parts:
+      - '16'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std P802.16/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.8268
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      prefix: P
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std P802.3/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.8269
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C135
+      year: '2012'
+      prefix: P
+      parts:
+      - '80'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std PC135.80-2012/Cor. 1
+    urn: urn:ieee:ieee:2012
+  style: v3
+- id: ieee.corrigendum.8271
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      prefix: P
+      parts:
+      - '04'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std PC37.04/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE PC37.04 Cor. 1/D1.1, February 2021
+    style: v3
+  - spelling: IEEE PC37.04 Cor. 1/D1.4, May 2021
+    style: v3
+- id: ieee.corrigendum.8272
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      year: '1999'
+      prefix: P
+      parts:
+      - '09'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std PC37.09-1999/Cor. 1
+    urn: urn:ieee:ieee:1999
+  style: v3
+- id: ieee.corrigendum.8274
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      prefix: P
+      parts:
+      - '20'
+      - '7'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std PC37.20.7/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.8275
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      prefix: P
+      parts:
+      - '60'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std PC37.60/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.8276
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C57
+      year: '2010'
+      prefix: P
+      parts:
+      - '12'
+      - '10'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std PC57.12.10-2010/Cor. 1
+    urn: urn:ieee:ieee:2010
+  style: v3
+- id: ieee.corrigendum.8277
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C57
+      year: '2015'
+      prefix: P
+      parts:
+      - '12'
+      - '90'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std PC57.12.90-2015/Cor. 1
+    urn: urn:ieee:ieee:2015
+  style: v3
+- id: ieee.corrigendum.8285
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '1999'
+      draft_status: Unapproved
+      draft: DB2, Apr 2009
+      prefix: C
+      parts:
+      - '04'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Unapproved C37.04-1999/DB2, Apr 2009/Cor. 1
+    urn: urn:ieee:ieee:1999
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std C37.04-1999/Cor 1_DB2, Apr 2009
+    style: v3
+- id: ieee.corrigendum.8286
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '1999'
+      draft_status: Unapproved
+      draft: DB2-2009-04
+      prefix: C
+      parts:
+      - '04'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Unapproved C37.04-1999/DB2-2009-04/Cor. 1
+    urn: urn:ieee:ieee:1999
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std C37.04-1999/Cor 1/DB2, Apr 2009
+    style: v3
+- id: ieee.corrigendum.8356
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '1137'
+      draft_status: Unapproved
+      draft: D2, Jun 2009
+      prefix: P
+      stage: D2
+  representations:
+    human: IEEE Unapproved P1137/D2, Jun 2009/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P1137_Cor 1/D2, Jun 2009
+    style: v3
+- id: ieee.corrigendum.8383
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2008'
+    base:
+      _type: pubid:ieee:standard
+      number: '1293'
+      year: '1998'
+      draft_status: Unapproved
+      draft: D3, May 2008
+      prefix: P
+      stage: D2
+  representations:
+    human: IEEE Unapproved P1293-1998/D3, May 2008/Cor. 1-2008
+    urn: urn:ieee:ieee:2008
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P1293-1998/Cor 1-2008_D3, May 2008
+    style: v3
+- id: ieee.corrigendum.8384
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2008'
+    base:
+      _type: pubid:ieee:standard
+      number: '1293'
+      year: '1998'
+      draft_status: Unapproved
+      draft: D3-2008-05
+      prefix: P
+      stage: D2
+  representations:
+    human: IEEE Unapproved P1293-1998/D3-2008-05/Cor. 1-2008
+    urn: urn:ieee:ieee:2008
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P1293-1998/Cor 1-2008/D3, May 2008
+    style: v3
+- id: ieee.corrigendum.8399
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '1431'
+      year: '2004'
+      draft_status: Unapproved
+      draft: D3, Apr 2008
+      prefix: P
+      stage: D2
+  representations:
+    human: IEEE Unapproved P1431-2004/D3, Apr 2008/Cor. 1
+    urn: urn:ieee:ieee:2004
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P1431-2004/Cor 1_D3, Apr 2008
+    style: v3
+- id: ieee.corrigendum.8400
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '1431'
+      year: '2004'
+      draft_status: Unapproved
+      draft: D3-2008-04
+      prefix: P
+      stage: D2
+  representations:
+    human: IEEE Unapproved P1431-2004/D3-2008-04/Cor. 1
+    urn: urn:ieee:ieee:2004
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P1431-2004/Cor 1/D3, Apr 2008
+    style: v3
+- id: ieee.corrigendum.8414
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '1484'
+      year: '2002'
+      draft_status: Unapproved
+      draft: D13, Jan 2010
+      prefix: P
+      parts:
+      - '12'
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Unapproved P1484.12.1-2002/D13, Jan 2010/Cor. 1
+    urn: urn:ieee:ieee:2002
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P1484.12.1-2002/Cor 1_D13, Jan 2010
+    style: v3
+- id: ieee.corrigendum.8415
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '1484'
+      year: '2002'
+      draft_status: Unapproved
+      draft: D13-2010-01
+      prefix: P
+      parts:
+      - '12'
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Unapproved P1484.12.1-2002/D13-2010-01/Cor. 1
+    urn: urn:ieee:ieee:2002
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P1484.12.1-2002/Cor 1/D13, Jan 2010
+    style: v3
+- id: ieee.corrigendum.8541
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '1672'
+      year: '2006'
+      draft_status: Unapproved
+      draft: D3, Jun 2008
+      prefix: P
+      stage: D2
+  representations:
+    human: IEEE Unapproved P1672-2006/D3, Jun 2008/Cor. 1
+    urn: urn:ieee:ieee:2006
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P1672-2006_Cor 1/D3, Jun 2008
+    style: v3
+- id: ieee.corrigendum.8630
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '497'
+      year: '2002'
+      draft_status: Unapproved
+      draft: D3-2007-01
+      prefix: P
+      stage: D2
+  representations:
+    human: IEEE Unapproved P497-2002/D3-2007-01/Cor. 1
+    urn: urn:ieee:ieee:2002
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P497-2002/Cor 1/D3, January 2007
+    style: v3
+- id: ieee.corrigendum.8635
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '525'
+      draft_status: Unapproved
+      draft: D1, Sept 2007
+      prefix: P
+      stage: D1
+  representations:
+    human: IEEE Unapproved P525/D1, Sept 2007/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.8636
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '525'
+      draft_status: Unapproved
+      draft: D1-2007-09
+      prefix: P
+      stage: D1
+  representations:
+    human: IEEE Unapproved P525/D1-2007-09/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P525/Cor 1/D1, Sept 2007
+    style: v3
+- id: ieee.corrigendum.8637
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '525'
+      draft_status: Unapproved
+      draft: D2, Dec 2007
+      prefix: P
+      stage: D2
+  representations:
+    human: IEEE Unapproved P525/D2, Dec 2007/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P525_Cor 1/D2, Dec 2007
+    style: v3
+- id: ieee.corrigendum.8650
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '671'
+      draft_status: Unapproved
+      draft: D2, Oct 2009
+      prefix: P
+      stage: D2
+  representations:
+    human: IEEE Unapproved P671/D2, Oct 2009/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P671/Cor 1_D2, Oct 2009
+    style: v3
+- id: ieee.corrigendum.8651
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '671'
+      draft_status: Unapproved
+      draft: D2-2009-10
+      prefix: P
+      stage: D2
+  representations:
+    human: IEEE Unapproved P671/D2-2009-10/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P671/Cor 1/D2, Oct 2009
+    style: v3
+- id: ieee.corrigendum.8725
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      draft_status: Unapproved
+      draft: D4, 2004
+      prefix: P
+      parts:
+      - '16'
+      separator: "."
+      stage: D4
+  representations:
+    human: IEEE Unapproved P802.16/D4, 2004/Cor. 2
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P802.16-2004/Cor 2/D4
+    style: v3
+- id: ieee.corrigendum.8791
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2007'
+      draft_status: Unapproved
+      draft: D3.0 May 2008
+      prefix: P
+      parts:
+      - 1ak
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Unapproved P802.1ak-2007/D3.0 May 2008/Cor. 1
+    urn: urn:ieee:ieee:2007
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P802.1ak-2007/Cor 1/D3.0,May 2008
+    style: v3
+  - spelling: IEEE Unapproved Draft Std P802.1ak-2007/Cor 1_D3.0,May 2008
+    style: v3
+- id: ieee.corrigendum.8792
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      draft_status: Unapproved
+      draft: D1.0, Dec 2007
+      prefix: P
+      parts:
+      - 1ak
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Unapproved P802.1ak/D1.0, Dec 2007/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P802.1ak_Cor 1/D1.0, Dec 2007
+    style: v3
+- id: ieee.corrigendum.8793
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      draft_status: Unapproved
+      draft: D2.0, 2007
+      prefix: P
+      parts:
+      - 1ak
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Unapproved P802.1ak/D2.0, 2007/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P802.1ak-2007/Cor 1/D2.0
+    style: v3
+- id: ieee.corrigendum.8814
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2005'
+      draft_status: Unapproved
+      draft: D2.0, Mar 2007
+      prefix: P
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Unapproved P802.3-2005/D2.0, Mar 2007/Cor. 2
+    urn: urn:ieee:ieee:2005
+  style: v3
+- id: ieee.corrigendum.8815
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2005'
+      draft_status: Unapproved
+      draft: D2.0-2006-03
+      prefix: P
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Unapproved P802.3-2005/D2.0-2006-03/Cor. 1
+    urn: urn:ieee:ieee:2005
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Std P802.3-2005/Cor 1/D2.0, Mar 2006
+    style: v3
+- id: ieee.corrigendum.8816
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2005'
+      draft_status: Unapproved
+      draft: D2.0-2007-03
+      prefix: P
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Unapproved P802.3-2005/D2.0-2007-03/Cor. 2
+    urn: urn:ieee:ieee:2005
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P802.3-2005/Cor 2/D2.0, Mar 2007
+    style: v3
+- id: ieee.corrigendum.8862
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      year: '1999'
+      draft_status: Unapproved
+      draft: D3, May 2009
+      prefix: P
+      parts:
+      - '04'
+      separator: "."
+      stage: D2
+  representations:
+    human: IEEE Unapproved PC37.04-1999/D3, May 2009/Cor. 1
+    urn: urn:ieee:ieee:1999
+  style: v3
+- id: ieee.corrigendum.8863
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      year: '1999'
+      draft_status: Unapproved
+      draft: D3-2009-05
+      prefix: P
+      parts:
+      - '04'
+      separator: "."
+      stage: D2
+  representations:
+    human: IEEE Unapproved PC37.04-1999/D3-2009-05/Cor. 1
+    urn: urn:ieee:ieee:1999
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std PC37.04-1999/Cor 1/D3, May 2009
+    style: v3
+- id: ieee.corrigendum.8897
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      year: '2001'
+      draft_status: Unapproved
+      draft: D3-2009-08
+      prefix: P
+      parts:
+      - '20'
+      - '7'
+      separator: "."
+      stage: D2
+  representations:
+    human: IEEE Unapproved PC37.20.7-2001/D3-2009-08/Cor. 1
+    urn: urn:ieee:ieee:2001
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std PC37.20.7-2001 Cor 1/D3, Aug 2009
+    style: v3
+- id: ieee.corrigendum.8898
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      draft_status: Unapproved
+      draft: D4, 2007
+      prefix: P
+      parts:
+      - '20'
+      - '7'
+      separator: "."
+      stage: D4
+  representations:
+    human: IEEE Unapproved PC37.20.7/D4, 2007/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std PC37.20.7-2007 Cor 1/D4
+    style: v3
+- id: ieee.corrigendum.8983
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C62
+      year: '2003'
+      draft_status: Unapproved
+      draft: D5, Mar 2008
+      prefix: P
+      parts:
+      - '21'
+      separator: "."
+      stage: D4
+  representations:
+    human: IEEE Unapproved PC62.21-2003/D5, Mar 2008/Cor. 1
+    urn: urn:ieee:ieee:2003
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std PC62.21-2003-Cor_1/D5, Mar 2008
+    style: v3
+- id: ieee.corrigendum.8985
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C62
+      draft_status: Unapproved
+      draft: D4, Oct 2007
+      prefix: P
+      parts:
+      - '21'
+      separator: "."
+      stage: D4
+  representations:
+    human: IEEE Unapproved PC62.21/D4, Oct 2007/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+- id: ieee.corrigendum.8986
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: C62
+      draft_status: Unapproved
+      draft: D4-2007-10
+      prefix: P
+      parts:
+      - '21'
+      separator: "."
+      stage: D4
+  representations:
+    human: IEEE Unapproved PC62.21/D4-2007-10/Cor. 1
+    urn: urn:ieee:ieee
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std PC62.21/Cor 1/D4, Oct 2007
+    style: v3
+- id: ieee.corrigendum.9139
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2020'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2018'
+      parenthetical_content: E
+      parts:
+      - 1AC
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1AC:2018 (E)/Cor. 1-2020
+    urn: urn:ieee:iso:2020
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC/IEEE 8802-1AC:2018/Cor.1:2020(E)
+    style: v2
+- id: ieee.corrigendum.9143
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2021'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2020'
+      parts:
+      - 1AE
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1AE:2020/Cor. 1-2021
+    urn: urn:ieee:iso:2021
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC/IEEE 8802-1AE:2020/Cor.1:2021 (Adoption of IEEE Standard 802.1AE-2018/Cor
+      1 -2020)
+    style: v2
+- id: ieee.corrigendum.9148
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2018'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2016'
+      parenthetical_content: E
+      parts:
+      - 1AX
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1AX:2016 (E)/Cor. 1-2018
+    urn: urn:ieee:iso:2018
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC/IEEE 8802-1AX:2016/Cor.1:2018(E)
+    style: v2
+- id: ieee.corrigendum.9159
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2017'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2016'
+      parenthetical_content: E
+      parts:
+      - 1Q
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1Q:2016 (E)/Cor. 1-2017
+    urn: urn:ieee:iso:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC/IEEE 8802-1Q:2016/Cor 1:2017(E)
+    style: v3
+- id: ieee.corrigendum.9166
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2018'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2018'
+      parenthetical_content: E
+      parts:
+      - '21'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-21:2018 (E)/Cor. 1-2018
+    urn: urn:ieee:iso:2018
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC/IEEE 8802-21:2018/Cor.1:2018(E)
+    style: v2
+- id: ieee.corrigendum.9183
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2018'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2017'
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3:2017 (E)/Cor. 1-2018
+    urn: urn:ieee:iso:2018
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC/IEEE 8802-3:2017/Cor.1:2018(E)
+    style: v2
+- id: ieee.corrigendum.9199
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    year: '2017'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '9945'
+      year: '2009'
+      parenthetical_content: E
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 9945:2009 (E)/Cor. 2-2017
+    urn: urn:ieee:iso:2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC/IEEE 9945:2009/Cor.2:2017(E)
+    style: v2

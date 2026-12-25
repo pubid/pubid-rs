@@ -45,6 +45,7 @@ pub mod graph;
 pub mod iala;
 pub mod iana;
 pub mod iec;
+pub mod ieee;
 pub mod ieee_code;
 pub mod ietf;
 pub mod iho;
@@ -99,6 +100,7 @@ pub use graph::{
 pub use iala::{IalaIdentifier, IalaKind};
 pub use iana::IanaIdentifier;
 pub use iec::{IecDocument, IecIdentifier, IecKind, IecSupplement};
+pub use ieee::{AdoptedIdentifier, IeeeIdentifier, IeeeKind, IeeeRelationship, IeeeTypedStage};
 pub use ietf::{IetfIdentifier, IetfKind};
 pub use iho::{IhoIdentifier, IhoKind};
 pub use ire::IreIdentifier;
