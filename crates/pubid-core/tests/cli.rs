@@ -164,7 +164,7 @@ fn resolve_without_a_doi_mapping_omits_it() {
 /// A parsed identifier with no attested mapping is exit 4 (unmapped).
 #[test]
 fn resolve_unmapped_is_exit_4() {
-    let (_, stderr, code) = pubid(&["resolve", "ISBN 978-0-306-40615-7"]);
+    let (_, stderr, code) = pubid(&["resolve", "ANSI 802.3-2012"]);
     assert_eq!(code, 4, "stderr: {stderr}");
     assert!(
         stderr.contains("no attested publisher URL"),

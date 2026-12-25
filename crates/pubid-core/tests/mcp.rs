@@ -427,8 +427,8 @@ async fn resolve_returns_the_cli_json_shape() {
 }
 
 /// A parsed input the resolver table does not map is an `unmapped`
-/// tool error naming the flavor and the `_type` (the isbn case: no
-/// attested DOI pattern).
+/// tool error naming the flavor and the `_type` (the ansi case: no
+/// attested landing page).
 #[tokio::test(flavor = "multi_thread", worker_threads = 2)]
 async fn resolve_unmapped_is_a_tool_error() {
     let client = connected().await;
@@ -436,13 +436,13 @@ async fn resolve_unmapped_is_a_tool_error() {
         &call(
             &client,
             "pubid_resolve",
-            json!({ "input": "ISBN 978-0-306-40615-7", "flavor": "isbn" }),
+            json!({ "input": "ANSI 802.3-2012", "flavor": "ansi" }),
         )
         .await,
     );
     assert_eq!(failure["error_class"], "unmapped");
-    assert_eq!(failure["flavor"], "isbn");
-    assert_eq!(failure["type"], "pubid:isbn:book");
+    assert_eq!(failure["flavor"], "ansi");
+    assert_eq!(failure["type"], "pubid:ansi:standard");
 }
 
 // ---------------------------------------------------------------------------

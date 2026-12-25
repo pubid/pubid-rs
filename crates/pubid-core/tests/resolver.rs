@@ -34,14 +34,14 @@ fn every_entry_is_attested_and_renders() {
         let identifier = impl_.parse(&entry.example.input).unwrap_or_else(|error| {
             panic!("example {:?} does not parse: {error}", entry.example.input)
         });
-        let type_tag = identifier
-            .to_hash()
+        let hash = identifier.to_hash();
+        let type_tag = hash
             .get("_type")
             .and_then(serde_json::Value::as_str)
             .expect("parsed example carries a _type")
             .to_string();
         assert!(
-            entry.matches(&type_tag),
+            entry.matches(&hash),
             "entry for flavor {} does not match its own example's _type {type_tag}",
             entry.flavor
         );
@@ -63,7 +63,7 @@ fn every_entry_is_attested_and_renders() {
 /// The table is versioned and carries its editorial notes.
 #[test]
 fn table_is_versioned() {
-    assert_eq!(resolver_version(), "1.0.0");
+    assert_eq!(resolver_version(), "1.1.0");
     let table = resolver_table();
     assert!(!table.notes.is_empty(), "the table carries no notes");
 }
@@ -165,6 +165,170 @@ fn iho_page_follows_the_series_letter() {
     assert_eq!(b.url, "https://iho.int/en/b-12");
 }
 
+/// The JIS Webdesk detail page keys on the printed designation, its
+/// spaces query-encoded; the parts trail hyphen-joined.
+#[test]
+fn jis_webdesk_detail_page() {
+    let plain = resolve("JIS X 0208:1997", Some("jis")).expect("resolves");
+    assert_eq!(
+        plain.url,
+        "https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS%20X%200208:1997"
+    );
+    assert_eq!(plain.type_tag, "pubid:jis:japanese-industrial-standard");
+    let part = resolve("JIS B 4126-10:2016", Some("jis")).expect("resolves");
+    assert_eq!(
+        part.url,
+        "https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS%20B%204126-10:2016"
+    );
+    let nested = resolve("JIS B 2005-2-1:2019", Some("jis")).expect("resolves");
+    assert_eq!(
+        nested.url,
+        "https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS%20B%202005-2-1:2019"
+    );
+}
+
+/// The ETSI deliver directories: the kind directory, the number's
+/// hundred bucket and the leaf (the digits plus the zero-padded
+/// parts).
+#[test]
+fn etsi_deliver_directories() {
+    let en = resolve("ETSI EN 300 451 V1.1.1 (2001-02)", Some("etsi")).expect("resolves");
+    assert_eq!(
+        en.url,
+        "https://www.etsi.org/deliver/etsi_en/300400_300499/300451/"
+    );
+    let ts = resolve("ETSI TS 128 656 V11.3.0 (2016-08)", Some("etsi")).expect("resolves");
+    assert_eq!(
+        ts.url,
+        "https://www.etsi.org/deliver/etsi_ts/128600_128699/128656/"
+    );
+    let part = resolve("ETSI EG 201 026-1 V1.1.1 (1997-07)", Some("etsi")).expect("resolves");
+    assert_eq!(
+        part.url,
+        "https://www.etsi.org/deliver/etsi_eg/201000_201099/20102601/"
+    );
+    // Two parts nest into a four-digit leaf, and the first hundred's
+    // bucket label starts at 001 (the probed 300001_300099 form).
+    let nested = resolve("ETSI EN 300 019-1-0 V2.1.2 (2003-09)", Some("etsi")).expect("resolves");
+    assert_eq!(
+        nested.url,
+        "https://www.etsi.org/deliver/etsi_en/300001_300099/3000190100/"
+    );
+}
+
+/// The ETSI letter-prefixed and dotted kinds carry their own path
+/// shape, and the 3-digit/6-digit buckets keep the number's width.
+#[test]
+fn etsi_prefix_and_dotted_kinds() {
+    let gs = resolve("ETSI GS AFI 001 V1.1.1 (2011-06)", Some("etsi")).expect("resolves");
+    assert_eq!(
+        gs.url,
+        "https://www.etsi.org/deliver/etsi_gs/AFI/001_099/001/"
+    );
+    let gr = resolve("ETSI GR SAI 001 V1.1.1 (2022-01)", Some("etsi")).expect("resolves");
+    assert_eq!(
+        gr.url,
+        "https://www.etsi.org/deliver/etsi_gr/SAI/001_099/001/"
+    );
+    let gts = resolve("ETSI GTS 03.04 V3.1.0 (1995-01)", Some("etsi")).expect("resolves");
+    assert_eq!(gts.url, "https://www.etsi.org/deliver/etsi_gts/03/0304/");
+    let i_ets = resolve("ETSI I-ETS 300 305 ed.1 (1994-12)", Some("etsi")).expect("resolves");
+    assert_eq!(
+        i_ets.url,
+        "https://www.etsi.org/deliver/etsi_i_ets/300300_300399/300305/"
+    );
+    let etr = resolve("ETSI ETR 059 ed.1 (1993-01)", Some("etsi")).expect("resolves");
+    assert_eq!(
+        etr.url,
+        "https://www.etsi.org/deliver/etsi_etr/001_099/059/"
+    );
+    let sr = resolve("ETSI SR 003 232 V1.1.1 (2011-02)", Some("etsi")).expect("resolves");
+    assert_eq!(
+        sr.url,
+        "https://www.etsi.org/deliver/etsi_sr/003200_003299/003232/"
+    );
+}
+
+/// The ETSI kind with no deliver directory stays `Unmapped`: the
+/// entry's `when` names only the kinds the directory serves, so the
+/// ETS kind never renders a link the publisher does not carry.
+#[test]
+fn etsi_kind_without_a_deliver_directory_is_unmapped() {
+    let error = resolve("ETSI ETS 300 012 ed.1 (1993-08)", Some("etsi"))
+        .expect_err("ETS has no deliver directory");
+    match error {
+        ResolveError::Unmapped { flavor, type_tag } => {
+            assert_eq!(flavor, "etsi");
+            assert_eq!(type_tag, "pubid:etsi:etsi-standard");
+        }
+        other => panic!("expected Unmapped, got {other:?}"),
+    }
+}
+
+/// The IALA product pages key on the lowercase designator; the annex
+/// resolves to its base document's page.
+#[test]
+fn iala_product_pages_follow_the_kind_letter() {
+    let g = resolve("IALA G1004 Ed 3", Some("iala")).expect("resolves");
+    assert_eq!(g.url, "https://www.iala-aism.org/product/g1004");
+    let r = resolve("IALA R0101 Ed 3.0", Some("iala")).expect("resolves");
+    assert_eq!(r.url, "https://www.iala-aism.org/product/r0101");
+    let s = resolve("IALA S1010 Ed 2.0", Some("iala")).expect("resolves");
+    assert_eq!(s.url, "https://www.iala-aism.org/product/s1010");
+    let m = resolve("IALA M0001 Ed 9.0", Some("iala")).expect("resolves");
+    assert_eq!(m.url, "https://www.iala-aism.org/product/m0001");
+    let c = resolve("IALA C0103-1 Ed 3.0", Some("iala")).expect("resolves");
+    assert_eq!(c.url, "https://www.iala-aism.org/product/c0103-1");
+    let annex = resolve("IALA G1045 Annex Ed 1", Some("iala")).expect("resolves");
+    assert_eq!(annex.url, "https://www.iala-aism.org/product/g1045");
+    let publication = resolve("IALA 14th-iala-symposium-report", Some("iala")).expect("resolves");
+    assert_eq!(
+        publication.url,
+        "https://www.iala-aism.org/product/14th-iala-symposium-report"
+    );
+}
+
+/// The IALA kinds with no product page stay `Unmapped` (an annex
+/// too, when its base kind has none).
+#[test]
+fn iala_kinds_without_a_product_page_are_unmapped() {
+    for input in [
+        "IALA L2.1.11 Ed 2",
+        "IALA A12-01",
+        "S-201",
+        "S-201 ANNEX B2",
+    ] {
+        let error = resolve(input, Some("iala")).expect_err("no IALA product page");
+        assert!(
+            matches!(error, ResolveError::Unmapped { ref flavor, .. } if flavor == "iala"),
+            "{input}: got {error:?}"
+        );
+    }
+}
+
+/// The ISBN entry renders WorldCat's ISBN search on the
+/// separator-free `raw` ISBN (no alternate: the documented Open
+/// Library deep link could not be probed from this host).
+#[test]
+fn isbn_resolves_to_the_worldcat_isbn_search() {
+    let hyphenated = resolve("ISBN 978-0-306-40615-7", Some("isbn")).expect("resolves");
+    assert_eq!(
+        hyphenated.url,
+        "https://search.worldcat.org/search?q=bn:9780306406157"
+    );
+    assert!(hyphenated.alternates.is_empty());
+    let isbn10 = resolve("ISBN 0-306-40615-2", Some("isbn")).expect("resolves");
+    assert_eq!(
+        isbn10.url,
+        "https://search.worldcat.org/search?q=bn:0306406152"
+    );
+    let raw = resolve("ISBN 9783161484100", Some("isbn")).expect("resolves");
+    assert_eq!(
+        raw.url,
+        "https://search.worldcat.org/search?q=bn:9783161484100"
+    );
+}
+
 /// The W3C dated alternate renders only when the identifier carries a
 /// date and its kind prints a maturity token.
 #[test]
@@ -197,12 +361,12 @@ fn detection_resolves_the_unambiguous_input() {
 /// parse failure.
 #[test]
 fn unmapped_flavor_is_unmapped() {
-    let error = resolve("ISBN 978-0-306-40615-7", Some("isbn"))
-        .expect_err("isbn carries no attested landing page");
+    let error = resolve("ANSI 802.3-2012", Some("ansi"))
+        .expect_err("ansi carries no attested landing page");
     match error {
         ResolveError::Unmapped { flavor, type_tag } => {
-            assert_eq!(flavor, "isbn");
-            assert_eq!(type_tag, "pubid:isbn:book");
+            assert_eq!(flavor, "ansi");
+            assert_eq!(type_tag, "pubid:ansi:standard");
         }
         other => panic!("expected Unmapped, got {other:?}"),
     }
