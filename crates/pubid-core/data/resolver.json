@@ -191,7 +191,7 @@
         "input": "JIS X 0208:1997",
         "url": "https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS%20X%200208:1997"
       },
-      "source": "JSA Webdesk (the Japan Standards Association's standards catalogue): the per-standard detail page keys on the printed designation (spaces query-encoded) — https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS%20X%200208:1997 (HTTP 200, title `JIS X 0208:1997 ... | 日本規格協会`) and ...?bunsyo_id=JIS%20B%204126-10:2016 (HTTP 200, the part hyphen-joined as printed). A 40-number probe over the jis fixture corpus: 24 returned 200 with the designation in the page title; the rest — editions no longer carried by the catalogue — return the JSA error page (HTTP 500, the same response an unknown number, JIS Z 9999:1999, gives)."
+      "source": "JSA Webdesk (the Japan Standards Association's standards catalogue): the per-standard detail page keys on the printed designation (spaces query-encoded) — https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS%20X%200208:1997 (HTTP 200, title `JIS X 0208:1997 ... | 日本規格協会`) and ...?bunsyo_id=JIS%20B%204126-10:2016 (HTTP 200, the part hyphen-joined as printed). A 40-number probe over the jis fixture corpus: 24 returned 200 with the designation in the page title; the rest — editions no longer carried by the catalogue — return the JSA error page (HTTP 500, the same response an unknown number, JIS Z 9999:1999, gives). The welding-engineering kinds (WES) are not JSA standards: ...?bunsyo_id=WES%201112(E):2022 answers a 200 shell whose document title is empty (the page says no standard matches), so those kinds stay unmapped."
     },
     {
       "flavor": "etsi",
