@@ -29,10 +29,9 @@ struct Options {
     testsuite: Option<PathBuf>,
     flavor: String,
     all: bool,
-    /// Flavors to skip on an `--all` run: the ones gated at their own
-    /// flavor-only testsuite ref (see `/pins.yaml`,
-    /// `testsuite_ref_*`), whose `tests/<flavor>/` at the generic ref
-    /// records the pre-round rows. A skipped flavor prints its line —
+    /// Flavors to skip on an `--all` run: the ones with no corpus gate
+    /// at the checkout (the iec scoped port, gated by its module tests
+    /// instead; see `/pins.yaml`). A skipped flavor prints its line —
     /// visible debt placement, never a silent pass.
     skip: Vec<String>,
 }
@@ -95,14 +94,12 @@ fn main() -> ExitCode {
         None => None,
     };
     for flavor in &flavors {
-        // A flavor gated at its own flavor-only testsuite ref skips
-        // the generic checkout run: its `tests/<flavor>/` at this ref
-        // records the pre-round rows, and the dedicated
-        // `--testsuite <flavor-ref>/tests --flavor <name>` step gates
-        // it at the pinned corpus (the wmo shape, where the fallback
-        // is dir absence; iho's dir exists with the pre-re-key rows).
+        // A flavor with no corpus gate at the checkout (the iec scoped
+        // port) skips the generic checkout run: its `tests/<flavor>/`
+        // rows exercise faces the port deliberately rejects, so the
+        // flavor's module tests carry the gate instead.
         if opts.all && opts.skip.iter().any(|skipped| skipped == flavor) {
-            println!("flavor {flavor} skipped (gated at its flavor-only testsuite ref)");
+            println!("flavor {flavor} skipped (no corpus gate at this ref)");
             continue;
         }
         // A ported flavor whose corpus slice has not landed yet is
@@ -275,7 +272,7 @@ fn print_help() {
         "usage: conformance [--flavor <name>] [--all] [--skip-flavor <name>] [--testsuite <tests-dir>]\
          \n  default: the vendored doi slice\
          \n  --all: every ported flavor (vendored slices, or the testsuite checkout)\
-         \n  --skip-flavor: exclude a flavor from --all (gated at its flavor-only testsuite ref)\
+         \n  --skip-flavor: exclude a flavor from --all (no corpus gate at the checkout)\
          \n  --examples: emit the corpus-fed example set (vendored slices, JSON)\
          \n  TESTSUITE_DIR or --testsuite: run against a pubid-testsuite checkout"
     );

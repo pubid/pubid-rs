@@ -106,7 +106,7 @@ pub enum Identifier {
     Wmo(WmoIdentifier),
     /// An IHO identifier (the S/P/M/B/C series, the S-158 product
     /// model, renamed from `checks_for` by gem #783). The flavor is
-    /// ported; its corpus is gated at the flavor-only testsuite pin.
+    /// ported; its corpus is gated at the testsuite pin.
     Iho(crate::iho::IhoIdentifier),
     /// An IALA identifier (the typed series, the S-2xx product
     /// specifications and the codeless slug publications).

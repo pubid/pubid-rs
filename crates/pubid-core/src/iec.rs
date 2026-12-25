@@ -41,7 +41,7 @@
 //!
 //! The artifact is the contract: parse runs through the vendored
 //! pubid-grammar envelope (`artifacts/iec.json`, byte-copied from
-//! pubid-grammar at the `grammar_ref_iec` pin — the #188 flywheel gap
+//! pubid-grammar at the `grammar_ref` pin — the #188 flywheel gap
 //! faces rebake, ad64d52), and the URN layout is the published
 //! `urn:iec:std:` positional scheme the relaton-data-iec corpus pins:
 //!

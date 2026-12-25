@@ -68,6 +68,22 @@ fn embedded_artifact_suite_is_green() {
 }
 
 #[test]
+fn every_vendored_envelope_loads_and_self_tests() {
+    // The vendored-only envelopes (adobe and the `_pfs` flavors) have no
+    // ported flavor, so the smoke command never loads them. This gate
+    // keeps the VENDORED_FROM claim honest for every envelope, whichever
+    // ref it was copied from: each one loads checksum-verified and its
+    // embedded suite is green under the locked parsanol runtime.
+    for flavor in pubid::VENDORED_FLAVORS {
+        let artifact = pubid::flavor_artifact(flavor)
+            .expect("vendored flavor lookup")
+            .unwrap_or_else(|err| panic!("{flavor}: {err}"));
+        let failures = artifact.run_tests();
+        assert!(failures.is_empty(), "{flavor} embedded suite: {failures:?}");
+    }
+}
+
+#[test]
 fn schema_materialization_carries_the_bound_attributes() {
     let pubid = Pubid::embedded_doi().expect("embedded artifact");
     let (entry, attributes) = pubid.materialize("doi:10.1000/182").expect("materialize");

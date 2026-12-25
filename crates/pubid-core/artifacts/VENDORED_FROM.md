@@ -2,14 +2,20 @@
 
 
 The `*.json` envelopes in this directory are byte-copied from
-`pubid/pubid-grammar@208cf484cfb6eeaf162b35c1ebeebbf93a25c5e5`,
+`pubid/pubid-grammar@ef9ae519116682677677d4f11964073adca793da`,
 `artifacts/<flavor>.json` (see `/pins.yaml`, `grammar_ref`). All
-envelopes come from that one grammar main snapshot (grammar #197,
-the PFS generator's implicit IEC adoption printed-face facet — the
-artifacts are byte-identical to #196, the IEC doubled copublisher slash
-round, after #195 the SAE wave-4 faces, #194 the CENELEC
-interpretation-sheet/FprAB + nema round and #193 the joint ISO/CIE
-identifier round).
+envelopes come from that one grammar main snapshot (grammar #198 — the
+CEN tail facets of the `cen_pfs` definition: the sheet column, the
+dotted part separator, the interpretation sheet, the draft amendment
+and the adopted-ED face; the README-only render-coverage note after
+it), after #197 the PFS generator's implicit IEC adoption printed-face
+facet, #196 the IEC doubled copublisher slash round, #195 the SAE
+wave-4 faces, #194 the CENELEC interpretation-sheet/FprAB + nema
+round and #193 the joint ISO/CIE identifier round. At this ref only
+`cen_pfs.json` differs from the previous pin (208cf484, #197): every
+other envelope is byte-identical, and the flavor-only `grammar_ref_*`
+pins (eu, arxiv, ansi, wmo, iho, iala, iec) collapsed into
+`grammar_ref` because their blobs are identical to main here.
 
 | flavor | sha256 (file) |
 | ------ | ------------- |
@@ -22,7 +28,7 @@ identifier round).
 | calconnect_pfs | `c7dc1a203d4012a43c001dba32b49858f9a9473063f497f94e503c697648c9a7` |
 | ccsds | `b378059148e23ec1404e7143245f2cc775b8c6e5173c02b5fa367596a039b55a` |
 | cen_cenelec | `dbd03897f56d29f42632300dde0523b0468ef8013d65eff6c86380b629e074d9` |
-| cen_pfs | `4604d76dd2dbc2323f168cff937851563e113898b40047790d3458727976099d` |
+| cen_pfs | `b3bde572a8375fdec6122ab28db36cafdd431e17000a7ba9473372b29111443b` |
 | doi | `448dba29b6222e87d41da3a06ae2cc23702822ff25a34dcece2b8215268efd6b` |
 | doi_pfs | `a9131d620659403a4ef7f1ac3c11c5d2b81dcafeac26265d07a350db2b731be9` |
 | ecma | `c00b04261a47f398fcd8596a1610587b39d57b00bc06b49e718e8131c75472ad` |
@@ -63,4 +69,4 @@ Notes:
   self-tests green under the locked `parsanol = "0.20"` runtime.
 
 Refresh by re-copying the files from the new grammar ref and updating
-the `grammar_ref*` entries in `/pins.yaml` together with this note.
+the `grammar_ref` entry in `/pins.yaml` together with this note.

@@ -2,12 +2,18 @@
 
 The flavor directories beside this note hold the byte-copied
 pubid-testsuite corpora (see `/pins.yaml`, `testsuite_ref`). Every
-slice was copied from `pubid/pubid-testsuite@4d88076528bd15416e6c10eef936ab764cd1319d`
-(`tests/<flavor>/`) — testsuite main at the IEC corpus round for the
-doubled copublisher slash (pubid-testsuite#166), after the
-CENELEC/NEMA round, the v2.0.80/v2.0.82 freezes and the NIST
-handbook round. `nesc` and `ire` are vendored-only (no
-`tests/<flavor>/` corpus in the testsuite).
+slice was copied from `pubid/pubid-testsuite@12ae880953d113372daadb71b2c50ed7cb7f0072`
+(`tests/<flavor>/`) — testsuite main at the v2.0.88 corpus freeze
+(pubid-testsuite#178), after the cen_pfs tail-facets freeze (#177)
+and the IEC flywheel corpus rounds (#172, #174 — the 2026-12-19 and
+2026-12-20 graduates). `tests/` changed only for `iec` and `cen_pfs`
+since the previous pin (4d880765, #168), and neither flavor carries a
+vendored slice (`iec` is the scoped port with no corpus gate,
+`cen_pfs` is vendored-only), so every slice here is byte-identical
+across the refresh — including the ansi, wmo, iho and iala slices,
+which are byte copies of `tests/<flavor>/` at this same ref (their
+flavor-only pins collapsed into `testsuite_ref`). `nesc` and `ire`
+are vendored-only (no `tests/<flavor>/` corpus in the testsuite).
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
