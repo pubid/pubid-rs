@@ -1,0 +1,17 @@
+---
+- id: nist.owmwp.17237
+  identifier:
+    _type: pubid:nist:owmwp
+    number: 06-13
+    edition:
+      type: e
+      id: '2018'
+    publisher: NIST
+    series: OWMWP
+  representations:
+    human: NIST OWMWP 06-13e2018
+    urn: urn:nist:owmwp:06-13.e2018.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST OWMWP 06-13-2018
+    style: v3

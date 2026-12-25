@@ -1,0 +1,2785 @@
+---
+- id: nist.commercial_standard.2006
+  identifier:
+    _type: pubid:nist:commercial-standard
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS
+    urn: urn:nist:cs:supp
+  style: v3
+- id: nist.commercial_standard.2007
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 0-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 0-30
+    urn: urn:nist:cs:0-30.supp
+  style: v3
+- id: nist.commercial_standard.2008
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 0-39
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 0-39
+    urn: urn:nist:cs:0-39.supp
+  style: v3
+- id: nist.commercial_standard.2009
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 0-40
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 0-40
+    urn: urn:nist:cs:0-40.supp
+  style: v3
+- id: nist.commercial_standard.2010
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: '1'
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 1
+    urn: urn:nist:cs:1.supp
+  style: v3
+- id: nist.commercial_standard.2011
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 1-28
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 1-28
+    urn: urn:nist:cs:1-28.supp
+  style: v3
+- id: nist.commercial_standard.2012
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 1-32
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 1-32
+    urn: urn:nist:cs:1-32.supp
+  style: v3
+- id: nist.commercial_standard.2013
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 1-42
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 1-42
+    urn: urn:nist:cs:1-42.supp
+  style: v3
+- id: nist.commercial_standard.2014
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 10-29
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 10-29
+    urn: urn:nist:cs:10-29.supp
+  style: v3
+- id: nist.commercial_standard.2015
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 100-42
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 100-42
+    urn: urn:nist:cs:100-42.supp
+  style: v3
+- id: nist.commercial_standard.2016
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 100-44
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 100-44
+    urn: urn:nist:cs:100-44.supp
+  style: v3
+- id: nist.commercial_standard.2017
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 100-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 100-47
+    urn: urn:nist:cs:100-47.supp
+  style: v3
+- id: nist.commercial_standard.2018
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 101-43
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 101-43
+    urn: urn:nist:cs:101-43.supp
+  style: v3
+- id: nist.commercial_standard.2019
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 102E-42
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 102E-42
+    urn: urn:nist:cs:102E-42.supp
+  style: v3
+- id: nist.commercial_standard.2020
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 103-42
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 103-42
+    urn: urn:nist:cs:103-42.supp
+  style: v3
+- id: nist.commercial_standard.2021
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 103-48
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 103-48
+    urn: urn:nist:cs:103-48.supp
+  style: v3
+- id: nist.commercial_standard.2022
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 104-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 104-46
+    urn: urn:nist:cs:104-46.supp
+  style: v3
+- id: nist.commercial_standard.2023
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 104-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 104-49
+    urn: urn:nist:cs:104-49.supp
+  style: v3
+- id: nist.commercial_standard.2024
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 105-43
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 105-43
+    urn: urn:nist:cs:105-43.supp
+  style: v3
+- id: nist.commercial_standard.2025
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 105-48
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 105-48
+    urn: urn:nist:cs:105-48.supp
+  style: v3
+- id: nist.commercial_standard.2026
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 106-44
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 106-44
+    urn: urn:nist:cs:106-44.supp
+  style: v3
+- id: nist.commercial_standard.2027
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 107-45
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 107-45
+    urn: urn:nist:cs:107-45.supp
+  style: v3
+- id: nist.commercial_standard.2028
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 108-43
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 108-43
+    urn: urn:nist:cs:108-43.supp
+  style: v3
+- id: nist.commercial_standard.2029
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 109-44
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 109-44
+    urn: urn:nist:cs:109-44.supp
+  style: v3
+- id: nist.commercial_standard.2030
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 11-29
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 11-29
+    urn: urn:nist:cs:11-29.supp
+  style: v3
+- id: nist.commercial_standard.2031
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 11-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 11-41
+    urn: urn:nist:cs:11-41.supp
+  style: v3
+- id: nist.commercial_standard.2032
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 110-43
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 110-43
+    urn: urn:nist:cs:110-43.supp
+  style: v3
+- id: nist.commercial_standard.2033
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 111-43
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 111-43
+    urn: urn:nist:cs:111-43.supp
+  style: v3
+- id: nist.commercial_standard.2034
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 112-43
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 112-43
+    urn: urn:nist:cs:112-43.supp
+  style: v3
+- id: nist.commercial_standard.2035
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 113-44
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 113-44
+    urn: urn:nist:cs:113-44.supp
+  style: v3
+- id: nist.commercial_standard.2036
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 113-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 113-51
+    urn: urn:nist:cs:113-51.supp
+  style: v3
+- id: nist.commercial_standard.2037
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 114-43
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 114-43
+    urn: urn:nist:cs:114-43.supp
+  style: v3
+- id: nist.commercial_standard.2038
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 115-44
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 115-44
+    urn: urn:nist:cs:115-44.supp
+  style: v3
+- id: nist.commercial_standard.2039
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 116-44
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 116-44
+    urn: urn:nist:cs:116-44.supp
+  style: v3
+- id: nist.commercial_standard.2040
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 117-44
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 117-44
+    urn: urn:nist:cs:117-44.supp
+  style: v3
+- id: nist.commercial_standard.2041
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 117-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 117-49
+    urn: urn:nist:cs:117-49.supp
+  style: v3
+- id: nist.commercial_standard.2042
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 118-44
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 118-44
+    urn: urn:nist:cs:118-44.supp
+  style: v3
+- id: nist.commercial_standard.2043
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 12-29
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 12-29
+    urn: urn:nist:cs:12-29.supp
+  style: v3
+- id: nist.commercial_standard.2044
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 12-33
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 12-33
+    urn: urn:nist:cs:12-33.supp
+  style: v3
+- id: nist.commercial_standard.2045
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 12-35
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 12-35
+    urn: urn:nist:cs:12-35.supp
+  style: v3
+- id: nist.commercial_standard.2046
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 12-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 12-38
+    urn: urn:nist:cs:12-38.supp
+  style: v3
+- id: nist.commercial_standard.2047
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 12-40
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 12-40
+    urn: urn:nist:cs:12-40.supp
+  style: v3
+- id: nist.commercial_standard.2048
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 12-48
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 12-48
+    urn: urn:nist:cs:12-48.supp
+  style: v3
+- id: nist.commercial_standard.2049
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 120-44
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 120-44
+    urn: urn:nist:cs:120-44.supp
+  style: v3
+- id: nist.commercial_standard.2050
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 120-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 120-46
+    urn: urn:nist:cs:120-46.supp
+  style: v3
+- id: nist.commercial_standard.2051
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 120-48
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 120-48
+    urn: urn:nist:cs:120-48.supp
+  style: v3
+- id: nist.commercial_standard.2052
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 121-45
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 121-45
+    urn: urn:nist:cs:121-45.supp
+  style: v3
+- id: nist.commercial_standard.2053
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 122-45
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 122-45
+    urn: urn:nist:cs:122-45.supp
+  style: v3
+- id: nist.commercial_standard.2054
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 122-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 122-49
+    urn: urn:nist:cs:122-49.supp
+  style: v3
+- id: nist.commercial_standard.2055
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 123-45
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 123-45
+    urn: urn:nist:cs:123-45.supp
+  style: v3
+- id: nist.commercial_standard.2056
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 123-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 123-49
+    urn: urn:nist:cs:123-49.supp
+  style: v3
+- id: nist.commercial_standard.2057
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 125-45
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 125-45
+    urn: urn:nist:cs:125-45.supp
+  style: v3
+- id: nist.commercial_standard.2058
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 125-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 125-47
+    urn: urn:nist:cs:125-47.supp
+  style: v3
+- id: nist.commercial_standard.2059
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 126-45
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 126-45
+    urn: urn:nist:cs:126-45.supp
+  style: v3
+- id: nist.commercial_standard.2060
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 127-45
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 127-45
+    urn: urn:nist:cs:127-45.supp
+  style: v3
+- id: nist.commercial_standard.2061
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 128-45
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 128-45
+    urn: urn:nist:cs:128-45.supp
+  style: v3
+- id: nist.commercial_standard.2062
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 128-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 128-49
+    urn: urn:nist:cs:128-49.supp
+  style: v3
+- id: nist.commercial_standard.2063
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 129-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 129-46
+    urn: urn:nist:cs:129-46.supp
+  style: v3
+- id: nist.commercial_standard.2064
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 129-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 129-47
+    urn: urn:nist:cs:129-47.supp
+  style: v3
+- id: nist.commercial_standard.2065
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 13-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 13-30
+    urn: urn:nist:cs:13-30.supp
+  style: v3
+- id: nist.commercial_standard.2066
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 13-39
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 13-39
+    urn: urn:nist:cs:13-39.supp
+  style: v3
+- id: nist.commercial_standard.2067
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 13-42
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 13-42
+    urn: urn:nist:cs:13-42.supp
+  style: v3
+- id: nist.commercial_standard.2068
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 13-44
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 13-44
+    urn: urn:nist:cs:13-44.supp
+  style: v3
+- id: nist.commercial_standard.2069
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 130-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 130-46
+    urn: urn:nist:cs:130-46.supp
+  style: v3
+- id: nist.commercial_standard.2070
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 131-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 131-46
+    urn: urn:nist:cs:131-46.supp
+  style: v3
+- id: nist.commercial_standard.2071
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 132-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 132-46
+    urn: urn:nist:cs:132-46.supp
+  style: v3
+- id: nist.commercial_standard.2072
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 133-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 133-46
+    urn: urn:nist:cs:133-46.supp
+  style: v3
+- id: nist.commercial_standard.2073
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 134-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 134-46
+    urn: urn:nist:cs:134-46.supp
+  style: v3
+- id: nist.commercial_standard.2074
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 135-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 135-46
+    urn: urn:nist:cs:135-46.supp
+  style: v3
+- id: nist.commercial_standard.2075
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 136-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 136-46
+    urn: urn:nist:cs:136-46.supp
+  style: v3
+- id: nist.commercial_standard.2076
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 137-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 137-46
+    urn: urn:nist:cs:137-46.supp
+  style: v3
+- id: nist.commercial_standard.2077
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 137-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 137-51
+    urn: urn:nist:cs:137-51.supp
+  style: v3
+- id: nist.commercial_standard.2078
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 138-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 138-47
+    urn: urn:nist:cs:138-47.supp
+  style: v3
+- id: nist.commercial_standard.2079
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 138-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 138-49
+    urn: urn:nist:cs:138-49.supp
+  style: v3
+- id: nist.commercial_standard.2080
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 139-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 139-47
+    urn: urn:nist:cs:139-47.supp
+  style: v3
+- id: nist.commercial_standard.2081
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 14-31
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 14-31
+    urn: urn:nist:cs:14-31.supp
+  style: v3
+- id: nist.commercial_standard.2082
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 14-39
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 14-39
+    urn: urn:nist:cs:14-39.supp
+  style: v3
+- id: nist.commercial_standard.2083
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 14-43
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 14-43
+    urn: urn:nist:cs:14-43.supp
+  style: v3
+- id: nist.commercial_standard.2084
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 14-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 14-51
+    urn: urn:nist:cs:14-51.supp
+  style: v3
+- id: nist.commercial_standard.2085
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 140-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 140-47
+    urn: urn:nist:cs:140-47.supp
+  style: v3
+- id: nist.commercial_standard.2086
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 141-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 141-47
+    urn: urn:nist:cs:141-47.supp
+  style: v3
+- id: nist.commercial_standard.2087
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 142-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 142-47
+    urn: urn:nist:cs:142-47.supp
+  style: v3
+- id: nist.commercial_standard.2088
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 142-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 142-51
+    urn: urn:nist:cs:142-51.supp
+  style: v3
+- id: nist.commercial_standard.2089
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 143-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 143-47
+    urn: urn:nist:cs:143-47.supp
+  style: v3
+- id: nist.commercial_standard.2090
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 144-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 144-47
+    urn: urn:nist:cs:144-47.supp
+  style: v3
+- id: nist.commercial_standard.2091
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 145-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 145-47
+    urn: urn:nist:cs:145-47.supp
+  style: v3
+- id: nist.commercial_standard.2092
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 146-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 146-47
+    urn: urn:nist:cs:146-47.supp
+  style: v3
+- id: nist.commercial_standard.2093
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 148-48
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 148-48
+    urn: urn:nist:cs:148-48.supp
+  style: v3
+- id: nist.commercial_standard.2094
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 148-50
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 148-50
+    urn: urn:nist:cs:148-50.supp
+  style: v3
+- id: nist.commercial_standard.2095
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 149-48
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 149-48
+    urn: urn:nist:cs:149-48.supp
+  style: v3
+- id: nist.commercial_standard.2096
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 15-29
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 15-29
+    urn: urn:nist:cs:15-29.supp
+  style: v3
+- id: nist.commercial_standard.2097
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 15-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 15-46
+    urn: urn:nist:cs:15-46.supp
+  style: v3
+- id: nist.commercial_standard.2098
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 150-48
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 150-48
+    urn: urn:nist:cs:150-48.supp
+  style: v3
+- id: nist.commercial_standard.2099
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 152-48
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 152-48
+    urn: urn:nist:cs:152-48.supp
+  style: v3
+- id: nist.commercial_standard.2100
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 154E-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 154E-49
+    urn: urn:nist:cs:154E-49.supp
+  style: v3
+- id: nist.commercial_standard.2101
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 155-50
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 155-50
+    urn: urn:nist:cs:155-50.supp
+  style: v3
+- id: nist.commercial_standard.2102
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 156-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 156-49
+    urn: urn:nist:cs:156-49.supp
+  style: v3
+- id: nist.commercial_standard.2103
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 157-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 157-49
+    urn: urn:nist:cs:157-49.supp
+  style: v3
+- id: nist.commercial_standard.2104
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 158-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 158-49
+    urn: urn:nist:cs:158-49.supp
+  style: v3
+- id: nist.commercial_standard.2105
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 159-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 159-49
+    urn: urn:nist:cs:159-49.supp
+  style: v3
+- id: nist.commercial_standard.2106
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 16-29
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 16-29
+    urn: urn:nist:cs:16-29.supp
+  style: v3
+- id: nist.commercial_standard.2107
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 160-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 160-49
+    urn: urn:nist:cs:160-49.supp
+  style: v3
+- id: nist.commercial_standard.2108
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 161-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 161-49
+    urn: urn:nist:cs:161-49.supp
+  style: v3
+- id: nist.commercial_standard.2109
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 162-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 162-49
+    urn: urn:nist:cs:162-49.supp
+  style: v3
+- id: nist.commercial_standard.2110
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 163-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 163-49
+    urn: urn:nist:cs:163-49.supp
+  style: v3
+- id: nist.commercial_standard.2111
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 165-50
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 165-50
+    urn: urn:nist:cs:165-50.supp
+  style: v3
+- id: nist.commercial_standard.2112
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 166-50
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 166-50
+    urn: urn:nist:cs:166-50.supp
+  style: v3
+- id: nist.commercial_standard.2113
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 167-50
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 167-50
+    urn: urn:nist:cs:167-50.supp
+  style: v3
+- id: nist.commercial_standard.2114
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 168-50
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 168-50
+    urn: urn:nist:cs:168-50.supp
+  style: v3
+- id: nist.commercial_standard.2115
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 169-50
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 169-50
+    urn: urn:nist:cs:169-50.supp
+  style: v3
+- id: nist.commercial_standard.2116
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 17-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 17-30
+    urn: urn:nist:cs:17-30.supp
+  style: v3
+- id: nist.commercial_standard.2117
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 17-42
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 17-42
+    urn: urn:nist:cs:17-42.supp
+  style: v3
+- id: nist.commercial_standard.2118
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 17-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 17-47
+    urn: urn:nist:cs:17-47.supp
+  style: v3
+- id: nist.commercial_standard.2119
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 170-50
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 170-50
+    urn: urn:nist:cs:170-50.supp
+  style: v3
+- id: nist.commercial_standard.2120
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 171-50
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 171-50
+    urn: urn:nist:cs:171-50.supp
+  style: v3
+- id: nist.commercial_standard.2121
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 172-50
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 172-50
+    urn: urn:nist:cs:172-50.supp
+  style: v3
+- id: nist.commercial_standard.2122
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 173-50
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 173-50
+    urn: urn:nist:cs:173-50.supp
+  style: v3
+- id: nist.commercial_standard.2123
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 174-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 174-51
+    urn: urn:nist:cs:174-51.supp
+  style: v3
+- id: nist.commercial_standard.2124
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 175-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 175-51
+    urn: urn:nist:cs:175-51.supp
+  style: v3
+- id: nist.commercial_standard.2125
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 176-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 176-51
+    urn: urn:nist:cs:176-51.supp
+  style: v3
+- id: nist.commercial_standard.2126
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 177-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 177-51
+    urn: urn:nist:cs:177-51.supp
+  style: v3
+- id: nist.commercial_standard.2127
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 178-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 178-51
+    urn: urn:nist:cs:178-51.supp
+  style: v3
+- id: nist.commercial_standard.2128
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 179-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 179-51
+    urn: urn:nist:cs:179-51.supp
+  style: v3
+- id: nist.commercial_standard.2129
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 18-29
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 18-29
+    urn: urn:nist:cs:18-29.supp
+  style: v3
+- id: nist.commercial_standard.2130
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 182-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 182-51
+    urn: urn:nist:cs:182-51.supp
+  style: v3
+- id: nist.commercial_standard.2131
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 184-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 184-51
+    urn: urn:nist:cs:184-51.supp
+  style: v3
+- id: nist.commercial_standard.2132
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 19-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 19-30
+    urn: urn:nist:cs:19-30.supp
+  style: v3
+- id: nist.commercial_standard.2133
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 19-32
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 19-32
+    urn: urn:nist:cs:19-32.supp
+  style: v3
+- id: nist.commercial_standard.2134
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 2-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 2-30
+    urn: urn:nist:cs:2-30.supp
+  style: v3
+- id: nist.commercial_standard.2135
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 20-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 20-30
+    urn: urn:nist:cs:20-30.supp
+  style: v3
+- id: nist.commercial_standard.2136
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 20-36
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 20-36
+    urn: urn:nist:cs:20-36.supp
+  style: v3
+- id: nist.commercial_standard.2137
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 20-42
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 20-42
+    urn: urn:nist:cs:20-42.supp
+  style: v3
+- id: nist.commercial_standard.2138
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 20-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 20-47
+    urn: urn:nist:cs:20-47.supp
+  style: v3
+- id: nist.commercial_standard.2139
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 20-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 20-49
+    urn: urn:nist:cs:20-49.supp
+  style: v3
+- id: nist.commercial_standard.2140
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 21-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 21-30
+    urn: urn:nist:cs:21-30.supp
+  style: v3
+- id: nist.commercial_standard.2141
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 21-34
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 21-34
+    urn: urn:nist:cs:21-34.supp
+  style: v3
+- id: nist.commercial_standard.2142
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 21-36
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 21-36
+    urn: urn:nist:cs:21-36.supp
+  style: v3
+- id: nist.commercial_standard.2143
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 21-39
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 21-39
+    urn: urn:nist:cs:21-39.supp
+  style: v3
+- id: nist.commercial_standard.2144
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 22-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 22-30
+    urn: urn:nist:cs:22-30.supp
+  style: v3
+- id: nist.commercial_standard.2145
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 22-40
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 22-40
+    urn: urn:nist:cs:22-40.supp
+  style: v3
+- id: nist.commercial_standard.2146
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 23-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 23-30
+    urn: urn:nist:cs:23-30.supp
+  style: v3
+- id: nist.commercial_standard.2147
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 24-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 24-30
+    urn: urn:nist:cs:24-30.supp
+  style: v3
+- id: nist.commercial_standard.2148
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 24-43
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 24-43
+    urn: urn:nist:cs:24-43.supp
+  style: v3
+- id: nist.commercial_standard.2149
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 25-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 25-30
+    urn: urn:nist:cs:25-30.supp
+  style: v3
+- id: nist.commercial_standard.2150
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 26-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 26-30
+    urn: urn:nist:cs:26-30.supp
+  style: v3
+- id: nist.commercial_standard.2151
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 27-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 27-30
+    urn: urn:nist:cs:27-30.supp
+  style: v3
+- id: nist.commercial_standard.2152
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 27-36
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 27-36
+    urn: urn:nist:cs:27-36.supp
+  style: v3
+- id: nist.commercial_standard.2153
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 28-32
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 28-32
+    urn: urn:nist:cs:28-32.supp
+  style: v3
+- id: nist.commercial_standard.2154
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 28-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 28-46
+    urn: urn:nist:cs:28-46.supp
+  style: v3
+- id: nist.commercial_standard.2155
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 29-31
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 29-31
+    urn: urn:nist:cs:29-31.supp
+  style: v3
+- id: nist.commercial_standard.2156
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 3-28
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 3-28
+    urn: urn:nist:cs:3-28.supp
+  style: v3
+- id: nist.commercial_standard.2157
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 3-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 3-38
+    urn: urn:nist:cs:3-38.supp
+  style: v3
+- id: nist.commercial_standard.2158
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 3-40
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 3-40
+    urn: urn:nist:cs:3-40.supp
+  style: v3
+- id: nist.commercial_standard.2159
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 30-31
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 30-31
+    urn: urn:nist:cs:30-31.supp
+  style: v3
+- id: nist.commercial_standard.2160
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 31-31
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 31-31
+    urn: urn:nist:cs:31-31.supp
+  style: v3
+- id: nist.commercial_standard.2161
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 31-33
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 31-33
+    urn: urn:nist:cs:31-33.supp
+  style: v3
+- id: nist.commercial_standard.2162
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 31-35
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 31-35
+    urn: urn:nist:cs:31-35.supp
+  style: v3
+- id: nist.commercial_standard.2163
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 31-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 31-38
+    urn: urn:nist:cs:31-38.supp
+  style: v3
+- id: nist.commercial_standard.2164
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 32-31
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 32-31
+    urn: urn:nist:cs:32-31.supp
+  style: v3
+- id: nist.commercial_standard.2165
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 33-32
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 33-32
+    urn: urn:nist:cs:33-32.supp
+  style: v3
+- id: nist.commercial_standard.2166
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 33-43
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 33-43
+    urn: urn:nist:cs:33-43.supp
+  style: v3
+- id: nist.commercial_standard.2167
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 34-31
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 34-31
+    urn: urn:nist:cs:34-31.supp
+  style: v3
+- id: nist.commercial_standard.2168
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 35-31
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 35-31
+    urn: urn:nist:cs:35-31.supp
+  style: v3
+- id: nist.commercial_standard.2169
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 35-42
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 35-42
+    urn: urn:nist:cs:35-42.supp
+  style: v3
+- id: nist.commercial_standard.2170
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 35-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 35-47
+    urn: urn:nist:cs:35-47.supp
+  style: v3
+- id: nist.commercial_standard.2171
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 35-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 35-49
+    urn: urn:nist:cs:35-49.supp
+  style: v3
+- id: nist.commercial_standard.2172
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 36-31
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 36-31
+    urn: urn:nist:cs:36-31.supp
+  style: v3
+- id: nist.commercial_standard.2173
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 36-33
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 36-33
+    urn: urn:nist:cs:36-33.supp
+  style: v3
+- id: nist.commercial_standard.2174
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 37-31
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 37-31
+    urn: urn:nist:cs:37-31.supp
+  style: v3
+- id: nist.commercial_standard.2175
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 38-32
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 38-32
+    urn: urn:nist:cs:38-32.supp
+  style: v3
+- id: nist.commercial_standard.2176
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 39-32
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 39-32
+    urn: urn:nist:cs:39-32.supp
+  style: v3
+- id: nist.commercial_standard.2177
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 39-37
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 39-37
+    urn: urn:nist:cs:39-37.supp
+  style: v3
+- id: nist.commercial_standard.2178
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 4-29
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 4-29
+    urn: urn:nist:cs:4-29.supp
+  style: v3
+- id: nist.commercial_standard.2179
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 40-32
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 40-32
+    urn: urn:nist:cs:40-32.supp
+  style: v3
+- id: nist.commercial_standard.2180
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 41-32
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 41-32
+    urn: urn:nist:cs:41-32.supp
+  style: v3
+- id: nist.commercial_standard.2181
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 42-32
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 42-32
+    urn: urn:nist:cs:42-32.supp
+  style: v3
+- id: nist.commercial_standard.2182
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 42-35
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 42-35
+    urn: urn:nist:cs:42-35.supp
+  style: v3
+- id: nist.commercial_standard.2183
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 42-43
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 42-43
+    urn: urn:nist:cs:42-43.supp
+  style: v3
+- id: nist.commercial_standard.2184
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 42-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 42-49
+    urn: urn:nist:cs:42-49.supp
+  style: v3
+- id: nist.commercial_standard.2185
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 43-32
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 43-32
+    urn: urn:nist:cs:43-32.supp
+  style: v3
+- id: nist.commercial_standard.2186
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 44-32
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 44-32
+    urn: urn:nist:cs:44-32.supp
+  style: v3
+- id: nist.commercial_standard.2187
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 45-33
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 45-33
+    urn: urn:nist:cs:45-33.supp
+  style: v3
+- id: nist.commercial_standard.2188
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 45-36
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 45-36
+    urn: urn:nist:cs:45-36.supp
+  style: v3
+- id: nist.commercial_standard.2189
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 45-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 45-38
+    urn: urn:nist:cs:45-38.supp
+  style: v3
+- id: nist.commercial_standard.2190
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 45-40
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 45-40
+    urn: urn:nist:cs:45-40.supp
+  style: v3
+- id: nist.commercial_standard.2191
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 45-42
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 45-42
+    urn: urn:nist:cs:45-42.supp
+  style: v3
+- id: nist.commercial_standard.2192
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 45-45
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 45-45
+    urn: urn:nist:cs:45-45.supp
+  style: v3
+- id: nist.commercial_standard.2193
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 45-47
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 45-47
+    urn: urn:nist:cs:45-47.supp
+  style: v3
+- id: nist.commercial_standard.2194
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 45-48
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 45-48
+    urn: urn:nist:cs:45-48.supp
+  style: v3
+- id: nist.commercial_standard.2195
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 45E-36
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 45E-36
+    urn: urn:nist:cs:45E-36.supp
+  style: v3
+- id: nist.commercial_standard.2196
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 46-33
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 46-33
+    urn: urn:nist:cs:46-33.supp
+  style: v3
+- id: nist.commercial_standard.2197
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 46-36
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 46-36
+    urn: urn:nist:cs:46-36.supp
+  style: v3
+- id: nist.commercial_standard.2198
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 46-40
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 46-40
+    urn: urn:nist:cs:46-40.supp
+  style: v3
+- id: nist.commercial_standard.2199
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 46-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 46-49
+    urn: urn:nist:cs:46-49.supp
+  style: v3
+- id: nist.commercial_standard.2200
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 47-34
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 47-34
+    urn: urn:nist:cs:47-34.supp
+  style: v3
+- id: nist.commercial_standard.2201
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 48-34
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 48-34
+    urn: urn:nist:cs:48-34.supp
+  style: v3
+- id: nist.commercial_standard.2202
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 48-40
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 48-40
+    urn: urn:nist:cs:48-40.supp
+  style: v3
+- id: nist.commercial_standard.2203
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 49-34
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 49-34
+    urn: urn:nist:cs:49-34.supp
+  style: v3
+- id: nist.commercial_standard.2204
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 5-29
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 5-29
+    urn: urn:nist:cs:5-29.supp
+  style: v3
+- id: nist.commercial_standard.2205
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 5-40
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 5-40
+    urn: urn:nist:cs:5-40.supp
+  style: v3
+- id: nist.commercial_standard.2206
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 5-46
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 5-46
+    urn: urn:nist:cs:5-46.supp
+  style: v3
+- id: nist.commercial_standard.2207
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 50-34
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 50-34
+    urn: urn:nist:cs:50-34.supp
+  style: v3
+- id: nist.commercial_standard.2208
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 51-35
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 51-35
+    urn: urn:nist:cs:51-35.supp
+  style: v3
+- id: nist.commercial_standard.2209
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 52-35
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 52-35
+    urn: urn:nist:cs:52-35.supp
+  style: v3
+- id: nist.commercial_standard.2210
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 53-35
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 53-35
+    urn: urn:nist:cs:53-35.supp
+  style: v3
+- id: nist.commercial_standard.2211
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 54-35
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 54-35
+    urn: urn:nist:cs:54-35.supp
+  style: v3
+- id: nist.commercial_standard.2212
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 55-35
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 55-35
+    urn: urn:nist:cs:55-35.supp
+  style: v3
+- id: nist.commercial_standard.2213
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 56-36
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 56-36
+    urn: urn:nist:cs:56-36.supp
+  style: v3
+- id: nist.commercial_standard.2214
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 56-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 56-41
+    urn: urn:nist:cs:56-41.supp
+  style: v3
+- id: nist.commercial_standard.2215
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 56-49
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 56-49
+    urn: urn:nist:cs:56-49.supp
+  style: v3
+- id: nist.commercial_standard.2216
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 56E-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 56E-41
+    urn: urn:nist:cs:56E-41.supp
+  style: v3
+- id: nist.commercial_standard.2217
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 57-36
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 57-36
+    urn: urn:nist:cs:57-36.supp
+  style: v3
+- id: nist.commercial_standard.2218
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 57-40
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 57-40
+    urn: urn:nist:cs:57-40.supp
+  style: v3
+- id: nist.commercial_standard.2219
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 58-36
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 58-36
+    urn: urn:nist:cs:58-36.supp
+  style: v3
+- id: nist.commercial_standard.2220
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 59-36
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 59-36
+    urn: urn:nist:cs:59-36.supp
+  style: v3
+- id: nist.commercial_standard.2221
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 59-39
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 59-39
+    urn: urn:nist:cs:59-39.supp
+  style: v3
+- id: nist.commercial_standard.2222
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 59-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 59-41
+    urn: urn:nist:cs:59-41.supp
+  style: v3
+- id: nist.commercial_standard.2223
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 59-44
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 59-44
+    urn: urn:nist:cs:59-44.supp
+  style: v3
+- id: nist.commercial_standard.2224
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 6-29
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 6-29
+    urn: urn:nist:cs:6-29.supp
+  style: v3
+- id: nist.commercial_standard.2225
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 6-31
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 6-31
+    urn: urn:nist:cs:6-31.supp
+  style: v3
+- id: nist.commercial_standard.2226
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 60-36
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 60-36
+    urn: urn:nist:cs:60-36.supp
+  style: v3
+- id: nist.commercial_standard.2227
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 60-48
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 60-48
+    urn: urn:nist:cs:60-48.supp
+  style: v3
+- id: nist.commercial_standard.2228
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 60E-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 60E-41
+    urn: urn:nist:cs:60E-41.supp
+  style: v3
+- id: nist.commercial_standard.2229
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 61-37
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 61-37
+    urn: urn:nist:cs:61-37.supp
+  style: v3
+- id: nist.commercial_standard.2230
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 62-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 62-38
+    urn: urn:nist:cs:62-38.supp
+  style: v3
+- id: nist.commercial_standard.2231
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 63-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 63-38
+    urn: urn:nist:cs:63-38.supp
+  style: v3
+- id: nist.commercial_standard.2232
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 64-37
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 64-37
+    urn: urn:nist:cs:64-37.supp
+  style: v3
+- id: nist.commercial_standard.2233
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 65-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 65-38
+    urn: urn:nist:cs:65-38.supp
+  style: v3
+- id: nist.commercial_standard.2234
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 65-43
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 65-43
+    urn: urn:nist:cs:65-43.supp
+  style: v3
+- id: nist.commercial_standard.2235
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 66-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 66-38
+    urn: urn:nist:cs:66-38.supp
+  style: v3
+- id: nist.commercial_standard.2236
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 67-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 67-38
+    urn: urn:nist:cs:67-38.supp
+  style: v3
+- id: nist.commercial_standard.2237
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 68-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 68-38
+    urn: urn:nist:cs:68-38.supp
+  style: v3
+- id: nist.commercial_standard.2238
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 69-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 69-38
+    urn: urn:nist:cs:69-38.supp
+  style: v3
+- id: nist.commercial_standard.2239
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 7-29
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 7-29
+    urn: urn:nist:cs:7-29.supp
+  style: v3
+- id: nist.commercial_standard.2240
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 70-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 70-38
+    urn: urn:nist:cs:70-38.supp
+  style: v3
+- id: nist.commercial_standard.2241
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 70-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 70-41
+    urn: urn:nist:cs:70-41.supp
+  style: v3
+- id: nist.commercial_standard.2242
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 71-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 71-38
+    urn: urn:nist:cs:71-38.supp
+  style: v3
+- id: nist.commercial_standard.2243
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 72-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 72-38
+    urn: urn:nist:cs:72-38.supp
+  style: v3
+- id: nist.commercial_standard.2244
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 73-38
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 73-38
+    urn: urn:nist:cs:73-38.supp
+  style: v3
+- id: nist.commercial_standard.2245
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 73-43
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 73-43
+    urn: urn:nist:cs:73-43.supp
+  style: v3
+- id: nist.commercial_standard.2246
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 73-45
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 73-45
+    urn: urn:nist:cs:73-45.supp
+  style: v3
+- id: nist.commercial_standard.2247
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 73-48
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 73-48
+    urn: urn:nist:cs:73-48.supp
+  style: v3
+- id: nist.commercial_standard.2248
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 73-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 73-51
+    urn: urn:nist:cs:73-51.supp
+  style: v3
+- id: nist.commercial_standard.2249
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 74-39
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 74-39
+    urn: urn:nist:cs:74-39.supp
+  style: v3
+- id: nist.commercial_standard.2250
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 75-39
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 75-39
+    urn: urn:nist:cs:75-39.supp
+  style: v3
+- id: nist.commercial_standard.2251
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 75-42
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 75-42
+    urn: urn:nist:cs:75-42.supp
+  style: v3
+- id: nist.commercial_standard.2252
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 76-39
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 76-39
+    urn: urn:nist:cs:76-39.supp
+  style: v3
+- id: nist.commercial_standard.2253
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 77-40
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 77-40
+    urn: urn:nist:cs:77-40.supp
+  style: v3
+- id: nist.commercial_standard.2254
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 77-48
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 77-48
+    urn: urn:nist:cs:77-48.supp
+  style: v3
+- id: nist.commercial_standard.2255
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 77-51
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 77-51
+    urn: urn:nist:cs:77-51.supp
+  style: v3
+- id: nist.commercial_standard.2256
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 78-39
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 78-39
+    urn: urn:nist:cs:78-39.supp
+  style: v3
+- id: nist.commercial_standard.2257
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 79-39
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 79-39
+    urn: urn:nist:cs:79-39.supp
+  style: v3
+- id: nist.commercial_standard.2258
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 8-30
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 8-30
+    urn: urn:nist:cs:8-30.supp
+  style: v3
+- id: nist.commercial_standard.2259
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 8-33
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 8-33
+    urn: urn:nist:cs:8-33.supp
+  style: v3
+- id: nist.commercial_standard.2260
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 8-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 8-41
+    urn: urn:nist:cs:8-41.supp
+  style: v3
+- id: nist.commercial_standard.2261
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 80-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 80-41
+    urn: urn:nist:cs:80-41.supp
+  style: v3
+- id: nist.commercial_standard.2262
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 81-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 81-41
+    urn: urn:nist:cs:81-41.supp
+  style: v3
+- id: nist.commercial_standard.2263
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 82-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 82-41
+    urn: urn:nist:cs:82-41.supp
+  style: v3
+- id: nist.commercial_standard.2264
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 83-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 83-41
+    urn: urn:nist:cs:83-41.supp
+  style: v3
+- id: nist.commercial_standard.2265
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 84-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 84-41
+    urn: urn:nist:cs:84-41.supp
+  style: v3
+- id: nist.commercial_standard.2266
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 85-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 85-41
+    urn: urn:nist:cs:85-41.supp
+  style: v3
+- id: nist.commercial_standard.2267
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 86-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 86-41
+    urn: urn:nist:cs:86-41.supp
+  style: v3
+- id: nist.commercial_standard.2268
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 87-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 87-41
+    urn: urn:nist:cs:87-41.supp
+  style: v3
+- id: nist.commercial_standard.2269
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 88-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 88-41
+    urn: urn:nist:cs:88-41.supp
+  style: v3
+- id: nist.commercial_standard.2270
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 89-40
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 89-40
+    urn: urn:nist:cs:89-40.supp
+  style: v3
+- id: nist.commercial_standard.2271
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 9-29
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 9-29
+    urn: urn:nist:cs:9-29.supp
+  style: v3
+- id: nist.commercial_standard.2272
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 90E-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 90E-41
+    urn: urn:nist:cs:90E-41.supp
+  style: v3
+- id: nist.commercial_standard.2273
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 91-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 91-41
+    urn: urn:nist:cs:91-41.supp
+  style: v3
+- id: nist.commercial_standard.2274
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 92-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 92-41
+    urn: urn:nist:cs:92-41.supp
+  style: v3
+- id: nist.commercial_standard.2275
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 93-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 93-41
+    urn: urn:nist:cs:93-41.supp
+  style: v3
+- id: nist.commercial_standard.2276
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 93-50
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 93-50
+    urn: urn:nist:cs:93-50.supp
+  style: v3
+- id: nist.commercial_standard.2277
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 94-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 94-41
+    urn: urn:nist:cs:94-41.supp
+  style: v3
+- id: nist.commercial_standard.2278
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 95-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 95-41
+    urn: urn:nist:cs:95-41.supp
+  style: v3
+- id: nist.commercial_standard.2279
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 96-41
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 96-41
+    urn: urn:nist:cs:96-41.supp
+  style: v3
+- id: nist.commercial_standard.2280
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 97-42
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 97-42
+    urn: urn:nist:cs:97-42.supp
+  style: v3
+- id: nist.commercial_standard.2281
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 98-42
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 98-42
+    urn: urn:nist:cs:98-42.supp
+  style: v3
+- id: nist.commercial_standard.2282
+  identifier:
+    _type: pubid:nist:commercial-standard
+    number: 99-42
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS 99-42
+    urn: urn:nist:cs:99-42.supp
+  style: v3
+- id: nist.commercial_standard.2283
+  identifier:
+    _type: pubid:nist:commercial-standard
+    edition:
+      type: e
+      id: '15'
+    publisher: NBS
+    series: CS
+  representations:
+    human: NBS CS e15
+    urn: urn:nist:cs:e15.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS CS e15-43
+    style: v3

@@ -1,0 +1,4583 @@
+---
+- id: nist.handbook.2609
+  identifier:
+    _type: pubid:nist:handbook
+    number: '1'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 1
+    urn: urn:nist:hb:1.supp
+  style: v3
+- id: nist.handbook.2610
+  identifier:
+    _type: pubid:nist:handbook
+    number: '10'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 10
+    urn: urn:nist:hb:10.supp
+  style: v3
+- id: nist.handbook.2611
+  identifier:
+    _type: pubid:nist:handbook
+    number: '100'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 100
+    urn: urn:nist:hb:100.supp
+  style: v3
+- id: nist.handbook.2612
+  identifier:
+    _type: pubid:nist:handbook
+    number: '101'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 101
+    urn: urn:nist:hb:101.supp
+  style: v3
+- id: nist.handbook.2613
+  identifier:
+    _type: pubid:nist:handbook
+    number: '102'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 102
+    urn: urn:nist:hb:102.supp
+  style: v3
+- id: nist.handbook.2614
+  identifier:
+    _type: pubid:nist:handbook
+    number: '103'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 103
+    urn: urn:nist:hb:103.supp
+  style: v3
+- id: nist.handbook.2615
+  identifier:
+    _type: pubid:nist:handbook
+    number: '104'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 104
+    urn: urn:nist:hb:104.supp
+  style: v3
+- id: nist.handbook.2616
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-1
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 105-1
+    urn: urn:nist:hb:105-1.supp
+  style: v3
+- id: nist.handbook.2617
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-1
+    edition:
+      type: r
+      id: '1990'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 105-1r1990
+    urn: urn:nist:hb:105-1.r1990.supp
+  style: v3
+- id: nist.handbook.2618
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-2
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 105-2
+    urn: urn:nist:hb:105-2.supp
+  style: v3
+- id: nist.handbook.2619
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-3
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 105-3
+    urn: urn:nist:hb:105-3.supp
+  style: v3
+- id: nist.handbook.2620
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-3
+    edition:
+      type: r
+      id: '1979'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 105-3r1979
+    urn: urn:nist:hb:105-3.r1979.supp
+  style: v3
+- id: nist.handbook.2621
+  identifier:
+    _type: pubid:nist:handbook
+    number: '106'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 106
+    urn: urn:nist:hb:106.supp
+  style: v3
+- id: nist.handbook.2622
+  identifier:
+    _type: pubid:nist:handbook
+    number: '107'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 107
+    urn: urn:nist:hb:107.supp
+  style: v3
+- id: nist.handbook.2623
+  identifier:
+    _type: pubid:nist:handbook
+    number: '108'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 108
+    urn: urn:nist:hb:108.supp
+  style: v3
+- id: nist.handbook.2624
+  identifier:
+    _type: pubid:nist:handbook
+    number: '109'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 109
+    urn: urn:nist:hb:109.supp
+  style: v3
+- id: nist.handbook.2625
+  identifier:
+    _type: pubid:nist:handbook
+    number: '11'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 11
+    urn: urn:nist:hb:11.supp
+  style: v3
+- id: nist.handbook.2626
+  identifier:
+    _type: pubid:nist:handbook
+    number: 110-1
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 110-1
+    urn: urn:nist:hb:110-1.supp
+  style: v3
+- id: nist.handbook.2627
+  identifier:
+    _type: pubid:nist:handbook
+    number: '111'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 111
+    urn: urn:nist:hb:111.supp
+  style: v3
+- id: nist.handbook.2628
+  identifier:
+    _type: pubid:nist:handbook
+    number: '111'
+    edition:
+      type: r
+      id: '1977'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 111r1977
+    urn: urn:nist:hb:111.r1977.supp
+  style: v3
+- id: nist.handbook.2629
+  identifier:
+    _type: pubid:nist:handbook
+    number: '112'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 112
+    urn: urn:nist:hb:112.supp
+  style: v3
+- id: nist.handbook.2630
+  identifier:
+    _type: pubid:nist:handbook
+    number: '113'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 113
+    urn: urn:nist:hb:113.supp
+  style: v3
+- id: nist.handbook.2631
+  identifier:
+    _type: pubid:nist:handbook
+    number: '114'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 114
+    urn: urn:nist:hb:114.supp
+  style: v3
+- id: nist.handbook.2632
+  identifier:
+    _type: pubid:nist:handbook
+    number: '115'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 115
+    urn: urn:nist:hb:115.supp
+  style: v3
+- id: nist.handbook.2633
+  identifier:
+    _type: pubid:nist:handbook
+    number: '115'
+    publisher: NBS
+    series: HB
+    supplement:
+      number: '1'
+  representations:
+    human: NBS HB 115sup1
+    urn: urn:nist:hb:115.supp-1
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 115supp1
+    style: v3
+- id: nist.handbook.2634
+  identifier:
+    _type: pubid:nist:handbook
+    number: '116'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 116
+    urn: urn:nist:hb:116.supp
+  style: v3
+- id: nist.handbook.2635
+  identifier:
+    _type: pubid:nist:handbook
+    number: '117'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 117
+    urn: urn:nist:hb:117.supp
+  style: v3
+- id: nist.handbook.2636
+  identifier:
+    _type: pubid:nist:handbook
+    number: '118'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 118
+    urn: urn:nist:hb:118.supp
+  style: v3
+- id: nist.handbook.2637
+  identifier:
+    _type: pubid:nist:handbook
+    number: '119'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 119
+    urn: urn:nist:hb:119.supp
+  style: v3
+- id: nist.handbook.2638
+  identifier:
+    _type: pubid:nist:handbook
+    number: '12'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 12
+    urn: urn:nist:hb:12.supp
+  style: v3
+- id: nist.handbook.2639
+  identifier:
+    _type: pubid:nist:handbook
+    number: '120'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 120
+    urn: urn:nist:hb:120.supp
+  style: v3
+- id: nist.handbook.2640
+  identifier:
+    _type: pubid:nist:handbook
+    number: '121'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 121
+    urn: urn:nist:hb:121.supp
+  style: v3
+- id: nist.handbook.2641
+  identifier:
+    _type: pubid:nist:handbook
+    number: '122'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 122
+    urn: urn:nist:hb:122.supp
+  style: v3
+- id: nist.handbook.2642
+  identifier:
+    _type: pubid:nist:handbook
+    number: '123'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 123
+    urn: urn:nist:hb:123.supp
+  style: v3
+- id: nist.handbook.2643
+  identifier:
+    _type: pubid:nist:handbook
+    number: '124'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 124
+    urn: urn:nist:hb:124.supp
+  style: v3
+- id: nist.handbook.2644
+  identifier:
+    _type: pubid:nist:handbook
+    number: '125'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 125
+    urn: urn:nist:hb:125.supp
+  style: v3
+- id: nist.handbook.2645
+  identifier:
+    _type: pubid:nist:handbook
+    number: '126'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 126
+    urn: urn:nist:hb:126.supp
+  style: v3
+- id: nist.handbook.2646
+  identifier:
+    _type: pubid:nist:handbook
+    number: '127'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 127
+    urn: urn:nist:hb:127.supp
+  style: v3
+- id: nist.handbook.2647
+  identifier:
+    _type: pubid:nist:handbook
+    number: '128'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 128
+    urn: urn:nist:hb:128.supp
+  style: v3
+- id: nist.handbook.2648
+  identifier:
+    _type: pubid:nist:handbook
+    number: '129'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 129
+    urn: urn:nist:hb:129.supp
+  style: v3
+- id: nist.handbook.2649
+  identifier:
+    _type: pubid:nist:handbook
+    number: '13'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 13
+    urn: urn:nist:hb:13.supp
+  style: v3
+- id: nist.handbook.2650
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1979'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 130e1979
+    urn: urn:nist:hb:130.e1979.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 130-1979
+    style: v3
+- id: nist.handbook.2651
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1982'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 130e1982
+    urn: urn:nist:hb:130.e1982.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 130-1982
+    style: v3
+- id: nist.handbook.2652
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1983'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 130e1983
+    urn: urn:nist:hb:130.e1983.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 130-1983
+    style: v3
+- id: nist.handbook.2653
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1984'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 130e1984
+    urn: urn:nist:hb:130.e1984.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 130-1984
+    style: v3
+- id: nist.handbook.2654
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1985'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 130e1985
+    urn: urn:nist:hb:130.e1985.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 130-1985
+    style: v3
+- id: nist.handbook.2655
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1986'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 130e1986
+    urn: urn:nist:hb:130.e1986.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 130-1986
+    style: v3
+- id: nist.handbook.2656
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1987'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 130e1987
+    urn: urn:nist:hb:130.e1987.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 130-1987
+    style: v3
+- id: nist.handbook.2657
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1988'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 130e1988
+    urn: urn:nist:hb:130.e1988.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 130-1988
+    style: v3
+- id: nist.handbook.2658
+  identifier:
+    _type: pubid:nist:handbook
+    number: '131'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 131
+    urn: urn:nist:hb:131.supp
+  style: v3
+- id: nist.handbook.2659
+  identifier:
+    _type: pubid:nist:handbook
+    number: '132'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 132
+    urn: urn:nist:hb:132.supp
+  style: v3
+- id: nist.handbook.2660
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 133
+    urn: urn:nist:hb:133.supp
+  style: v3
+- id: nist.handbook.2661
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '2'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 133e2
+    urn: urn:nist:hb:133.e2.supp
+  style: v3
+- id: nist.handbook.2662
+  identifier:
+    _type: pubid:nist:handbook
+    number: '134'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 134
+    urn: urn:nist:hb:134.supp
+  style: v3
+- id: nist.handbook.2663
+  identifier:
+    _type: pubid:nist:handbook
+    number: '135'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 135
+    urn: urn:nist:hb:135.supp
+  style: v3
+- id: nist.handbook.2664
+  identifier:
+    _type: pubid:nist:handbook
+    number: '135'
+    edition:
+      type: r
+      id: '1987'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 135r1987
+    urn: urn:nist:hb:135.r1987.supp
+  style: v3
+- id: nist.handbook.2665
+  identifier:
+    _type: pubid:nist:handbook
+    number: '136'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 136
+    urn: urn:nist:hb:136.supp
+  style: v3
+- id: nist.handbook.2666
+  identifier:
+    _type: pubid:nist:handbook
+    number: '137'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 137
+    urn: urn:nist:hb:137.supp
+  style: v3
+- id: nist.handbook.2667
+  identifier:
+    _type: pubid:nist:handbook
+    number: '138'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 138
+    urn: urn:nist:hb:138.supp
+  style: v3
+- id: nist.handbook.2668
+  identifier:
+    _type: pubid:nist:handbook
+    number: '14'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 14
+    urn: urn:nist:hb:14.supp
+  style: v3
+- id: nist.handbook.2669
+  identifier:
+    _type: pubid:nist:handbook
+    number: '140'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 140
+    urn: urn:nist:hb:140.supp
+  style: v3
+- id: nist.handbook.2670
+  identifier:
+    _type: pubid:nist:handbook
+    number: '141'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 141
+    urn: urn:nist:hb:141.supp
+  style: v3
+- id: nist.handbook.2671
+  identifier:
+    _type: pubid:nist:handbook
+    number: '142'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 142
+    urn: urn:nist:hb:142.supp
+  style: v3
+- id: nist.handbook.2672
+  identifier:
+    _type: pubid:nist:handbook
+    number: '143'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 143
+    urn: urn:nist:hb:143.supp
+  style: v3
+- id: nist.handbook.2673
+  identifier:
+    _type: pubid:nist:handbook
+    number: '145'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 145
+    urn: urn:nist:hb:145.supp
+  style: v3
+- id: nist.handbook.2674
+  identifier:
+    _type: pubid:nist:handbook
+    number: '15'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 15
+    urn: urn:nist:hb:15.supp
+  style: v3
+- id: nist.handbook.2675
+  identifier:
+    _type: pubid:nist:handbook
+    number: '16'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 16
+    urn: urn:nist:hb:16.supp
+  style: v3
+- id: nist.handbook.2676
+  identifier:
+    _type: pubid:nist:handbook
+    number: '17'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 17
+    urn: urn:nist:hb:17.supp
+  style: v3
+- id: nist.handbook.2677
+  identifier:
+    _type: pubid:nist:handbook
+    number: '18'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 18
+    urn: urn:nist:hb:18.supp
+  style: v3
+- id: nist.handbook.2678
+  identifier:
+    _type: pubid:nist:handbook
+    number: '19'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 19
+    urn: urn:nist:hb:19.supp
+  style: v3
+- id: nist.handbook.2679
+  identifier:
+    _type: pubid:nist:handbook
+    number: '2'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 2
+    urn: urn:nist:hb:2.supp
+  style: v3
+- id: nist.handbook.2680
+  identifier:
+    _type: pubid:nist:handbook
+    number: '20'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 20
+    urn: urn:nist:hb:20.supp
+  style: v3
+- id: nist.handbook.2681
+  identifier:
+    _type: pubid:nist:handbook
+    number: '21'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 21
+    urn: urn:nist:hb:21.supp
+  style: v3
+- id: nist.handbook.2682
+  identifier:
+    _type: pubid:nist:handbook
+    number: '22'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 22
+    urn: urn:nist:hb:22.supp
+  style: v3
+- id: nist.handbook.2683
+  identifier:
+    _type: pubid:nist:handbook
+    number: '23'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 23
+    urn: urn:nist:hb:23.supp
+  style: v3
+- id: nist.handbook.2684
+  identifier:
+    _type: pubid:nist:handbook
+    number: '24'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 24
+    urn: urn:nist:hb:24.supp
+  style: v3
+- id: nist.handbook.2685
+  identifier:
+    _type: pubid:nist:handbook
+    number: '25'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 25
+    urn: urn:nist:hb:25.supp
+  style: v3
+- id: nist.handbook.2686
+  identifier:
+    _type: pubid:nist:handbook
+    number: '26'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 26
+    urn: urn:nist:hb:26.supp
+  style: v3
+- id: nist.handbook.2687
+  identifier:
+    _type: pubid:nist:handbook
+    number: '27'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 27
+    urn: urn:nist:hb:27.supp
+  style: v3
+- id: nist.handbook.2688
+  identifier:
+    _type: pubid:nist:handbook
+    number: '28'
+    edition:
+      type: e
+      id: '1942'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 28e1942
+    urn: urn:nist:hb:28.e1942.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 28-1942
+    style: v3
+- id: nist.handbook.2689
+  identifier:
+    _type: pubid:nist:handbook
+    number: '28'
+    edition:
+      type: e
+      id: '1944'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 28e1944
+    urn: urn:nist:hb:28.e1944.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 28-1944
+    style: v3
+- id: nist.handbook.2690
+  identifier:
+    _type: pubid:nist:handbook
+    number: '28'
+    part:
+      type: pt
+      value: '11969'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 28pt11969
+    urn: urn:nist:hb:28.pt11969.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 28p11969
+    style: v3
+- id: nist.handbook.2691
+  identifier:
+    _type: pubid:nist:handbook
+    number: '28'
+    part:
+      type: pt
+      value: '1'
+    publisher: NBS
+    series: HB
+    supplement:
+      year: '1957'
+  representations:
+    human: NBS HB 28pt1sup1957
+    urn: urn:nist:hb:28.pt1.supp-1957
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 28supp-1957pt1
+    style: v3
+  - spelling: NBS HB 28supp1957pt1
+    style: v3
+- id: nist.handbook.2692
+  identifier:
+    _type: pubid:nist:handbook
+    number: '28'
+    part:
+      type: pt
+      value: '2'
+    publisher: NBS
+    series: HB
+    supplement:
+      year: '1957'
+  representations:
+    human: NBS HB 28pt2sup1957
+    urn: urn:nist:hb:28.pt2.supp-1957
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 28supp-1957pt2
+    style: v3
+  - spelling: NBS HB 28supp1957pt2
+    style: v3
+- id: nist.handbook.2693
+  identifier:
+    _type: pubid:nist:handbook
+    number: '28'
+    part:
+      type: pt
+      value: '3'
+    publisher: NBS
+    series: HB
+    supplement:
+      year: '1957'
+  representations:
+    human: NBS HB 28pt3sup1957
+    urn: urn:nist:hb:28.pt3.supp-1957
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 28supp-1957pt3
+    style: v3
+  - spelling: NBS HB 28supp1957pt3
+    style: v3
+- id: nist.handbook.2694
+  identifier:
+    _type: pubid:nist:handbook
+    number: '28'
+    publisher: NBS
+    series: HB
+    supplement:
+      year: '1949'
+  representations:
+    human: NBS HB 28sup1949
+    urn: urn:nist:hb:28.supp-1949
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 28supp1949
+    style: v3
+- id: nist.handbook.2695
+  identifier:
+    _type: pubid:nist:handbook
+    number: '28'
+    publisher: NBS
+    series: HB
+    supplement:
+      year: '1950'
+  representations:
+    human: NBS HB 28sup1950
+    urn: urn:nist:hb:28.supp-1950
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 28supp1950
+    style: v3
+- id: nist.handbook.2696
+  identifier:
+    _type: pubid:nist:handbook
+    number: '28'
+    publisher: NBS
+    series: HB
+    supplement:
+      year: '1963'
+  representations:
+    human: NBS HB 28sup1963
+    urn: urn:nist:hb:28.supp-1963
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 28supp1963
+    style: v3
+- id: nist.handbook.2697
+  identifier:
+    _type: pubid:nist:handbook
+    number: '29'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 29
+    urn: urn:nist:hb:29.supp
+  style: v3
+- id: nist.handbook.2698
+  identifier:
+    _type: pubid:nist:handbook
+    number: '3'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 3
+    urn: urn:nist:hb:3.supp
+  style: v3
+- id: nist.handbook.2699
+  identifier:
+    _type: pubid:nist:handbook
+    number: '30'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 30
+    urn: urn:nist:hb:30.supp
+  style: v3
+- id: nist.handbook.2700
+  identifier:
+    _type: pubid:nist:handbook
+    number: '31'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 31
+    urn: urn:nist:hb:31.supp
+  style: v3
+- id: nist.handbook.2701
+  identifier:
+    _type: pubid:nist:handbook
+    number: '32'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 32
+    urn: urn:nist:hb:32.supp
+  style: v3
+- id: nist.handbook.2702
+  identifier:
+    _type: pubid:nist:handbook
+    number: '33'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 33
+    urn: urn:nist:hb:33.supp
+  style: v3
+- id: nist.handbook.2703
+  identifier:
+    _type: pubid:nist:handbook
+    number: '34'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 34
+    urn: urn:nist:hb:34.supp
+  style: v3
+- id: nist.handbook.2704
+  identifier:
+    _type: pubid:nist:handbook
+    number: '35'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 35
+    urn: urn:nist:hb:35.supp
+  style: v3
+- id: nist.handbook.2705
+  identifier:
+    _type: pubid:nist:handbook
+    number: '36'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 36
+    urn: urn:nist:hb:36.supp
+  style: v3
+- id: nist.handbook.2706
+  identifier:
+    _type: pubid:nist:handbook
+    number: '37'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 37
+    urn: urn:nist:hb:37.supp
+  style: v3
+- id: nist.handbook.2707
+  identifier:
+    _type: pubid:nist:handbook
+    number: '38'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 38
+    urn: urn:nist:hb:38.supp
+  style: v3
+- id: nist.handbook.2708
+  identifier:
+    _type: pubid:nist:handbook
+    number: '39'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 39
+    urn: urn:nist:hb:39.supp
+  style: v3
+- id: nist.handbook.2709
+  identifier:
+    _type: pubid:nist:handbook
+    number: '4'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 4
+    urn: urn:nist:hb:4.supp
+  style: v3
+- id: nist.handbook.2710
+  identifier:
+    _type: pubid:nist:handbook
+    number: '40'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 40
+    urn: urn:nist:hb:40.supp
+  style: v3
+- id: nist.handbook.2711
+  identifier:
+    _type: pubid:nist:handbook
+    number: '41'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 41
+    urn: urn:nist:hb:41.supp
+  style: v3
+- id: nist.handbook.2712
+  identifier:
+    _type: pubid:nist:handbook
+    number: '42'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 42
+    urn: urn:nist:hb:42.supp
+  style: v3
+- id: nist.handbook.2713
+  identifier:
+    _type: pubid:nist:handbook
+    number: '43'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 43
+    urn: urn:nist:hb:43.supp
+  style: v3
+- id: nist.handbook.2714
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 44
+    urn: urn:nist:hb:44.supp
+  style: v3
+- id: nist.handbook.2715
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1979'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 44e1979
+    urn: urn:nist:hb:44.e1979.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 44-1979
+    style: v3
+- id: nist.handbook.2716
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1980'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 44e1980
+    urn: urn:nist:hb:44.e1980.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 44-1980
+    style: v3
+- id: nist.handbook.2717
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1982'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 44e1982
+    urn: urn:nist:hb:44.e1982.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 44-1982
+    style: v3
+- id: nist.handbook.2718
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1983'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 44e1983
+    urn: urn:nist:hb:44.e1983.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 44-1983
+    style: v3
+- id: nist.handbook.2719
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1984'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 44e1984
+    urn: urn:nist:hb:44.e1984.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 44-1984
+    style: v3
+- id: nist.handbook.2720
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1985'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 44e1985
+    urn: urn:nist:hb:44.e1985.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 44-1985
+    style: v3
+- id: nist.handbook.2721
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1986'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 44e1986
+    urn: urn:nist:hb:44.e1986.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 44-1986
+    style: v3
+- id: nist.handbook.2722
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1987'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 44e1987
+    urn: urn:nist:hb:44.e1987.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 44-1987
+    style: v3
+- id: nist.handbook.2723
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1988'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 44e1988
+    urn: urn:nist:hb:44.e1988.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 44-1988
+    style: v3
+- id: nist.handbook.2724
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2'
+      additional_text: '1955'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 44e2-1955
+    urn: urn:nist:hb:44.e2.1955.supp
+  style: v3
+- id: nist.handbook.2725
+  identifier:
+    _type: pubid:nist:handbook
+    number: '45'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 45
+    urn: urn:nist:hb:45.supp
+  style: v3
+- id: nist.handbook.2726
+  identifier:
+    _type: pubid:nist:handbook
+    number: '46'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 46
+    urn: urn:nist:hb:46.supp
+  style: v3
+- id: nist.handbook.2727
+  identifier:
+    _type: pubid:nist:handbook
+    number: '47'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 47
+    urn: urn:nist:hb:47.supp
+  style: v3
+- id: nist.handbook.2728
+  identifier:
+    _type: pubid:nist:handbook
+    number: '48'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 48
+    urn: urn:nist:hb:48.supp
+  style: v3
+- id: nist.handbook.2729
+  identifier:
+    _type: pubid:nist:handbook
+    number: '49'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 49
+    urn: urn:nist:hb:49.supp
+  style: v3
+- id: nist.handbook.2730
+  identifier:
+    _type: pubid:nist:handbook
+    number: '4'
+    edition:
+      type: e
+      id: '2'
+      additional_text: '1961'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 4e2-1961
+    urn: urn:nist:hb:4.e2.1961.supp
+  style: v3
+- id: nist.handbook.2731
+  identifier:
+    _type: pubid:nist:handbook
+    number: '4'
+    edition:
+      type: e
+      id: '3'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 4e3
+    urn: urn:nist:hb:4.e3.supp
+  style: v3
+- id: nist.handbook.2732
+  identifier:
+    _type: pubid:nist:handbook
+    number: '4'
+    edition:
+      type: e
+      id: '4'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 4e4
+    urn: urn:nist:hb:4.e4.supp
+  style: v3
+- id: nist.handbook.2733
+  identifier:
+    _type: pubid:nist:handbook
+    number: '5'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 5
+    urn: urn:nist:hb:5.supp
+  style: v3
+- id: nist.handbook.2734
+  identifier:
+    _type: pubid:nist:handbook
+    number: '50'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 50
+    urn: urn:nist:hb:50.supp
+  style: v3
+- id: nist.handbook.2735
+  identifier:
+    _type: pubid:nist:handbook
+    number: '51'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 51
+    urn: urn:nist:hb:51.supp
+  style: v3
+- id: nist.handbook.2736
+  identifier:
+    _type: pubid:nist:handbook
+    number: '52'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 52
+    urn: urn:nist:hb:52.supp
+  style: v3
+- id: nist.handbook.2737
+  identifier:
+    _type: pubid:nist:handbook
+    number: '53'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 53
+    urn: urn:nist:hb:53.supp
+  style: v3
+- id: nist.handbook.2738
+  identifier:
+    _type: pubid:nist:handbook
+    number: '54'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 54
+    urn: urn:nist:hb:54.supp
+  style: v3
+- id: nist.handbook.2739
+  identifier:
+    _type: pubid:nist:handbook
+    number: '55'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 55
+    urn: urn:nist:hb:55.supp
+  style: v3
+- id: nist.handbook.2740
+  identifier:
+    _type: pubid:nist:handbook
+    number: '56'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 56
+    urn: urn:nist:hb:56.supp
+  style: v3
+- id: nist.handbook.2741
+  identifier:
+    _type: pubid:nist:handbook
+    number: '57'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 57
+    urn: urn:nist:hb:57.supp
+  style: v3
+- id: nist.handbook.2742
+  identifier:
+    _type: pubid:nist:handbook
+    number: '58'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 58
+    urn: urn:nist:hb:58.supp
+  style: v3
+- id: nist.handbook.2743
+  identifier:
+    _type: pubid:nist:handbook
+    number: '59'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 59
+    urn: urn:nist:hb:59.supp
+  style: v3
+- id: nist.handbook.2744
+  identifier:
+    _type: pubid:nist:handbook
+    number: '6'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 6
+    urn: urn:nist:hb:6.supp
+  style: v3
+- id: nist.handbook.2745
+  identifier:
+    _type: pubid:nist:handbook
+    number: '60'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 60
+    urn: urn:nist:hb:60.supp
+  style: v3
+- id: nist.handbook.2746
+  identifier:
+    _type: pubid:nist:handbook
+    number: '61'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 61
+    urn: urn:nist:hb:61.supp
+  style: v3
+- id: nist.handbook.2747
+  identifier:
+    _type: pubid:nist:handbook
+    number: '62'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 62
+    urn: urn:nist:hb:62.supp
+  style: v3
+- id: nist.handbook.2748
+  identifier:
+    _type: pubid:nist:handbook
+    number: '63'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 63
+    urn: urn:nist:hb:63.supp
+  style: v3
+- id: nist.handbook.2749
+  identifier:
+    _type: pubid:nist:handbook
+    number: '64'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 64
+    urn: urn:nist:hb:64.supp
+  style: v3
+- id: nist.handbook.2750
+  identifier:
+    _type: pubid:nist:handbook
+    number: '65'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 65
+    urn: urn:nist:hb:65.supp
+  style: v3
+- id: nist.handbook.2751
+  identifier:
+    _type: pubid:nist:handbook
+    number: '66'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 66
+    urn: urn:nist:hb:66.supp
+  style: v3
+- id: nist.handbook.2752
+  identifier:
+    _type: pubid:nist:handbook
+    number: '67'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 67
+    urn: urn:nist:hb:67.supp
+  style: v3
+- id: nist.handbook.2753
+  identifier:
+    _type: pubid:nist:handbook
+    number: '67'
+    publisher: NBS
+    series: HB
+    supplement:
+      year: '1964'
+  representations:
+    human: NBS HB 67sup1964
+    urn: urn:nist:hb:67.supp-1964
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 67supp1964
+    style: v3
+- id: nist.handbook.2754
+  identifier:
+    _type: pubid:nist:handbook
+    number: 67supFeb1965
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 67supFeb1965
+    urn: urn:nist:hb:67supFeb1965.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 67suppFeb1965
+    style: v3
+- id: nist.handbook.2755
+  identifier:
+    _type: pubid:nist:handbook
+    number: 67supJune1965
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 67supJune1965
+    urn: urn:nist:hb:67supJune1965.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS HB 67suppJune1965
+    style: v3
+- id: nist.handbook.2756
+  identifier:
+    _type: pubid:nist:handbook
+    number: '68'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 68
+    urn: urn:nist:hb:68.supp
+  style: v3
+- id: nist.handbook.2757
+  identifier:
+    _type: pubid:nist:handbook
+    number: '69'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 69
+    urn: urn:nist:hb:69.supp
+  style: v3
+- id: nist.handbook.2758
+  identifier:
+    _type: pubid:nist:handbook
+    number: '7'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 7
+    urn: urn:nist:hb:7.supp
+  style: v3
+- id: nist.handbook.2759
+  identifier:
+    _type: pubid:nist:handbook
+    number: '70'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 70
+    urn: urn:nist:hb:70.supp
+  style: v3
+- id: nist.handbook.2760
+  identifier:
+    _type: pubid:nist:handbook
+    number: '71'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 71
+    urn: urn:nist:hb:71.supp
+  style: v3
+- id: nist.handbook.2761
+  identifier:
+    _type: pubid:nist:handbook
+    number: '72'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 72
+    urn: urn:nist:hb:72.supp
+  style: v3
+- id: nist.handbook.2762
+  identifier:
+    _type: pubid:nist:handbook
+    number: '73'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 73
+    urn: urn:nist:hb:73.supp
+  style: v3
+- id: nist.handbook.2763
+  identifier:
+    _type: pubid:nist:handbook
+    number: '74'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 74
+    urn: urn:nist:hb:74.supp
+  style: v3
+- id: nist.handbook.2764
+  identifier:
+    _type: pubid:nist:handbook
+    number: '75'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 75
+    urn: urn:nist:hb:75.supp
+  style: v3
+- id: nist.handbook.2765
+  identifier:
+    _type: pubid:nist:handbook
+    number: '76'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 76
+    urn: urn:nist:hb:76.supp
+  style: v3
+- id: nist.handbook.2766
+  identifier:
+    _type: pubid:nist:handbook
+    number: '77'
+    publisher: NBS
+    series: HB
+    volume: '1'
+  representations:
+    human: NBS HB 77v1
+    urn: urn:nist:hb:77.v1.supp
+  style: v3
+- id: nist.handbook.2767
+  identifier:
+    _type: pubid:nist:handbook
+    number: '77'
+    publisher: NBS
+    series: HB
+    volume: '2'
+  representations:
+    human: NBS HB 77v2
+    urn: urn:nist:hb:77.v2.supp
+  style: v3
+- id: nist.handbook.2768
+  identifier:
+    _type: pubid:nist:handbook
+    number: '77'
+    publisher: NBS
+    series: HB
+    volume: '3'
+  representations:
+    human: NBS HB 77v3
+    urn: urn:nist:hb:77.v3.supp
+  style: v3
+- id: nist.handbook.2769
+  identifier:
+    _type: pubid:nist:handbook
+    number: '78'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 78
+    urn: urn:nist:hb:78.supp
+  style: v3
+- id: nist.handbook.2770
+  identifier:
+    _type: pubid:nist:handbook
+    number: '79'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 79
+    urn: urn:nist:hb:79.supp
+  style: v3
+- id: nist.handbook.2771
+  identifier:
+    _type: pubid:nist:handbook
+    number: '8'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 8
+    urn: urn:nist:hb:8.supp
+  style: v3
+- id: nist.handbook.2772
+  identifier:
+    _type: pubid:nist:handbook
+    number: '80'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 80
+    urn: urn:nist:hb:80.supp
+  style: v3
+- id: nist.handbook.2773
+  identifier:
+    _type: pubid:nist:handbook
+    number: '81'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 81
+    urn: urn:nist:hb:81.supp
+  style: v3
+- id: nist.handbook.2774
+  identifier:
+    _type: pubid:nist:handbook
+    number: '82'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 82
+    urn: urn:nist:hb:82.supp
+  style: v3
+- id: nist.handbook.2775
+  identifier:
+    _type: pubid:nist:handbook
+    number: '83'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 83
+    urn: urn:nist:hb:83.supp
+  style: v3
+- id: nist.handbook.2776
+  identifier:
+    _type: pubid:nist:handbook
+    number: '84'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 84
+    urn: urn:nist:hb:84.supp
+  style: v3
+- id: nist.handbook.2777
+  identifier:
+    _type: pubid:nist:handbook
+    number: '85'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 85
+    urn: urn:nist:hb:85.supp
+  style: v3
+- id: nist.handbook.2778
+  identifier:
+    _type: pubid:nist:handbook
+    number: '86'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 86
+    urn: urn:nist:hb:86.supp
+  style: v3
+- id: nist.handbook.2779
+  identifier:
+    _type: pubid:nist:handbook
+    number: '87'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 87
+    urn: urn:nist:hb:87.supp
+  style: v3
+- id: nist.handbook.2780
+  identifier:
+    _type: pubid:nist:handbook
+    number: '88'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 88
+    urn: urn:nist:hb:88.supp
+  style: v3
+- id: nist.handbook.2781
+  identifier:
+    _type: pubid:nist:handbook
+    number: '89'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 89
+    urn: urn:nist:hb:89.supp
+  style: v3
+- id: nist.handbook.2782
+  identifier:
+    _type: pubid:nist:handbook
+    number: '9'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 9
+    urn: urn:nist:hb:9.supp
+  style: v3
+- id: nist.handbook.2783
+  identifier:
+    _type: pubid:nist:handbook
+    number: '90'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 90
+    urn: urn:nist:hb:90.supp
+  style: v3
+- id: nist.handbook.2784
+  identifier:
+    _type: pubid:nist:handbook
+    number: '91'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 91
+    urn: urn:nist:hb:91.supp
+  style: v3
+- id: nist.handbook.2785
+  identifier:
+    _type: pubid:nist:handbook
+    number: '92'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 92
+    urn: urn:nist:hb:92.supp
+  style: v3
+- id: nist.handbook.2786
+  identifier:
+    _type: pubid:nist:handbook
+    number: '93'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 93
+    urn: urn:nist:hb:93.supp
+  style: v3
+- id: nist.handbook.2787
+  identifier:
+    _type: pubid:nist:handbook
+    number: '94'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 94
+    urn: urn:nist:hb:94.supp
+  style: v3
+- id: nist.handbook.2788
+  identifier:
+    _type: pubid:nist:handbook
+    number: '95'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 95
+    urn: urn:nist:hb:95.supp
+  style: v3
+- id: nist.handbook.2789
+  identifier:
+    _type: pubid:nist:handbook
+    number: '96'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 96
+    urn: urn:nist:hb:96.supp
+  style: v3
+- id: nist.handbook.2790
+  identifier:
+    _type: pubid:nist:handbook
+    number: '97'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 97
+    urn: urn:nist:hb:97.supp
+  style: v3
+- id: nist.handbook.2791
+  identifier:
+    _type: pubid:nist:handbook
+    number: '98'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 98
+    urn: urn:nist:hb:98.supp
+  style: v3
+- id: nist.handbook.2792
+  identifier:
+    _type: pubid:nist:handbook
+    number: '99'
+    publisher: NBS
+    series: HB
+  representations:
+    human: NBS HB 99
+    urn: urn:nist:hb:99.supp
+  style: v3
+- id: nist.handbook.12545
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-1
+    edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 105-1e2019
+    urn: urn:nist:hb:105-1.e2019.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 105-1-2019
+    style: v3
+- id: nist.handbook.12546
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-1
+    edition:
+      type: r
+      id: '1990'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 105-1r1990
+    urn: urn:nist:hb:105-1.r1990.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 105-1-1990
+    style: v3
+- id: nist.handbook.12547
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-2
+    edition:
+      type: e
+      id: '2021'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 105-2e2021
+    urn: urn:nist:hb:105-2.e2021.supp
+  style: v3
+- id: nist.handbook.12548
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-3
+    edition:
+      type: r
+      id: '1997'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 105-3r1997
+    urn: urn:nist:hb:105-3.r1997.supp
+  style: v3
+- id: nist.handbook.12549
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-4
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 105-4
+    urn: urn:nist:hb:105-4.supp
+  style: v3
+- id: nist.handbook.12550
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-4
+    edition:
+      type: e
+      id: '2016'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 105-4e2016
+    urn: urn:nist:hb:105-4.e2016.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 105-4-2016
+    style: v3
+- id: nist.handbook.12551
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-5
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 105-5
+    urn: urn:nist:hb:105-5.supp
+  style: v3
+- id: nist.handbook.12552
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-6
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 105-6
+    urn: urn:nist:hb:105-6.supp
+  style: v3
+- id: nist.handbook.12553
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-7
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 105-7
+    urn: urn:nist:hb:105-7.supp
+  style: v3
+- id: nist.handbook.12554
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-8
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 105-8
+    urn: urn:nist:hb:105-8.supp
+  style: v3
+- id: nist.handbook.12555
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-8
+    edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 105-8e2019
+    urn: urn:nist:hb:105-8.e2019.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 105-8-2019
+    style: v3
+- id: nist.handbook.12556
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130
+    urn: urn:nist:hb:130.supp
+  style: v3
+- id: nist.handbook.12557
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1989'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e1989
+    urn: urn:nist:hb:130.e1989.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-1989
+    style: v3
+- id: nist.handbook.12558
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1990'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e1990
+    urn: urn:nist:hb:130.e1990.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-1990
+    style: v3
+- id: nist.handbook.12559
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1991'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e1991
+    urn: urn:nist:hb:130.e1991.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-1991
+    style: v3
+- id: nist.handbook.12560
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1992'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e1992
+    urn: urn:nist:hb:130.e1992.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-1992
+    style: v3
+- id: nist.handbook.12561
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1993'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e1993
+    urn: urn:nist:hb:130.e1993.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-1993
+    style: v3
+- id: nist.handbook.12562
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1995'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e1995
+    urn: urn:nist:hb:130.e1995.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-1995
+    style: v3
+- id: nist.handbook.12563
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1996'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e1996
+    urn: urn:nist:hb:130.e1996.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-1996
+    style: v3
+- id: nist.handbook.12564
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1997'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e1997
+    urn: urn:nist:hb:130.e1997.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-1997
+    style: v3
+- id: nist.handbook.12565
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1998'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e1998
+    urn: urn:nist:hb:130.e1998.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-1998
+    style: v3
+- id: nist.handbook.12566
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '1999'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e1999
+    urn: urn:nist:hb:130.e1999.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-1999
+    style: v3
+- id: nist.handbook.12567
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2000'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2000
+    urn: urn:nist:hb:130.e2000.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2000
+    style: v3
+- id: nist.handbook.12568
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2001'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2001
+    urn: urn:nist:hb:130.e2001.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2001
+    style: v3
+- id: nist.handbook.12569
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2002'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2002
+    urn: urn:nist:hb:130.e2002.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2002
+    style: v3
+- id: nist.handbook.12570
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2003'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2003
+    urn: urn:nist:hb:130.e2003.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2003
+    style: v3
+- id: nist.handbook.12571
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2004'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2004
+    urn: urn:nist:hb:130.e2004.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2004
+    style: v3
+- id: nist.handbook.12572
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2005'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2005
+    urn: urn:nist:hb:130.e2005.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2005
+    style: v3
+- id: nist.handbook.12573
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2006'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2006
+    urn: urn:nist:hb:130.e2006.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2006
+    style: v3
+- id: nist.handbook.12574
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2008'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2008
+    urn: urn:nist:hb:130.e2008.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2008
+    style: v3
+- id: nist.handbook.12575
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2009'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2009
+    urn: urn:nist:hb:130.e2009.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2009
+    style: v3
+- id: nist.handbook.12576
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2012'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2012
+    urn: urn:nist:hb:130.e2012.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2012
+    style: v3
+- id: nist.handbook.12577
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2013'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2013
+    urn: urn:nist:hb:130.e2013.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2013
+    style: v3
+- id: nist.handbook.12578
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2014'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2014
+    urn: urn:nist:hb:130.e2014.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2014
+    style: v3
+- id: nist.handbook.12579
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2015'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2015
+    urn: urn:nist:hb:130.e2015.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2015
+    style: v3
+- id: nist.handbook.12580
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2016'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2016
+    urn: urn:nist:hb:130.e2016.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2016
+    style: v3
+- id: nist.handbook.12581
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2017'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2017
+    urn: urn:nist:hb:130.e2017.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2017
+    style: v3
+- id: nist.handbook.12582
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2018'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2018
+    urn: urn:nist:hb:130.e2018.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2018
+    style: v3
+- id: nist.handbook.12583
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2019
+    urn: urn:nist:hb:130.e2019.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2019
+    style: v3
+- id: nist.handbook.12584
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2020
+    urn: urn:nist:hb:130.e2020.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2020
+    style: v3
+- id: nist.handbook.12585
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2022'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 130e2022
+    urn: urn:nist:hb:130.e2022.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 130-2022
+    style: v3
+- id: nist.handbook.12586
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '2013'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 133e2013
+    urn: urn:nist:hb:133.e2013.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 133-2013
+    style: v3
+- id: nist.handbook.12587
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '2014'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 133e2014
+    urn: urn:nist:hb:133.e2014.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 133-2014
+    style: v3
+- id: nist.handbook.12588
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '2015'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 133e2015
+    urn: urn:nist:hb:133.e2015.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 133-2015
+    style: v3
+- id: nist.handbook.12589
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '2016'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 133e2016
+    urn: urn:nist:hb:133.e2016.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 133-2016
+    style: v3
+- id: nist.handbook.12590
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '2017'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 133e2017
+    urn: urn:nist:hb:133.e2017.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 133-2017
+    style: v3
+- id: nist.handbook.12591
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '2018'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 133e2018
+    urn: urn:nist:hb:133.e2018.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 133-2018
+    style: v3
+- id: nist.handbook.12592
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 133e2019
+    urn: urn:nist:hb:133.e2019.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 133-2019
+    style: v3
+- id: nist.handbook.12593
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 133e2020
+    urn: urn:nist:hb:133.e2020.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 133-2020
+    style: v3
+- id: nist.handbook.12594
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '3'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 133e3
+    urn: urn:nist:hb:133.e3.supp
+  style: v3
+- id: nist.handbook.12595
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '3'
+    publisher: NIST
+    series: HB
+    supplement:
+      year: '1990'
+  representations:
+    human: NIST HB 133e3sup1990
+    urn: urn:nist:hb:133.e3.supp-1990
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 133e3supp1990
+    style: v3
+- id: nist.handbook.12596
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '3'
+    publisher: NIST
+    series: HB
+    supplement:
+      number: '2'
+  representations:
+    human: NIST HB 133e3sup2
+    urn: urn:nist:hb:133.e3.supp-2
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 133e3supp2
+    style: v3
+- id: nist.handbook.12597
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '3'
+    publisher: NIST
+    series: HB
+    supplement:
+      number: '3'
+  representations:
+    human: NIST HB 133e3sup3
+    urn: urn:nist:hb:133.e3.supp-3
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 133e3supp3
+    style: v3
+- id: nist.handbook.12598
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '3'
+    publisher: NIST
+    series: HB
+    supplement:
+      number: '4'
+  representations:
+    human: NIST HB 133e3sup4
+    urn: urn:nist:hb:133.e3.supp-4
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 133e3supp4
+    style: v3
+- id: nist.handbook.12599
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '4'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 133e4
+    urn: urn:nist:hb:133.e4.supp
+  style: v3
+- id: nist.handbook.12600
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '4'
+      additional_text: '2003'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 133e4-2003
+    urn: urn:nist:hb:133.e4.2003.supp
+  style: v3
+- id: nist.handbook.12601
+  identifier:
+    _type: pubid:nist:handbook
+    number: '133'
+    edition:
+      type: e
+      id: '4'
+      additional_text: '2005'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 133e4-2005
+    urn: urn:nist:hb:133.e4.2005.supp
+  style: v3
+- id: nist.handbook.12602
+  identifier:
+    _type: pubid:nist:handbook
+    number: '135'
+    edition:
+      type: e
+      id: '1995'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 135e1995
+    urn: urn:nist:hb:135.e1995.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 135-1995
+    style: v3
+- id: nist.handbook.12603
+  identifier:
+    _type: pubid:nist:handbook
+    number: '135'
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 135e2020
+    urn: urn:nist:hb:135.e2020.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 135-2020
+    style: v3
+- id: nist.handbook.12604
+  identifier:
+    _type: pubid:nist:handbook
+    number: '135'
+    edition:
+      type: e
+      id: '2022'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 135e2022
+    urn: urn:nist:hb:135.e2022.supp
+  style: v3
+- id: nist.handbook.12605
+  identifier:
+    _type: pubid:nist:handbook
+    number: '135'
+    edition:
+      type: e
+      id: '2022'
+    publisher: NIST
+    series: HB
+    update_component:
+      number: '1'
+      year: '2022'
+      month: '05'
+      prefix: slash
+    update:
+      number: '1'
+      year: '2022'
+      month: '05'
+      prefix: slash
+  representations:
+    human: NIST HB 135e2022/Upd1-202205
+    urn: urn:nist:hb:135.e2022./Upd1-202205.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 135e2022-upd1
+    style: v3
+- id: nist.handbook.12606
+  identifier:
+    _type: pubid:nist:handbook
+    number: '143'
+    edition:
+      type: e
+      id: '1996'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 143e1996
+    urn: urn:nist:hb:143.e1996.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 143-1996
+    style: v3
+- id: nist.handbook.12607
+  identifier:
+    _type: pubid:nist:handbook
+    number: '143'
+    edition:
+      type: e
+      id: '1997'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 143e1997
+    urn: urn:nist:hb:143.e1997.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 143-1997
+    style: v3
+- id: nist.handbook.12608
+  identifier:
+    _type: pubid:nist:handbook
+    number: '143'
+    edition:
+      type: e
+      id: '2003'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 143e2003
+    urn: urn:nist:hb:143.e2003.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 143-2003
+    style: v3
+- id: nist.handbook.12609
+  identifier:
+    _type: pubid:nist:handbook
+    number: '143'
+    edition:
+      type: e
+      id: '2007'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 143e2007
+    urn: urn:nist:hb:143.e2007.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 143-2007
+    style: v3
+- id: nist.handbook.12610
+  identifier:
+    _type: pubid:nist:handbook
+    number: '143'
+    edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 143e2019
+    urn: urn:nist:hb:143.e2019.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 143-2019
+    style: v3
+- id: nist.handbook.12611
+  identifier:
+    _type: pubid:nist:handbook
+    number: '146'
+    publisher: NIST
+    series: HB
+    volume: '1'
+  representations:
+    human: NIST HB 146v1
+    urn: urn:nist:hb:146.v1.supp
+  style: v3
+- id: nist.handbook.12612
+  identifier:
+    _type: pubid:nist:handbook
+    number: '146'
+    edition:
+      type: e
+      id: '1991'
+    publisher: NIST
+    series: HB
+    volume: '1'
+  representations:
+    human: NIST HB 146v1e1991
+    urn: urn:nist:hb:146.e1991.v1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 146v1-1991
+    style: v3
+- id: nist.handbook.12613
+  identifier:
+    _type: pubid:nist:handbook
+    number: '146'
+    publisher: NIST
+    series: HB
+    volume: '2'
+  representations:
+    human: NIST HB 146v2
+    urn: urn:nist:hb:146.v2.supp
+  style: v3
+- id: nist.handbook.12614
+  identifier:
+    _type: pubid:nist:handbook
+    number: '146'
+    edition:
+      type: e
+      id: '1991'
+    publisher: NIST
+    series: HB
+    volume: '2'
+  representations:
+    human: NIST HB 146v2e1991
+    urn: urn:nist:hb:146.e1991.v2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 146v2-1991
+    style: v3
+- id: nist.handbook.12615
+  identifier:
+    _type: pubid:nist:handbook
+    number: '146'
+    publisher: NIST
+    series: HB
+    volume: '3'
+  representations:
+    human: NIST HB 146v3
+    urn: urn:nist:hb:146.v3.supp
+  style: v3
+- id: nist.handbook.12616
+  identifier:
+    _type: pubid:nist:handbook
+    number: '147'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 147
+    urn: urn:nist:hb:147.supp
+  style: v3
+- id: nist.handbook.12617
+  identifier:
+    _type: pubid:nist:handbook
+    number: '150'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150
+    urn: urn:nist:hb:150.supp
+  style: v3
+- id: nist.handbook.12618
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-1
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-1
+    urn: urn:nist:hb:150-1.supp
+  style: v3
+- id: nist.handbook.12619
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-10
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-10
+    urn: urn:nist:hb:150-10.supp
+  style: v3
+- id: nist.handbook.12620
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-10
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-10e2020
+    urn: urn:nist:hb:150-10.e2020.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-10-2020
+    style: v3
+- id: nist.handbook.12621
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-11
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-11
+    urn: urn:nist:hb:150-11.supp
+  style: v3
+- id: nist.handbook.12622
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-12
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-12
+    urn: urn:nist:hb:150-12.supp
+  style: v3
+- id: nist.handbook.12623
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-13
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-13
+    urn: urn:nist:hb:150-13.supp
+  style: v3
+- id: nist.handbook.12624
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-15
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-15
+    urn: urn:nist:hb:150-15.supp
+  style: v3
+- id: nist.handbook.12625
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-15
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-15e2020
+    urn: urn:nist:hb:150-15.e2020.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-15-2020
+    style: v3
+- id: nist.handbook.12626
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-16
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-16
+    urn: urn:nist:hb:150-16.supp
+  style: v3
+- id: nist.handbook.12627
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-17
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-17
+    urn: urn:nist:hb:150-17.supp
+  style: v3
+- id: nist.handbook.12628
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-17
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-17e2020
+    urn: urn:nist:hb:150-17.e2020.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-17-2020
+    style: v3
+- id: nist.handbook.12629
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-17
+    edition:
+      type: e
+      id: '2021'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-17e2021
+    urn: urn:nist:hb:150-17.e2021.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-17-2021
+    style: v3
+- id: nist.handbook.12630
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-17
+    edition:
+      type: e
+      id: '2022'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-17e2022
+    urn: urn:nist:hb:150-17.e2022.supp
+  style: v3
+- id: nist.handbook.12631
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-18
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-18
+    urn: urn:nist:hb:150-18.supp
+  style: v3
+- id: nist.handbook.12632
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-18
+    edition:
+      type: e
+      id: '2006'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-18e2006
+    urn: urn:nist:hb:150-18.e2006.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-18-2006
+    style: v3
+- id: nist.handbook.12633
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-19
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-19
+    urn: urn:nist:hb:150-19.supp
+  style: v3
+- id: nist.handbook.12634
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-1
+    part:
+      value: A
+    edition:
+      type: e
+      id: '2009'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-1Ae2009
+    urn: urn:nist:hb:150-1.e2009.A.supp
+  style: v3
+- id: nist.handbook.12635
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-1
+    edition:
+      type: e
+      id: '2017'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-1e2017
+    urn: urn:nist:hb:150-1.e2017.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-1-2017
+    style: v3
+- id: nist.handbook.12636
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-1
+    edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-1e2019
+    urn: urn:nist:hb:150-1.e2019.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-1-2019
+    style: v3
+- id: nist.handbook.12637
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-20
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-20
+    urn: urn:nist:hb:150-20.supp
+  style: v3
+- id: nist.handbook.12638
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-21
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-21
+    urn: urn:nist:hb:150-21.supp
+  style: v3
+- id: nist.handbook.12639
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-22
+    edition:
+      type: e
+      id: '2005'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-22e2005
+    urn: urn:nist:hb:150-22.e2005.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-22-2005
+    style: v3
+- id: nist.handbook.12640
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-22
+    edition:
+      type: e
+      id: '2008'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-22e2008
+    urn: urn:nist:hb:150-22.e2008.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-22-2008
+    style: v3
+- id: nist.handbook.12641
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-22
+    edition:
+      type: e
+      id: '2017'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-22e2017
+    urn: urn:nist:hb:150-22.e2017.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-22-2017
+    style: v3
+- id: nist.handbook.12642
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-22
+    edition:
+      type: e
+      id: '2021'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-22e2021
+    urn: urn:nist:hb:150-22.e2021.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-22-2021
+    style: v3
+- id: nist.handbook.12643
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-23
+    edition:
+      type: e
+      id: '2022'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-23e2022
+    urn: urn:nist:hb:150-23.e2022.supp
+  style: v3
+- id: nist.handbook.12644
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-24
+    edition:
+      type: e
+      id: '2021'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-24e2021
+    urn: urn:nist:hb:150-24.e2021.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-24-2021
+    style: v3
+- id: nist.handbook.12645
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-2
+    part:
+      value: A
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-2A
+    urn: urn:nist:hb:150-2.A.supp
+  style: v3
+- id: nist.handbook.12646
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-2
+    part:
+      value: B
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-2B
+    urn: urn:nist:hb:150-2.B.supp
+  style: v3
+- id: nist.handbook.12647
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-2
+    part:
+      value: C
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-2C
+    urn: urn:nist:hb:150-2.C.supp
+  style: v3
+- id: nist.handbook.12648
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-2
+    part:
+      value: D
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-2D
+    urn: urn:nist:hb:150-2.D.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-2Ud
+    style: v3
+  - spelling: NIST HB 150-2d
+    style: v3
+- id: nist.handbook.12649
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-2
+    part:
+      value: E
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-2E
+    urn: urn:nist:hb:150-2.E.supp
+  style: v3
+- id: nist.handbook.12650
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-2
+    part:
+      value: F
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-2F
+    urn: urn:nist:hb:150-2.F.supp
+  style: v3
+- id: nist.handbook.12651
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-2
+    part:
+      value: G
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-2G
+    urn: urn:nist:hb:150-2.G.supp
+  style: v3
+- id: nist.handbook.12652
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-2
+    part:
+      value: H
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-2H
+    urn: urn:nist:hb:150-2.H.supp
+  style: v3
+- id: nist.handbook.12653
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-2
+    edition:
+      type: e
+      id: '2016'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-2e2016
+    urn: urn:nist:hb:150-2.e2016.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-2-2016
+    style: v3
+- id: nist.handbook.12654
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-2
+    edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-2e2019
+    urn: urn:nist:hb:150-2.e2019.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-2-2019
+    style: v3
+- id: nist.handbook.12655
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-3
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-3
+    urn: urn:nist:hb:150-3.supp
+  style: v3
+- id: nist.handbook.12656
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-31
+    edition:
+      type: e
+      id: '2017'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-31e2017
+    urn: urn:nist:hb:150-31.e2017.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-31-2017
+    style: v3
+- id: nist.handbook.12657
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-31
+    edition:
+      type: e
+      id: '2021'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-31e2021
+    urn: urn:nist:hb:150-31.e2021.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-31-2021
+    style: v3
+- id: nist.handbook.12658
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-4
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-4
+    urn: urn:nist:hb:150-4.supp
+  style: v3
+- id: nist.handbook.12659
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-4
+    edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-4e2019
+    urn: urn:nist:hb:150-4.e2019.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-4-2019
+    style: v3
+- id: nist.handbook.12660
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-5
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-5
+    urn: urn:nist:hb:150-5.supp
+  style: v3
+- id: nist.handbook.12661
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-5
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-5e2020
+    urn: urn:nist:hb:150-5.e2020.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-5-2020
+    style: v3
+- id: nist.handbook.12662
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-6
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-6
+    urn: urn:nist:hb:150-6.supp
+  style: v3
+- id: nist.handbook.12663
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-6
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-6e2020
+    urn: urn:nist:hb:150-6.e2020.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-6-2020
+    style: v3
+- id: nist.handbook.12664
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-7
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-7
+    urn: urn:nist:hb:150-7.supp
+  style: v3
+- id: nist.handbook.12665
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-8
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-8
+    urn: urn:nist:hb:150-8.supp
+  style: v3
+- id: nist.handbook.12666
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-8
+    edition:
+      type: e
+      id: '2018'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-8e2018
+    urn: urn:nist:hb:150-8.e2018.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-8-2018
+    style: v3
+- id: nist.handbook.12667
+  identifier:
+    _type: pubid:nist:handbook
+    number: 150-9
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150-9
+    urn: urn:nist:hb:150-9.supp
+  style: v3
+- id: nist.handbook.12668
+  identifier:
+    _type: pubid:nist:handbook
+    number: '150'
+    edition:
+      type: e
+      id: '2001'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150e2001
+    urn: urn:nist:hb:150.e2001.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-2001
+    style: v3
+- id: nist.handbook.12669
+  identifier:
+    _type: pubid:nist:handbook
+    number: '150'
+    edition:
+      type: e
+      id: '2006'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150e2006
+    urn: urn:nist:hb:150.e2006.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-2006
+    style: v3
+- id: nist.handbook.12670
+  identifier:
+    _type: pubid:nist:handbook
+    number: '150'
+    edition:
+      type: e
+      id: '2016'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150e2016
+    urn: urn:nist:hb:150.e2016.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-2016
+    style: v3
+- id: nist.handbook.12671
+  identifier:
+    _type: pubid:nist:handbook
+    number: '150'
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 150e2020
+    urn: urn:nist:hb:150.e2020.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 150-2020
+    style: v3
+- id: nist.handbook.12672
+  identifier:
+    _type: pubid:nist:handbook
+    number: '152'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 152
+    urn: urn:nist:hb:152.supp
+  style: v3
+- id: nist.handbook.12673
+  identifier:
+    _type: pubid:nist:handbook
+    number: '153'
+    edition:
+      type: e
+      id: '2007'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 153e2007
+    urn: urn:nist:hb:153.e2007.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 153-2007
+    style: v3
+- id: nist.handbook.12674
+  identifier:
+    _type: pubid:nist:handbook
+    number: '153'
+    edition:
+      type: e
+      id: '2009'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 153e2009
+    urn: urn:nist:hb:153.e2009.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 153-2009
+    style: v3
+- id: nist.handbook.12675
+  identifier:
+    _type: pubid:nist:handbook
+    number: '155'
+    edition:
+      type: e
+      id: '2017'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 155e2017
+    urn: urn:nist:hb:155.e2017.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 155-2017
+    style: v3
+- id: nist.handbook.12676
+  identifier:
+    _type: pubid:nist:handbook
+    number: '156'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 156
+    urn: urn:nist:hb:156.supp
+  style: v3
+- id: nist.handbook.12677
+  identifier:
+    _type: pubid:nist:handbook
+    number: '157'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 157
+    urn: urn:nist:hb:157.supp
+  style: v3
+- id: nist.handbook.12678
+  identifier:
+    _type: pubid:nist:handbook
+    number: '158'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 158
+    urn: urn:nist:hb:158.supp
+  style: v3
+- id: nist.handbook.12679
+  identifier:
+    _type: pubid:nist:handbook
+    number: '159'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 159
+    urn: urn:nist:hb:159.supp
+  style: v3
+- id: nist.handbook.12680
+  identifier:
+    _type: pubid:nist:handbook
+    number: '159'
+    edition:
+      type: e
+      id: '2017'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 159e2017
+    urn: urn:nist:hb:159.e2017.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 159-2017
+    style: v3
+- id: nist.handbook.12681
+  identifier:
+    _type: pubid:nist:handbook
+    number: '160'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 160
+    urn: urn:nist:hb:160.supp
+  style: v3
+- id: nist.handbook.12682
+  identifier:
+    _type: pubid:nist:handbook
+    number: '161'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 161
+    urn: urn:nist:hb:161.supp
+  style: v3
+- id: nist.handbook.12683
+  identifier:
+    _type: pubid:nist:handbook
+    number: '162'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 162
+    urn: urn:nist:hb:162.supp
+  style: v3
+- id: nist.handbook.12684
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1989'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e1989
+    urn: urn:nist:hb:44.e1989.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-1989
+    style: v3
+- id: nist.handbook.12685
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1990'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e1990
+    urn: urn:nist:hb:44.e1990.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-1990
+    style: v3
+- id: nist.handbook.12686
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1991'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e1991
+    urn: urn:nist:hb:44.e1991.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-1991
+    style: v3
+- id: nist.handbook.12687
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1992'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e1992
+    urn: urn:nist:hb:44.e1992.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-1992
+    style: v3
+- id: nist.handbook.12688
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1993'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e1993
+    urn: urn:nist:hb:44.e1993.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-1993
+    style: v3
+- id: nist.handbook.12689
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1994'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e1994
+    urn: urn:nist:hb:44.e1994.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-1994
+    style: v3
+- id: nist.handbook.12690
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1995'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e1995
+    urn: urn:nist:hb:44.e1995.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-1995
+    style: v3
+- id: nist.handbook.12691
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1996'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e1996
+    urn: urn:nist:hb:44.e1996.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-1996
+    style: v3
+- id: nist.handbook.12692
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1997'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e1997
+    urn: urn:nist:hb:44.e1997.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-1997
+    style: v3
+- id: nist.handbook.12693
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1998'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e1998
+    urn: urn:nist:hb:44.e1998.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-1998
+    style: v3
+- id: nist.handbook.12694
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '1999'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e1999
+    urn: urn:nist:hb:44.e1999.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-1999
+    style: v3
+- id: nist.handbook.12695
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2000'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2000
+    urn: urn:nist:hb:44.e2000.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2000
+    style: v3
+- id: nist.handbook.12696
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2001'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2001
+    urn: urn:nist:hb:44.e2001.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2001
+    style: v3
+- id: nist.handbook.12697
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2002'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2002
+    urn: urn:nist:hb:44.e2002.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2002
+    style: v3
+- id: nist.handbook.12698
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2003'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2003
+    urn: urn:nist:hb:44.e2003.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2003
+    style: v3
+- id: nist.handbook.12699
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2004'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2004
+    urn: urn:nist:hb:44.e2004.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2004
+    style: v3
+- id: nist.handbook.12700
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2005'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2005
+    urn: urn:nist:hb:44.e2005.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2005
+    style: v3
+- id: nist.handbook.12701
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2006'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2006
+    urn: urn:nist:hb:44.e2006.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2006
+    style: v3
+- id: nist.handbook.12702
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2007'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2007
+    urn: urn:nist:hb:44.e2007.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2007
+    style: v3
+- id: nist.handbook.12703
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2008'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2008
+    urn: urn:nist:hb:44.e2008.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2008
+    style: v3
+- id: nist.handbook.12704
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2009'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2009
+    urn: urn:nist:hb:44.e2009.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2009
+    style: v3
+- id: nist.handbook.12705
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2010'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2010
+    urn: urn:nist:hb:44.e2010.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2010
+    style: v3
+- id: nist.handbook.12706
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2012'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2012
+    urn: urn:nist:hb:44.e2012.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2012
+    style: v3
+- id: nist.handbook.12707
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2015'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2015
+    urn: urn:nist:hb:44.e2015.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2015
+    style: v3
+- id: nist.handbook.12708
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2016'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2016
+    urn: urn:nist:hb:44.e2016.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2016
+    style: v3
+- id: nist.handbook.12709
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2017'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2017
+    urn: urn:nist:hb:44.e2017.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2017
+    style: v3
+- id: nist.handbook.12710
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2018'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2018
+    urn: urn:nist:hb:44.e2018.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2018
+    style: v3
+- id: nist.handbook.12711
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2019
+    urn: urn:nist:hb:44.e2019.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2019
+    style: v3
+- id: nist.handbook.12712
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2020
+    urn: urn:nist:hb:44.e2020.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2020
+    style: v3
+- id: nist.handbook.12713
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2022'
+    publisher: NIST
+    series: HB
+  representations:
+    human: NIST HB 44e2022
+    urn: urn:nist:hb:44.e2022.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST HB 44-2022
+    style: v3
+- id: nist.handbook.19801
+  identifier:
+    _type: pubid:nist:handbook
+    number: 105-1
+    edition:
+      type: r
+      id: '2017'
+    publisher: NIST
+    series: HB
+    parsed_format: mr
+  representations:
+    human: NIST.HB.105-1r2017
+    urn: urn:nist:hb:105-1.r2017.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.hb.150-1-2017
+    style: v3
+- id: nist.handbook.19802
+  identifier:
+    _type: pubid:nist:handbook
+    number: '130'
+    edition:
+      type: e
+      id: '2024'
+    publisher: NIST
+    series: HB
+    update_component:
+      number: '1'
+      prefix: slash
+    parsed_format: mr
+    update:
+      number: '1'
+      prefix: slash
+  representations:
+    human: NIST.HB.130e2024-upd1
+    urn: urn:nist:hb:130.e2024./Upd1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.HB.130-2024-upd1
+    style: v3
+- id: nist.handbook.19803
+  identifier:
+    _type: pubid:nist:handbook
+    number: '135'
+    edition:
+      type: e
+      id: '2022'
+    publisher: NIST
+    series: HB
+    update_component:
+      number: '1'
+      prefix: slash
+    parsed_format: mr
+    update:
+      number: '1'
+      prefix: slash
+  representations:
+    human: NIST.HB.135e2022-upd1
+    urn: urn:nist:hb:135.e2022./Upd1.supp
+  style: v3
+- id: nist.handbook.19804
+  identifier:
+    _type: pubid:nist:handbook
+    number: '44'
+    edition:
+      type: e
+      id: '2023'
+    publisher: NIST
+    series: HB
+    update_component:
+      number: '1'
+      prefix: slash
+    parsed_format: mr
+    update:
+      number: '1'
+      prefix: slash
+  representations:
+    human: NIST.HB.44e2023-upd1
+    urn: urn:nist:hb:44.e2023./Upd1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.HB.44-2023-upd1
+    style: v3

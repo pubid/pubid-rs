@@ -383,6 +383,49 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         "gost" => word == "GOST",
         "jis" => word == "JIS" || word == "WES",
         "plateau" => word == "PLATEAU",
+        // The NIST heads: the publisher tokens and the simple-series
+        // tokens that can begin a reference on their own (the gem's
+        // `Pubid::Nist::PREFIXES`; compound series that only appear
+        // glued to a publisher are excluded).
+        "nist" => matches!(
+            word,
+            "NIST"
+                | "NBS"
+                | "AMS"
+                | "VTS"
+                | "BSS"
+                | "BMS"
+                | "BH"
+                | "FIPS"
+                | "GCR"
+                | "HB"
+                | "MONO"
+                | "MP"
+                | "NCSTAR"
+                | "NSRDS"
+                | "IR"
+                | "SP"
+                | "TN"
+                | "CSWP"
+                | "AI"
+                | "CIRC"
+                | "CS"
+                | "CSM"
+                | "CRPL"
+                | "LCIRC"
+                | "OWMWP"
+                | "PC"
+                | "RPT"
+                | "SIBS"
+                | "TIBM"
+                | "TTB"
+                | "EAB"
+                | "JPCRD"
+                | "JRES"
+                | "CHIPS"
+                | "NWIRP"
+                | "RB"
+        ),
         _ => false,
     }
 }

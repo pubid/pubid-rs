@@ -26,6 +26,9 @@ The `itu` slice is the third flavor-parity port: a byte copy of
 `_negative.yaml`, so every one of its 2,756 rows gates; its
 `_normalization.yaml` records the four `ITU-T OB.…` → `ITU OB No. …`
 spelling normalizations (exporter metadata, not corpus rows).
+The `nist` slice is the port that followed: a byte copy of `tests/nist/` (21
+files) at this same ref — its `_status.yaml` is clean (0 known
+mismatches), so every gated row counts.
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -236,6 +239,28 @@ File sha256s at the pinned ref:
   - `nesc_preprint.yaml` sha256 a750adec73ae3b9259161727e7cdb600538512826d93076b4891f2c7a28267a1
   - `nesc_redline.yaml` sha256 34da306bdc68ced053cc691d6b7fb01c451116100edcc71707331970944fa7a3
   - `nesc_standard.yaml` sha256 f23997e5eb0ffd6a1d26d1450ed43775306c007af149c912989b5a5f92d2b10d
+- nist:
+  - `_normalization.yaml` sha256 0b88c19e08124985e1864d3ff2e498485cac9cc5cd8272b554eb7351ae7a7e3b
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `circular.yaml` sha256 9644471359600bb171b3db05f89b3834218af248105aed604f33f9a90d77c4af
+  - `commercial_standard.yaml` sha256 6a9db4f5376be60de7594e80a363fb7bd66ab243004c09d4554b79b48950c0b5
+  - `commercial_standard_emergency.yaml` sha256 c2a868401ee47c38208e240cc27b7774116db335aeebed5477a21a7a9d8f865e
+  - `commercial_standards_monthly.yaml` sha256 c719ceeac51dca947ad1534793c389d698bc467c00ebb1cd3a556eaf82f7220a
+  - `crpl_report.yaml` sha256 1efb513903ebba3cfb9f0d828654c2b941f2685c7a20c27c57a24e17f6db0eb5
+  - `federal_information_processing_standards.yaml` sha256 b22b443d5e173e35095189b4078d11f3a1591ca72c534788916ee744e0f53e65
+  - `grant_contractor_report.yaml` sha256 ce1df473f299cd11fe829ab0ac085741cc8292d7370c50ad862aaad9af11f075
+  - `handbook.yaml` sha256 78c34c7f9a49a997658de99f7b173a111a9ac13577292db6884776472888b3d0
+  - `identifier.yaml` sha256 42b802c0b8c41e4255c6945fe2d2c0cca58386bfe595229f9d8ad6effa733d47
+  - `interagency_report.yaml` sha256 d7efbde2e352d5f6625680104af7b574fb32b7ac14e4507bfd0ec3f776cd7280
+  - `letter_circular.yaml` sha256 cddb43dbe288ada510a49047fc2b05b67c060620270ec3cc3c316e92fb2a406f
+  - `miscellaneous_publication.yaml` sha256 ecdf03649453ad5c103a95de48591ec4f27784529803a5103f503e0d53ec8566
+  - `monograph.yaml` sha256 d731be99038b2c1a0f80e7c582cf002ce019afefc34e8ac9d4cb9d150937a159
+  - `ncstar.yaml` sha256 32190cb85bf977ad511db422aa90cbb033dc4762a3c9f3c812bbdce089f9b233
+  - `nsrds.yaml` sha256 11e0d6a88c232fb6c706321b2e07a60ef11fc72c9ab253a968e6f225613d4a7a
+  - `owmwp.yaml` sha256 e620ac38a5e1bd6cf7e5891f9998a5fa6739a270e388236badc5906d6c74390c
+  - `report.yaml` sha256 0092567449a30f99e344067731f45a9c2593c868a4e9486a007cd072142c360d
+  - `special_publication.yaml` sha256 e9a521d3250003db2732e603bd16a68f19695b8571a09f66c36ac52d0048eb15
+  - `technical_note.yaml` sha256 fde1f8a4bdbd7f29407e8ac5c29342a2e2529dd8438c509bb2b055b8fb91bfc2
 - oasis:
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `standard.yaml` sha256 703f0030c651c16f698c19771e8871903a71292518c2c516ea4d63c769729920

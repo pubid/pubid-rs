@@ -1,0 +1,2663 @@
+---
+- id: nist.monograph.7416
+  identifier:
+    _type: pubid:nist:monograph
+    number: '1'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 1
+    urn: urn:nist:mono:1.supp
+  style: v3
+- id: nist.monograph.7417
+  identifier:
+    _type: pubid:nist:monograph
+    number: '10'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 10
+    urn: urn:nist:mono:10.supp
+  style: v3
+- id: nist.monograph.7418
+  identifier:
+    _type: pubid:nist:monograph
+    number: '100'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 100
+    urn: urn:nist:mono:100.supp
+  style: v3
+- id: nist.monograph.7419
+  identifier:
+    _type: pubid:nist:monograph
+    number: '101'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 101
+    urn: urn:nist:mono:101.supp
+  style: v3
+- id: nist.monograph.7420
+  identifier:
+    _type: pubid:nist:monograph
+    number: '102'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 102
+    urn: urn:nist:mono:102.supp
+  style: v3
+- id: nist.monograph.7421
+  identifier:
+    _type: pubid:nist:monograph
+    number: '103'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 103
+    urn: urn:nist:mono:103.supp
+  style: v3
+- id: nist.monograph.7422
+  identifier:
+    _type: pubid:nist:monograph
+    number: '104'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 104
+    urn: urn:nist:mono:104.supp
+  style: v3
+- id: nist.monograph.7423
+  identifier:
+    _type: pubid:nist:monograph
+    number: '105'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 105
+    urn: urn:nist:mono:105.supp
+  style: v3
+- id: nist.monograph.7424
+  identifier:
+    _type: pubid:nist:monograph
+    number: '106'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 106
+    urn: urn:nist:mono:106.supp
+  style: v3
+- id: nist.monograph.7425
+  identifier:
+    _type: pubid:nist:monograph
+    number: '107'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 107
+    urn: urn:nist:mono:107.supp
+  style: v3
+- id: nist.monograph.7426
+  identifier:
+    _type: pubid:nist:monograph
+    number: '108'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 108
+    urn: urn:nist:mono:108.supp
+  style: v3
+- id: nist.monograph.7427
+  identifier:
+    _type: pubid:nist:monograph
+    number: '109'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 109
+    urn: urn:nist:mono:109.supp
+  style: v3
+- id: nist.monograph.7428
+  identifier:
+    _type: pubid:nist:monograph
+    number: '11'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 11
+    urn: urn:nist:mono:11.supp
+  style: v3
+- id: nist.monograph.7429
+  identifier:
+    _type: pubid:nist:monograph
+    number: '110'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 110
+    urn: urn:nist:mono:110.supp
+  style: v3
+- id: nist.monograph.7430
+  identifier:
+    _type: pubid:nist:monograph
+    number: '111'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 111
+    urn: urn:nist:mono:111.supp
+  style: v3
+- id: nist.monograph.7431
+  identifier:
+    _type: pubid:nist:monograph
+    number: '112'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 112
+    urn: urn:nist:mono:112.supp
+  style: v3
+- id: nist.monograph.7432
+  identifier:
+    _type: pubid:nist:monograph
+    number: '113'
+    publisher: NBS
+    series: MONO
+    volume: '1'
+  representations:
+    human: NBS MONO 113v1
+    urn: urn:nist:mono:113.v1.supp
+  style: v3
+- id: nist.monograph.7433
+  identifier:
+    _type: pubid:nist:monograph
+    number: '113'
+    publisher: NBS
+    series: MONO
+    volume: '2'
+  representations:
+    human: NBS MONO 113v2
+    urn: urn:nist:mono:113.v2.supp
+  style: v3
+- id: nist.monograph.7434
+  identifier:
+    _type: pubid:nist:monograph
+    number: '113'
+    publisher: NBS
+    series: MONO
+    volume: '3'
+  representations:
+    human: NBS MONO 113v3
+    urn: urn:nist:mono:113.v3.supp
+  style: v3
+- id: nist.monograph.7435
+  identifier:
+    _type: pubid:nist:monograph
+    number: '114'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 114
+    urn: urn:nist:mono:114.supp
+  style: v3
+- id: nist.monograph.7436
+  identifier:
+    _type: pubid:nist:monograph
+    number: '115'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 115
+    urn: urn:nist:mono:115.supp
+  style: v3
+- id: nist.monograph.7437
+  identifier:
+    _type: pubid:nist:monograph
+    number: '116'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 116
+    urn: urn:nist:mono:116.supp
+  style: v3
+- id: nist.monograph.7438
+  identifier:
+    _type: pubid:nist:monograph
+    number: '117'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 117
+    urn: urn:nist:mono:117.supp
+  style: v3
+- id: nist.monograph.7439
+  identifier:
+    _type: pubid:nist:monograph
+    number: '118'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 118
+    urn: urn:nist:mono:118.supp
+  style: v3
+- id: nist.monograph.7440
+  identifier:
+    _type: pubid:nist:monograph
+    number: '119'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 119
+    urn: urn:nist:mono:119.supp
+  style: v3
+- id: nist.monograph.7441
+  identifier:
+    _type: pubid:nist:monograph
+    number: '12'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 12
+    urn: urn:nist:mono:12.supp
+  style: v3
+- id: nist.monograph.7442
+  identifier:
+    _type: pubid:nist:monograph
+    number: '120'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 120
+    urn: urn:nist:mono:120.supp
+  style: v3
+- id: nist.monograph.7443
+  identifier:
+    _type: pubid:nist:monograph
+    number: '121'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 121
+    urn: urn:nist:mono:121.supp
+  style: v3
+- id: nist.monograph.7444
+  identifier:
+    _type: pubid:nist:monograph
+    number: '122'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 122
+    urn: urn:nist:mono:122.supp
+  style: v3
+- id: nist.monograph.7445
+  identifier:
+    _type: pubid:nist:monograph
+    number: '123'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 123
+    urn: urn:nist:mono:123.supp
+  style: v3
+- id: nist.monograph.7446
+  identifier:
+    _type: pubid:nist:monograph
+    number: '124'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 124
+    urn: urn:nist:mono:124.supp
+  style: v3
+- id: nist.monograph.7447
+  identifier:
+    _type: pubid:nist:monograph
+    number: '125'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 125
+    urn: urn:nist:mono:125.supp
+  style: v3
+- id: nist.monograph.7448
+  identifier:
+    _type: pubid:nist:monograph
+    number: '125'
+    publisher: NBS
+    series: MONO
+    supplement:
+      number: '1'
+  representations:
+    human: NBS MONO 125sup1
+    urn: urn:nist:mono:125.supp-1
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS MONO 125supp1
+    style: v3
+- id: nist.monograph.7449
+  identifier:
+    _type: pubid:nist:monograph
+    number: '126'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 126
+    urn: urn:nist:mono:126.supp
+  style: v3
+- id: nist.monograph.7450
+  identifier:
+    _type: pubid:nist:monograph
+    number: '127'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 127
+    urn: urn:nist:mono:127.supp
+  style: v3
+- id: nist.monograph.7451
+  identifier:
+    _type: pubid:nist:monograph
+    number: '128'
+    part:
+      type: pt
+      value: '1'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 128pt1
+    urn: urn:nist:mono:128.pt1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS MONO 128p1
+    style: v3
+- id: nist.monograph.7452
+  identifier:
+    _type: pubid:nist:monograph
+    number: '129'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 129
+    urn: urn:nist:mono:129.supp
+  style: v3
+- id: nist.monograph.7453
+  identifier:
+    _type: pubid:nist:monograph
+    number: '13'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 13
+    urn: urn:nist:mono:13.supp
+  style: v3
+- id: nist.monograph.7454
+  identifier:
+    _type: pubid:nist:monograph
+    number: '130'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 130
+    urn: urn:nist:mono:130.supp
+  style: v3
+- id: nist.monograph.7455
+  identifier:
+    _type: pubid:nist:monograph
+    number: '131'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 131
+    urn: urn:nist:mono:131.supp
+  style: v3
+- id: nist.monograph.7456
+  identifier:
+    _type: pubid:nist:monograph
+    number: '132'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 132
+    urn: urn:nist:mono:132.supp
+  style: v3
+- id: nist.monograph.7457
+  identifier:
+    _type: pubid:nist:monograph
+    number: '133'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 133
+    urn: urn:nist:mono:133.supp
+  style: v3
+- id: nist.monograph.7458
+  identifier:
+    _type: pubid:nist:monograph
+    number: '134'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 134
+    urn: urn:nist:mono:134.supp
+  style: v3
+- id: nist.monograph.7459
+  identifier:
+    _type: pubid:nist:monograph
+    number: '135'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 135
+    urn: urn:nist:mono:135.supp
+  style: v3
+- id: nist.monograph.7460
+  identifier:
+    _type: pubid:nist:monograph
+    number: '136'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 136
+    urn: urn:nist:mono:136.supp
+  style: v3
+- id: nist.monograph.7461
+  identifier:
+    _type: pubid:nist:monograph
+    number: '137'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 137
+    urn: urn:nist:mono:137.supp
+  style: v3
+- id: nist.monograph.7462
+  identifier:
+    _type: pubid:nist:monograph
+    number: '138'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 138
+    urn: urn:nist:mono:138.supp
+  style: v3
+- id: nist.monograph.7463
+  identifier:
+    _type: pubid:nist:monograph
+    number: '139'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 139
+    urn: urn:nist:mono:139.supp
+  style: v3
+- id: nist.monograph.7464
+  identifier:
+    _type: pubid:nist:monograph
+    number: '14'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 14
+    urn: urn:nist:mono:14.supp
+  style: v3
+- id: nist.monograph.7465
+  identifier:
+    _type: pubid:nist:monograph
+    number: '140'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 140
+    urn: urn:nist:mono:140.supp
+  style: v3
+- id: nist.monograph.7466
+  identifier:
+    _type: pubid:nist:monograph
+    number: '141'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 141
+    urn: urn:nist:mono:141.supp
+  style: v3
+- id: nist.monograph.7467
+  identifier:
+    _type: pubid:nist:monograph
+    number: '142'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 142
+    urn: urn:nist:mono:142.supp
+  style: v3
+- id: nist.monograph.7468
+  identifier:
+    _type: pubid:nist:monograph
+    number: '143'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 143
+    urn: urn:nist:mono:143.supp
+  style: v3
+- id: nist.monograph.7469
+  identifier:
+    _type: pubid:nist:monograph
+    number: '144'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 144
+    urn: urn:nist:mono:144.supp
+  style: v3
+- id: nist.monograph.7470
+  identifier:
+    _type: pubid:nist:monograph
+    number: '145'
+    part:
+      type: pt
+      value: '1'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 145pt1
+    urn: urn:nist:mono:145.pt1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS MONO 145p1
+    style: v3
+- id: nist.monograph.7471
+  identifier:
+    _type: pubid:nist:monograph
+    number: '145'
+    part:
+      type: pt
+      value: '2'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 145pt2
+    urn: urn:nist:mono:145.pt2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS MONO 145p2
+    style: v3
+- id: nist.monograph.7472
+  identifier:
+    _type: pubid:nist:monograph
+    number: '146'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 146
+    urn: urn:nist:mono:146.supp
+  style: v3
+- id: nist.monograph.7473
+  identifier:
+    _type: pubid:nist:monograph
+    number: '147'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 147
+    urn: urn:nist:mono:147.supp
+  style: v3
+- id: nist.monograph.7474
+  identifier:
+    _type: pubid:nist:monograph
+    number: '147'
+    publisher: NBS
+    series: MONO
+    supplement:
+      number: '1'
+  representations:
+    human: NBS MONO 147sup1
+    urn: urn:nist:mono:147.supp-1
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS MONO 147supp1
+    style: v3
+- id: nist.monograph.7475
+  identifier:
+    _type: pubid:nist:monograph
+    number: '148'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 148
+    urn: urn:nist:mono:148.supp
+  style: v3
+- id: nist.monograph.7476
+  identifier:
+    _type: pubid:nist:monograph
+    number: '149'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 149
+    urn: urn:nist:mono:149.supp
+  style: v3
+- id: nist.monograph.7477
+  identifier:
+    _type: pubid:nist:monograph
+    number: '15'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 15
+    urn: urn:nist:mono:15.supp
+  style: v3
+- id: nist.monograph.7478
+  identifier:
+    _type: pubid:nist:monograph
+    number: '150'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 150
+    urn: urn:nist:mono:150.supp
+  style: v3
+- id: nist.monograph.7479
+  identifier:
+    _type: pubid:nist:monograph
+    number: '151'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 151
+    urn: urn:nist:mono:151.supp
+  style: v3
+- id: nist.monograph.7480
+  identifier:
+    _type: pubid:nist:monograph
+    number: '152'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 152
+    urn: urn:nist:mono:152.supp
+  style: v3
+- id: nist.monograph.7481
+  identifier:
+    _type: pubid:nist:monograph
+    number: '153'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 153
+    urn: urn:nist:mono:153.supp
+  style: v3
+- id: nist.monograph.7482
+  identifier:
+    _type: pubid:nist:monograph
+    number: '154'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 154
+    urn: urn:nist:mono:154.supp
+  style: v3
+- id: nist.monograph.7483
+  identifier:
+    _type: pubid:nist:monograph
+    number: '155'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 155
+    urn: urn:nist:mono:155.supp
+  style: v3
+- id: nist.monograph.7484
+  identifier:
+    _type: pubid:nist:monograph
+    number: '155'
+    edition:
+      type: e
+      id: '1999'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 155e1999
+    urn: urn:nist:mono:155.e1999.supp
+  style: v3
+- id: nist.monograph.7485
+  identifier:
+    _type: pubid:nist:monograph
+    number: '156'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 156
+    urn: urn:nist:mono:156.supp
+  style: v3
+- id: nist.monograph.7486
+  identifier:
+    _type: pubid:nist:monograph
+    number: '157'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 157
+    urn: urn:nist:mono:157.supp
+  style: v3
+- id: nist.monograph.7487
+  identifier:
+    _type: pubid:nist:monograph
+    number: '158'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 158
+    urn: urn:nist:mono:158.supp
+  style: v3
+- id: nist.monograph.7488
+  identifier:
+    _type: pubid:nist:monograph
+    number: '159'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 159
+    urn: urn:nist:mono:159.supp
+  style: v3
+- id: nist.monograph.7489
+  identifier:
+    _type: pubid:nist:monograph
+    number: '16'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 16
+    urn: urn:nist:mono:16.supp
+  style: v3
+- id: nist.monograph.7490
+  identifier:
+    _type: pubid:nist:monograph
+    number: '160'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 160
+    urn: urn:nist:mono:160.supp
+  style: v3
+- id: nist.monograph.7491
+  identifier:
+    _type: pubid:nist:monograph
+    number: '161'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 161
+    urn: urn:nist:mono:161.supp
+  style: v3
+- id: nist.monograph.7492
+  identifier:
+    _type: pubid:nist:monograph
+    number: '162'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 162
+    urn: urn:nist:mono:162.supp
+  style: v3
+- id: nist.monograph.7493
+  identifier:
+    _type: pubid:nist:monograph
+    number: '163'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 163
+    urn: urn:nist:mono:163.supp
+  style: v3
+- id: nist.monograph.7494
+  identifier:
+    _type: pubid:nist:monograph
+    number: '164'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 164
+    urn: urn:nist:mono:164.supp
+  style: v3
+- id: nist.monograph.7495
+  identifier:
+    _type: pubid:nist:monograph
+    number: '165'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 165
+    urn: urn:nist:mono:165.supp
+  style: v3
+- id: nist.monograph.7496
+  identifier:
+    _type: pubid:nist:monograph
+    number: '166'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 166
+    urn: urn:nist:mono:166.supp
+  style: v3
+- id: nist.monograph.7497
+  identifier:
+    _type: pubid:nist:monograph
+    number: '167'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 167
+    urn: urn:nist:mono:167.supp
+  style: v3
+- id: nist.monograph.7498
+  identifier:
+    _type: pubid:nist:monograph
+    number: '168'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 168
+    urn: urn:nist:mono:168.supp
+  style: v3
+- id: nist.monograph.7499
+  identifier:
+    _type: pubid:nist:monograph
+    number: '169'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 169
+    urn: urn:nist:mono:169.supp
+  style: v3
+- id: nist.monograph.7500
+  identifier:
+    _type: pubid:nist:monograph
+    number: '17'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 17
+    urn: urn:nist:mono:17.supp
+  style: v3
+- id: nist.monograph.7501
+  identifier:
+    _type: pubid:nist:monograph
+    number: '170'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 170
+    urn: urn:nist:mono:170.supp
+  style: v3
+- id: nist.monograph.7502
+  identifier:
+    _type: pubid:nist:monograph
+    number: '172'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 172
+    urn: urn:nist:mono:172.supp
+  style: v3
+- id: nist.monograph.7503
+  identifier:
+    _type: pubid:nist:monograph
+    number: '173'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 173
+    urn: urn:nist:mono:173.supp
+  style: v3
+- id: nist.monograph.7504
+  identifier:
+    _type: pubid:nist:monograph
+    number: '174'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 174
+    urn: urn:nist:mono:174.supp
+  style: v3
+- id: nist.monograph.7505
+  identifier:
+    _type: pubid:nist:monograph
+    number: '18'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 18
+    urn: urn:nist:mono:18.supp
+  style: v3
+- id: nist.monograph.7506
+  identifier:
+    _type: pubid:nist:monograph
+    number: '19'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 19
+    urn: urn:nist:mono:19.supp
+  style: v3
+- id: nist.monograph.7507
+  identifier:
+    _type: pubid:nist:monograph
+    number: '2'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 2
+    urn: urn:nist:mono:2.supp
+  style: v3
+- id: nist.monograph.7508
+  identifier:
+    _type: pubid:nist:monograph
+    number: '20'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 20
+    urn: urn:nist:mono:20.supp
+  style: v3
+- id: nist.monograph.7509
+  identifier:
+    _type: pubid:nist:monograph
+    number: '21'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 21
+    urn: urn:nist:mono:21.supp
+  style: v3
+- id: nist.monograph.7510
+  identifier:
+    _type: pubid:nist:monograph
+    number: '22'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 22
+    urn: urn:nist:mono:22.supp
+  style: v3
+- id: nist.monograph.7511
+  identifier:
+    _type: pubid:nist:monograph
+    number: '23'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 23
+    urn: urn:nist:mono:23.supp
+  style: v3
+- id: nist.monograph.7512
+  identifier:
+    _type: pubid:nist:monograph
+    number: '24'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 24
+    urn: urn:nist:mono:24.supp
+  style: v3
+- id: nist.monograph.7513
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-1
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-1
+    urn: urn:nist:mono:25-1.supp
+  style: v3
+- id: nist.monograph.7514
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-10
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-10
+    urn: urn:nist:mono:25-10.supp
+  style: v3
+- id: nist.monograph.7515
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-11
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-11
+    urn: urn:nist:mono:25-11.supp
+  style: v3
+- id: nist.monograph.7516
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-12
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-12
+    urn: urn:nist:mono:25-12.supp
+  style: v3
+- id: nist.monograph.7517
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-13
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-13
+    urn: urn:nist:mono:25-13.supp
+  style: v3
+- id: nist.monograph.7518
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-14
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-14
+    urn: urn:nist:mono:25-14.supp
+  style: v3
+- id: nist.monograph.7519
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-15
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-15
+    urn: urn:nist:mono:25-15.supp
+  style: v3
+- id: nist.monograph.7520
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-16
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-16
+    urn: urn:nist:mono:25-16.supp
+  style: v3
+- id: nist.monograph.7521
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-17
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-17
+    urn: urn:nist:mono:25-17.supp
+  style: v3
+- id: nist.monograph.7522
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-18
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-18
+    urn: urn:nist:mono:25-18.supp
+  style: v3
+- id: nist.monograph.7523
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-19
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-19
+    urn: urn:nist:mono:25-19.supp
+  style: v3
+- id: nist.monograph.7524
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-2
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-2
+    urn: urn:nist:mono:25-2.supp
+  style: v3
+- id: nist.monograph.7525
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-20
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-20
+    urn: urn:nist:mono:25-20.supp
+  style: v3
+- id: nist.monograph.7526
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-21
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-21
+    urn: urn:nist:mono:25-21.supp
+  style: v3
+- id: nist.monograph.7527
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-3
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-3
+    urn: urn:nist:mono:25-3.supp
+  style: v3
+- id: nist.monograph.7528
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-4
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-4
+    urn: urn:nist:mono:25-4.supp
+  style: v3
+- id: nist.monograph.7529
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-5
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-5
+    urn: urn:nist:mono:25-5.supp
+  style: v3
+- id: nist.monograph.7530
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-6
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-6
+    urn: urn:nist:mono:25-6.supp
+  style: v3
+- id: nist.monograph.7531
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-7
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-7
+    urn: urn:nist:mono:25-7.supp
+  style: v3
+- id: nist.monograph.7532
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-8
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-8
+    urn: urn:nist:mono:25-8.supp
+  style: v3
+- id: nist.monograph.7533
+  identifier:
+    _type: pubid:nist:monograph
+    number: 25-9
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 25-9
+    urn: urn:nist:mono:25-9.supp
+  style: v3
+- id: nist.monograph.7534
+  identifier:
+    _type: pubid:nist:monograph
+    number: '26'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 26
+    urn: urn:nist:mono:26.supp
+  style: v3
+- id: nist.monograph.7535
+  identifier:
+    _type: pubid:nist:monograph
+    number: '27'
+    publisher: NBS
+    series: MONO
+    supplement:
+      number: '1'
+  representations:
+    human: NBS MONO 27sup1
+    urn: urn:nist:mono:27.supp-1
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS MONO 27supp1
+    style: v3
+- id: nist.monograph.7536
+  identifier:
+    _type: pubid:nist:monograph
+    number: '27'
+    publisher: NBS
+    series: MONO
+    supplement:
+      number: '2'
+  representations:
+    human: NBS MONO 27sup2
+    urn: urn:nist:mono:27.supp-2
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS MONO 27supp2
+    style: v3
+- id: nist.monograph.7537
+  identifier:
+    _type: pubid:nist:monograph
+    number: '28'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 28
+    urn: urn:nist:mono:28.supp
+  style: v3
+- id: nist.monograph.7538
+  identifier:
+    _type: pubid:nist:monograph
+    number: '29'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 29
+    urn: urn:nist:mono:29.supp
+  style: v3
+- id: nist.monograph.7539
+  identifier:
+    _type: pubid:nist:monograph
+    number: '30'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 30
+    urn: urn:nist:mono:30.supp
+  style: v3
+- id: nist.monograph.7540
+  identifier:
+    _type: pubid:nist:monograph
+    number: '31'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 31
+    urn: urn:nist:mono:31.supp
+  style: v3
+- id: nist.monograph.7541
+  identifier:
+    _type: pubid:nist:monograph
+    number: 32-1
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 32-1
+    urn: urn:nist:mono:32-1.supp
+  style: v3
+- id: nist.monograph.7542
+  identifier:
+    _type: pubid:nist:monograph
+    number: 32-2
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 32-2
+    urn: urn:nist:mono:32-2.supp
+  style: v3
+- id: nist.monograph.7543
+  identifier:
+    _type: pubid:nist:monograph
+    number: '32'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 32sup
+    urn: urn:nist:mono:32
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS MONO 32supp
+    style: v3
+- id: nist.monograph.7544
+  identifier:
+    _type: pubid:nist:monograph
+    number: '33'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 33
+    urn: urn:nist:mono:33.supp
+  style: v3
+- id: nist.monograph.7545
+  identifier:
+    _type: pubid:nist:monograph
+    number: '34'
+    publisher: NBS
+    series: MONO
+    volume: '1'
+  representations:
+    human: NBS MONO 34v1
+    urn: urn:nist:mono:34.v1.supp
+  style: v3
+- id: nist.monograph.7546
+  identifier:
+    _type: pubid:nist:monograph
+    number: '34'
+    publisher: NBS
+    series: MONO
+    volume: '2'
+  representations:
+    human: NBS MONO 34v2
+    urn: urn:nist:mono:34.v2.supp
+  style: v3
+- id: nist.monograph.7547
+  identifier:
+    _type: pubid:nist:monograph
+    number: '35'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 35
+    urn: urn:nist:mono:35.supp
+  style: v3
+- id: nist.monograph.7548
+  identifier:
+    _type: pubid:nist:monograph
+    number: '35'
+    publisher: NBS
+    series: MONO
+    supplement:
+      number: '1'
+  representations:
+    human: NBS MONO 35sup1
+    urn: urn:nist:mono:35.supp-1
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS MONO 35supp1
+    style: v3
+- id: nist.monograph.7549
+  identifier:
+    _type: pubid:nist:monograph
+    number: '36'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 36
+    urn: urn:nist:mono:36.supp
+  style: v3
+- id: nist.monograph.7550
+  identifier:
+    _type: pubid:nist:monograph
+    number: '37'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 37
+    urn: urn:nist:mono:37.supp
+  style: v3
+- id: nist.monograph.7551
+  identifier:
+    _type: pubid:nist:monograph
+    number: '38'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 38
+    urn: urn:nist:mono:38.supp
+  style: v3
+- id: nist.monograph.7552
+  identifier:
+    _type: pubid:nist:monograph
+    number: '39'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 39
+    urn: urn:nist:mono:39.supp
+  style: v3
+- id: nist.monograph.7553
+  identifier:
+    _type: pubid:nist:monograph
+    number: '3'
+    publisher: NBS
+    series: MONO
+    volume: '1'
+  representations:
+    human: NBS MONO 3v1
+    urn: urn:nist:mono:3.v1.supp
+  style: v3
+- id: nist.monograph.7554
+  identifier:
+    _type: pubid:nist:monograph
+    number: '3'
+    publisher: NBS
+    series: MONO
+    volume: '2'
+  representations:
+    human: NBS MONO 3v2
+    urn: urn:nist:mono:3.v2.supp
+  style: v3
+- id: nist.monograph.7555
+  identifier:
+    _type: pubid:nist:monograph
+    number: '4'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 4
+    urn: urn:nist:mono:4.supp
+  style: v3
+- id: nist.monograph.7556
+  identifier:
+    _type: pubid:nist:monograph
+    number: '40'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 40
+    urn: urn:nist:mono:40.supp
+  style: v3
+- id: nist.monograph.7557
+  identifier:
+    _type: pubid:nist:monograph
+    number: '41'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 41
+    urn: urn:nist:mono:41.supp
+  style: v3
+- id: nist.monograph.7558
+  identifier:
+    _type: pubid:nist:monograph
+    number: '42'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 42
+    urn: urn:nist:mono:42.supp
+  style: v3
+- id: nist.monograph.7559
+  identifier:
+    _type: pubid:nist:monograph
+    number: '43'
+    publisher: NBS
+    series: MONO
+    volume: '1'
+  representations:
+    human: NBS MONO 43v1
+    urn: urn:nist:mono:43.v1.supp
+  style: v3
+- id: nist.monograph.7560
+  identifier:
+    _type: pubid:nist:monograph
+    number: '43'
+    publisher: NBS
+    series: MONO
+    volume: '2'
+  representations:
+    human: NBS MONO 43v2
+    urn: urn:nist:mono:43.v2.supp
+  style: v3
+- id: nist.monograph.7561
+  identifier:
+    _type: pubid:nist:monograph
+    number: '44'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 44
+    urn: urn:nist:mono:44.supp
+  style: v3
+- id: nist.monograph.7562
+  identifier:
+    _type: pubid:nist:monograph
+    number: '45'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 45
+    urn: urn:nist:mono:45.supp
+  style: v3
+- id: nist.monograph.7563
+  identifier:
+    _type: pubid:nist:monograph
+    number: '46'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 46
+    urn: urn:nist:mono:46.supp
+  style: v3
+- id: nist.monograph.7564
+  identifier:
+    _type: pubid:nist:monograph
+    number: '47'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 47
+    urn: urn:nist:mono:47.supp
+  style: v3
+- id: nist.monograph.7565
+  identifier:
+    _type: pubid:nist:monograph
+    number: '48'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 48
+    urn: urn:nist:mono:48.supp
+  style: v3
+- id: nist.monograph.7566
+  identifier:
+    _type: pubid:nist:monograph
+    number: '49'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 49
+    urn: urn:nist:mono:49.supp
+  style: v3
+- id: nist.monograph.7567
+  identifier:
+    _type: pubid:nist:monograph
+    number: '5'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 5
+    urn: urn:nist:mono:5.supp
+  style: v3
+- id: nist.monograph.7568
+  identifier:
+    _type: pubid:nist:monograph
+    number: '50'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 50
+    urn: urn:nist:mono:50.supp
+  style: v3
+- id: nist.monograph.7569
+  identifier:
+    _type: pubid:nist:monograph
+    number: '51'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 51
+    urn: urn:nist:mono:51.supp
+  style: v3
+- id: nist.monograph.7570
+  identifier:
+    _type: pubid:nist:monograph
+    number: '52'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 52
+    urn: urn:nist:mono:52.supp
+  style: v3
+- id: nist.monograph.7571
+  identifier:
+    _type: pubid:nist:monograph
+    number: '53'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 53
+    urn: urn:nist:mono:53.supp
+  style: v3
+- id: nist.monograph.7572
+  identifier:
+    _type: pubid:nist:monograph
+    number: '54'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 54
+    urn: urn:nist:mono:54.supp
+  style: v3
+- id: nist.monograph.7573
+  identifier:
+    _type: pubid:nist:monograph
+    number: '55'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 55
+    urn: urn:nist:mono:55.supp
+  style: v3
+- id: nist.monograph.7574
+  identifier:
+    _type: pubid:nist:monograph
+    number: '56'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 56
+    urn: urn:nist:mono:56.supp
+  style: v3
+- id: nist.monograph.7575
+  identifier:
+    _type: pubid:nist:monograph
+    number: '57'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 57
+    urn: urn:nist:mono:57.supp
+  style: v3
+- id: nist.monograph.7576
+  identifier:
+    _type: pubid:nist:monograph
+    number: '58'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 58
+    urn: urn:nist:mono:58.supp
+  style: v3
+- id: nist.monograph.7577
+  identifier:
+    _type: pubid:nist:monograph
+    number: '59'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 59
+    urn: urn:nist:mono:59.supp
+  style: v3
+- id: nist.monograph.7578
+  identifier:
+    _type: pubid:nist:monograph
+    number: '6'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 6
+    urn: urn:nist:mono:6.supp
+  style: v3
+- id: nist.monograph.7579
+  identifier:
+    _type: pubid:nist:monograph
+    number: '60'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 60
+    urn: urn:nist:mono:60.supp
+  style: v3
+- id: nist.monograph.7580
+  identifier:
+    _type: pubid:nist:monograph
+    number: '61'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 61
+    urn: urn:nist:mono:61.supp
+  style: v3
+- id: nist.monograph.7581
+  identifier:
+    _type: pubid:nist:monograph
+    number: '62'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 62
+    urn: urn:nist:mono:62.supp
+  style: v3
+- id: nist.monograph.7582
+  identifier:
+    _type: pubid:nist:monograph
+    number: '63'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 63
+    urn: urn:nist:mono:63.supp
+  style: v3
+- id: nist.monograph.7583
+  identifier:
+    _type: pubid:nist:monograph
+    number: '64'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 64
+    urn: urn:nist:mono:64.supp
+  style: v3
+- id: nist.monograph.7584
+  identifier:
+    _type: pubid:nist:monograph
+    number: '65'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 65
+    urn: urn:nist:mono:65.supp
+  style: v3
+- id: nist.monograph.7585
+  identifier:
+    _type: pubid:nist:monograph
+    number: '66'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 66
+    urn: urn:nist:mono:66.supp
+  style: v3
+- id: nist.monograph.7586
+  identifier:
+    _type: pubid:nist:monograph
+    number: '67'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 67
+    urn: urn:nist:mono:67.supp
+  style: v3
+- id: nist.monograph.7587
+  identifier:
+    _type: pubid:nist:monograph
+    number: '68'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 68
+    urn: urn:nist:mono:68.supp
+  style: v3
+- id: nist.monograph.7588
+  identifier:
+    _type: pubid:nist:monograph
+    number: '69'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 69
+    urn: urn:nist:mono:69.supp
+  style: v3
+- id: nist.monograph.7589
+  identifier:
+    _type: pubid:nist:monograph
+    number: '7'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 7
+    urn: urn:nist:mono:7.supp
+  style: v3
+- id: nist.monograph.7590
+  identifier:
+    _type: pubid:nist:monograph
+    number: '70'
+    publisher: NBS
+    series: MONO
+    volume: '1'
+  representations:
+    human: NBS MONO 70v1
+    urn: urn:nist:mono:70.v1.supp
+  style: v3
+- id: nist.monograph.7591
+  identifier:
+    _type: pubid:nist:monograph
+    number: '70'
+    publisher: NBS
+    series: MONO
+    volume: '2'
+  representations:
+    human: NBS MONO 70v2
+    urn: urn:nist:mono:70.v2.supp
+  style: v3
+- id: nist.monograph.7592
+  identifier:
+    _type: pubid:nist:monograph
+    number: '70'
+    publisher: NBS
+    series: MONO
+    volume: '3'
+  representations:
+    human: NBS MONO 70v3
+    urn: urn:nist:mono:70.v3.supp
+  style: v3
+- id: nist.monograph.7593
+  identifier:
+    _type: pubid:nist:monograph
+    number: '70'
+    publisher: NBS
+    series: MONO
+    volume: '4'
+  representations:
+    human: NBS MONO 70v4
+    urn: urn:nist:mono:70.v4.supp
+  style: v3
+- id: nist.monograph.7594
+  identifier:
+    _type: pubid:nist:monograph
+    number: '70'
+    publisher: NBS
+    series: MONO
+    volume: '5'
+  representations:
+    human: NBS MONO 70v5
+    urn: urn:nist:mono:70.v5.supp
+  style: v3
+- id: nist.monograph.7595
+  identifier:
+    _type: pubid:nist:monograph
+    number: '71'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 71
+    urn: urn:nist:mono:71.supp
+  style: v3
+- id: nist.monograph.7596
+  identifier:
+    _type: pubid:nist:monograph
+    number: '72'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 72
+    urn: urn:nist:mono:72.supp
+  style: v3
+- id: nist.monograph.7597
+  identifier:
+    _type: pubid:nist:monograph
+    number: '73'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 73
+    urn: urn:nist:mono:73.supp
+  style: v3
+- id: nist.monograph.7598
+  identifier:
+    _type: pubid:nist:monograph
+    number: '74'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 74
+    urn: urn:nist:mono:74.supp
+  style: v3
+- id: nist.monograph.7599
+  identifier:
+    _type: pubid:nist:monograph
+    number: '75'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 75
+    urn: urn:nist:mono:75.supp
+  style: v3
+- id: nist.monograph.7600
+  identifier:
+    _type: pubid:nist:monograph
+    number: '76'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 76
+    urn: urn:nist:mono:76.supp
+  style: v3
+- id: nist.monograph.7601
+  identifier:
+    _type: pubid:nist:monograph
+    number: '77'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 77
+    urn: urn:nist:mono:77.supp
+  style: v3
+- id: nist.monograph.7602
+  identifier:
+    _type: pubid:nist:monograph
+    number: '78'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 78
+    urn: urn:nist:mono:78.supp
+  style: v3
+- id: nist.monograph.7603
+  identifier:
+    _type: pubid:nist:monograph
+    number: '79'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 79
+    urn: urn:nist:mono:79.supp
+  style: v3
+- id: nist.monograph.7604
+  identifier:
+    _type: pubid:nist:monograph
+    number: '8'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 8
+    urn: urn:nist:mono:8.supp
+  style: v3
+- id: nist.monograph.7605
+  identifier:
+    _type: pubid:nist:monograph
+    number: '80'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 80
+    urn: urn:nist:mono:80.supp
+  style: v3
+- id: nist.monograph.7606
+  identifier:
+    _type: pubid:nist:monograph
+    number: '81'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 81
+    urn: urn:nist:mono:81.supp
+  style: v3
+- id: nist.monograph.7607
+  identifier:
+    _type: pubid:nist:monograph
+    number: '82'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 82
+    urn: urn:nist:mono:82.supp
+  style: v3
+- id: nist.monograph.7608
+  identifier:
+    _type: pubid:nist:monograph
+    number: '83'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 83
+    urn: urn:nist:mono:83.supp
+  style: v3
+- id: nist.monograph.7609
+  identifier:
+    _type: pubid:nist:monograph
+    number: '84'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 84
+    urn: urn:nist:mono:84.supp
+  style: v3
+- id: nist.monograph.7610
+  identifier:
+    _type: pubid:nist:monograph
+    number: '85'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 85
+    urn: urn:nist:mono:85.supp
+  style: v3
+- id: nist.monograph.7611
+  identifier:
+    _type: pubid:nist:monograph
+    number: '86'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 86
+    urn: urn:nist:mono:86.supp
+  style: v3
+- id: nist.monograph.7612
+  identifier:
+    _type: pubid:nist:monograph
+    number: '87'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 87
+    urn: urn:nist:mono:87.supp
+  style: v3
+- id: nist.monograph.7613
+  identifier:
+    _type: pubid:nist:monograph
+    number: '88'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 88
+    urn: urn:nist:mono:88.supp
+  style: v3
+- id: nist.monograph.7614
+  identifier:
+    _type: pubid:nist:monograph
+    number: '89'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 89
+    urn: urn:nist:mono:89.supp
+  style: v3
+- id: nist.monograph.7615
+  identifier:
+    _type: pubid:nist:monograph
+    number: '9'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 9
+    urn: urn:nist:mono:9.supp
+  style: v3
+- id: nist.monograph.7616
+  identifier:
+    _type: pubid:nist:monograph
+    number: '90'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 90
+    urn: urn:nist:mono:90.supp
+  style: v3
+- id: nist.monograph.7617
+  identifier:
+    _type: pubid:nist:monograph
+    number: '91'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 91
+    urn: urn:nist:mono:91.supp
+  style: v3
+- id: nist.monograph.7618
+  identifier:
+    _type: pubid:nist:monograph
+    number: '91'
+    edition:
+      type: e
+      id: '1970'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 91e1970
+    urn: urn:nist:mono:91.e1970.supp
+  style: v3
+- id: nist.monograph.7619
+  identifier:
+    _type: pubid:nist:monograph
+    number: '92'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 92
+    urn: urn:nist:mono:92.supp
+  style: v3
+- id: nist.monograph.7620
+  identifier:
+    _type: pubid:nist:monograph
+    number: '93'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 93
+    urn: urn:nist:mono:93.supp
+  style: v3
+- id: nist.monograph.7621
+  identifier:
+    _type: pubid:nist:monograph
+    number: '94'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 94
+    urn: urn:nist:mono:94.supp
+  style: v3
+- id: nist.monograph.7622
+  identifier:
+    _type: pubid:nist:monograph
+    number: '95'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 95
+    urn: urn:nist:mono:95.supp
+  style: v3
+- id: nist.monograph.7623
+  identifier:
+    _type: pubid:nist:monograph
+    number: '96'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 96
+    urn: urn:nist:mono:96.supp
+  style: v3
+- id: nist.monograph.7624
+  identifier:
+    _type: pubid:nist:monograph
+    number: '97'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 97
+    urn: urn:nist:mono:97.supp
+  style: v3
+- id: nist.monograph.7625
+  identifier:
+    _type: pubid:nist:monograph
+    number: '98'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 98
+    urn: urn:nist:mono:98.supp
+  style: v3
+- id: nist.monograph.7626
+  identifier:
+    _type: pubid:nist:monograph
+    number: '99'
+    publisher: NBS
+    series: MONO
+  representations:
+    human: NBS MONO 99
+    urn: urn:nist:mono:99.supp
+  style: v3
+- id: nist.monograph.17121
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-1B
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-1B
+    urn: urn:nist:mono:1-1B.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-1b
+    style: v3
+- id: nist.monograph.17122
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-1C
+    publisher: NIST
+    series: MONO
+    volume: '1'
+  representations:
+    human: NIST MONO 1-1Cv1
+    urn: urn:nist:mono:1-1C.v1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-1cv1
+    style: v3
+- id: nist.monograph.17123
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-1C
+    publisher: NIST
+    series: MONO
+    volume: '2'
+  representations:
+    human: NIST MONO 1-1Cv2
+    urn: urn:nist:mono:1-1C.v2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-1cv2
+    style: v3
+- id: nist.monograph.17124
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-1D
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-1D
+    urn: urn:nist:mono:1-1D.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-1d
+    style: v3
+- id: nist.monograph.17125
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-1E
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-1E
+    urn: urn:nist:mono:1-1E.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-1e
+    style: v3
+- id: nist.monograph.17126
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-1F
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-1F
+    urn: urn:nist:mono:1-1F.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-1f
+    style: v3
+- id: nist.monograph.17127
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-1G
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-1G
+    urn: urn:nist:mono:1-1G.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-1g
+    style: v3
+- id: nist.monograph.17128
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-1H
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-1H
+    urn: urn:nist:mono:1-1H.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-1h
+    style: v3
+- id: nist.monograph.17129
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-1I
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-1I
+    urn: urn:nist:mono:1-1I.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-1i
+    style: v3
+- id: nist.monograph.17130
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-1J
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-1J
+    urn: urn:nist:mono:1-1J.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-1j
+    style: v3
+- id: nist.monograph.17131
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-2B
+    publisher: NIST
+    series: MONO
+    volume: '1'
+  representations:
+    human: NIST MONO 1-2Bv1
+    urn: urn:nist:mono:1-2B.v1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-2bv1
+    style: v3
+- id: nist.monograph.17132
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-2B
+    publisher: NIST
+    series: MONO
+    volume: '2'
+  representations:
+    human: NIST MONO 1-2Bv2
+    urn: urn:nist:mono:1-2B.v2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-2bv2
+    style: v3
+- id: nist.monograph.17133
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-3B
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-3B
+    urn: urn:nist:mono:1-3B.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-3b
+    style: v3
+- id: nist.monograph.17134
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-3C
+    publisher: NIST
+    series: MONO
+    volume: '1'
+  representations:
+    human: NIST MONO 1-3Cv1
+    urn: urn:nist:mono:1-3C.v1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-3cv1
+    style: v3
+- id: nist.monograph.17135
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-3C
+    publisher: NIST
+    series: MONO
+    volume: '2'
+  representations:
+    human: NIST MONO 1-3Cv2
+    urn: urn:nist:mono:1-3C.v2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-3cv2
+    style: v3
+- id: nist.monograph.17136
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-3D
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-3D
+    urn: urn:nist:mono:1-3D.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-3d
+    style: v3
+- id: nist.monograph.17137
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-3E
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-3E
+    urn: urn:nist:mono:1-3E.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-3e
+    style: v3
+- id: nist.monograph.17138
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-4B
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-4B
+    urn: urn:nist:mono:1-4B.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-4b
+    style: v3
+- id: nist.monograph.17139
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-4C
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-4C
+    urn: urn:nist:mono:1-4C.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-4c
+    style: v3
+- id: nist.monograph.17140
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-4D
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-4D
+    urn: urn:nist:mono:1-4D.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-4d
+    style: v3
+- id: nist.monograph.17141
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-5B
+    publisher: NIST
+    series: MONO
+    volume: '1'
+  representations:
+    human: NIST MONO 1-5Bv1
+    urn: urn:nist:mono:1-5B.v1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-5bv1
+    style: v3
+- id: nist.monograph.17142
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-5B
+    publisher: NIST
+    series: MONO
+    volume: '2'
+  representations:
+    human: NIST MONO 1-5Bv2
+    urn: urn:nist:mono:1-5B.v2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-5bv2
+    style: v3
+- id: nist.monograph.17143
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-5C
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-5C
+    urn: urn:nist:mono:1-5C.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-5c
+    style: v3
+- id: nist.monograph.17144
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-5D
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-5D
+    urn: urn:nist:mono:1-5D.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-5d
+    style: v3
+- id: nist.monograph.17145
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-5E
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-5E
+    urn: urn:nist:mono:1-5E.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-5e
+    style: v3
+- id: nist.monograph.17146
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-5F
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-5F
+    urn: urn:nist:mono:1-5F.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-5f
+    style: v3
+- id: nist.monograph.17147
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-5G
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-5G
+    urn: urn:nist:mono:1-5G.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-5g
+    style: v3
+- id: nist.monograph.17148
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-6B
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-6B
+    urn: urn:nist:mono:1-6B.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-6b
+    style: v3
+- id: nist.monograph.17149
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-6C
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-6C
+    urn: urn:nist:mono:1-6C.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-6c
+    style: v3
+- id: nist.monograph.17150
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-6D
+    publisher: NIST
+    series: MONO
+    volume: '1'
+  representations:
+    human: NIST MONO 1-6Dv1
+    urn: urn:nist:mono:1-6D.v1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-6dv1
+    style: v3
+- id: nist.monograph.17151
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-6D
+    publisher: NIST
+    series: MONO
+    volume: '2'
+  representations:
+    human: NIST MONO 1-6Dv2
+    urn: urn:nist:mono:1-6D.v2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-6dv2
+    style: v3
+- id: nist.monograph.17152
+  identifier:
+    _type: pubid:nist:monograph
+    number: 1-7B
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 1-7B
+    urn: urn:nist:mono:1-7B.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.MONO.1-7b
+    style: v3
+- id: nist.monograph.17153
+  identifier:
+    _type: pubid:nist:monograph
+    number: '175'
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 175
+    urn: urn:nist:mono:175.supp
+  style: v3
+- id: nist.monograph.17154
+  identifier:
+    _type: pubid:nist:monograph
+    number: '176'
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 176
+    urn: urn:nist:mono:176.supp
+  style: v3
+- id: nist.monograph.17155
+  identifier:
+    _type: pubid:nist:monograph
+    number: '177'
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 177
+    urn: urn:nist:mono:177.supp
+  style: v3
+- id: nist.monograph.17156
+  identifier:
+    _type: pubid:nist:monograph
+    number: '178'
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 178
+    urn: urn:nist:mono:178.supp
+  style: v3
+- id: nist.monograph.17157
+  identifier:
+    _type: pubid:nist:monograph
+    number: '179'
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 179
+    urn: urn:nist:mono:179.supp
+  style: v3
+- id: nist.monograph.17158
+  identifier:
+    _type: pubid:nist:monograph
+    number: '180'
+    publisher: NIST
+    series: MONO
+  representations:
+    human: NIST MONO 180
+    urn: urn:nist:mono:180.supp
+  style: v3

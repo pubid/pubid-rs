@@ -51,6 +51,7 @@ pins (eu, arxiv, ansi, wmo, iho, iala, iec) collapsed into
 | jis | `e06886e29d8b73b9492bc6d6146d8160485604568059c288c6fdfe9339c2a591` |
 | nema | `36e718cbe8c307912c8c5cdfdb0fecec82c5a6a2afc3032344e7f49368e2d516` |
 | nesc | `a5e97216ce732f27ed44a60e2430a47316c53ebecbcd0ff52615d400819d433a` |
+| nist | `53c283e8ce5ea8bce0d138c63f9088f7f92db33100de2c30b12dbbf979799052` |
 | oasis | `717fcfd6a61fc56c5f0dd33c181536e07e9bc16a511b415160af859bdea84cc5` |
 | ogc | `dc64972f391f51a537af35315c1954142e81c9b2810734745a92415576f3e3e9` |
 | plateau | `1ab98d21716e79a656fa055e920439285b78ed76076ce52ebbf2d3de2c7f9cd6` |
@@ -85,6 +86,14 @@ Notes:
   sector/series/series-code, supplement, annex/appendix, question,
   report/resolution and common-text-twin rules of the reference's
   `lib/pubid/itu/parser.rb`.
+- `nist` is the flavor-parity port that followed (pubid/pubid-rs#50):
+  its envelope is a byte copy of `artifacts/nist.json` at the same
+  `grammar_ref` snapshot (grammar main ef9ae519). The artifact is the PEG
+  port of the gem's Parslet `lib/pubid/nist/parser.rb` (`source`); its
+  single `identifier` entry binds a flat capture wire — every binding
+  path is the capture's own name, `type: raw` marking the nested
+  subtrees (`first_number_composite`, `base_portion`,
+  `supplement_date_range`, …).
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

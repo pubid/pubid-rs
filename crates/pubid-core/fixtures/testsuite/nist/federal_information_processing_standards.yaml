@@ -1,0 +1,4700 @@
+---
+- id: nist.federal_information_processing_standards.0001
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 10-4
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 10-4
+    urn: urn:nist:fips:10-4.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 10-4
+    style: v3
+- id: nist.federal_information_processing_standards.0002
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '102'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 102
+    urn: urn:nist:fips:102.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 102
+    style: v3
+- id: nist.federal_information_processing_standards.0003
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 11-3
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 11-3
+    urn: urn:nist:fips:11-3.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 11-3
+    style: v3
+- id: nist.federal_information_processing_standards.0004
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 11-3
+    edition:
+      type: e
+      id: '1991'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 11-3e1991
+    urn: urn:nist:fips:11-3.e1991.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 11-3-1991
+    style: v3
+- id: nist.federal_information_processing_standards.0005
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '112'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 112
+    urn: urn:nist:fips:112.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 112
+    style: v3
+- id: nist.federal_information_processing_standards.0006
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '113'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 113
+    urn: urn:nist:fips:113.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 113
+    style: v3
+- id: nist.federal_information_processing_standards.0007
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 119-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 119-1
+    urn: urn:nist:fips:119-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 119-1
+    style: v3
+- id: nist.federal_information_processing_standards.0008
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 120-1
+    edition:
+      type: e
+      id: '1988'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 120-1e1988
+    urn: urn:nist:fips:120-1.e1988.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 120-1-1988
+    style: v3
+- id: nist.federal_information_processing_standards.0009
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 120-1
+    edition:
+      type: e
+      id: '1989'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 120-1e1989
+    urn: urn:nist:fips:120-1.e1989.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 120-1-1989
+    style: v3
+- id: nist.federal_information_processing_standards.0010
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 120-1
+    edition:
+      type: e
+      id: '1991'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 120-1e1991
+    urn: urn:nist:fips:120-1.e1991.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 120-1-1991
+    style: v3
+- id: nist.federal_information_processing_standards.0011
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 125-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 125-1
+    urn: urn:nist:fips:125-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 125-1
+    style: v3
+- id: nist.federal_information_processing_standards.0012
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '126'
+    edition:
+      type: e
+      id: '1987'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 126e1987
+    urn: urn:nist:fips:126.e1987.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 126-1987
+    style: v3
+- id: nist.federal_information_processing_standards.0013
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '127'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 127
+    urn: urn:nist:fips:127.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 127
+    style: v3
+- id: nist.federal_information_processing_standards.0014
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 127-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 127-1
+    urn: urn:nist:fips:127-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 127-1
+    style: v3
+- id: nist.federal_information_processing_standards.0015
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '127'
+    edition:
+      type: e
+      id: '1987'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 127e1987
+    urn: urn:nist:fips:127.e1987.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 127-1987
+    style: v3
+- id: nist.federal_information_processing_standards.0016
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 128-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 128-1
+    urn: urn:nist:fips:128-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 128-1
+    style: v3
+- id: nist.federal_information_processing_standards.0017
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 128-2
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 128-2
+    urn: urn:nist:fips:128-2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 128-2
+    style: v3
+- id: nist.federal_information_processing_standards.0018
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '128'
+    edition:
+      type: e
+      id: '1987'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 128e1987
+    urn: urn:nist:fips:128.e1987.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 128-1987
+    style: v3
+- id: nist.federal_information_processing_standards.0019
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '130'
+    edition:
+      type: e
+      id: '1987'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 130e1987
+    urn: urn:nist:fips:130.e1987.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 130-1987
+    style: v3
+- id: nist.federal_information_processing_standards.0020
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '139'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 139
+    urn: urn:nist:fips:139.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 139
+    style: v3
+- id: nist.federal_information_processing_standards.0021
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '140'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 140
+    urn: urn:nist:fips:140.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 140
+    style: v3
+- id: nist.federal_information_processing_standards.0022
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 140-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 140-1
+    urn: urn:nist:fips:140-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 140-1
+    style: v3
+- id: nist.federal_information_processing_standards.0023
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 140-2
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 140-2
+    urn: urn:nist:fips:140-2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 140-2
+    style: v3
+- id: nist.federal_information_processing_standards.0024
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 140-3
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 140-3
+    urn: urn:nist:fips:140-3.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 140-3
+    style: v3
+- id: nist.federal_information_processing_standards.0025
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '141'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 141
+    urn: urn:nist:fips:141.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 141
+    style: v3
+- id: nist.federal_information_processing_standards.0026
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 146-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 146-1
+    urn: urn:nist:fips:146-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 146-1
+    style: v3
+- id: nist.federal_information_processing_standards.0027
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 146-2
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 146-2
+    urn: urn:nist:fips:146-2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 146-2
+    style: v3
+- id: nist.federal_information_processing_standards.0028
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 149-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 149-1
+    urn: urn:nist:fips:149-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 149p1
+    style: v3
+  - spelling: NIST FIPS 149pt1
+    style: v3
+- id: nist.federal_information_processing_standards.0029
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 149-2
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 149-2
+    urn: urn:nist:fips:149-2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 149p2
+    style: v3
+  - spelling: NIST FIPS 149pt2
+    style: v3
+- id: nist.federal_information_processing_standards.0030
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '150'
+    edition:
+      type: e
+      id: '198808'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 150e198808
+    urn: urn:nist:fips:150.e198808.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 150-Aug1988
+    style: v3
+- id: nist.federal_information_processing_standards.0031
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '150'
+    edition:
+      type: e
+      id: '198811'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 150e198811
+    urn: urn:nist:fips:150.e198811.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 150-Nov1988
+    style: v3
+- id: nist.federal_information_processing_standards.0032
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '151'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 151
+    urn: urn:nist:fips:151.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 151
+    style: v3
+- id: nist.federal_information_processing_standards.0033
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 151-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 151-1
+    urn: urn:nist:fips:151-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 151-1
+    style: v3
+- id: nist.federal_information_processing_standards.0034
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 151-2
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 151-2
+    urn: urn:nist:fips:151-2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 151-2
+    style: v3
+- id: nist.federal_information_processing_standards.0035
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 151-2
+    edition:
+      type: e
+      id: '1993'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 151-2e1993
+    urn: urn:nist:fips:151-2.e1993.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 151-2-1993
+    style: v3
+- id: nist.federal_information_processing_standards.0036
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '152'
+    edition:
+      type: e
+      id: '1988'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 152e1988
+    urn: urn:nist:fips:152.e1988.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 152-1988
+    style: v3
+- id: nist.federal_information_processing_standards.0037
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 153-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 153-1
+    urn: urn:nist:fips:153-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 153-1
+    style: v3
+- id: nist.federal_information_processing_standards.0038
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '154'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 154
+    urn: urn:nist:fips:154.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 154
+    style: v3
+- id: nist.federal_information_processing_standards.0039
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '154'
+    edition:
+      type: e
+      id: '1988'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 154e1988
+    urn: urn:nist:fips:154.e1988.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 154-1988
+    style: v3
+- id: nist.federal_information_processing_standards.0040
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '155'
+    edition:
+      type: e
+      id: '1988'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 155e1988
+    urn: urn:nist:fips:155.e1988.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 155-1988
+    style: v3
+- id: nist.federal_information_processing_standards.0041
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '156'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 156
+    urn: urn:nist:fips:156.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 156
+    style: v3
+- id: nist.federal_information_processing_standards.0042
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '156'
+    edition:
+      type: e
+      id: '1989'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 156e1989
+    urn: urn:nist:fips:156.e1989.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 156-1989
+    style: v3
+- id: nist.federal_information_processing_standards.0043
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '156'
+    edition:
+      type: e
+      id: '1991'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 156e1991
+    urn: urn:nist:fips:156.e1991.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 156-1991
+    style: v3
+- id: nist.federal_information_processing_standards.0044
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '157'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 157
+    urn: urn:nist:fips:157.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 157
+    style: v3
+- id: nist.federal_information_processing_standards.0045
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '158'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 158
+    urn: urn:nist:fips:158.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 158
+    style: v3
+- id: nist.federal_information_processing_standards.0046
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 158-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 158-1
+    urn: urn:nist:fips:158-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 158-1
+    style: v3
+- id: nist.federal_information_processing_standards.0047
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 158-1
+    edition:
+      type: e
+      id: '1993'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 158-1e1993
+    urn: urn:nist:fips:158-1.e1993.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 158-1-1993
+    style: v3
+- id: nist.federal_information_processing_standards.0048
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '159'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 159
+    urn: urn:nist:fips:159.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 159
+    style: v3
+- id: nist.federal_information_processing_standards.0049
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '159'
+    edition:
+      type: e
+      id: '1990'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 159e1990
+    urn: urn:nist:fips:159.e1990.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 159-1990
+    style: v3
+- id: nist.federal_information_processing_standards.0050
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '160'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 160
+    urn: urn:nist:fips:160.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 160
+    style: v3
+- id: nist.federal_information_processing_standards.0051
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '160'
+    edition:
+      type: e
+      id: '1991'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 160e1991
+    urn: urn:nist:fips:160.e1991.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 160-1991
+    style: v3
+- id: nist.federal_information_processing_standards.0052
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 161-2
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 161-2
+    urn: urn:nist:fips:161-2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 161-2
+    style: v3
+- id: nist.federal_information_processing_standards.0053
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '162'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 162
+    urn: urn:nist:fips:162.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 162
+    style: v3
+- id: nist.federal_information_processing_standards.0054
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '163'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 163
+    urn: urn:nist:fips:163.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 163
+    style: v3
+- id: nist.federal_information_processing_standards.0055
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '164'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 164
+    urn: urn:nist:fips:164.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 164
+    style: v3
+- id: nist.federal_information_processing_standards.0056
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '165'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 165
+    urn: urn:nist:fips:165.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 165
+    style: v3
+- id: nist.federal_information_processing_standards.0057
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '166'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 166
+    urn: urn:nist:fips:166.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 166
+    style: v3
+- id: nist.federal_information_processing_standards.0058
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '167'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 167
+    urn: urn:nist:fips:167.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 167
+    style: v3
+- id: nist.federal_information_processing_standards.0059
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '168'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 168
+    urn: urn:nist:fips:168.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 168
+    style: v3
+- id: nist.federal_information_processing_standards.0060
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '169'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 169
+    urn: urn:nist:fips:169.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 169
+    style: v3
+- id: nist.federal_information_processing_standards.0061
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '170'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 170
+    urn: urn:nist:fips:170.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 170
+    style: v3
+- id: nist.federal_information_processing_standards.0062
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '171'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 171
+    urn: urn:nist:fips:171.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 171
+    style: v3
+- id: nist.federal_information_processing_standards.0063
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '171'
+    edition:
+      type: e
+      id: '1992'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 171e1992
+    urn: urn:nist:fips:171.e1992.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 171-1992
+    style: v3
+- id: nist.federal_information_processing_standards.0064
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 172-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 172-1
+    urn: urn:nist:fips:172-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 172-1
+    style: v3
+- id: nist.federal_information_processing_standards.0065
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 172-1
+    edition:
+      type: e
+      id: '1995'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 172-1e1995
+    urn: urn:nist:fips:172-1.e1995.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 172-1-1995
+    style: v3
+- id: nist.federal_information_processing_standards.0066
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 173-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 173-1
+    urn: urn:nist:fips:173-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 173-1
+    style: v3
+- id: nist.federal_information_processing_standards.0067
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 173-1
+    part:
+      value: B
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 173-1-B
+    urn: urn:nist:fips:173-1.B.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 173-1B
+    style: v3
+- id: nist.federal_information_processing_standards.0068
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '174'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 174
+    urn: urn:nist:fips:174.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 174
+    style: v3
+- id: nist.federal_information_processing_standards.0069
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '175'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 175
+    urn: urn:nist:fips:175.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 175
+    style: v3
+- id: nist.federal_information_processing_standards.0070
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '176'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 176
+    urn: urn:nist:fips:176.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 176
+    style: v3
+- id: nist.federal_information_processing_standards.0071
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 177-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 177-1
+    urn: urn:nist:fips:177-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 177-1
+    style: v3
+- id: nist.federal_information_processing_standards.0072
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '178'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 178
+    urn: urn:nist:fips:178.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 178
+    style: v3
+- id: nist.federal_information_processing_standards.0073
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 179-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 179-1
+    urn: urn:nist:fips:179-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 179-1
+    style: v3
+- id: nist.federal_information_processing_standards.0074
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '180'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 180
+    urn: urn:nist:fips:180.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 180
+    style: v3
+- id: nist.federal_information_processing_standards.0075
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 180-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 180-1
+    urn: urn:nist:fips:180-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 180-1
+    style: v3
+- id: nist.federal_information_processing_standards.0076
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 180-2
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 180-2
+    urn: urn:nist:fips:180-2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 180-2
+    style: v3
+- id: nist.federal_information_processing_standards.0077
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 180-3
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 180-3
+    urn: urn:nist:fips:180-3.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 180-3
+    style: v3
+- id: nist.federal_information_processing_standards.0078
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 180-4
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 180-4
+    urn: urn:nist:fips:180-4.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 180-4
+    style: v3
+- id: nist.federal_information_processing_standards.0079
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '181'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 181
+    urn: urn:nist:fips:181.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 181
+    style: v3
+- id: nist.federal_information_processing_standards.0080
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '182'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 182
+    urn: urn:nist:fips:182.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 182
+    style: v3
+- id: nist.federal_information_processing_standards.0081
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '183'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 183
+    urn: urn:nist:fips:183.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 183
+    style: v3
+- id: nist.federal_information_processing_standards.0082
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '184'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 184
+    urn: urn:nist:fips:184.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 184
+    style: v3
+- id: nist.federal_information_processing_standards.0083
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '185'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 185
+    urn: urn:nist:fips:185.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 185
+    style: v3
+- id: nist.federal_information_processing_standards.0084
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '186'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 186
+    urn: urn:nist:fips:186.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 186
+    style: v3
+- id: nist.federal_information_processing_standards.0085
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 186-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 186-1
+    urn: urn:nist:fips:186-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 186-1
+    style: v3
+- id: nist.federal_information_processing_standards.0086
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 186-2
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 186-2
+    urn: urn:nist:fips:186-2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 186-2
+    style: v3
+- id: nist.federal_information_processing_standards.0087
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 186-3
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 186-3
+    urn: urn:nist:fips:186-3.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 186-3
+    style: v3
+- id: nist.federal_information_processing_standards.0088
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 186-4
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 186-4
+    urn: urn:nist:fips:186-4.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 186-4
+    style: v3
+- id: nist.federal_information_processing_standards.0089
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 186-5
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 186-5
+    urn: urn:nist:fips:186-5.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 186-5
+    style: v3
+- id: nist.federal_information_processing_standards.0090
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '187'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 187
+    urn: urn:nist:fips:187.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 187
+    style: v3
+- id: nist.federal_information_processing_standards.0091
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '188'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 188
+    urn: urn:nist:fips:188.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 188
+    style: v3
+- id: nist.federal_information_processing_standards.0092
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '189'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 189
+    urn: urn:nist:fips:189.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 189
+    style: v3
+- id: nist.federal_information_processing_standards.0093
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 19-2
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 19-2
+    urn: urn:nist:fips:19-2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 19-2
+    style: v3
+- id: nist.federal_information_processing_standards.0094
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '190'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 190
+    urn: urn:nist:fips:190.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 190
+    style: v3
+- id: nist.federal_information_processing_standards.0095
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '191'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 191
+    urn: urn:nist:fips:191.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 191
+    style: v3
+- id: nist.federal_information_processing_standards.0096
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '192'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 192
+    urn: urn:nist:fips:192.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 192
+    style: v3
+- id: nist.federal_information_processing_standards.0097
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '193'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 193
+    urn: urn:nist:fips:193.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 193
+    style: v3
+- id: nist.federal_information_processing_standards.0098
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '194'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 194
+    urn: urn:nist:fips:194.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 194
+    style: v3
+- id: nist.federal_information_processing_standards.0099
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '195'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 195
+    urn: urn:nist:fips:195.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 195
+    style: v3
+- id: nist.federal_information_processing_standards.0100
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '196'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 196
+    urn: urn:nist:fips:196.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 196
+    style: v3
+- id: nist.federal_information_processing_standards.0101
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '197'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 197
+    urn: urn:nist:fips:197.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 197
+    style: v3
+- id: nist.federal_information_processing_standards.0102
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '198'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 198
+    urn: urn:nist:fips:198.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 198
+    style: v3
+- id: nist.federal_information_processing_standards.0103
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 198-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 198-1
+    urn: urn:nist:fips:198-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 198-1
+    style: v3
+- id: nist.federal_information_processing_standards.0104
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '199'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 199
+    urn: urn:nist:fips:199.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 199
+    style: v3
+- id: nist.federal_information_processing_standards.0105
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '199'
+    edition:
+      type: r
+      id: '1'
+      original_prefix: " Rev. "
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 199 Rev. 1
+    urn: urn:nist:fips:199. Rev. 1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 199 Rev. 1
+    style: v3
+- id: nist.federal_information_processing_standards.0106
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '200'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 200
+    urn: urn:nist:fips:200.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 200
+    style: v3
+- id: nist.federal_information_processing_standards.0107
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '201'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 201
+    urn: urn:nist:fips:201.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 201
+    style: v3
+- id: nist.federal_information_processing_standards.0108
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 201-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 201-1
+    urn: urn:nist:fips:201-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 201-1
+    style: v3
+- id: nist.federal_information_processing_standards.0109
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 201-2
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 201-2
+    urn: urn:nist:fips:201-2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 201-2
+    style: v3
+- id: nist.federal_information_processing_standards.0110
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 201-3
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 201-3
+    urn: urn:nist:fips:201-3.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 201-3
+    style: v3
+- id: nist.federal_information_processing_standards.0111
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '202'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 202
+    urn: urn:nist:fips:202.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 202
+    style: v3
+- id: nist.federal_information_processing_standards.0112
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '203'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 203
+    urn: urn:nist:fips:203.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 203
+    style: v3
+- id: nist.federal_information_processing_standards.0113
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '204'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 204
+    urn: urn:nist:fips:204.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 204
+    style: v3
+- id: nist.federal_information_processing_standards.0114
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '205'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 205
+    urn: urn:nist:fips:205.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 205
+    style: v3
+- id: nist.federal_information_processing_standards.0115
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 21-3
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 21-3
+    urn: urn:nist:fips:21-3.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 21-3
+    style: v3
+- id: nist.federal_information_processing_standards.0116
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 21-3
+    edition:
+      type: e
+      id: '1990'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 21-3e1990
+    urn: urn:nist:fips:21-3.e1990.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 21-3-1990
+    style: v3
+- id: nist.federal_information_processing_standards.0117
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 21-4
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 21-4
+    urn: urn:nist:fips:21-4.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 21-4
+    style: v3
+- id: nist.federal_information_processing_standards.0118
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 21-4
+    part:
+      value: B
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 21-4-B
+    urn: urn:nist:fips:21-4.B.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 21-4B
+    style: v3
+- id: nist.federal_information_processing_standards.0119
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 29-3
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 29-3
+    urn: urn:nist:fips:29-3.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 29-3
+    style: v3
+- id: nist.federal_information_processing_standards.0120
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '31'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 31
+    urn: urn:nist:fips:31.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 31
+    style: v3
+- id: nist.federal_information_processing_standards.0121
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '39'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 39
+    urn: urn:nist:fips:39.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 39
+    style: v3
+- id: nist.federal_information_processing_standards.0122
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 4-1
+    edition:
+      type: e
+      id: '1991'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 4-1e1991
+    urn: urn:nist:fips:4-1.e1991.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 4-1-1991
+    style: v3
+- id: nist.federal_information_processing_standards.0123
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '41'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 41
+    urn: urn:nist:fips:41.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 41
+    style: v3
+- id: nist.federal_information_processing_standards.0124
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '46'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 46
+    urn: urn:nist:fips:46.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 46
+    style: v3
+- id: nist.federal_information_processing_standards.0125
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 46-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 46-1
+    urn: urn:nist:fips:46-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 46-1
+    style: v3
+- id: nist.federal_information_processing_standards.0126
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 46-2
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 46-2
+    urn: urn:nist:fips:46-2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 46-2
+    style: v3
+- id: nist.federal_information_processing_standards.0127
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 46-3
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 46-3
+    urn: urn:nist:fips:46-3.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 46-3
+    style: v3
+- id: nist.federal_information_processing_standards.0128
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '48'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 48
+    urn: urn:nist:fips:48.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 48
+    style: v3
+- id: nist.federal_information_processing_standards.0129
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 54-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 54-1
+    urn: urn:nist:fips:54-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 54-1
+    style: v3
+- id: nist.federal_information_processing_standards.0130
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 54-1
+    edition:
+      type: e
+      id: '19910115'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 54-1e19910115
+    urn: urn:nist:fips:54-1.e19910115.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 54-1-Jan15/1991
+    style: v3
+- id: nist.federal_information_processing_standards.0131
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 54-1
+    edition:
+      type: e
+      id: '19910117'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 54-1e19910117
+    urn: urn:nist:fips:54-1.e19910117.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 54-1-Jan17/1991
+    style: v3
+- id: nist.federal_information_processing_standards.0132
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 55-3
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 55-3
+    urn: urn:nist:fips:55-3.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 55-3
+    style: v3
+- id: nist.federal_information_processing_standards.0133
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '55'
+    publisher: NIST
+    series: FIPS
+    volume: '1'
+  representations:
+    human: FIPS PUB 55v1
+    urn: urn:nist:fips:55.v1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 55v1
+    style: v3
+- id: nist.federal_information_processing_standards.0134
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '55'
+    publisher: NIST
+    series: FIPS
+    volume: '2'
+  representations:
+    human: FIPS PUB 55v2
+    urn: urn:nist:fips:55.v2.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 55v2
+    style: v3
+- id: nist.federal_information_processing_standards.0135
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '55'
+    publisher: NIST
+    series: FIPS
+    volume: '3'
+  representations:
+    human: FIPS PUB 55v3
+    urn: urn:nist:fips:55.v3.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 55v3
+    style: v3
+- id: nist.federal_information_processing_standards.0136
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '55'
+    publisher: NIST
+    series: FIPS
+    volume: '4'
+  representations:
+    human: FIPS PUB 55v4
+    urn: urn:nist:fips:55.v4.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 55v4
+    style: v3
+- id: nist.federal_information_processing_standards.0137
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 58-1
+    edition:
+      type: e
+      id: '1988'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 58-1e1988
+    urn: urn:nist:fips:58-1.e1988.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 58-1-1988
+    style: v3
+- id: nist.federal_information_processing_standards.0138
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '58'
+    edition:
+      type: e
+      id: '1997'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 58e1997
+    urn: urn:nist:fips:58.e1997.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 58-1997
+    style: v3
+- id: nist.federal_information_processing_standards.0139
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 6-4
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 6-4
+    urn: urn:nist:fips:6-4.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 6-4
+    style: v3
+- id: nist.federal_information_processing_standards.0140
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '65'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 65
+    urn: urn:nist:fips:65.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 65
+    style: v3
+- id: nist.federal_information_processing_standards.0141
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '73'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 73
+    urn: urn:nist:fips:73.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 73
+    style: v3
+- id: nist.federal_information_processing_standards.0142
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '74'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 74
+    urn: urn:nist:fips:74.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 74
+    style: v3
+- id: nist.federal_information_processing_standards.0143
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 8-6
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 8-6
+    urn: urn:nist:fips:8-6.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 8-6
+    style: v3
+- id: nist.federal_information_processing_standards.0144
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '81'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 81
+    urn: urn:nist:fips:81.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 81
+    style: v3
+- id: nist.federal_information_processing_standards.0145
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '83'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 83
+    urn: urn:nist:fips:83.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 83
+    style: v3
+- id: nist.federal_information_processing_standards.0146
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '87'
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 87
+    urn: urn:nist:fips:87.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 87
+    style: v3
+- id: nist.federal_information_processing_standards.0147
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 9-1
+    publisher: NIST
+    series: FIPS
+  representations:
+    human: FIPS PUB 9-1
+    urn: urn:nist:fips:9-1.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST FIPS 9-1
+    style: v3
+- id: nist.federal_information_processing_standards.2391
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '1'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 1
+    urn: urn:nist:fips:1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2392
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 1-2
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 1-2
+    urn: urn:nist:fips:1-2.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2393
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 1-2
+    edition:
+      type: e
+      id: '1974'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 1-2e1974
+    urn: urn:nist:fips:1-2.e1974.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 1-2-1974
+    style: v3
+- id: nist.federal_information_processing_standards.2394
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 1-2
+    edition:
+      type: e
+      id: '1977'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 1-2e1977
+    urn: urn:nist:fips:1-2.e1977.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 1-2-1977
+    style: v3
+- id: nist.federal_information_processing_standards.2395
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 1-2
+    edition:
+      type: e
+      id: '1984'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 1-2e1984
+    urn: urn:nist:fips:1-2.e1984.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 1-2-1984
+    style: v3
+- id: nist.federal_information_processing_standards.2396
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '100'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 100
+    urn: urn:nist:fips:100.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2397
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 100-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 100-1
+    urn: urn:nist:fips:100-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2398
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 100-1
+    edition:
+      type: e
+      id: '1991'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 100-1e1991
+    urn: urn:nist:fips:100-1.e1991.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 100-1-1991
+    style: v3
+- id: nist.federal_information_processing_standards.2399
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '101'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 101
+    urn: urn:nist:fips:101.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2400
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '102'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 102
+    urn: urn:nist:fips:102.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2401
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '103'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 103
+    urn: urn:nist:fips:103.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2402
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '103'
+    edition:
+      type: e
+      id: '1983'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 103e1983
+    urn: urn:nist:fips:103.e1983.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 103-1983
+    style: v3
+- id: nist.federal_information_processing_standards.2403
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '104'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 104
+    urn: urn:nist:fips:104.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2404
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '105'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 105
+    urn: urn:nist:fips:105.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2405
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '106'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 106
+    urn: urn:nist:fips:106.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2406
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '107'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 107
+    urn: urn:nist:fips:107.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2407
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '107'
+    edition:
+      type: e
+      id: '198502'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 107e198502
+    urn: urn:nist:fips:107.e198502.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 107-Feb1985
+    style: v3
+- id: nist.federal_information_processing_standards.2408
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '107'
+    edition:
+      type: e
+      id: '198503'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 107e198503
+    urn: urn:nist:fips:107.e198503.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 107-Mar1985
+    style: v3
+- id: nist.federal_information_processing_standards.2409
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '108'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 108
+    urn: urn:nist:fips:108.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2410
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '108'
+    edition:
+      type: e
+      id: '1984'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 108e1984
+    urn: urn:nist:fips:108.e1984.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 108-1984
+    style: v3
+- id: nist.federal_information_processing_standards.2411
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '109'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 109
+    urn: urn:nist:fips:109.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2412
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '109'
+    edition:
+      type: e
+      id: '1985'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 109e1985
+    urn: urn:nist:fips:109.e1985.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 109-1985
+    style: v3
+- id: nist.federal_information_processing_standards.2413
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 11-1
+    edition:
+      type: e
+      id: '197709'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 11-1e197709
+    urn: urn:nist:fips:11-1.e197709.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 11-1-Sep1977
+    style: v3
+- id: nist.federal_information_processing_standards.2414
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 11-1
+    edition:
+      type: e
+      id: '19770930'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 11-1e19770930
+    urn: urn:nist:fips:11-1.e19770930.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 11-1-Sep30/1977
+    style: v3
+- id: nist.federal_information_processing_standards.2415
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '110'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 110
+    urn: urn:nist:fips:110.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2416
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '111'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 111
+    urn: urn:nist:fips:111.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2417
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '111'
+    edition:
+      type: e
+      id: '1985'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 111e1985
+    urn: urn:nist:fips:111.e1985.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 111-1985
+    style: v3
+- id: nist.federal_information_processing_standards.2418
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '112'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 112
+    urn: urn:nist:fips:112.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2419
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '113'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 113
+    urn: urn:nist:fips:113.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2420
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '114'
+    edition:
+      type: e
+      id: '198509'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 114e198509
+    urn: urn:nist:fips:114.e198509.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 114-Sep1985
+    style: v3
+- id: nist.federal_information_processing_standards.2421
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '114'
+    edition:
+      type: e
+      id: '198512'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 114e198512
+    urn: urn:nist:fips:114.e198512.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 114-Dec1985
+    style: v3
+- id: nist.federal_information_processing_standards.2422
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '115'
+    edition:
+      type: e
+      id: '198503'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 115e198503
+    urn: urn:nist:fips:115.e198503.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 115-Mar1985
+    style: v3
+- id: nist.federal_information_processing_standards.2423
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '115'
+    edition:
+      type: e
+      id: '198509'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 115e198509
+    urn: urn:nist:fips:115.e198509.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 115-Sep1985
+    style: v3
+- id: nist.federal_information_processing_standards.2424
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '116'
+    edition:
+      type: e
+      id: '198504'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 116e198504
+    urn: urn:nist:fips:116.e198504.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 116-Apr1985
+    style: v3
+- id: nist.federal_information_processing_standards.2425
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '116'
+    edition:
+      type: e
+      id: '198509'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 116e198509
+    urn: urn:nist:fips:116.e198509.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 116-Sep1985
+    style: v3
+- id: nist.federal_information_processing_standards.2426
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '117'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 117
+    urn: urn:nist:fips:117.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2427
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '117'
+    edition:
+      type: e
+      id: '1985'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 117e1985
+    urn: urn:nist:fips:117.e1985.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 117-1985
+    style: v3
+- id: nist.federal_information_processing_standards.2428
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '118'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 118
+    urn: urn:nist:fips:118.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2429
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '118'
+    edition:
+      type: e
+      id: '1985'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 118e1985
+    urn: urn:nist:fips:118.e1985.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 118-1985
+    style: v3
+- id: nist.federal_information_processing_standards.2430
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '119'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 119
+    urn: urn:nist:fips:119.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2431
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '119'
+    edition:
+      type: e
+      id: '1985'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 119e1985
+    urn: urn:nist:fips:119.e1985.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 119-1985
+    style: v3
+- id: nist.federal_information_processing_standards.2432
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 12-2
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 12-2
+    urn: urn:nist:fips:12-2.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2433
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 120-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 120-1
+    urn: urn:nist:fips:120-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2434
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '121'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 121
+    urn: urn:nist:fips:121.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2435
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '121'
+    edition:
+      type: e
+      id: '1986'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 121e1986
+    urn: urn:nist:fips:121.e1986.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 121-1986
+    style: v3
+- id: nist.federal_information_processing_standards.2436
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '122'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 122
+    urn: urn:nist:fips:122.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2437
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '123'
+    edition:
+      type: e
+      id: '198602'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 123e198602
+    urn: urn:nist:fips:123.e198602.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 123-Feb1986
+    style: v3
+- id: nist.federal_information_processing_standards.2438
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '123'
+    edition:
+      type: e
+      id: '198609'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 123e198609
+    urn: urn:nist:fips:123.e198609.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 123-Sep1986
+    style: v3
+- id: nist.federal_information_processing_standards.2439
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '124'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 124
+    urn: urn:nist:fips:124.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2440
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '126'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 126
+    urn: urn:nist:fips:126.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2441
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '127'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 127
+    urn: urn:nist:fips:127.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2442
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '128'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 128
+    urn: urn:nist:fips:128.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2443
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '129'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 129
+    urn: urn:nist:fips:129.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2444
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '129'
+    edition:
+      type: e
+      id: '1987'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 129e1987
+    urn: urn:nist:fips:129.e1987.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 129-1987
+    style: v3
+- id: nist.federal_information_processing_standards.2445
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '13'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 13
+    urn: urn:nist:fips:13.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2446
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '130'
+    edition:
+      type: e
+      id: '198604'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 130e198604
+    urn: urn:nist:fips:130.e198604.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 130-Apr1986
+    style: v3
+- id: nist.federal_information_processing_standards.2447
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '130'
+    edition:
+      type: e
+      id: '198605'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 130e198605
+    urn: urn:nist:fips:130.e198605.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 130-May1986
+    style: v3
+- id: nist.federal_information_processing_standards.2448
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '130'
+    edition:
+      type: e
+      id: '198612'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 130e198612
+    urn: urn:nist:fips:130.e198612.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 130-Dec1986
+    style: v3
+- id: nist.federal_information_processing_standards.2449
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '130'
+    edition:
+      type: e
+      id: '1988'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 130e1988
+    urn: urn:nist:fips:130.e1988.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 130-1988
+    style: v3
+- id: nist.federal_information_processing_standards.2450
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '131'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 131
+    urn: urn:nist:fips:131.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2451
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '131'
+    edition:
+      type: e
+      id: '1987'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 131e1987
+    urn: urn:nist:fips:131.e1987.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 131-1987
+    style: v3
+- id: nist.federal_information_processing_standards.2452
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '132'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 132
+    urn: urn:nist:fips:132.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2453
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '132'
+    edition:
+      type: e
+      id: '1987'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 132e1987
+    urn: urn:nist:fips:132.e1987.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 132-1987
+    style: v3
+- id: nist.federal_information_processing_standards.2454
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '133'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 133
+    urn: urn:nist:fips:133.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2455
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 134-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 134-1
+    urn: urn:nist:fips:134-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2456
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '135'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 135
+    urn: urn:nist:fips:135.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2457
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '136'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 136
+    urn: urn:nist:fips:136.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2458
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '137'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 137
+    urn: urn:nist:fips:137.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2459
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '138'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 138
+    urn: urn:nist:fips:138.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2460
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '139'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 139
+    urn: urn:nist:fips:139.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2461
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '13'
+    edition:
+      type: e
+      id: '1971'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 13e1971
+    urn: urn:nist:fips:13.e1971.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 13-1971
+    style: v3
+- id: nist.federal_information_processing_standards.2462
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '14'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 14
+    urn: urn:nist:fips:14.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2463
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 14-1
+    edition:
+      type: e
+      id: '198005'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 14-1e198005
+    urn: urn:nist:fips:14-1.e198005.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 14-1-May1980
+    style: v3
+- id: nist.federal_information_processing_standards.2464
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 14-1
+    edition:
+      type: e
+      id: '198012'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 14-1e198012
+    urn: urn:nist:fips:14-1.e198012.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 14-1-Dec1980
+    style: v3
+- id: nist.federal_information_processing_standards.2465
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '140'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 140
+    urn: urn:nist:fips:140.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2466
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '141'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 141
+    urn: urn:nist:fips:141.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2467
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '142'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 142
+    urn: urn:nist:fips:142.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2468
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '143'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 143
+    urn: urn:nist:fips:143.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2469
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '144'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 144
+    urn: urn:nist:fips:144.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2470
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '147'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 147
+    urn: urn:nist:fips:147.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2471
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '148'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 148
+    urn: urn:nist:fips:148.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2472
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '14'
+    edition:
+      type: e
+      id: '1971'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 14e1971
+    urn: urn:nist:fips:14.e1971.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 14-1971
+    style: v3
+- id: nist.federal_information_processing_standards.2473
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '15'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 15
+    urn: urn:nist:fips:15.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2474
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '152'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 152
+    urn: urn:nist:fips:152.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2475
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '155'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 155
+    urn: urn:nist:fips:155.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2476
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 16-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 16-1
+    urn: urn:nist:fips:16-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2477
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 16-1
+    edition:
+      type: e
+      id: '1977'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 16-1e1977
+    urn: urn:nist:fips:16-1.e1977.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 16-1-1977
+    style: v3
+- id: nist.federal_information_processing_standards.2478
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 17-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 17-1
+    urn: urn:nist:fips:17-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2479
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 17-1
+    edition:
+      type: e
+      id: '1977'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 17-1e1977
+    urn: urn:nist:fips:17-1.e1977.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 17-1-1977
+    style: v3
+- id: nist.federal_information_processing_standards.2480
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 18-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 18-1
+    urn: urn:nist:fips:18-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2481
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 18-1
+    edition:
+      type: e
+      id: '1977'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 18-1e1977
+    urn: urn:nist:fips:18-1.e1977.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 18-1-1977
+    style: v3
+- id: nist.federal_information_processing_standards.2482
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '2'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 2
+    urn: urn:nist:fips:2.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2483
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 2-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 2-1
+    urn: urn:nist:fips:2-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2484
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 2-1
+    edition:
+      type: e
+      id: '1965'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 2-1e1965
+    urn: urn:nist:fips:2-1.e1965.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 2-1-1965
+    style: v3
+- id: nist.federal_information_processing_standards.2485
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '20'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 20
+    urn: urn:nist:fips:20.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2486
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 21-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 21-1
+    urn: urn:nist:fips:21-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2487
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 21-1
+    edition:
+      type: e
+      id: '1975'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 21-1e1975
+    urn: urn:nist:fips:21-1.e1975.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 21-1-1975
+    style: v3
+- id: nist.federal_information_processing_standards.2488
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 21-2
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 21-2
+    urn: urn:nist:fips:21-2.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2489
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 22-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 22-1
+    urn: urn:nist:fips:22-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2490
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 22-1
+    edition:
+      type: e
+      id: '1977'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 22-1e1977
+    urn: urn:nist:fips:22-1.e1977.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 22-1-1977
+    style: v3
+- id: nist.federal_information_processing_standards.2491
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '23'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 23
+    urn: urn:nist:fips:23.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2492
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '24'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 24
+    urn: urn:nist:fips:24.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2493
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '24'
+    edition:
+      type: e
+      id: '1973'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 24e1973
+    urn: urn:nist:fips:24.e1973.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 24-1973
+    style: v3
+- id: nist.federal_information_processing_standards.2494
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '25'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 25
+    urn: urn:nist:fips:25.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2495
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '25'
+    edition:
+      type: e
+      id: '197306'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 25e197306
+    urn: urn:nist:fips:25.e197306.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 25-Jun1973
+    style: v3
+- id: nist.federal_information_processing_standards.2496
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '26'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 26
+    urn: urn:nist:fips:26.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2497
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '26'
+    edition:
+      type: e
+      id: '1973'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 26e1973
+    urn: urn:nist:fips:26.e1973.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 26-1973
+    style: v3
+- id: nist.federal_information_processing_standards.2498
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '27'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 27
+    urn: urn:nist:fips:27.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2499
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '27'
+    edition:
+      type: e
+      id: '1973'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 27e1973
+    urn: urn:nist:fips:27.e1973.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 27-1973
+    style: v3
+- id: nist.federal_information_processing_standards.2500
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '28'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 28
+    urn: urn:nist:fips:28.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2501
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '29'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 29
+    urn: urn:nist:fips:29.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2502
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 29-2
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 29-2
+    urn: urn:nist:fips:29-2.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2503
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '2'
+    edition:
+      type: e
+      id: '1968'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 2e1968
+    urn: urn:nist:fips:2.e1968.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 2-1968
+    style: v3
+- id: nist.federal_information_processing_standards.2504
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 3-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 3-1
+    urn: urn:nist:fips:3-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2505
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 3-1
+    edition:
+      type: e
+      id: '1973'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 3-1e1973
+    urn: urn:nist:fips:3-1.e1973.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 3-1-1973
+    style: v3
+- id: nist.federal_information_processing_standards.2506
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '30'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 30
+    urn: urn:nist:fips:30.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2507
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '31'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 31
+    urn: urn:nist:fips:31.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2508
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '32'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 32
+    urn: urn:nist:fips:32.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2509
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 32-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 32-1
+    urn: urn:nist:fips:32-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2510
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 32-1
+    edition:
+      type: e
+      id: '1975'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 32-1e1975
+    urn: urn:nist:fips:32-1.e1975.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 32-1-1975
+    style: v3
+- id: nist.federal_information_processing_standards.2511
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 32-1
+    edition:
+      type: e
+      id: '1981'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 32-1e1981
+    urn: urn:nist:fips:32-1.e1981.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 32-1-1981
+    style: v3
+- id: nist.federal_information_processing_standards.2512
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 32-1
+    edition:
+      type: e
+      id: '1982'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 32-1e1982
+    urn: urn:nist:fips:32-1.e1982.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 32-1-1982
+    style: v3
+- id: nist.federal_information_processing_standards.2513
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 33-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 33-1
+    urn: urn:nist:fips:33-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2514
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 33-1
+    edition:
+      type: e
+      id: '1974'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 33-1e1974
+    urn: urn:nist:fips:33-1.e1974.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 33-1-1974
+    style: v3
+- id: nist.federal_information_processing_standards.2515
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '33'
+    edition:
+      type: e
+      id: '197405'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 33e197405
+    urn: urn:nist:fips:33.e197405.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 33-May1974
+    style: v3
+- id: nist.federal_information_processing_standards.2516
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '33'
+    edition:
+      type: e
+      id: '197410'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 33e197410
+    urn: urn:nist:fips:33.e197410.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 33-Oct1974
+    style: v3
+- id: nist.federal_information_processing_standards.2517
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '34'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 34
+    urn: urn:nist:fips:34.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2518
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '35'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 35
+    urn: urn:nist:fips:35.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2519
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '36'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 36
+    urn: urn:nist:fips:36.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2520
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '36'
+    edition:
+      type: e
+      id: '1975'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 36e1975
+    urn: urn:nist:fips:36.e1975.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 36-1975
+    style: v3
+- id: nist.federal_information_processing_standards.2521
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '38'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 38
+    urn: urn:nist:fips:38.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2522
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '39'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 39
+    urn: urn:nist:fips:39.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2523
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 4-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 4-1
+    urn: urn:nist:fips:4-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2524
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '40'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 40
+    urn: urn:nist:fips:40.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2525
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '41'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 41
+    urn: urn:nist:fips:41.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2526
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 42-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 42-1
+    urn: urn:nist:fips:42-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2527
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '43'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 43
+    urn: urn:nist:fips:43.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2528
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '44'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 44
+    urn: urn:nist:fips:44.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2529
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '45'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 45
+    urn: urn:nist:fips:45.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2530
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '47'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 47
+    urn: urn:nist:fips:47.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2531
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '48'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 48
+    urn: urn:nist:fips:48.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2532
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '49'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 49
+    urn: urn:nist:fips:49.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2533
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 5-2
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 5-2
+    urn: urn:nist:fips:5-2.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2534
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '50'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 50
+    urn: urn:nist:fips:50.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2535
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '50'
+    edition:
+      type: e
+      id: '1978'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 50e1978
+    urn: urn:nist:fips:50.e1978.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 50-1978
+    style: v3
+- id: nist.federal_information_processing_standards.2536
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '51'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 51
+    urn: urn:nist:fips:51.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2537
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '51'
+    edition:
+      type: e
+      id: '1978'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 51e1978
+    urn: urn:nist:fips:51.e1978.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 51-1978
+    style: v3
+- id: nist.federal_information_processing_standards.2538
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '52'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 52
+    urn: urn:nist:fips:52.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2539
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '52'
+    edition:
+      type: e
+      id: '1978'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 52e1978
+    urn: urn:nist:fips:52.e1978.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 52-1978
+    style: v3
+- id: nist.federal_information_processing_standards.2540
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '53'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 53
+    urn: urn:nist:fips:53.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2541
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '54'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 54
+    urn: urn:nist:fips:54.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2542
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '56'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 56
+    urn: urn:nist:fips:56.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2543
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '57'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 57
+    urn: urn:nist:fips:57.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2544
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '58'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 58
+    urn: urn:nist:fips:58.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2545
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 58-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 58-1
+    urn: urn:nist:fips:58-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2546
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '58'
+    edition:
+      type: e
+      id: '1979'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 58e1979
+    urn: urn:nist:fips:58.e1979.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 58-1979
+    style: v3
+- id: nist.federal_information_processing_standards.2547
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '59'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 59
+    urn: urn:nist:fips:59.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2548
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 60-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 60-1
+    urn: urn:nist:fips:60-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2549
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 60-2
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 60-2
+    urn: urn:nist:fips:60-2.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2550
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '61'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 61
+    urn: urn:nist:fips:61.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2551
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 61-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 61-1
+    urn: urn:nist:fips:61-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2552
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '62'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 62
+    urn: urn:nist:fips:62.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2553
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '63'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 63
+    urn: urn:nist:fips:63.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2554
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 63-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 63-1
+    urn: urn:nist:fips:63-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2555
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 63-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 63-1sup
+    urn: urn:nist:fips:63-1
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 63-1supp
+    style: v3
+- id: nist.federal_information_processing_standards.2556
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '64'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 64
+    urn: urn:nist:fips:64.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2557
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '65'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 65
+    urn: urn:nist:fips:65.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2558
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '66'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 66
+    urn: urn:nist:fips:66.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2559
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '67'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 67
+    urn: urn:nist:fips:67.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2560
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '68'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 68
+    urn: urn:nist:fips:68.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2561
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 68-2
+    edition:
+      type: e
+      id: '198701'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 68-2e198701
+    urn: urn:nist:fips:68-2.e198701.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 68-2-Jan1987
+    style: v3
+- id: nist.federal_information_processing_standards.2562
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 68-2
+    edition:
+      type: e
+      id: '198708'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 68-2e198708
+    urn: urn:nist:fips:68-2.e198708.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 68-2-Aug1987
+    style: v3
+- id: nist.federal_information_processing_standards.2563
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '69'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 69
+    urn: urn:nist:fips:69.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2564
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 69-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 69-1
+    urn: urn:nist:fips:69-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2565
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 69-1
+    edition:
+      type: e
+      id: '1985'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 69-1e1985
+    urn: urn:nist:fips:69-1.e1985.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 69-1-1985
+    style: v3
+- id: nist.federal_information_processing_standards.2566
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '7'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 7
+    urn: urn:nist:fips:7.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2567
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '70'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 70
+    urn: urn:nist:fips:70.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2568
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 70-1
+    edition:
+      type: e
+      id: '198606'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 70-1e198606
+    urn: urn:nist:fips:70-1.e198606.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 70-1-Jun1986
+    style: v3
+- id: nist.federal_information_processing_standards.2569
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 70-1
+    edition:
+      type: e
+      id: '198611'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 70-1e198611
+    urn: urn:nist:fips:70-1.e198611.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 70-1-Nov1986
+    style: v3
+- id: nist.federal_information_processing_standards.2570
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '71'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 71
+    urn: urn:nist:fips:71.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2571
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '71'
+    edition:
+      type: e
+      id: '1980'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 71e1980
+    urn: urn:nist:fips:71.e1980.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 71-1980
+    style: v3
+- id: nist.federal_information_processing_standards.2572
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '72'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 72
+    urn: urn:nist:fips:72.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2573
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '73'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 73
+    urn: urn:nist:fips:73.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2574
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '74'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 74
+    urn: urn:nist:fips:74.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2575
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '75'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 75
+    urn: urn:nist:fips:75.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2576
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '76'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 76
+    urn: urn:nist:fips:76.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2577
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '77'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 77
+    urn: urn:nist:fips:77.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2578
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '78'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 78
+    urn: urn:nist:fips:78.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2579
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '79'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 79
+    urn: urn:nist:fips:79.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2580
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '79'
+    edition:
+      type: e
+      id: '1980'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 79e1980
+    urn: urn:nist:fips:79.e1980.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 79-1980
+    style: v3
+- id: nist.federal_information_processing_standards.2581
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '80'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 80
+    urn: urn:nist:fips:80.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2582
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '81'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 81
+    urn: urn:nist:fips:81.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2583
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '82'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 82
+    urn: urn:nist:fips:82.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2584
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '82'
+    edition:
+      type: e
+      id: '198009'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 82e198009
+    urn: urn:nist:fips:82.e198009.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 82-Sep1980
+    style: v3
+- id: nist.federal_information_processing_standards.2585
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '83'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 83
+    urn: urn:nist:fips:83.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2586
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '84'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 84
+    urn: urn:nist:fips:84.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2587
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '84'
+    edition:
+      type: e
+      id: '1980'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 84e1980
+    urn: urn:nist:fips:84.e1980.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 84-1980
+    style: v3
+- id: nist.federal_information_processing_standards.2588
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '85'
+    edition:
+      type: e
+      id: '198005'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 85e198005
+    urn: urn:nist:fips:85.e198005.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 85-May1980
+    style: v3
+- id: nist.federal_information_processing_standards.2589
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '85'
+    edition:
+      type: e
+      id: '198011'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 85e198011
+    urn: urn:nist:fips:85.e198011.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 85-Nov1980
+    style: v3
+- id: nist.federal_information_processing_standards.2590
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '86'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 86
+    urn: urn:nist:fips:86.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2591
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '86'
+    edition:
+      type: e
+      id: '1981'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 86e1981
+    urn: urn:nist:fips:86.e1981.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 86-1981
+    style: v3
+- id: nist.federal_information_processing_standards.2592
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '87'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 87
+    urn: urn:nist:fips:87.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2593
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '88'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 88
+    urn: urn:nist:fips:88.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2594
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '89'
+    edition:
+      type: e
+      id: '198105'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 89e198105
+    urn: urn:nist:fips:89.e198105.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 89-May1981
+    style: v3
+- id: nist.federal_information_processing_standards.2595
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '89'
+    edition:
+      type: e
+      id: '198109'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 89e198109
+    urn: urn:nist:fips:89.e198109.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 89-Sep1
+    style: v3
+- id: nist.federal_information_processing_standards.2596
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '90'
+    edition:
+      type: e
+      id: '198307'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 90e198307
+    urn: urn:nist:fips:90.e198307.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 90-Jul1983
+    style: v3
+- id: nist.federal_information_processing_standards.2597
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '90'
+    edition:
+      type: e
+      id: '198309'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 90e198309
+    urn: urn:nist:fips:90.e198309.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 90-Sep1983
+    style: v3
+- id: nist.federal_information_processing_standards.2598
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '92'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 92
+    urn: urn:nist:fips:92.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2599
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '93'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 93
+    urn: urn:nist:fips:93.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2600
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '93'
+    edition:
+      type: e
+      id: '1982'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 93e1982
+    urn: urn:nist:fips:93.e1982.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS FIPS 93-1982
+    style: v3
+- id: nist.federal_information_processing_standards.2601
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '94'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 94
+    urn: urn:nist:fips:94.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2602
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '95'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 95
+    urn: urn:nist:fips:95.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2603
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 95-1
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 95-1
+    urn: urn:nist:fips:95-1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2604
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '96'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 96
+    urn: urn:nist:fips:96.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2605
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '97'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 97
+    urn: urn:nist:fips:97.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2606
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '98'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 98
+    urn: urn:nist:fips:98.supp
+  style: v3
+- id: nist.federal_information_processing_standards.2607
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '99'
+    publisher: NBS
+    series: FIPS
+  representations:
+    human: NBS FIPS 99
+    urn: urn:nist:fips:99.supp
+  style: v3
+- id: nist.federal_information_processing_standards.12262
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 11-1
+    edition:
+      type: e
+      id: '3009'
+    publisher: NBS
+    series: FIPS
+    parsed_format: mr
+  representations:
+    human: NBS.FIPS.11-1e3009
+    urn: urn:nist:fips:11-1.e3009.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NBS.FIPS.11-1-Sep30
+    style: v3
+- id: nist.federal_information_processing_standards.19797
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: '197'
+    publisher: NIST
+    series: FIPS
+    update_component:
+      number: '1'
+      prefix: slash
+    parsed_format: mr
+    update:
+      number: '1'
+      prefix: slash
+  representations:
+    human: NIST.FIPS.197-upd1
+    urn: urn:nist:fips:197./Upd1.supp
+  style: v3
+- id: nist.federal_information_processing_standards.19798
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 54-1
+    edition:
+      type: e
+      id: '1501'
+    publisher: NIST
+    series: FIPS
+    parsed_format: mr
+  representations:
+    human: NIST.FIPS.54-1e1501
+    urn: urn:nist:fips:54-1.e1501.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.FIPS.54-1-Jan15
+    style: v3
+- id: nist.federal_information_processing_standards.19799
+  identifier:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 54-1
+    edition:
+      type: e
+      id: '1701'
+    publisher: NIST
+    series: FIPS
+    parsed_format: mr
+  representations:
+    human: NIST.FIPS.54-1e1701
+    urn: urn:nist:fips:54-1.e1701.supp
+  style: v3
+  non_normalized_aliases:
+  - spelling: NIST.FIPS.54-1-Jan17
+    style: v3

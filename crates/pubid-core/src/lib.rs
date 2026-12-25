@@ -59,6 +59,7 @@ pub mod jis;
 pub mod mcp;
 pub mod nema;
 pub mod nesc;
+pub mod nist;
 pub mod oasis;
 pub mod ogc;
 pub mod plateau;
@@ -111,6 +112,10 @@ pub use itu::{ItuCode, ItuDate, ItuDesignation, ItuIdentifier, ItuKind, ItuTwin}
 pub use jis::JisIdentifier;
 pub use nema::NemaIdentifier;
 pub use nesc::{NescIdentifier, NescKind};
+pub use nist::{
+    NistCode, NistEdition, NistIdentifier, NistKind, NistPart, NistStage, NistSupplement,
+    NistUpdate,
+};
 pub use oasis::OasisIdentifier;
 pub use ogc::OgcIdentifier;
 pub use plateau::PlateauIdentifier;

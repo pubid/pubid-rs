@@ -131,6 +131,9 @@ pub enum Identifier {
     /// combined designations, the five supplement types and the annex /
     /// appendix wrappers).
     Itu(crate::itu::ItuIdentifier),
+    /// A NIST identifier (the 21-class surface: the series classes, the
+    /// supplement wrapper, the editable base, and the dated document).
+    Nist(crate::nist::NistIdentifier),
 }
 
 impl Identifier {
@@ -170,6 +173,7 @@ impl Identifier {
             Identifier::Nema(id) => id.to_hash(),
             Identifier::Ieee(id) => id.to_hash(),
             Identifier::Itu(id) => id.to_hash(),
+            Identifier::Nist(id) => id.to_hash(),
         }
     }
 
@@ -209,6 +213,7 @@ impl Identifier {
             Identifier::Nema(id) => id.to_human(),
             Identifier::Ieee(id) => id.to_human(),
             Identifier::Itu(id) => id.to_human(),
+            Identifier::Nist(id) => id.to_human(),
         }
     }
 
@@ -248,6 +253,7 @@ impl Identifier {
             Identifier::Nema(id) => Some(id.to_urn()),
             Identifier::Ieee(id) => Some(id.to_urn()),
             Identifier::Itu(id) => Some(id.to_urn()),
+            Identifier::Nist(id) => Some(id.to_urn()),
         }
     }
 
@@ -339,6 +345,9 @@ impl Identifier {
             _ if kind.starts_with(crate::itu::ItuKind::KIND_PREFIX) => {
                 Ok(Identifier::Itu(crate::itu::ItuIdentifier::from_hash(hash)?))
             }
+            _ if kind.starts_with("pubid:nist:") => Ok(Identifier::Nist(
+                crate::nist::NistIdentifier::from_hash(hash)?,
+            )),
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -424,6 +433,7 @@ flavor_impls!(
     "nema" => NemaImpl, Nema, crate::nema::NemaIdentifier,
     "ieee" => IeeeImpl, Ieee, crate::ieee::IeeeIdentifier,
     "itu" => ItuImpl, Itu, crate::itu::ItuIdentifier,
+    "nist" => NistImpl, Nist, crate::nist::NistIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -801,6 +811,28 @@ vendored_corpora!(
         ("supplement.yaml", ITU_SUPPLEMENT),
         ("_status.yaml", ITU_STATUS),
     ],
+    "nist" => [
+        ("_status.yaml", NIST_STATUS),
+        ("circular.yaml", NIST_CIRCULAR),
+        ("commercial_standard.yaml", NIST_COMMERCIAL_STANDARD),
+        ("commercial_standard_emergency.yaml", NIST_COMMERCIAL_STANDARD_EMERGENCY),
+        ("commercial_standards_monthly.yaml", NIST_COMMERCIAL_STANDARDS_MONTHLY),
+        ("crpl_report.yaml", NIST_CRPL_REPORT),
+        ("federal_information_processing_standards.yaml", NIST_FEDERAL_INFORMATION_PROCESSING_STANDARDS),
+        ("grant_contractor_report.yaml", NIST_GRANT_CONTRACTOR_REPORT),
+        ("handbook.yaml", NIST_HANDBOOK),
+        ("identifier.yaml", NIST_IDENTIFIER),
+        ("interagency_report.yaml", NIST_INTERAGENCY_REPORT),
+        ("letter_circular.yaml", NIST_LETTER_CIRCULAR),
+        ("miscellaneous_publication.yaml", NIST_MISCELLANEOUS_PUBLICATION),
+        ("monograph.yaml", NIST_MONOGRAPH),
+        ("ncstar.yaml", NIST_NCSTAR),
+        ("nsrds.yaml", NIST_NSRDS),
+        ("owmwp.yaml", NIST_OWMWP),
+        ("report.yaml", NIST_REPORT),
+        ("special_publication.yaml", NIST_SPECIAL_PUBLICATION),
+        ("technical_note.yaml", NIST_TECHNICAL_NOTE),
+    ],
 );
 
 /// The doi vendored slice (the bootstrap flavor's accessor, kept for
@@ -924,6 +956,12 @@ fn yaml_to_json(value: &Yaml) -> Value {
         Yaml::Null | Yaml::BadValue | Yaml::Alias(_) => Value::Null,
         Yaml::Boolean(b) => Value::Bool(*b),
         Yaml::Integer(i) => Value::Number((*i).into()),
+        // A YAML 1.1 real carries a dot (`1.5`, `1.0e5`); a dot-less
+        // `102E-42` is a plain string the writer left unquoted (Psych and
+        // PyYAML both read it as a string), which yaml-rust2 reads as a
+        // float — restore the string reading so the corpus value is the
+        // one the reference sees.
+        Yaml::Real(text) if !text.contains('.') => Value::String(text.clone()),
         Yaml::Real(text) => text
             .parse::<f64>()
             .ok()
