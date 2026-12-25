@@ -16,8 +16,9 @@ copublisher slash round, #195 the SAE wave-4 faces and #194 the
 CENELEC interpretation-sheet/FprAB + nema round. At this ref only
 `bsi.json` differs from the previous pin (ef9ae519, #198) — the bsi
 envelope is NEW (the bsi port, pubid-rs#50); every other envelope is
-byte-identical. The `asme` envelope was already on that snapshot: the
-asme port (pubid-rs#50) vendors it at the unchanged pin.
+byte-identical. The `asme`, `jcgm`, `omg`, `sae` and `astm` envelopes
+were already on that snapshot: those ports (pubid-rs#50) vendor them at
+the unchanged pin.
 
 | flavor | sha256 (file) |
 | ------ | ------------- |
@@ -26,6 +27,7 @@ asme port (pubid-rs#50) vendors it at the unchanged pin.
 | ansi | `90feedfaada002fc0c70ebab2790c74da4767e13f6216d764e455f6fe5848d5a` |
 | api | `870fb6cfd0d3b567dda4f453864cb57f5fb9ab4a8db85992e80c8ac2720a3acb` |
 | asme | `1e81dea03755c1090093fd4a57a8d965aaacd5c44d0f9615151aa0735ccc3fcd` |
+| astm | `cfd60fea03d606f98df6be40847a09ca4c5f7d193d2421cec27c563442545311` |
 | arxiv | `4141a4489eff22ed82e64c46ab3d7b444fa694c75e53b622c6ee7b428ca20c31` |
 | bsi | `1e8e1377dfe8bea4cfe234e2ae5b523ab3889cad84ea3889834e92f5e7f55cd3` |
 | bsi_pfs | `7663b22e3f164e290596d2dcc554c271121e537e46721b8be9806f233b2525d0` |
@@ -152,6 +154,20 @@ Notes:
   the family table (the `doc_type` alternatives, their separators and the
   lettered legacy families) is the gem's `Components::Type::TYPES` /
   `LEGACY_TYPES`, mirrored in the flavor layer.
+- `astm` is the flavor-parity port that followed (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/astm.json` at the same
+  `grammar_ref` snapshot (unchanged by the pin move). Its single
+  `identifier` entry binds 20 flat string captures — the optional
+  `ASTM` publisher, the `A`–`G` standards letter, the `2*digit` year
+  (two OR MORE digits, so a 4-digit year passes through the builder's
+  2-digit pivot untouched), the `A240/A240M` dual-unit metric flag, the
+  sub-year, the parenthesised reapproval, the `e1` / `9TH` edition
+  pair, the `-EB` format suffix, the `-SUP` supplement, the `TP`
+  designation, the `RR` committee, the data-series suffix / `S`
+  subseries / `HOL` marker, the adjunct `designation` with its `-EA` and
+  `DVD` markers, and the `type` token that names the class (`RR`, `MNL`,
+  `MONO`, `DS`, `WK`, `ADJ`, `TR` and the no-separator `ISO/ASTMTR`) —
+  which the flavor layer casts to the 9 ASTM classes.
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

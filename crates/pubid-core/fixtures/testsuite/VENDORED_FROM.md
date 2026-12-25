@@ -67,6 +67,18 @@ the corpus attests (`SAE J 3016` → `SAE J3016`, the hyphen-free DOI
 spellings `SAE AMSQQA250/4B` → `SAE AMS-QQ-A-250/4B`, `SAE EIA649_1A` →
 `SAE EIA-649-1A`, `SAE AMSSTD595` → `SAE AMS-STD-595`; exporter metadata,
 not corpus rows).
+The `astm` slice is the port that followed: a byte copy of `tests/astm/`
+(11 files — the 9 class fixtures `adjunct`, `data_series`,
+`iso_dual_published`, `manual`, `monograph`, `research_report`,
+`standard`, `technical_report`, `work_in_progress`, plus `_status.yaml`
+and the exporter's `_normalization.yaml` metadata) at the same ref — its
+`_status.yaml` is clean (0 known mismatches) and it carries no
+`_negative.yaml`, so all 248 gated rows and the 12 aliases count. The
+`_normalization.yaml` records the 12 spelling normalizations the corpus
+re-export attests (the publisher-less adjunct and technical-report faces
+`ASTM ADJF3504-EA` → `ADJF3504-EA` and `ASTM TR1-EB` → `TR1-EB`, the
+data-series subseries join `ASTM DS55S1-EB` → `ASTM DS55S-S1-EB`, and
+the two trailing ` # …` comments the grammar consumes unbound).
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -103,6 +115,18 @@ File sha256s at the pinned ref:
   - `_normalization.yaml` sha256 32c6a39d0625c74550004ea8d726527c85c4288d6078db6b1705a4f766389854
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `standard.yaml` sha256 662fc8295b76181f6106e95bc95a0ffae2162a79b776de460c7a80500fe06715
+- astm:
+  - `_normalization.yaml` sha256 e3b47f363ab118d472de683d900ff5d56d36471a4a538273a4e4074fe9b99b9b
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `adjunct.yaml` sha256 84ea6a62e684030129d03ed2a3db984bb5b0119e774168a932d174b85f259560
+  - `data_series.yaml` sha256 b3de9c668d7595dfd80b66ddc7a613da9033cb6f6f292548b6a4dfa85acde912
+  - `iso_dual_published.yaml` sha256 9a94688a6432a1c635f7c54a269cf2a86a3e8acc506e14cdf6f0aaec080434c6
+  - `manual.yaml` sha256 ce7bdeb301d804e6561c29f2ed17c53718d3f2c2691487ca96047213e896ce25
+  - `monograph.yaml` sha256 af137b181582d2939022b2ef1aac695c29949a902eaf09efe1a0d09a4c6dd72c
+  - `research_report.yaml` sha256 d2c210dd136b978923053bddec2b4282f53f570361c92b9d85fa2eacb0622b05
+  - `standard.yaml` sha256 e9bf66187ce5b107896698264767bfde86e33051a5876147af1a54d0cabcc6b8
+  - `technical_report.yaml` sha256 09512779e1f888d58844977d49d756afa62d6d3610c36da269f8a4d92c746b03
+  - `work_in_progress.yaml` sha256 4a7ac14d05e579e129da4db8b6dad3ac3cdd72c834df9eba0a6b258e364d71d7
 - bsi:
   - `_debt.yaml` sha256 36c2a617b9111c69e9e5e535d5fc06c93e77c9619ce32d5c070e4fe5fa85ef8c
   - `_negative.yaml` sha256 2b6a70fbe9e00862d6e654b8f2950b905e12796af55fb88134a95b3bb425c9ea

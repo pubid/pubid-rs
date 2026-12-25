@@ -1,0 +1,700 @@
+---
+- id: astm.manual.0090
+  identifier:
+    _type: pubid:astm:manual
+    number: '1'
+    edition: 9TH
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL1-9TH-EB
+    urn: urn:astm:std:1:e9TH
+  style: v3
+- id: astm.manual.0091
+  identifier:
+    _type: pubid:astm:manual
+    number: '10'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL10-2ND-EB
+    urn: urn:astm:std:10:e2ND
+  style: v3
+- id: astm.manual.0092
+  identifier:
+    _type: pubid:astm:manual
+    number: '11'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL11-EB
+    urn: urn:astm:std:11
+  style: v3
+- id: astm.manual.0093
+  identifier:
+    _type: pubid:astm:manual
+    number: '12'
+    edition: 4TH
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL12-4TH-EB
+    urn: urn:astm:std:12:e4TH
+  style: v3
+- id: astm.manual.0094
+  identifier:
+    _type: pubid:astm:manual
+    number: '13'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL13-2ND-EB
+    urn: urn:astm:std:13:e2ND
+  style: v3
+- id: astm.manual.0095
+  identifier:
+    _type: pubid:astm:manual
+    number: '14'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL14-2ND-EB
+    urn: urn:astm:std:14:e2ND
+  style: v3
+- id: astm.manual.0096
+  identifier:
+    _type: pubid:astm:manual
+    number: '15'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL15-EB
+    urn: urn:astm:std:15
+  style: v3
+- id: astm.manual.0097
+  identifier:
+    _type: pubid:astm:manual
+    number: '17'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL17-2ND-EB
+    urn: urn:astm:std:17:e2ND
+  style: v3
+- id: astm.manual.0098
+  identifier:
+    _type: pubid:astm:manual
+    number: '18'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL18-2ND-EB
+    urn: urn:astm:std:18:e2ND
+  style: v3
+- id: astm.manual.0099
+  identifier:
+    _type: pubid:astm:manual
+    number: '19'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL19-EB
+    urn: urn:astm:std:19
+  style: v3
+- id: astm.manual.0100
+  identifier:
+    _type: pubid:astm:manual
+    number: '2'
+    edition: 3RD
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL2-3RD-EB
+    urn: urn:astm:std:2:e3RD
+  style: v3
+- id: astm.manual.0101
+  identifier:
+    _type: pubid:astm:manual
+    number: '20'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL20-2ND-EB
+    urn: urn:astm:std:20:e2ND
+  style: v3
+- id: astm.manual.0102
+  identifier:
+    _type: pubid:astm:manual
+    number: '20'
+    edition: 2ND
+    format_suffix: "-EB"
+    supplement: true
+  representations:
+    human: ASTM MNL20-2ND-SUP-EB
+    urn: urn:astm:std:20:e2ND
+  style: v3
+- id: astm.manual.0103
+  identifier:
+    _type: pubid:astm:manual
+    number: '21'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL21-EB
+    urn: urn:astm:std:21
+  style: v3
+- id: astm.manual.0104
+  identifier:
+    _type: pubid:astm:manual
+    number: '22'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL22-2ND-EB
+    urn: urn:astm:std:22:e2ND
+  style: v3
+- id: astm.manual.0105
+  identifier:
+    _type: pubid:astm:manual
+    number: '23'
+    edition: 3RD
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL23-3RD-EB
+    urn: urn:astm:std:23:e3RD
+  style: v3
+- id: astm.manual.0106
+  identifier:
+    _type: pubid:astm:manual
+    number: '25'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL25-EB
+    urn: urn:astm:std:25
+  style: v3
+- id: astm.manual.0107
+  identifier:
+    _type: pubid:astm:manual
+    number: '26'
+    edition: 3RD
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL26-3RD-EB
+    urn: urn:astm:std:26:e3RD
+  style: v3
+- id: astm.manual.0108
+  identifier:
+    _type: pubid:astm:manual
+    number: '27'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL27-EB
+    urn: urn:astm:std:27
+  style: v3
+- id: astm.manual.0109
+  identifier:
+    _type: pubid:astm:manual
+    number: '28'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL28-EB
+    urn: urn:astm:std:28
+  style: v3
+- id: astm.manual.0110
+  identifier:
+    _type: pubid:astm:manual
+    number: '3'
+    edition: 6TH
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL3-6TH-EB
+    urn: urn:astm:std:3:e6TH
+  style: v3
+- id: astm.manual.0111
+  identifier:
+    _type: pubid:astm:manual
+    number: '30'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL30-EB
+    urn: urn:astm:std:30
+  style: v3
+- id: astm.manual.0112
+  identifier:
+    _type: pubid:astm:manual
+    number: '32'
+    edition: 5TH
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL32-5TH-EB
+    urn: urn:astm:std:32:e5TH
+  style: v3
+- id: astm.manual.0113
+  identifier:
+    _type: pubid:astm:manual
+    number: '33'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL33-2ND-EB
+    urn: urn:astm:std:33:e2ND
+  style: v3
+- id: astm.manual.0114
+  identifier:
+    _type: pubid:astm:manual
+    number: '34'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL34-EB
+    urn: urn:astm:std:34
+  style: v3
+- id: astm.manual.0115
+  identifier:
+    _type: pubid:astm:manual
+    number: '35'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL35-EB
+    urn: urn:astm:std:35
+  style: v3
+- id: astm.manual.0116
+  identifier:
+    _type: pubid:astm:manual
+    number: '36'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL36-2ND-EB
+    urn: urn:astm:std:36:e2ND
+  style: v3
+- id: astm.manual.0117
+  identifier:
+    _type: pubid:astm:manual
+    number: '37'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL37-2ND-EB
+    urn: urn:astm:std:37:e2ND
+  style: v3
+- id: astm.manual.0118
+  identifier:
+    _type: pubid:astm:manual
+    number: '38'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL38-EB
+    urn: urn:astm:std:38
+  style: v3
+- id: astm.manual.0119
+  identifier:
+    _type: pubid:astm:manual
+    number: '39'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL39-EB
+    urn: urn:astm:std:39
+  style: v3
+- id: astm.manual.0120
+  identifier:
+    _type: pubid:astm:manual
+    number: '41'
+    edition: 3RD
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL41-3RD-EB
+    urn: urn:astm:std:41:e3RD
+  style: v3
+- id: astm.manual.0121
+  identifier:
+    _type: pubid:astm:manual
+    number: '42'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL42-EB
+    urn: urn:astm:std:42
+  style: v3
+- id: astm.manual.0122
+  identifier:
+    _type: pubid:astm:manual
+    number: '43'
+    edition: 3RD
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL43-3RD-EB
+    urn: urn:astm:std:43:e3RD
+  style: v3
+- id: astm.manual.0123
+  identifier:
+    _type: pubid:astm:manual
+    number: '44'
+    edition: 3RD
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL44-3RD-EB
+    urn: urn:astm:std:44:e3RD
+  style: v3
+- id: astm.manual.0124
+  identifier:
+    _type: pubid:astm:manual
+    number: '45'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL45-EB
+    urn: urn:astm:std:45
+  style: v3
+- id: astm.manual.0125
+  identifier:
+    _type: pubid:astm:manual
+    number: '46'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL46-EB
+    urn: urn:astm:std:46
+  style: v3
+- id: astm.manual.0126
+  identifier:
+    _type: pubid:astm:manual
+    number: '47'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL47-EB
+    urn: urn:astm:std:47
+  style: v3
+- id: astm.manual.0127
+  identifier:
+    _type: pubid:astm:manual
+    number: '49'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL49-2ND-EB
+    urn: urn:astm:std:49:e2ND
+  style: v3
+- id: astm.manual.0128
+  identifier:
+    _type: pubid:astm:manual
+    number: '5'
+    edition: 5TH
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL5-5TH-EB
+    urn: urn:astm:std:5:e5TH
+  style: v3
+- id: astm.manual.0129
+  identifier:
+    _type: pubid:astm:manual
+    number: '50'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL50-EB
+    urn: urn:astm:std:50
+  style: v3
+- id: astm.manual.0130
+  identifier:
+    _type: pubid:astm:manual
+    number: '51'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL51-EB
+    urn: urn:astm:std:51
+  style: v3
+- id: astm.manual.0131
+  identifier:
+    _type: pubid:astm:manual
+    number: '52'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL52-EB
+    urn: urn:astm:std:52
+  style: v3
+- id: astm.manual.0132
+  identifier:
+    _type: pubid:astm:manual
+    number: '53'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL53-EB
+    urn: urn:astm:std:53
+  style: v3
+- id: astm.manual.0133
+  identifier:
+    _type: pubid:astm:manual
+    number: '54'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL54-EB
+    urn: urn:astm:std:54
+  style: v3
+- id: astm.manual.0134
+  identifier:
+    _type: pubid:astm:manual
+    number: '55'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL55-EB
+    urn: urn:astm:std:55
+  style: v3
+- id: astm.manual.0135
+  identifier:
+    _type: pubid:astm:manual
+    number: '56'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL56-EB
+    urn: urn:astm:std:56
+  style: v3
+- id: astm.manual.0136
+  identifier:
+    _type: pubid:astm:manual
+    number: '57'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL57-2ND-EB
+    urn: urn:astm:std:57:e2ND
+  style: v3
+- id: astm.manual.0137
+  identifier:
+    _type: pubid:astm:manual
+    number: '58'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL58-EB
+    urn: urn:astm:std:58
+  style: v3
+- id: astm.manual.0138
+  identifier:
+    _type: pubid:astm:manual
+    number: '59'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL59-EB
+    urn: urn:astm:std:59
+  style: v3
+- id: astm.manual.0139
+  identifier:
+    _type: pubid:astm:manual
+    number: '6'
+    edition: 4TH
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL6-4TH-EB
+    urn: urn:astm:std:6:e4TH
+  style: v3
+- id: astm.manual.0140
+  identifier:
+    _type: pubid:astm:manual
+    number: '60'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL60-2ND-EB
+    urn: urn:astm:std:60:e2ND
+  style: v3
+- id: astm.manual.0141
+  identifier:
+    _type: pubid:astm:manual
+    number: '61'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL61-EB
+    urn: urn:astm:std:61
+  style: v3
+- id: astm.manual.0142
+  identifier:
+    _type: pubid:astm:manual
+    number: '62'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL62-EB
+    urn: urn:astm:std:62
+  style: v3
+- id: astm.manual.0143
+  identifier:
+    _type: pubid:astm:manual
+    number: '63'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL63-EB
+    urn: urn:astm:std:63
+  style: v3
+- id: astm.manual.0144
+  identifier:
+    _type: pubid:astm:manual
+    number: '64'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL64-EB
+    urn: urn:astm:std:64
+  style: v3
+- id: astm.manual.0145
+  identifier:
+    _type: pubid:astm:manual
+    number: '65'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL65-EB
+    urn: urn:astm:std:65
+  style: v3
+- id: astm.manual.0146
+  identifier:
+    _type: pubid:astm:manual
+    number: '67'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL67-EB
+    urn: urn:astm:std:67
+  style: v3
+- id: astm.manual.0147
+  identifier:
+    _type: pubid:astm:manual
+    number: '68'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL68-2ND-EB
+    urn: urn:astm:std:68:e2ND
+  style: v3
+- id: astm.manual.0148
+  identifier:
+    _type: pubid:astm:manual
+    number: '69'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL69-EB
+    urn: urn:astm:std:69
+  style: v3
+- id: astm.manual.0149
+  identifier:
+    _type: pubid:astm:manual
+    number: '7'
+    edition: 9TH
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL7-9TH-EB
+    urn: urn:astm:std:7:e9TH
+  style: v3
+- id: astm.manual.0150
+  identifier:
+    _type: pubid:astm:manual
+    number: '70'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL70-EB
+    urn: urn:astm:std:70
+  style: v3
+- id: astm.manual.0151
+  identifier:
+    _type: pubid:astm:manual
+    number: '71'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL71-EB
+    urn: urn:astm:std:71
+  style: v3
+- id: astm.manual.0152
+  identifier:
+    _type: pubid:astm:manual
+    number: '72'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL72-EB
+    urn: urn:astm:std:72
+  style: v3
+- id: astm.manual.0153
+  identifier:
+    _type: pubid:astm:manual
+    number: '73'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL73-EB
+    urn: urn:astm:std:73
+  style: v3
+- id: astm.manual.0154
+  identifier:
+    _type: pubid:astm:manual
+    number: '75'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL75-EB
+    urn: urn:astm:std:75
+  style: v3
+- id: astm.manual.0155
+  identifier:
+    _type: pubid:astm:manual
+    number: '76'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL76-EB
+    urn: urn:astm:std:76
+  style: v3
+- id: astm.manual.0156
+  identifier:
+    _type: pubid:astm:manual
+    number: '77'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL77-EB
+    urn: urn:astm:std:77
+  style: v3
+- id: astm.manual.0157
+  identifier:
+    _type: pubid:astm:manual
+    number: '8'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL8-2ND-EB
+    urn: urn:astm:std:8:e2ND
+  style: v3
+- id: astm.manual.0158
+  identifier:
+    _type: pubid:astm:manual
+    number: '80'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL80-EB
+    urn: urn:astm:std:80
+  style: v3
+- id: astm.manual.0159
+  identifier:
+    _type: pubid:astm:manual
+    number: '83'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL83-EB
+    urn: urn:astm:std:83
+  style: v3
+- id: astm.manual.0160
+  identifier:
+    _type: pubid:astm:manual
+    number: '9'
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL9-EB
+    urn: urn:astm:std:9
+  style: v3
+- id: astm.manual.0161
+  identifier:
+    _type: pubid:astm:manual
+    number: '90'
+    edition: 2ND
+    format_suffix: "-EB"
+  representations:
+    human: ASTM MNL90-2ND-EB
+    urn: urn:astm:std:90:e2ND
+  style: v3
+- id: astm.manual.0162
+  identifier:
+    _type: pubid:astm:manual
+    number: '15'
+    format_suffix: "-EB"
+    tp_designation: TP
+  representations:
+    human: ASTM MNLTP15-EB
+    urn: urn:astm:std:15
+  style: v3
+- id: astm.manual.0163
+  identifier:
+    _type: pubid:astm:manual
+    number: '27'
+    format_suffix: "-EB"
+    tp_designation: TP
+  representations:
+    human: ASTM MNLTP27-EB
+    urn: urn:astm:std:27
+  style: v3

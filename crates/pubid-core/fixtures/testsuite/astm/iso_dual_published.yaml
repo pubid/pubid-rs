@@ -1,0 +1,53 @@
+---
+- id: astm.iso_dual_published.0003
+  identifier:
+    _type: pubid:astm:iso-dual-published
+    number: '51261'
+    edition: '1'
+    year: '2013'
+    reapproval: '2020'
+  representations:
+    human: ASTM 51261-13(2020)e1
+    urn: urn:astm:std:51261:13:reapp.2020:e1
+  style: v3
+- id: astm.iso_dual_published.0004
+  identifier:
+    _type: pubid:astm:iso-dual-published
+    number: '51607'
+    edition: '1'
+    year: '2022'
+  representations:
+    human: ASTM 51607-22e1
+    urn: urn:astm:std:51607:22:e1
+  style: v3
+- id: astm.iso_dual_published.0005
+  identifier:
+    _type: pubid:astm:iso-dual-published
+    number: '51608'
+    edition: '1'
+    year: '2015'
+    reapproval: '2022'
+  representations:
+    human: ASTM 51608-15(2022)e1
+    urn: urn:astm:std:51608:15:reapp.2022:e1
+  style: v3
+- id: astm.iso_dual_published.0006
+  identifier:
+    _type: pubid:astm:iso-dual-published
+    number: '51707'
+    edition: '1'
+    year: '2022'
+  representations:
+    human: ASTM 51707-22e1
+    urn: urn:astm:std:51707:22:e1
+  style: v3
+- id: astm.iso_dual_published.0007
+  identifier:
+    _type: pubid:astm:iso-dual-published
+    number: '52303'
+    edition: '1'
+    year: '2024'
+  representations:
+    human: ASTM 52303-24e1
+    urn: urn:astm:std:52303:24:e1
+  style: v3

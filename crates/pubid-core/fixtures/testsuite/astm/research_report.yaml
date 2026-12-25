@@ -1,0 +1,532 @@
+---
+- id: astm.research_report.0175
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1001'
+    committee: A01
+  representations:
+    human: ASTM RR:A01-1001
+    urn: urn:astm:std:1001
+  style: v3
+- id: astm.research_report.0176
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1002'
+    committee: A01
+  representations:
+    human: ASTM RR:A01-1002
+    urn: urn:astm:std:1002
+  style: v3
+- id: astm.research_report.0177
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1003'
+    committee: A01
+  representations:
+    human: ASTM RR:A01-1003
+    urn: urn:astm:std:1003
+  style: v3
+- id: astm.research_report.0178
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1004'
+    committee: A01
+  representations:
+    human: ASTM RR:A01-1004
+    urn: urn:astm:std:1004
+  style: v3
+- id: astm.research_report.0179
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1005'
+    committee: A01
+  representations:
+    human: ASTM RR:A01-1005
+    urn: urn:astm:std:1005
+  style: v3
+- id: astm.research_report.0180
+  identifier:
+    _type: pubid:astm:research-report
+    number: '2000'
+    committee: A01
+  representations:
+    human: ASTM RR:A01-2000
+    urn: urn:astm:std:2000
+  style: v3
+- id: astm.research_report.0181
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1000'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1000
+    urn: urn:astm:std:1000
+  style: v3
+- id: astm.research_report.0182
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1001'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1001
+    urn: urn:astm:std:1001
+  style: v3
+- id: astm.research_report.0183
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1002'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1002
+    urn: urn:astm:std:1002
+  style: v3
+- id: astm.research_report.0184
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1003'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1003
+    urn: urn:astm:std:1003
+  style: v3
+- id: astm.research_report.0185
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1004'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1004
+    urn: urn:astm:std:1004
+  style: v3
+- id: astm.research_report.0186
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1005'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1005
+    urn: urn:astm:std:1005
+  style: v3
+- id: astm.research_report.0187
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1006'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1006
+    urn: urn:astm:std:1006
+  style: v3
+- id: astm.research_report.0188
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1007'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1007
+    urn: urn:astm:std:1007
+  style: v3
+- id: astm.research_report.0189
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1008'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1008
+    urn: urn:astm:std:1008
+  style: v3
+- id: astm.research_report.0190
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1010'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1010
+    urn: urn:astm:std:1010
+  style: v3
+- id: astm.research_report.0191
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1011'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1011
+    urn: urn:astm:std:1011
+  style: v3
+- id: astm.research_report.0192
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1012'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1012
+    urn: urn:astm:std:1012
+  style: v3
+- id: astm.research_report.0193
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1015'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1015
+    urn: urn:astm:std:1015
+  style: v3
+- id: astm.research_report.0194
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1017'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1017
+    urn: urn:astm:std:1017
+  style: v3
+- id: astm.research_report.0195
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1018'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1018
+    urn: urn:astm:std:1018
+  style: v3
+- id: astm.research_report.0196
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1020'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1020
+    urn: urn:astm:std:1020
+  style: v3
+- id: astm.research_report.0197
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1021'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1021
+    urn: urn:astm:std:1021
+  style: v3
+- id: astm.research_report.0198
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1022'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1022
+    urn: urn:astm:std:1022
+  style: v3
+- id: astm.research_report.0199
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1023'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1023
+    urn: urn:astm:std:1023
+  style: v3
+- id: astm.research_report.0200
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1024'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1024
+    urn: urn:astm:std:1024
+  style: v3
+- id: astm.research_report.0201
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1026'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1026
+    urn: urn:astm:std:1026
+  style: v3
+- id: astm.research_report.0202
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1027'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1027
+    urn: urn:astm:std:1027
+  style: v3
+- id: astm.research_report.0203
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1028'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1028
+    urn: urn:astm:std:1028
+  style: v3
+- id: astm.research_report.0204
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1031'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1031
+    urn: urn:astm:std:1031
+  style: v3
+- id: astm.research_report.0205
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1032'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1032
+    urn: urn:astm:std:1032
+  style: v3
+- id: astm.research_report.0206
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1033'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1033
+    urn: urn:astm:std:1033
+  style: v3
+- id: astm.research_report.0207
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1034'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1034
+    urn: urn:astm:std:1034
+  style: v3
+- id: astm.research_report.0208
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1035'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1035
+    urn: urn:astm:std:1035
+  style: v3
+- id: astm.research_report.0209
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1036'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1036
+    urn: urn:astm:std:1036
+  style: v3
+- id: astm.research_report.0210
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1037'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1037
+    urn: urn:astm:std:1037
+  style: v3
+- id: astm.research_report.0211
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1038'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1038
+    urn: urn:astm:std:1038
+  style: v3
+- id: astm.research_report.0212
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1040'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1040
+    urn: urn:astm:std:1040
+  style: v3
+- id: astm.research_report.0213
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1041'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1041
+    urn: urn:astm:std:1041
+  style: v3
+- id: astm.research_report.0214
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1042'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1042
+    urn: urn:astm:std:1042
+  style: v3
+- id: astm.research_report.0215
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1043'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1043
+    urn: urn:astm:std:1043
+  style: v3
+- id: astm.research_report.0216
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1044'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1044
+    urn: urn:astm:std:1044
+  style: v3
+- id: astm.research_report.0217
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1045'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1045
+    urn: urn:astm:std:1045
+  style: v3
+- id: astm.research_report.0218
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1046'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1046
+    urn: urn:astm:std:1046
+  style: v3
+- id: astm.research_report.0219
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1047'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1047
+    urn: urn:astm:std:1047
+  style: v3
+- id: astm.research_report.0220
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1048'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1048
+    urn: urn:astm:std:1048
+  style: v3
+- id: astm.research_report.0221
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1049'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1049
+    urn: urn:astm:std:1049
+  style: v3
+- id: astm.research_report.0222
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1050'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1050
+    urn: urn:astm:std:1050
+  style: v3
+- id: astm.research_report.0223
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1051'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1051
+    urn: urn:astm:std:1051
+  style: v3
+- id: astm.research_report.0224
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1052'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1052
+    urn: urn:astm:std:1052
+  style: v3
+- id: astm.research_report.0225
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1053'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1053
+    urn: urn:astm:std:1053
+  style: v3
+- id: astm.research_report.0226
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1054'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1054
+    urn: urn:astm:std:1054
+  style: v3
+- id: astm.research_report.0227
+  identifier:
+    _type: pubid:astm:research-report
+    number: '1055'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-1055
+    urn: urn:astm:std:1055
+  style: v3
+- id: astm.research_report.0228
+  identifier:
+    _type: pubid:astm:research-report
+    number: '2000'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-2000
+    urn: urn:astm:std:2000
+  style: v3
+- id: astm.research_report.0229
+  identifier:
+    _type: pubid:astm:research-report
+    number: '2001'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-2001
+    urn: urn:astm:std:2001
+  style: v3
+- id: astm.research_report.0230
+  identifier:
+    _type: pubid:astm:research-report
+    number: '2002'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-2002
+    urn: urn:astm:std:2002
+  style: v3
+- id: astm.research_report.0231
+  identifier:
+    _type: pubid:astm:research-report
+    number: '2003'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-2003
+    urn: urn:astm:std:2003
+  style: v3
+- id: astm.research_report.0232
+  identifier:
+    _type: pubid:astm:research-report
+    number: '2004'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-2004
+    urn: urn:astm:std:2004
+  style: v3
+- id: astm.research_report.0233
+  identifier:
+    _type: pubid:astm:research-report
+    number: '2005'
+    committee: C09
+  representations:
+    human: ASTM RR:C09-2005
+    urn: urn:astm:std:2005
+  style: v3

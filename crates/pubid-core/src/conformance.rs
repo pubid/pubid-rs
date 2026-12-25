@@ -31,7 +31,7 @@ use crate::nesc::NescKind;
 use crate::plateau::PlateauKind;
 pub use crate::wmo::WmoKind;
 pub use crate::{
-    AmcaIdentifier, AnsiIdentifier, ApiIdentifier, ArxivIdentifier, AsmeIdentifier,
+    AmcaIdentifier, AnsiIdentifier, ApiIdentifier, ArxivIdentifier, AsmeIdentifier, AstmIdentifier,
     CcsdsIdentifier, CenIdentifier, EcmaIdentifier, EtsiIdentifier, EuIdentifier, EvsIdentifier,
     GbIdentifier, GostIdentifier, IanaIdentifier, IeeeIdentifier, IetfIdentifier, IreIdentifier,
     IsbnIdentifier, JisIdentifier, NescIdentifier, OasisIdentifier, OgcIdentifier,
@@ -154,6 +154,11 @@ pub enum Identifier {
     /// the document type: the family code, the designation, the revision,
     /// the part, the amendment and the edition date).
     Sae(crate::sae::SaeIdentifier),
+    /// An ASTM identifier (the 9-class catalogue surface: the lettered
+    /// standards and the ISO/ASTM dual-published series, the research
+    /// reports, the manuals, the monographs, the data series, the
+    /// technical reports, the adjuncts and the work items in progress).
+    Astm(crate::astm::AstmIdentifier),
 }
 
 impl Identifier {
@@ -199,6 +204,7 @@ impl Identifier {
             Identifier::Jcgm(id) => id.to_hash(),
             Identifier::Omg(id) => id.to_hash(),
             Identifier::Sae(id) => id.to_hash(),
+            Identifier::Astm(id) => id.to_hash(),
         }
     }
 
@@ -244,6 +250,7 @@ impl Identifier {
             Identifier::Jcgm(id) => id.to_human(),
             Identifier::Omg(id) => id.to_human(),
             Identifier::Sae(id) => id.to_human(),
+            Identifier::Astm(id) => id.to_human(),
         }
     }
 
@@ -289,6 +296,7 @@ impl Identifier {
             Identifier::Jcgm(id) => Some(id.to_urn()),
             Identifier::Omg(id) => Some(id.to_urn()),
             Identifier::Sae(id) => Some(id.to_urn()),
+            Identifier::Astm(id) => Some(id.to_urn()),
         }
     }
 
@@ -398,6 +406,9 @@ impl Identifier {
             _ if kind.starts_with(crate::sae::KIND_PREFIX) => {
                 Ok(Identifier::Sae(crate::sae::SaeIdentifier::from_hash(hash)?))
             }
+            _ if kind.starts_with(crate::astm::KIND_PREFIX) => Ok(Identifier::Astm(
+                crate::astm::AstmIdentifier::from_hash(hash)?,
+            )),
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -507,6 +518,7 @@ flavor_impls!(
     "jcgm" => JcgmImpl, Jcgm, crate::jcgm::JcgmIdentifier,
     "omg" => OmgImpl, Omg, crate::omg::OmgIdentifier,
     "sae" => SaeImpl, Sae, crate::sae::SaeIdentifier,
+    "astm" => AstmImpl, Astm, crate::astm::AstmIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -958,6 +970,18 @@ vendored_corpora!(
         ("_status.yaml", SAE_STATUS),
         ("identifier.yaml", SAE_IDENTIFIER),
         ("_negative.yaml", SAE_NEGATIVE),
+    ],
+    "astm" => [
+        ("_status.yaml", ASTM_STATUS),
+        ("adjunct.yaml", ASTM_ADJUNCT),
+        ("data_series.yaml", ASTM_DATA_SERIES),
+        ("iso_dual_published.yaml", ASTM_ISO_DUAL_PUBLISHED),
+        ("manual.yaml", ASTM_MANUAL),
+        ("monograph.yaml", ASTM_MONOGRAPH),
+        ("research_report.yaml", ASTM_RESEARCH_REPORT),
+        ("standard.yaml", ASTM_STANDARD),
+        ("technical_report.yaml", ASTM_TECHNICAL_REPORT),
+        ("work_in_progress.yaml", ASTM_WORK_IN_PROGRESS),
     ],
 );
 

@@ -57,7 +57,7 @@ jobs:
             nesc ire ecma gb gost adobe plateau evs ccsds cen_cenelec nema \
             jis etsi doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs \
             eu arxiv ansi wmo iho iala iec iso itu ieee nist bsi asme jcgm omg \
-            sae; do
+            sae astm; do
             cmp "pubid-grammar/artifacts/$flavor.json" \
                 "crates/pubid-core/artifacts/$flavor.json"
           done
@@ -171,6 +171,9 @@ jobs:
           cargo run -q -p pubid -- parse "SAE AMS-QQ-A-250/4B" --flavor sae
           cargo run -q -p pubid -- parse "SAE J3016_202104" --flavor sae --json
           cargo run -q -p pubid -- parse "SAE AS5259/7A_A1" --flavor sae
+          cargo run -q -p pubid -- parse "ASTM A240/A240M" --flavor astm
+          cargo run -q -p pubid -- parse "ASTM E2938-15(2023)" --flavor astm --json
+          cargo run -q -p pubid -- parse "ISO/ASTMTR52952-EB" --flavor astm
           # The URN surface, both namespace classes.
           cargo run -q -p pubid -- urn "XEP 0004"
           cargo run -q -p pubid -- urn "IHO B-12 2.0.3"
