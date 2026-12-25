@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Thirty-three flavors are ported: `doi` (bootstrap), the
+Thirty-four flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -286,12 +286,20 @@ Recommendations, the independently numbered Reports and Resolutions,
 the Handbooks, the Operational Bulletin, the Radio Regulations, the
 study-group Questions, the contributions, the combined designations,
 the five supplement types, the annex/appendix wrappers and the
-common-text twin), and the flavor-parity port `nist` (pubid#50: the
+common-text twin), the flavor-parity port `nist` (pubid#50: the
 21-class NIST surface — the series classes (SP, FIPS, IR, HB, TN,
 CIRC, CRPL, RPT, MONO, MP, GCR, NCSTAR, OWMWP, NSRDS, LCIRC, CS, CS-E,
 CSM), the supplement wrapper, the untyped base and the dated document,
 the NBS-era historical series, the `FIPS PUB` face, the `/Upd` update
-components, the MR form and the `sup` supplement markers).
+components, the MR form and the `sup` supplement markers), and the
+flavor-parity port `bsi` (pubid#50: the 30-class BSI catalogue
+surface — the British Standard series with the slash supplement
+codes, the bracketed iterations and the print/revision codes, the
+aerospace prefixes, the `DD`/`PD`/`PAS`/`TS` typed-stage heads, the
+`BSI Flex` version/month forms, the addendum and word-supplement
+documents, the bundles and sets, the consolidated editions, the
+adopted European norms and international standards and the national
+annex, with the Ruby-side `preparse` folds mirrored).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -330,7 +338,8 @@ passes except the one api ledger row (below), nothing hidden:
 | ieee   | 9,358       | 16,366 | 59                   | 16,363   | 9,358  | 9,358| 9,358        |
 | itu    | 2,756       | 2,756  | 0                    | 2,756    | 2,756  | 2,756| 2,756        |
 | nist   | 19,833      | 22,259 | 0                    | 22,259   | 19,833 | 19,833 | 19,833      |
-| **all**| **81,155**  | 91,136 | 148                  | 91,133   | 81,155 | 80,990 | 81,155 |
+| bsi    | 1,620       | 1,702  | 48                   | 1,702    | 1,620  | 1,620  | 1,620       |
+| **all**| **82,775**  | 92,838 | 196                  | 92,835   | 82,775 | 82,610 | 82,775 |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -350,11 +359,13 @@ zero mismatches against the pinned slice (the testsuite's own
 corpus no longer shares), under its ceiling, so the run exits green.
 The `itu` slice carries no `_negative.yaml` and a clean ledger, so all
 2,756 of its rows gate. The `nist` slice is clean too (19,833 gated
-cases, no `_negative.yaml`) so every one of its rows gates.
+cases, no `_negative.yaml`) so every one of its rows gates. The `bsi`
+slice is clean too — 1,620 gated cases plus 48 `_negative.yaml` rows
+rejected — so every one of its rows gates.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 33 corpus slices measure 81,155 gated cases; `iec` is ported
+The 34 corpus slices measure 82,775 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe` and the five `_pfs`
 envelopes (`doi_pfs`, `calconnect_pfs`, `cen_pfs`, `etsi_pfs`,
 `bsi_pfs`) carry no conformance ground truth, so their artifacts are

@@ -1,0 +1,404 @@
+---
+- id: bsi.expert_commentary.0280
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:british-standard
+      number: '31100'
+      year: '2021'
+    format: abbr
+  representations:
+    human: BS 31100:2021 ExComm
+    urn: urn:bsi:bs:31100:2021
+  style: v3
+- id: bsi.expert_commentary.0518
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:british-standard
+      number: '5250'
+      year: '2021'
+    format: abbr
+  representations:
+    human: BS 5250:2021 ExComm
+    urn: urn:bsi:bs:5250:2021
+  style: v3
+- id: bsi.expert_commentary.0548
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:british-standard
+      number: '5422'
+      year: '2023'
+    format: abbr
+  representations:
+    human: BS 5422:2023 ExComm
+    urn: urn:bsi:bs:5422:2023
+  style: v3
+- id: bsi.expert_commentary.0590
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:british-standard
+      number: '5839'
+      part: '8'
+      year: '2023'
+    format: abbr
+  representations:
+    human: BS 5839-8:2023 ExComm
+    urn: urn:bsi:bs:5839:-8:2023
+  style: v3
+- id: bsi.expert_commentary.0607
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:british-standard
+      number: '7273'
+      part: '4'
+      year: '2015'
+    format: abbr_with_topic
+    topic: Fire
+  representations:
+    human: BS 7273-4:2015 ExComm (Fire)
+    urn: urn:bsi:bs:7273:-4:2015
+  style: v3
+- id: bsi.expert_commentary.0611
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:british-standard
+      number: '7499'
+      year: '2013'
+    format: abbr_with_topic
+    topic: Fire
+  representations:
+    human: BS 7499:2013 ExComm (Fire)
+    urn: urn:bsi:bs:7499:2013
+  style: v3
+- id: bsi.expert_commentary.0623
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:british-standard
+      number: '8500'
+      part: '1'
+      year: '2023'
+    format: abbr
+  representations:
+    human: BS 8500-1:2023 ExComm
+    urn: urn:bsi:bs:8500:-1:2023
+  style: v3
+- id: bsi.expert_commentary.0624
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:british-standard
+      number: '8500'
+      part: '2'
+      year: '2023'
+    format: abbr
+  representations:
+    human: BS 8500-2:2023 ExComm
+    urn: urn:bsi:bs:8500:-2:2023
+  style: v3
+- id: bsi.expert_commentary.0804
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1147'
+        year: '2010'
+    format: abbr_with_topic
+    topic: Fire
+  representations:
+    human: BS EN 1147:2010 ExComm (Fire)
+    urn: urn:bsi:bs:1147:2010
+  style: v3
+- id: bsi.expert_commentary.0867
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1846'
+        part: '3'
+        year: '2013'
+    format: abbr_with_topic
+    topic: Fire
+  representations:
+    human: BS EN 1846-3:2013 ExComm (Fire)
+    urn: urn:bsi:bs:1846:-3:2013
+  style: v3
+- id: bsi.expert_commentary.0896
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '50849'
+        year: '2017'
+    format: abbr_with_topic
+    topic: Fire
+  representations:
+    human: BS EN 50849:2017 ExComm (Fire)
+    urn: urn:bsi:bs:50849:2017
+  style: v3
+- id: bsi.expert_commentary.0898
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:bsi:adopted-european-norm
+          base:
+            _type: pubid:cencenelec:european-norm
+            number: '55011'
+            year: '2016'
+      identifiers:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '55011'
+          year: '2016'
+      - _type: pubid:bsi:amendment
+        number: '2'
+        year: '2021'
+        base:
+          _type: pubid:bsi:adopted-european-norm
+          base:
+            _type: pubid:cencenelec:european-norm
+            number: '55011'
+            year: '2016'
+    format: abbr
+  representations:
+    human: BS EN 55011:2016+A2:2021 ExComm
+    urn: urn:bsi:bs:55011:2016
+  style: v3
+- id: bsi.expert_commentary.0943
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60695'
+        part: 8-2
+        year: '2017'
+    format: abbr_with_topic
+    topic: Fire
+  representations:
+    human: BS EN 60695-8-2:2017 ExComm (Fire)
+    urn: urn:bsi:bs:60695:-8-2:2017
+  style: v3
+- id: bsi.expert_commentary.0962
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '671'
+        part: '1'
+        year: '2012'
+    format: abbr_with_topic
+    topic: Fire
+  representations:
+    human: BS EN 671-1:2012 ExComm (Fire)
+    urn: urn:bsi:bs:671:-1:2012
+  style: v3
+- id: bsi.expert_commentary.0969
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '60079'
+          part: '19'
+          year: '2019'
+    format: abbr
+  representations:
+    human: BS EN IEC 60079-19:2019 ExComm
+    urn: urn:bsi:bs:60079:-19:2019
+  style: v3
+- id: bsi.expert_commentary.0973
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '61000'
+          part: '6'
+          subpart: '3'
+          year: '2021'
+    format: abbr
+  representations:
+    human: BS EN IEC 61000-6-3:2021 ExComm
+    urn: urn:bsi:bs:61000:-6:-3:2021
+  style: v3
+- id: bsi.expert_commentary.0975
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '61439'
+          part: '2'
+          year: '2021'
+    format: abbr
+  representations:
+    human: BS EN IEC 61439-2:2021 ExComm
+    urn: urn:bsi:bs:61439:-2:2021
+  style: v3
+- id: bsi.expert_commentary.0994
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '13485'
+    format: full
+  representations:
+    human: BS EN ISO 13485 Expert Commentary
+    urn: urn:bsi:bs:13485
+  style: v3
+- id: bsi.expert_commentary.0999
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '17665'
+          year: '2024'
+    format: abbr
+  representations:
+    human: BS EN ISO 17665:2024 ExComm
+    urn: urn:bsi:bs:17665:2024
+  style: v3
+- id: bsi.expert_commentary.1006
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '2692'
+          year: '2021'
+    format: abbr
+  representations:
+    human: BS EN ISO 2692:2021 ExComm
+    urn: urn:bsi:bs:2692:2021
+  style: v3
+- id: bsi.expert_commentary.1012
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '6892'
+          part: '1'
+          year: '2019'
+    format: abbr
+  representations:
+    human: BS EN ISO 6892-1:2019 ExComm
+    urn: urn:bsi:bs:6892:-1:2019
+  style: v3
+- id: bsi.expert_commentary.1015
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '27001'
+          year: '2023'
+          copublishers:
+          - IEC
+    format: abbr
+  representations:
+    human: BS EN ISO/IEC 27001:2023 ExComm
+    urn: urn:bsi:bs:27001:2023
+  style: v3
+- id: bsi.expert_commentary.1016
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '27002'
+          year: '2022'
+          copublishers:
+          - IEC
+    format: abbr
+  representations:
+    human: BS EN ISO/IEC 27002:2022 ExComm
+    urn: urn:bsi:bs:27002:2022
+  style: v3
+- id: bsi.expert_commentary.1017
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '80079'
+          part: '34'
+          year: '2020'
+          copublishers:
+          - IEC
+    format: abbr
+  representations:
+    human: BS EN ISO/IEC 80079-34:2020 ExComm
+    urn: urn:bsi:bs:80079:-34:2020
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS EN ISO/IEC 80079‑34:2020 ExComm
+    style: v3
+- id: bsi.expert_commentary.1077
+  identifier:
+    _type: pubid:bsi:expert-commentary
+    base:
+      _type: pubid:bsi:adopted-international-standard
+      base:
+        _type: pubid:iso:international-standard
+        number: '7240'
+        part: '8'
+        year: '2014'
+    format: abbr_with_topic
+    topic: Fire
+  representations:
+    human: BS ISO 7240-8:2014 ExComm (Fire)
+    urn: urn:bsi:bs:7240:-8:2014
+  style: v3

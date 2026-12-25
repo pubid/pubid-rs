@@ -1,0 +1,396 @@
+---
+- id: bsi.draft_document.1255
+  identifier:
+    _type: pubid:bsi:draft-document
+    number: '136'
+    part: '2'
+    year: '1986'
+    type:
+      name: Draft Document
+      abbr: DD
+      type_code: dd
+    stage:
+      name: Draft Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: DD
+    typed_stage:
+      name: Draft Document
+      code: pubdd
+      type_code: dd
+      stage_code: published
+      abbr:
+      - DD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: DD 136-2:1986
+    urn: urn:bsi:bs:136:-2:1986:dd:stage.published
+  style: v3
+- id: bsi.draft_document.1256
+  identifier:
+    _type: pubid:bsi:draft-document
+    number: '13'
+    year: '1974'
+    type:
+      name: Draft Document
+      abbr: DD
+      type_code: dd
+    stage:
+      name: Draft Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: DD
+    typed_stage:
+      name: Draft Document
+      code: pubdd
+      type_code: dd
+      stage_code: published
+      abbr:
+      - DD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: DD 13:1974
+    urn: urn:bsi:bs:13:1974:dd:stage.published
+  style: v3
+- id: bsi.draft_document.1257
+  identifier:
+    _type: pubid:bsi:draft-document
+    number: '16'
+    year: '1976'
+    type:
+      name: Draft Document
+      abbr: DD
+      type_code: dd
+    stage:
+      name: Draft Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: DD
+    typed_stage:
+      name: Draft Document
+      code: pubdd
+      type_code: dd
+      stage_code: published
+      abbr:
+      - DD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: DD 16:1976
+    urn: urn:bsi:bs:16:1976:dd:stage.published
+  style: v3
+- id: bsi.draft_document.1258
+  identifier:
+    _type: pubid:bsi:draft-document
+    number: '171'
+    year: '1987'
+    type:
+      name: Draft Document
+      abbr: DD
+      type_code: dd
+    stage:
+      name: Draft Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: DD
+    typed_stage:
+      name: Draft Document
+      code: pubdd
+      type_code: dd
+      stage_code: published
+      abbr:
+      - DD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: DD 171:1987
+    urn: urn:bsi:bs:171:1987:dd:stage.published
+  style: v3
+- id: bsi.draft_document.1259
+  identifier:
+    _type: pubid:bsi:draft-document
+    number: '23'
+    year: '1973'
+    type:
+      name: Draft Document
+      abbr: DD
+      type_code: dd
+    stage:
+      name: Draft Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: DD
+    typed_stage:
+      name: Draft Document
+      code: pubdd
+      type_code: dd
+      stage_code: published
+      abbr:
+      - DD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: DD 23:1973
+    urn: urn:bsi:bs:23:1973:dd:stage.published
+  style: v3
+- id: bsi.draft_document.1260
+  identifier:
+    _type: pubid:bsi:draft-document
+    number: '32'
+    year: '1974'
+    type:
+      name: Draft Document
+      abbr: DD
+      type_code: dd
+    stage:
+      name: Draft Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: DD
+    typed_stage:
+      name: Draft Document
+      code: pubdd
+      type_code: dd
+      stage_code: published
+      abbr:
+      - DD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: DD 32:1974
+    urn: urn:bsi:bs:32:1974:dd:stage.published
+  style: v3
+- id: bsi.draft_document.1261
+  identifier:
+    _type: pubid:bsi:draft-document
+    number: '43'
+    year: '1975'
+    type:
+      name: Draft Document
+      abbr: DD
+      type_code: dd
+    stage:
+      name: Draft Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: DD
+    typed_stage:
+      name: Draft Document
+      code: pubdd
+      type_code: dd
+      stage_code: published
+      abbr:
+      - DD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: DD 43:1975
+    urn: urn:bsi:bs:43:1975:dd:stage.published
+  style: v3
+- id: bsi.draft_document.1270
+  identifier:
+    _type: pubid:bsi:draft-document
+    number: '62'
+    year: '1979'
+    type:
+      name: Draft Document
+      abbr: DD
+      type_code: dd
+    stage:
+      name: Draft Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: DD
+    typed_stage:
+      name: Draft Document
+      code: pubdd
+      type_code: dd
+      stage_code: published
+      abbr:
+      - DD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: DD 62:1979
+    urn: urn:bsi:bs:62:1979:dd:stage.published
+  style: v3
+- id: bsi.draft_document.1271
+  identifier:
+    _type: pubid:bsi:draft-document
+    number: '64'
+    year: '1979'
+    type:
+      name: Draft Document
+      abbr: DD
+      type_code: dd
+    stage:
+      name: Draft Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: DD
+    typed_stage:
+      name: Draft Document
+      code: pubdd
+      type_code: dd
+      stage_code: published
+      abbr:
+      - DD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: DD 64:1979
+    urn: urn:bsi:bs:64:1979:dd:stage.published
+  style: v3
+- id: bsi.draft_document.1272
+  identifier:
+    _type: pubid:bsi:draft-document
+    number: '71'
+    part: '1'
+    year: '1981'
+    type:
+      name: Draft Document
+      abbr: DD
+      type_code: dd
+    stage:
+      name: Draft Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: DD
+    typed_stage:
+      name: Draft Document
+      code: pubdd
+      type_code: dd
+      stage_code: published
+      abbr:
+      - DD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: DD 71-1:1981
+    urn: urn:bsi:bs:71:-1:1981:dd:stage.published
+  style: v3
+- id: bsi.draft_document.1273
+  identifier:
+    _type: pubid:bsi:draft-document
+    number: '98'
+    part: '2'
+    year: '1984'
+    type:
+      name: Draft Document
+      abbr: DD
+      type_code: dd
+    stage:
+      name: Draft Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: DD
+    typed_stage:
+      name: Draft Document
+      code: pubdd
+      type_code: dd
+      stage_code: published
+      abbr:
+      - DD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: DD 98-2:1984
+    urn: urn:bsi:bs:98:-2:1984:dd:stage.published
+  style: v3
+- id: bsi.draft_document.1274
+  identifier:
+    _type: pubid:bsi:draft-document
+    number: '99'
+    part: '1'
+    year: '1985'
+    type:
+      name: Draft Document
+      abbr: DD
+      type_code: dd
+    stage:
+      name: Draft Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: DD
+    typed_stage:
+      name: Draft Document
+      code: pubdd
+      type_code: dd
+      stage_code: published
+      abbr:
+      - DD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: DD 99-1:1985
+    urn: urn:bsi:bs:99:-1:1985:dd:stage.published
+  style: v3
+- id: bsi.draft_document.1275
+  identifier:
+    _type: pubid:bsi:draft-document
+    number: '99'
+    part: '2'
+    year: '1986'
+    type:
+      name: Draft Document
+      abbr: DD
+      type_code: dd
+    stage:
+      name: Draft Document
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: DD
+    typed_stage:
+      name: Draft Document
+      code: pubdd
+      type_code: dd
+      stage_code: published
+      abbr:
+      - DD
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: DD 99-2:1986
+    urn: urn:bsi:bs:99:-2:1986:dd:stage.published
+  style: v3

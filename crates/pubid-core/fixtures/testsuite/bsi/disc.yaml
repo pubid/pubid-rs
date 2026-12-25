@@ -1,0 +1,106 @@
+---
+- id: bsi.disc.1367
+  identifier:
+    _type: pubid:bsi:disc
+    number: '0005'
+    year: '1995'
+    publisher:
+      body: DISC
+  representations:
+    human: DISC PD 0005:1995
+    urn: urn:bsi:disc:0005:1995
+  style: v3
+- id: bsi.disc.1368
+  identifier:
+    _type: pubid:bsi:disc
+    number: '0008'
+    year: '1996'
+    publisher:
+      body: DISC
+  representations:
+    human: DISC PD 0008:1996
+    urn: urn:bsi:disc:0008:1996
+  style: v3
+- id: bsi.disc.1369
+  identifier:
+    _type: pubid:bsi:disc
+    number: '1999'
+    part: '1'
+    year: '1998'
+    publisher:
+      body: DISC
+  representations:
+    human: DISC PD 1999-1:1998
+    urn: urn:bsi:disc:1999:-1:1998
+  style: v3
+- id: bsi.disc.1370
+  identifier:
+    _type: pubid:bsi:disc
+    number: '1999'
+    part: '1'
+    year: '2001'
+    publisher:
+      body: DISC
+  representations:
+    human: DISC PD 1999-1:2001
+    urn: urn:bsi:disc:1999:-1:2001
+  style: v3
+- id: bsi.disc.1371
+  identifier:
+    _type: pubid:bsi:disc
+    number: '1999'
+    part: '2'
+    year: '2001'
+    publisher:
+      body: DISC
+  representations:
+    human: DISC PD 1999-2:2001
+    urn: urn:bsi:disc:1999:-2:2001
+  style: v3
+- id: bsi.disc.1372
+  identifier:
+    _type: pubid:bsi:disc
+    number: '1999'
+    part: '3'
+    year: '1999'
+    publisher:
+      body: DISC
+  representations:
+    human: DISC PD 1999-3:1999
+    urn: urn:bsi:disc:1999:-3:1999
+  style: v3
+- id: bsi.disc.1373
+  identifier:
+    _type: pubid:bsi:disc
+    number: '1999'
+    part: '3'
+    year: '2001'
+    publisher:
+      body: DISC
+  representations:
+    human: DISC PD 1999-3:2001
+    urn: urn:bsi:disc:1999:-3:2001
+  style: v3
+- id: bsi.disc.1374
+  identifier:
+    _type: pubid:bsi:disc
+    number: '2000'
+    part: '2'
+    year: '1997'
+    publisher:
+      body: DISC
+  representations:
+    human: DISC PD 2000-2:1997
+    urn: urn:bsi:disc:2000:-2:1997
+  style: v3
+- id: bsi.disc.1375
+  identifier:
+    _type: pubid:bsi:disc
+    number: '3004'
+    year: '1998'
+    publisher:
+      body: DISC
+  representations:
+    human: DISC PD 3004:1998
+    urn: urn:bsi:disc:3004:1998
+  style: v3

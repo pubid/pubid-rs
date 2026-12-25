@@ -111,6 +111,10 @@ pub enum IecKind {
     TechnicalSpecification,
     PubliclyAvailableSpecification,
     SystemsReferenceDocument,
+    /// The Guide head (`IEC GUIDE 115:2021`) — the published guide class
+    /// (`pubid:iec:guide`); the scoped surface gained it with the bsi
+    /// port's adopted-norm corpus (a bsi catalogue face embeds it).
+    Guide,
     // The title-bearing heads (pubid#830): each is a published deliverable
     // whose designation is a free-text title, bound whole into the number
     // slot. Their official URN prints the type's own token in the type
@@ -143,6 +147,7 @@ impl IecKind {
             TechnicalSpecification => "pubid:iec:technical-specification",
             PubliclyAvailableSpecification => "pubid:iec:publicly-available-specification",
             SystemsReferenceDocument => "pubid:iec:systems-reference-document",
+            Guide => "pubid:iec:guide",
             WhitePaper => "pubid:iec:white-paper",
             TechnologyReport => "pubid:iec:technology-report",
             SocietalTechnologyTrendReport => "pubid:iec:societal-technology-trend-report",
@@ -161,6 +166,7 @@ impl IecKind {
             TechnicalSpecification,
             PubliclyAvailableSpecification,
             SystemsReferenceDocument,
+            Guide,
             WhitePaper,
             TechnologyReport,
             SocietalTechnologyTrendReport,
@@ -183,6 +189,7 @@ impl IecKind {
             "TS" => Some(TechnicalSpecification),
             "PAS" => Some(PubliclyAvailableSpecification),
             "SRD" => Some(SystemsReferenceDocument),
+            "GUIDE" => Some(Guide),
             "IS" => Some(InternationalStandard),
             // The title-bearing type tokens (the grammar's
             // `title_bearing_type`, verbatim).
@@ -225,6 +232,7 @@ impl IecKind {
             TechnicalSpecification => Some("TS"),
             PubliclyAvailableSpecification => Some("PAS"),
             SystemsReferenceDocument => Some("SRD"),
+            Guide => Some("GUIDE"),
             WhitePaper => Some("White Paper"),
             TechnologyReport => Some("Technology Report"),
             SocietalTechnologyTrendReport => Some("Trend Report"),
@@ -257,6 +265,7 @@ impl IecKind {
             TechnicalSpecification => "ts",
             PubliclyAvailableSpecification => "pas",
             SystemsReferenceDocument => "srd",
+            Guide => "guide",
             WhitePaper => "wp",
             TechnologyReport => "tec",
             TechnologyAndMarketOutlookPaper => "tmop",
@@ -278,6 +287,7 @@ impl IecKind {
             TechnicalSpecification => "ts",
             PubliclyAvailableSpecification => "pas",
             SystemsReferenceDocument => "srd",
+            Guide => "guide",
             WhitePaper => "wp",
             TechnologyReport => "tec",
             SocietalTechnologyTrendReport => "sttr",
@@ -639,6 +649,21 @@ impl IecIdentifier {
     /// The builder cast over a bound hash.
     pub fn build(bound: &Value) -> Result<Self> {
         reject_out_of_scope(bound)?;
+        // The standalone supplement face (`IEC/PAS 62717:2011`,
+        // `CISPR/TR 16-3:2003`): the artifact binds the type token and
+        // the number under the supplement capture names; the reference
+        // promotes them onto the primary document shape
+        // (`standalone_supplement_hash`). The bsi catalogue's adopted
+        // aliases reach this path.
+        let promoted;
+        let bound = if optional_at(bound, "supp_type_with_stage").is_some()
+            && optional_at(bound, "number_with_part").is_none()
+        {
+            promoted = standalone_supplement_bound(bound);
+            &promoted
+        } else {
+            bound
+        };
         let head = build_document(bound)?;
         // The sheet face (the flywheel gap faces): the bound sheet
         // number wraps the designation, and the edition capture rides
@@ -698,12 +723,38 @@ impl IecIdentifier {
             },
             None => inner,
         };
-        Ok(match attached {
+        let result = match attached {
             Some(supplement) => IecIdentifier::Supplement {
                 supplement,
                 base: Box::new(wrapped),
             },
             None => wrapped,
+        };
+        // The second supplement layer (`/AMD1:2018/COR1:2019`, and the
+        // `/AMD1/FRAG1` chain face): the position-scoped `supp2_*`
+        // captures wrap the first-supplement form.
+        Ok(match optional_at(bound, "supp2_type_with_stage") {
+            Some(token) => {
+                let kind =
+                    IecKind::from_supplement_token(token).ok_or_else(|| Error::InvalidHash {
+                        detail: format!("unsupported attached supplement token {token:?}"),
+                    })?;
+                let number = optional_at(bound, "supp2_number_with_part").ok_or(
+                    Error::MissingAttribute {
+                        capture: "supp2_number_with_part",
+                    },
+                )?;
+                IecIdentifier::Supplement {
+                    supplement: IecSupplement {
+                        kind,
+                        number: number.to_string(),
+                        date: optional_at(bound, "supp2_date").map(str::to_string),
+                        edition: optional_at(bound, "supp2_edition").map(str::to_string),
+                    },
+                    base: Box::new(result),
+                }
+            }
+            None => result,
         })
     }
 
@@ -737,6 +788,7 @@ impl IecIdentifier {
             | TechnicalSpecification
             | PubliclyAvailableSpecification
             | SystemsReferenceDocument
+            | Guide
             | WhitePaper
             | TechnologyReport
             | SocietalTechnologyTrendReport
@@ -1631,6 +1683,37 @@ fn build_document(bound: &Value) -> Result<IecDocument> {
         edition: None,
         database: optional_at(bound, "database").is_some(),
     })
+}
+
+/// `standalone_supplement_hash`: a standalone supplement's captures
+/// become the primary document's (`IEC/PAS 62717:2011` → the PAS
+/// document 62717:2011).
+fn standalone_supplement_bound(bound: &Value) -> Value {
+    let mut out = serde_json::Map::new();
+    for key in [
+        "publisher",
+        "copublishers",
+        "type_with_stage_fr",
+        "languages",
+        "all_parts",
+    ] {
+        if let Some(value) = bound.get(key) {
+            out.insert(key.to_string(), value.clone());
+        }
+    }
+    for (wire, primary) in [
+        ("supp_type_with_stage", "type_with_stage"),
+        ("supp_number_with_part", "number_with_part"),
+        ("supp_stage_iteration", "stage_iteration"),
+        ("supp_date", "date"),
+        ("supp_undated_marker", "undated_marker"),
+        ("supp_edition", "edition"),
+    ] {
+        if let Some(value) = bound.get(wire) {
+            out.insert(primary.to_string(), value.clone());
+        }
+    }
+    Value::Object(out)
 }
 
 /// The chain members off the `consolidated_supplements` captures.

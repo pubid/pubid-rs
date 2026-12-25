@@ -29,6 +29,7 @@ pub mod api;
 pub mod artifact;
 pub mod arxiv;
 pub mod bound;
+pub mod bsi;
 pub mod ccsds;
 pub mod cen_cenelec;
 pub mod conformance;
@@ -77,6 +78,7 @@ pub use ansi::AnsiIdentifier;
 pub use api::ApiIdentifier;
 pub use artifact::{doi_artifact, flavor_artifact, load_artifact, VENDORED_FLAVORS};
 pub use arxiv::ArxivIdentifier;
+pub use bsi::{BsiIdentifier, BsiKind, BsiStage};
 pub use ccsds::CcsdsIdentifier;
 pub use cen_cenelec::CenIdentifier;
 pub use conformance::{

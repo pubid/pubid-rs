@@ -323,6 +323,9 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         .unwrap_or_default()
         .trim_end_matches(|c: char| !c.is_alphanumeric() && c != '/');
     let word = word.trim_end_matches('/');
+    // The publisher token before a slash-joined type head (`IEC/TS …`,
+    // `CISPR/TR …`).
+    let head = word.split('/').next().unwrap_or(word);
     match flavor {
         "ietf" => matches!(word, "RFC" | "BCP" | "STD" | "FYI") || upper.starts_with("DRAFT-"),
         "doi" => upper.starts_with("DOI:"),
@@ -339,8 +342,12 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         // The iec flavor keeps the IEC-printed heads; an ISO-printed
         // one belongs to the iso flavor (which parses the joint
         // ISO/IEC faces as copublished ISO documents), so `ISO/IEC`
-        // moved with the iso port.
-        "iec" => word == "IEC",
+        // moved with the iso port. The gem's `Pubid::Iec::PREFIXES`
+        // (its publisher tokens): `IEC` and the CISPR / IECEE / IECEx /
+        // IECQ system heads (a bare `CISPR …` is also a bsi adopted
+        // string; the iec token owns it). The head token carries the
+        // slash-joined type forms (`IEC/TS …`, `CISPR/TR …`).
+        "iec" => matches!(head, "IEC" | "CISPR" | "IECEE" | "IECEX" | "IECQ"),
         // The ISO heads: the bare publisher, every `ISO/…` type or
         // copublisher head (`ISO/IEC`, `ISO/TS`, `ISO/R`), and the
         // workshop agreement's publisher-less head.
@@ -426,6 +433,40 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
                 | "NWIRP"
                 | "RB"
         ),
+        // The CEN/CENELEC heads (the gem's `Pubid::CenCenelec::PREFIXES`):
+        // the European Norm and the CEN publishers and forms, with their
+        // slash-joined type heads (`CEN/TS …`, `CLC/TR …`). A bare `EN …`
+        // is also a bsi adopted string (the bsi grammar accepts the
+        // adopted body on its own), so the CEN token owns it.
+        "cen_cenelec" => {
+            matches!(
+                head,
+                "EN" | "CEN" | "CLC" | "CENELEC" | "CWA" | "HD" | "ES" | "CR" | "ENV"
+            )
+        }
+        // The BSI heads (the gem's `Pubid::Bsi::PREFIXES`): the publisher
+        // tokens, the native series/type tokens that begin a reference
+        // and the national-annex (`NA`, `NA+A1:2015 to …`), standalone
+        // amendment (`AMD 11015`) and `DISC PD …` heads. The aerospace
+        // single-letter prefixes stay out (ambiguous); the bare adopted
+        // forms (`ISO…`, `EN…`) route to their own SDOs.
+        "bsi" => {
+            matches!(
+                word,
+                "BS" | "BSI"
+                    | "DD"
+                    | "PD"
+                    | "PAS"
+                    | "NA"
+                    | "TS"
+                    | "HB"
+                    | "PP"
+                    | "BIP"
+                    | "EP"
+                    | "AMD"
+                    | "DISC"
+            ) || word.starts_with("NA+")
+        }
         _ => false,
     }
 }

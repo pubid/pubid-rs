@@ -28,11 +28,13 @@ use yaml_rust2::{Yaml, YamlLoader};
 
 /// The flavors whose corpus rows feed the dataset: the ported flavors
 /// whose testsuite rows attest the `relations` wire key (the
-/// document-graph round freezes — bsi and csa attest rows too, but
-/// no flavor is ported here, so their rows can never key a chain
-/// lookup and stay out of scope). `iso` joined the scope with its
-/// port: its amendments state `amends` toward their base.
-const FLAVORS: [&str; 5] = ["cen_cenelec", "evs", "gost", "iec", "iso"];
+/// document-graph round freezes — csa attests rows too, but no flavor
+/// is ported here, so its rows can never key a chain lookup and stay
+/// out of scope). `iso` joined the scope with its port: its amendments
+/// state `amends` toward their base. `bsi` joined with its port too:
+/// its consolidated bundles state `consolidates` toward their first
+/// member.
+const FLAVORS: [&str; 6] = ["cen_cenelec", "evs", "gost", "iec", "iso", "bsi"];
 
 fn main() {
     let mut args = std::env::args().skip(1);

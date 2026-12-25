@@ -777,7 +777,7 @@ fn build_base_document(bound: &Value) -> Result<CenIdentifier> {
         let mut identifier = adopted_fields(bound)?;
         identifier.adopted = Some(parse_adopted_string(
             optional_at(bound, "adopted_string").expect("checked above"),
-        ));
+        )?);
         return Ok(identifier);
     }
 
@@ -802,7 +802,7 @@ fn build_base_document(bound: &Value) -> Result<CenIdentifier> {
                     } else {
                         format!("IEC {number}:{year}")
                     };
-                    let adopted = parse_adopted_string(&reference);
+                    let adopted = parse_adopted_string(&reference)?;
                     return Ok(CenIdentifier {
                         adopted: Some(adopted),
                         implicit_adoption: crate::relation::EqualityIgnored(true),
@@ -1074,7 +1074,7 @@ fn empty_identifier(kind: CenKind) -> CenIdentifier {
 /// The adopted-string cast: origin token → the bounded ISO/IEC faces.
 /// Unknown origins stay foreign references (rendered from their
 /// captured text).
-fn parse_adopted_string(raw: &str) -> CenAdopted {
+fn parse_adopted_string(raw: &str) -> Result<CenAdopted> {
     let raw = raw.trim();
     let (iso_like, copublishers, rest) = if let Some(rest) = raw.strip_prefix("ISO/TS") {
         (IsoLike::TechnicalSpecification, Vec::new(), rest)
@@ -1084,10 +1084,28 @@ fn parse_adopted_string(raw: &str) -> CenAdopted {
         (IsoLike::International, vec!["IEC".to_string()], rest)
     } else if let Some(rest) = raw.strip_prefix("ISO") {
         (IsoLike::International, Vec::new(), rest)
+    } else if let Some(rest) = raw.strip_prefix("IEC/TS") {
+        (IsoLike::IecTechnicalSpecification, Vec::new(), rest)
+    } else if let Some(rest) = raw.strip_prefix("IEC/TR") {
+        (IsoLike::IecTechnicalReport, Vec::new(), rest)
+    } else if let Some(rest) = raw.strip_prefix("IEC/PAS") {
+        (IsoLike::IecPubliclyAvailableSpecification, Vec::new(), rest)
+    } else if let Some(rest) = raw.strip_prefix("IEC/SRD") {
+        (IsoLike::IecSystemsReferenceDocument, Vec::new(), rest)
+    } else if let Some(rest) = raw.strip_prefix("IEC TS") {
+        (IsoLike::IecTechnicalSpecification, Vec::new(), rest)
+    } else if let Some(rest) = raw.strip_prefix("IEC TR") {
+        (IsoLike::IecTechnicalReport, Vec::new(), rest)
+    } else if let Some(rest) = raw.strip_prefix("IEC PAS") {
+        (IsoLike::IecPubliclyAvailableSpecification, Vec::new(), rest)
+    } else if let Some(rest) = raw.strip_prefix("IEC SRD") {
+        (IsoLike::IecSystemsReferenceDocument, Vec::new(), rest)
+    } else if let Some(rest) = raw.strip_prefix("IEC GUIDE") {
+        (IsoLike::IecGuide, Vec::new(), rest)
     } else if let Some(rest) = raw.strip_prefix("IEC") {
         (IsoLike::Iec, Vec::new(), rest)
     } else {
-        return CenAdopted::Foreign(raw.to_string());
+        return Ok(CenAdopted::Foreign(raw.to_string()));
     };
     let rest = rest.trim_start();
     // The ISO amendment tail (`/Amd 1:2016`) nests under its base.
@@ -1116,7 +1134,7 @@ fn parse_adopted_string(raw: &str) -> CenAdopted {
                     .to_hash()]),
                 );
                 hash.insert("base".into(), Value::Object(base_hash));
-                return CenAdopted::Hash(Value::Object(hash));
+                return Ok(CenAdopted::Hash(Value::Object(hash)));
             }
         }
     }
@@ -1129,9 +1147,15 @@ fn parse_adopted_string(raw: &str) -> CenAdopted {
                     Value::Array(copublishers.iter().map(|c| c.clone().into()).collect()),
                 );
             }
-            CenAdopted::Hash(Value::Object(hash))
+            Ok(CenAdopted::Hash(Value::Object(hash)))
         }
-        None => CenAdopted::Foreign(raw.to_string()),
+        // The adopted string names an ISO/IEC document the bounded cast
+        // cannot read (`ISO/TS 19166:2025 - TC`): the reference's foreign
+        // parser raises, so the parse rejects rather than keeping a
+        // foreign reference.
+        None => Err(Error::InvalidHash {
+            detail: format!("adopted string {raw:?} does not read as an ISO/IEC identifier"),
+        }),
     }
 }
 
@@ -1141,6 +1165,11 @@ enum IsoLike {
     TechnicalSpecification,
     TechnicalReport,
     Iec,
+    IecTechnicalSpecification,
+    IecTechnicalReport,
+    IecPubliclyAvailableSpecification,
+    IecSystemsReferenceDocument,
+    IecGuide,
 }
 
 impl IsoLike {
@@ -1150,6 +1179,13 @@ impl IsoLike {
             IsoLike::TechnicalSpecification => "pubid:iso:technical-specification",
             IsoLike::TechnicalReport => "pubid:iso:technical-report",
             IsoLike::Iec => "pubid:iec:international-standard",
+            IsoLike::IecTechnicalSpecification => "pubid:iec:technical-specification",
+            IsoLike::IecTechnicalReport => "pubid:iec:technical-report",
+            IsoLike::IecPubliclyAvailableSpecification => {
+                "pubid:iec:publicly-available-specification"
+            }
+            IsoLike::IecSystemsReferenceDocument => "pubid:iec:systems-reference-document",
+            IsoLike::IecGuide => "pubid:iec:guide",
         }
     }
 }
@@ -1174,6 +1210,21 @@ fn number_part_year(rest: &str) -> Option<serde_json::Map<String, Value>> {
         hash.insert("subpart".into(), subpart.into());
     }
     if let Some(year) = year {
+        // The year must be a digit run (`YYYY`, any length — the fuzz
+        // input `ISO 15:3248016/Amd eue-04` parses) or a `YYYY-MM`
+        // month form: the reference's ISO parser rejects anything else
+        // (`ISO/TS 19166:2025 - TC`), so the bounded cast rejects it too.
+        let plain_year = !year.is_empty() && year.chars().all(|c| c.is_ascii_digit());
+        let year_month = {
+            let (head, tail) = year.split_once('-').unwrap_or(("", ""));
+            !head.is_empty()
+                && head.chars().all(|c| c.is_ascii_digit())
+                && tail.len() == 2
+                && tail.chars().all(|c| c.is_ascii_digit())
+        };
+        if !plain_year && !year_month {
+            return None;
+        }
         hash.insert("year".into(), year.into());
     }
     Some(hash)
@@ -1402,20 +1453,50 @@ fn render_iso_iec_hash(hash: &Value) -> String {
             None => format!("{base}/Amd {number}"),
         };
     }
+    // The adopted IEC supplement faces a bsi catalogue row embeds
+    // (the bsi port's corpus): the amendment chain and the fragment
+    // identifier.
+    if type_tag == "pubid:iec:amendment" {
+        let base = hash
+            .get("base")
+            .map(render_iso_iec_hash)
+            .unwrap_or_default();
+        let number = optional_hash_str(hash, "number").unwrap_or("");
+        return match optional_hash_str(hash, "year") {
+            Some(year) => format!("{base}/AMD{number}:{year}"),
+            None => format!("{base}/AMD{number}"),
+        };
+    }
+    if type_tag == "pubid:iec:fragment-identifier" {
+        let base = hash
+            .get("base")
+            .map(render_iso_iec_hash)
+            .unwrap_or_default();
+        let number = optional_hash_str(hash, "fragment_number").unwrap_or("");
+        return format!("{base}/FRAG{number}");
+    }
     let mut head = match type_tag {
         "pubid:iso:technical-specification" => "ISO/TS".to_string(),
         "pubid:iso:technical-report" => "ISO/TR".to_string(),
-        "pubid:iec:international-standard" => "IEC".to_string(),
+        "pubid:iso:international-standardized-profile" => {
+            let mut head = "ISO".to_string();
+            append_copublishers(&mut head, hash);
+            head.push_str(" ISP");
+            head
+        }
+        "pubid:iec:technical-specification" => "IEC TS".to_string(),
+        "pubid:iec:technical-report" => "IEC TR".to_string(),
+        "pubid:iec:publicly-available-specification" => "IEC PAS".to_string(),
+        "pubid:iec:systems-reference-document" => "IEC SRD".to_string(),
+        "pubid:iec:guide" => "IEC GUIDE".to_string(),
+        "pubid:iec:international-standard" => {
+            let mut head = "IEC".to_string();
+            append_copublishers(&mut head, hash);
+            head
+        }
         _ => {
             let mut head = "ISO".to_string();
-            if let Some(copublishers) = hash.get("copublishers").and_then(Value::as_array) {
-                for copublisher in copublishers {
-                    if let Some(body) = copublisher.as_str() {
-                        head.push('/');
-                        head.push_str(body);
-                    }
-                }
-            }
+            append_copublishers(&mut head, hash);
             head
         }
     };
@@ -1424,7 +1505,19 @@ fn render_iso_iec_hash(hash: &Value) -> String {
     head
 }
 
-/// `number[-part][-subpart][:year]` off an adopted hash.
+/// The `/COPUBLISHER` segments of an adopted hash (`ISO/IEC`, `IEC/IEEE`).
+fn append_copublishers(head: &mut String, hash: &Value) {
+    if let Some(copublishers) = hash.get("copublishers").and_then(Value::as_array) {
+        for copublisher in copublishers {
+            if let Some(body) = copublisher.as_str() {
+                head.push('/');
+                head.push_str(body);
+            }
+        }
+    }
+}
+
+/// `number[-part][-subpart][:year[-month]]` off an adopted hash.
 fn identity_face(hash: &Value) -> String {
     let mut face = String::new();
     face.push_str(optional_hash_str(hash, "number").unwrap_or(""));
@@ -1437,6 +1530,10 @@ fn identity_face(hash: &Value) -> String {
     if let Some(year) = optional_hash_str(hash, "year") {
         face.push(':');
         face.push_str(year);
+        if let Some(month) = optional_hash_str(hash, "month") {
+            face.push('-');
+            face.push_str(month);
+        }
     }
     face
 }
