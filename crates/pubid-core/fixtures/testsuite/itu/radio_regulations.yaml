@@ -1,0 +1,30 @@
+---
+- id: itu.radio_regulations.1385
+  identifier:
+    _type: pubid:itu:radio-regulations
+    sector: R
+    series: RR
+  representations:
+    human: ITU-R RR
+    urn: urn:itu:r:RR
+  style: v3
+- id: itu.radio_regulations.1386
+  identifier:
+    _type: pubid:itu:radio-regulations
+    sector: R
+    series: RR
+    year: '2016'
+  representations:
+    human: ITU-R RR (2016)
+    urn: urn:itu:r:RR:2016
+  style: v3
+- id: itu.radio_regulations.1387
+  identifier:
+    _type: pubid:itu:radio-regulations
+    sector: R
+    series: RR
+    year: '2020'
+  representations:
+    human: ITU-R RR (2020)
+    urn: urn:itu:r:RR:2020
+  style: v3

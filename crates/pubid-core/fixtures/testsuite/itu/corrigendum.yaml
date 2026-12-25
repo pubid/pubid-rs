@@ -1,0 +1,2817 @@
+---
+- id: itu.corrigendum.2312
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2001'
+    month: '03'
+    base:
+      _type: pubid:itu:annex-of-recommendation
+      number: B
+      year: '1996'
+      base:
+        _type: pubid:itu:recommendation
+        sector: T
+        series: G
+        number: '729'
+  representations:
+    human: ITU-T G.729 Annex B (1996) Cor. 3 (03/2001)
+    urn: urn:itu:t:G.729:annex:b:1996:3:03/2001
+  style: v3
+- id: itu.corrigendum.2314
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2001'
+    month: '03'
+    base:
+      _type: pubid:itu:annex-of-recommendation
+      number: C+
+      year: '2000'
+      base:
+        _type: pubid:itu:recommendation
+        sector: T
+        series: G
+        number: '729'
+  representations:
+    human: ITU-T G.729 Annex C+ (2000) Cor. 1 (03/2001)
+    urn: urn:itu:t:G.729:annex:c+:2000:1:03/2001
+  style: v3
+- id: itu.corrigendum.2320
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1998'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: H
+      number: '222'
+      subseries: '0'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T H.222.0 (1995) Technical Cor. 1 (02/1998)
+    urn: urn:itu:t:H.222.0:1995:1:02/1998
+  style: v3
+- id: itu.corrigendum.2321
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2001'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: H
+      number: '222'
+      subseries: '0'
+      year: '2000'
+    technical: true
+  representations:
+    human: ITU-T H.222.0 (2000) Technical Cor. 1 (03/2001)
+    urn: urn:itu:t:H.222.0:2000:1:03/2001
+  style: v3
+- id: itu.corrigendum.2322
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2002'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: H
+      number: '222'
+      subseries: '0'
+      year: '2000'
+    technical: true
+  representations:
+    human: ITU-T H.222.0 (2000) Technical Cor. 2 (03/2002)
+    urn: urn:itu:t:H.222.0:2000:2:03/2002
+  style: v3
+- id: itu.corrigendum.2323
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2005'
+    month: '01'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: H
+      number: '222'
+      subseries: '0'
+      year: '2000'
+    technical: true
+  representations:
+    human: ITU-T H.222.0 (2000) Technical Cor. 3 (01/2005)
+    urn: urn:itu:t:H.222.0:2000:3:01/2005
+  style: v3
+- id: itu.corrigendum.2324
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '4'
+    year: '2005'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: H
+      number: '222'
+      subseries: '0'
+      year: '2000'
+    technical: true
+  representations:
+    human: ITU-T H.222.0 (2000) Technical Cor. 4 (09/2005)
+    urn: urn:itu:t:H.222.0:2000:4:09/2005
+  style: v3
+- id: itu.corrigendum.2326
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1996'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: H
+      number: '262'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T H.262 (1995) Technical Cor. 1 (11/1996)
+    urn: urn:itu:t:H.262:1995:1:11/1996
+  style: v3
+- id: itu.corrigendum.2327
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1996'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: H
+      number: '262'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T H.262 (1995) Technical Cor. 2 (11/1996)
+    urn: urn:itu:t:H.262:1995:2:11/1996
+  style: v3
+- id: itu.corrigendum.2328
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2000'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: H
+      number: '262'
+      year: '2000'
+    technical: true
+  representations:
+    human: ITU-T H.262 (2000) Technical Cor. 1 (11/2000)
+    urn: urn:itu:t:H.262:2000:1:11/2000
+  style: v3
+- id: itu.corrigendum.2329
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2006'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: H
+      number: '262'
+      year: '2000'
+    technical: true
+  representations:
+    human: ITU-T H.262 (2000) Technical Cor. 2 (05/2006)
+    urn: urn:itu:t:H.262:2000:2:05/2006
+  style: v3
+- id: itu.corrigendum.2502
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2021'
+    month: '04'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: SEC
+      number: QKD
+      series_dash: true
+      year: '2020'
+  representations:
+    human: ITU-T SEC-QKD (2020) Cor. 1 (04/2021)
+    urn: urn:itu:t:SEC-QKD:2020:1:04/2021
+  style: v3
+- id: itu.corrigendum.2508
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1997'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: T
+      number: '411'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T T.411 (1993) Technical Cor. 1 (10/1997)
+    urn: urn:itu:t:T.411:1993:1:10/1997
+  style: v3
+- id: itu.corrigendum.2509
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1997'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: T
+      number: '412'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T T.412 (1993) Technical Cor. 1 (10/1997)
+    urn: urn:itu:t:T.412:1993:1:10/1997
+  style: v3
+- id: itu.corrigendum.2510
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1997'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: T
+      number: '412'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T T.412 (1993) Technical Cor. 2 (10/1997)
+    urn: urn:itu:t:T.412:1993:2:10/1997
+  style: v3
+- id: itu.corrigendum.2511
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1997'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: T
+      number: '414'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T T.414 (1993) Technical Cor. 1 (10/1997)
+    urn: urn:itu:t:T.414:1993:1:10/1997
+  style: v3
+- id: itu.corrigendum.2512
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1997'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: T
+      number: '414'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T T.414 (1993) Technical Cor. 2 (10/1997)
+    urn: urn:itu:t:T.414:1993:2:10/1997
+  style: v3
+- id: itu.corrigendum.2513
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1997'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: T
+      number: '415'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T T.415 (1993) Technical Cor. 1 (10/1997)
+    urn: urn:itu:t:T.415:1993:1:10/1997
+  style: v3
+- id: itu.corrigendum.2514
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1997'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: T
+      number: '415'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T T.415 (1993) Technical Cor. 2 (10/1997)
+    urn: urn:itu:t:T.415:1993:2:10/1997
+  style: v3
+- id: itu.corrigendum.2515
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1997'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: T
+      number: '416'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T T.416 (1993) Technical Cor. 1 (10/1997)
+    urn: urn:itu:t:T.416:1993:1:10/1997
+  style: v3
+- id: itu.corrigendum.2516
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1997'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: T
+      number: '417'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T T.417 (1993) Technical Cor. 1 (10/1997)
+    urn: urn:itu:t:T.417:1993:1:10/1997
+  style: v3
+- id: itu.corrigendum.2522
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1995'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: T
+      number: '82'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T T.82 (1993) Technical Cor. 1 (03/1995)
+    urn: urn:itu:t:T.82:1993:1:03/1995
+  style: v3
+- id: itu.corrigendum.2523
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2001'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: T
+      number: '82'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T T.82 (1993) Technical Cor. 2 (03/2001)
+    urn: urn:itu:t:T.82:1993:2:03/2001
+  style: v3
+- id: itu.corrigendum.2577
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2000'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '215'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.215 (1995) Technical Cor. 1 (03/2000)
+    urn: urn:itu:t:X.215:1995:1:03/2000
+  style: v3
+- id: itu.corrigendum.2581
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2000'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '225'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.225 (1995) Technical Cor. 1 (03/2000)
+    urn: urn:itu:t:X.225:1995:1:03/2000
+  style: v3
+- id: itu.corrigendum.2584
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2015'
+    month: '07'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '227'
+      series_suffix: bis
+      series_suffix_spaced: true
+      year: '1998'
+  representations:
+    human: ITU-T X.227 bis (1998) Cor. 1 (07/2015)
+    urn: urn:itu:t:X.227bis:1998:1:07/2015
+  style: v3
+- id: itu.corrigendum.2585
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    slash_joined: true
+    year: '1999'
+    month: '06'
+    base:
+      _type: pubid:itu:amendment
+      number: '1'
+      base:
+        _type: pubid:itu:recommendation
+        sector: T
+        series: X
+        number: '237'
+        year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.237 (1995) Amd. 1/Technical Cor. 1 (06/1999)
+    urn: urn:itu:t:X.237:1:06/1999
+  style: v3
+- id: itu.corrigendum.2588
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1997'
+    month: '08'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '402'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.402 (1995) Technical Cor. 1 (08/1997)
+    urn: urn:itu:t:X.402:1995:1:08/1997
+  style: v3
+- id: itu.corrigendum.2589
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1997'
+    month: '08'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '411'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.411 (1995) Technical Cor. 1 (08/1997)
+    urn: urn:itu:t:X.411:1995:1:08/1997
+  style: v3
+- id: itu.corrigendum.2590
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1997'
+    month: '12'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '411'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.411 (1995) Technical Cor. 2 (12/1997)
+    urn: urn:itu:t:X.411:1995:2:12/1997
+  style: v3
+- id: itu.corrigendum.2591
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '1998'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '411'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.411 (1995) Technical Cor. 3 (09/1998)
+    urn: urn:itu:t:X.411:1995:3:09/1998
+  style: v3
+- id: itu.corrigendum.2592
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1997'
+    month: '08'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '413'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.413 (1995) Technical Cor. 1 (08/1997)
+    urn: urn:itu:t:X.413:1995:1:08/1997
+  style: v3
+- id: itu.corrigendum.2593
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1997'
+    month: '12'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '413'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.413 (1995) Technical Cor. 2 (12/1997)
+    urn: urn:itu:t:X.413:1995:2:12/1997
+  style: v3
+- id: itu.corrigendum.2594
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '1998'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '413'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.413 (1995) Technical Cor. 3 (09/1998)
+    urn: urn:itu:t:X.413:1995:3:09/1998
+  style: v3
+- id: itu.corrigendum.2595
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1997'
+    month: '08'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '419'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.419 (1995) Technical Cor. 1 (08/1997)
+    urn: urn:itu:t:X.419:1995:1:08/1997
+  style: v3
+- id: itu.corrigendum.2596
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1997'
+    month: '08'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '420'
+      year: '1996'
+    technical: true
+  representations:
+    human: ITU-T X.420 (1996) Technical Cor. 1 (08/1997)
+    urn: urn:itu:t:X.420:1996:1:08/1997
+  style: v3
+- id: itu.corrigendum.2597
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1997'
+    month: '12'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '420'
+      year: '1996'
+    technical: true
+  representations:
+    human: ITU-T X.420 (1996) Technical Cor. 2 (12/1997)
+    urn: urn:itu:t:X.420:1996:2:12/1997
+  style: v3
+- id: itu.corrigendum.2598
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '1998'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '420'
+      year: '1996'
+    technical: true
+  representations:
+    human: ITU-T X.420 (1996) Technical Cor. 3 (09/1998)
+    urn: urn:itu:t:X.420:1996:3:09/1998
+  style: v3
+- id: itu.corrigendum.2602
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2000'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '501'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.501 (1997) Technical Cor. 1 (03/2000)
+    urn: urn:itu:t:X.501:1997:1:03/2000
+  style: v3
+- id: itu.corrigendum.2603
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2001'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '501'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.501 (1997) Technical Cor. 2 (02/2001)
+    urn: urn:itu:t:X.501:1997:2:02/2001
+  style: v3
+- id: itu.corrigendum.2604
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2005'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '501'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.501 (1997) Technical Cor. 3 (05/2005)
+    urn: urn:itu:t:X.501:1997:3:05/2005
+  style: v3
+- id: itu.corrigendum.2605
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2005'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '501'
+      year: '2001'
+    technical: true
+  representations:
+    human: ITU-T X.501 (2001) Technical Cor. 1 (05/2005)
+    urn: urn:itu:t:X.501:2001:1:05/2005
+  style: v3
+- id: itu.corrigendum.2606
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2005'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '501'
+      year: '2001'
+    technical: true
+  representations:
+    human: ITU-T X.501 (2001) Technical Cor. 2 (11/2005)
+    urn: urn:itu:t:X.501:2001:2:11/2005
+  style: v3
+- id: itu.corrigendum.2607
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2000'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '509'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.509 (1997) Technical Cor. 1 (03/2000)
+    urn: urn:itu:t:X.509:1997:1:03/2000
+  style: v3
+- id: itu.corrigendum.2608
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2001'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '509'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.509 (1997) Technical Cor. 2 (02/2001)
+    urn: urn:itu:t:X.509:1997:2:02/2001
+  style: v3
+- id: itu.corrigendum.2609
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2001'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '509'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.509 (1997) Technical Cor. 3 (10/2001)
+    urn: urn:itu:t:X.509:1997:3:10/2001
+  style: v3
+- id: itu.corrigendum.2610
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '4'
+    year: '2002'
+    month: '04'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '509'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.509 (1997) Technical Cor. 4 (04/2002)
+    urn: urn:itu:t:X.509:1997:4:04/2002
+  style: v3
+- id: itu.corrigendum.2611
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '5'
+    year: '2003'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '509'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.509 (1997) Technical Cor. 5 (02/2003)
+    urn: urn:itu:t:X.509:1997:5:02/2003
+  style: v3
+- id: itu.corrigendum.2612
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '6'
+    year: '2004'
+    month: '04'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '509'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.509 (1997) Technical Cor. 6 (04/2004)
+    urn: urn:itu:t:X.509:1997:6:04/2004
+  style: v3
+- id: itu.corrigendum.2613
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2001'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '509'
+      year: '2000'
+    technical: true
+  representations:
+    human: ITU-T X.509 (2000) Technical Cor. 1 (10/2001)
+    urn: urn:itu:t:X.509:2000:1:10/2001
+  style: v3
+- id: itu.corrigendum.2614
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2002'
+    month: '04'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '509'
+      year: '2000'
+    technical: true
+  representations:
+    human: ITU-T X.509 (2000) Technical Cor. 2 (04/2002)
+    urn: urn:itu:t:X.509:2000:2:04/2002
+  style: v3
+- id: itu.corrigendum.2615
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2003'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '509'
+      year: '2000'
+    technical: true
+  representations:
+    human: ITU-T X.509 (2000) Technical Cor. 3 (02/2003)
+    urn: urn:itu:t:X.509:2000:3:02/2003
+  style: v3
+- id: itu.corrigendum.2616
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2004'
+    month: '04'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '509'
+      year: '2000'
+    technical: true
+  representations:
+    human: ITU-T X.509 (2000) Technical Cor. 3 (04/2004)
+    urn: urn:itu:t:X.509:2000:3:04/2004
+  style: v3
+- id: itu.corrigendum.2617
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '4'
+    year: '2007'
+    month: '01'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '509'
+      year: '2000'
+    technical: true
+  representations:
+    human: ITU-T X.509 (2000) Technical Cor. 4 (01/2007)
+    urn: urn:itu:t:X.509:2000:4:01/2007
+  style: v3
+- id: itu.corrigendum.2621
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2000'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '511'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.511 (1997) Technical Cor. 1 (03/2000)
+    urn: urn:itu:t:X.511:1997:1:03/2000
+  style: v3
+- id: itu.corrigendum.2622
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2001'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '511'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.511 (1997) Technical Cor. 2 (02/2001)
+    urn: urn:itu:t:X.511:1997:2:02/2001
+  style: v3
+- id: itu.corrigendum.2623
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2005'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '511'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.511 (1997) Technical Cor. 3 (05/2005)
+    urn: urn:itu:t:X.511:1997:3:05/2005
+  style: v3
+- id: itu.corrigendum.2624
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2005'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '511'
+      year: '2001'
+    technical: true
+  representations:
+    human: ITU-T X.511 (2001) Technical Cor. 1 (05/2005)
+    urn: urn:itu:t:X.511:2001:1:05/2005
+  style: v3
+- id: itu.corrigendum.2625
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2005'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '511'
+      year: '2001'
+    technical: true
+  representations:
+    human: ITU-T X.511 (2001) Technical Cor. 2 (11/2005)
+    urn: urn:itu:t:X.511:2001:2:11/2005
+  style: v3
+- id: itu.corrigendum.2626
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2000'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '518'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.518 (1997) Technical Cor. 1 (03/2000)
+    urn: urn:itu:t:X.518:1997:1:03/2000
+  style: v3
+- id: itu.corrigendum.2627
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2001'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '518'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.518 (1997) Technical Cor. 2 (02/2001)
+    urn: urn:itu:t:X.518:1997:2:02/2001
+  style: v3
+- id: itu.corrigendum.2628
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2005'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '518'
+      year: '2001'
+    technical: true
+  representations:
+    human: ITU-T X.518 (2001) Technical Cor. 1 (05/2005)
+    urn: urn:itu:t:X.518:2001:1:05/2005
+  style: v3
+- id: itu.corrigendum.2629
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2000'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '519'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.519 (1997) Technical Cor. 1 (03/2000)
+    urn: urn:itu:t:X.519:1997:1:03/2000
+  style: v3
+- id: itu.corrigendum.2630
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2001'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '519'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.519 (1997) Technical Cor. 2 (02/2001)
+    urn: urn:itu:t:X.519:1997:2:02/2001
+  style: v3
+- id: itu.corrigendum.2631
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2000'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '520'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.520 (1997) Technical Cor. 1 (03/2000)
+    urn: urn:itu:t:X.520:1997:1:03/2000
+  style: v3
+- id: itu.corrigendum.2632
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2001'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '520'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.520 (1997) Technical Cor. 2 (02/2001)
+    urn: urn:itu:t:X.520:1997:2:02/2001
+  style: v3
+- id: itu.corrigendum.2633
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2002'
+    month: '04'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '520'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.520 (1997) Technical Cor. 3 (04/2002)
+    urn: urn:itu:t:X.520:1997:3:04/2002
+  style: v3
+- id: itu.corrigendum.2634
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2002'
+    month: '04'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '520'
+      year: '2001'
+    technical: true
+  representations:
+    human: ITU-T X.520 (2001) Technical Cor. 1 (04/2002)
+    urn: urn:itu:t:X.520:2001:1:04/2002
+  style: v3
+- id: itu.corrigendum.2635
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2005'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '520'
+      year: '2001'
+    technical: true
+  representations:
+    human: ITU-T X.520 (2001) Technical Cor. 2 (11/2005)
+    urn: urn:itu:t:X.520:2001:2:11/2005
+  style: v3
+- id: itu.corrigendum.2636
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2001'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '521'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.521 (1997) Technical Cor. 1 (02/2001)
+    urn: urn:itu:t:X.521:1997:1:02/2001
+  style: v3
+- id: itu.corrigendum.2637
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2000'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '525'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.525 (1997) Technical Cor. 1 (03/2000)
+    urn: urn:itu:t:X.525:1997:1:03/2000
+  style: v3
+- id: itu.corrigendum.2638
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2001'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '525'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.525 (1997) Technical Cor. 2 (02/2001)
+    urn: urn:itu:t:X.525:1997:2:02/2001
+  style: v3
+- id: itu.corrigendum.2639
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2001'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '530'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.530 (1997) Technical Cor. 1 (02/2001)
+    urn: urn:itu:t:X.530:1997:1:02/2001
+  style: v3
+- id: itu.corrigendum.2642
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    slash_joined: true
+    year: '1997'
+    month: '12'
+    base:
+      _type: pubid:itu:amendment
+      number: '1'
+      base:
+        _type: pubid:itu:recommendation
+        sector: T
+        series: X
+        number: '680'
+        year: '1994'
+    technical: true
+  representations:
+    human: ITU-T X.680 (1994) Amd. 1/Technical Cor. 1 (12/1997)
+    urn: urn:itu:t:X.680:1:12/1997
+  style: v3
+- id: itu.corrigendum.2643
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1995'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '680'
+      year: '1994'
+    technical: true
+  representations:
+    human: ITU-T X.680 (1994) Technical Cor. 1 (11/1995)
+    urn: urn:itu:t:X.680:1994:1:11/1995
+  style: v3
+- id: itu.corrigendum.2644
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1997'
+    month: '12'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '680'
+      year: '1994'
+    technical: true
+  representations:
+    human: ITU-T X.680 (1994) Technical Cor. 2 (12/1997)
+    urn: urn:itu:t:X.680:1994:2:12/1997
+  style: v3
+- id: itu.corrigendum.2645
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1999'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '680'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.680 (1997) Technical Cor. 1 (06/1999)
+    urn: urn:itu:t:X.680:1997:1:06/1999
+  style: v3
+- id: itu.corrigendum.2646
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2000'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '680'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.680 (1997) Technical Cor. 2 (03/2000)
+    urn: urn:itu:t:X.680:1997:2:03/2000
+  style: v3
+- id: itu.corrigendum.2647
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2001'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '680'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.680 (1997) Technical Cor. 3 (02/2001)
+    urn: urn:itu:t:X.680:1997:3:02/2001
+  style: v3
+- id: itu.corrigendum.2648
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '4'
+    year: '2001'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '680'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.680 (1997) Technical Cor. 4 (03/2001)
+    urn: urn:itu:t:X.680:1997:4:03/2001
+  style: v3
+- id: itu.corrigendum.2649
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2005'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '680'
+      year: '2002'
+    technical: true
+  representations:
+    human: ITU-T X.680 (2002) Technical Cor. 1 (05/2005)
+    urn: urn:itu:t:X.680:2002:1:05/2005
+  style: v3
+- id: itu.corrigendum.2650
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1999'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '681'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.681 (1997) Technical Cor. 1 (06/1999)
+    urn: urn:itu:t:X.681:1997:1:06/1999
+  style: v3
+- id: itu.corrigendum.2651
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2006'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '681'
+      year: '2002'
+    technical: true
+  representations:
+    human: ITU-T X.681 (2002) Technical Cor. 1 (06/2006)
+    urn: urn:itu:t:X.681:2002:1:06/2006
+  style: v3
+- id: itu.corrigendum.2652
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2007'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '681'
+      year: '2002'
+    technical: true
+  representations:
+    human: ITU-T X.681 (2002) Technical Cor. 2 (05/2007)
+    urn: urn:itu:t:X.681:2002:2:05/2007
+  style: v3
+- id: itu.corrigendum.2653
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2000'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '682'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.682 (1997) Technical Cor. 1 (03/2000)
+    urn: urn:itu:t:X.682:1997:1:03/2000
+  style: v3
+- id: itu.corrigendum.2654
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2001'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '682'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.682 (1997) Technical Cor. 2 (02/2001)
+    urn: urn:itu:t:X.682:1997:2:02/2001
+  style: v3
+- id: itu.corrigendum.2655
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2001'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '682'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.682 (1997) Technical Cor. 3 (03/2001)
+    urn: urn:itu:t:X.682:1997:3:03/2001
+  style: v3
+- id: itu.corrigendum.2656
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2007'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '683'
+      year: '2002'
+    technical: true
+  representations:
+    human: ITU-T X.683 (2002) Technical Cor. 1 (05/2007)
+    urn: urn:itu:t:X.683:2002:1:05/2007
+  style: v3
+- id: itu.corrigendum.2657
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1995'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '690'
+      year: '1994'
+    technical: true
+  representations:
+    human: ITU-T X.690 (1994) Technical Cor. 1 (11/1995)
+    urn: urn:itu:t:X.690:1994:1:11/1995
+  style: v3
+- id: itu.corrigendum.2658
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1997'
+    month: '12'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '690'
+      year: '1994'
+    technical: true
+  representations:
+    human: ITU-T X.690 (1994) Technical Cor. 2 (12/1997)
+    urn: urn:itu:t:X.690:1994:2:12/1997
+  style: v3
+- id: itu.corrigendum.2659
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '1997'
+    month: '12'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '690'
+      year: '1994'
+    technical: true
+  representations:
+    human: ITU-T X.690 (1994) Technical Cor. 3 (12/1997)
+    urn: urn:itu:t:X.690:1994:3:12/1997
+  style: v3
+- id: itu.corrigendum.2660
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1999'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '690'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.690 (1997) Technical Cor. 1 (06/1999)
+    urn: urn:itu:t:X.690:1997:1:06/1999
+  style: v3
+- id: itu.corrigendum.2661
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2001'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '690'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.690 (1997) Technical Cor. 2 (02/2001)
+    urn: urn:itu:t:X.690:1997:2:02/2001
+  style: v3
+- id: itu.corrigendum.2662
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2007'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '690'
+      year: '2002'
+    technical: true
+  representations:
+    human: ITU-T X.690 (2002) Technical Cor. 1 (05/2007)
+    urn: urn:itu:t:X.690:2002:1:05/2007
+  style: v3
+- id: itu.corrigendum.2663
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1997'
+    month: '12'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '691'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.691 (1995) Technical Cor. 1 (12/1997)
+    urn: urn:itu:t:X.691:1995:1:12/1997
+  style: v3
+- id: itu.corrigendum.2664
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1997'
+    month: '12'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '691'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.691 (1995) Technical Cor. 2 (12/1997)
+    urn: urn:itu:t:X.691:1995:2:12/1997
+  style: v3
+- id: itu.corrigendum.2665
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1999'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '691'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.691 (1997) Technical Cor. 1 (06/1999)
+    urn: urn:itu:t:X.691:1997:1:06/1999
+  style: v3
+- id: itu.corrigendum.2666
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2001'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '691'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.691 (1997) Technical Cor. 2 (02/2001)
+    urn: urn:itu:t:X.691:1997:2:02/2001
+  style: v3
+- id: itu.corrigendum.2667
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2001'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '691'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.691 (1997) Technical Cor. 3 (03/2001)
+    urn: urn:itu:t:X.691:1997:3:03/2001
+  style: v3
+- id: itu.corrigendum.2668
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2005'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '691'
+      year: '2002'
+    technical: true
+  representations:
+    human: ITU-T X.691 (2002) Technical Cor. 1 (05/2005)
+    urn: urn:itu:t:X.691:2002:1:05/2005
+  style: v3
+- id: itu.corrigendum.2669
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2005'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '691'
+      year: '2002'
+    technical: true
+  representations:
+    human: ITU-T X.691 (2002) Technical Cor. 2 (11/2005)
+    urn: urn:itu:t:X.691:2002:2:11/2005
+  style: v3
+- id: itu.corrigendum.2671
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2005'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '692'
+      year: '2002'
+    technical: true
+  representations:
+    human: ITU-T X.692 (2002) Technical Cor. 1 (05/2005)
+    urn: urn:itu:t:X.692:2002:1:05/2005
+  style: v3
+- id: itu.corrigendum.2672
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2005'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '694'
+      year: '2004'
+    technical: true
+  representations:
+    human: ITU-T X.694 (2004) Technical Cor. 1 (11/2005)
+    urn: urn:itu:t:X.694:2004:1:11/2005
+  style: v3
+- id: itu.corrigendum.2673
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1994'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '701'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.701 (1992) Technical Cor. 1 (02/1994)
+    urn: urn:itu:t:X.701:1992:1:02/1994
+  style: v3
+- id: itu.corrigendum.2674
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1995'
+    month: '04'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '701'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.701 (1992) Technical Cor. 2 (04/1995)
+    urn: urn:itu:t:X.701:1992:2:04/1995
+  style: v3
+- id: itu.corrigendum.2675
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '701'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.701 (1992) Technical Cor. 3 (10/1996)
+    urn: urn:itu:t:X.701:1992:3:10/1996
+  style: v3
+- id: itu.corrigendum.2676
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1999'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '711'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.711 (1997) Technical Cor. 1 (03/1999)
+    urn: urn:itu:t:X.711:1997:1:03/1999
+  style: v3
+- id: itu.corrigendum.2677
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '711'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.711 (1997) Technical Cor. 2 (02/2000)
+    urn: urn:itu:t:X.711:1997:2:02/2000
+  style: v3
+- id: itu.corrigendum.2678
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '712'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.712 (1992) Technical Cor. 1 (10/1996)
+    urn: urn:itu:t:X.712:1992:1:10/1996
+  style: v3
+- id: itu.corrigendum.2679
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '712'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.712 (1992) Technical Cor. 2 (10/1996)
+    urn: urn:itu:t:X.712:1992:2:10/1996
+  style: v3
+- id: itu.corrigendum.2680
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '712'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.712 (1992) Technical Cor. 3 (06/1998)
+    urn: urn:itu:t:X.712:1992:3:06/1998
+  style: v3
+- id: itu.corrigendum.2681
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1994'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '720'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.720 (1992) Technical Cor. 1 (02/1994)
+    urn: urn:itu:t:X.720:1992:1:02/1994
+  style: v3
+- id: itu.corrigendum.2682
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1994'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '721'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.721 (1992) Technical Cor. 1 (02/1994)
+    urn: urn:itu:t:X.721:1992:1:02/1994
+  style: v3
+- id: itu.corrigendum.2683
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '721'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.721 (1992) Technical Cor. 2 (10/1996)
+    urn: urn:itu:t:X.721:1992:2:10/1996
+  style: v3
+- id: itu.corrigendum.2684
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '721'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.721 (1992) Technical Cor. 3 (06/1998)
+    urn: urn:itu:t:X.721:1992:3:06/1998
+  style: v3
+- id: itu.corrigendum.2685
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '4'
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '721'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.721 (1992) Technical Cor. 4 (02/2000)
+    urn: urn:itu:t:X.721:1992:4:02/2000
+  style: v3
+- id: itu.corrigendum.2686
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '722'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.722 (1992) Technical Cor. 1 (10/1996)
+    urn: urn:itu:t:X.722:1992:1:10/1996
+  style: v3
+- id: itu.corrigendum.2687
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '722'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.722 (1992) Technical Cor. 2 (02/2000)
+    urn: urn:itu:t:X.722:1992:2:02/2000
+  style: v3
+- id: itu.corrigendum.2688
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '723'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T X.723 (1993) Technical Cor. 1 (06/1998)
+    urn: urn:itu:t:X.723:1993:1:06/1998
+  style: v3
+- id: itu.corrigendum.2689
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '723'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T X.723 (1993) Technical Cor. 2 (02/2000)
+    urn: urn:itu:t:X.723:1993:2:02/2000
+  style: v3
+- id: itu.corrigendum.2690
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    slash_joined: true
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:amendment
+      number: '1'
+      base:
+        _type: pubid:itu:recommendation
+        sector: T
+        series: X
+        number: '730'
+        year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.730 (1992) Amd. 1/Technical Cor. 1 (10/1996)
+    urn: urn:itu:t:X.730:1:10/1996
+  style: v3
+- id: itu.corrigendum.2691
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    slash_joined: true
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:amendment
+      number: '1'
+      base:
+        _type: pubid:itu:recommendation
+        sector: T
+        series: X
+        number: '731'
+        year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.731 (1992) Amd. 1/Technical Cor. 1 (10/1996)
+    urn: urn:itu:t:X.731:1:10/1996
+  style: v3
+- id: itu.corrigendum.2692
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1995'
+    month: '04'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '731'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.731 (1992) Technical Cor. 1 (04/1995)
+    urn: urn:itu:t:X.731:1992:1:04/1995
+  style: v3
+- id: itu.corrigendum.2693
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2001'
+    month: '01'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '731'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.731 (1992) Technical Cor. 2 (01/2001)
+    urn: urn:itu:t:X.731:1992:2:01/2001
+  style: v3
+- id: itu.corrigendum.2694
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    slash_joined: true
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:amendment
+      number: '1'
+      base:
+        _type: pubid:itu:recommendation
+        sector: T
+        series: X
+        number: '732'
+        year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.732 (1992) Amd. 1/Technical Cor. 1 (10/1996)
+    urn: urn:itu:t:X.732:1:10/1996
+  style: v3
+- id: itu.corrigendum.2695
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    slash_joined: true
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:amendment
+      number: '1'
+      base:
+        _type: pubid:itu:recommendation
+        sector: T
+        series: X
+        number: '733'
+        year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.733 (1992) Amd. 1/Technical Cor. 1 (10/1996)
+    urn: urn:itu:t:X.733:1:10/1996
+  style: v3
+- id: itu.corrigendum.2696
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1994'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '733'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.733 (1992) Technical Cor. 1 (02/1994)
+    urn: urn:itu:t:X.733:1992:1:02/1994
+  style: v3
+- id: itu.corrigendum.2697
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1999'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '733'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.733 (1992) Technical Cor. 2 (03/1999)
+    urn: urn:itu:t:X.733:1992:2:03/1999
+  style: v3
+- id: itu.corrigendum.2698
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    slash_joined: true
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:amendment
+      number: '1'
+      base:
+        _type: pubid:itu:recommendation
+        sector: T
+        series: X
+        number: '734'
+        year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.734 (1992) Amd. 1/Technical Cor. 1 (10/1996)
+    urn: urn:itu:t:X.734:1:10/1996
+  style: v3
+- id: itu.corrigendum.2699
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1994'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '734'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.734 (1992) Technical Cor. 1 (02/1994)
+    urn: urn:itu:t:X.734:1992:1:02/1994
+  style: v3
+- id: itu.corrigendum.2700
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1999'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '734'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.734 (1992) Technical Cor. 2 (03/1999)
+    urn: urn:itu:t:X.734:1992:2:03/1999
+  style: v3
+- id: itu.corrigendum.2701
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    slash_joined: true
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:amendment
+      number: '1'
+      base:
+        _type: pubid:itu:recommendation
+        sector: T
+        series: X
+        number: '735'
+        year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.735 (1992) Amd. 1/Technical Cor. 1 (10/1996)
+    urn: urn:itu:t:X.735:1:10/1996
+  style: v3
+- id: itu.corrigendum.2702
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2001'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '735'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.735 (1992) Technical Cor. 1 (03/2001)
+    urn: urn:itu:t:X.735:1992:1:03/2001
+  style: v3
+- id: itu.corrigendum.2703
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    slash_joined: true
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:amendment
+      number: '1'
+      base:
+        _type: pubid:itu:recommendation
+        sector: T
+        series: X
+        number: '736'
+        year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.736 (1992) Amd. 1/Technical Cor. 1 (10/1996)
+    urn: urn:itu:t:X.736:1:10/1996
+  style: v3
+- id: itu.corrigendum.2704
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '737'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.737 (1995) Technical Cor. 1 (06/1998)
+    urn: urn:itu:t:X.737:1995:1:06/1998
+  style: v3
+- id: itu.corrigendum.2705
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '737'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.737 (1995) Technical Cor. 2 (02/2000)
+    urn: urn:itu:t:X.737:1995:2:02/2000
+  style: v3
+- id: itu.corrigendum.2706
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2001'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '737'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.737 (1995) Technical Cor. 3 (03/2001)
+    urn: urn:itu:t:X.737:1995:3:03/2001
+  style: v3
+- id: itu.corrigendum.2707
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '738'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T X.738 (1993) Technical Cor. 1 (06/1998)
+    urn: urn:itu:t:X.738:1993:1:06/1998
+  style: v3
+- id: itu.corrigendum.2708
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '738'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T X.738 (1993) Technical Cor. 2 (02/2000)
+    urn: urn:itu:t:X.738:1993:2:02/2000
+  style: v3
+- id: itu.corrigendum.2709
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '739'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T X.739 (1993) Technical Cor. 1 (06/1998)
+    urn: urn:itu:t:X.739:1993:1:06/1998
+  style: v3
+- id: itu.corrigendum.2710
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1995'
+    month: '04'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '740'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.740 (1992) Technical Cor. 1 (04/1995)
+    urn: urn:itu:t:X.740:1992:1:04/1995
+  style: v3
+- id: itu.corrigendum.2711
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '740'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.740 (1992) Technical Cor. 2 (10/1996)
+    urn: urn:itu:t:X.740:1992:2:10/1996
+  style: v3
+- id: itu.corrigendum.2712
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '740'
+      year: '1992'
+    technical: true
+  representations:
+    human: ITU-T X.740 (1992) Technical Cor. 3 (06/1998)
+    urn: urn:itu:t:X.740:1992:3:06/1998
+  style: v3
+- id: itu.corrigendum.2713
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '741'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.741 (1995) Technical Cor. 1 (10/1996)
+    urn: urn:itu:t:X.741:1995:1:10/1996
+  style: v3
+- id: itu.corrigendum.2714
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '741'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.741 (1995) Technical Cor. 2 (06/1998)
+    urn: urn:itu:t:X.741:1995:2:06/1998
+  style: v3
+- id: itu.corrigendum.2715
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '741'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.741 (1995) Technical Cor. 3 (02/2000)
+    urn: urn:itu:t:X.741:1995:3:02/2000
+  style: v3
+- id: itu.corrigendum.2716
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '742'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.742 (1995) Technical Cor. 1 (06/1998)
+    urn: urn:itu:t:X.742:1995:1:06/1998
+  style: v3
+- id: itu.corrigendum.2717
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '742'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.742 (1995) Technical Cor. 2 (02/2000)
+    urn: urn:itu:t:X.742:1995:2:02/2000
+  style: v3
+- id: itu.corrigendum.2718
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2001'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '743'
+      year: '1998'
+    technical: true
+  representations:
+    human: ITU-T X.743 (1998) Technical Cor. 1 (03/2001)
+    urn: urn:itu:t:X.743:1998:1:03/2001
+  style: v3
+- id: itu.corrigendum.2719
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '744'
+      year: '1996'
+    technical: true
+  representations:
+    human: ITU-T X.744 (1996) Technical Cor. 1 (06/1998)
+    urn: urn:itu:t:X.744:1996:1:06/1998
+  style: v3
+- id: itu.corrigendum.2720
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '744'
+      year: '1996'
+    technical: true
+  representations:
+    human: ITU-T X.744 (1996) Technical Cor. 2 (02/2000)
+    urn: urn:itu:t:X.744:1996:2:02/2000
+  style: v3
+- id: itu.corrigendum.2721
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2001'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '744'
+      year: '1996'
+    technical: true
+  representations:
+    human: ITU-T X.744 (1996) Technical Cor. 3 (03/2001)
+    urn: urn:itu:t:X.744:1996:3:03/2001
+  style: v3
+- id: itu.corrigendum.2722
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1997'
+    month: '08'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '745'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T X.745 (1993) Technical Cor. 1 (08/1997)
+    urn: urn:itu:t:X.745:1993:1:08/1997
+  style: v3
+- id: itu.corrigendum.2723
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '745'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T X.745 (1993) Technical Cor. 2 (06/1998)
+    urn: urn:itu:t:X.745:1993:2:06/1998
+  style: v3
+- id: itu.corrigendum.2724
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '3'
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '745'
+      year: '1993'
+    technical: true
+  representations:
+    human: ITU-T X.745 (1993) Technical Cor. 3 (02/2000)
+    urn: urn:itu:t:X.745:1993:3:02/2000
+  style: v3
+- id: itu.corrigendum.2725
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '746'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.746 (1995) Technical Cor. 1 (06/1998)
+    urn: urn:itu:t:X.746:1995:1:06/1998
+  style: v3
+- id: itu.corrigendum.2726
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '750'
+      year: '1996'
+    technical: true
+  representations:
+    human: ITU-T X.750 (1996) Technical Cor. 1 (02/2000)
+    urn: urn:itu:t:X.750:1996:1:02/2000
+  style: v3
+- id: itu.corrigendum.2727
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '751'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.751 (1995) Technical Cor. 1 (06/1998)
+    urn: urn:itu:t:X.751:1995:1:06/1998
+  style: v3
+- id: itu.corrigendum.2728
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '2'
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '751'
+      year: '1995'
+    technical: true
+  representations:
+    human: ITU-T X.751 (1995) Technical Cor. 2 (02/2000)
+    urn: urn:itu:t:X.751:1995:2:02/2000
+  style: v3
+- id: itu.corrigendum.2729
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1995'
+    month: '07'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '880'
+      year: '1994'
+    technical: true
+  representations:
+    human: ITU-T X.880 (1994) Technical Cor. 1 (07/1995)
+    urn: urn:itu:t:X.880:1994:1:07/1995
+  style: v3
+- id: itu.corrigendum.2730
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '1995'
+    month: '07'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '882'
+      year: '1994'
+    technical: true
+  representations:
+    human: ITU-T X.882 (1994) Technical Cor. 1 (07/1995)
+    urn: urn:itu:t:X.882:1994:1:07/1995
+  style: v3
+- id: itu.corrigendum.2731
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2005'
+    month: '07'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '952'
+      year: '1997'
+    technical: true
+  representations:
+    human: ITU-T X.952 (1997) Technical Cor. 1 (07/2005)
+    urn: urn:itu:t:X.952:1997:1:07/2005
+  style: v3
+- id: itu.corrigendum.2748
+  identifier:
+    _type: pubid:itu:corrigendum
+    number: '1'
+    year: '2009'
+    month: '10'
+    base:
+      _type: pubid:itu:report
+      sector: R
+      series: M
+      number: '2134'
+      year: '2008'
+  representations:
+    human: Report ITU-R M.2134 (2008) Cor. 1 (10/2009)
+    urn: urn:itu:r:report:M.2134:2008:1:10/2009
+  style: v3

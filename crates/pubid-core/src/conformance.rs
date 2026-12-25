@@ -125,6 +125,12 @@ pub enum Identifier {
     /// project drafts, the supplements, the multi-designation wrappers,
     /// the joint developments and the AIEE/IRE/NESC historical series).
     Ieee(crate::ieee::IeeeIdentifier),
+    /// An ITU identifier (the 17-class surface: the Recommendations, the
+    /// Reports, the Resolutions, the Handbooks, the Operational Bulletin,
+    /// the Radio Regulations, the Questions, the contributions, the
+    /// combined designations, the five supplement types and the annex /
+    /// appendix wrappers).
+    Itu(crate::itu::ItuIdentifier),
 }
 
 impl Identifier {
@@ -163,6 +169,7 @@ impl Identifier {
             Identifier::Iso(id) => id.to_hash(),
             Identifier::Nema(id) => id.to_hash(),
             Identifier::Ieee(id) => id.to_hash(),
+            Identifier::Itu(id) => id.to_hash(),
         }
     }
 
@@ -201,6 +208,7 @@ impl Identifier {
             Identifier::Iso(id) => id.to_human(),
             Identifier::Nema(id) => id.to_human(),
             Identifier::Ieee(id) => id.to_human(),
+            Identifier::Itu(id) => id.to_human(),
         }
     }
 
@@ -239,6 +247,7 @@ impl Identifier {
             Identifier::Iso(id) => Some(id.to_urn()),
             Identifier::Nema(id) => Some(id.to_urn()),
             Identifier::Ieee(id) => Some(id.to_urn()),
+            Identifier::Itu(id) => Some(id.to_urn()),
         }
     }
 
@@ -327,6 +336,9 @@ impl Identifier {
             _ if kind.starts_with(crate::ieee::IeeeKind::KIND_PREFIX) => Ok(Identifier::Ieee(
                 crate::ieee::IeeeIdentifier::from_hash(hash)?,
             )),
+            _ if kind.starts_with(crate::itu::ItuKind::KIND_PREFIX) => {
+                Ok(Identifier::Itu(crate::itu::ItuIdentifier::from_hash(hash)?))
+            }
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -411,6 +423,7 @@ flavor_impls!(
     "iso" => IsoImpl, Iso, crate::iso::IsoIdentifier,
     "nema" => NemaImpl, Nema, crate::nema::NemaIdentifier,
     "ieee" => IeeeImpl, Ieee, crate::ieee::IeeeIdentifier,
+    "itu" => ItuImpl, Itu, crate::itu::ItuIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -768,6 +781,25 @@ vendored_corpora!(
         ("standard.yaml", IEEE_STANDARD),
         ("_negative.yaml", IEEE_NEGATIVE),
         ("_status.yaml", IEEE_STATUS),
+    ],
+    "itu" => [
+        ("addendum.yaml", ITU_ADDENDUM),
+        ("amendment.yaml", ITU_AMENDMENT),
+        ("annex.yaml", ITU_ANNEX),
+        ("annex_of_recommendation.yaml", ITU_ANNEX_OF_RECOMMENDATION),
+        ("appendix_of_recommendation.yaml", ITU_APPENDIX_OF_RECOMMENDATION),
+        ("combined_identifier.yaml", ITU_COMBINED_IDENTIFIER),
+        ("corrigendum.yaml", ITU_CORRIGENDUM),
+        ("errata.yaml", ITU_ERRATA),
+        ("handbook.yaml", ITU_HANDBOOK),
+        ("question.yaml", ITU_QUESTION),
+        ("radio_regulations.yaml", ITU_RADIO_REGULATIONS),
+        ("recommendation.yaml", ITU_RECOMMENDATION),
+        ("report.yaml", ITU_REPORT),
+        ("resolution.yaml", ITU_RESOLUTION),
+        ("special_publication.yaml", ITU_SPECIAL_PUBLICATION),
+        ("supplement.yaml", ITU_SUPPLEMENT),
+        ("_status.yaml", ITU_STATUS),
     ],
 );
 

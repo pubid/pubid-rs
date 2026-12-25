@@ -1,0 +1,1388 @@
+---
+- id: itu.supplement.2129
+  identifier:
+    _type: pubid:itu:supplement
+    number: '1'
+    number_glued: true
+    year: '2010'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: D
+      number: '211'
+  representations:
+    human: ITU-T D.211 Suppl.1 (05/2010)
+    urn: urn:itu:t:D.211:1:05/2010
+  style: v2
+- id: itu.supplement.2206
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E
+    number: '1'
+    number_glued: true
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T E Suppl.1 (10/1976)
+    urn: urn:itu:t:E:1:10/1976
+  style: v2
+- id: itu.supplement.2207
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E
+    number: '1'
+    number_glued: true
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T E Suppl.1 (12/1972)
+    urn: urn:itu:t:E:1:12/1972
+  style: v2
+- id: itu.supplement.2208
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E
+    number: '10'
+    number_glued: true
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T E Suppl.10 (10/1976)
+    urn: urn:itu:t:E:10:10/1976
+  style: v2
+- id: itu.supplement.2209
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E
+    number: '2'
+    number_glued: true
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T E Suppl.2 (10/1976)
+    urn: urn:itu:t:E:2:10/1976
+  style: v2
+- id: itu.supplement.2210
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E
+    number: '2'
+    number_glued: true
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T E Suppl.2 (12/1972)
+    urn: urn:itu:t:E:2:12/1972
+  style: v2
+- id: itu.supplement.2211
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E
+    number: '4'
+    number_glued: true
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T E Suppl.4 (10/1976)
+    urn: urn:itu:t:E:4:10/1976
+  style: v2
+- id: itu.supplement.2212
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E
+    number: '5'
+    number_glued: true
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T E Suppl.5 (10/1976)
+    urn: urn:itu:t:E:5:10/1976
+  style: v2
+- id: itu.supplement.2213
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E
+    number: '6'
+    number_glued: true
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T E Suppl.6 (10/1976)
+    urn: urn:itu:t:E:6:10/1976
+  style: v2
+- id: itu.supplement.2214
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E
+    number: '7'
+    number_glued: true
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T E Suppl.7 (10/1976)
+    urn: urn:itu:t:E:7:10/1976
+  style: v2
+- id: itu.supplement.2215
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E
+    number: '8'
+    number_glued: true
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T E Suppl.8 (10/1976)
+    urn: urn:itu:t:E:8:10/1976
+  style: v2
+- id: itu.supplement.2216
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E
+    number: '9'
+    number_glued: true
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T E Suppl.9 (10/1976)
+    urn: urn:itu:t:E:9:10/1976
+  style: v2
+- id: itu.supplement.2217
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-100
+    number: '2'
+    year: '1984'
+    month: '10'
+  representations:
+    human: ITU-T E-100 Suppl. 2 (10/1984)
+    urn: urn:itu:t:E-100:2:10/1984
+  style: v3
+- id: itu.supplement.2218
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-100
+    series_word: true
+    number: '1'
+    year: '2019'
+    month: '02'
+  representations:
+    human: ITU-T E-100 series Suppl. 1 (02/2019)
+    urn: urn:itu:t:E-100:series:1:02/2019
+  style: v3
+- id: itu.supplement.2219
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-100
+    series_word: true
+    number: '2'
+    year: '1994'
+    month: '01'
+  representations:
+    human: ITU-T E-100 series Suppl. 2 (01/1994)
+    urn: urn:itu:t:E-100:series:2:01/1994
+  style: v3
+- id: itu.supplement.2220
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-100
+    series_word: true
+    number: '2'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T E-100 series Suppl. 2 (11/1988)
+    urn: urn:itu:t:E-100:series:2:11/1988
+  style: v3
+- id: itu.supplement.2221
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-300
+    number: '1'
+    year: '1984'
+    month: '10'
+  representations:
+    human: ITU-T E-300 Suppl. 1 (10/1984)
+    urn: urn:itu:t:E-300:1:10/1984
+  style: v3
+- id: itu.supplement.2222
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-300
+    number: '1'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T E-300 Suppl. 1 (11/1980)
+    urn: urn:itu:t:E-300:1:11/1980
+  style: v3
+- id: itu.supplement.2223
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-300
+    number: '2'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T E-300 Suppl. 2 (11/1980)
+    urn: urn:itu:t:E-300:2:11/1980
+  style: v3
+- id: itu.supplement.2224
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-300
+    number: '3'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T E-300 Suppl. 3 (11/1980)
+    urn: urn:itu:t:E-300:3:11/1980
+  style: v3
+- id: itu.supplement.2225
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-300
+    number: '4'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T E-300 Suppl. 4 (11/1980)
+    urn: urn:itu:t:E-300:4:11/1980
+  style: v3
+- id: itu.supplement.2226
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-300
+    number: '5'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T E-300 Suppl. 5 (11/1980)
+    urn: urn:itu:t:E-300:5:11/1980
+  style: v3
+- id: itu.supplement.2227
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-300
+    number: '6'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T E-300 Suppl. 6 (11/1980)
+    urn: urn:itu:t:E-300:6:11/1980
+  style: v3
+- id: itu.supplement.2228
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-300
+    series_word: true
+    number: '1'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T E-300 series Suppl. 1 (11/1988)
+    urn: urn:itu:t:E-300:series:1:11/1988
+  style: v3
+- id: itu.supplement.2229
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-300
+    series_word: true
+    number: '3'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T E-300 series Suppl. 3 (11/1988)
+    urn: urn:itu:t:E-300:series:3:11/1988
+  style: v3
+- id: itu.supplement.2230
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-300
+    series_word: true
+    number: '4'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T E-300 series Suppl. 4 (11/1988)
+    urn: urn:itu:t:E-300:series:4:11/1988
+  style: v3
+- id: itu.supplement.2231
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-300
+    series_word: true
+    number: '5'
+    year: '1984'
+    month: '10'
+  representations:
+    human: ITU-T E-300 series Suppl. 5 (10/1984)
+    urn: urn:itu:t:E-300:series:5:10/1984
+  style: v3
+- id: itu.supplement.2232
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-300
+    series_word: true
+    number: '6'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T E-300 series Suppl. 6 (11/1988)
+    urn: urn:itu:t:E-300:series:6:11/1988
+  style: v3
+- id: itu.supplement.2233
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-300
+    series_word: true
+    number: '7'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T E-300 series Suppl. 7 (11/1988)
+    urn: urn:itu:t:E-300:series:7:11/1988
+  style: v3
+- id: itu.supplement.2234
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-400
+    series_word: true
+    number: '6'
+    year: '1984'
+    month: '10'
+  representations:
+    human: ITU-T E-400 series Suppl. 6 (10/1984)
+    urn: urn:itu:t:E-400:series:6:10/1984
+  style: v3
+- id: itu.supplement.2235
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-400
+    series_word: true
+    number: '8'
+    year: '1984'
+    month: '10'
+  representations:
+    human: ITU-T E-400 series Suppl. 8 (10/1984)
+    urn: urn:itu:t:E-400:series:8:10/1984
+  style: v3
+- id: itu.supplement.2236
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-500
+    number: '1'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T E-500 Suppl. 1 (11/1980)
+    urn: urn:itu:t:E-500:1:11/1980
+  style: v3
+- id: itu.supplement.2237
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-500
+    number: '2'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T E-500 Suppl. 2 (11/1980)
+    urn: urn:itu:t:E-500:2:11/1980
+  style: v3
+- id: itu.supplement.2238
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-500
+    number: '4'
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T E-500 Suppl. 4 (10/1976)
+    urn: urn:itu:t:E-500:4:10/1976
+  style: v3
+- id: itu.supplement.2239
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-500
+    number: '5'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T E-500 Suppl. 5 (11/1980)
+    urn: urn:itu:t:E-500:5:11/1980
+  style: v3
+- id: itu.supplement.2240
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-500
+    number: '6'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T E-500 Suppl. 6 (11/1980)
+    urn: urn:itu:t:E-500:6:11/1980
+  style: v3
+- id: itu.supplement.2241
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-500
+    number: '7'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T E-500 Suppl. 7 (11/1980)
+    urn: urn:itu:t:E-500:7:11/1980
+  style: v3
+- id: itu.supplement.2242
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-800
+    series_word: true
+    number: '1'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T E-800 series Suppl. 1 (11/1988)
+    urn: urn:itu:t:E-800:series:1:11/1988
+  style: v3
+- id: itu.supplement.2243
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-800
+    series_word: true
+    number: '10'
+    year: '2016'
+    month: '01'
+  representations:
+    human: ITU-T E-800 series Suppl. 10 (01/2016)
+    urn: urn:itu:t:E-800:series:10:01/2016
+  style: v3
+- id: itu.supplement.2244
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-800
+    series_word: true
+    number: '2'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T E-800 series Suppl. 2 (11/1988)
+    urn: urn:itu:t:E-800:series:2:11/1988
+  style: v3
+- id: itu.supplement.2245
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-800
+    series_word: true
+    number: '3'
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T E-800 series Suppl. 3 (10/1976)
+    urn: urn:itu:t:E-800:series:3:10/1976
+  style: v3
+- id: itu.supplement.2246
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-800
+    series_word: true
+    number: '5'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T E-800 series Suppl. 5 (11/1988)
+    urn: urn:itu:t:E-800:series:5:11/1988
+  style: v3
+- id: itu.supplement.2247
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-800
+    series_word: true
+    number: '6'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T E-800 series Suppl. 6 (11/1988)
+    urn: urn:itu:t:E-800:series:6:11/1988
+  style: v3
+- id: itu.supplement.2248
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-800
+    series_word: true
+    number: '7'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T E-800 series Suppl. 7 (11/1988)
+    urn: urn:itu:t:E-800:series:7:11/1988
+  style: v3
+- id: itu.supplement.2249
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-800
+    series_word: true
+    number: '8'
+    year: '2009'
+    month: '11'
+  representations:
+    human: ITU-T E-800 series Suppl. 8 (11/2009)
+    urn: urn:itu:t:E-800:series:8:11/2009
+  style: v3
+- id: itu.supplement.2250
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-800
+    series_word: true
+    number: '9'
+    year: '2021'
+    month: '10'
+  representations:
+    human: ITU-T E-800 series Suppl. 9 (10/2021)
+    urn: urn:itu:t:E-800:series:9:10/2021
+  style: v3
+- id: itu.supplement.2251
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E-800
+    series_word: true
+    number: '9'
+    year: '2013'
+    month: '12'
+  representations:
+    human: ITU-T E-800 series Suppl. 9 (12/2013)
+    urn: urn:itu:t:E-800:series:9:12/2013
+  style: v3
+- id: itu.supplement.2252
+  identifier:
+    _type: pubid:itu:supplement
+    number: '1'
+    year: '2012'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: E
+      number: '1100'
+      series_word: true
+  representations:
+    human: ITU-T E.1100 series Suppl. 1 (03/2012)
+    urn: urn:itu:t:E.1100:series:1:03/2012
+  style: v3
+- id: itu.supplement.2271
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E100-300
+    number: '3'
+    year: '1984'
+    month: '10'
+  representations:
+    human: ITU-T E100-300 Suppl. 3 (10/1984)
+    urn: urn:itu:t:E100-300:3:10/1984
+  style: v3
+- id: itu.supplement.2272
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E100-300
+    number: '4'
+    year: '1984'
+    month: '10'
+  representations:
+    human: ITU-T E100-300 Suppl. 4 (10/1984)
+    urn: urn:itu:t:E100-300:4:10/1984
+  style: v3
+- id: itu.supplement.2273
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: E100-300
+    number: '6'
+    year: '1984'
+    month: '10'
+  representations:
+    human: ITU-T E100-300 Suppl. 6 (10/1984)
+    urn: urn:itu:t:E100-300:6:10/1984
+  style: v3
+- id: itu.supplement.2284
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: G-100
+    series_word: true
+    number: '29'
+    year: '1993'
+    month: '03'
+  representations:
+    human: ITU-T G-100 series Suppl. 29 (03/1993)
+    urn: urn:itu:t:G-100:series:29:03/1993
+  style: v3
+- id: itu.supplement.2285
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: G-100
+    series_word: true
+    number: '31'
+    year: '1993'
+    month: '03'
+  representations:
+    human: ITU-T G-100 series Suppl. 31 (03/1993)
+    urn: urn:itu:t:G-100:series:31:03/1993
+  style: v3
+- id: itu.supplement.2286
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: G-100
+    series_word: true
+    number: '32'
+    year: '1993'
+    month: '03'
+  representations:
+    human: ITU-T G-100 series Suppl. 32 (03/1993)
+    urn: urn:itu:t:G-100:series:32:03/1993
+  style: v3
+- id: itu.supplement.2350
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '1.1'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 1.1 (12/1972)
+    urn: urn:itu:t:M:1.1:12/1972
+  style: v3
+- id: itu.supplement.2351
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '1.2'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 1.2 (12/1972)
+    urn: urn:itu:t:M:1.2:12/1972
+  style: v3
+- id: itu.supplement.2352
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '1.3'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 1.3 (12/1972)
+    urn: urn:itu:t:M:1.3:12/1972
+  style: v3
+- id: itu.supplement.2353
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '1.4'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 1.4 (12/1972)
+    urn: urn:itu:t:M:1.4:12/1972
+  style: v3
+- id: itu.supplement.2354
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '1.5'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 1.5 (12/1972)
+    urn: urn:itu:t:M:1.5:12/1972
+  style: v3
+- id: itu.supplement.2355
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '1.6'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 1.6 (12/1972)
+    urn: urn:itu:t:M:1.6:12/1972
+  style: v3
+- id: itu.supplement.2356
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.1'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 2.1 (12/1972)
+    urn: urn:itu:t:M:2.1:12/1972
+  style: v3
+- id: itu.supplement.2357
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.10'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 2.10 (12/1972)
+    urn: urn:itu:t:M:2.10:12/1972
+  style: v3
+- id: itu.supplement.2358
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.11'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T M Suppl. 2.11 (11/1988)
+    urn: urn:itu:t:M:2.11:11/1988
+  style: v3
+- id: itu.supplement.2359
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.12'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 2.12 (12/1972)
+    urn: urn:itu:t:M:2.12:12/1972
+  style: v3
+- id: itu.supplement.2360
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.13'
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T M Suppl. 2.13 (10/1976)
+    urn: urn:itu:t:M:2.13:10/1976
+  style: v3
+- id: itu.supplement.2361
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.14'
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T M Suppl. 2.14 (10/1976)
+    urn: urn:itu:t:M:2.14:10/1976
+  style: v3
+- id: itu.supplement.2362
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.15'
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T M Suppl. 2.15 (10/1976)
+    urn: urn:itu:t:M:2.15:10/1976
+  style: v3
+- id: itu.supplement.2363
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.16'
+    year: '1984'
+    month: '10'
+  representations:
+    human: ITU-T M Suppl. 2.16 (10/1984)
+    urn: urn:itu:t:M:2.16:10/1984
+  style: v3
+- id: itu.supplement.2364
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.16'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T M Suppl. 2.16 (11/1988)
+    urn: urn:itu:t:M:2.16:11/1988
+  style: v3
+- id: itu.supplement.2365
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.17'
+    year: '1984'
+    month: '10'
+  representations:
+    human: ITU-T M Suppl. 2.17 (10/1984)
+    urn: urn:itu:t:M:2.17:10/1984
+  style: v3
+- id: itu.supplement.2366
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.17'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T M Suppl. 2.17 (11/1988)
+    urn: urn:itu:t:M:2.17:11/1988
+  style: v3
+- id: itu.supplement.2367
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.2'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 2.2 (12/1972)
+    urn: urn:itu:t:M:2.2:12/1972
+  style: v3
+- id: itu.supplement.2368
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.3'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 2.3 (12/1972)
+    urn: urn:itu:t:M:2.3:12/1972
+  style: v3
+- id: itu.supplement.2369
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.4'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 2.4 (12/1972)
+    urn: urn:itu:t:M:2.4:12/1972
+  style: v3
+- id: itu.supplement.2370
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.5'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 2.5 (12/1972)
+    urn: urn:itu:t:M:2.5:12/1972
+  style: v3
+- id: itu.supplement.2371
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.6'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 2.6 (12/1972)
+    urn: urn:itu:t:M:2.6:12/1972
+  style: v3
+- id: itu.supplement.2372
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.7'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 2.7 (12/1972)
+    urn: urn:itu:t:M:2.7:12/1972
+  style: v3
+- id: itu.supplement.2373
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.8'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 2.8 (12/1972)
+    urn: urn:itu:t:M:2.8:12/1972
+  style: v3
+- id: itu.supplement.2374
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '2.9'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 2.9 (12/1972)
+    urn: urn:itu:t:M:2.9:12/1972
+  style: v3
+- id: itu.supplement.2375
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '4.1'
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T M Suppl. 4.1 (10/1976)
+    urn: urn:itu:t:M:4.1:10/1976
+  style: v3
+- id: itu.supplement.2376
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '4.1'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T M Suppl. 4.1 (11/1980)
+    urn: urn:itu:t:M:4.1:11/1980
+  style: v3
+- id: itu.supplement.2377
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '4.10'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T M Suppl. 4.10 (11/1980)
+    urn: urn:itu:t:M:4.10:11/1980
+  style: v3
+- id: itu.supplement.2378
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '4.2'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T M Suppl. 4.2 (11/1980)
+    urn: urn:itu:t:M:4.2:11/1980
+  style: v3
+- id: itu.supplement.2379
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '4.3'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 4.3 (12/1972)
+    urn: urn:itu:t:M:4.3:12/1972
+  style: v3
+- id: itu.supplement.2380
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '4.5'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 4.5 (12/1972)
+    urn: urn:itu:t:M:4.5:12/1972
+  style: v3
+- id: itu.supplement.2381
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '4.6'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 4.6 (12/1972)
+    urn: urn:itu:t:M:4.6:12/1972
+  style: v3
+- id: itu.supplement.2382
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '4.7'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 4.7 (12/1972)
+    urn: urn:itu:t:M:4.7:12/1972
+  style: v3
+- id: itu.supplement.2383
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '4.8'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 4.8 (12/1972)
+    urn: urn:itu:t:M:4.8:12/1972
+  style: v3
+- id: itu.supplement.2384
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '4.9'
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T M Suppl. 4.9 (10/1976)
+    urn: urn:itu:t:M:4.9:10/1976
+  style: v3
+- id: itu.supplement.2385
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '6.1'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T M Suppl. 6.1 (12/1972)
+    urn: urn:itu:t:M:6.1:12/1972
+  style: v3
+- id: itu.supplement.2386
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: M
+    number: '6.2'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T M Suppl. 6.2 (11/1988)
+    urn: urn:itu:t:M:6.2:11/1988
+  style: v3
+- id: itu.supplement.2391
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: "N"
+    number: '5.1'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T N Suppl. 5.1 (12/1972)
+    urn: urn:itu:t:N:5.1:12/1972
+  style: v3
+- id: itu.supplement.2392
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: "N"
+    number: '5.2'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T N Suppl. 5.2 (11/1988)
+    urn: urn:itu:t:N:5.2:11/1988
+  style: v3
+- id: itu.supplement.2393
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: O
+    number: '3.1'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T O Suppl. 3.1 (11/1988)
+    urn: urn:itu:t:O:3.1:11/1988
+  style: v3
+- id: itu.supplement.2394
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: O
+    number: '3.1'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T O Suppl. 3.1 (12/1972)
+    urn: urn:itu:t:O:3.1:12/1972
+  style: v3
+- id: itu.supplement.2395
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: O
+    number: '3.2'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T O Suppl. 3.2 (12/1972)
+    urn: urn:itu:t:O:3.2:12/1972
+  style: v3
+- id: itu.supplement.2396
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: O
+    number: '3.3'
+    year: '1972'
+    month: '12'
+  representations:
+    human: ITU-T O Suppl. 3.3 (12/1972)
+    urn: urn:itu:t:O:3.3:12/1972
+  style: v3
+- id: itu.supplement.2397
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: O
+    number: '3.4'
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T O Suppl. 3.4 (10/1976)
+    urn: urn:itu:t:O:3.4:10/1976
+  style: v3
+- id: itu.supplement.2398
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: O
+    number: '3.5'
+    year: '1984'
+    month: '10'
+  representations:
+    human: ITU-T O Suppl. 3.5 (10/1984)
+    urn: urn:itu:t:O:3.5:10/1984
+  style: v3
+- id: itu.supplement.2399
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: O
+    number: '3.5'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T O Suppl. 3.5 (11/1980)
+    urn: urn:itu:t:O:3.5:11/1980
+  style: v3
+- id: itu.supplement.2400
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: O
+    number: '3.6'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T O Suppl. 3.6 (11/1988)
+    urn: urn:itu:t:O:3.6:11/1988
+  style: v3
+- id: itu.supplement.2401
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: O
+    number: '3.7'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T O Suppl. 3.7 (11/1988)
+    urn: urn:itu:t:O:3.7:11/1988
+  style: v3
+- id: itu.supplement.2402
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: O
+    number: '3.8'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T O Suppl. 3.8 (11/1988)
+    urn: urn:itu:t:O:3.8:11/1988
+  style: v3
+- id: itu.supplement.2406
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: Q
+    number: '3'
+    number_glued: true
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T Q Suppl.3 (10/1976)
+    urn: urn:itu:t:Q:3:10/1976
+  style: v2
+- id: itu.supplement.2407
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: Q-100
+    number: '2'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T Q-100 Suppl. 2 (11/1980)
+    urn: urn:itu:t:Q-100:2:11/1980
+  style: v3
+- id: itu.supplement.2408
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: Q-100
+    number: '3'
+    year: '1980'
+    month: '11'
+  representations:
+    human: ITU-T Q-100 Suppl. 3 (11/1980)
+    urn: urn:itu:t:Q-100:3:11/1980
+  style: v3
+- id: itu.supplement.2409
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: Q-500
+    series_word: true
+    number: '1'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T Q-500 series Suppl. 1 (11/1988)
+    urn: urn:itu:t:Q-500:series:1:11/1988
+  style: v3
+- id: itu.supplement.2410
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: Q-500
+    series_word: true
+    number: '2'
+    year: '1988'
+    month: '11'
+  representations:
+    human: ITU-T Q-500 series Suppl. 2 (11/1988)
+    urn: urn:itu:t:Q-500:series:2:11/1988
+  style: v3
+- id: itu.supplement.2525
+  identifier:
+    _type: pubid:itu:supplement
+    sector: T
+    series: U
+    number: '1'
+    number_glued: true
+    year: '1976'
+    month: '10'
+  representations:
+    human: ITU-T U Suppl.1 (10/1976)
+    urn: urn:itu:t:U:1:10/1976
+  style: v2
+- id: itu.supplement.2536
+  identifier:
+    _type: pubid:itu:supplement
+    number: '1'
+    year: '1995'
+    month: '04'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: V
+      number: '25'
+      series_suffix: ter
+      series_suffix_spaced: true
+  representations:
+    human: ITU-T V.25 ter Suppl. 1 (04/1995)
+    urn: urn:itu:t:V.25ter:1:04/1995
+  style: v3
+- id: itu.supplement.2742
+  identifier:
+    _type: pubid:itu:supplement
+    number: '1'
+    base:
+      _type: pubid:itu:report
+      sector: R
+      series: BT
+      number: '2020'
+      parts:
+      - '1'
+  representations:
+    human: Report ITU-R BT.2020-1 Suppl. 1
+    urn: urn:itu:r:report:BT.2020-1:1
+  style: v3

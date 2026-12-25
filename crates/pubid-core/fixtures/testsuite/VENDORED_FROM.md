@@ -20,6 +20,12 @@ that followed: a byte copy of `tests/ieee/` (25 files) at this same
 ref — its `_status.yaml` carries the flavor's own ledger state
 (`clean: false`, 6 documented known mismatches), so the runner reports
 the flavor as `ledger`, gating only past that documented ceiling.
+The `itu` slice is the third flavor-parity port: a byte copy of
+`tests/itu/` (18 files) at this same ref. Its ledger is clean
+(`clean: true`, no known mismatches) and it carries no
+`_negative.yaml`, so every one of its 2,756 rows gates; its
+`_normalization.yaml` records the four `ITU-T OB.…` → `ITU OB No. …`
+spelling normalizations (exporter metadata, not corpus rows).
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -189,6 +195,25 @@ File sha256s at the pinned ref:
   - `technical_report.yaml` sha256 ae5da6ceca262537e7f8d7e319943b77f0dfe1764947f0285804e36c05015159
   - `technical_specification.yaml` sha256 d3ce9d656e52eff8bf56efbab4c5ea6779ee18ffa4c2b35176276540bd132b69
   - `technology_trends_assessments.yaml` sha256 3c9c482f1cf9e8aa7b6fb6339163712373c24bdd55243692c640b28b97507eeb
+- itu:
+  - `_normalization.yaml` sha256 144c78d636cb4406ba9d0f0bfcf5f7b4052ee4a3fbebc42ee37fb4b18a0cba23
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `addendum.yaml` sha256 1fcd151f88405bb607469bcc71d715919eb174d43e83cc937af88c9995f41c88
+  - `amendment.yaml` sha256 d66b975a5ceb413031693cc088b67688ebff1bc3bb6c077dec60b0214afd09d0
+  - `annex.yaml` sha256 6dad1840df07854fda43c325cabf7540db761890022a62c676b375df32dd94c7
+  - `annex_of_recommendation.yaml` sha256 818a298a304d07fb723bb4de0ebb11d5975feb9ce7a77f14fb785e4deeb0a314
+  - `appendix_of_recommendation.yaml` sha256 4b46771afb6e7b28d6b8998e5eaa8f9d9d2ab6b9a1fabc86bf28bd9cd3ba1836
+  - `combined_identifier.yaml` sha256 0c14fc398d337eec51cbf35b5a0906e499940e923e62d6dca4e92a443e50c91d
+  - `corrigendum.yaml` sha256 da4f4d4e901d1be8983d1f07d04afe7e4c36436b09203216f28443ee6d3819c7
+  - `errata.yaml` sha256 a28fede61f90df834491c37040c028e3c8a770f5ffda311ccdf7fcd271e23adb
+  - `handbook.yaml` sha256 4ef6a7f27902ccc901a11239974e5ae6de427eb81e8127055a394ba3ec7dbddd
+  - `question.yaml` sha256 5184c3defa5278fad8010be32feb2cb1cb35a101d9dbe875b4006c671ae8ef9e
+  - `radio_regulations.yaml` sha256 9c5e2d66ebdbccc9265f920513ca8b0853c17f1c5af50a1ff4e44bafcd40234c
+  - `recommendation.yaml` sha256 ab3a999ad7a27d776a87d373df8ae0cc620b91eb9713b3c56f8c154692251c32
+  - `report.yaml` sha256 030c558c66d73c6b2f88cfcb285f80ca7ded377e7120dd55394d0661f1c8bbf4
+  - `resolution.yaml` sha256 e467aaee64bba5c13a6eba62fbcf742d5756fae25e8e2f3cef43fa3f85b676d5
+  - `special_publication.yaml` sha256 2061d1e8a9cb8b83af59db7d9bd9750fe51b4354c9c3a5321f10503551fbcc3e
+  - `supplement.yaml` sha256 0313a37012d9e0b7036eac1148cb733faeb35a6ac4d828b7901d4c39a37cd045
 - ire:
   - `ire.yaml` sha256 5b214f2ca0fe688fa24e8199946dbd176bfb8556575bc08fbf40fd138a5ac287
 - isbn:

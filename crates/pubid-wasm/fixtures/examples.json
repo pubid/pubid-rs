@@ -526,6 +526,33 @@
       "urn": "urn:iso:std:iso:105:-B02:amd:1:1998:v1"
     }
   ],
+  "itu": [
+    {
+      "id": "itu.addendum.2346",
+      "input": "ITU-T I.363 (1993) Add. 1 (11/1993)",
+      "urn": "urn:itu:t:I.363:1993:1:11/1993"
+    },
+    {
+      "id": "itu.addendum.2387",
+      "input": "ITU-T M.3010 (1996) Add. 1 (06/1998)",
+      "urn": "urn:itu:t:M.3010:1996:1:06/1998"
+    },
+    {
+      "id": "itu.addendum.2403",
+      "input": "ITU-T O.191 (1997) Add. 1 (10/1997)",
+      "urn": "urn:itu:t:O.191:1997:1:10/1997"
+    },
+    {
+      "id": "itu.addendum.2420",
+      "input": "ITU-T Q.1218 (1995) Add. 1 (09/1997)",
+      "urn": "urn:itu:t:Q.1218:1995:1:09/1997"
+    },
+    {
+      "id": "itu.addendum.2423",
+      "input": "ITU-T Q.1400 (1993) Add. 1 (02/1995)",
+      "urn": "urn:itu:t:Q.1400:1993:1:02/1995"
+    }
+  ],
   "jis": [
     {
       "id": "jis.amendment.10564",

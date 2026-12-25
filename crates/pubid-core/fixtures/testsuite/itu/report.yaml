@@ -1,0 +1,120 @@
+---
+- id: itu.report.2738
+  identifier:
+    _type: pubid:itu:report
+    sector: R
+    number: '2205'
+  representations:
+    human: Report ITU-R 2205
+    urn: urn:itu:r:report:2205
+  style: v3
+- id: itu.report.2739
+  identifier:
+    _type: pubid:itu:report
+    sector: R
+    series: BT
+    number: '2020'
+    parts:
+    - '1'
+  representations:
+    human: Report ITU-R BT.2020-1
+    urn: urn:itu:r:report:BT.2020-1
+  style: v3
+- id: itu.report.2740
+  identifier:
+    _type: pubid:itu:report
+    sector: R
+    series: BT
+    number: '2020'
+    parts:
+    - '1'
+    year: '2000'
+  representations:
+    human: Report ITU-R BT.2020-1 (2000)
+    urn: urn:itu:r:report:BT.2020-1:2000
+  style: v3
+- id: itu.report.2743
+  identifier:
+    _type: pubid:itu:report
+    sector: R
+    series: BT
+    number: '2020'
+    parts:
+    - '1'
+    language: F
+  representations:
+    human: Report ITU-R BT.2020-1-F
+    urn: urn:itu:r:report:BT.2020-1:f
+  style: v3
+- id: itu.report.2744
+  identifier:
+    _type: pubid:itu:report
+    sector: R
+    series: BT
+    number: '2025'
+  representations:
+    human: Report ITU-R BT.2025
+    urn: urn:itu:r:report:BT.2025
+  style: v3
+- id: itu.report.2745
+  identifier:
+    _type: pubid:itu:report
+    sector: R
+    series: F
+    number: '2086'
+    parts:
+    - '1'
+  representations:
+    human: Report ITU-R F.2086-1
+    urn: urn:itu:r:report:F.2086-1
+  style: v3
+- id: itu.report.2746
+  identifier:
+    _type: pubid:itu:report
+    sector: R
+    series: M
+    number: '2083'
+    parts:
+    - '0'
+    year: '2015'
+    month: '09'
+  representations:
+    human: Report ITU-R M.2083-0 (09/2015)
+    urn: urn:itu:r:report:M.2083-0:09/2015
+  style: v3
+- id: itu.report.2747
+  identifier:
+    _type: pubid:itu:report
+    sector: R
+    series: M
+    number: '2134'
+    year: '2008'
+  representations:
+    human: Report ITU-R M.2134 (2008)
+    urn: urn:itu:r:report:M.2134:2008
+  style: v3
+- id: itu.report.2749
+  identifier:
+    _type: pubid:itu:report
+    sector: R
+    series: P
+    number: '2145'
+    parts:
+    - '2'
+    year: '2017'
+    month: '08'
+  representations:
+    human: Report ITU-R P.2145-2 (08/2017)
+    urn: urn:itu:r:report:P.2145-2:08/2017
+  style: v3
+- id: itu.report.2750
+  identifier:
+    _type: pubid:itu:report
+    sector: R
+    series: RS
+    number: '2165'
+    year: '2009'
+  representations:
+    human: Report ITU-R RS.2165 (2009)
+    urn: urn:itu:r:report:RS.2165:2009
+  style: v3
