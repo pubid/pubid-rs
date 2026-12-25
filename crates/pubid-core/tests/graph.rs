@@ -4,8 +4,8 @@
 //! The dataset rows are the testsuite's attested `relations` rows
 //! (read-only); nothing here fabricates an edge.
 
-use pubid_core::graph::{chain, graph_entry_count, graph_table, graph_version};
-use pubid_core::resolver::ResolveError;
+use pubid::graph::{chain, graph_entry_count, graph_table, graph_version};
+use pubid::resolver::ResolveError;
 use serde_json::Value;
 
 /// The floor: a consolidated wrapper answers from its own facets, no
@@ -213,7 +213,7 @@ fn the_dataset_carries_its_provenance() {
     for entry in &table.entries {
         let parsed: Value = entry.holder.clone();
         assert!(
-            pubid_core::conformance::Identifier::from_hash(&parsed).is_ok(),
+            pubid::conformance::Identifier::from_hash(&parsed).is_ok(),
             "every holder materializes: {}",
             entry.human
         );

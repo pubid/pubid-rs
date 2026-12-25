@@ -36,8 +36,8 @@
 use std::process::ExitCode;
 
 use clap::{Parser, Subcommand};
-use pubid_core::conformance::{implemented_flavors, run_flavor, Identifier};
-use pubid_core::{Error, Outcome, VENDORED_FLAVORS};
+use pubid::conformance::{implemented_flavors, run_flavor, Identifier};
+use pubid::{Error, Outcome, VENDORED_FLAVORS};
 use serde::Serialize;
 use serde_json::json;
 
@@ -218,7 +218,7 @@ struct Parsed {
 fn parse_input(input: &str, flavor: Option<&str>) -> Result<Parsed, Failure> {
     match flavor {
         Some(name) => {
-            let Some(impl_) = pubid_core::flavor_impl(name) else {
+            let Some(impl_) = pubid::flavor_impl(name) else {
                 let flavors = implemented_flavors()
                     .into_iter()
                     .collect::<Vec<_>>()
@@ -242,13 +242,13 @@ fn parse_input(input: &str, flavor: Option<&str>) -> Result<Parsed, Failure> {
                 }
             }
         }
-        None => match pubid_core::detect_identifier(input) {
+        None => match pubid::detect_identifier(input) {
             Ok((flavor, identifier)) => Ok(Parsed { flavor, identifier }),
-            Err(pubid_core::ResolveError::Ambiguous { flavors }) => Err(Failure {
+            Err(pubid::ResolveError::Ambiguous { flavors }) => Err(Failure {
                 code: Class::UnknownFlavor,
                 message: format!("ambiguous input ({}); pass --flavor", flavors.join(", ")),
             }),
-            Err(pubid_core::ResolveError::UnknownFlavor { name }) => {
+            Err(pubid::ResolveError::UnknownFlavor { name }) => {
                 let flavors = implemented_flavors()
                     .into_iter()
                     .collect::<Vec<_>>()
@@ -382,7 +382,7 @@ fn urn(input: &str, flavor: Option<&str>, json: bool) -> ExitCode {
 }
 
 fn detect(input: &str, json: bool) -> ExitCode {
-    let hits: Vec<String> = pubid_core::accepting_flavors(input)
+    let hits: Vec<String> = pubid::accepting_flavors(input)
         .into_iter()
         .map(str::to_string)
         .collect();
@@ -399,7 +399,7 @@ fn detect(input: &str, json: bool) -> ExitCode {
 }
 
 fn resolve(input: &str, flavor: Option<&str>, json: bool) -> ExitCode {
-    match pubid_core::resolve(input, flavor) {
+    match pubid::resolve(input, flavor) {
         Ok(resolved) => {
             if json {
                 emit_json(&json!({
@@ -427,7 +427,7 @@ fn resolve(input: &str, flavor: Option<&str>, json: bool) -> ExitCode {
             }
             ExitCode::SUCCESS
         }
-        Err(pubid_core::ResolveError::UnknownFlavor { name }) => {
+        Err(pubid::ResolveError::UnknownFlavor { name }) => {
             let flavors = implemented_flavors()
                 .into_iter()
                 .collect::<Vec<_>>()
@@ -437,7 +437,7 @@ fn resolve(input: &str, flavor: Option<&str>, json: bool) -> ExitCode {
                 message: format!("unimplemented flavor {name:?} (ported: {flavors})"),
             })
         }
-        Err(pubid_core::ResolveError::Rejected { error, .. }) => {
+        Err(pubid::ResolveError::Rejected { error, .. }) => {
             let message = error.to_string();
             fail(&Failure {
                 code: Class::from(error),
@@ -446,8 +446,8 @@ fn resolve(input: &str, flavor: Option<&str>, json: bool) -> ExitCode {
         }
         Err(err) => {
             let code = match &err {
-                pubid_core::ResolveError::Unmapped { .. } => Class::Unmapped,
-                pubid_core::ResolveError::Ambiguous { .. } => Class::UnknownFlavor,
+                pubid::ResolveError::Unmapped { .. } => Class::Unmapped,
+                pubid::ResolveError::Ambiguous { .. } => Class::UnknownFlavor,
                 _ => Class::Invalid,
             };
             fail(&Failure {
@@ -466,7 +466,7 @@ fn fail(failure: &Failure) -> ExitCode {
 /// The chain command: the same document the HTTP `/chain` endpoint
 /// emits (one contract, four surfaces).
 fn chain(input: &str, flavor: Option<&str>, json: bool) -> ExitCode {
-    match pubid_core::graph::chain(input, flavor) {
+    match pubid::graph::chain(input, flavor) {
         Ok(doc) => {
             if json {
                 emit_json(&json!({
@@ -512,7 +512,7 @@ fn chain(input: &str, flavor: Option<&str>, json: bool) -> ExitCode {
                         "human": doc.current.human,
                         "urn": doc.current.urn,
                     },
-                    "graph_version": pubid_core::graph_version(),
+                    "graph_version": pubid::graph_version(),
                 }));
             } else {
                 println!("origin:  {}", doc.origin.human);
@@ -529,7 +529,7 @@ fn chain(input: &str, flavor: Option<&str>, json: bool) -> ExitCode {
             }
             ExitCode::SUCCESS
         }
-        Err(pubid_core::ResolveError::UnknownFlavor { name }) => {
+        Err(pubid::ResolveError::UnknownFlavor { name }) => {
             let flavors = implemented_flavors()
                 .into_iter()
                 .collect::<Vec<_>>()
@@ -539,7 +539,7 @@ fn chain(input: &str, flavor: Option<&str>, json: bool) -> ExitCode {
                 message: format!("unimplemented flavor {name:?} (ported: {flavors})"),
             })
         }
-        Err(pubid_core::ResolveError::Rejected { error, .. }) => {
+        Err(pubid::ResolveError::Rejected { error, .. }) => {
             let message = error.to_string();
             fail(&Failure {
                 code: Class::from(error),
@@ -560,12 +560,12 @@ fn chain(input: &str, flavor: Option<&str>, json: bool) -> ExitCode {
 fn smoke() -> ExitCode {
     let mut green = true;
     for flavor in VENDORED_FLAVORS {
-        let Some(impl_) = pubid_core::flavor_impl(flavor) else {
+        let Some(impl_) = pubid::flavor_impl(flavor) else {
             // Vendored slice without a ported flavor: report, never gate.
             println!("smoke: flavor {flavor} not ported (slice vendored)");
             continue;
         };
-        let corpus = match pubid_core::vendored_corpus(flavor) {
+        let corpus = match pubid::vendored_corpus(flavor) {
             Some(Ok(corpus)) => corpus,
             Some(Err(err)) => {
                 eprintln!("vendored corpus failed to load: {err}");
@@ -574,7 +574,7 @@ fn smoke() -> ExitCode {
             None => continue,
         };
         let report = run_flavor(&corpus, impl_, None);
-        let embedded = match pubid_core::flavor_artifact(flavor) {
+        let embedded = match pubid::flavor_artifact(flavor) {
             Some(Ok(artifact)) => artifact.run_tests(),
             Some(Err(err)) => {
                 eprintln!("vendored artifact failed to load: {err}");

@@ -28,7 +28,7 @@ jobs:
           prefix-key: properties-nightly
 
       - name: Property suite
-        run: cargo test -p pubid-core --test properties
+        run: cargo test -p pubid --test properties
         env:
           PUBID_PROPERTY_CASES: 2048
 

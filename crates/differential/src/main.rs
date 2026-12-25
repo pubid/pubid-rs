@@ -24,8 +24,8 @@ use std::process::Command;
 
 use serde_json::{json, Value};
 
-use pubid_core::conformance::{flavor_impl, implemented_flavors};
-use pubid_core::generators::{attested_universe, mutate_row};
+use pubid::conformance::{flavor_impl, implemented_flavors};
+use pubid::generators::{attested_universe, mutate_row};
 
 // ---------------------------------------------------------------------------
 // Options

@@ -13,7 +13,7 @@
 //! the wasm target); no external artifact path is consulted at
 //! runtime.
 
-use pubid_mcp::PubidMcpServer;
+use pubid::mcp::PubidMcpServer;
 use rmcp::{transport::stdio, ServiceExt};
 
 #[tokio::main]

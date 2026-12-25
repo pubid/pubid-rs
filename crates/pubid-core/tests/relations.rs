@@ -5,10 +5,10 @@
 //! ... to_hash`) and cross-checked against the pubid-testsuite rows
 //! that attest it.
 
-use pubid_core::cen_cenelec::CenIdentifier;
-use pubid_core::gost::GostIdentifier;
-use pubid_core::iec::IecIdentifier;
-use pubid_core::relation::{
+use pubid::cen_cenelec::CenIdentifier;
+use pubid::gost::GostIdentifier;
+use pubid::iec::IecIdentifier;
+use pubid::relation::{
     equality_form, relations_attested_match, valid_type, valid_types, Relation, AMENDS,
     CONSOLIDATES, REVISES, SUPERSEDES,
 };
@@ -238,7 +238,7 @@ fn from_hash_restores_the_wire_verbatim() {
 #[test]
 fn an_excluded_chain_rederives_against_the_excluded_member() {
     let id = IecIdentifier::parse("IEC 60335-1:2001+AMD1:2004").expect("parse");
-    let excluded = id.exclude(&[pubid_core::iec::Ignore::Date]);
+    let excluded = id.exclude(&[pubid::iec::Ignore::Date]);
     let hash = excluded.to_hash();
     assert_eq!(
         hash["relations"],
@@ -345,11 +345,11 @@ fn the_equality_helpers_walk_the_real_nesting() {
 /// the edges (the `Identifier::from_hash` polymorphic path).
 #[test]
 fn the_fleet_dispatch_restores_the_edges() {
-    let parsed = pubid_core::conformance::Identifier::Iec(
+    let parsed = pubid::conformance::Identifier::Iec(
         IecIdentifier::parse("IEC 60335-1:2001+AMD1:2004").expect("parse"),
     );
     let hash = parsed.to_hash();
-    let restored = pubid_core::conformance::Identifier::from_hash(&hash).expect("from_hash");
+    let restored = pubid::conformance::Identifier::from_hash(&hash).expect("from_hash");
     assert_eq!(restored.to_hash(), hash);
     assert_eq!(restored, parsed);
 }

@@ -222,7 +222,7 @@ checksum = "e0921b3876b3a1df8a1c9f912e7f94342458022c2e84288015893d83c4d62a79"
 name = "conformance"
 version = "0.1.0"
 dependencies = [
- "pubid-core",
+ "pubid",
  "serde_json",
 ]
 
@@ -304,7 +304,7 @@ dependencies = [
 name = "differential"
 version = "0.1.0"
 dependencies = [
- "pubid-core",
+ "pubid",
  "serde",
  "serde_json",
 ]
@@ -965,37 +965,18 @@ dependencies = [
 ]
 
 [[package]]
-name = "pubid-cli"
+name = "pubid"
 version = "0.1.0"
 dependencies = [
  "clap",
- "pubid-core",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "pubid-core"
-version = "0.1.0"
-dependencies = [
  "parsanol",
  "proptest",
- "serde",
- "serde_json",
- "yaml-rust2",
-]
-
-[[package]]
-name = "pubid-mcp"
-version = "0.1.0"
-dependencies = [
- "parsanol",
- "pubid-core",
  "rmcp",
  "serde",
  "serde_json",
  "tokio",
  "tokio-stream",
+ "yaml-rust2",
 ]
 
 [[package]]
@@ -1005,7 +986,7 @@ dependencies = [
  "console_error_panic_hook",
  "js-sys",
  "parsanol",
- "pubid-core",
+ "pubid",
  "serde",
  "serde_json",
  "web-sys",
@@ -1018,7 +999,7 @@ version = "0.1.0"
 dependencies = [
  "console_error_panic_hook",
  "js-sys",
- "pubid-core",
+ "pubid",
  "serde",
  "serde-wasm-bindgen",
  "serde_json",

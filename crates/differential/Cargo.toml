@@ -9,6 +9,6 @@ authors.workspace = true
 publish = false
 
 [dependencies]
-pubid-core.workspace = true
+pubid.workspace = true
 serde.workspace = true
 serde_json.workspace = true

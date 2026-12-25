@@ -14,7 +14,7 @@ publish = false
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-pubid-core.workspace = true
+pubid.workspace = true
 parsanol.workspace = true
 serde.workspace = true
 serde_json.workspace = true
@@ -29,4 +29,4 @@ console_error_panic_hook = "0.1"
 
 # The suite walks the vendored corpus slices directly.
 [dev-dependencies]
-pubid-core.workspace = true
+pubid.workspace = true

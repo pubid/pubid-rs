@@ -8,8 +8,8 @@
 //! zero-padding, the IHO series letters, the conditional W3C dated
 //! path and draft revision path) and the error classes.
 
-use pubid_core::conformance::flavor_impl;
-use pubid_core::resolver::{resolve, resolver_table, resolver_version, ResolveError};
+use pubid::conformance::flavor_impl;
+use pubid::resolver::{resolve, resolver_table, resolver_version, ResolveError};
 
 /// Every entry carries a source citation, matches on exactly one of
 /// `type` / `type_prefix`, names a ported flavor, and its example

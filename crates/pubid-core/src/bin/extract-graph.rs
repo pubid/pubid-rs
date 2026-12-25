@@ -4,7 +4,7 @@
 //! Usage:
 //!
 //! ```text
-//! cargo run -p pubid-core --bin extract-graph -- <testsuite-root> <output.json>
+//! cargo run -p pubid --features internal --bin extract-graph -- <testsuite-root> <output.json>
 //! ```
 //!
 //! The walk: every `tests/<flavor>/*.yaml` corpus file of the flavors
@@ -111,8 +111,7 @@ fn extract(root: &Path) -> (Value, String) {
                                     .cloned()
                                     .unwrap_or_default()
                             }) {
-                                if pubid_core::conformance::Identifier::from_hash(&target).is_err()
-                                {
+                                if pubid::conformance::Identifier::from_hash(&target).is_err() {
                                     unmaterializable_targets += 1;
                                     skips.push(format!(
                                         "{id}: target renders no keys ({})",
@@ -124,7 +123,7 @@ fn extract(root: &Path) -> (Value, String) {
                                 .get("_type")
                                 .and_then(Value::as_str)
                                 .unwrap_or_default();
-                            match pubid_core::conformance::Identifier::from_hash(&node) {
+                            match pubid::conformance::Identifier::from_hash(&node) {
                                 Ok(holder) => {
                                     let entry = json!({
                                         "flavor": flavor,
@@ -135,11 +134,11 @@ fn extract(root: &Path) -> (Value, String) {
                                     });
                                     let key = format!(
                                         "{}|{}",
-                                        serde_json::to_string(&pubid_core::equality_form(
+                                        serde_json::to_string(&pubid::equality_form(
                                             &entry["holder"]
                                         ))
                                         .unwrap_or_default(),
-                                        serde_json::to_string(&pubid_core::equality_form(
+                                        serde_json::to_string(&pubid::equality_form(
                                             &entry["relations"]
                                         ))
                                         .unwrap_or_default(),

@@ -5,7 +5,9 @@
 //! rows (the vendored testsuite slices and the resolver table's
 //! attested examples); the negatives are the corpus reject rows.
 
-use pubid_mcp::PubidMcpServer;
+#![cfg(feature = "mcp")]
+
+use pubid::mcp::PubidMcpServer;
 use rmcp::model::{CallToolRequestParams, CallToolResult, ContentBlock, ProtocolVersion, Tool};
 use rmcp::service::{ClientLifecycleMode, ClientServiceExt, RunningService};
 use rmcp::{RoleClient, ServiceExt};
@@ -473,7 +475,7 @@ async fn chain_walks_the_live_edition_chain() {
         chain["current"]["human"], "IEC 60335-1:2001+AMD1:2004+AMD2:2006",
         "the live edition is the deepest attested consolidation"
     );
-    assert_eq!(chain["graph_version"], pubid_core::graph_version());
+    assert_eq!(chain["graph_version"], pubid::graph_version());
 
     // The wrapper states its own edge (the parse-time derivation).
     let wrapper = payload(

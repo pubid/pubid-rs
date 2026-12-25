@@ -18,30 +18,33 @@ flavor; wave 2 ported the small render-layer flavors onto that
 pattern; later waves port the mid fleet and the hard core until the
 corpus runs fleet-wide.
 
-- `pubid-core` — artifact loading (embedded, checksum-verified),
-  flavor semantics (canonical hash / human / URN), the conformance
-  checker, the resolver (the attested publisher-URL mapping), and the
-  schema-driven materialization boundary (`materialize_from_schema`).
-- `pubid-cli` — the `pubid` binary: `pubid parse`, `pubid urn`,
-  `pubid detect`, `pubid resolve`, plus `flavors` and `smoke`.
+- `pubid` (the published crate, `crates/pubid-core`) — artifact loading
+  (embedded, checksum-verified), flavor semantics (canonical hash /
+  human / URN), the conformance checker, the resolver (the attested
+  publisher-URL mapping), the schema-driven materialization boundary
+  (`materialize_from_schema`), plus two feature-gated binaries: the
+  `pubid` CLI (`cli`, the default feature — `pubid parse`, `pubid urn`,
+  `pubid detect`, `pubid resolve`, `flavors`, `smoke`) and the
+  Model Context Protocol server (`mcp` — the six tools `pubid_parse`,
+  `pubid_urn`, `pubid_detect`, `pubid_resolve`, `pubid_flavors`,
+  `pubid_validate` over the official Rust MCP SDK, stdio first). One
+  crate on crates.io (pubid/pubid-rs#49): `cargo add pubid` is the
+  library, `cargo install pubid` the CLI, `cargo install pubid
+  --features mcp` also the `pubid-mcp` server.
 - `conformance` — the pubid-testsuite runner: load a flavor's corpus,
   parse → render → compare, report the measured counts, gate on clean
   flavors only. `--all` runs every ported flavor. `--examples` emits
   the corpus-fed example set (the JSON the wasm bundle embeds).
-- `pubid-wasm` — the WebAssembly target: the pubid-core flavor layer
+- `pubid-wasm` — the WebAssembly target: the `pubid` flavor layer
   compiled to wasm for the pubid.github.io playground.
-- `pubid-mcp` — the Model Context Protocol server: the six tools
-  (`pubid_parse`, `pubid_urn`, `pubid_detect`, `pubid_resolve`,
-  `pubid_flavors`, `pubid_validate`) over the official Rust MCP SDK,
-  stdio first.
 - `worker-resolver` — the resolution service: the same contract over
   HTTP, deployable to Cloudflare Workers (self-deployable, the
   relaton-api-js pattern).
 
-## The CLI (crates/pubid-cli, the `pubid` binary)
+## The CLI (crates/pubid-core, the `pubid` binary)
 
 ```
-cargo install -p pubid-cli        # installs the `pubid` binary
+cargo install pubid                # installs the `pubid` binary
 ```
 
 ```
@@ -82,7 +85,7 @@ at runtime.
 
 `pubid resolve` maps an identifier to its canonical publisher URL —
 a data-driven, versioned table (`crates/pubid-core/data/resolver.json`,
-embedded by `pubid-core::resolver`) plus the small render layer that
+embedded by `pubid::resolver`) plus the small render layer that
 turns the canonical hash into the attested URLs (the `{slot}`
 templates and the documented derived slots — the arXiv abs/DOI ids,
 the EU ELI/CELEX pair, the IHO series pages, the UN symbol, the W3C
@@ -112,15 +115,14 @@ IEEE/ISO/IEC DOI patterns land with those flavors' port.
 ## Layout
 
 ```
-crates/pubid-core/
+crates/pubid-core/    the published `pubid` crate
   src/           lib, one module per flavor, conformance checker, resolver, errors
+  src/bin/       the `pubid` CLI and the `pubid-mcp` server (feature-gated)
   artifacts/     vendored PARG artifact(s)   (+ VENDORED_FROM.md)
   fixtures/      vendored testsuite slice(s) (+ VENDORED_FROM.md)
   data/          resolver.json — the versioned publisher-URL table
-crates/pubid-cli/    the `pubid` binary
 crates/conformance/  the `conformance` runner binary
 crates/pubid-wasm/   the wasm target (built pkg/ is gitignored)
-crates/pubid-mcp/    the Model Context Protocol server (the `pubid-mcp` binary)
 crates/worker-resolver/  the HTTP resolution service (the Workers deployment)
 pins.yaml            pinned testsuite + grammar refs (single source)
 .github/workflows/   CI
@@ -128,7 +130,7 @@ pins.yaml            pinned testsuite + grammar refs (single source)
 
 ## The wasm target (crates/pubid-wasm)
 
-`pubid-wasm` compiles pubid-core + the grammar-artifact runtime to
+`pubid-wasm` compiles the `pubid` crate + the grammar-artifact runtime to
 wasm-bindgen/wasm-pack for the site playground — a thin JS-facing shim
 over the same checksum-verified artifacts, no grammar logic of its
 own. The JS surface mirrors the Rust API:
@@ -152,7 +154,7 @@ are `unknown_flavor`, `parse`, `invalid`, `artifact`.
 The grammar artifacts are **bundled**, not fetched: the ported
 flavors' envelopes total a few hundred kilobytes of JSON, so the
 playground stays a fully client-side, zero-round-trip parse; the
-envelopes are the vendored checksummed ones from `pubid-core`
+envelopes are the vendored checksummed ones from the `pubid` crate
 (`/pins.yaml`), and the 11 MB corpus fixtures stay out of the bundle
 (the linker GCs the unreferenced slice data; only the distilled
 `examples.json` rides along). Release bundle at `wasm-opt -O3`: ~2.6 MB
@@ -173,13 +175,13 @@ plain static asset and the playground loads it with a dynamic import.
 The `pubid_examples` gate test re-parses every example row through its
 flavor, so a slice refresh that moves a row fails the suite.
 
-## The MCP server (crates/pubid-mcp, the `pubid-mcp` binary)
+## The MCP server (crates/pubid-core, feature `mcp`, the `pubid-mcp` binary)
 
 pubid as [Model Context Protocol](https://modelcontextprotocol.io)
 tools (pubid-rs#32): every AI agent can parse, validate, detect,
 resolve and render standards identifiers through the official Rust MCP
 SDK (`rmcp`), stdio transport first. The crate publishes as
-`pubid-mcp`; the binary installs with `cargo install -p pubid-mcp`,
+`pubid-mcp`; the binary installs with `cargo install pubid --features mcp`,
 and an MCP client config serves it as a local tool server:
 
 ```json
@@ -187,7 +189,7 @@ and an MCP client config serves it as a local tool server:
 ```
 
 Six read-only tools; every one returns the same JSON shapes as the
-pubid-cli `--json` output (one contract, three surfaces:
+the `pubid` CLI `--json` output (one contract, three surfaces:
 CLI/MCP/wasm), carried as the result's `structuredContent` and as a
 text block:
 
@@ -212,7 +214,7 @@ furthest into the string wins, first in canonical flavor order on
 ties.
 
 The grammar artifacts and the resolver table load exactly as they do
-for the CLI and the wasm target: pubid-core's embedded,
+for the CLI and the wasm target: the `pubid` crate's embedded,
 checksum-verified envelopes and `data/resolver.json` — no external
 artifact path at runtime, no grammar logic in this crate. The Workers
 HTTP transport of the same contract is the resolution service below;
@@ -375,17 +377,17 @@ cargo build --all-targets
 cargo test
 cargo run -p conformance -- --all
 cargo run -p conformance -- --flavor ietf --testsuite <checkout>/tests
-cargo run -p pubid-cli -- parse "W3C REC-html40-19980424"
-cargo run -p pubid-cli -- resolve "RFC 9110" --json
-cargo run -p pubid-cli -- smoke
+cargo run -p pubid -- parse "W3C REC-html40-19980424"
+cargo run -p pubid -- resolve "RFC 9110" --json
+cargo run -p pubid -- smoke
 ```
 
 Install the binary (it installs as `pubid`):
 
 ```
-cargo install --path crates/pubid-cli
-# or from the published checkout:
-cargo install -p pubid-cli
+cargo install --path crates/pubid-core
+# or, once the crate is on crates.io:
+cargo install pubid
 ```
 
 The Homebrew formula rides the fleet's tap once the crate publishes;

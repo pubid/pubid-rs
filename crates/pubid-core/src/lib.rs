@@ -51,6 +51,9 @@ pub mod iho;
 pub mod ire;
 pub mod isbn;
 pub mod jis;
+/// The Model Context Protocol server (feature `mcp`).
+#[cfg(feature = "mcp")]
+pub mod mcp;
 pub mod nema;
 pub mod nesc;
 pub mod oasis;
