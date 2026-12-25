@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Thirty-eight flavors are ported: `doi` (bootstrap), the
+Forty flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -347,7 +347,15 @@ monographs, the data series with their letter suffix / `S` subseries /
 face, the adjuncts whose designation IS the index number, and the work
 items in progress; identity is kept in the flat code columns the gem's
 `Identifiers::CodeNumber` installs, so the composed `code` component is
-re-derived and never serialized).
+re-derived and never serialized), and the flavor-parity port `tgpp`
+(pubid#50: the 3GPP two-class surface — the Technical Specifications and
+the Technical Reports with their letter suffixes (`U`, `dcs`, `ext`),
+the hyphen parts (`29.198-04-1`), the verbatim release tokens (`REL-4`,
+`Ph2`, `UMTS`, `Release 2000`) and the versions, both trailing qualifiers
+optional (the bare `3GPP TS 23.207` partial reference); the canonical
+render omits the `3GPP ` token, the URN drops only its trailing empty
+segments; the `_type` / URN namespaces spell `3gpp` while the module and
+the testsuite directory spell `tgpp`).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -392,7 +400,8 @@ passes except the one api ledger row (below), nothing hidden:
 | omg   | 21          | 21     | 5                    | 21       | 21     | 21     | 21          |
 | sae   | 15          | 15     | 3                    | 15       | 15     | 15     | 15          |
 | astm   | 248         | 260    | 0                    | 260      | 248    | 248    | 248         |
-| **all**| **83,817**  | 93,942 | 204                  | 93,939   | 83,817 | 83,652 | 83,817      |
+| tgpp  | 32          | 32     | 0                    | 32       | 32     | 32     | 32          |
+| **all**| **83,849**  | 93,974 | 204                  | 93,971   | 83,849 | 83,684 | 83,849      |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -418,11 +427,12 @@ rejected — so every one of its rows gates. The `asme`, `jcgm` and
 `astm` slices are clean and carry no `_negative.yaml` (727, 31 and 248
 gated cases), so all of their rows gate; the `omg` slice is clean with 21
 gated cases plus 5 `_negative.yaml` rows; the `sae` slice is clean with 15
-gated cases plus 3 negatives.
+gated cases plus 3 negatives; the `tgpp` slice is clean with 32 gated
+cases and no negatives.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 39 corpus slices measure 83,817 gated cases; `iec` is ported
+The 40 corpus slices measure 83,849 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe` and the five `_pfs`
 envelopes (`doi_pfs`, `calconnect_pfs`, `cen_pfs`, `etsi_pfs`,
 `bsi_pfs`) carry no conformance ground truth, so their artifacts are

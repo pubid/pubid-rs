@@ -79,6 +79,11 @@ re-export attests (the publisher-less adjunct and technical-report faces
 `ASTM ADJF3504-EA` → `ADJF3504-EA` and `ASTM TR1-EB` → `TR1-EB`, the
 data-series subseries join `ASTM DS55S1-EB` → `ASTM DS55S-S1-EB`, and
 the two trailing ` # …` comments the grammar consumes unbound).
+The `tgpp` slice is the port that followed: a byte copy of `tests/tgpp/`
+(3 files — the two class fixtures `technical_report` (12 rows) and
+`technical_specification` (20 rows), plus `_status.yaml`) at the same ref
+— its `_status.yaml` is clean (0 known mismatches) and it carries no
+`_negative.yaml`, so all 32 gated rows count.
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -387,6 +392,10 @@ File sha256s at the pinned ref:
   - `_normalization.yaml` sha256 262eed9d53518da13a76535ec7111730f1b86badf718e827e428116280559c9a
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `identifier.yaml` sha256 74597d149a6aeddd685aab4fc7edca2597d40e16a9d83886d2bc14893bf7b33e
+- tgpp:
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `technical_report.yaml` sha256 f72e6ef29d06cdec8ec8e99483ad88ffdfd6554fbf8cdd85cd54f2537e56da39
+  - `technical_specification.yaml` sha256 2114751c95d0be80d0032688e68bbd089a08963f85662eff868d9d54859cb7ad
 - un:
   - `_negative.yaml` sha256 cdc4f70c96b63573f51c24431364cffa981b46b846926f7197aac2e2d7c99c8f
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f

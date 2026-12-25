@@ -904,6 +904,33 @@
       "urn": "urn:sae:ams:5622/H1025"
     }
   ],
+  "tgpp": [
+    {
+      "id": "tgpp.technical_report.0001",
+      "input": "TR 00.01U:UMTS/3.0.0",
+      "urn": "urn:3gpp:tr:00.01U:UMTS:3.0.0"
+    },
+    {
+      "id": "tgpp.technical_report.0002",
+      "input": "TR 00.02U:UMTS/3.0.0",
+      "urn": "urn:3gpp:tr:00.02U:UMTS:3.0.0"
+    },
+    {
+      "id": "tgpp.technical_report.0003",
+      "input": "TR 01.00:Ph2/0.0.0",
+      "urn": "urn:3gpp:tr:01.00:Ph2:0.0.0"
+    },
+    {
+      "id": "tgpp.technical_report.0004",
+      "input": "TR 01.00:Ph2/1.1.0",
+      "urn": "urn:3gpp:tr:01.00:Ph2:1.1.0"
+    },
+    {
+      "id": "tgpp.technical_report.0005",
+      "input": "TR 01.00:REL-96/5.0.0",
+      "urn": "urn:3gpp:tr:01.00:REL-96:5.0.0"
+    }
+  ],
   "un": [
     {
       "id": "un.document.0001",

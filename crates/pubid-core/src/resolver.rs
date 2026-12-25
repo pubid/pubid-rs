@@ -505,6 +505,10 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         // port, rather than this table claiming a bare series token
         // (`TR`, `MONO`, `DS`) that other flavors print too.
         "astm" => word == "ASTM" || word.starts_with("ISO/ASTMTR"),
+        // The 3GPP head (the gem's `Pubid::Tgpp::PREFIXES`, the printed
+        // `3GPP TS …` form; the bare document types TR / TS are
+        // ambiguous — JIS uses them too — and are excluded).
+        "tgpp" => word == "3GPP",
         _ => false,
     }
 }
