@@ -2,33 +2,36 @@
 
 The flavor directories beside this note hold the byte-copied
 pubid-testsuite corpora (see `/pins.yaml`, `testsuite_ref`). Every
-slice was copied from `pubid/pubid-testsuite@12ae880953d113372daadb71b2c50ed7cb7f0072`
-(`tests/<flavor>/`) — testsuite main at the v2.0.88 corpus freeze
-(pubid-testsuite#178), after the cen_pfs tail-facets freeze (#177)
-and the IEC flywheel corpus rounds (#172, #174 — the 2026-12-19 and
-2026-12-20 graduates). `tests/` changed only for `iec` and `cen_pfs`
-since the previous pin (4d880765, #168), and neither flavor carries a
-vendored slice (`iec` is the scoped port with no corpus gate,
-`cen_pfs` is vendored-only), so every slice here is byte-identical
-across the refresh — including the ansi, wmo, iho and iala slices,
-which are byte copies of `tests/<flavor>/` at this same ref (their
-flavor-only pins collapsed into `testsuite_ref`). `nesc` and `ire`
-are vendored-only (no `tests/<flavor>/` corpus in the testsuite).
-The `iso` slice is the flavor-parity port (pubid/pubid-rs#50): a byte
-copy of `tests/iso/` at this same ref. The `ieee` slice is the port
-that followed: a byte copy of `tests/ieee/` (25 files) at this same
-ref — its `_status.yaml` carries the flavor's own ledger state
-(`clean: false`, 6 documented known mismatches), so the runner reports
-the flavor as `ledger`, gating only past that documented ceiling.
+slice was copied from `pubid/pubid-testsuite@c7124a71ff5e8b8ec999adec946b6f565e8092d8`
+(`tests/<flavor>/`) — testsuite main after the BSI Tranche A corpus
+round (pubid-testsuite#180), on top of the v2.0.88 corpus freeze (#178,
+after the cen_pfs tail-facets freeze #177 and the IEC flywheel corpus
+rounds #172/#174). Since the previous pin (12ae8809, #178) `tests/`
+changed only for `bsi` (28 files), `bsi_pfs` (11 files) and the
+`reference-docs/bsi*` files: every other slice here is byte-identical
+across the refresh (the bsi slice is the new vendored slice for the
+bsi port, pubid-rs#50; `bsi_pfs` stays out — it is vendored-only).
+`nesc` and `ire` are vendored-only (no `tests/<flavor>/` corpus in the
+testsuite). The `iso` slice is the flavor-parity port (pubid/pubid-rs#50):
+a byte copy of `tests/iso/` at the previous pin. The `ieee` slice is
+the port that followed: a byte copy of `tests/ieee/` (25 files) — its
+`_status.yaml` carries the flavor's own ledger state (`clean: false`,
+6 documented known mismatches), so the runner reports the flavor as
+`ledger`, gating only past that documented ceiling.
 The `itu` slice is the third flavor-parity port: a byte copy of
-`tests/itu/` (18 files) at this same ref. Its ledger is clean
-(`clean: true`, no known mismatches) and it carries no
-`_negative.yaml`, so every one of its 2,756 rows gates; its
-`_normalization.yaml` records the four `ITU-T OB.…` → `ITU OB No. …`
-spelling normalizations (exporter metadata, not corpus rows).
+`tests/itu/` (18 files). Its ledger is clean (`clean: true`, no known
+mismatches) and it carries no `_negative.yaml`, so every one of its
+2,756 rows gates; its `_normalization.yaml` records the four
+`ITU-T OB.…` → `ITU OB No. …` spelling normalizations (exporter
+metadata, not corpus rows).
 The `nist` slice is the port that followed: a byte copy of `tests/nist/` (21
-files) at this same ref — its `_status.yaml` is clean (0 known
-mismatches), so every gated row counts.
+files) — its `_status.yaml` is clean (0 known mismatches), so every
+gated row counts.
+The `bsi` slice is the port that followed: a byte copy of `tests/bsi/`
+(31 files — 27 class fixtures, `_negative.yaml`, `_status.yaml`, plus
+the exporter's `_debt.yaml` / `_normalization.yaml` metadata) at this
+ref — its `_status.yaml` is clean (0 known mismatches), so all 1,620
+gated rows and the 48 negatives gate.
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -61,6 +64,38 @@ File sha256s at the pinned ref:
   - `_negative.yaml` sha256 33259bc818f41ea3650bdf26565ae8694a34c096ec30c7fadc32f44042b209fd
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `eprint.yaml` sha256 65041d54df527948f3d9b1853ecefaffb96893de2a13113c830ebb37cb5609b1
+- bsi:
+  - `_debt.yaml` sha256 36c2a617b9111c69e9e5e535d5fc06c93e77c9619ce32d5c070e4fe5fa85ef8c
+  - `_negative.yaml` sha256 2b6a70fbe9e00862d6e654b8f2950b905e12796af55fb88134a95b3bb425c9ea
+  - `_normalization.yaml` sha256 2f5a7932c49baa2baf60cc4c07d00da7bbbd0b29f0ef611a09c099e15fdc6013
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `addendum_document.yaml` sha256 5d3e0642cf812612f90dfcaf7f13da1ce081ca6122f94561b60949ec8b424471
+  - `adopted_european_norm.yaml` sha256 66b090c38c0890b50a174e87c70d8211ac9a3feecdf3957401a9e748a4113664
+  - `adopted_international_standard.yaml` sha256 42514e3384f49d95ffcdbc8bd5f5b69f4dd6b017af5e4d2cdc88d4c8f2f95157
+  - `aerospace_standard.yaml` sha256 764d82ee009c0db5c8762b9c80552b4dc9d5ac003fa675de5407b1080c93c146
+  - `british_standard.yaml` sha256 721876f015744e1c8d9f7984aae5f65093beef12edbf79354a3cb7f6b50d2953
+  - `bundled_identifier.yaml` sha256 00509deec693a1aa02740ca0e177e0f9b47516f8b7e55c1777c61c640d93f9e8
+  - `committee_document.yaml` sha256 bc729fd5d7c837bc739f21300981d4dc83319f3cd1b5572cf7c4a55429be6a7f
+  - `consolidated_identifier.yaml` sha256 4fcc30248f356bb48f3c60aa402e06dc2e78cede26dce472244fd6b7001bae32
+  - `detailed_specification.yaml` sha256 4f7292ef67b5d554f1d5bbb7be2a449d5533efad472c4461ee2881916d7be5f1
+  - `disc.yaml` sha256 a48f8da93fcd8c2b3fbd9590292aece07d4aebf0dfba4877051384077b4cc84d
+  - `draft_document.yaml` sha256 bbe74cf78c6d1ae4845a0493411433d8b3e2bf03b503a084fec85b23a76ad4b0
+  - `expert_commentary.yaml` sha256 9ccd6dce29dfaa09a4fac1ea76e984b21df1b58b802e3aa8b1d60b91a859f68c
+  - `explanatory_supplement.yaml` sha256 6733a336f5aeb13159b98d8237d72ff24e1f2f432c7ffec25870ac3cde137ad0
+  - `flex.yaml` sha256 1ca75c1f4af66774312e51aaa272fcee32564d7532eebf9945d7f8058fbda6e9
+  - `index.yaml` sha256 7295718f5573d7bc4488fe3d87df39d0ca81781fc1d1766c2f5a1048bdaa2b09
+  - `method.yaml` sha256 6228a1c0541a5bea69376a38807a6fa0cc00c06341bf058176eff355d63ca701
+  - `national_annex.yaml` sha256 31741c3cc874bac9e9dca9f78c1194e4b269baa3fbdb17cc0f6ac59c3afb912b
+  - `publicly_available_specification.yaml` sha256 a7c7428f4df0cb09d68823176ce0799b541b9aa5fcea8cae1dd009df3e1b0350
+  - `published_document.yaml` sha256 8cd68391972c54dbaa8c04a42c07b38973c756b3023e12d8bfaf19c2778fce09
+  - `section.yaml` sha256 4c3918d3915cb7b7277451ff8208f3df20d8801bba134386a07ccfb3bf08d33f
+  - `set.yaml` sha256 d4f1503a71fcb57b69b6555a4b6564eaefeb0fa4eda36040fafbb92a167f5b8a
+  - `standalone_amendment.yaml` sha256 16321d4061c2595599e0d38c490257e7afe1dbc5e015c37d8389eba60e9de6ee
+  - `supplement_document.yaml` sha256 69747860ea65db0c7eec2dd1f811911955ab3f097462cc32b69b24570dc99f4e
+  - `supplementary_index.yaml` sha256 0fd71dd57b58fe83f350806fe843432873bab564d601f3469110edf9fc6d6615
+  - `technical_specification.yaml` sha256 73f22aa3b43c309d0b7d44ad602ae28be16b7dd6b328e16ccf1cd3bd18551589
+  - `test_method.yaml` sha256 b06a7ec4133183e1bd3db916605757ec5f99231731d7edd50273a8146cb5f709
+  - `value_added_publication.yaml` sha256 a274d904f5b3a96b8a717f6933ecec892aa7e376d55547e75f7a0577a3a283fb
 - ccsds:
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `base.yaml` sha256 d209866cb1a21f6ad408a14017deda6d5c1ca33cf87c3d5b51201d907692ab0f

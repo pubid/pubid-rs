@@ -1,0 +1,4243 @@
+---
+- id: bsi.consolidated_identifier.0030
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:british-standard
+        number: '10125'
+        year: '2014'
+    identifiers:
+    - _type: pubid:bsi:british-standard
+      number: '10125'
+      year: '2014'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2016'
+      base:
+        _type: pubid:bsi:british-standard
+        number: '10125'
+        year: '2014'
+  representations:
+    human: BS 10125:2014+A1:2016
+    urn: urn:bsi:bs:10125:2014:amd:1:2016
+  style: v3
+- id: bsi.consolidated_identifier.0259
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '68'
+          prefix: 2SP
+        - _type: pubid:bsi:identifier
+          number: '71'
+          prefix: 2SP
+          explicit_prefix: true
+          explicit_publisher: true
+        separators:
+        - " to "
+        common_year:
+          year: '1973'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '68'
+        prefix: 2SP
+      - _type: pubid:bsi:identifier
+        number: '71'
+        prefix: 2SP
+        explicit_prefix: true
+        explicit_publisher: true
+      separators:
+      - " to "
+      common_year:
+        year: '1973'
+    - _type: pubid:bsi:amendment
+      number: '3'
+      year: '2015'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '68'
+          prefix: 2SP
+        - _type: pubid:bsi:identifier
+          number: '71'
+          prefix: 2SP
+          explicit_prefix: true
+          explicit_publisher: true
+        separators:
+        - " to "
+        common_year:
+          year: '1973'
+  representations:
+    human: BS 2SP 68 to BS 2SP 71:1973+A3:2015
+    urn: urn:bsi:bs:68:amd:3:2015
+  style: v3
+- id: bsi.consolidated_identifier.0356
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:aerospace-standard
+        number: '117'
+        year: '1962'
+        prefix: 3A
+    identifiers:
+    - _type: pubid:bsi:aerospace-standard
+      number: '117'
+      year: '1962'
+      prefix: 3A
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2016'
+      base:
+        _type: pubid:bsi:aerospace-standard
+        number: '117'
+        year: '1962'
+        prefix: 3A
+  representations:
+    human: BS 3A 117:1962+A2:2016
+    urn: urn:bsi:bs:3a:117:1962:amd:2:2016
+  style: v3
+- id: bsi.consolidated_identifier.0399
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:aerospace-standard
+        number: '500'
+        prefix: 3L
+    identifiers:
+    - _type: pubid:bsi:aerospace-standard
+      number: '500'
+      prefix: 3L
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:aerospace-standard
+        number: '500'
+        prefix: 3L
+      amd_suffix_form: true
+  representations:
+    human: BS 3L 500 AMD1
+    urn: urn:bsi:bs:3l:500:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0601
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:british-standard
+        number: '6305'
+        year: '1992'
+    identifiers:
+    - _type: pubid:bsi:british-standard
+      number: '6305'
+      year: '1992'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:british-standard
+        number: '6305'
+        year: '1992'
+      amd_suffix_form: true
+  representations:
+    human: BS 6305:1992 AMD1
+    urn: urn:bsi:bs:6305:1992:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0604
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:british-standard
+        number: '646'
+        year: '1958'
+    identifiers:
+    - _type: pubid:bsi:british-standard
+      number: '646'
+      year: '1958'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2013'
+      base:
+        _type: pubid:bsi:british-standard
+        number: '646'
+        year: '1958'
+  representations:
+    human: BS 646:1958+A2:2013
+    urn: urn:bsi:bs:646:1958:amd:2:2013
+  style: v3
+- id: bsi.consolidated_identifier.0612
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:british-standard
+        number: '7671'
+    identifiers:
+    - _type: pubid:bsi:british-standard
+      number: '7671'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      base:
+        _type: pubid:bsi:british-standard
+        number: '7671'
+      amd_suffix_form: true
+  representations:
+    human: BS 7671 AMD2
+    urn: urn:bsi:bs:7671:amd:2
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS 7671 Amendment 2:August 2013
+    style: v3
+- id: bsi.consolidated_identifier.0613
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:british-standard
+        number: '7671'
+        year: '2018'
+    identifiers:
+    - _type: pubid:bsi:british-standard
+      number: '7671'
+      year: '2018'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2022'
+      base:
+        _type: pubid:bsi:british-standard
+        number: '7671'
+        year: '2018'
+  representations:
+    human: BS 7671:2018+A2:2022
+    urn: urn:bsi:bs:7671:2018:amd:2:2022
+  style: v3
+- id: bsi.consolidated_identifier.0616
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:british-standard
+        number: '7870'
+        part: '1'
+        year: '2011'
+    identifiers:
+    - _type: pubid:bsi:british-standard
+      number: '7870'
+      part: '1'
+      year: '2011'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2022'
+      base:
+        _type: pubid:bsi:british-standard
+        number: '7870'
+        part: '1'
+        year: '2011'
+  representations:
+    human: BS 7870-1:2011+A1:2022
+    urn: urn:bsi:bs:7870:-1:2011:amd:1:2022
+  style: v3
+- id: bsi.consolidated_identifier.0689
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:aerospace-standard
+        number: '242'
+        part: A 245
+        year: '1974'
+        prefix: A
+    identifiers:
+    - _type: pubid:bsi:aerospace-standard
+      number: '242'
+      part: A 245
+      year: '1974'
+      prefix: A
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2017'
+      base:
+        _type: pubid:bsi:aerospace-standard
+        number: '242'
+        part: A 245
+        year: '1974'
+        prefix: A
+  representations:
+    human: BS A 242-A 245:1974+A1:2017
+    urn: urn:bsi:bs:a:242:-A 245:1974:amd:1:2017
+  style: v3
+- id: bsi.consolidated_identifier.0692
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:aerospace-standard
+        number: '246'
+        part: A 249
+        year: '1974'
+        prefix: A
+    identifiers:
+    - _type: pubid:bsi:aerospace-standard
+      number: '246'
+      part: A 249
+      year: '1974'
+      prefix: A
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2017'
+      base:
+        _type: pubid:bsi:aerospace-standard
+        number: '246'
+        part: A 249
+        year: '1974'
+        prefix: A
+  representations:
+    human: BS A 246-A 249:1974+A1:2017
+    urn: urn:bsi:bs:a:246:-A 249:1974:amd:1:2017
+  style: v3
+- id: bsi.consolidated_identifier.0695
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:aerospace-standard
+        number: '275'
+        part: A 280
+        year: '1981'
+        prefix: A
+    identifiers:
+    - _type: pubid:bsi:aerospace-standard
+      number: '275'
+      part: A 280
+      year: '1981'
+      prefix: A
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2011'
+      base:
+        _type: pubid:bsi:aerospace-standard
+        number: '275'
+        part: A 280
+        year: '1981'
+        prefix: A
+  representations:
+    human: BS A 275-A 280:1981+A2:2011
+    urn: urn:bsi:bs:a:275:-A 280:1981:amd:2:2011
+  style: v3
+- id: bsi.consolidated_identifier.0706
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '55'
+          prefix: A
+        - _type: pubid:bsi:identifier
+          number: '56'
+          prefix: A
+        separators:
+        - " and "
+        common_year:
+          year: '1951'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '55'
+        prefix: A
+      - _type: pubid:bsi:identifier
+        number: '56'
+        prefix: A
+      separators:
+      - " and "
+      common_year:
+        year: '1951'
+    - _type: pubid:bsi:amendment
+      number: '3'
+      year: '2012'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '55'
+          prefix: A
+        - _type: pubid:bsi:identifier
+          number: '56'
+          prefix: A
+        separators:
+        - " and "
+        common_year:
+          year: '1951'
+  representations:
+    human: BS A 55 and 56:1951+A3:2012
+    urn: urn:bsi:bs:55:amd:3:2012
+  style: v3
+- id: bsi.consolidated_identifier.0787
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:aerospace-standard
+        number: '11'
+        prefix: CISPR
+    identifiers:
+    - _type: pubid:bsi:aerospace-standard
+      number: '11'
+      prefix: CISPR
+    - _type: pubid:bsi:amendment
+      number: '2'
+      base:
+        _type: pubid:bsi:aerospace-standard
+        number: '11'
+        prefix: CISPR
+      amd_suffix_form: true
+  representations:
+    human: BS CISPR 11 AMD2
+    urn: urn:bsi:bs:cispr:11:amd:2
+  style: v3
+- id: bsi.consolidated_identifier.0795
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1005'
+          part: '1'
+          year: '2001'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1005'
+        part: '1'
+        year: '2001'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2008'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1005'
+          part: '1'
+          year: '2001'
+  representations:
+    human: BS EN 1005-1:2001+A1:2008
+    urn: urn:bsi:bs:1005:-1:2001:amd:1:2008
+  style: v3
+- id: bsi.consolidated_identifier.0796
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1005'
+          part: '3'
+          year: '2002'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1005'
+        part: '3'
+        year: '2002'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2008'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1005'
+          part: '3'
+          year: '2002'
+  representations:
+    human: BS EN 1005-3:2002+A1:2008
+    urn: urn:bsi:bs:1005:-3:2002:amd:1:2008
+  style: v3
+- id: bsi.consolidated_identifier.0818
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '12620'
+          year: '2002'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '12620'
+        year: '2002'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2008'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '12620'
+          year: '2002'
+  representations:
+    human: BS EN 12620:2002+A1:2008
+    urn: urn:bsi:bs:12620:2002:amd:1:2008
+  style: v3
+- id: bsi.consolidated_identifier.0819
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '12649'
+          year: '2008'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '12649'
+        year: '2008'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2011'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '12649'
+          year: '2008'
+  representations:
+    human: BS EN 12649:2008+A1:2011
+    urn: urn:bsi:bs:12649:2008:amd:1:2011
+  style: v3
+- id: bsi.consolidated_identifier.0822
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13059'
+          year: '2002'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '13059'
+        year: '2002'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2008'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13059'
+          year: '2002'
+  representations:
+    human: BS EN 13059:2002+A1:2008
+    urn: urn:bsi:bs:13059:2002:amd:1:2008
+  style: v3
+- id: bsi.consolidated_identifier.0823
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1317'
+          part: '5'
+          year: '2007'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1317'
+        part: '5'
+        year: '2007'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2012'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1317'
+          part: '5'
+          year: '2007'
+  representations:
+    human: BS EN 1317-5:2007+A2:2012
+    urn: urn:bsi:bs:1317:-5:2007:amd:2:2012
+  style: v3
+- id: bsi.consolidated_identifier.0824
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13277'
+          part: '4'
+          year: '2001'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '13277'
+        part: '4'
+        year: '2001'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2007'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13277'
+          part: '4'
+          year: '2001'
+  representations:
+    human: BS EN 13277-4:2001+A1:2007
+    urn: urn:bsi:bs:13277:-4:2001:amd:1:2007
+  style: v3
+- id: bsi.consolidated_identifier.0825
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13390'
+          year: '2002'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '13390'
+        year: '2002'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2009'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13390'
+          year: '2002'
+  representations:
+    human: BS EN 13390:2002+A1:2009
+    urn: urn:bsi:bs:13390:2002:amd:1:2009
+  style: v3
+- id: bsi.consolidated_identifier.0826
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13445'
+          part: '3'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '13445'
+        part: '3'
+    - _type: pubid:bsi:amendment
+      number: '5'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13445'
+          part: '3'
+      amd_suffix_form: true
+  representations:
+    human: BS EN 13445-3 AMD5
+    urn: urn:bsi:bs:13445:-3:amd:5
+  style: v3
+- id: bsi.consolidated_identifier.0827
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13480'
+          part: '4'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '13480'
+        part: '4'
+    - _type: pubid:bsi:amendment
+      number: '4'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13480'
+          part: '4'
+      amd_suffix_form: true
+  representations:
+    human: BS EN 13480-4 AMD4
+    urn: urn:bsi:bs:13480:-4:amd:4
+  style: v3
+- id: bsi.consolidated_identifier.0828
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13480'
+          part: '5'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '13480'
+        part: '5'
+    - _type: pubid:bsi:amendment
+      number: '3'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13480'
+          part: '5'
+      amd_suffix_form: true
+  representations:
+    human: BS EN 13480-5 AMD3
+    urn: urn:bsi:bs:13480:-5:amd:3
+  style: v3
+- id: bsi.consolidated_identifier.0835
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1366'
+          part: '10'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1366'
+        part: '10'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1366'
+          part: '10'
+      amd_suffix_form: true
+  representations:
+    human: BS EN 1366-10 AMD1
+    urn: urn:bsi:bs:1366:-10:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0838
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13889'
+          year: '2003'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '13889'
+        year: '2003'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2008'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '13889'
+          year: '2003'
+  representations:
+    human: BS EN 13889:2003+A1:2008
+    urn: urn:bsi:bs:13889:2003:amd:1:2008
+  style: v3
+- id: bsi.consolidated_identifier.0862
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '16005'
+          year: '2023'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '16005'
+        year: '2023'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2024'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '16005'
+          year: '2023'
+  representations:
+    human: BS EN 16005:2023+A1:2024
+    urn: urn:bsi:bs:16005:2023:amd:1:2024
+  style: v3
+- id: bsi.consolidated_identifier.0863
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '16228'
+          part: '3'
+          year: '2014'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '16228'
+        part: '3'
+        year: '2014'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2021'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '16228'
+          part: '3'
+          year: '2014'
+  representations:
+    human: BS EN 16228-3:2014+A1:2021
+    urn: urn:bsi:bs:16228:-3:2014:amd:1:2021
+  style: v3
+- id: bsi.consolidated_identifier.0868
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1863'
+          part: '1'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1863'
+        part: '1'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1863'
+          part: '1'
+      amd_suffix_form: true
+  representations:
+    human: BS EN 1863-1 AMD1
+    urn: urn:bsi:bs:1863:-1:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0869
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1870'
+          part: '5'
+          year: '2002'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1870'
+        part: '5'
+        year: '2002'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2012'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1870'
+          part: '5'
+          year: '2002'
+  representations:
+    human: BS EN 1870-5:2002+A2:2012
+    urn: urn:bsi:bs:1870:-5:2002:amd:2:2012
+  style: v3
+- id: bsi.consolidated_identifier.0872
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1999'
+          part: 1-1
+          year: '2007'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1999'
+        part: 1-1
+        year: '2007'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2013'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '1999'
+          part: 1-1
+          year: '2007'
+  representations:
+    human: BS EN 1999-1-1:2007+A2:2013
+    urn: urn:bsi:bs:1999:-1-1:2007:amd:2:2013
+  style: v3
+- id: bsi.consolidated_identifier.0892
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '50290'
+          part: 2-21
+          year: '2002'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '50290'
+        part: 2-21
+        year: '2002'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2007'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '50290'
+          part: 2-21
+          year: '2002'
+  representations:
+    human: BS EN 50290-2-21:2002+A1:2007
+    urn: urn:bsi:bs:50290:-2-21:2002:amd:1:2007
+  style: v3
+- id: bsi.consolidated_identifier.0899
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '55013'
+          year: '2001'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '55013'
+        year: '2001'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2006'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '55013'
+          year: '2001'
+  representations:
+    human: BS EN 55013:2001+A2:2006
+    urn: urn:bsi:bs:55013:2001:amd:2:2006
+  style: v3
+- id: bsi.consolidated_identifier.0901
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '55014'
+          part: '2'
+          year: '1997'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '55014'
+        part: '2'
+        year: '1997'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2008'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '55014'
+          part: '2'
+          year: '1997'
+  representations:
+    human: BS EN 55014-2:1997+A2:2008
+    urn: urn:bsi:bs:55014:-2:1997:amd:2:2008
+  style: v3
+- id: bsi.consolidated_identifier.0902
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '55016'
+          part: 1-2
+          year: '2004'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '55016'
+        part: 1-2
+        year: '2004'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2006'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '55016'
+          part: 1-2
+          year: '2004'
+  representations:
+    human: BS EN 55016-1-2:2004+A2:2006
+    urn: urn:bsi:bs:55016:-1-2:2004:amd:2:2006
+  style: v3
+- id: bsi.consolidated_identifier.0903
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '55016'
+          part: 1-4
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '55016'
+        part: 1-4
+    - _type: pubid:bsi:amendment
+      number: '2'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '55016'
+          part: 1-4
+      amd_suffix_form: true
+  representations:
+    human: BS EN 55016-1-4 AMD2
+    urn: urn:bsi:bs:55016:-1-4:amd:2
+  style: v3
+- id: bsi.consolidated_identifier.0904
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '55016'
+          part: 1-5
+          year: '2004'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '55016'
+        part: 1-5
+        year: '2004'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2012'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '55016'
+          part: 1-5
+          year: '2004'
+  representations:
+    human: BS EN 55016-1-5:2004+A1:2012
+    urn: urn:bsi:bs:55016:-1-5:2004:amd:1:2012
+  style: v3
+- id: bsi.consolidated_identifier.0907
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '60065'
+            year: '2014'
+          implicit_adoption: true
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '60065'
+          year: '2014'
+        implicit_adoption: true
+    - _type: pubid:bsi:amendment
+      number: '11'
+      year: '2017'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '60065'
+            year: '2014'
+          implicit_adoption: true
+  representations:
+    human: BS EN 60065:2014+A11:2017
+    urn: urn:bsi:bs:60065:2014:amd:11:2017
+  style: v3
+- id: bsi.consolidated_identifier.0915
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60320'
+          part: 2-1
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60320'
+        part: 2-1
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60320'
+          part: 2-1
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60320-2-1 AMD1
+    urn: urn:bsi:bs:60320:-2-1:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0917
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-24
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60335'
+        part: 2-24
+    - _type: pubid:bsi:amendment
+      number: AA
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-24
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60335-2-24 AMD AA
+    urn: urn:bsi:bs:60335:-2-24:amd:AA
+  style: v3
+- id: bsi.consolidated_identifier.0918
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-26
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60335'
+        part: 2-26
+    - _type: pubid:bsi:amendment
+      number: '11'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-26
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60335-2-26 AMD11
+    urn: urn:bsi:bs:60335:-2-26:amd:11
+  style: v3
+- id: bsi.consolidated_identifier.0919
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-27
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60335'
+        part: 2-27
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-27
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60335-2-27 AMD1
+    urn: urn:bsi:bs:60335:-2-27:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0920
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-27
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60335'
+        part: 2-27
+    - _type: pubid:bsi:amendment
+      number: '2'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-27
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60335-2-27 AMD2
+    urn: urn:bsi:bs:60335:-2-27:amd:2
+  style: v3
+- id: bsi.consolidated_identifier.0921
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-39
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60335'
+        part: 2-39
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-39
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60335-2-39 AMD1
+    urn: urn:bsi:bs:60335:-2-39:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0922
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-42
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60335'
+        part: 2-42
+    - _type: pubid:bsi:amendment
+      number: '2'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-42
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60335-2-42 AMD2
+    urn: urn:bsi:bs:60335:-2-42:amd:2
+  style: v3
+- id: bsi.consolidated_identifier.0923
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-50
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60335'
+        part: 2-50
+    - _type: pubid:bsi:amendment
+      number: '2'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-50
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60335-2-50 AMD2
+    urn: urn:bsi:bs:60335:-2-50:amd:2
+  style: v3
+- id: bsi.consolidated_identifier.0924
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-53
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60335'
+        part: 2-53
+    - _type: pubid:bsi:amendment
+      number: AA
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-53
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60335-2-53 AMD AA
+    urn: urn:bsi:bs:60335:-2-53:amd:AA
+  style: v3
+- id: bsi.consolidated_identifier.0925
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-65
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60335'
+        part: 2-65
+    - _type: pubid:bsi:amendment
+      number: AA
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-65
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60335-2-65 AMD AA
+    urn: urn:bsi:bs:60335:-2-65:amd:AA
+  style: v3
+- id: bsi.consolidated_identifier.0926
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-67
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60335'
+        part: 2-67
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-67
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60335-2-67 AMD1
+    urn: urn:bsi:bs:60335:-2-67:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0927
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-69
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60335'
+        part: 2-69
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-69
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60335-2-69 AMD1
+    urn: urn:bsi:bs:60335:-2-69:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0928
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-75
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60335'
+        part: 2-75
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60335'
+          part: 2-75
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60335-2-75 AMD1
+    urn: urn:bsi:bs:60335:-2-75:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0941
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60670'
+          part: '21'
+          year: '2007'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60670'
+        part: '21'
+        year: '2007'
+    - _type: pubid:bsi:amendment
+      number: '11'
+      year: '2023'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60670'
+          part: '21'
+          year: '2007'
+  representations:
+    human: BS EN 60670-21:2007+A11:2023
+    urn: urn:bsi:bs:60670:-21:2007:amd:11:2023
+  style: v3
+- id: bsi.consolidated_identifier.0942
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60670'
+          part: '22'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60670'
+        part: '22'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60670'
+          part: '22'
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60670-22 AMD1
+    urn: urn:bsi:bs:60670:-22:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0944
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60702'
+          part: '1'
+          year: '2002'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60702'
+        part: '1'
+        year: '2002'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2015'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60702'
+          part: '1'
+          year: '2002'
+  representations:
+    human: BS EN 60702-1:2002+A1:2015
+    urn: urn:bsi:bs:60702:-1:2002:amd:1:2015
+  style: v3
+- id: bsi.consolidated_identifier.0945
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60702'
+          part: '2'
+          year: '2002'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60702'
+        part: '2'
+        year: '2002'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2015'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60702'
+          part: '2'
+          year: '2002'
+  representations:
+    human: BS EN 60702-2:2002+A1:2015
+    urn: urn:bsi:bs:60702:-2:2002:amd:1:2015
+  style: v3
+- id: bsi.consolidated_identifier.0946
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60730'
+          part: 2-19
+          year: '2002'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60730'
+        part: 2-19
+        year: '2002'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2008'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60730'
+          part: 2-19
+          year: '2002'
+  representations:
+    human: BS EN 60730-2-19:2002+A2:2008
+    urn: urn:bsi:bs:60730:-2-19:2002:amd:2:2008
+  style: v3
+- id: bsi.consolidated_identifier.0947
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '60731'
+          implicit_adoption: true
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '60731'
+        implicit_adoption: true
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '60731'
+          implicit_adoption: true
+      amd_suffix_form: true
+  representations:
+    human: BS EN 60731 AMD1
+    urn: urn:bsi:bs:60731:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0948
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60898'
+          part: '1'
+          year: '2019'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '60898'
+        part: '1'
+        year: '2019'
+    - _type: pubid:bsi:amendment
+      number: '11'
+      year: '2024'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '60898'
+          part: '1'
+          year: '2019'
+  representations:
+    human: BS EN 60898-1:2019+A11:2024
+    urn: urn:bsi:bs:60898:-1:2019:amd:11:2024
+  style: v3
+- id: bsi.consolidated_identifier.0949
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '61184'
+          implicit_adoption: true
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '61184'
+        implicit_adoption: true
+    - _type: pubid:bsi:amendment
+      number: '2'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '61184'
+          implicit_adoption: true
+      amd_suffix_form: true
+  representations:
+    human: BS EN 61184 AMD2
+    urn: urn:bsi:bs:61184:amd:2
+  style: v3
+- id: bsi.consolidated_identifier.0953
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '618'
+          year: '2002'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '618'
+        year: '2002'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2010'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '618'
+          year: '2002'
+  representations:
+    human: BS EN 618:2002+A1:2010
+    urn: urn:bsi:bs:618:2002:amd:1:2010
+  style: v3
+- id: bsi.consolidated_identifier.0956
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '61937'
+          part: '6'
+          year: '2006'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '61937'
+        part: '6'
+        year: '2006'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2014'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '61937'
+          part: '6'
+          year: '2006'
+  representations:
+    human: BS EN 61937-6:2006+A1:2014
+    urn: urn:bsi:bs:61937:-6:2006:amd:1:2014
+  style: v3
+- id: bsi.consolidated_identifier.0957
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '62019'
+          implicit_adoption: true
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '62019'
+        implicit_adoption: true
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '62019'
+          implicit_adoption: true
+      amd_suffix_form: true
+  representations:
+    human: BS EN 62019 AMD1
+    urn: urn:bsi:bs:62019:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0958
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '62054'
+          part: '21'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '62054'
+        part: '21'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '62054'
+          part: '21'
+      amd_suffix_form: true
+  representations:
+    human: BS EN 62054-21 AMD1
+    urn: urn:bsi:bs:62054:-21:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0961
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '62532'
+          implicit_adoption: true
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '62532'
+        implicit_adoption: true
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '62532'
+          implicit_adoption: true
+      amd_suffix_form: true
+  representations:
+    human: BS EN 62532 AMD1
+    urn: urn:bsi:bs:62532:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0964
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '80601'
+          part: 2-58
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '80601'
+        part: 2-58
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '80601'
+          part: 2-58
+      amd_suffix_form: true
+  representations:
+    human: BS EN 80601-2-58 AMD1
+    urn: urn:bsi:bs:80601:-2-58:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0965
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '81'
+          part: '70'
+          year: '2021'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '81'
+        part: '70'
+        year: '2021'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2022'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '81'
+          part: '70'
+          year: '2021'
+  representations:
+    human: BS EN 81-70:2021+A1:2022
+    urn: urn:bsi:bs:81:-70:2021:amd:1:2022
+  style: v3
+- id: bsi.consolidated_identifier.0966
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '836'
+          year: '1997'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '836'
+        year: '1997'
+    - _type: pubid:bsi:amendment
+      number: '4'
+      year: '2011'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:european-norm
+          number: '836'
+          year: '1997'
+  representations:
+    human: BS EN 836:1997+A4:2011
+    urn: urn:bsi:bs:836:1997:amd:4:2011
+  style: v3
+- id: bsi.consolidated_identifier.0980
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '62841'
+            part: '4'
+            subpart: '5'
+            year: '2021'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '62841'
+          part: '4'
+          subpart: '5'
+          year: '2021'
+    - _type: pubid:bsi:amendment
+      number: '11'
+      year: '2021'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '62841'
+            part: '4'
+            subpart: '5'
+            year: '2021'
+  representations:
+    human: BS EN IEC 62841-4-5:2021+A11:2021
+    urn: urn:bsi:bs:62841:-4:-5:2021:amd:11:2021
+  style: v3
+- id: bsi.consolidated_identifier.0981
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '62841'
+            part: '4'
+            subpart: '7'
+            year: '2022'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          number: '62841'
+          part: '4'
+          subpart: '7'
+          year: '2022'
+    - _type: pubid:bsi:amendment
+      number: '11'
+      year: '2022'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            number: '62841'
+            part: '4'
+            subpart: '7'
+            year: '2022'
+  representations:
+    human: BS EN IEC 62841-4-7:2022+A11:2022
+    urn: urn:bsi:bs:62841:-4:-7:2022:amd:11:2022
+  style: v3
+- id: bsi.consolidated_identifier.0983
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            copublishers:
+            - IEEE
+            number: '60076'
+            part: '57'
+            subpart: '1202'
+            year: '2025'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iec:international-standard
+          copublishers:
+          - IEEE
+          number: '60076'
+          part: '57'
+          subpart: '1202'
+          year: '2025'
+    - _type: pubid:bsi:amendment
+      number: '11'
+      year: '2025'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iec:international-standard
+            copublishers:
+            - IEEE
+            number: '60076'
+            part: '57'
+            subpart: '1202'
+            year: '2025'
+  representations:
+    human: BS EN IEC/IEEE 60076-57-1202:2025+A11:2025
+    urn: urn:bsi:bs:60076:-57:-1202:2025:amd:11:2025
+  style: v3
+- id: bsi.consolidated_identifier.0992
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '13297'
+            year: '2021'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '13297'
+          year: '2021'
+    - _type: pubid:bsi:amendment
+      number: '11'
+      year: '2023'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '13297'
+            year: '2021'
+  representations:
+    human: BS EN ISO 13297:2021+A11:2023
+    urn: urn:bsi:bs:13297:2021:amd:11:2023
+  style: v3
+- id: bsi.consolidated_identifier.0996
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '15798'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '15798'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '15798'
+      amd_suffix_form: true
+  representations:
+    human: BS EN ISO 15798 AMD1
+    urn: urn:bsi:bs:15798:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.0997
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '15848'
+            part: '1'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '15848'
+          part: '1'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '15848'
+            part: '1'
+      amd_suffix_form: true
+  representations:
+    human: BS EN ISO 15848-1 AMD1
+    urn: urn:bsi:bs:15848:-1:amd:1
+  style: v3
+- id: bsi.consolidated_identifier.1003
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '23251'
+            year: '2007'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '23251'
+          year: '2007'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2008'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '23251'
+            year: '2007'
+  representations:
+    human: BS EN ISO 23251:2007+A1:2008
+    urn: urn:bsi:bs:23251:2007:amd:1:2008
+  style: v3
+- id: bsi.consolidated_identifier.1007
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '4287'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '4287'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '4287'
+      amd_suffix_form: true
+  representations:
+    human: BS EN ISO 4287 AMD2
+    urn: urn:bsi:bs:4287:amd:2
+  style: v3
+- id: bsi.consolidated_identifier.1010
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '5395'
+            part: '3'
+            year: '2013'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '5395'
+          part: '3'
+          year: '2013'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2018'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '5395'
+            part: '3'
+            year: '2013'
+  representations:
+    human: BS EN ISO 5395-3:2013+A2:2018
+    urn: urn:bsi:bs:5395:-3:2013:amd:2:2018
+  style: v3
+- id: bsi.consolidated_identifier.1035
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:harmonization-document
+          number: '60269'
+          part: '2'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:harmonization-document
+        number: '60269'
+        part: '2'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:harmonization-document
+          number: '60269'
+          part: '2'
+      amd_suffix_form: true
+  representations:
+    human: BS HD 60269-2 AMD2
+    urn: urn:bsi:bs:60269:-2:amd:2
+  style: v3
+- id: bsi.consolidated_identifier.1036
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:harmonization-document
+          number: '60269'
+          part: '2'
+          year: '2013'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:harmonization-document
+        number: '60269'
+        part: '2'
+        year: '2013'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2022'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:harmonization-document
+          number: '60269'
+          part: '2'
+          year: '2013'
+  representations:
+    human: BS HD 60269-2:2013+A1:2022
+    urn: urn:bsi:bs:60269:-2:2013:amd:1:2022
+  style: v3
+- id: bsi.consolidated_identifier.1037
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:harmonization-document
+          number: '60269'
+          part: '2'
+          year: '2013'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:harmonization-document
+        number: '60269'
+        part: '2'
+        year: '2013'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2024'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:harmonization-document
+          number: '60269'
+          part: '2'
+          year: '2013'
+  representations:
+    human: BS HD 60269-2:2013+A2:2024
+    urn: urn:bsi:bs:60269:-2:2013:amd:2:2024
+  style: v3
+- id: bsi.consolidated_identifier.1039
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:harmonization-document
+          number: '60269'
+          part: '3'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:harmonization-document
+        number: '60269'
+        part: '3'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:harmonization-document
+          number: '60269'
+          part: '3'
+      amd_suffix_form: true
+  representations:
+    human: BS HD 60269-3 AMD2
+    urn: urn:bsi:bs:60269:-3:amd:2
+  style: v3
+- id: bsi.consolidated_identifier.1040
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:harmonization-document
+          number: '60269'
+          part: '3'
+          year: '2010'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:harmonization-document
+        number: '60269'
+        part: '3'
+        year: '2010'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2022'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:harmonization-document
+          number: '60269'
+          part: '3'
+          year: '2010'
+  representations:
+    human: BS HD 60269-3:2010+A2:2022
+    urn: urn:bsi:bs:60269:-3:2010:amd:2:2022
+  style: v3
+- id: bsi.consolidated_identifier.1042
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:harmonization-document
+          number: '60364'
+          part: 8-2
+          year: '2011'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      base:
+        _type: pubid:cencenelec:harmonization-document
+        number: '60364'
+        part: 8-2
+        year: '2011'
+    - _type: pubid:bsi:amendment
+      number: '11'
+      year: '2019'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        base:
+          _type: pubid:cencenelec:harmonization-document
+          number: '60364'
+          part: 8-2
+          year: '2011'
+  representations:
+    human: BS HD 60364-8-2:2011+A11:2019
+    urn: urn:bsi:bs:60364:-8-2:2011:amd:11:2019
+  style: v3
+- id: bsi.consolidated_identifier.1076
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-international-standard
+        base:
+          _type: pubid:iso:international-standard
+          number: '5593'
+          year: '1997'
+    identifiers:
+    - _type: pubid:bsi:adopted-international-standard
+      base:
+        _type: pubid:iso:international-standard
+        number: '5593'
+        year: '1997'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2007'
+      base:
+        _type: pubid:bsi:adopted-international-standard
+        base:
+          _type: pubid:iso:international-standard
+          number: '5593'
+          year: '1997'
+      separator: "/"
+  representations:
+    human: BS ISO 5593:1997/A1:2007
+    urn: urn:bsi:bs:5593:1997:amd:1:2007
+  style: v3
+- id: bsi.consolidated_identifier.1080
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-international-standard
+        base:
+          _type: pubid:iso:international-standard
+          number: '8727'
+          year: '1997'
+    identifiers:
+    - _type: pubid:bsi:adopted-international-standard
+      base:
+        _type: pubid:iso:international-standard
+        number: '8727'
+        year: '1997'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2015'
+      base:
+        _type: pubid:bsi:adopted-international-standard
+        base:
+          _type: pubid:iso:international-standard
+          number: '8727'
+          year: '1997'
+  representations:
+    human: BS ISO 8727:1997+A1:2015
+    urn: urn:bsi:bs:8727:1997:amd:1:2015
+  style: v3
+- id: bsi.consolidated_identifier.1086
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-international-standard
+        base:
+          _type: pubid:iso:international-standard
+          number: '19794'
+          part: '2'
+          year: '2011'
+          copublishers:
+          - IEC
+    identifiers:
+    - _type: pubid:bsi:adopted-international-standard
+      base:
+        _type: pubid:iso:international-standard
+        number: '19794'
+        part: '2'
+        year: '2011'
+        copublishers:
+        - IEC
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2015'
+      base:
+        _type: pubid:bsi:adopted-international-standard
+        base:
+          _type: pubid:iso:international-standard
+          number: '19794'
+          part: '2'
+          year: '2011'
+          copublishers:
+          - IEC
+  representations:
+    human: BS ISO/IEC 19794-2:2011+A2:2015
+    urn: urn:bsi:bs:19794:-2:2011:amd:2:2015
+  style: v3
+- id: bsi.consolidated_identifier.1088
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-international-standard
+        base:
+          _type: pubid:iso:international-standard
+          number: '19794'
+          part: '4'
+          year: '2011'
+          copublishers:
+          - IEC
+    identifiers:
+    - _type: pubid:bsi:adopted-international-standard
+      base:
+        _type: pubid:iso:international-standard
+        number: '19794'
+        part: '4'
+        year: '2011'
+        copublishers:
+        - IEC
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2015'
+      base:
+        _type: pubid:bsi:adopted-international-standard
+        base:
+          _type: pubid:iso:international-standard
+          number: '19794'
+          part: '4'
+          year: '2011'
+          copublishers:
+          - IEC
+  representations:
+    human: BS ISO/IEC 19794-4:2011+A2:2015
+    urn: urn:bsi:bs:19794:-4:2011:amd:2:2015
+  style: v3
+- id: bsi.consolidated_identifier.1090
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-international-standard
+        base:
+          _type: pubid:iso:international-standard
+          number: '19794'
+          part: '9'
+          year: '2011'
+          copublishers:
+          - IEC
+    identifiers:
+    - _type: pubid:bsi:adopted-international-standard
+      base:
+        _type: pubid:iso:international-standard
+        number: '19794'
+        part: '9'
+        year: '2011'
+        copublishers:
+        - IEC
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2015'
+      base:
+        _type: pubid:bsi:adopted-international-standard
+        base:
+          _type: pubid:iso:international-standard
+          number: '19794'
+          part: '9'
+          year: '2011'
+          copublishers:
+          - IEC
+  representations:
+    human: BS ISO/IEC 19794-9:2011+A2:2015
+    urn: urn:bsi:bs:19794:-9:2011:amd:2:2015
+  style: v3
+- id: bsi.consolidated_identifier.1161
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '10'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '11'
+          prefix: SP
+        separators:
+        - " & "
+        common_year:
+          year: '1949'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '10'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '11'
+        prefix: SP
+      separators:
+      - " & "
+      common_year:
+        year: '1949'
+    - _type: pubid:bsi:amendment
+      number: '3'
+      year: '2011'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '10'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '11'
+          prefix: SP
+        separators:
+        - " & "
+        common_year:
+          year: '1949'
+  representations:
+    human: BS SP 10 & 11:1949+A3:2011
+    urn: urn:bsi:bs:10:amd:3:2011
+  style: v3
+- id: bsi.consolidated_identifier.1162
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:aerospace-standard
+        number: '107'
+        part: '112'
+        year: '1954'
+        prefix: SP
+    identifiers:
+    - _type: pubid:bsi:aerospace-standard
+      number: '107'
+      part: '112'
+      year: '1954'
+      prefix: SP
+    - _type: pubid:bsi:amendment
+      number: '5'
+      year: '2012'
+      base:
+        _type: pubid:bsi:aerospace-standard
+        number: '107'
+        part: '112'
+        year: '1954'
+        prefix: SP
+  representations:
+    human: BS SP 107-112:1954+A5:2012
+    urn: urn:bsi:bs:sp:107:-112:1954:amd:5:2012
+  style: v3
+- id: bsi.consolidated_identifier.1164
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:aerospace-standard
+        number: '114'
+        year: '1955'
+        prefix: SP
+    identifiers:
+    - _type: pubid:bsi:aerospace-standard
+      number: '114'
+      year: '1955'
+      prefix: SP
+    - _type: pubid:bsi:amendment
+      number: '5'
+      year: '2013'
+      base:
+        _type: pubid:bsi:aerospace-standard
+        number: '114'
+        year: '1955'
+        prefix: SP
+  representations:
+    human: BS SP 114:1955+A5:2013
+    urn: urn:bsi:bs:sp:114:1955:amd:5:2013
+  style: v3
+- id: bsi.consolidated_identifier.1166
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:aerospace-standard
+        number: '119'
+        part: '120'
+        year: '1957'
+        prefix: SP
+    identifiers:
+    - _type: pubid:bsi:aerospace-standard
+      number: '119'
+      part: '120'
+      year: '1957'
+      prefix: SP
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2012'
+      base:
+        _type: pubid:bsi:aerospace-standard
+        number: '119'
+        part: '120'
+        year: '1957'
+        prefix: SP
+  representations:
+    human: BS SP 119-120:1957+A2:2012
+    urn: urn:bsi:bs:sp:119:-120:1957:amd:2:2012
+  style: v3
+- id: bsi.consolidated_identifier.1170
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '122'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '125'
+          prefix: SP
+        separators:
+        - " to "
+        common_year:
+          year: '1958'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '122'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '125'
+        prefix: SP
+      separators:
+      - " to "
+      common_year:
+        year: '1958'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2011'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '122'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '125'
+          prefix: SP
+        separators:
+        - " to "
+        common_year:
+          year: '1958'
+  representations:
+    human: BS SP 122 to 125:1958+A2:2011
+    urn: urn:bsi:bs:122:amd:2:2011
+  style: v3
+- id: bsi.consolidated_identifier.1172
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '126'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '127'
+          prefix: SP
+        separators:
+        - " & "
+        common_year:
+          year: '1959'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '126'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '127'
+        prefix: SP
+      separators:
+      - " & "
+      common_year:
+        year: '1959'
+    - _type: pubid:bsi:amendment
+      number: '3'
+      year: '2011'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '126'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '127'
+          prefix: SP
+        separators:
+        - " & "
+        common_year:
+          year: '1959'
+  representations:
+    human: BS SP 126 & 127:1959+A3:2011
+    urn: urn:bsi:bs:126:amd:3:2011
+  style: v3
+- id: bsi.consolidated_identifier.1174
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '134'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '138'
+          prefix: SP
+          explicit_prefix: true
+        separators:
+        - " to "
+        common_year:
+          year: '1968'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '134'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '138'
+        prefix: SP
+        explicit_prefix: true
+      separators:
+      - " to "
+      common_year:
+        year: '1968'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2012'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '134'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '138'
+          prefix: SP
+          explicit_prefix: true
+        separators:
+        - " to "
+        common_year:
+          year: '1968'
+  representations:
+    human: BS SP 134 to SP 138:1968+A1:2012
+    urn: urn:bsi:bs:134:amd:1:2012
+  style: v3
+- id: bsi.consolidated_identifier.1176
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '139'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '140'
+          prefix: SP
+          explicit_prefix: true
+        separators:
+        - " and "
+        common_year:
+          year: '1969'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '139'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '140'
+        prefix: SP
+        explicit_prefix: true
+      separators:
+      - " and "
+      common_year:
+        year: '1969'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2012'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '139'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '140'
+          prefix: SP
+          explicit_prefix: true
+        separators:
+        - " and "
+        common_year:
+          year: '1969'
+  representations:
+    human: BS SP 139 and SP 140:1969+A2:2012
+    urn: urn:bsi:bs:139:amd:2:2012
+  style: v3
+- id: bsi.consolidated_identifier.1178
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '13'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '14'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '15'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '16'
+          prefix: SP
+        separators:
+        - "; "
+        - "; "
+        - " and "
+        common_year:
+          year: '1949'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '13'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '14'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '15'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '16'
+        prefix: SP
+      separators:
+      - "; "
+      - "; "
+      - " and "
+      common_year:
+        year: '1949'
+    - _type: pubid:bsi:amendment
+      number: '4'
+      year: '2011'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '13'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '14'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '15'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '16'
+          prefix: SP
+        separators:
+        - "; "
+        - "; "
+        - " and "
+        common_year:
+          year: '1949'
+  representations:
+    human: BS SP 13; 14; 15 and 16:1949+A4:2011
+    urn: urn:bsi:bs:13:amd:4:2011
+  style: v3
+- id: bsi.consolidated_identifier.1184
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:aerospace-standard
+        number: '33'
+        part: '39'
+        year: '1951'
+        prefix: SP
+    identifiers:
+    - _type: pubid:bsi:aerospace-standard
+      number: '33'
+      part: '39'
+      year: '1951'
+      prefix: SP
+    - _type: pubid:bsi:amendment
+      number: '5'
+      year: '2015'
+      base:
+        _type: pubid:bsi:aerospace-standard
+        number: '33'
+        part: '39'
+        year: '1951'
+        prefix: SP
+  representations:
+    human: BS SP 33-39:1951+A5:2015
+    urn: urn:bsi:bs:sp:33:-39:1951:amd:5:2015
+  style: v3
+- id: bsi.consolidated_identifier.1185
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:aerospace-standard
+        number: '41'
+        part: '46'
+        year: '1951'
+        prefix: SP
+    identifiers:
+    - _type: pubid:bsi:aerospace-standard
+      number: '41'
+      part: '46'
+      year: '1951'
+      prefix: SP
+    - _type: pubid:bsi:amendment
+      number: '5'
+      year: '2012'
+      base:
+        _type: pubid:bsi:aerospace-standard
+        number: '41'
+        part: '46'
+        year: '1951'
+        prefix: SP
+  representations:
+    human: BS SP 41-46:1951+A5:2012
+    urn: urn:bsi:bs:sp:41:-46:1951:amd:5:2012
+  style: v3
+- id: bsi.consolidated_identifier.1187
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '49'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '50'
+          prefix: SP
+          explicit_prefix: true
+          explicit_publisher: true
+        separators:
+        - " and "
+        common_year:
+          year: '1953'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '49'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '50'
+        prefix: SP
+        explicit_prefix: true
+        explicit_publisher: true
+      separators:
+      - " and "
+      common_year:
+        year: '1953'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2012'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '49'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '50'
+          prefix: SP
+          explicit_prefix: true
+          explicit_publisher: true
+        separators:
+        - " and "
+        common_year:
+          year: '1953'
+  representations:
+    human: BS SP 49 and BS SP 50:1953+A1:2012
+    urn: urn:bsi:bs:49:amd:1:2012
+  style: v3
+- id: bsi.consolidated_identifier.1189
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '51'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '52'
+          prefix: SP
+        separators:
+        - " and "
+        common_year:
+          year: '1953'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '51'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '52'
+        prefix: SP
+      separators:
+      - " and "
+      common_year:
+        year: '1953'
+    - _type: pubid:bsi:amendment
+      number: '3'
+      year: '2012'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '51'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '52'
+          prefix: SP
+        separators:
+        - " and "
+        common_year:
+          year: '1953'
+  representations:
+    human: BS SP 51 and 52:1953+A3:2012
+    urn: urn:bsi:bs:51:amd:3:2012
+  style: v3
+- id: bsi.consolidated_identifier.1191
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '55'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '56'
+          prefix: SP
+          explicit_prefix: true
+        separators:
+        - " and "
+        common_year:
+          year: '1953'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '55'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '56'
+        prefix: SP
+        explicit_prefix: true
+      separators:
+      - " and "
+      common_year:
+        year: '1953'
+    - _type: pubid:bsi:amendment
+      number: '3'
+      year: '2016'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '55'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '56'
+          prefix: SP
+          explicit_prefix: true
+        separators:
+        - " and "
+        common_year:
+          year: '1953'
+  representations:
+    human: BS SP 55 and SP 56:1953+A3:2016
+    urn: urn:bsi:bs:55:amd:3:2016
+  style: v3
+- id: bsi.consolidated_identifier.1193
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '57'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '58'
+          prefix: SP
+        separators:
+        - " and "
+        common_year:
+          year: '1955'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '57'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '58'
+        prefix: SP
+      separators:
+      - " and "
+      common_year:
+        year: '1955'
+    - _type: pubid:bsi:amendment
+      number: '3'
+      year: '2011'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '57'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '58'
+          prefix: SP
+        separators:
+        - " and "
+        common_year:
+          year: '1955'
+  representations:
+    human: BS SP 57 and 58:1955+A3:2011
+    urn: urn:bsi:bs:57:amd:3:2011
+  style: v3
+- id: bsi.consolidated_identifier.1195
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '59'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '60'
+          prefix: SP
+          explicit_prefix: true
+        separators:
+        - " and "
+        common_year:
+          year: '1955'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '59'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '60'
+        prefix: SP
+        explicit_prefix: true
+      separators:
+      - " and "
+      common_year:
+        year: '1955'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2012'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '59'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '60'
+          prefix: SP
+          explicit_prefix: true
+        separators:
+        - " and "
+        common_year:
+          year: '1955'
+  representations:
+    human: BS SP 59 and SP 60:1955+A1:2012
+    urn: urn:bsi:bs:59:amd:1:2012
+  style: v3
+- id: bsi.consolidated_identifier.1198
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '66'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '67'
+          prefix: SP
+          explicit_prefix: true
+        separators:
+        - " and "
+        common_year:
+          year: '1955'
+    identifiers:
+    - _type: pubid:bsi:bundled-identifier
+      identifiers:
+      - _type: pubid:bsi:identifier
+        number: '66'
+        prefix: SP
+      - _type: pubid:bsi:identifier
+        number: '67'
+        prefix: SP
+        explicit_prefix: true
+      separators:
+      - " and "
+      common_year:
+        year: '1955'
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2012'
+      base:
+        _type: pubid:bsi:bundled-identifier
+        identifiers:
+        - _type: pubid:bsi:identifier
+          number: '66'
+          prefix: SP
+        - _type: pubid:bsi:identifier
+          number: '67'
+          prefix: SP
+          explicit_prefix: true
+        separators:
+        - " and "
+        common_year:
+          year: '1955'
+  representations:
+    human: BS SP 66 and SP 67:1955+A2:2012
+    urn: urn:bsi:bs:66:amd:2:2012
+  style: v3
+- id: bsi.consolidated_identifier.1201
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:aerospace-standard
+        number: '94'
+        prefix: SP
+    identifiers:
+    - _type: pubid:bsi:aerospace-standard
+      number: '94'
+      prefix: SP
+    - _type: pubid:bsi:amendment
+      number: '2'
+      base:
+        _type: pubid:bsi:aerospace-standard
+        number: '94'
+        prefix: SP
+      amd_suffix_form: true
+  representations:
+    human: BS SP 94 AMD2
+    urn: urn:bsi:bs:sp:94:amd:2
+  style: v3
+- id: bsi.consolidated_identifier.1202
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:aerospace-standard
+        number: '94'
+        year: '1964'
+        prefix: SP
+    identifiers:
+    - _type: pubid:bsi:aerospace-standard
+      number: '94'
+      year: '1964'
+      prefix: SP
+    - _type: pubid:bsi:amendment
+      number: '2'
+      year: '2012'
+      base:
+        _type: pubid:bsi:aerospace-standard
+        number: '94'
+        year: '1964'
+        prefix: SP
+  representations:
+    human: BS SP 94:1964+A2:2012
+    urn: urn:bsi:bs:sp:94:1964:amd:2:2012
+  style: v3
+- id: bsi.consolidated_identifier.1276
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-european-norm
+        publisher:
+          body: DD
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          publisher: CEN
+          adopted:
+            _type: pubid:iso:technical-specification
+            number: '11133'
+            part: '2'
+            year: '2003'
+    identifiers:
+    - _type: pubid:bsi:adopted-european-norm
+      publisher:
+        body: DD
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        publisher: CEN
+        adopted:
+          _type: pubid:iso:technical-specification
+          number: '11133'
+          part: '2'
+          year: '2003'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2011'
+      base:
+        _type: pubid:bsi:adopted-european-norm
+        publisher:
+          body: DD
+        base:
+          _type: pubid:cencenelec:adopted-european-norm
+          publisher: CEN
+          adopted:
+            _type: pubid:iso:technical-specification
+            number: '11133'
+            part: '2'
+            year: '2003'
+  representations:
+    human: DD CEN ISO/TS 11133-2:2003+A1:2011
+    urn: urn:bsi:dd:11133:-2:2003:amd:1:2011
+  style: v3
+- id: bsi.consolidated_identifier.1420
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    type:
+      name: Publicly Available Specification
+      abbr: PAS
+      type_code: pas
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:publicly-available-specification
+        number: '24'
+        year: '2022'
+        type:
+          name: Publicly Available Specification
+          abbr: PAS
+          type_code: pas
+        stage:
+          name: Publicly Available Specification
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PAS
+        typed_stage:
+          name: Publicly Available Specification
+          code: pubpas
+          type_code: pas
+          stage_code: published
+          abbr:
+          - PAS
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+    identifiers:
+    - _type: pubid:bsi:publicly-available-specification
+      number: '24'
+      year: '2022'
+      type:
+        name: Publicly Available Specification
+        abbr: PAS
+        type_code: pas
+      stage:
+        name: Publicly Available Specification
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+        abbr: PAS
+      typed_stage:
+        name: Publicly Available Specification
+        code: pubpas
+        type_code: pas
+        stage_code: published
+        abbr:
+        - PAS
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2024'
+      base:
+        _type: pubid:bsi:publicly-available-specification
+        number: '24'
+        year: '2022'
+        type:
+          name: Publicly Available Specification
+          abbr: PAS
+          type_code: pas
+        stage:
+          name: Publicly Available Specification
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PAS
+        typed_stage:
+          name: Publicly Available Specification
+          code: pubpas
+          type_code: pas
+          stage_code: published
+          abbr:
+          - PAS
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+  representations:
+    human: PAS 24:2022+A1:2024
+    urn: urn:bsi:bs:24:2022:pas:stage.published:amd:1:2024
+  style: v3
+- id: bsi.consolidated_identifier.1454
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:published-document
+        number: '5500'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+    identifiers:
+    - _type: pubid:bsi:published-document
+      number: '5500'
+      type:
+        name: Published Document
+        abbr: PD
+        type_code: pd
+      stage:
+        name: Published Document
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+        abbr: PD
+      typed_stage:
+        name: Published Document
+        code: pubpd
+        type_code: pd
+        stage_code: published
+        abbr:
+        - PD
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      base:
+        _type: pubid:bsi:published-document
+        number: '5500'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+      amd_suffix_form: true
+  representations:
+    human: PD 5500 AMD1
+    urn: urn:bsi:bs:5500:pd:stage.published:amd:1
+  style: v3
+  non_normalized_aliases:
+  - spelling: PD 5500 Amd 1 (09/15)
+    style: v3
+- id: bsi.consolidated_identifier.1455
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:published-document
+        number: '5500'
+        year: '2006'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+    identifiers:
+    - _type: pubid:bsi:published-document
+      number: '5500'
+      year: '2006'
+      type:
+        name: Published Document
+        abbr: PD
+        type_code: pd
+      stage:
+        name: Published Document
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+        abbr: PD
+      typed_stage:
+        name: Published Document
+        code: pubpd
+        type_code: pd
+        stage_code: published
+        abbr:
+        - PD
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+    - _type: pubid:bsi:amendment
+      number: '3'
+      year: '2008'
+      base:
+        _type: pubid:bsi:published-document
+        number: '5500'
+        year: '2006'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+  representations:
+    human: PD 5500:2006+A3:2008
+    urn: urn:bsi:bs:5500:2006:pd:stage.published:amd:3:2008
+  style: v3
+- id: bsi.consolidated_identifier.1528
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:published-document
+        number: '8010'
+        part: '1'
+        year: '2015'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+    identifiers:
+    - _type: pubid:bsi:published-document
+      number: '8010'
+      part: '1'
+      year: '2015'
+      type:
+        name: Published Document
+        abbr: PD
+        type_code: pd
+      stage:
+        name: Published Document
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+        abbr: PD
+      typed_stage:
+        name: Published Document
+        code: pubpd
+        type_code: pd
+        stage_code: published
+        abbr:
+        - PD
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2016'
+      base:
+        _type: pubid:bsi:published-document
+        number: '8010'
+        part: '1'
+        year: '2015'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+  representations:
+    human: PD 8010-1:2015+A1:2016
+    urn: urn:bsi:bs:8010:-1:2015:pd:stage.published:amd:1:2016
+  style: v3
+- id: bsi.consolidated_identifier.1529
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    type:
+      name: Published Document
+      abbr: PD
+      type_code: pd
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:published-document
+        number: '8010'
+        part: '2'
+        year: '2015'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+    identifiers:
+    - _type: pubid:bsi:published-document
+      number: '8010'
+      part: '2'
+      year: '2015'
+      type:
+        name: Published Document
+        abbr: PD
+        type_code: pd
+      stage:
+        name: Published Document
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+        abbr: PD
+      typed_stage:
+        name: Published Document
+        code: pubpd
+        type_code: pd
+        stage_code: published
+        abbr:
+        - PD
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2016'
+      base:
+        _type: pubid:bsi:published-document
+        number: '8010'
+        part: '2'
+        year: '2015'
+        type:
+          name: Published Document
+          abbr: PD
+          type_code: pd
+        stage:
+          name: Published Document
+          stage_code: published
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+          abbr: PD
+        typed_stage:
+          name: Published Document
+          code: pubpd
+          type_code: pd
+          stage_code: published
+          abbr:
+          - PD
+          harmonized_stages:
+          - '60.00'
+          - '60.60'
+  representations:
+    human: PD 8010-2:2015+A1:2016
+    urn: urn:bsi:bs:8010:-2:2015:pd:stage.published:amd:1:2016
+  style: v3
+- id: bsi.consolidated_identifier.1594
+  identifier:
+    _type: pubid:bsi:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:bsi:adopted-international-standard
+        publisher:
+          body: PD
+        base:
+          _type: pubid:iso:guide
+          number: '30'
+          year: '1993'
+    identifiers:
+    - _type: pubid:bsi:adopted-international-standard
+      publisher:
+        body: PD
+      base:
+        _type: pubid:iso:guide
+        number: '30'
+        year: '1993'
+    - _type: pubid:bsi:amendment
+      number: '1'
+      year: '2008'
+      base:
+        _type: pubid:bsi:adopted-international-standard
+        publisher:
+          body: PD
+        base:
+          _type: pubid:iso:guide
+          number: '30'
+          year: '1993'
+  representations:
+    human: PD ISO Guide 30:1993+A1:2008
+    urn: urn:bsi:pd:30:1993:amd:1:2008
+  style: v3

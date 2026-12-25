@@ -1,0 +1,136 @@
+---
+- id: bsi.index.0105
+  identifier:
+    _type: pubid:bsi:index
+    number: '185'
+    year: '1962'
+    index_format: space
+  representations:
+    human: BS 185 Index:1962
+    urn: urn:bsi:bs:185:1962
+  style: v3
+- id: bsi.index.0106
+  identifier:
+    _type: pubid:bsi:index
+    number: '185'
+    year: '1963'
+    index_format: space
+  representations:
+    human: BS 185 Index:1963
+    urn: urn:bsi:bs:185:1963
+  style: v3
+- id: bsi.index.0107
+  identifier:
+    _type: pubid:bsi:index
+    number: '185'
+    year: '1964'
+    index_format: space
+  representations:
+    human: BS 185 Index:1964
+    urn: urn:bsi:bs:185:1964
+  style: v3
+- id: bsi.index.0108
+  identifier:
+    _type: pubid:bsi:index
+    number: '185'
+    year: '1965'
+    index_format: space
+  representations:
+    human: BS 185 Index:1965
+    urn: urn:bsi:bs:185:1965
+  style: v3
+- id: bsi.index.0109
+  identifier:
+    _type: pubid:bsi:index
+    number: '185'
+    year: '1969'
+    index_format: space
+  representations:
+    human: BS 185 Index:1969
+    urn: urn:bsi:bs:185:1969
+  style: v3
+- id: bsi.index.0111
+  identifier:
+    _type: pubid:bsi:index
+    number: '185'
+    year: '1973'
+    index_format: colon
+  representations:
+    human: BS 185:Index:1973
+    urn: urn:bsi:bs:185:1973
+  style: v3
+- id: bsi.index.0480
+  identifier:
+    _type: pubid:bsi:index
+    number: '4999'
+    year: '1972'
+    issue_number: '1'
+    index_format: space
+  representations:
+    human: BS 4999 Index Issue 1:1972
+    urn: urn:bsi:bs:4999:1972
+  style: v3
+- id: bsi.index.0481
+  identifier:
+    _type: pubid:bsi:index
+    number: '4999'
+    year: '1976'
+    issue_number: '3'
+    index_format: space
+  representations:
+    human: BS 4999 Index Issue 3:1976
+    urn: urn:bsi:bs:4999:1976
+  style: v3
+- id: bsi.index.0482
+  identifier:
+    _type: pubid:bsi:index
+    number: '4999'
+    year: '1977'
+    index_format: colon
+  representations:
+    human: BS 4999:Index:1977
+    urn: urn:bsi:bs:4999:1977
+  style: v3
+- id: bsi.index.0491
+  identifier:
+    _type: pubid:bsi:index
+    number: '5000'
+    year: '1973'
+    issue_number: '2'
+    index_format: space
+  representations:
+    human: BS 5000 Index Issue 2:1973
+    urn: urn:bsi:bs:5000:1973
+  style: v3
+- id: bsi.index.0492
+  identifier:
+    _type: pubid:bsi:index
+    number: '5000'
+    year: '1978'
+    issue_number: '3'
+    index_format: space
+  representations:
+    human: BS 5000 Index Issue 3:1978
+    urn: urn:bsi:bs:5000:1978
+  style: v3
+- id: bsi.index.0493
+  identifier:
+    _type: pubid:bsi:index
+    number: '5000'
+    year: '1980'
+    issue_number: '4'
+    index_format: space
+  representations:
+    human: BS 5000 Index Issue 4:1980
+    urn: urn:bsi:bs:5000:1980
+  style: v3
+- id: bsi.index.0496
+  identifier:
+    _type: pubid:bsi:index
+    number: '5000'
+    year: '1981'
+    index_format: colon
+  representations:
+    human: BS 5000:Index:1981
+    urn: urn:bsi:bs:5000:1981
+  style: v3

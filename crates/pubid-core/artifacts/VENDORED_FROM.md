@@ -2,20 +2,21 @@
 
 
 The `*.json` envelopes in this directory are byte-copied from
-`pubid/pubid-grammar@ef9ae519116682677677d4f11964073adca793da`,
+`pubid/pubid-grammar@1c8dc6ca350a454a087df959d31105c299e381ea`,
 `artifacts/<flavor>.json` (see `/pins.yaml`, `grammar_ref`). All
-envelopes come from that one grammar main snapshot (grammar #198 — the
-CEN tail facets of the `cen_pfs` definition: the sheet column, the
-dotted part separator, the interpretation sheet, the draft amendment
-and the adopted-ED face; the README-only render-coverage note after
-it), after #197 the PFS generator's implicit IEC adoption printed-face
-facet, #196 the IEC doubled copublisher slash round, #195 the SAE
-wave-4 faces, #194 the CENELEC interpretation-sheet/FprAB + nema
-round and #193 the joint ISO/CIE identifier round. At this ref only
-`cen_pfs.json` differs from the previous pin (208cf484, #197): every
-other envelope is byte-identical, and the flavor-only `grammar_ref_*`
-pins (eu, arxiv, ansi, wmo, iho, iala, iec) collapsed into
-`grammar_ref` because their blobs are identical to main here.
+envelopes come from that one grammar main snapshot (grammar #201 — the
+BSI Tranche A round: the `bsi` artifact re-bake with the catalogue
+faces — the `BS 1000[64]:1984` iterations, the `/K` supplement codes,
+the print codes, the revisions, the dotted parts, the CECC two-number
+forms, the addendum / word-supplement documents, the bundles, the
+reaffirmations and the `BSI Flex` version/month forms), after #198 the
+CEN tail facets of the `cen_pfs` definition, #197 the PFS generator's
+implicit IEC adoption printed-face facet, #196 the IEC doubled
+copublisher slash round, #195 the SAE wave-4 faces and #194 the
+CENELEC interpretation-sheet/FprAB + nema round. At this ref only
+`bsi.json` differs from the previous pin (ef9ae519, #198) — the bsi
+envelope is NEW (the bsi port, pubid-rs#50); every other envelope is
+byte-identical.
 
 | flavor | sha256 (file) |
 | ------ | ------------- |
@@ -24,6 +25,7 @@ pins (eu, arxiv, ansi, wmo, iho, iala, iec) collapsed into
 | ansi | `90feedfaada002fc0c70ebab2790c74da4767e13f6216d764e455f6fe5848d5a` |
 | api | `870fb6cfd0d3b567dda4f453864cb57f5fb9ab4a8db85992e80c8ac2720a3acb` |
 | arxiv | `4141a4489eff22ed82e64c46ab3d7b444fa694c75e53b622c6ee7b428ca20c31` |
+| bsi | `1e8e1377dfe8bea4cfe234e2ae5b523ab3889cad84ea3889834e92f5e7f55cd3` |
 | bsi_pfs | `7663b22e3f164e290596d2dcc554c271121e537e46721b8be9806f233b2525d0` |
 | calconnect_pfs | `c7dc1a203d4012a43c001dba32b49858f9a9473063f497f94e503c697648c9a7` |
 | ccsds | `b378059148e23ec1404e7143245f2cc775b8c6e5173c02b5fa367596a039b55a` |
@@ -94,6 +96,16 @@ Notes:
   path is the capture's own name, `type: raw` marking the nested
   subtrees (`first_number_composite`, `base_portion`,
   `supplement_date_range`, …).
+- `bsi` is the flavor-parity port that followed (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/bsi.json` at the same
+  `grammar_ref` snapshot (grammar main 1c8dc6ca — the BSI Tranche A
+  round, pubid-grammar#201). Its single `identifier` entry binds the
+  flat catalogue captures (the word-form part expressions, the post-
+  number code words, the supplement/print/revision codes, the
+  `BSI Flex` version/date forms, the CECC space form, the bracketed
+  iterations, the addendum/word-supplement documents, the bundles and
+  sets, the `adopted_string` face) the flavor layer casts to the 30
+  BSI classes.
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

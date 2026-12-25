@@ -1,0 +1,3690 @@
+---
+- id: bsi.aerospace_standard.0197
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '241'
+    year: '2005'
+    prefix: 2A
+  representations:
+    human: BS 2A 241:2005
+    urn: urn:bsi:bs:2a:241:2005
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS 2A 241:2005+A2:2011
+    style: v3
+- id: bsi.aerospace_standard.0198
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '293'
+    year: '2005'
+    prefix: 2A
+  representations:
+    human: BS 2A 293:2005
+    urn: urn:bsi:bs:2a:293:2005
+  style: v3
+- id: bsi.aerospace_standard.0199
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    year: '2009'
+    prefix: 2B
+  representations:
+    human: BS 2B 100:2009
+    urn: urn:bsi:bs:2b:100:2009
+  style: v3
+- id: bsi.aerospace_standard.0200
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '23'
+    year: '2009'
+    prefix: 2B
+  representations:
+    human: BS 2B 23:2009
+    urn: urn:bsi:bs:2b:23:2009
+  style: v3
+- id: bsi.aerospace_standard.0201
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '24'
+    year: '2009'
+    prefix: 2B
+  representations:
+    human: BS 2B 24:2009
+    urn: urn:bsi:bs:2b:24:2009
+  style: v3
+- id: bsi.aerospace_standard.0202
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '13'
+    year: '1988'
+    prefix: 2C
+  representations:
+    human: BS 2C 13:1988
+    urn: urn:bsi:bs:2c:13:1988
+  style: v3
+- id: bsi.aerospace_standard.0203
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '4'
+    year: '1973'
+    prefix: 2C
+  representations:
+    human: BS 2C 4:1973
+    urn: urn:bsi:bs:2c:4:1973
+  style: v3
+- id: bsi.aerospace_standard.0204
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '5'
+    year: '1976'
+    prefix: 2C
+  representations:
+    human: BS 2C 5:1976
+    urn: urn:bsi:bs:2c:5:1976
+  style: v3
+- id: bsi.aerospace_standard.0205
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '111'
+    year: '1955'
+    prefix: 2G
+  representations:
+    human: BS 2G 111:1955
+    urn: urn:bsi:bs:2g:111:1955
+  style: v3
+- id: bsi.aerospace_standard.0206
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '114'
+    year: '1953'
+    prefix: 2G
+  representations:
+    human: BS 2G 114:1953
+    urn: urn:bsi:bs:2g:114:1953
+  style: v3
+- id: bsi.aerospace_standard.0207
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '115'
+    year: '1956'
+    prefix: 2G
+  representations:
+    human: BS 2G 115:1956
+    urn: urn:bsi:bs:2g:115:1956
+  style: v3
+- id: bsi.aerospace_standard.0208
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '117'
+    year: '1975'
+    prefix: 2G
+  representations:
+    human: BS 2G 117:1975
+    urn: urn:bsi:bs:2g:117:1975
+  style: v3
+- id: bsi.aerospace_standard.0209
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '124'
+    part: '1'
+    year: '1966'
+    prefix: 2G
+  representations:
+    human: BS 2G 124-1:1966
+    urn: urn:bsi:bs:2g:124:-1:1966
+  style: v3
+- id: bsi.aerospace_standard.0210
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '124'
+    part: '2'
+    year: '1966'
+    prefix: 2G
+  representations:
+    human: BS 2G 124-2:1966
+    urn: urn:bsi:bs:2g:124:-2:1966
+  style: v3
+- id: bsi.aerospace_standard.0211
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '134'
+    year: '1970'
+    prefix: 2G
+  representations:
+    human: BS 2G 134:1970
+    urn: urn:bsi:bs:2g:134:1970
+  style: v3
+- id: bsi.aerospace_standard.0212
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '135'
+    year: '1967'
+    prefix: 2G
+  representations:
+    human: BS 2G 135:1967
+    urn: urn:bsi:bs:2g:135:1967
+  style: v3
+- id: bsi.aerospace_standard.0213
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '143'
+    year: '1965'
+    prefix: 2G
+  representations:
+    human: BS 2G 143:1965
+    urn: urn:bsi:bs:2g:143:1965
+  style: v3
+- id: bsi.aerospace_standard.0214
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '146'
+    year: '1966'
+    prefix: 2G
+  representations:
+    human: BS 2G 146:1966
+    urn: urn:bsi:bs:2g:146:1966
+  style: v3
+- id: bsi.aerospace_standard.0215
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '147'
+    part: '1'
+    year: '1966'
+    prefix: 2G
+  representations:
+    human: BS 2G 147-1:1966
+    urn: urn:bsi:bs:2g:147:-1:1966
+  style: v3
+- id: bsi.aerospace_standard.0216
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '147'
+    part: '2'
+    year: '1966'
+    prefix: 2G
+  representations:
+    human: BS 2G 147-2:1966
+    urn: urn:bsi:bs:2g:147:-2:1966
+  style: v3
+- id: bsi.aerospace_standard.0217
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '182'
+    year: '1975'
+    prefix: 2G
+  representations:
+    human: BS 2G 182:1975
+    urn: urn:bsi:bs:2g:182:1975
+  style: v3
+- id: bsi.aerospace_standard.0218
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '191'
+    year: '1988'
+    prefix: 2G
+  representations:
+    human: BS 2G 191:1988
+    urn: urn:bsi:bs:2g:191:1988
+  style: v3
+- id: bsi.aerospace_standard.0219
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '199'
+    year: '1984'
+    prefix: 2G
+  representations:
+    human: BS 2G 199:1984
+    urn: urn:bsi:bs:2g:199:1984
+  style: v3
+- id: bsi.aerospace_standard.0220
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '239'
+    year: '1992'
+    prefix: 2G
+  representations:
+    human: BS 2G 239:1992
+    urn: urn:bsi:bs:2g:239:1992
+  style: v3
+- id: bsi.aerospace_standard.0221
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '204'
+    year: '1989'
+    prefix: 2HC
+  representations:
+    human: BS 2HC 204:1989
+    urn: urn:bsi:bs:2hc:204:1989
+  style: v3
+- id: bsi.aerospace_standard.0222
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '207'
+    year: '1989'
+    prefix: 2HC
+  representations:
+    human: BS 2HC 207:1989
+    urn: urn:bsi:bs:2hc:207:1989
+  style: v3
+- id: bsi.aerospace_standard.0223
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '208'
+    year: '1989'
+    prefix: 2HC
+  representations:
+    human: BS 2HC 208:1989
+    urn: urn:bsi:bs:2hc:208:1989
+  style: v3
+- id: bsi.aerospace_standard.0224
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '211'
+    year: '1989'
+    prefix: 2HC
+  representations:
+    human: BS 2HC 211:1989
+    urn: urn:bsi:bs:2hc:211:1989
+  style: v3
+- id: bsi.aerospace_standard.0225
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '203'
+    year: '2009'
+    prefix: 2HR
+  representations:
+    human: BS 2HR 203:2009
+    urn: urn:bsi:bs:2hr:203:2009
+  style: v3
+- id: bsi.aerospace_standard.0226
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '204'
+    year: '2009'
+    prefix: 2HR
+  representations:
+    human: BS 2HR 204:2009
+    urn: urn:bsi:bs:2hr:204:2009
+  style: v3
+- id: bsi.aerospace_standard.0227
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '206'
+    year: '2009'
+    prefix: 2HR
+  representations:
+    human: BS 2HR 206:2009
+    urn: urn:bsi:bs:2hr:206:2009
+  style: v3
+- id: bsi.aerospace_standard.0228
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '207'
+    year: '2009'
+    prefix: 2HR
+  representations:
+    human: BS 2HR 207:2009
+    urn: urn:bsi:bs:2hr:207:2009
+  style: v3
+- id: bsi.aerospace_standard.0229
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '240'
+    year: '2011'
+    prefix: 2HR
+  representations:
+    human: BS 2HR 240:2011
+    urn: urn:bsi:bs:2hr:240:2011
+  style: v3
+- id: bsi.aerospace_standard.0230
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '402'
+    year: '2011'
+    prefix: 2HR
+  representations:
+    human: BS 2HR 402:2011
+    urn: urn:bsi:bs:2hr:402:2011
+  style: v3
+- id: bsi.aerospace_standard.0231
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '403'
+    year: '2011'
+    prefix: 2HR
+  representations:
+    human: BS 2HR 403:2011
+    urn: urn:bsi:bs:2hr:403:2011
+  style: v3
+- id: bsi.aerospace_standard.0232
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '404'
+    year: '2011'
+    prefix: 2HR
+  representations:
+    human: BS 2HR 404:2011
+    urn: urn:bsi:bs:2hr:404:2011
+  style: v3
+- id: bsi.aerospace_standard.0233
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '650'
+    year: '2011'
+    prefix: 2HR
+  representations:
+    human: BS 2HR 650:2011
+    urn: urn:bsi:bs:2hr:650:2011
+  style: v3
+- id: bsi.aerospace_standard.0234
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '126'
+    year: '1970'
+    prefix: 2L
+  representations:
+    human: BS 2L 126:1970
+    urn: urn:bsi:bs:2l:126:1970
+  style: v3
+- id: bsi.aerospace_standard.0235
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '127'
+    year: '1970'
+    prefix: 2L
+  representations:
+    human: BS 2L 127:1970
+    urn: urn:bsi:bs:2l:127:1970
+  style: v3
+- id: bsi.aerospace_standard.0236
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '128'
+    year: '1970'
+    prefix: 2L
+  representations:
+    human: BS 2L 128:1970
+    urn: urn:bsi:bs:2l:128:1970
+  style: v3
+- id: bsi.aerospace_standard.0237
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '77'
+    year: '1971'
+    prefix: 2L
+  representations:
+    human: BS 2L 77:1971
+    urn: urn:bsi:bs:2l:77:1971
+  style: v3
+- id: bsi.aerospace_standard.0238
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '95'
+    year: '1971'
+    prefix: 2L
+  representations:
+    human: BS 2L 95:1971
+    urn: urn:bsi:bs:2l:95:1971
+  style: v3
+- id: bsi.aerospace_standard.0239
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '99'
+    year: '1972'
+    prefix: 2L
+  representations:
+    human: BS 2L 99:1972
+    urn: urn:bsi:bs:2l:99:1972
+  style: v3
+- id: bsi.aerospace_standard.0240
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '47'
+    year: '1990'
+    prefix: 2M
+  representations:
+    human: BS 2M 47:1990
+    urn: urn:bsi:bs:2m:47:1990
+  style: v3
+- id: bsi.aerospace_standard.0241
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '129'
+    year: '1976'
+    prefix: 2S
+  representations:
+    human: BS 2S 129:1976
+    urn: urn:bsi:bs:2s:129:1976
+  style: v3
+- id: bsi.aerospace_standard.0242
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '130'
+    year: '1976'
+    prefix: 2S
+  representations:
+    human: BS 2S 130:1976
+    urn: urn:bsi:bs:2s:130:1976
+  style: v3
+- id: bsi.aerospace_standard.0243
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '131'
+    year: '1977'
+    prefix: 2S
+  representations:
+    human: BS 2S 131:1977
+    urn: urn:bsi:bs:2s:131:1977
+  style: v3
+- id: bsi.aerospace_standard.0244
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '135'
+    year: '1977'
+    prefix: 2S
+  representations:
+    human: BS 2S 135:1977
+    urn: urn:bsi:bs:2s:135:1977
+  style: v3
+- id: bsi.aerospace_standard.0245
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '137'
+    year: '1976'
+    prefix: 2S
+  representations:
+    human: BS 2S 137:1976
+    urn: urn:bsi:bs:2s:137:1976
+  style: v3
+- id: bsi.aerospace_standard.0246
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '142'
+    year: '1977'
+    prefix: 2S
+  representations:
+    human: BS 2S 142:1977
+    urn: urn:bsi:bs:2s:142:1977
+  style: v3
+- id: bsi.aerospace_standard.0247
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '143'
+    year: '1976'
+    prefix: 2S
+  representations:
+    human: BS 2S 143:1976
+    urn: urn:bsi:bs:2s:143:1976
+  style: v3
+- id: bsi.aerospace_standard.0248
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '146'
+    year: '1976'
+    prefix: 2S
+  representations:
+    human: BS 2S 146:1976
+    urn: urn:bsi:bs:2s:146:1976
+  style: v3
+- id: bsi.aerospace_standard.0249
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '147'
+    year: '1976'
+    prefix: 2S
+  representations:
+    human: BS 2S 147:1976
+    urn: urn:bsi:bs:2s:147:1976
+  style: v3
+- id: bsi.aerospace_standard.0250
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '149'
+    year: '1976'
+    prefix: 2S
+  representations:
+    human: BS 2S 149:1976
+    urn: urn:bsi:bs:2s:149:1976
+  style: v3
+- id: bsi.aerospace_standard.0251
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '201'
+    year: '2004'
+    prefix: 2S
+  representations:
+    human: BS 2S 201:2004
+    urn: urn:bsi:bs:2s:201:2004
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS 2S 201:2004+A1:2011
+    style: v3
+- id: bsi.aerospace_standard.0252
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '202'
+    year: '2004'
+    prefix: 2S
+  representations:
+    human: BS 2S 202:2004
+    urn: urn:bsi:bs:2s:202:2004
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS 2S 202:2004+A1:2011
+    style: v3
+- id: bsi.aerospace_standard.0253
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '203'
+    year: '2004'
+    prefix: 2S
+  representations:
+    human: BS 2S 203:2004
+    urn: urn:bsi:bs:2s:203:2004
+  style: v3
+- id: bsi.aerospace_standard.0254
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '204'
+    year: '2004'
+    prefix: 2S
+  representations:
+    human: BS 2S 204:2004
+    urn: urn:bsi:bs:2s:204:2004
+  style: v3
+- id: bsi.aerospace_standard.0255
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '205'
+    year: '2004'
+    prefix: 2S
+  representations:
+    human: BS 2S 205:2004
+    urn: urn:bsi:bs:2s:205:2004
+  style: v3
+- id: bsi.aerospace_standard.0256
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '92'
+    year: '1964'
+    prefix: 2S
+  representations:
+    human: BS 2S 92:1964
+    urn: urn:bsi:bs:2s:92:1964
+  style: v3
+- id: bsi.aerospace_standard.0257
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '93'
+    year: '1964'
+    prefix: 2S
+  representations:
+    human: BS 2S 93:1964
+    urn: urn:bsi:bs:2s:93:1964
+  style: v3
+- id: bsi.aerospace_standard.0260
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '90'
+    year: '2008'
+    prefix: 2SP
+  representations:
+    human: BS 2SP 90:2008
+    urn: urn:bsi:bs:2sp:90:2008
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS 2SP 90:2008+A1:2016
+    style: v3
+- id: bsi.aerospace_standard.0261
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '38'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 38:2009
+    urn: urn:bsi:bs:2ta:38:2009
+  style: v3
+- id: bsi.aerospace_standard.0262
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '39'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 39:2009
+    urn: urn:bsi:bs:2ta:39:2009
+  style: v3
+- id: bsi.aerospace_standard.0263
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '40'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 40:2009
+    urn: urn:bsi:bs:2ta:40:2009
+  style: v3
+- id: bsi.aerospace_standard.0264
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '41'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 41:2009
+    urn: urn:bsi:bs:2ta:41:2009
+  style: v3
+- id: bsi.aerospace_standard.0265
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '42'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 42:2009
+    urn: urn:bsi:bs:2ta:42:2009
+  style: v3
+- id: bsi.aerospace_standard.0266
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '45'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 45:2009
+    urn: urn:bsi:bs:2ta:45:2009
+  style: v3
+- id: bsi.aerospace_standard.0267
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '46'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 46:2009
+    urn: urn:bsi:bs:2ta:46:2009
+  style: v3
+- id: bsi.aerospace_standard.0268
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '47'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 47:2009
+    urn: urn:bsi:bs:2ta:47:2009
+  style: v3
+- id: bsi.aerospace_standard.0269
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '49'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 49:2009
+    urn: urn:bsi:bs:2ta:49:2009
+  style: v3
+- id: bsi.aerospace_standard.0270
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 50:2009
+    urn: urn:bsi:bs:2ta:50:2009
+  style: v3
+- id: bsi.aerospace_standard.0271
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '52'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 52:2009
+    urn: urn:bsi:bs:2ta:52:2009
+  style: v3
+- id: bsi.aerospace_standard.0272
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '56'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 56:2009
+    urn: urn:bsi:bs:2ta:56:2009
+  style: v3
+- id: bsi.aerospace_standard.0273
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '57'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 57:2009
+    urn: urn:bsi:bs:2ta:57:2009
+  style: v3
+- id: bsi.aerospace_standard.0274
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '58'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 58:2009
+    urn: urn:bsi:bs:2ta:58:2009
+  style: v3
+- id: bsi.aerospace_standard.0275
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '59'
+    year: '2009'
+    prefix: 2TA
+  representations:
+    human: BS 2TA 59:2009
+    urn: urn:bsi:bs:2ta:59:2009
+  style: v3
+- id: bsi.aerospace_standard.0276
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '26'
+    year: '2001'
+    prefix: 2X
+  representations:
+    human: BS 2X 26:2001
+    urn: urn:bsi:bs:2x:26:2001
+  style: v3
+- id: bsi.aerospace_standard.0277
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '34'
+    year: '1998'
+    prefix: 2X
+  representations:
+    human: BS 2X 34:1998
+    urn: urn:bsi:bs:2x:34:1998
+  style: v3
+- id: bsi.aerospace_standard.0315
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: SET
+    year: '1996'
+    prefix: 381C
+    reaffirmation_year: '2002'
+  representations:
+    human: BS 381C SET:1996 (R2002)
+    urn: urn:bsi:bs:381c:SET:1996
+  style: v3
+- id: bsi.aerospace_standard.0357
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '25'
+    year: '2009'
+    prefix: 3B
+  representations:
+    human: BS 3B 25:2009
+    urn: urn:bsi:bs:3b:25:2009
+  style: v3
+- id: bsi.aerospace_standard.0358
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '26'
+    year: '2009'
+    prefix: 3B
+  representations:
+    human: BS 3B 26:2009
+    urn: urn:bsi:bs:3b:26:2009
+  style: v3
+- id: bsi.aerospace_standard.0359
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '27'
+    year: '2009'
+    prefix: 3B
+  representations:
+    human: BS 3B 27:2009
+    urn: urn:bsi:bs:3b:27:2009
+  style: v3
+- id: bsi.aerospace_standard.0360
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '28'
+    year: '2009'
+    prefix: 3B
+  representations:
+    human: BS 3B 28:2009
+    urn: urn:bsi:bs:3b:28:2009
+  style: v3
+- id: bsi.aerospace_standard.0361
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '29'
+    year: '2009'
+    prefix: 3B
+  representations:
+    human: BS 3B 29:2009
+    urn: urn:bsi:bs:3b:29:2009
+  style: v3
+- id: bsi.aerospace_standard.0362
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '30'
+    year: '2009'
+    prefix: 3B
+  representations:
+    human: BS 3B 30:2009
+    urn: urn:bsi:bs:3b:30:2009
+  style: v3
+- id: bsi.aerospace_standard.0363
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '31'
+    year: '2009'
+    prefix: 3B
+  representations:
+    human: BS 3B 31:2009
+    urn: urn:bsi:bs:3b:31:2009
+  style: v3
+- id: bsi.aerospace_standard.0364
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '32'
+    year: '2009'
+    prefix: 3B
+  representations:
+    human: BS 3B 32:2009
+    urn: urn:bsi:bs:3b:32:2009
+  style: v3
+- id: bsi.aerospace_standard.0365
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '33'
+    year: '2009'
+    prefix: 3B
+  representations:
+    human: BS 3B 33:2009
+    urn: urn:bsi:bs:3b:33:2009
+  style: v3
+- id: bsi.aerospace_standard.0366
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '121'
+    year: '1995'
+    prefix: 3F
+  representations:
+    human: BS 3F 121:1995
+    urn: urn:bsi:bs:3f:121:1995
+  style: v3
+- id: bsi.aerospace_standard.0367
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '129'
+    year: '2003'
+    prefix: 3F
+  representations:
+    human: BS 3F 129:2003
+    urn: urn:bsi:bs:3f:129:2003
+  style: v3
+- id: bsi.aerospace_standard.0368
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: '2.2'
+    year: '1972'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.2:1972
+    urn: urn:bsi:bs:3g:100:-2.2:1972
+  style: v3
+- id: bsi.aerospace_standard.0369
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.0
+    year: '1972'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.0:1972
+    urn: urn:bsi:bs:3g:100:-2.3.0:1972
+  style: v3
+- id: bsi.aerospace_standard.0370
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.10
+    year: '197'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.10:197
+    urn: urn:bsi:bs:3g:100:-2.3.10:197
+  style: v3
+- id: bsi.aerospace_standard.0371
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.11
+    year: '197'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.11:197
+    urn: urn:bsi:bs:3g:100:-2.3.11:197
+  style: v3
+- id: bsi.aerospace_standard.0372
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.12
+    year: '199'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.12:199
+    urn: urn:bsi:bs:3g:100:-2.3.12:199
+  style: v3
+- id: bsi.aerospace_standard.0373
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.13
+    year: '197'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.13:197
+    urn: urn:bsi:bs:3g:100:-2.3.13:197
+  style: v3
+- id: bsi.aerospace_standard.0374
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.14
+    year: '197'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.14:197
+    urn: urn:bsi:bs:3g:100:-2.3.14:197
+  style: v3
+- id: bsi.aerospace_standard.0375
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.1
+    year: '1969'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.1:1969
+    urn: urn:bsi:bs:3g:100:-2.3.1:1969
+  style: v3
+- id: bsi.aerospace_standard.0376
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.2
+    year: '1970'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.2:1970
+    urn: urn:bsi:bs:3g:100:-2.3.2:1970
+  style: v3
+- id: bsi.aerospace_standard.0377
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.3
+    year: '1972'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.3:1972
+    urn: urn:bsi:bs:3g:100:-2.3.3:1972
+  style: v3
+- id: bsi.aerospace_standard.0378
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.4
+    year: '1972'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.4:1972
+    urn: urn:bsi:bs:3g:100:-2.3.4:1972
+  style: v3
+- id: bsi.aerospace_standard.0379
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.5
+    year: '1972'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.5:1972
+    urn: urn:bsi:bs:3g:100:-2.3.5:1972
+  style: v3
+- id: bsi.aerospace_standard.0380
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.6
+    year: '1972'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.6:1972
+    urn: urn:bsi:bs:3g:100:-2.3.6:1972
+  style: v3
+- id: bsi.aerospace_standard.0381
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.7
+    year: '1972'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.7:1972
+    urn: urn:bsi:bs:3g:100:-2.3.7:1972
+  style: v3
+- id: bsi.aerospace_standard.0382
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.8
+    year: '1972'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.8:1972
+    urn: urn:bsi:bs:3g:100:-2.3.8:1972
+  style: v3
+- id: bsi.aerospace_standard.0383
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    part: 2.3.9
+    year: '1972'
+    prefix: 3G
+  representations:
+    human: BS 3G 100-2.3.9:1972
+    urn: urn:bsi:bs:3g:100:-2.3.9:1972
+  style: v3
+- id: bsi.aerospace_standard.0384
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '101'
+    year: '1987'
+    prefix: 3G
+  representations:
+    human: BS 3G 101:1987
+    urn: urn:bsi:bs:3g:101:1987
+  style: v3
+- id: bsi.aerospace_standard.0385
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '148'
+    year: '1981'
+    prefix: 3G
+  representations:
+    human: BS 3G 148:1981
+    urn: urn:bsi:bs:3g:148:1981
+  style: v3
+- id: bsi.aerospace_standard.0386
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '231'
+    year: '1997'
+    prefix: 3G
+  representations:
+    human: BS 3G 231:1997
+    urn: urn:bsi:bs:3g:231:1997
+  style: v3
+- id: bsi.aerospace_standard.0387
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '1'
+    year: '2010'
+    prefix: 3HR
+  representations:
+    human: BS 3HR 1:2010
+    urn: urn:bsi:bs:3hr:1:2010
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS 3HR 1:2010+A1:2016
+    style: v3
+- id: bsi.aerospace_standard.0388
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '201'
+    year: '2009'
+    prefix: 3HR
+  representations:
+    human: BS 3HR 201:2009
+    urn: urn:bsi:bs:3hr:201:2009
+  style: v3
+- id: bsi.aerospace_standard.0389
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '202'
+    year: '2009'
+    prefix: 3HR
+  representations:
+    human: BS 3HR 202:2009
+    urn: urn:bsi:bs:3hr:202:2009
+  style: v3
+- id: bsi.aerospace_standard.0390
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '401'
+    year: '2011'
+    prefix: 3HR
+  representations:
+    human: BS 3HR 401:2011
+    urn: urn:bsi:bs:3hr:401:2011
+  style: v3
+- id: bsi.aerospace_standard.0391
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '501'
+    year: '2011'
+    prefix: 3HR
+  representations:
+    human: BS 3HR 501:2011
+    urn: urn:bsi:bs:3hr:501:2011
+  style: v3
+- id: bsi.aerospace_standard.0392
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '502'
+    year: '2011'
+    prefix: 3HR
+  representations:
+    human: BS 3HR 502:2011
+    urn: urn:bsi:bs:3hr:502:2011
+  style: v3
+- id: bsi.aerospace_standard.0393
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '503'
+    year: '2011'
+    prefix: 3HR
+  representations:
+    human: BS 3HR 503:2011
+    urn: urn:bsi:bs:3hr:503:2011
+  style: v3
+- id: bsi.aerospace_standard.0394
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '504'
+    year: '2011'
+    prefix: 3HR
+  representations:
+    human: BS 3HR 504:2011
+    urn: urn:bsi:bs:3hr:504:2011
+  style: v3
+- id: bsi.aerospace_standard.0395
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '12'
+    year: '1991'
+    prefix: 3J
+  representations:
+    human: BS 3J 12:1991
+    urn: urn:bsi:bs:3j:12:1991
+  style: v3
+- id: bsi.aerospace_standard.0396
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '122'
+    year: '1970'
+    prefix: 3L
+  representations:
+    human: BS 3L 122:1970
+    urn: urn:bsi:bs:3l:122:1970
+  style: v3
+- id: bsi.aerospace_standard.0397
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '124'
+    year: '1970'
+    prefix: 3L
+  representations:
+    human: BS 3L 124:1970
+    urn: urn:bsi:bs:3l:124:1970
+  style: v3
+- id: bsi.aerospace_standard.0398
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '125'
+    year: '1970'
+    prefix: 3L
+  representations:
+    human: BS 3L 125:1970
+    urn: urn:bsi:bs:3l:125:1970
+  style: v3
+- id: bsi.aerospace_standard.0400
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '63'
+    year: '1971'
+    prefix: 3L
+  representations:
+    human: BS 3L 63:1971
+    urn: urn:bsi:bs:3l:63:1971
+  style: v3
+- id: bsi.aerospace_standard.0402
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '132'
+    year: '1976'
+    prefix: 3S
+  representations:
+    human: BS 3S 132:1976
+    urn: urn:bsi:bs:3s:132:1976
+  style: v3
+- id: bsi.aerospace_standard.0403
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '98'
+    year: '2014'
+    prefix: 3S
+  representations:
+    human: BS 3S 98:2014
+    urn: urn:bsi:bs:3s:98:2014
+  style: v3
+- id: bsi.aerospace_standard.0404
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '157'
+    part: '163'
+    year: '2019'
+    prefix: 3SP
+  representations:
+    human: BS 3SP 157-163:2019
+    urn: urn:bsi:bs:3sp:157:-163:2019
+  style: v3
+- id: bsi.aerospace_standard.0405
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '1'
+    year: '2013'
+    prefix: 3SP
+  representations:
+    human: BS 3SP 1:2013
+    urn: urn:bsi:bs:3sp:1:2013
+  style: v3
+- id: bsi.aerospace_standard.0406
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '100'
+    year: '2009'
+    prefix: 3TA
+  representations:
+    human: BS 3TA 100:2009
+    urn: urn:bsi:bs:3ta:100:2009
+  style: v3
+- id: bsi.aerospace_standard.0407
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '10'
+    year: '2009'
+    prefix: 3TA
+  representations:
+    human: BS 3TA 10:2009
+    urn: urn:bsi:bs:3ta:10:2009
+  style: v3
+- id: bsi.aerospace_standard.0408
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '1'
+    year: '2009'
+    prefix: 3TA
+  representations:
+    human: BS 3TA 1:2009
+    urn: urn:bsi:bs:3ta:1:2009
+  style: v3
+- id: bsi.aerospace_standard.0409
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '21'
+    year: '2009'
+    prefix: 3TA
+  representations:
+    human: BS 3TA 21:2009
+    urn: urn:bsi:bs:3ta:21:2009
+  style: v3
+- id: bsi.aerospace_standard.0410
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '2'
+    year: '2009'
+    prefix: 3TA
+  representations:
+    human: BS 3TA 2:2009
+    urn: urn:bsi:bs:3ta:2:2009
+  style: v3
+- id: bsi.aerospace_standard.0411
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '6'
+    year: '2009'
+    prefix: 3TA
+  representations:
+    human: BS 3TA 6:2009
+    urn: urn:bsi:bs:3ta:6:2009
+  style: v3
+- id: bsi.aerospace_standard.0412
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '7'
+    year: '2009'
+    prefix: 3TA
+  representations:
+    human: BS 3TA 7:2009
+    urn: urn:bsi:bs:3ta:7:2009
+  style: v3
+- id: bsi.aerospace_standard.0485
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '123'
+    year: '1996'
+    prefix: 4F
+  representations:
+    human: BS 4F 123:1996
+    urn: urn:bsi:bs:4f:123:1996
+  style: v3
+- id: bsi.aerospace_standard.0486
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '124'
+    year: '1996'
+    prefix: 4F
+  representations:
+    human: BS 4F 124:1996
+    urn: urn:bsi:bs:4f:124:1996
+  style: v3
+- id: bsi.aerospace_standard.0487
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '54'
+    year: '1986'
+    prefix: 4L
+  representations:
+    human: BS 4L 54:1986
+    urn: urn:bsi:bs:4l:54:1986
+  style: v3
+- id: bsi.aerospace_standard.0488
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '56'
+    year: '1986'
+    prefix: 4L
+  representations:
+    human: BS 4L 56:1986
+    urn: urn:bsi:bs:4l:56:1986
+  style: v3
+- id: bsi.aerospace_standard.0489
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '106'
+    year: '1976'
+    prefix: 4S
+  representations:
+    human: BS 4S 106:1976
+    urn: urn:bsi:bs:4s:106:1976
+  style: v3
+- id: bsi.aerospace_standard.0490
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '14'
+    year: '1964'
+    prefix: 4S
+  representations:
+    human: BS 4S 14:1964
+    urn: urn:bsi:bs:4s:14:1964
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS 4S 14:1964+A2:2015
+    style: v3
+- id: bsi.aerospace_standard.0593
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '15'
+    year: '1964'
+    prefix: 5S
+  representations:
+    human: BS 5S 15:1964
+    urn: urn:bsi:bs:5s:15:1964
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS 5S 15:1964+A2:2015
+    style: v3
+- id: bsi.aerospace_standard.0594
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '4'
+    year: '1944'
+    prefix: 5SP
+  representations:
+    human: BS 5SP 4:1944
+    urn: urn:bsi:bs:5sp:4:1944
+  style: v3
+- id: bsi.aerospace_standard.0621
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '1'
+    year: '1964'
+    prefix: 7S
+  representations:
+    human: BS 7S 1:1964
+    urn: urn:bsi:bs:7s:1:1964
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS 7S 1:1964+A2:2015
+    style: v3
+- id: bsi.aerospace_standard.0679
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '109'
+    year: '2024'
+    prefix: A
+  representations:
+    human: BS A 109:2024
+    urn: urn:bsi:bs:a:109:2024
+  style: v3
+- id: bsi.aerospace_standard.0680
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '119'
+    year: '1954'
+    prefix: A
+  representations:
+    human: BS A 119:1954
+    urn: urn:bsi:bs:a:119:1954
+  style: v3
+- id: bsi.aerospace_standard.0681
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '120'
+    year: '1954'
+    prefix: A
+  representations:
+    human: BS A 120:1954
+    urn: urn:bsi:bs:a:120:1954
+  style: v3
+- id: bsi.aerospace_standard.0682
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '16'
+    year: '1939'
+    prefix: A
+  representations:
+    human: BS A 16:1939
+    urn: urn:bsi:bs:a:16:1939
+  style: v3
+- id: bsi.aerospace_standard.0683
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '19'
+    prefix: A
+  representations:
+    human: BS A 19
+    urn: urn:bsi:bs:a:19
+  style: v3
+- id: bsi.aerospace_standard.0684
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '20'
+    year: '1942'
+    prefix: A
+  representations:
+    human: BS A 20:1942
+    urn: urn:bsi:bs:a:20:1942
+  style: v3
+- id: bsi.aerospace_standard.0685
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '211'
+    year: '1961'
+    prefix: A
+  representations:
+    human: BS A 211:1961
+    urn: urn:bsi:bs:a:211:1961
+  style: v3
+- id: bsi.aerospace_standard.0686
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '22'
+    year: '1947'
+    prefix: A
+  representations:
+    human: BS A 22:1947
+    urn: urn:bsi:bs:a:22:1947
+  style: v3
+- id: bsi.aerospace_standard.0687
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '242'
+    part: '245'
+    year: '1974'
+    prefix: A
+  representations:
+    human: BS A 242-245:1974
+    urn: urn:bsi:bs:a:242:-245:1974
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS A 242-245:1974+A1:2017
+    style: v3
+- id: bsi.aerospace_standard.0688
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '242'
+    part: A 245
+    year: '1974'
+    prefix: A
+  representations:
+    human: BS A 242-A 245:1974
+    urn: urn:bsi:bs:a:242:-A 245:1974
+  style: v3
+- id: bsi.aerospace_standard.0690
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '246'
+    part: '249'
+    year: '1974'
+    prefix: A
+  representations:
+    human: BS A 246-249:1974
+    urn: urn:bsi:bs:a:246:-249:1974
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS A 246-249:1974+A1:2017
+    style: v3
+- id: bsi.aerospace_standard.0691
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '246'
+    part: A 249
+    year: '1974'
+    prefix: A
+  representations:
+    human: BS A 246-A 249:1974
+    urn: urn:bsi:bs:a:246:-A 249:1974
+  style: v3
+- id: bsi.aerospace_standard.0693
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '274'
+    year: '1981'
+    prefix: A
+  representations:
+    human: BS A 274:1981
+    urn: urn:bsi:bs:a:274:1981
+  style: v3
+- id: bsi.aerospace_standard.0694
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '275'
+    part: A 280
+    year: '1981'
+    prefix: A
+  representations:
+    human: BS A 275-A 280:1981
+    urn: urn:bsi:bs:a:275:-A 280:1981
+  style: v3
+- id: bsi.aerospace_standard.0696
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '330'
+    year: '1999'
+    prefix: A
+  representations:
+    human: BS A 330:1999
+    urn: urn:bsi:bs:a:330:1999
+  style: v3
+- id: bsi.aerospace_standard.0697
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '337'
+    year: '1999'
+    prefix: A
+  representations:
+    human: BS A 337:1999
+    urn: urn:bsi:bs:a:337:1999
+  style: v3
+- id: bsi.aerospace_standard.0698
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '338'
+    year: '1999'
+    prefix: A
+  representations:
+    human: BS A 338:1999
+    urn: urn:bsi:bs:a:338:1999
+  style: v3
+- id: bsi.aerospace_standard.0699
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '339'
+    year: '1999'
+    prefix: A
+  representations:
+    human: BS A 339:1999
+    urn: urn:bsi:bs:a:339:1999
+  style: v3
+- id: bsi.aerospace_standard.0700
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '340'
+    year: '1999'
+    prefix: A
+  representations:
+    human: BS A 340:1999
+    urn: urn:bsi:bs:a:340:1999
+  style: v3
+- id: bsi.aerospace_standard.0701
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '342'
+    year: '1999'
+    prefix: A
+  representations:
+    human: BS A 342:1999
+    urn: urn:bsi:bs:a:342:1999
+  style: v3
+- id: bsi.aerospace_standard.0702
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '343'
+    year: '1999'
+    prefix: A
+  representations:
+    human: BS A 343:1999
+    urn: urn:bsi:bs:a:343:1999
+  style: v3
+- id: bsi.aerospace_standard.0703
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '344'
+    year: '1999'
+    prefix: A
+  representations:
+    human: BS A 344:1999
+    urn: urn:bsi:bs:a:344:1999
+  style: v3
+- id: bsi.aerospace_standard.0704
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '400'
+    year: '2010'
+    prefix: A
+  representations:
+    human: BS A 400:2010
+    urn: urn:bsi:bs:a:400:2010
+  style: v3
+- id: bsi.aerospace_standard.0705
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '401'
+    part: A 420
+    year: '2015'
+    prefix: A
+  representations:
+    human: BS A 401-A 420:2015
+    urn: urn:bsi:bs:a:401:-A 420:2015
+  style: v3
+- id: bsi.aerospace_standard.0708
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '145'
+    year: '2018'
+    edition: e
+    prefix: AU
+  representations:
+    human: BS AU 145e:2018
+    urn: urn:bsi:bs:au:145:2018:ve
+  style: v3
+- id: bsi.aerospace_standard.0709
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '159'
+    year: '1974'
+    prefix: AU
+    print_code: CV
+    print_code_sep: " "
+  representations:
+    human: BS AU 159 CV:1974
+    urn: urn:bsi:bs:au:159:1974
+  style: v3
+- id: bsi.aerospace_standard.0710
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '159'
+    year: '1974'
+    prefix: AU
+    print_code: PV
+    print_code_sep: " "
+  representations:
+    human: BS AU 159 PV:1974
+    urn: urn:bsi:bs:au:159:1974
+  style: v3
+- id: bsi.aerospace_standard.0711
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '159'
+    year: '2013'
+    edition: G
+    prefix: AU
+  representations:
+    human: BS AU 159G:2013
+    urn: urn:bsi:bs:au:159:2013:vG
+  style: v3
+- id: bsi.aerospace_standard.0712
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '177'
+    year: '1980'
+    edition: a
+    prefix: AU
+  representations:
+    human: BS AU 177a:1980
+    urn: urn:bsi:bs:au:177:1980:va
+  style: v3
+- id: bsi.aerospace_standard.0713
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '198'
+    year: '1984'
+    prefix: AU
+  representations:
+    human: BS AU 198:1984
+    urn: urn:bsi:bs:au:198:1984
+  style: v3
+- id: bsi.aerospace_standard.0714
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '200'
+    part: '1'
+    year: '1984'
+    edition: a
+    prefix: AU
+  representations:
+    human: BS AU 200-1a:1984
+    urn: urn:bsi:bs:au:200:-1:1984:va
+  style: v3
+- id: bsi.aerospace_standard.0715
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '200'
+    part: '2'
+    year: '1984'
+    edition: a
+    prefix: AU
+  representations:
+    human: BS AU 200-2a:1984
+    urn: urn:bsi:bs:au:200:-2:1984:va
+  style: v3
+- id: bsi.aerospace_standard.0716
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '209'
+    part: '4'
+    year: '1995'
+    edition: a
+    prefix: AU
+  representations:
+    human: BS AU 209-4a:1995
+    urn: urn:bsi:bs:au:209:-4:1995:va
+  style: v3
+- id: bsi.aerospace_standard.0717
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '217'
+    part: '2'
+    year: '1989'
+    prefix: AU
+  representations:
+    human: BS AU 217-2:1989
+    urn: urn:bsi:bs:au:217:-2:1989
+  style: v3
+- id: bsi.aerospace_standard.0718
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '223'
+    year: '2006'
+    edition: a
+    prefix: AU
+  representations:
+    human: BS AU 223a:2006
+    urn: urn:bsi:bs:au:223:2006:va
+  style: v3
+- id: bsi.aerospace_standard.0719
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '236'
+    year: '1990'
+    prefix: AU
+  representations:
+    human: BS AU 236:1990
+    urn: urn:bsi:bs:au:236:1990
+  style: v3
+- id: bsi.aerospace_standard.0720
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '242'
+    year: '1998'
+    edition: a
+    prefix: AU
+  representations:
+    human: BS AU 242a:1998
+    urn: urn:bsi:bs:au:242:1998:va
+  style: v3
+- id: bsi.aerospace_standard.0721
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '24'
+    year: '1989'
+    edition: a
+    prefix: AU
+  representations:
+    human: BS AU 24a:1989
+    urn: urn:bsi:bs:au:24:1989:va
+  style: v3
+- id: bsi.aerospace_standard.0722
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '25'
+    year: '1964'
+    prefix: AU
+  representations:
+    human: BS AU 25:1964
+    urn: urn:bsi:bs:au:25:1964
+  style: v3
+- id: bsi.aerospace_standard.0723
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '267'
+    year: '1998'
+    prefix: AU
+  representations:
+    human: BS AU 267:1998
+    urn: urn:bsi:bs:au:267:1998
+  style: v3
+- id: bsi.aerospace_standard.0724
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '26'
+    year: '1964'
+    prefix: AU
+  representations:
+    human: BS AU 26:1964
+    urn: urn:bsi:bs:au:26:1964
+  style: v3
+- id: bsi.aerospace_standard.0725
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '27'
+    year: '1964'
+    prefix: AU
+  representations:
+    human: BS AU 27:1964
+    urn: urn:bsi:bs:au:27:1964
+  style: v3
+- id: bsi.aerospace_standard.0726
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '28'
+    year: '1964'
+    prefix: AU
+  representations:
+    human: BS AU 28:1964
+    urn: urn:bsi:bs:au:28:1964
+  style: v3
+- id: bsi.aerospace_standard.0727
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '29'
+    year: '1964'
+    prefix: AU
+  representations:
+    human: BS AU 29:1964
+    urn: urn:bsi:bs:au:29:1964
+  style: v3
+- id: bsi.aerospace_standard.0728
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '2'
+    year: '1970'
+    edition: a
+    prefix: AU
+  representations:
+    human: BS AU 2a:1970
+    urn: urn:bsi:bs:au:2:1970:va
+  style: v3
+- id: bsi.aerospace_standard.0729
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '30'
+    year: '1970'
+    edition: b
+    prefix: AU
+  representations:
+    human: BS AU 30b:1970
+    urn: urn:bsi:bs:au:30:1970:vb
+  style: v3
+- id: bsi.aerospace_standard.0730
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '3'
+    year: '1970'
+    prefix: AU
+  representations:
+    human: BS AU 3:1970
+    urn: urn:bsi:bs:au:3:1970
+  style: v3
+- id: bsi.aerospace_standard.0731
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '40'
+    part: '4'
+    year: '1966'
+    edition: a
+    prefix: AU
+  representations:
+    human: BS AU 40-4a:1966
+    urn: urn:bsi:bs:au:40:-4:1966:va
+  style: v3
+- id: bsi.aerospace_standard.0732
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '47'
+    year: '1965'
+    prefix: AU
+  representations:
+    human: BS AU 47:1965
+    urn: urn:bsi:bs:au:47:1965
+  style: v3
+- id: bsi.aerospace_standard.0733
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '1'
+    subpart: 0c
+    year: '1977'
+    prefix: AU
+  representations:
+    human: BS AU 50-1-0c:1977
+    urn: urn:bsi:bs:au:50:-1:-0c:1977
+  style: v3
+- id: bsi.aerospace_standard.0734
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '1'
+    subpart: 2G
+    year: '1990'
+    prefix: AU
+  representations:
+    human: BS AU 50-1-2G:1990
+    urn: urn:bsi:bs:au:50:-1:-2G:1990
+  style: v3
+- id: bsi.aerospace_standard.0735
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: 1.1.1
+    year: '1995'
+    edition: a
+    prefix: AU
+  representations:
+    human: BS AU 50-1.1.1a:1995
+    urn: urn:bsi:bs:au:50:-1.1.1:1995:va
+  style: v3
+- id: bsi.aerospace_standard.0736
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: 1.7.1
+    year: '1989'
+    prefix: AU
+  representations:
+    human: BS AU 50-1.7.1:1989
+    urn: urn:bsi:bs:au:50:-1.7.1:1989
+  style: v3
+- id: bsi.aerospace_standard.0737
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '1.8'
+    year: '1989'
+    prefix: AU
+  representations:
+    human: BS AU 50-1.8:1989
+    urn: urn:bsi:bs:au:50:-1.8:1989
+  style: v3
+- id: bsi.aerospace_standard.0738
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '2.3'
+    year: '1994'
+    prefix: AU
+  representations:
+    human: BS AU 50-2.3:1994
+    urn: urn:bsi:bs:au:50:-2.3:1994
+  style: v3
+- id: bsi.aerospace_standard.0739
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '2.6'
+    year: '1983'
+    edition: a
+    prefix: AU
+  representations:
+    human: BS AU 50-2.6a:1983
+    urn: urn:bsi:bs:au:50:-2.6:1983:va
+  style: v3
+- id: bsi.aerospace_standard.0740
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    part: '2.7'
+    year: '2017'
+    edition: b
+    prefix: AU
+  representations:
+    human: BS AU 50-2.7b:2017
+    urn: urn:bsi:bs:au:50:-2.7:2017:vb
+  style: v3
+- id: bsi.aerospace_standard.0741
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '7'
+    year: '1983'
+    edition: a
+    prefix: AU
+  representations:
+    human: BS AU 7a:1983
+    urn: urn:bsi:bs:au:7:1983:va
+  style: v3
+- id: bsi.aerospace_standard.0742
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '91'
+    year: '1965'
+    prefix: AU
+  representations:
+    human: BS AU 91:1965
+    urn: urn:bsi:bs:au:91:1965
+  style: v3
+- id: bsi.aerospace_standard.0743
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '23'
+    year: '1991'
+    prefix: B
+  representations:
+    human: BS B 23:1991
+    urn: urn:bsi:bs:b:23:1991
+  style: v3
+- id: bsi.aerospace_standard.0744
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '24'
+    year: '1991'
+    prefix: B
+  representations:
+    human: BS B 24:1991
+    urn: urn:bsi:bs:b:24:1991
+  style: v3
+- id: bsi.aerospace_standard.0745
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '25'
+    year: '1991'
+    prefix: B
+  representations:
+    human: BS B 25:1991
+    urn: urn:bsi:bs:b:25:1991
+  style: v3
+- id: bsi.aerospace_standard.0746
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '26'
+    year: '1991'
+    prefix: B
+  representations:
+    human: BS B 26:1991
+    urn: urn:bsi:bs:b:26:1991
+  style: v3
+- id: bsi.aerospace_standard.0747
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '27'
+    year: '1991'
+    prefix: B
+  representations:
+    human: BS B 27:1991
+    urn: urn:bsi:bs:b:27:1991
+  style: v3
+- id: bsi.aerospace_standard.0748
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '28'
+    year: '1991'
+    prefix: B
+  representations:
+    human: BS B 28:1991
+    urn: urn:bsi:bs:b:28:1991
+  style: v3
+- id: bsi.aerospace_standard.0749
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '29'
+    year: '1991'
+    prefix: B
+  representations:
+    human: BS B 29:1991
+    urn: urn:bsi:bs:b:29:1991
+  style: v3
+- id: bsi.aerospace_standard.0750
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '10'
+    year: '1958'
+    prefix: C
+  representations:
+    human: BS C 10:1958
+    urn: urn:bsi:bs:c:10:1958
+  style: v3
+- id: bsi.aerospace_standard.0751
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '11'
+    year: '1958'
+    prefix: C
+  representations:
+    human: BS C 11:1958
+    urn: urn:bsi:bs:c:11:1958
+  style: v3
+- id: bsi.aerospace_standard.0752
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '13'
+    year: '1960'
+    prefix: C
+  representations:
+    human: BS C 13:1960
+    urn: urn:bsi:bs:c:13:1960
+  style: v3
+- id: bsi.aerospace_standard.0753
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '15'
+    year: '1960'
+    prefix: C
+  representations:
+    human: BS C 15:1960
+    urn: urn:bsi:bs:c:15:1960
+  style: v3
+- id: bsi.aerospace_standard.0754
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '16'
+    year: '1973'
+    prefix: C
+  representations:
+    human: BS C 16:1973
+    urn: urn:bsi:bs:c:16:1973
+  style: v3
+- id: bsi.aerospace_standard.0755
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '17'
+    year: '1973'
+    prefix: C
+  representations:
+    human: BS C 17:1973
+    urn: urn:bsi:bs:c:17:1973
+  style: v3
+- id: bsi.aerospace_standard.0756
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '18'
+    year: '1976'
+    prefix: C
+  representations:
+    human: BS C 18:1976
+    urn: urn:bsi:bs:c:18:1976
+  style: v3
+- id: bsi.aerospace_standard.0757
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '3'
+    year: '1964'
+    prefix: C
+  representations:
+    human: BS C 3:1964
+    urn: urn:bsi:bs:c:3:1964
+  style: v3
+- id: bsi.aerospace_standard.0758
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '6'
+    year: '1966'
+    prefix: C
+  representations:
+    human: BS C 6:1966
+    urn: urn:bsi:bs:c:6:1966
+  style: v3
+- id: bsi.aerospace_standard.0759
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '9'
+    year: '1970'
+    prefix: C
+  representations:
+    human: BS C 9:1970
+    urn: urn:bsi:bs:c:9:1970
+  style: v3
+- id: bsi.aerospace_standard.0760
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '00009'
+    year: '1982'
+    prefix: CECC
+  representations:
+    human: BS CECC 00009:1982
+    urn: urn:bsi:bs:cecc:00009:1982
+  style: v3
+- id: bsi.aerospace_standard.0761
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '123400'
+    part: '003'
+    year: '1994'
+    prefix: CECC
+  representations:
+    human: BS CECC 123400-003:1994
+    urn: urn:bsi:bs:cecc:123400:-003:1994
+  style: v3
+- id: bsi.aerospace_standard.0762
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '123500'
+    part: '003'
+    year: '1994'
+    prefix: CECC
+  representations:
+    human: BS CECC 123500-003:1994
+    urn: urn:bsi:bs:cecc:123500:-003:1994
+  style: v3
+- id: bsi.aerospace_standard.0763
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '16000'
+    year: '1980'
+    prefix: CECC
+  representations:
+    human: BS CECC 16000:1980
+    urn: urn:bsi:bs:cecc:16000:1980
+  style: v3
+- id: bsi.aerospace_standard.0764
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '20000'
+    year: '1983'
+    prefix: CECC
+  representations:
+    human: BS CECC 20000:1983
+    urn: urn:bsi:bs:cecc:20000:1983
+  style: v3
+- id: bsi.aerospace_standard.0765
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '23100'
+    part: '003'
+    year: '1996'
+    prefix: CECC
+  representations:
+    human: BS CECC 23100-003:1996
+    urn: urn:bsi:bs:cecc:23100:-003:1996
+  style: v3
+- id: bsi.aerospace_standard.0766
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '23100'
+    part: '801'
+    year: '1998'
+    prefix: CECC
+  representations:
+    human: BS CECC 23100-801:1998
+    urn: urn:bsi:bs:cecc:23100:-801:1998
+  style: v3
+- id: bsi.aerospace_standard.0767
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '23200'
+    part: '003'
+    year: '1996'
+    prefix: CECC
+  representations:
+    human: BS CECC 23200-003:1996
+    urn: urn:bsi:bs:cecc:23200:-003:1996
+  style: v3
+- id: bsi.aerospace_standard.0768
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '23200'
+    part: '801'
+    year: '1998'
+    prefix: CECC
+  representations:
+    human: BS CECC 23200-801:1998
+    urn: urn:bsi:bs:cecc:23200:-801:1998
+  style: v3
+- id: bsi.aerospace_standard.0769
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '23300'
+    part: '003'
+    year: '1996'
+    prefix: CECC
+  representations:
+    human: BS CECC 23300-003:1996
+    urn: urn:bsi:bs:cecc:23300:-003:1996
+  style: v3
+- id: bsi.aerospace_standard.0770
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '23300'
+    part: '801'
+    year: '1998'
+    prefix: CECC
+  representations:
+    human: BS CECC 23300-801:1998
+    urn: urn:bsi:bs:cecc:23300:-801:1998
+  style: v3
+- id: bsi.aerospace_standard.0771
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '23600'
+    part: '801'
+    year: '1998'
+    prefix: CECC
+  representations:
+    human: BS CECC 23600-801:1998
+    urn: urn:bsi:bs:cecc:23600:-801:1998
+  style: v3
+- id: bsi.aerospace_standard.0772
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '23700'
+    part: '801'
+    year: '1998'
+    prefix: CECC
+  representations:
+    human: BS CECC 23700-801:1998
+    urn: urn:bsi:bs:cecc:23700:-801:1998
+  style: v3
+- id: bsi.aerospace_standard.0773
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '23800'
+    part: '801'
+    year: '1998'
+    prefix: CECC
+  representations:
+    human: BS CECC 23800-801:1998
+    urn: urn:bsi:bs:cecc:23800:-801:1998
+  style: v3
+- id: bsi.aerospace_standard.0774
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '30101'
+    year: '1978'
+    prefix: CECC
+  representations:
+    human: BS CECC 30101:1978
+    urn: urn:bsi:bs:cecc:30101:1978
+  style: v3
+- id: bsi.aerospace_standard.0775
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '30201'
+    part: '001'
+    year: '1981'
+    prefix: CECC
+    space_separated_part: true
+  representations:
+    human: BS CECC 30201 001:1981
+    urn: urn:bsi:bs:cecc:30201:-001:1981
+  style: v3
+- id: bsi.aerospace_standard.0776
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '30202'
+    year: '1981'
+    prefix: CECC
+  representations:
+    human: BS CECC 30202:1981
+    urn: urn:bsi:bs:cecc:30202:1981
+  style: v3
+- id: bsi.aerospace_standard.0777
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '30401'
+    part: '023'
+    year: '1979'
+    prefix: CECC
+    space_separated_part: true
+  representations:
+    human: BS CECC 30401 023:1979
+    urn: urn:bsi:bs:cecc:30401:-023:1979
+  style: v3
+- id: bsi.aerospace_standard.0778
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '40000'
+    year: '1980'
+    prefix: CECC
+  representations:
+    human: BS CECC 40000:1980
+    urn: urn:bsi:bs:cecc:40000:1980
+  style: v3
+- id: bsi.aerospace_standard.0779
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '40101'
+    part: '019'
+    year: '1977'
+    prefix: CECC
+    space_separated_part: true
+  representations:
+    human: BS CECC 40101 019:1977
+    urn: urn:bsi:bs:cecc:40101:-019:1977
+  style: v3
+- id: bsi.aerospace_standard.0781
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '45000'
+    year: '1977'
+    prefix: CECC
+  representations:
+    human: BS CECC 45000:1977
+    urn: urn:bsi:bs:cecc:45000:1977
+  style: v3
+- id: bsi.aerospace_standard.0782
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '46000'
+    year: '1978'
+    prefix: CECC
+  representations:
+    human: BS CECC 46000:1978
+    urn: urn:bsi:bs:cecc:46000:1978
+  style: v3
+- id: bsi.aerospace_standard.0783
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '50000'
+    year: '1981'
+    prefix: CECC
+  representations:
+    human: BS CECC 50000:1981
+    urn: urn:bsi:bs:cecc:50000:1981
+  style: v3
+- id: bsi.aerospace_standard.0786
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '90200'
+    year: '1983'
+    prefix: CECC
+  representations:
+    human: BS CECC 90200:1983
+    urn: urn:bsi:bs:cecc:90200:1983
+  style: v3
+- id: bsi.aerospace_standard.0788
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '12'
+    year: '1997'
+    prefix: CISPR
+  representations:
+    human: BS CISPR 12:1997
+    urn: urn:bsi:bs:cispr:12:1997
+  style: v3
+- id: bsi.aerospace_standard.0789
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '16'
+    part: '1'
+    year: '1998'
+    prefix: CISPR
+  representations:
+    human: BS CISPR 16-1:1998
+    urn: urn:bsi:bs:cispr:16:-1:1998
+  style: v3
+- id: bsi.aerospace_standard.0790
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '16'
+    part: '1'
+    year: '1999'
+    prefix: CISPR
+  representations:
+    human: BS CISPR 16-1:1999
+    urn: urn:bsi:bs:cispr:16:-1:1999
+  style: v3
+- id: bsi.aerospace_standard.0791
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '16'
+    part: '2'
+    year: '1996'
+    prefix: CISPR
+  representations:
+    human: BS CISPR 16-2:1996
+    urn: urn:bsi:bs:cispr:16:-2:1996
+  style: v3
+- id: bsi.aerospace_standard.0792
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '16'
+    part: '3'
+    year: '2000'
+    prefix: CISPR
+  representations:
+    human: BS CISPR 16-3:2000
+    urn: urn:bsi:bs:cispr:16:-3:2000
+  style: v3
+- id: bsi.aerospace_standard.0793
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '16'
+    part: '4'
+    year: '2002'
+    prefix: CISPR
+  representations:
+    human: BS CISPR 16-4:2002
+    urn: urn:bsi:bs:cispr:16:-4:2002
+  style: v3
+- id: bsi.aerospace_standard.1020
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '152'
+    year: '2006'
+    prefix: F
+  representations:
+    human: BS F 152:2006
+    urn: urn:bsi:bs:f:152:2006
+  style: v3
+- id: bsi.aerospace_standard.1021
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '153'
+    year: '2006'
+    prefix: F
+  representations:
+    human: BS F 153:2006
+    urn: urn:bsi:bs:f:153:2006
+  style: v3
+- id: bsi.aerospace_standard.1022
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '154'
+    year: '2006'
+    prefix: F
+  representations:
+    human: BS F 154:2006
+    urn: urn:bsi:bs:f:154:2006
+  style: v3
+- id: bsi.aerospace_standard.1023
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '156'
+    year: '2006'
+    prefix: F
+  representations:
+    human: BS F 156:2006
+    urn: urn:bsi:bs:f:156:2006
+  style: v3
+- id: bsi.aerospace_standard.1024
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '157'
+    year: '2006'
+    prefix: F
+  representations:
+    human: BS F 157:2006
+    urn: urn:bsi:bs:f:157:2006
+  style: v3
+- id: bsi.aerospace_standard.1025
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '159'
+    year: '2006'
+    prefix: F
+  representations:
+    human: BS F 159:2006
+    urn: urn:bsi:bs:f:159:2006
+  style: v3
+- id: bsi.aerospace_standard.1026
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '162'
+    year: '2006'
+    prefix: F
+  representations:
+    human: BS F 162:2006
+    urn: urn:bsi:bs:f:162:2006
+  style: v3
+- id: bsi.aerospace_standard.1027
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '164'
+    year: '2006'
+    prefix: F
+  representations:
+    human: BS F 164:2006
+    urn: urn:bsi:bs:f:164:2006
+  style: v3
+- id: bsi.aerospace_standard.1028
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '257'
+    part: '1'
+    year: '1998'
+    prefix: G
+  representations:
+    human: BS G 257-1:1998
+    urn: urn:bsi:bs:g:257:-1:1998
+  style: v3
+- id: bsi.aerospace_standard.1029
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '257'
+    part: '2'
+    year: '1998'
+    prefix: G
+  representations:
+    human: BS G 257-2:1998
+    urn: urn:bsi:bs:g:257:-2:1998
+  style: v3
+- id: bsi.aerospace_standard.1030
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '257'
+    part: '3'
+    year: '2004'
+    prefix: G
+  representations:
+    human: BS G 257-3:2004
+    urn: urn:bsi:bs:g:257:-3:2004
+  style: v3
+- id: bsi.aerospace_standard.1031
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '264'
+    year: '2005'
+    prefix: G
+  representations:
+    human: BS G 264:2005
+    urn: urn:bsi:bs:g:264:2005
+  style: v3
+- id: bsi.aerospace_standard.1032
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '104'
+    year: '1974'
+    prefix: HC
+  representations:
+    human: BS HC 104:1974
+    urn: urn:bsi:bs:hc:104:1974
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS HC 104:1974+A3:2013
+    style: v3
+- id: bsi.aerospace_standard.1033
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '206'
+    year: '1975'
+    prefix: HC
+  representations:
+    human: BS HC 206:1975
+    urn: urn:bsi:bs:hc:206:1975
+  style: v3
+- id: bsi.aerospace_standard.1034
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '301'
+    year: '1973'
+    prefix: HC
+  representations:
+    human: BS HC 301:1973
+    urn: urn:bsi:bs:hc:301:1973
+  style: v3
+- id: bsi.aerospace_standard.1098
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '102'
+    year: '1971'
+    prefix: L
+  representations:
+    human: BS L 102:1971
+    urn: urn:bsi:bs:l:102:1971
+  style: v3
+- id: bsi.aerospace_standard.1099
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '105'
+    year: '1971'
+    prefix: L
+  representations:
+    human: BS L 105:1971
+    urn: urn:bsi:bs:l:105:1971
+  style: v3
+- id: bsi.aerospace_standard.1100
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '111'
+    year: '1971'
+    prefix: L
+  representations:
+    human: BS L 111:1971
+    urn: urn:bsi:bs:l:111:1971
+  style: v3
+- id: bsi.aerospace_standard.1101
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '112'
+    year: '1971'
+    prefix: L
+  representations:
+    human: BS L 112:1971
+    urn: urn:bsi:bs:l:112:1971
+  style: v3
+- id: bsi.aerospace_standard.1102
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '114'
+    year: '1971'
+    prefix: L
+  representations:
+    human: BS L 114:1971
+    urn: urn:bsi:bs:l:114:1971
+  style: v3
+- id: bsi.aerospace_standard.1103
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '117'
+    year: '1975'
+    prefix: L
+  representations:
+    human: BS L 117:1975
+    urn: urn:bsi:bs:l:117:1975
+  style: v3
+- id: bsi.aerospace_standard.1104
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '118'
+    year: '1975'
+    prefix: L
+  representations:
+    human: BS L 118:1975
+    urn: urn:bsi:bs:l:118:1975
+  style: v3
+- id: bsi.aerospace_standard.1105
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '119'
+    year: '1975'
+    prefix: L
+  representations:
+    human: BS L 119:1975
+    urn: urn:bsi:bs:l:119:1975
+  style: v3
+- id: bsi.aerospace_standard.1106
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '154'
+    year: '1977'
+    prefix: L
+  representations:
+    human: BS L 154:1977
+    urn: urn:bsi:bs:l:154:1977
+  style: v3
+- id: bsi.aerospace_standard.1107
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '155'
+    year: '1977'
+    prefix: L
+  representations:
+    human: BS L 155:1977
+    urn: urn:bsi:bs:l:155:1977
+  style: v3
+- id: bsi.aerospace_standard.1108
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '72'
+    year: '1952'
+    prefix: L
+  representations:
+    human: BS L 72:1952
+    urn: urn:bsi:bs:l:72:1952
+  style: v3
+- id: bsi.aerospace_standard.1109
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '22'
+    year: '1949'
+    prefix: M
+  representations:
+    human: BS M 22:1949
+    urn: urn:bsi:bs:m:22:1949
+  style: v3
+- id: bsi.aerospace_standard.1111
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '32'
+    year: '1969'
+    prefix: M
+  representations:
+    human: BS M 32:1969
+    urn: urn:bsi:bs:m:32:1969
+  style: v3
+- id: bsi.aerospace_standard.1112
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '34'
+    year: '1970'
+    prefix: M
+  representations:
+    human: BS M 34:1970
+    urn: urn:bsi:bs:m:34:1970
+  style: v3
+- id: bsi.aerospace_standard.1113
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '36'
+    year: '1970'
+    prefix: M
+  representations:
+    human: BS M 36:1970
+    urn: urn:bsi:bs:m:36:1970
+  style: v3
+- id: bsi.aerospace_standard.1114
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '37'
+    year: '1970'
+    prefix: M
+  representations:
+    human: BS M 37:1970
+    urn: urn:bsi:bs:m:37:1970
+  style: v3
+- id: bsi.aerospace_standard.1115
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '38'
+    year: '1971'
+    prefix: M
+  representations:
+    human: BS M 38:1971
+    urn: urn:bsi:bs:m:38:1971
+  style: v3
+- id: bsi.aerospace_standard.1116
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '39'
+    year: '1972'
+    prefix: M
+  representations:
+    human: BS M 39:1972
+    urn: urn:bsi:bs:m:39:1972
+  style: v3
+- id: bsi.aerospace_standard.1117
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '40'
+    year: '1972'
+    prefix: M
+  representations:
+    human: BS M 40:1972
+    urn: urn:bsi:bs:m:40:1972
+  style: v3
+- id: bsi.aerospace_standard.1118
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '42'
+    year: '1972'
+    prefix: M
+  representations:
+    human: BS M 42:1972
+    urn: urn:bsi:bs:m:42:1972
+  style: v3
+- id: bsi.aerospace_standard.1119
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '43'
+    year: '1973'
+    prefix: M
+  representations:
+    human: BS M 43:1973
+    urn: urn:bsi:bs:m:43:1973
+  style: v3
+- id: bsi.aerospace_standard.1120
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '44'
+    year: '1974'
+    prefix: M
+  representations:
+    human: BS M 44:1974
+    urn: urn:bsi:bs:m:44:1974
+  style: v3
+- id: bsi.aerospace_standard.1121
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '48'
+    year: '1975'
+    prefix: M
+  representations:
+    human: BS M 48:1975
+    urn: urn:bsi:bs:m:48:1975
+  style: v3
+- id: bsi.aerospace_standard.1122
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '67'
+    year: '1988'
+    prefix: M
+  representations:
+    human: BS M 67:1988
+    urn: urn:bsi:bs:m:67:1988
+  style: v3
+- id: bsi.aerospace_standard.1123
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '68'
+    year: '1992'
+    prefix: M
+  representations:
+    human: BS M 68:1992
+    urn: urn:bsi:bs:m:68:1992
+  style: v3
+- id: bsi.aerospace_standard.1124
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '69'
+    year: '1993'
+    prefix: M
+  representations:
+    human: BS M 69:1993
+    urn: urn:bsi:bs:m:69:1993
+  style: v3
+- id: bsi.aerospace_standard.1125
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '71'
+    year: '1994'
+    prefix: M
+  representations:
+    human: BS M 71:1994
+    urn: urn:bsi:bs:m:71:1994
+  style: v3
+- id: bsi.aerospace_standard.1126
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '73'
+    year: '1994'
+    prefix: M
+  representations:
+    human: BS M 73:1994
+    urn: urn:bsi:bs:m:73:1994
+  style: v3
+- id: bsi.aerospace_standard.1127
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '74'
+    year: '1994'
+    prefix: M
+  representations:
+    human: BS M 74:1994
+    urn: urn:bsi:bs:m:74:1994
+  style: v3
+- id: bsi.aerospace_standard.1128
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '79'
+    year: '1995'
+    prefix: M
+  representations:
+    human: BS M 79:1995
+    urn: urn:bsi:bs:m:79:1995
+  style: v3
+- id: bsi.aerospace_standard.1129
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '82'
+    year: '1995'
+    prefix: M
+  representations:
+    human: BS M 82:1995
+    urn: urn:bsi:bs:m:82:1995
+  style: v3
+- id: bsi.aerospace_standard.1130
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '85'
+    year: '1995'
+    prefix: M
+  representations:
+    human: BS M 85:1995
+    urn: urn:bsi:bs:m:85:1995
+  style: v3
+- id: bsi.aerospace_standard.1131
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '88'
+    year: '1996'
+    prefix: M
+  representations:
+    human: BS M 88:1996
+    urn: urn:bsi:bs:m:88:1996
+  style: v3
+- id: bsi.aerospace_standard.1132
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '91'
+    year: '1997'
+    prefix: M
+  representations:
+    human: BS M 91:1997
+    urn: urn:bsi:bs:m:91:1997
+  style: v3
+- id: bsi.aerospace_standard.1133
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '93'
+    year: '2005'
+    prefix: M
+  representations:
+    human: BS M 93:2005
+    urn: urn:bsi:bs:m:93:2005
+  style: v3
+- id: bsi.aerospace_standard.1134
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '18'
+    year: '1973'
+    prefix: MA
+  representations:
+    human: BS MA 18:1973
+    urn: urn:bsi:bs:ma:18:1973
+  style: v3
+- id: bsi.aerospace_standard.1135
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '25'
+    year: '1973'
+    prefix: MA
+  representations:
+    human: BS MA 25:1973
+    urn: urn:bsi:bs:ma:25:1973
+  style: v3
+- id: bsi.aerospace_standard.1136
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '40'
+    part: '1'
+    year: '1975'
+    prefix: MA
+  representations:
+    human: BS MA 40-1:1975
+    urn: urn:bsi:bs:ma:40:-1:1975
+  style: v3
+- id: bsi.aerospace_standard.1137
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '40'
+    part: '2'
+    year: '1975'
+    prefix: MA
+  representations:
+    human: BS MA 40-2:1975
+    urn: urn:bsi:bs:ma:40:-2:1975
+  style: v3
+- id: bsi.aerospace_standard.1138
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '78'
+    year: '1978'
+    prefix: MA
+  representations:
+    human: BS MA 78:1978
+    urn: urn:bsi:bs:ma:78:1978
+  style: v3
+- id: bsi.aerospace_standard.1139
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '81'
+    year: '1980'
+    prefix: MA
+  representations:
+    human: BS MA 81:1980
+    urn: urn:bsi:bs:ma:81:1980
+  style: v3
+- id: bsi.aerospace_standard.1140
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '18001'
+    year: '2007'
+    prefix: OHSAS
+  representations:
+    human: BS OHSAS 18001:2007
+    urn: urn:bsi:bs:ohsas:18001:2007
+  style: v3
+- id: bsi.aerospace_standard.1141
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '18002'
+    year: '2008'
+    prefix: OHSAS
+  representations:
+    human: BS OHSAS 18002:2008
+    urn: urn:bsi:bs:ohsas:18002:2008
+  style: v3
+- id: bsi.aerospace_standard.1142
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '4'
+    year: '2005'
+    prefix: PL
+  representations:
+    human: BS PL 4:2005
+    urn: urn:bsi:bs:pl:4:2005
+  style: v3
+- id: bsi.aerospace_standard.1143
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '5'
+    year: '2005'
+    prefix: PL
+  representations:
+    human: BS PL 5:2005
+    urn: urn:bsi:bs:pl:5:2005
+  style: v3
+- id: bsi.aerospace_standard.1144
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '6'
+    year: '2005'
+    prefix: PL
+  representations:
+    human: BS PL 6:2005
+    urn: urn:bsi:bs:pl:6:2005
+  style: v3
+- id: bsi.aerospace_standard.1145
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '7'
+    year: '2005'
+    prefix: PL
+  representations:
+    human: BS PL 7:2005
+    urn: urn:bsi:bs:pl:7:2005
+  style: v3
+- id: bsi.aerospace_standard.1146
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '8'
+    year: '2005'
+    prefix: PL
+  representations:
+    human: BS PL 8:2005
+    urn: urn:bsi:bs:pl:8:2005
+  style: v3
+- id: bsi.aerospace_standard.1147
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '9'
+    year: '2005'
+    prefix: PL
+  representations:
+    human: BS PL 9:2005
+    urn: urn:bsi:bs:pl:9:2005
+  style: v3
+- id: bsi.aerospace_standard.1148
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '960101'
+    year: '1992'
+    prefix: QC
+  representations:
+    human: BS QC 960101:1992
+    urn: urn:bsi:bs:qc:960101:1992
+  style: v3
+- id: bsi.aerospace_standard.1149
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '960301'
+    year: '1992'
+    prefix: QC
+  representations:
+    human: BS QC 960301:1992
+    urn: urn:bsi:bs:qc:960301:1992
+  style: v3
+- id: bsi.aerospace_standard.1150
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '960401'
+    year: '1992'
+    prefix: QC
+  representations:
+    human: BS QC 960401:1992
+    urn: urn:bsi:bs:qc:960401:1992
+  style: v3
+- id: bsi.aerospace_standard.1151
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '960501'
+    year: '1992'
+    prefix: QC
+  representations:
+    human: BS QC 960501:1992
+    urn: urn:bsi:bs:qc:960501:1992
+  style: v3
+- id: bsi.aerospace_standard.1152
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '102'
+    year: '1951'
+    prefix: S
+  representations:
+    human: BS S 102:1951
+    urn: urn:bsi:bs:s:102:1951
+  style: v3
+- id: bsi.aerospace_standard.1153
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '134'
+    year: '1965'
+    prefix: S
+  representations:
+    human: BS S 134:1965
+    urn: urn:bsi:bs:s:134:1965
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS S 134:1965+A2:2015
+    style: v3
+- id: bsi.aerospace_standard.1154
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '155'
+    year: '1976'
+    prefix: S
+  representations:
+    human: BS S 155:1976
+    urn: urn:bsi:bs:s:155:1976
+  style: v3
+  non_normalized_aliases:
+  - spelling: BS S 155:1976+A1:2016
+    style: v3
+- id: bsi.aerospace_standard.1155
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '158'
+    year: '1977'
+    prefix: S
+  representations:
+    human: BS S 158:1977
+    urn: urn:bsi:bs:s:158:1977
+  style: v3
+- id: bsi.aerospace_standard.1156
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '159'
+    year: '1981'
+    prefix: S
+  representations:
+    human: BS S 159:1981
+    urn: urn:bsi:bs:s:159:1981
+  style: v3
+- id: bsi.aerospace_standard.1157
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '160'
+    year: '1990'
+    prefix: S
+  representations:
+    human: BS S 160:1990
+    urn: urn:bsi:bs:s:160:1990
+  style: v3
+- id: bsi.aerospace_standard.1158
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '161'
+    year: '1990'
+    prefix: S
+  representations:
+    human: BS S 161:1990
+    urn: urn:bsi:bs:s:161:1990
+  style: v3
+- id: bsi.aerospace_standard.1159
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '163'
+    year: '1990'
+    prefix: S
+  representations:
+    human: BS S 163:1990
+    urn: urn:bsi:bs:s:163:1990
+  style: v3
+- id: bsi.aerospace_standard.1163
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '113'
+    year: '1954'
+    prefix: SP
+  representations:
+    human: BS SP 113:1954
+    urn: urn:bsi:bs:sp:113:1954
+  style: v3
+- id: bsi.aerospace_standard.1167
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '121'
+    year: '1958'
+    prefix: SP
+  representations:
+    human: BS SP 121:1958
+    urn: urn:bsi:bs:sp:121:1958
+  style: v3
+- id: bsi.aerospace_standard.1179
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '141'
+    year: '1970'
+    prefix: SP
+  representations:
+    human: BS SP 141:1970
+    urn: urn:bsi:bs:sp:141:1970
+  style: v3
+- id: bsi.aerospace_standard.1180
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '144'
+    part: '147'
+    year: '1971'
+    prefix: SP
+  representations:
+    human: BS SP 144-147:1971
+    urn: urn:bsi:bs:sp:144:-147:1971
+  style: v3
+- id: bsi.aerospace_standard.1181
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '164'
+    year: '1978'
+    prefix: SP
+  representations:
+    human: BS SP 164:1978
+    urn: urn:bsi:bs:sp:164:1978
+  style: v3
+- id: bsi.aerospace_standard.1182
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '166'
+    year: '1982'
+    prefix: SP
+  representations:
+    human: BS SP 166:1982
+    urn: urn:bsi:bs:sp:166:1982
+  style: v3
+- id: bsi.aerospace_standard.1196
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '65'
+    year: '1955'
+    prefix: SP
+  representations:
+    human: BS SP 65:1955
+    urn: urn:bsi:bs:sp:65:1955
+  style: v3
+- id: bsi.aerospace_standard.1199
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '76'
+    year: '1958'
+    prefix: SP
+  representations:
+    human: BS SP 76:1958
+    urn: urn:bsi:bs:sp:76:1958
+  style: v3
+- id: bsi.aerospace_standard.1200
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '86'
+    year: '1959'
+    prefix: SP
+  representations:
+    human: BS SP 86:1959
+    urn: urn:bsi:bs:sp:86:1959
+  style: v3
+- id: bsi.aerospace_standard.1203
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '40'
+    year: '1971'
+    prefix: TA
+  representations:
+    human: BS TA 40:1971
+    urn: urn:bsi:bs:ta:40:1971
+  style: v3
+- id: bsi.aerospace_standard.1204
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '41'
+    year: '1971'
+    prefix: TA
+  representations:
+    human: BS TA 41:1971
+    urn: urn:bsi:bs:ta:41:1971
+  style: v3
+- id: bsi.aerospace_standard.1205
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '42'
+    year: '1971'
+    prefix: TA
+  representations:
+    human: BS TA 42:1971
+    urn: urn:bsi:bs:ta:42:1971
+  style: v3
+- id: bsi.aerospace_standard.1206
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '43'
+    year: '1972'
+    prefix: TA
+  representations:
+    human: BS TA 43:1972
+    urn: urn:bsi:bs:ta:43:1972
+  style: v3
+- id: bsi.aerospace_standard.1207
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '44'
+    year: '1972'
+    prefix: TA
+  representations:
+    human: BS TA 44:1972
+    urn: urn:bsi:bs:ta:44:1972
+  style: v3
+- id: bsi.aerospace_standard.1208
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '45'
+    year: '1973'
+    prefix: TA
+  representations:
+    human: BS TA 45:1973
+    urn: urn:bsi:bs:ta:45:1973
+  style: v3
+- id: bsi.aerospace_standard.1209
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '46'
+    year: '1973'
+    prefix: TA
+  representations:
+    human: BS TA 46:1973
+    urn: urn:bsi:bs:ta:46:1973
+  style: v3
+- id: bsi.aerospace_standard.1210
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '47'
+    year: '1973'
+    prefix: TA
+  representations:
+    human: BS TA 47:1973
+    urn: urn:bsi:bs:ta:47:1973
+  style: v3
+- id: bsi.aerospace_standard.1211
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '48'
+    year: '1973'
+    prefix: TA
+  representations:
+    human: BS TA 48:1973
+    urn: urn:bsi:bs:ta:48:1973
+  style: v3
+- id: bsi.aerospace_standard.1212
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '49'
+    year: '1973'
+    prefix: TA
+  representations:
+    human: BS TA 49:1973
+    urn: urn:bsi:bs:ta:49:1973
+  style: v3
+- id: bsi.aerospace_standard.1213
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '50'
+    year: '1973'
+    prefix: TA
+  representations:
+    human: BS TA 50:1973
+    urn: urn:bsi:bs:ta:50:1973
+  style: v3
+- id: bsi.aerospace_standard.1214
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '51'
+    year: '1973'
+    prefix: TA
+  representations:
+    human: BS TA 51:1973
+    urn: urn:bsi:bs:ta:51:1973
+  style: v3
+- id: bsi.aerospace_standard.1215
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '52'
+    year: '1973'
+    prefix: TA
+  representations:
+    human: BS TA 52:1973
+    urn: urn:bsi:bs:ta:52:1973
+  style: v3
+- id: bsi.aerospace_standard.1216
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '53'
+    year: '1973'
+    prefix: TA
+  representations:
+    human: BS TA 53:1973
+    urn: urn:bsi:bs:ta:53:1973
+  style: v3
+- id: bsi.aerospace_standard.1217
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '54'
+    year: '1973'
+    prefix: TA
+  representations:
+    human: BS TA 54:1973
+    urn: urn:bsi:bs:ta:54:1973
+  style: v3
+- id: bsi.aerospace_standard.1218
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '55'
+    year: '1973'
+    prefix: TA
+  representations:
+    human: BS TA 55:1973
+    urn: urn:bsi:bs:ta:55:1973
+  style: v3
+- id: bsi.aerospace_standard.1219
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '56'
+    year: '1974'
+    prefix: TA
+  representations:
+    human: BS TA 56:1974
+    urn: urn:bsi:bs:ta:56:1974
+  style: v3
+- id: bsi.aerospace_standard.1220
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '57'
+    year: '1974'
+    prefix: TA
+  representations:
+    human: BS TA 57:1974
+    urn: urn:bsi:bs:ta:57:1974
+  style: v3
+- id: bsi.aerospace_standard.1221
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '58'
+    year: '1974'
+    prefix: TA
+  representations:
+    human: BS TA 58:1974
+    urn: urn:bsi:bs:ta:58:1974
+  style: v3
+- id: bsi.aerospace_standard.1222
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '59'
+    year: '1980'
+    prefix: TA
+  representations:
+    human: BS TA 59:1980
+    urn: urn:bsi:bs:ta:59:1980
+  style: v3
+- id: bsi.aerospace_standard.1223
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '36'
+    year: '1998'
+    prefix: X
+  representations:
+    human: BS X 36:1998
+    urn: urn:bsi:bs:x:36:1998
+  style: v3
+- id: bsi.aerospace_standard.1224
+  identifier:
+    _type: pubid:bsi:aerospace-standard
+    number: '37'
+    year: '2004'
+    prefix: X
+  representations:
+    human: BS X 37:2004
+    urn: urn:bsi:bs:x:37:2004
+  style: v3

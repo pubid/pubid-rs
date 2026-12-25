@@ -5,36 +5,34 @@
 # on any drift. Update both pins together when refreshing the vendored
 # copies, and record what changed in the pin comment.
 #
-# pubid-testsuite main (12ae8809, pubid-testsuite#178 — the v2.0.88
-# corpus freeze), after the cen_pfs tail-facets freeze (#177) and the
-# IEC flywheel corpus rounds (#172 2026-12-19, #174 2026-12-20).
-# Only tests/iec and tests/cen_pfs changed since the previous pin
-# (4d880765, #168), and neither carries a vendored slice (iec is the
-# scoped port, cen_pfs is vendored-only): every ported flavor's slice
-# is a byte copy of tests/<flavor>/ at this ref — including the ansi,
-# wmo, iho and iala slices, whose flavor-only pins collapsed into this
-# ref because the bytes are identical to main. The testsuite-checkout
-# conformance run passes for every ported flavor but iec, whose port
-# is the scoped surface (no corpus gate; its module tests carry the
-# gate).
-testsuite_ref: 12ae880953d113372daadb71b2c50ed7cb7f0072
-# pubid-testsuite main (12ae8809): the relations-round source of the
+# pubid-testsuite main (c7124a71, pubid-testsuite#180 — the BSI Tranche A
+# corpus round), after the v2.0.88 corpus freeze (#178), the cen_pfs
+# tail-facets freeze (#177) and the IEC flywheel corpus rounds (#172
+# 2026-12-19, #174 2026-12-20). Only tests/bsi (28 files), tests/bsi_pfs
+# (11 files) and the reference-docs/bsi* files changed since the
+# previous pin (12ae8809, #178) — every other slice is byte-identical
+# across the refresh (cmp-verified). The tests/bsi slice is vendored
+# for the bsi port (pubid-rs#50, 31 files); tests/bsi_pfs stays out
+# (bsi_pfs is vendored-only). The testsuite-checkout conformance run
+# passes for every ported flavor but iec, whose port is the scoped
+# surface (no corpus gate; its module tests carry the gate).
+testsuite_ref: c7124a71ff5e8b8ec999adec946b6f565e8092d8
+# pubid-testsuite main (c7124a71): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
 # bytes (the CI drift gate runs `extract-graph` and compares). Moved
-# from fc88de61: rows read 15331 -> 16331, entries 1293 -> 1297 (four
-# new attested IEC consolidated chains from the flywheel rounds; the
-# skip ledger is the same two documented cen_cenelec rows, their row
-# index shifted .0163 -> .0164).
-testsuite_ref_relations: 12ae880953d113372daadb71b2c50ed7cb7f0072
-# pubid-grammar main (ef9ae519, pubid-grammar#198 — the CEN tail facets
-# of the cen_pfs definition: the sheet column, the dotted part
-# separator, the interpretation sheet, the draft amendment and the
-# adopted-ED face; the commit after it is a README-only render-coverage
-# note): every vendored artifact is a byte copy of
-# artifacts/<flavor>.json at this ref. Only cen_pfs.json differs from
-# the previous pin (208cf484, #197); every other envelope is
-# byte-identical, and the flavor-only grammar pins (eu, arxiv, ansi,
-# wmo, iho, iala, iec) collapsed into this ref because their blobs are
-# identical to main here.
-grammar_ref: ef9ae519116682677677d4f11964073adca793da
+# together with testsuite_ref: the bsi port joins the extractor scope
+# (its consolidated bundles attest `consolidates` toward their first
+# member), so the rows are read at the new bsi corpus. Rows read
+# 23983 -> 25603, entries 1487 -> 1608 (121 bsi consolidated bundles;
+# the 1487 existing entries are byte-identical); the skip ledger stays
+# none.
+testsuite_ref_relations: c7124a71ff5e8b8ec999adec946b6f565e8092d8
+# pubid-grammar main (1c8dc6ca, pubid-grammar#201 — the BSI Tranche A
+# round: artifacts/bsi.json re-baked with the catalogue faces, plus
+# grammars/bsi.parg, codegen/{rs,ts}/bsi/*, corpora/bsi/corpus.json and
+# schemas/bsi.schema.json): every vendored artifact is a byte copy of
+# artifacts/<flavor>.json at this ref. Only bsi.json differs from the
+# previous pin (ef9ae519, #198) — the bsi envelope is new (the bsi
+# port, pubid-rs#50); every other envelope is byte-identical.
+grammar_ref: 1c8dc6ca350a454a087df959d31105c299e381ea

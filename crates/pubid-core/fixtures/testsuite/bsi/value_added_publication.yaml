@@ -1,0 +1,92 @@
+---
+- id: bsi.value_added_publication.0615
+  identifier:
+    _type: pubid:bsi:value-added-publication
+    number: '7722'
+    year: '2006'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '7722'
+      year: '2006'
+    format: BOOK
+  representations:
+    human: BS 7722:2006 BOOK
+    urn: urn:bsi:bs:7722:2006
+  style: v3
+  non_normalized_aliases:
+  - spelling: PP 7722:2006 BOOK
+    style: v3
+- id: bsi.value_added_publication.0618
+  identifier:
+    _type: pubid:bsi:value-added-publication
+    number: '7870'
+    year: '2022'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '7870'
+      part: '2'
+      year: '2022'
+    format: TC
+  representations:
+    human: BS 7870-2:2022 - TC
+    urn: urn:bsi:bs:7870:-2:2022
+  style: v3
+- id: bsi.value_added_publication.0625
+  identifier:
+    _type: pubid:bsi:value-added-publication
+    number: '8501'
+    year: '2002'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '8501'
+      year: '2002'
+    format: PDF
+  representations:
+    human: BS 8501:2002 PDF
+    urn: urn:bsi:bs:8501:2002
+  style: v3
+- id: bsi.value_added_publication.0676
+  identifier:
+    _type: pubid:bsi:value-added-publication
+    number: '103'
+    year: '2025'
+    base:
+      _type: pubid:bsi:aerospace-standard
+      number: '103'
+      year: '2025'
+      prefix: A
+    format: TC
+  representations:
+    human: BS A 103:2025 - TC
+    urn: urn:bsi:bs:103:2025
+  style: v3
+- id: bsi.value_added_publication.0677
+  identifier:
+    _type: pubid:bsi:value-added-publication
+    number: '104'
+    year: '2025'
+    base:
+      _type: pubid:bsi:aerospace-standard
+      number: '104'
+      year: '2025'
+      prefix: A
+    format: TC
+  representations:
+    human: BS A 104:2025 - TC
+    urn: urn:bsi:bs:104:2025
+  style: v3
+- id: bsi.value_added_publication.0678
+  identifier:
+    _type: pubid:bsi:value-added-publication
+    number: '108'
+    year: '2023'
+    base:
+      _type: pubid:bsi:aerospace-standard
+      number: '108'
+      year: '2023'
+      prefix: A
+    format: TC
+  representations:
+    human: BS A 108:2023 - TC
+    urn: urn:bsi:bs:108:2023
+  style: v3

@@ -1,0 +1,727 @@
+---
+- id: bsi.bundled_identifier.0040
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '1035'
+      part: '40'
+    - _type: pubid:bsi:identifier
+      number: '1172'
+      part: '74'
+    - _type: pubid:bsi:identifier
+      number: '1861'
+    - _type: pubid:bsi:identifier
+      number: '1954'
+    separators:
+    - ", "
+    - ", "
+    - ", "
+    common_year:
+      year: '1964'
+  representations:
+    human: BS 1035-40, 1172-74, 1861, 1954:1964
+    urn: urn:bsi:bs:1035:-40
+  style: v3
+- id: bsi.bundled_identifier.0046
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '1133'
+    - _type: pubid:bsi:identifier
+      number: '1133'
+      part: '1'
+    - _type: pubid:bsi:identifier
+      number: '1133'
+      part: '3'
+    separators:
+    - " to "
+    common_year:
+      year: '1989'
+    bundle_type: Sections
+  representations:
+    human: BS 1133:Sections 1 to 3:1989
+    urn: urn:bsi:bs:1133
+  style: v3
+- id: bsi.bundled_identifier.0047
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '1198'
+    - _type: pubid:bsi:identifier
+      number: '1199'
+    - _type: pubid:bsi:identifier
+      number: '1200'
+    separators:
+    - ", "
+    - " and "
+    common_year:
+      year: '1955'
+  representations:
+    human: BS 1198, 1199 and 1200:1955
+    urn: urn:bsi:bs:1198
+  style: v3
+- id: bsi.bundled_identifier.0089
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '1580'
+    - _type: pubid:bsi:identifier
+      number: '1580'
+      part: '1'
+    - _type: pubid:bsi:identifier
+      number: '1580'
+      part: '2'
+    common_year:
+      year: '1962'
+    bundle_type: Parts
+  representations:
+    human: BS 1580:Parts 1 and 2:1962
+    urn: urn:bsi:bs:1580
+  style: v3
+- id: bsi.bundled_identifier.0103
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '1748'
+    - _type: pubid:bsi:identifier
+      number: '1748'
+      part: 1-5
+    common_year:
+      year: '1961'
+    bundle_type: Parts
+  representations:
+    human: BS 1748:Parts 1-5:1961
+    urn: urn:bsi:bs:1748
+  style: v3
+- id: bsi.bundled_identifier.0158
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '2316'
+    - _type: pubid:bsi:identifier
+      number: '2316'
+      part: '1'
+    - _type: pubid:bsi:identifier
+      number: '2316'
+      part: '2'
+    common_year:
+      year: '1968'
+    bundle_type: Parts
+  representations:
+    human: BS 2316:Parts 1 and 2:1968
+    urn: urn:bsi:bs:2316
+  style: v3
+- id: bsi.bundled_identifier.0162
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '2521'
+    - _type: pubid:bsi:identifier
+      number: '2523'
+    separators:
+    - " and "
+    common_year:
+      year: '1966'
+  representations:
+    human: BS 2521 and 2523:1966
+    urn: urn:bsi:bs:2521
+  style: v3
+- id: bsi.bundled_identifier.0163
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '2521'
+    - _type: pubid:bsi:identifier
+      number: '2522'
+    - _type: pubid:bsi:identifier
+      number: '2523'
+    - _type: pubid:bsi:identifier
+      number: '2524'
+    separators:
+    - ","
+    - ","
+    - " and "
+    common_year:
+      year: '1954'
+  representations:
+    human: BS 2521,2522,2523 and 2524:1954
+    urn: urn:bsi:bs:2521
+  style: v3
+- id: bsi.bundled_identifier.0165
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '2637'
+    - _type: pubid:bsi:identifier
+      number: '2638'
+    separators:
+    - " and "
+    common_year:
+      year: '1956'
+  representations:
+    human: BS 2637 and 2638:1956
+    urn: urn:bsi:bs:2637
+  style: v3
+- id: bsi.bundled_identifier.0258
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '68'
+      prefix: 2SP
+    - _type: pubid:bsi:identifier
+      number: '71'
+      prefix: 2SP
+      explicit_prefix: true
+      explicit_publisher: true
+    separators:
+    - " to "
+    common_year:
+      year: '1973'
+  representations:
+    human: BS 2SP 68 to BS 2SP 71:1973
+    urn: urn:bsi:bs:68
+  style: v3
+- id: bsi.bundled_identifier.0290
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '3382'
+    - _type: pubid:bsi:identifier
+      number: '3382'
+      part: '1'
+    - _type: pubid:bsi:identifier
+      number: '3382'
+      part: '2'
+    common_year:
+      year: '1961'
+    bundle_type: Parts
+  representations:
+    human: BS 3382:Parts 1 and 2:1961
+    urn: urn:bsi:bs:3382
+  style: v3
+- id: bsi.bundled_identifier.0310
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '3521'
+    - _type: pubid:bsi:identifier
+      number: '3521'
+      part: '1'
+    - _type: pubid:bsi:identifier
+      number: '3521'
+      part: '2'
+    separators:
+    - " & "
+    common_year:
+      year: '1962'
+    bundle_type: Parts
+  representations:
+    human: BS 3521:Parts 1 & 2:1962
+    urn: urn:bsi:bs:3521
+  style: v3
+- id: bsi.bundled_identifier.0418
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '4048'
+    - _type: pubid:bsi:identifier
+      number: '4048'
+      part: '1'
+    - _type: pubid:bsi:identifier
+      number: '4048'
+      part: '2'
+    common_year:
+      year: '1966'
+    bundle_type: Parts
+  representations:
+    human: BS 4048:Parts 1 and 2:1966
+    urn: urn:bsi:bs:4048
+  style: v3
+- id: bsi.bundled_identifier.0578
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '558'
+    - _type: pubid:bsi:identifier
+      number: '564'
+    separators:
+    - " and "
+    common_year:
+      year: '1970'
+  representations:
+    human: BS 558 and 564:1970
+    urn: urn:bsi:bs:558
+  style: v3
+- id: bsi.bundled_identifier.0597
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '602'
+    - _type: pubid:bsi:identifier
+      number: '1085'
+    separators:
+    - ", "
+    common_year:
+      year: '1956'
+  representations:
+    human: BS 602, 1085:1956
+    urn: urn:bsi:bs:602
+  style: v3
+- id: bsi.bundled_identifier.0634
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '882'
+    - _type: pubid:bsi:identifier
+      number: '1198'
+    - _type: pubid:bsi:identifier
+      number: '1199'
+    - _type: pubid:bsi:identifier
+      number: '1200'
+    separators:
+    - ", "
+    - ", "
+    - " and "
+    common_year:
+      year: '1944'
+  representations:
+    human: BS 882, 1198, 1199 and 1200:1944
+    urn: urn:bsi:bs:882
+  style: v3
+- id: bsi.bundled_identifier.0646
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '903'
+    - _type: pubid:bsi:identifier
+      number: '903'
+      part: B1
+    - _type: pubid:bsi:identifier
+      number: '903'
+      part: B5
+    separators:
+    - " to "
+    common_year:
+      year: '1958'
+    bundle_type: Parts
+  representations:
+    human: BS 903:Parts B1 to B5:1958
+    urn: urn:bsi:bs:903
+  style: v3
+- id: bsi.bundled_identifier.0647
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '903'
+    - _type: pubid:bsi:identifier
+      number: '903'
+      part: B11
+    - _type: pubid:bsi:identifier
+      number: '903'
+      part: B12
+    separators:
+    - " & "
+    common_year:
+      year: '1960'
+    bundle_type: Parts
+  representations:
+    human: BS 903:Parts B11 & B12:1960
+    urn: urn:bsi:bs:903
+  style: v3
+- id: bsi.bundled_identifier.0648
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '9070'
+    - _type: pubid:bsi:identifier
+      number: '9070'
+      part: '1'
+    - _type: pubid:bsi:identifier
+      number: '9070'
+      part: '2'
+    common_year:
+      year: '1969'
+    bundle_type: Sections
+  representations:
+    human: BS 9070:Sections 1 and 2:1969
+    urn: urn:bsi:bs:9070
+  style: v3
+- id: bsi.bundled_identifier.0651
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '9113'
+      part: N001
+      space_separated_part: true
+    - _type: pubid:bsi:identifier
+      number: '004'
+    separators:
+    - " to "
+    common_year:
+      year: '1973'
+  representations:
+    human: BS 9113 N001 to 004:1973
+    urn: urn:bsi:bs:9113:-N001
+  style: v3
+- id: bsi.bundled_identifier.0653
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '9131'
+      part: N001
+      space_separated_part: true
+    - _type: pubid:bsi:identifier
+      number: '016'
+    separators:
+    - " to "
+    common_year:
+      year: '1974'
+  representations:
+    human: BS 9131 N001 to 016:1974
+    urn: urn:bsi:bs:9131:-N001
+  style: v3
+- id: bsi.bundled_identifier.0673
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '9925'
+    - _type: pubid:bsi:identifier
+      number: '9925'
+      part: '02.01'
+    - _type: pubid:bsi:identifier
+      number: '9925'
+      part: '02.02'
+    common_year:
+      year: '1988'
+    bundle_type: Part
+  representations:
+    human: BS 9925:Part 02.01 and 02.02:1988
+    urn: urn:bsi:bs:9925
+  style: v3
+- id: bsi.bundled_identifier.0780
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '40301'
+      part: '001'
+      prefix: CECC
+      space_separated_part: true
+    - _type: pubid:bsi:identifier
+      number: '004'
+      prefix: CECC
+    separators:
+    - " to "
+    common_year:
+      year: '1977'
+  representations:
+    human: BS CECC 40301 001 to 004:1977
+    urn: urn:bsi:bs:40301:-001
+  style: v3
+- id: bsi.bundled_identifier.1160
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '10'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '11'
+      prefix: SP
+    separators:
+    - " & "
+    common_year:
+      year: '1949'
+  representations:
+    human: BS SP 10 & 11:1949
+    urn: urn:bsi:bs:10
+  style: v3
+- id: bsi.bundled_identifier.1165
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '115'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '117'
+      prefix: SP
+    separators:
+    - " to "
+    common_year:
+      year: '1956'
+  representations:
+    human: BS SP 115 to 117:1956
+    urn: urn:bsi:bs:115
+  style: v3
+- id: bsi.bundled_identifier.1168
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '122'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '125'
+      prefix: SP
+    separators:
+    - " TO "
+    common_year:
+      year: '2016'
+  representations:
+    human: BS SP 122 TO 125:2016
+    urn: urn:bsi:bs:122
+  style: v3
+- id: bsi.bundled_identifier.1169
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '122'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '125'
+      prefix: SP
+    separators:
+    - " to "
+    common_year:
+      year: '1958'
+  representations:
+    human: BS SP 122 to 125:1958
+    urn: urn:bsi:bs:122
+  style: v3
+- id: bsi.bundled_identifier.1171
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '126'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '127'
+      prefix: SP
+    separators:
+    - " & "
+    common_year:
+      year: '1959'
+  representations:
+    human: BS SP 126 & 127:1959
+    urn: urn:bsi:bs:126
+  style: v3
+- id: bsi.bundled_identifier.1173
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '134'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '138'
+      prefix: SP
+      explicit_prefix: true
+    separators:
+    - " to "
+    common_year:
+      year: '1968'
+  representations:
+    human: BS SP 134 to SP 138:1968
+    urn: urn:bsi:bs:134
+  style: v3
+- id: bsi.bundled_identifier.1175
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '139'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '140'
+      prefix: SP
+      explicit_prefix: true
+    separators:
+    - " and "
+    common_year:
+      year: '1969'
+  representations:
+    human: BS SP 139 and SP 140:1969
+    urn: urn:bsi:bs:139
+  style: v3
+- id: bsi.bundled_identifier.1177
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '13'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '14'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '15'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '16'
+      prefix: SP
+    separators:
+    - "; "
+    - "; "
+    - " and "
+    common_year:
+      year: '1949'
+  representations:
+    human: BS SP 13; 14; 15 and 16:1949
+    urn: urn:bsi:bs:13
+  style: v3
+- id: bsi.bundled_identifier.1183
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '28'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '29'
+      prefix: SP
+    separators:
+    - " and "
+    common_year:
+      year: '1951'
+  representations:
+    human: BS SP 28 and 29:1951
+    urn: urn:bsi:bs:28
+  style: v3
+- id: bsi.bundled_identifier.1186
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '49'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '50'
+      prefix: SP
+      explicit_prefix: true
+      explicit_publisher: true
+    separators:
+    - " and "
+    common_year:
+      year: '1953'
+  representations:
+    human: BS SP 49 and BS SP 50:1953
+    urn: urn:bsi:bs:49
+  style: v3
+- id: bsi.bundled_identifier.1188
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '51'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '52'
+      prefix: SP
+    separators:
+    - " and "
+    common_year:
+      year: '1953'
+  representations:
+    human: BS SP 51 and 52:1953
+    urn: urn:bsi:bs:51
+  style: v3
+- id: bsi.bundled_identifier.1190
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '55'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '56'
+      prefix: SP
+      explicit_prefix: true
+    separators:
+    - " and "
+    common_year:
+      year: '1953'
+  representations:
+    human: BS SP 55 and SP 56:1953
+    urn: urn:bsi:bs:55
+  style: v3
+- id: bsi.bundled_identifier.1192
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '57'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '58'
+      prefix: SP
+    separators:
+    - " and "
+    common_year:
+      year: '1955'
+  representations:
+    human: BS SP 57 and 58:1955
+    urn: urn:bsi:bs:57
+  style: v3
+- id: bsi.bundled_identifier.1194
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '59'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '60'
+      prefix: SP
+      explicit_prefix: true
+    separators:
+    - " and "
+    common_year:
+      year: '1955'
+  representations:
+    human: BS SP 59 and SP 60:1955
+    urn: urn:bsi:bs:59
+  style: v3
+- id: bsi.bundled_identifier.1197
+  identifier:
+    _type: pubid:bsi:bundled-identifier
+    identifiers:
+    - _type: pubid:bsi:identifier
+      number: '66'
+      prefix: SP
+    - _type: pubid:bsi:identifier
+      number: '67'
+      prefix: SP
+      explicit_prefix: true
+    separators:
+    - " and "
+    common_year:
+      year: '1955'
+  representations:
+    human: BS SP 66 and SP 67:1955
+    urn: urn:bsi:bs:66
+  style: v3

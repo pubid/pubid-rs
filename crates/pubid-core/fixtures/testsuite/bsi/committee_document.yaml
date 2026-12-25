@@ -1,0 +1,55 @@
+---
+- id: bsi.committee_document.0001
+  identifier:
+    _type: pubid:bsi:committee-document
+    number: '30300822'
+    year: '2014'
+  representations:
+    human: 14/30300822 DC
+    urn: urn:bsi:bs:30300822:2014
+  style: v3
+- id: bsi.committee_document.0002
+  identifier:
+    _type: pubid:bsi:committee-document
+    number: '30445138'
+    year: '2021'
+  representations:
+    human: 21/30445138 DC
+    urn: urn:bsi:bs:30445138:2021
+  style: v3
+- id: bsi.committee_document.0003
+  identifier:
+    _type: pubid:bsi:committee-document
+    number: '30451543'
+    year: '2022'
+  representations:
+    human: 22/30451543 DC
+    urn: urn:bsi:bs:30451543:2022
+  style: v3
+- id: bsi.committee_document.0004
+  identifier:
+    _type: pubid:bsi:committee-document
+    number: '30488529'
+    year: '2024'
+  representations:
+    human: 24/30488529 DC
+    urn: urn:bsi:bs:30488529:2024
+  style: v3
+- id: bsi.committee_document.0005
+  identifier:
+    _type: pubid:bsi:committee-document
+    number: '30491426'
+    year: '2024'
+  representations:
+    human: 24/30491426 DC
+    urn: urn:bsi:bs:30491426:2024
+  style: v3
+- id: bsi.committee_document.0006
+  identifier:
+    _type: pubid:bsi:committee-document
+    number: '30493220'
+    year: '2024'
+  representations:
+    human: 24/30493220 DC
+    urn: urn:bsi:bs:30493220:2024
+  style: v3
