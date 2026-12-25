@@ -45,6 +45,7 @@ pins (eu, arxiv, ansi, wmo, iho, iala, iec) collapsed into
 | ieee | `82a7148686c2203c47781709f2243166f1e47fa20800b3219d1b997e8a9280ba` |
 | iho | `2f61c05dd5b009288f33c327dd119dc8f8f447d484d54f1ab233c572b940fddb` |
 | iso | `7b214a5b381a92e01ad43d89a0a47c4e156fee1165a0053c43f59d2462bac346` |
+| itu | `aee73ef0599b2b01139df8418b25aa7082b708e92a94c1b22d616ca4f5d9c62c` |
 | ire | `c5ce8862b73036a3bbee88c07dfbb7155e8e9a91e43a96907bd850456fa9f05f` |
 | isbn | `689da0c5fef122b99f1b5d6c02339e46c9443590b9ec9b6ce81ff1b9300e73a0` |
 | jis | `e06886e29d8b73b9492bc6d6146d8160485604568059c288c6fdfe9339c2a591` |
@@ -76,6 +77,14 @@ Notes:
   `identifier` entry (their `use` imports merge at bake time), so the
   one artifact is the whole ieee grammar; the `ire` and `nesc`
   envelopes beside it are the standalone flavors' own.
+- `itu` is the flavor-parity port that followed (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/itu.json` at the same
+  `grammar_ref` snapshot (grammar main ef9ae519). Its single `identifier`
+  entry binds the flat captures plus three raw subtrees the flavor layer
+  walks itself (`base`, `combined`, `annex_to`), and it carries the
+  sector/series/series-code, supplement, annex/appendix, question,
+  report/resolution and common-text-twin rules of the reference's
+  `lib/pubid/itu/parser.rb`.
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

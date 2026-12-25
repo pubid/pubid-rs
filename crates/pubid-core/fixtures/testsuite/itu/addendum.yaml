@@ -1,0 +1,353 @@
+---
+- id: itu.addendum.2346
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1993'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: I
+      number: '363'
+      year: '1993'
+  representations:
+    human: ITU-T I.363 (1993) Add. 1 (11/1993)
+    urn: urn:itu:t:I.363:1993:1:11/1993
+  style: v3
+- id: itu.addendum.2387
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: M
+      number: '3010'
+      year: '1996'
+  representations:
+    human: ITU-T M.3010 (1996) Add. 1 (06/1998)
+    urn: urn:itu:t:M.3010:1996:1:06/1998
+  style: v3
+- id: itu.addendum.2403
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1997'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: O
+      number: '191'
+      year: '1997'
+  representations:
+    human: ITU-T O.191 (1997) Add. 1 (10/1997)
+    urn: urn:itu:t:O.191:1997:1:10/1997
+  style: v3
+- id: itu.addendum.2420
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1997'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Q
+      number: '1218'
+      year: '1995'
+  representations:
+    human: ITU-T Q.1218 (1995) Add. 1 (09/1997)
+    urn: urn:itu:t:Q.1218:1995:1:09/1997
+  style: v3
+- id: itu.addendum.2423
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1995'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Q
+      number: '1400'
+      year: '1993'
+  representations:
+    human: ITU-T Q.1400 (1993) Add. 1 (02/1995)
+    urn: urn:itu:t:Q.1400:1993:1:02/1995
+  style: v3
+- id: itu.addendum.2462
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1999'
+    month: '12'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Q
+      number: '699'
+      year: '1997'
+  representations:
+    human: ITU-T Q.699 (1997) Add. 1 (12/1999)
+    urn: urn:itu:t:Q.699:1997:1:12/1999
+  style: v3
+- id: itu.addendum.2463
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1998'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Q
+      number: '761'
+      year: '1997'
+  representations:
+    human: ITU-T Q.761 (1997) Add. 1 (05/1998)
+    urn: urn:itu:t:Q.761:1997:1:05/1998
+  style: v3
+- id: itu.addendum.2464
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1998'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Q
+      number: '762'
+      year: '1997'
+  representations:
+    human: ITU-T Q.762 (1997) Add. 1 (05/1998)
+    urn: urn:itu:t:Q.762:1997:1:05/1998
+  style: v3
+- id: itu.addendum.2465
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '2000'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Q
+      number: '762'
+      year: '1999'
+  representations:
+    human: ITU-T Q.762 (1999) Add. 1 (06/2000)
+    urn: urn:itu:t:Q.762:1999:1:06/2000
+  style: v3
+- id: itu.addendum.2466
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1998'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Q
+      number: '763'
+      year: '1997'
+  representations:
+    human: ITU-T Q.763 (1997) Add. 1 (05/1998)
+    urn: urn:itu:t:Q.763:1997:1:05/1998
+  style: v3
+- id: itu.addendum.2467
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '2000'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Q
+      number: '763'
+      year: '1999'
+  representations:
+    human: ITU-T Q.763 (1999) Add. 1 (06/2000)
+    urn: urn:itu:t:Q.763:1999:1:06/2000
+  style: v3
+- id: itu.addendum.2468
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1998'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Q
+      number: '764'
+      year: '1997'
+  representations:
+    human: ITU-T Q.764 (1997) Add. 1 (05/1998)
+    urn: urn:itu:t:Q.764:1997:1:05/1998
+  style: v3
+- id: itu.addendum.2471
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '2000'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Q
+      number: '850'
+      year: '1998'
+  representations:
+    human: ITU-T Q.850 (1998) Add. 1 (06/2000)
+    urn: urn:itu:t:Q.850:1998:1:06/2000
+  style: v3
+- id: itu.addendum.2507
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: T
+      number: '140'
+      year: '1998'
+  representations:
+    human: ITU-T T.140 (1998) Add. 1 (02/2000)
+    urn: urn:itu:t:T.140:1998:1:02/2000
+  style: v3
+- id: itu.addendum.2576
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1995'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '215'
+      year: '1994'
+  representations:
+    human: ITU-T X.215 (1994) Add. 1 (11/1995)
+    urn: urn:itu:t:X.215:1994:1:11/1995
+  style: v3
+- id: itu.addendum.2578
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1995'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '216'
+      year: '1994'
+  representations:
+    human: ITU-T X.216 (1994) Add. 1 (11/1995)
+    urn: urn:itu:t:X.216:1994:1:11/1995
+  style: v3
+- id: itu.addendum.2580
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1995'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '225'
+      year: '1994'
+  representations:
+    human: ITU-T X.225 (1994) Add. 1 (11/1995)
+    urn: urn:itu:t:X.225:1994:1:11/1995
+  style: v3
+- id: itu.addendum.2582
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1995'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '226'
+      year: '1994'
+  representations:
+    human: ITU-T X.226 (1994) Add. 1 (11/1995)
+    urn: urn:itu:t:X.226:1994:1:11/1995
+  style: v3
+- id: itu.addendum.2587
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1994'
+    month: '07'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '28'
+      year: '1993'
+  representations:
+    human: ITU-T X.28 (1993) Add. 1 (07/1994)
+    urn: urn:itu:t:X.28:1993:1:07/1994
+  style: v3
+- id: itu.addendum.2640
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1998'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '633'
+      year: '1996'
+  representations:
+    human: ITU-T X.633 (1996) Add. 1 (09/1998)
+    urn: urn:itu:t:X.633:1996:1:09/1998
+  style: v3
+- id: itu.addendum.2641
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1998'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: X
+      number: '634'
+      year: '1996'
+  representations:
+    human: ITU-T X.634 (1996) Add. 1 (09/1998)
+    urn: urn:itu:t:X.634:1996:1:09/1998
+  style: v3
+- id: itu.addendum.2732
+  identifier:
+    _type: pubid:itu:addendum
+    number: '1'
+    year: '1996'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Z
+      number: '100'
+      year: '1993'
+  representations:
+    human: ITU-T Z.100 (1993) Add. 1 (10/1996)
+    urn: urn:itu:t:Z.100:1993:1:10/1996
+  style: v3

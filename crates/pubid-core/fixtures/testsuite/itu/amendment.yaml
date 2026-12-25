@@ -1,0 +1,331 @@
+---
+- id: itu.amendment.2137
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: D
+      number: '300'
+      qualifier: R
+      year: '1995'
+  representations:
+    human: ITU-T D.300 R (1995) Amd. 1 (06/1998)
+    urn: urn:itu:t:D.300R:1995:1:06/1998
+  style: v3
+- id: itu.amendment.2143
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: D
+      number: '301'
+      qualifier: R
+      year: '1995'
+  representations:
+    human: ITU-T D.301 R (1995) Amd. 1 (06/1998)
+    urn: urn:itu:t:D.301R:1995:1:06/1998
+  style: v3
+- id: itu.amendment.2149
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: D
+      number: '302'
+      qualifier: R
+      year: '1995'
+  representations:
+    human: ITU-T D.302 R (1995) Amd. 1 (06/1998)
+    urn: urn:itu:t:D.302R:1995:1:06/1998
+  style: v3
+- id: itu.amendment.2155
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: D
+      number: '303'
+      qualifier: R
+      year: '1995'
+  representations:
+    human: ITU-T D.303 R (1995) Amd. 1 (06/1998)
+    urn: urn:itu:t:D.303R:1995:1:06/1998
+  style: v3
+- id: itu.amendment.2163
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: D
+      number: '307'
+      qualifier: R
+      year: '1995'
+  representations:
+    human: ITU-T D.307 R (1995) Amd. 1 (06/1998)
+    urn: urn:itu:t:D.307R:1995:1:06/1998
+  style: v3
+- id: itu.amendment.2169
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '1998'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: D
+      number: '310'
+      qualifier: R
+      year: '1995'
+  representations:
+    human: ITU-T D.310 R (1995) Amd. 1 (06/1998)
+    urn: urn:itu:t:D.310R:1995:1:06/1998
+  style: v3
+- id: itu.amendment.2195
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '2021'
+    month: '07'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: D
+      number: '600'
+      qualifier: R
+      year: '2000'
+  representations:
+    human: ITU-T D.600 R (2000) Amd. 1 (07/2021)
+    urn: urn:itu:t:D.600R:2000:1:07/2021
+  style: v3
+- id: itu.amendment.2274
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '1978'
+    month: '01'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: EMC
+      number: '3'
+      series_dash: true
+      year: '1974'
+  representations:
+    human: ITU-T EMC-3 (1974) Amd. 1 (01/1978)
+    urn: urn:itu:t:EMC-3:1974:1:01/1978
+  style: v3
+- id: itu.amendment.2275
+  identifier:
+    _type: pubid:itu:amendment
+    number: '2'
+    year: '1995'
+    month: '01'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: EMC
+      number: '3'
+      series_dash: true
+      year: '1974'
+  representations:
+    human: ITU-T EMC-3 (1974) Amd. 2 (01/1995)
+    urn: urn:itu:t:EMC-3:1974:2:01/1995
+  style: v3
+- id: itu.amendment.2276
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '2009'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: EMC
+      number: '5'
+      series_dash: true
+      year: '2003'
+  representations:
+    human: ITU-T EMC-5 (2003) Amd. 1 (10/2009)
+    urn: urn:itu:t:EMC-5:2003:1:10/2009
+  style: v3
+- id: itu.amendment.2277
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '2006'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: EMC
+      number: '6'
+      series_dash: true
+      year: '2004'
+  representations:
+    human: ITU-T EMC-6 (2004) Amd. 1 (06/2006)
+    urn: urn:itu:t:EMC-6:2004:1:06/2006
+  style: v3
+- id: itu.amendment.2305
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '2003'
+    month: '07'
+    base:
+      _type: pubid:itu:appendix-of-recommendation
+      number: I
+      year: '2002'
+      base:
+        _type: pubid:itu:recommendation
+        sector: T
+        series: G
+        number: '722'
+        subseries: '2'
+  representations:
+    human: ITU-T G.722.2 App. I (2002) Amd. 1 (07/2003)
+    urn: urn:itu:t:G.722.2:appendix:i:2002:1:07/2003
+  style: v3
+- id: itu.amendment.2388
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '1999'
+    month: '01'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: MES
+      number: '2'
+      series_dash: true
+      year: '1992'
+  representations:
+    human: ITU-T MES-2 (1992) Amd. 1 (01/1999)
+    urn: urn:itu:t:MES-2:1992:1:01/1999
+  style: v3
+- id: itu.amendment.2389
+  identifier:
+    _type: pubid:itu:amendment
+    number: '2'
+    year: '2000'
+    month: '01'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: MES
+      number: '2'
+      series_dash: true
+      year: '1992'
+  representations:
+    human: ITU-T MES-2 (1992) Amd. 2 (01/2000)
+    urn: urn:itu:t:MES-2:1992:2:01/2000
+  style: v3
+- id: itu.amendment.2390
+  identifier:
+    _type: pubid:itu:amendment
+    number: '3'
+    year: '2000'
+    month: '01'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: MES
+      number: '2'
+      series_dash: true
+      year: '1992'
+  representations:
+    human: ITU-T MES-2 (1992) Amd. 3 (01/2000)
+    urn: urn:itu:t:MES-2:1992:3:01/2000
+  style: v3
+- id: itu.amendment.2425
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '2000'
+    month: '12'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Q
+      number: '1600'
+      series_suffix: bis
+      series_suffix_spaced: true
+      year: '1999'
+  representations:
+    human: ITU-T Q.1600 bis (1999) Amd. 1 (12/2000)
+    urn: urn:itu:t:Q.1600bis:1999:1:12/2000
+  style: v3
+- id: itu.amendment.2541
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '1977'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: V
+      number: '26'
+      series_suffix: bis
+      series_suffix_spaced: true
+      year: '1976'
+  representations:
+    human: ITU-T V.26 bis (1976) Amd. 1 (09/1977)
+    urn: urn:itu:t:V.26bis:1976:1:09/1977
+  style: v3
+- id: itu.amendment.2549
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '1977'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: V
+      number: '27'
+      series_suffix: bis
+      series_suffix_spaced: true
+      year: '1976'
+  representations:
+    human: ITU-T V.27 bis (1976) Amd. 1 (09/1977)
+    urn: urn:itu:t:V.27bis:1976:1:09/1977
+  style: v3
+- id: itu.amendment.2555
+  identifier:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '1977'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: V
+      number: '27'
+      series_suffix: ter
+      series_suffix_spaced: true
+      year: '1976'
+  representations:
+    human: ITU-T V.27 ter (1976) Amd. 1 (09/1977)
+    urn: urn:itu:t:V.27ter:1976:1:09/1977
+  style: v3

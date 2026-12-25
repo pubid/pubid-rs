@@ -351,6 +351,16 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         // keeps its own flavor's parse: the leading-token vote names no
         // owner there.
         "ieee" => word == "IEEE" || word.starts_with("IEEE/"),
+        // The ITU heads: the publisher and its sector-welded forms
+        // (`ITU-T G.711`, `ITU-R RR`, `ITU OB No. 1096`), plus the
+        // leading-word faces of the independently numbered series
+        // (`Report ITU-R BT.2020-1`, `Resolution ITU-R 1-9`) and the
+        // label-less annex (`Annex to ITU OB No. 1000`).
+        "itu" => {
+            word == "ITU"
+                || word.starts_with("ITU-")
+                || matches!(word, "REPORT" | "RESOLUTION" | "ANNEX") && upper.contains("ITU")
+        }
         // The IRE prints the year first ("52 IRE 7.S2"): the IRE token is
         // the anchor, not the leading year.
         "ire" => word == "IRE" || upper.split_whitespace().nth(1) == Some("IRE"),

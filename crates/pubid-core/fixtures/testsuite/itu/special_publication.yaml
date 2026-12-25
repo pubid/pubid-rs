@@ -1,0 +1,141 @@
+---
+- id: itu.special_publication.0006
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '1'
+  representations:
+    human: ITU OB No. 1
+    urn: urn:itu:itu:OB.1
+  style: v3
+- id: itu.special_publication.0007
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '100'
+  representations:
+    human: ITU OB No. 100
+    urn: urn:itu:itu:OB.100
+  style: v3
+- id: itu.special_publication.0008
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '1000'
+    language: A
+  representations:
+    human: ITU OB No. 1000-A
+    urn: urn:itu:itu:OB.1000:a
+  style: v3
+- id: itu.special_publication.0009
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '1000'
+    language: C
+  representations:
+    human: ITU OB No. 1000-C
+    urn: urn:itu:itu:OB.1000:c
+  style: v3
+- id: itu.special_publication.0010
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '1000'
+    language: E
+  representations:
+    human: ITU OB No. 1000-E
+    urn: urn:itu:itu:OB.1000:e
+  style: v3
+- id: itu.special_publication.0011
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '1000'
+    language: F
+  representations:
+    human: ITU OB No. 1000-F
+    urn: urn:itu:itu:OB.1000:f
+  style: v3
+- id: itu.special_publication.0012
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '1000'
+    language: R
+  representations:
+    human: ITU OB No. 1000-R
+    urn: urn:itu:itu:OB.1000:r
+  style: v3
+- id: itu.special_publication.0013
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '1000'
+    language: S
+  representations:
+    human: ITU OB No. 1000-S
+    urn: urn:itu:itu:OB.1000:s
+  style: v3
+- id: itu.special_publication.0014
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '1096'
+  representations:
+    human: ITU OB No. 1096
+    urn: urn:itu:itu:OB.1096
+  style: v3
+- id: itu.special_publication.0015
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '1096'
+    year: '2016'
+    month: '03'
+  representations:
+    human: ITU OB No. 1096 (03/2016)
+    urn: urn:itu:itu:OB.1096:03/2016
+  style: v3
+- id: itu.special_publication.0016
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '1096'
+    year: '2016'
+  representations:
+    human: ITU OB No. 1096 (2016)
+    urn: urn:itu:itu:OB.1096:2016
+  style: v3
+- id: itu.special_publication.0017
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '1096'
+    year: '2016'
+    month: '03'
+    day: '15'
+  representations:
+    human: ITU OB No. 1096 - 15.III.2016
+    urn: urn:itu:itu:OB.1096:15/03/2016
+  style: v3
+- id: itu.special_publication.0018
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '1283'
+  representations:
+    human: ITU OB No. 1283
+    urn: urn:itu:itu:OB.1283
+  style: v3
+- id: itu.special_publication.0019
+  identifier:
+    _type: pubid:itu:special-publication
+    series: OB
+    number: '1283'
+    year: '2024'
+    month: '01'
+  representations:
+    human: ITU OB No. 1283 (01/2024)
+    urn: urn:itu:itu:OB.1283:01/2024
+  style: v3

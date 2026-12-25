@@ -1,0 +1,583 @@
+---
+- id: itu.appendix_of_recommendation.2287
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '2000'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '101'
+  representations:
+    human: ITU-T G.101 App. I (05/2000)
+    urn: urn:itu:t:G.101:appendix:i:05/2000
+  style: v3
+- id: itu.appendix_of_recommendation.2288
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '2002'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '113'
+  representations:
+    human: ITU-T G.113 App. I (05/2002)
+    urn: urn:itu:t:G.113:appendix:i:05/2002
+  style: v3
+- id: itu.appendix_of_recommendation.2289
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '1999'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '113'
+  representations:
+    human: ITU-T G.113 App. I (09/1999)
+    urn: urn:itu:t:G.113:appendix:i:09/1999
+  style: v3
+- id: itu.appendix_of_recommendation.2290
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '2001'
+    month: '10'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '113'
+  representations:
+    human: ITU-T G.113 App. I (10/2001)
+    urn: urn:itu:t:G.113:appendix:i:10/2001
+  style: v3
+- id: itu.appendix_of_recommendation.2291
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '1998'
+    month: '12'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '113'
+  representations:
+    human: ITU-T G.113 App. I (12/1998)
+    urn: urn:itu:t:G.113:appendix:i:12/1998
+  style: v3
+- id: itu.appendix_of_recommendation.2292
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: II
+    year: '1999'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '131'
+  representations:
+    human: ITU-T G.131 App. II (09/1999)
+    urn: urn:itu:t:G.131:appendix:ii:09/1999
+  style: v3
+- id: itu.appendix_of_recommendation.2294
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '1999'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '711'
+  representations:
+    human: ITU-T G.711 App. I (09/1999)
+    urn: urn:itu:t:G.711:appendix:i:09/1999
+  style: v3
+- id: itu.appendix_of_recommendation.2295
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: II
+    year: '2000'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '711'
+  representations:
+    human: ITU-T G.711 App. II (02/2000)
+    urn: urn:itu:t:G.711:appendix:ii:02/2000
+  style: v3
+- id: itu.appendix_of_recommendation.2297
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: II
+    year: '1988'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '722'
+      year: '1988'
+  representations:
+    human: ITU-T G.722 (1988) App. II (11/1988)
+    urn: urn:itu:t:G.722:1988:appendix:ii:11/1988
+  style: v3
+- id: itu.appendix_of_recommendation.2298
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: III
+    year: '2006'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '722'
+      year: '1988'
+  representations:
+    human: ITU-T G.722 (1988) App. III (11/2006)
+    urn: urn:itu:t:G.722:1988:appendix:iii:11/2006
+  style: v3
+- id: itu.appendix_of_recommendation.2299
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: IV
+    year: '2007'
+    month: '07'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '722'
+      year: '1988'
+  representations:
+    human: ITU-T G.722 (1988) App. IV (07/2007)
+    urn: urn:itu:t:G.722:1988:appendix:iv:07/2007
+  style: v3
+- id: itu.appendix_of_recommendation.2300
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: IV
+    year: '2006'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '722'
+      year: '1988'
+  representations:
+    human: ITU-T G.722 (1988) App. IV (11/2006)
+    urn: urn:itu:t:G.722:1988:appendix:iv:11/2006
+  style: v3
+- id: itu.appendix_of_recommendation.2301
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: IV
+    year: '2009'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '722'
+      year: '1988'
+  representations:
+    human: ITU-T G.722 (1988) App. IV (11/2009)
+    urn: urn:itu:t:G.722:1988:appendix:iv:11/2009
+  style: v3
+- id: itu.appendix_of_recommendation.2304
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '2002'
+    month: '01'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '722'
+      subseries: '2'
+  representations:
+    human: ITU-T G.722.2 App. I (01/2002)
+    urn: urn:itu:t:G.722.2:appendix:i:01/2002
+  style: v3
+- id: itu.appendix_of_recommendation.2306
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: II
+    material: test vectors
+    year: '1991'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '726'
+  representations:
+    human: ITU-T G.726 App. II test vectors (03/1991)
+    urn: urn:itu:t:G.726:appendix:ii:testvectors:03/1991
+  style: v3
+- id: itu.appendix_of_recommendation.2307
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: III
+    year: '1994'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '726'
+  representations:
+    human: ITU-T G.726 App. III (05/1994)
+    urn: urn:itu:t:G.726:appendix:iii:05/1994
+  style: v3
+- id: itu.appendix_of_recommendation.2308
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    material: test vectors
+    year: '1991'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '727'
+  representations:
+    human: ITU-T G.727 App. I test vectors (03/1991)
+    urn: urn:itu:t:G.727:appendix:i:testvectors:03/1991
+  style: v3
+- id: itu.appendix_of_recommendation.2309
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: II
+    year: '1994'
+    month: '05'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '727'
+  representations:
+    human: ITU-T G.727 App. II (05/1994)
+    urn: urn:itu:t:G.727:appendix:ii:05/1994
+  style: v3
+- id: itu.appendix_of_recommendation.2310
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    material: Software
+    year: '1995'
+    month: '07'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '728'
+  representations:
+    human: ITU-T G.728 App. I Software (07/1995)
+    urn: urn:itu:t:G.728:appendix:i:software:07/1995
+  style: v3
+- id: itu.appendix_of_recommendation.2311
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: II
+    year: '1995'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '728'
+  representations:
+    human: ITU-T G.728 App. II (11/1995)
+    urn: urn:itu:t:G.728:appendix:ii:11/1995
+  style: v3
+- id: itu.appendix_of_recommendation.2315
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '2001'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '729'
+  representations:
+    human: ITU-T G.729 App. I (06/2001)
+    urn: urn:itu:t:G.729:appendix:i:06/2001
+  style: v3
+- id: itu.appendix_of_recommendation.2316
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: II
+    year: '2005'
+    month: '08'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '729'
+  representations:
+    human: ITU-T G.729 App. II (08/2005)
+    urn: urn:itu:t:G.729:appendix:ii:08/2005
+  style: v3
+- id: itu.appendix_of_recommendation.2317
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: III
+    year: '2005'
+    month: '08'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '729'
+  representations:
+    human: ITU-T G.729 App. III (08/2005)
+    urn: urn:itu:t:G.729:appendix:iii:08/2005
+  style: v3
+- id: itu.appendix_of_recommendation.2318
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '1995'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '764'
+  representations:
+    human: ITU-T G.764 App. I (11/1995)
+    urn: urn:itu:t:G.764:appendix:i:11/1995
+  style: v3
+- id: itu.appendix_of_recommendation.2319
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '1995'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: G
+      number: '765'
+  representations:
+    human: ITU-T G.765 App. I (11/1995)
+    urn: urn:itu:t:G.765:appendix:i:11/1995
+  style: v3
+- id: itu.appendix_of_recommendation.2330
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '1997'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: H
+      number: '263'
+  representations:
+    human: ITU-T H.263 App. I (03/1997)
+    urn: urn:itu:t:H.263:appendix:i:03/1997
+  style: v3
+- id: itu.appendix_of_recommendation.2331
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: II
+    year: '2001'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: H
+      number: '263'
+  representations:
+    human: ITU-T H.263 App. II (06/2001)
+    urn: urn:itu:t:H.263:appendix:ii:06/2001
+  style: v3
+- id: itu.appendix_of_recommendation.2332
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: III
+    year: '2001'
+    month: '06'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: H
+      number: '263'
+  representations:
+    human: ITU-T H.263 App. III (06/2001)
+    urn: urn:itu:t:H.263:appendix:iii:06/2001
+  style: v3
+- id: itu.appendix_of_recommendation.2349
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '1997'
+    month: '02'
+    base:
+      _type: pubid:itu:combined-identifier
+      sector: T
+      series: L
+      number: '255'
+      combined:
+      - series: L
+        number: '17'
+  representations:
+    human: ITU-T L.255/L.17 App. I (02/1997)
+    urn: urn:itu:t:L.255:appendix:i:02/1997
+  style: v3
+- id: itu.appendix_of_recommendation.2404
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '1998'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: P
+      number: '50'
+  representations:
+    human: ITU-T P.50 App. I (02/1998)
+    urn: urn:itu:t:P.50:appendix:i:02/1998
+  style: v3
+- id: itu.appendix_of_recommendation.2405
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: III
+    year: '1998'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: P
+      number: '561'
+  representations:
+    human: ITU-T P.561 App. III (02/1998)
+    urn: urn:itu:t:P.561:appendix:iii:02/1998
+  style: v3
+- id: itu.appendix_of_recommendation.2470
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '1999'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Q
+      number: '812'
+  representations:
+    human: ITU-T Q.812 App. I (03/1999)
+    urn: urn:itu:t:Q.812:appendix:i:03/1999
+  style: v3
+- id: itu.appendix_of_recommendation.2526
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: III
+    year: '1998'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: V
+      number: '18'
+  representations:
+    human: ITU-T V.18 App. III (09/1998)
+    urn: urn:itu:t:V.18:appendix:iii:09/1998
+  style: v3
+- id: itu.appendix_of_recommendation.2527
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: IV
+    year: '1998'
+    month: '09'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: V
+      number: '18'
+  representations:
+    human: ITU-T V.18 App. IV (09/1998)
+    urn: urn:itu:t:V.18:appendix:iv:09/1998
+  style: v3
+- id: itu.appendix_of_recommendation.2559
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: VI
+    year: '2000'
+    month: '11'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: V
+      number: '42'
+  representations:
+    human: ITU-T V.42 App. VI (11/2000)
+    urn: urn:itu:t:V.42:appendix:vi:11/2000
+  style: v3
+- id: itu.appendix_of_recommendation.2563
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: II
+    year: '1998'
+    month: '02'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: V
+      number: '75'
+  representations:
+    human: ITU-T V.75 App. II (02/1998)
+    urn: urn:itu:t:V.75:appendix:ii:02/1998
+  style: v3
+- id: itu.appendix_of_recommendation.2736
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: I
+    year: '1993'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Z
+      number: '100'
+  representations:
+    human: ITU-T Z.100 App. I (03/1993)
+    urn: urn:itu:t:Z.100:appendix:i:03/1993
+  style: v3
+- id: itu.appendix_of_recommendation.2737
+  identifier:
+    _type: pubid:itu:appendix-of-recommendation
+    number: II
+    year: '1993'
+    month: '03'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: Z
+      number: '100'
+  representations:
+    human: ITU-T Z.100 App. II (03/1993)
+    urn: urn:itu:t:Z.100:appendix:ii:03/1993
+  style: v3

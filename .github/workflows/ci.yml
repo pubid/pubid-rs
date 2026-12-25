@@ -56,7 +56,7 @@ jobs:
           for flavor in doi isbn iana oasis xsf un ogc ietf w3c api amca \
             nesc ire ecma gb gost adobe plateau evs ccsds cen_cenelec nema \
             jis etsi doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs \
-            eu arxiv ansi wmo iho iala iec iso ieee; do
+            eu arxiv ansi wmo iho iala iec iso itu ieee; do
             cmp "pubid-grammar/artifacts/$flavor.json" \
                 "crates/pubid-core/artifacts/$flavor.json"
           done
@@ -147,6 +147,10 @@ jobs:
           cargo run -q -p pubid -- parse "ISO/IEC 10646-1:1993/Amd 1:1995/Cor 1:1996(fr)" --flavor iso
           cargo run -q -p pubid -- parse "IEEE Std 802.3-2022" --flavor ieee
           cargo run -q -p pubid -- parse "IEEE Std 802.11-2012/Amd 1-2015" --flavor ieee
+          cargo run -q -p pubid -- parse "ITU-T G.711" --flavor itu
+          cargo run -q -p pubid -- parse "ITU-T H.222.0 (1995) Technical Cor. 1 (02/1998)" --flavor itu
+          cargo run -q -p pubid -- parse "Report ITU-R BT.2020-1 (2000)" --flavor itu
+          cargo run -q -p pubid -- parse "Annex to ITU OB No. 1000-F" --flavor itu
           # The URN surface, both namespace classes.
           cargo run -q -p pubid -- urn "XEP 0004"
           cargo run -q -p pubid -- urn "IHO B-12 2.0.3"
