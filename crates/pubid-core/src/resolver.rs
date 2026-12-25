@@ -26,10 +26,27 @@
 //! - `{w3c_dated}` — the dated TR companion path
 //!   (`2009/CR-exi-20091208`); absent when the identifier carries no
 //!   date or its kind prints no maturity token
+//! - `{jis_bunsyo_id}` — the JSA Webdesk `bunsyo_id` query token, the
+//!   printed designation with its spaces query-encoded
+//!   (`JIS%20X%200208:1997`)
+//! - `{etsi_dir}` / `{etsi_bucket}` / `{etsi_leaf}` — the ETSI
+//!   deliver directory path of the number
+//!   (`ts`, `102100_102199`, `10211201`)
+//! - `{iala_slug}` — the IALA product-page key, the kind letter and
+//!   number lowercased (`g1004`, `c0103-1`; a publication's slug)
 //!
 //! An alternate (and the DOI name) renders only when every slot it
 //! names is available; the canonical URL must render completely or
 //! the resolution fails.
+//!
+//! An entry may also carry `when` conditions: hash slot values the
+//! parsed identifier must carry for the entry to match (a key may be
+//! a dotted path into a nested value, `base._type` naming an annex's
+//! base kind). The ETSI kinds share one `_type`, so the kinds that
+//! have a deliver directory are named by `when`
+//! (`{"type": ["EN", "TS", …]}`) — a kind outside the list stays
+//! `Unmapped` rather than rendering a URL the publisher does not
+//! serve.
 
 use std::collections::BTreeMap;
 use std::fmt;
@@ -74,6 +91,14 @@ pub struct ResolverEntry {
     /// flavors `pubid:w3c:`, `pubid:eu:`, `pubid:iho:`).
     #[serde(default, rename = "type_prefix")]
     pub type_prefix: Option<String>,
+    /// The hash slot values the identifier must carry for the entry
+    /// to match (every named slot must hold one of the listed values;
+    /// a key may be a dotted path into a nested hash value —
+    /// `base._type` names an annex's base kind). Absent = the
+    /// flavor/type alone decides. The ETSI kinds share a `_type`, so
+    /// `when` names the kinds that have a deliver directory.
+    #[serde(default)]
+    pub when: BTreeMap<String, Vec<String>>,
     /// The canonical URL template.
     pub canonical: String,
     /// The alternate URL templates (rendered only when every slot is
@@ -102,14 +127,31 @@ pub struct ResolverExample {
 }
 
 impl ResolverEntry {
-    /// Whether the entry matches a `_type` tag.
-    pub fn matches(&self, type_tag: &str) -> bool {
-        match (&self.type_tag, &self.type_prefix) {
+    /// Whether the entry matches a parsed identifier's canonical hash:
+    /// the `_type` tag (exact or prefix) and every `when` condition.
+    pub fn matches(&self, hash: &Value) -> bool {
+        let type_tag = hash
+            .get("_type")
+            .and_then(Value::as_str)
+            .unwrap_or_default();
+        let type_matches = match (&self.type_tag, &self.type_prefix) {
             (Some(exact), _) => exact == type_tag,
             (None, Some(prefix)) => type_tag.starts_with(prefix.as_str()),
             (None, None) => false,
-        }
+        };
+        type_matches
+            && self.when.iter().all(|(slot, allowed)| {
+                nested(hash, slot)
+                    .and_then(Value::as_str)
+                    .is_some_and(|value| allowed.iter().any(|candidate| candidate == value))
+            })
     }
+}
+
+/// A hash field, or a dotted path into a nested hash value
+/// (`base._type` on an annex).
+fn nested<'a>(hash: &'a Value, path: &str) -> Option<&'a Value> {
+    path.split('.').try_fold(hash, |value, key| value.get(key))
 }
 
 /// The embedded table, decoded once.
@@ -341,8 +383,8 @@ pub fn resolve(input: &str, flavor: Option<&str>) -> Result<Resolved, ResolveErr
         None => detect_identifier(input)?,
     };
 
-    let type_tag = identifier
-        .to_hash()
+    let hash = identifier.to_hash();
+    let type_tag = hash
         .get("_type")
         .and_then(Value::as_str)
         .unwrap_or_default()
@@ -350,7 +392,7 @@ pub fn resolve(input: &str, flavor: Option<&str>) -> Result<Resolved, ResolveErr
     let Some(entry) = resolver_table()
         .entries
         .iter()
-        .find(|entry| entry.flavor == flavor_name && entry.matches(&type_tag))
+        .find(|entry| entry.flavor == flavor_name && entry.matches(&hash))
     else {
         return Err(ResolveError::Unmapped {
             flavor: flavor_name,
@@ -358,7 +400,7 @@ pub fn resolve(input: &str, flavor: Option<&str>) -> Result<Resolved, ResolveErr
         });
     };
 
-    let slots = slot_map(&type_tag, &identifier.to_hash());
+    let slots = slot_map(&type_tag, &hash);
     let url = render(&entry.canonical, &slots).ok_or_else(|| ResolveError::Render {
         detail: format!(
             "canonical template {:?} has a slot the hash does not carry",
@@ -435,6 +477,15 @@ fn slot_map(type_tag: &str, hash: &Value) -> BTreeMap<String, String> {
         }
         Some(t) if t.starts_with("pubid:iho:") => {
             derive_iho(&mut slots, suffix, hash);
+        }
+        Some(t) if t.starts_with("pubid:jis:") => {
+            derive_jis(&mut slots, hash);
+        }
+        Some(t) if t.starts_with("pubid:etsi:") => {
+            derive_etsi(&mut slots, hash);
+        }
+        Some(t) if t.starts_with("pubid:iala:") => {
+            derive_iala(&mut slots, suffix, hash);
         }
         _ => {}
     }
@@ -561,6 +612,241 @@ fn derive_iho(slots: &mut BTreeMap<String, String>, suffix: &str, hash: &Value) 
         return;
     };
     slots.insert("iho_page".to_string(), format!("{letter}-{number}"));
+}
+
+/// `{jis_bunsyo_id}`: the JSA Webdesk `bunsyo_id` query token — the
+/// printed designation with its spaces query-encoded
+/// (`JIS%20X%200208:1997`); the parts trail hyphen-joined
+/// (`JIS%20B%202005-2-1:2019`).
+fn derive_jis(slots: &mut BTreeMap<String, String>, hash: &Value) {
+    let (Some(series), Some(number), Some(year)) = (
+        hash.get("series").and_then(Value::as_str),
+        hash.get("number").and_then(Value::as_str),
+        scalar(hash, "year"),
+    ) else {
+        return;
+    };
+    let mut id = format!("JIS%20{series}%20{number}");
+    let parts: Vec<&str> = hash
+        .get("parts")
+        .and_then(Value::as_array)
+        .map(|parts| parts.iter().filter_map(Value::as_str).collect())
+        .unwrap_or_default();
+    if !parts.is_empty() {
+        id.push('-');
+        id.push_str(&parts.join("-"));
+    }
+    id.push(':');
+    id.push_str(&year);
+    slots.insert("jis_bunsyo_id".to_string(), id);
+}
+
+/// `{etsi_dir}` / `{etsi_bucket}` / `{etsi_leaf}`: the ETSI deliver
+/// directory of the number — the publisher's own file tree
+/// (`etsi_ts/102100_102199/10211201/`).
+///
+/// The directory token is the lowercase kind (`EN` → `en`, `I-ETS` →
+/// `i_ets`); the bucket is the number's hundred, padded to the
+/// number's digits (`300 451` → `300400_300499`, `059` →
+/// `001_099`); the leaf is the number's digits with every part
+/// appended zero-padded to two digits (`300 019-1-0` →
+/// `3000190100`). GS/GR numbers carry a letter prefix that becomes a
+/// path segment (`etsi_gs/AFI/001_099/001/`); GTS numbers are dotted
+/// (`03.04` → `etsi_gts/03/0304/`, the `GSM` prefix is not a path
+/// segment).
+fn derive_etsi(slots: &mut BTreeMap<String, String>, hash: &Value) {
+    let Some(kind) = hash.get("type").and_then(Value::as_str) else {
+        return;
+    };
+    let Some(number) = hash.get("number").and_then(Value::as_str) else {
+        return;
+    };
+    let Some(dir) = etsi_dir(kind) else {
+        return;
+    };
+    let derived = match kind {
+        "GS" | "GR" => etsi_prefix_bucket(number),
+        "GTS" => etsi_gts(number),
+        _ => etsi_numeric(dir, number, hash),
+    };
+    let Some((bucket, leaf)) = derived else {
+        return;
+    };
+    slots.insert("etsi_dir".to_string(), dir.to_string());
+    slots.insert("etsi_bucket".to_string(), bucket);
+    slots.insert("etsi_leaf".to_string(), leaf);
+}
+
+/// The ETSI deliver directory token per kind (the lowercase
+/// `etsi_<kind>` segment; `I-ETS` → `i_ets`); `None` for the kinds
+/// with no deliver directory (ETS) — and the entry's `when` never
+/// matches those.
+fn etsi_dir(kind: &str) -> Option<&'static str> {
+    Some(match kind {
+        "EN" => "en",
+        "TS" => "ts",
+        "TR" => "tr",
+        "EG" => "eg",
+        "ES" => "es",
+        "ETR" => "etr",
+        "I-ETS" => "i_ets",
+        "GS" => "gs",
+        "GR" => "gr",
+        "GTS" => "gts",
+        "SR" => "sr",
+        "TBR" => "tbr",
+        "TCRTR" => "tcrtr",
+        "NET" => "net",
+        _ => return None,
+    })
+}
+
+/// The numeric kinds: bucket from the number's hundred, leaf from
+/// the digits plus the zero-padded parts.
+fn etsi_numeric(dir: &str, number: &str, hash: &Value) -> Option<(String, String)> {
+    let digits: String = number.chars().filter(|c| *c != ' ').collect();
+    if digits.is_empty() || !digits.chars().all(|c| c.is_ascii_digit()) {
+        return None;
+    }
+    let width = digits.len();
+    let n: u64 = digits.parse().ok()?;
+    let block = n - n % 100;
+    let (lo, hi) = etsi_bucket(dir, block);
+    let mut leaf = digits;
+    if let Some(parts) = hash.get("parts").and_then(Value::as_array) {
+        for part in parts {
+            let part = part.as_str()?;
+            if part.is_empty() || !part.chars().all(|c| c.is_ascii_digit()) {
+                return None;
+            }
+            leaf.push_str(&format!("{part:0>2}"));
+        }
+    }
+    Some((format!("{lo:0width$}_{hi:0width$}"), leaf))
+}
+
+/// The `etsi_bucket` `(lo, hi)`: the number's hundred plus 99, with
+/// the probed first-block labels that start one above the hundred
+/// (`etsi_en/300001_300099`, not `300000_300099`).
+fn etsi_bucket(dir: &str, block: u64) -> (u64, u64) {
+    let first = matches!(
+        (dir, block),
+        ("en", 300_000)
+            | ("eg", 200_000)
+            | ("tr", 100_000)
+            | ("i_ets", 300_000)
+            | ("etr", 0)
+            | ("net", 0)
+            | ("tbr", 0)
+            | ("tcrtr", 0)
+            | ("sr", 2_000)
+            | ("sr", 3_000)
+            | ("sr", 80_000)
+    );
+    (block + u64::from(first), block + 99)
+}
+
+/// The letter-prefixed kinds (GS/GR): `<prefix>/<bucket>/<number>`
+/// (`AFI 001` → `AFI/001_099/001`).
+fn etsi_prefix_bucket(number: &str) -> Option<(String, String)> {
+    let mut words = number.split_whitespace();
+    let (Some(prefix), Some(num)) = (words.next(), words.next()) else {
+        return None;
+    };
+    if num.is_empty() || !num.chars().all(|c| c.is_ascii_digit()) {
+        return None;
+    }
+    let width = num.len();
+    let n: u64 = num.parse().ok()?;
+    let block = n - n % 100;
+    let lo = if block == 0 { 1 } else { block };
+    Some((
+        format!("{prefix}/{lo:0width$}_{:0width$}", block + 99),
+        num.to_string(),
+    ))
+}
+
+/// The dotted GTS numbers: the prefix is the bucket segment, the
+/// leaf the dotted digits joined (`03.04` → `03/0304`).
+fn etsi_gts(number: &str) -> Option<(String, String)> {
+    let dotted = number.split_whitespace().last().unwrap_or(number);
+    let (a, b) = dotted.split_once('.')?;
+    if a.is_empty()
+        || b.is_empty()
+        || !a.chars().all(|c| c.is_ascii_digit())
+        || !b.chars().all(|c| c.is_ascii_digit())
+    {
+        return None;
+    }
+    Some((a.to_string(), format!("{a:0>2}{b:0>2}")))
+}
+
+/// `{iala_slug}`: the IALA product-page key — the kind letter and
+/// number lowercased (`G1004` → `g1004`, `C0103-1` → `c0103-1`), a
+/// publication's slug, and an annex its base document (`G1045 Annex`
+/// → `g1045`).
+fn derive_iala(slots: &mut BTreeMap<String, String>, suffix: &str, hash: &Value) {
+    match suffix {
+        "publication" => {
+            if let Some(number) = hash.get("number").and_then(Value::as_str) {
+                slots.insert("iala_slug".to_string(), number.to_lowercase());
+            }
+        }
+        "annex" => {
+            let Some(base) = hash.get("base") else {
+                return;
+            };
+            let Some(base_type) = base.get("_type").and_then(Value::as_str) else {
+                return;
+            };
+            let Some(number) = base.get("number").and_then(Value::as_str) else {
+                return;
+            };
+            let base_suffix = base_type.rsplit(':').next().unwrap_or_default();
+            if let Some(letter) = iala_letter(base_suffix) {
+                slots.insert(
+                    "iala_slug".to_string(),
+                    format!("{letter}{}", number.to_lowercase()),
+                );
+            }
+        }
+        _ => {
+            let Some(letter) = iala_letter(suffix) else {
+                return;
+            };
+            let Some(number) = hash.get("number").and_then(Value::as_str) else {
+                return;
+            };
+            slots.insert(
+                "iala_slug".to_string(),
+                format!("{letter}{}", number.to_lowercase()),
+            );
+        }
+    }
+}
+
+/// The IALA kind letter (the product-page key prefix); `None` for
+/// the kinds with no product page (letter, general-assembly,
+/// product-specification).
+fn iala_letter(kind: &str) -> Option<&'static str> {
+    Some(match kind {
+        "guideline" => "g",
+        "recommendation" => "r",
+        "standard" => "s",
+        "manual" => "m",
+        "model-course" => "c",
+        _ => return None,
+    })
+}
+
+/// A scalar hash field as its slot string (a number renders as its
+/// digits, as in the slot map).
+fn scalar(hash: &Value, name: &str) -> Option<String> {
+    match hash.get(name)? {
+        Value::String(text) => Some(text.clone()),
+        Value::Number(number) => Some(number.to_string()),
+        _ => None,
+    }
 }
 
 // ---------------------------------------------------------------------------

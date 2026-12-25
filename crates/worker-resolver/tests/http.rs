@@ -344,11 +344,11 @@ fn resolve_endpoint_returns_url_and_doi() {
 /// invented link.
 #[test]
 fn resolve_endpoint_unmapped_is_a_structured_404() {
-    let (reply, failure) = get("/resolve/ISBN%20978-0-306-40615-7");
+    let (reply, failure) = get("/resolve/ANSI%20802.3-2012");
     assert_eq!(reply.status, 404);
     assert_eq!(failure["error_class"], "unmapped");
-    assert_eq!(failure["flavor"], "isbn");
-    assert_eq!(failure["type"], "pubid:isbn:book");
+    assert_eq!(failure["flavor"], "ansi");
+    assert_eq!(failure["type"], "pubid:ansi:standard");
     assert!(reply.log_events.is_empty(), "the input parses; no miss");
 }
 
@@ -380,13 +380,13 @@ fn document_route_combines_parse_and_resolve() {
 /// the structured absence under `resolve_error`.
 #[test]
 fn document_route_reports_the_mapping_absence() {
-    let (reply, document) = get("/ISBN%20978-0-306-40615-7");
+    let (reply, document) = get("/ANSI%20802.3-2012");
     assert_eq!(reply.status, 200);
     assert_eq!(document["parse_ok"], true);
     assert_eq!(document["resolve"], Value::Null);
     assert_eq!(document["resolve_error"]["error_class"], "unmapped");
-    assert_eq!(document["resolve_error"]["flavor"], "isbn");
-    assert_eq!(document["resolve_error"]["type"], "pubid:isbn:book");
+    assert_eq!(document["resolve_error"]["flavor"], "ansi");
+    assert_eq!(document["resolve_error"]["type"], "pubid:ansi:standard");
 }
 
 /// An unparseable identifier on the bare route is a structured 400
@@ -442,7 +442,7 @@ fn health_endpoint_carries_the_metadata() {
         option_env!("PUBID_BUILD_SHA").filter(|sha| !sha.is_empty()),
         "the commit stamp is carried (null when built without it)"
     );
-    assert_eq!(health["resolver_table_version"], "1.0.0");
+    assert_eq!(health["resolver_table_version"], "1.1.0");
     assert!(!health["flavors"].as_array().expect("flavors").is_empty());
     let doi = &health["artifact_receipts"]["doi"];
     assert!(

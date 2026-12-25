@@ -89,7 +89,8 @@ embedded by `pubid::resolver`) plus the small render layer that
 turns the canonical hash into the attested URLs (the `{slot}`
 templates and the documented derived slots — the arXiv abs/DOI ids,
 the EU ELI/CELEX pair, the IHO series pages, the UN symbol, the W3C
-dated TR path).
+dated TR path, the JIS Webdesk id, the ETSI deliver path and the
+IALA product key).
 
 The citation bar: **every entry cites its source** (the publisher's
 own site or a documented deep-link scheme, with the probe receipt and
@@ -97,17 +98,25 @@ the date), and the suite re-parses each entry's example and re-asserts
 the attested URL (`crates/pubid-core/tests/resolver.rs`) — an entry
 whose pattern drifted from its citation fails the build. A URL
 pattern that cannot be attested stays out of the table; those flavors
-(`isbn`, `wmo`, `oasis`, `ogc`, `gb`, `gost`, `cen_cenelec`, `evs`,
-`ccsds`, `plateau`, `jis`, `etsi`, `ansi` and friends) resolve to
-`Unmapped` (exit 4) rather than to an invented link.
+(`wmo`, `oasis`, `ogc`, `gb`, `gost`, `cen_cenelec`, `evs`, `ccsds`,
+`plateau`, `ansi` and friends) resolve to `Unmapped` (exit 4) rather
+than to an invented link. An entry may also carry `when`: hash slot
+values the identifier must hold for the entry to match — the ETSI
+kinds share one `_type`, so the kinds that have a deliver directory
+are named there (the ETS kind stays `Unmapped`).
 
-Attested today (13 URL entries): `doi` (doi.org), `ietf` (RFC Editor
-docs/info + the datatracker alternates; the RFC/BCP/STD/FYI and
-Internet-Draft kinds), `w3c` (`/TR/{slug}/` latest + the dated
-companion), `eu` (EUR-Lex ELI canonical + the CELEX alternate), 
-`arxiv` (abs pages), `xsf` (the XEP pages), `un` (docs.un.org symbol
-resolution), `iana` (the assignments pages), `ecma` (the standards
-landing pages) and `iho` (the iho.int series pages). DOI mappings are
+Attested today (24 URL entries over 14 flavors): `doi` (doi.org),
+`ietf` (RFC Editor docs/info + the datatracker alternates; the
+RFC/BCP/STD/FYI and Internet-Draft kinds), `w3c` (`/TR/{slug}/`
+latest + the dated companion), `eu` (EUR-Lex ELI canonical + the
+CELEX alternate), `arxiv` (abs pages), `xsf` (the XEP pages), `un`
+(docs.un.org symbol resolution), `iana` (the assignments pages),
+`ecma` (the standards landing pages), `iho` (the iho.int series
+pages), `jis` (the JSA Webdesk detail page), `etsi` (the deliver
+directories — the kinds with a deliver tree: EN/TS/TR/EG/ES/ETR/
+I-ETS/GS/GR/GTS/SR/TBR/TCRTR/NET), `iala` (the product pages —
+guideline/recommendation/standard/manual/model-course/annex/
+publication) and `isbn` (WorldCat's ISBN search). DOI mappings are
 attested for `ietf` (10.17487/RFCnnnn, cited on the RFC Editor info
 pages) and `arxiv` (10.48550/arXiv.…, printed on every abs page); the
 IEEE/ISO/IEC DOI patterns land with those flavors' port.

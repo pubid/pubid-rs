@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "notes": [
     "The publisher-URL mapping: one row per attested canonical landing page.",
     "Every entry cites its source; the example row is re-parsed and the",
@@ -7,7 +7,11 @@
     "resolver tests (crates/pubid-core/tests/resolver.rs). An entry whose",
     "URL pattern cannot be attested from the publisher's own site or a",
     "documented deep-link scheme stays out of this table.",
-    "All receipts probed 2026-11-26.",
+    "The original entries were probed 2026-11-26; the 2026-12-25",
+    "additions (jis, etsi, iala, isbn) were probed 2026-12-25.",
+    "An entry may carry `when`: hash slot values the parsed identifier",
+    "must hold for the entry to match (the ETSI kinds share one _type,",
+    "so the kinds that have a deliver directory are named there).",
     "DOI mappings land per ported flavor, attested patterns only; the",
     "IEEE/ISO/IEC DOI patterns wait for those flavors' pubid-rs port."
   ],
@@ -178,6 +182,133 @@
         "url": "https://iho.int/en/s-411"
       },
       "source": "IHO publication pages key on the series designator: https://iho.int/en/s-4, /s-158, /s-411, /b-1, /b-12, /m-2, /p-5 (HTTP 200 each), one page per S/P/M/B/C series document."
+    },
+    {
+      "flavor": "jis",
+      "type": "pubid:jis:japanese-industrial-standard",
+      "canonical": "https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id={jis_bunsyo_id}",
+      "example": {
+        "input": "JIS X 0208:1997",
+        "url": "https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS%20X%200208:1997"
+      },
+      "source": "JSA Webdesk (the Japan Standards Association's standards catalogue): the per-standard detail page keys on the printed designation (spaces query-encoded) — https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS%20X%200208:1997 (HTTP 200, title `JIS X 0208:1997 ... | 日本規格協会`) and ...?bunsyo_id=JIS%20B%204126-10:2016 (HTTP 200, the part hyphen-joined as printed). A 40-number probe over the jis fixture corpus: 24 returned 200 with the designation in the page title; the rest — editions no longer carried by the catalogue — return the JSA error page (HTTP 500, the same response an unknown number, JIS Z 9999:1999, gives). The welding-engineering kinds (WES) are not JSA standards: ...?bunsyo_id=WES%201112(E):2022 answers a 200 shell whose document title is empty (the page says no standard matches), so those kinds stay unmapped."
+    },
+    {
+      "flavor": "etsi",
+      "type": "pubid:etsi:etsi-standard",
+      "when": {
+        "type": [
+          "EN",
+          "TS",
+          "TR",
+          "EG",
+          "ES",
+          "ETR",
+          "I-ETS",
+          "GS",
+          "GR",
+          "GTS",
+          "SR",
+          "TBR",
+          "TCRTR",
+          "NET"
+        ]
+      },
+      "canonical": "https://www.etsi.org/deliver/etsi_{etsi_dir}/{etsi_bucket}/{etsi_leaf}/",
+      "example": {
+        "input": "ETSI EN 300 451 V1.1.1 (2001-02)",
+        "url": "https://www.etsi.org/deliver/etsi_en/300400_300499/300451/"
+      },
+      "source": "ETSI's deliver file tree (https://www.etsi.org/deliver/): the per-document directory is etsi_<kind>/<number hundred>/<number digits><2-digit parts>/ — https://www.etsi.org/deliver/etsi_en/300400_300499/300451/ (HTTP 200), /etsi_ts/128600_128699/128656/, /etsi_gs/AFI/001_099/001/, /etsi_gts/03/0304/ and /etsi_en/300001_300099/3000190100/ (HTTP 200 each; the last is the part leaf of EN 300 019-1-0). A bucket-label probe of every distinct block in the etsi fixture: the plain <hundred>_<hundred+99> label everywhere except the probed first-block labels en 300001_300099, eg 200001_200099, tr 100001_100099, i_ets 300001_300099, etr/net/tbr/tcrtr 001_099 and sr 002001_002099, 003001_003099, 080001_080099. Per-kind leaf probe (100 numbers each): EN 70%, TS 92%, TR 98%, EG 88%, ES 79%, ETR 99%, I-ETS 91%, GS 90%, GR 94%, GTS 100%, SR 90%, TBR 100%, TCRTR 100%, NET 100% — the misses are multi-part documents whose deliver tree holds only the part directories (a part-stated spelling resolves). The ETS kind has no deliver directory (no etsi_ets segment) and is excluded by `when`."
+    },
+    {
+      "flavor": "iala",
+      "type": "pubid:iala:guideline",
+      "canonical": "https://www.iala-aism.org/product/{iala_slug}",
+      "example": {
+        "input": "IALA G1004 Ed 3",
+        "url": "https://www.iala-aism.org/product/g1004"
+      },
+      "source": "IALA product pages key on the lowercase designator: https://www.iala-aism.org/product/g1004 (HTTP 200, title `G1004 Level of Service - IALA`); an 8-number guideline sample all 200 (g1046, g1111-8, g1112, g1116, ...)."
+    },
+    {
+      "flavor": "iala",
+      "type": "pubid:iala:recommendation",
+      "canonical": "https://www.iala-aism.org/product/{iala_slug}",
+      "example": {
+        "input": "IALA R0101 Ed 3.0",
+        "url": "https://www.iala-aism.org/product/r0101"
+      },
+      "source": "IALA product pages: https://www.iala-aism.org/product/r0101 (HTTP 200, title `R0101 Marine Radar Beacons (Racons) - IALA`); an 8-number recommendation sample all 200 (r0106, r0107, r0110, r0140, ...)."
+    },
+    {
+      "flavor": "iala",
+      "type": "pubid:iala:standard",
+      "canonical": "https://www.iala-aism.org/product/{iala_slug}",
+      "example": {
+        "input": "IALA S1010 Ed 2.0",
+        "url": "https://www.iala-aism.org/product/s1010"
+      },
+      "source": "IALA product pages: https://www.iala-aism.org/product/s1010 (HTTP 200, title `S1010 Marine Aids to Navigation Planning And Service Requirements - IALA`); the 7-number standard sample all 200 (s1020, s1040, s1060, s1070, ...)."
+    },
+    {
+      "flavor": "iala",
+      "type": "pubid:iala:manual",
+      "canonical": "https://www.iala-aism.org/product/{iala_slug}",
+      "example": {
+        "input": "IALA M0001 Ed 9.0",
+        "url": "https://www.iala-aism.org/product/m0001"
+      },
+      "source": "IALA product pages: https://www.iala-aism.org/product/m0001 (HTTP 200, title `IALA NAVGUIDE - IALA`); the 4-number manual sample all 200 (m0002, m0003, m0004)."
+    },
+    {
+      "flavor": "iala",
+      "type": "pubid:iala:model-course",
+      "canonical": "https://www.iala-aism.org/product/{iala_slug}",
+      "example": {
+        "input": "IALA C0103-1 Ed 3.0",
+        "url": "https://www.iala-aism.org/product/c0103-1"
+      },
+      "source": "IALA product pages: https://www.iala-aism.org/product/c0103-1 (HTTP 200, title `C0103-1 (V-103/1) Vessel Traffic Service Operators Training - IALA`); an 8-number model-course sample all 200 (c1004, c2001-9, c2001-10, c2004-1, ...)."
+    },
+    {
+      "flavor": "iala",
+      "type": "pubid:iala:annex",
+      "when": {
+        "base._type": [
+          "pubid:iala:guideline",
+          "pubid:iala:recommendation",
+          "pubid:iala:standard",
+          "pubid:iala:manual",
+          "pubid:iala:model-course"
+        ]
+      },
+      "canonical": "https://www.iala-aism.org/product/{iala_slug}",
+      "example": {
+        "input": "IALA G1045 Annex Ed 1",
+        "url": "https://www.iala-aism.org/product/g1045"
+      },
+      "source": "An annex resolves to its base document's product page: https://www.iala-aism.org/product/g1045 (HTTP 200, title `G1045 Staffing Levels at VTS Centres - IALA`) and /product/g1128 (HTTP 200, title `G1128 The Specification of e-Navigation Technical Services - IALA`). `when` admits only the base kinds that have a product page: an annex whose base is a product-specification (S-201, /product/s-201 is 404) stays unmapped."
+    },
+    {
+      "flavor": "iala",
+      "type": "pubid:iala:publication",
+      "canonical": "https://www.iala-aism.org/product/{iala_slug}",
+      "example": {
+        "input": "IALA 14th-iala-symposium-report",
+        "url": "https://www.iala-aism.org/product/14th-iala-symposium-report"
+      },
+      "source": "IALA product pages carry the publication slug verbatim: https://www.iala-aism.org/product/14th-iala-symposium-report (HTTP 200, title `Report - Symposium - IALA - 14th IALA Symposium - IALA`); an 8-number publication sample all 200 (e.g. seminar-iwrap-mk-ii-2009-kuala-lumpur, report-e-navigation-underway-north-america-2017)."
+    },
+    {
+      "flavor": "isbn",
+      "type": "pubid:isbn:book",
+      "canonical": "https://search.worldcat.org/search?q=bn:{raw}",
+      "example": {
+        "input": "ISBN 978-0-306-40615-7",
+        "url": "https://search.worldcat.org/search?q=bn:9780306406157"
+      },
+      "source": "WorldCat's ISBN search deep link on the separator-free ISBN: https://search.worldcat.org/search?q=bn:9780306406157 (HTTP 200, title `bn:9780306406157 - Search Results`), bn:0306406152 and bn:9783161484100 (HTTP 200 each, the title carries the ISBN). The Open Library Deep Link https://openlibrary.org/isbn/<isbn> (https://openlibrary.org/dev/docs/api/books) is the documented mirror form, but openlibrary.org refused connections from the probe host on 2026-12-25, so it is not asserted as an alternate."
     }
   ]
 }
