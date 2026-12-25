@@ -56,7 +56,7 @@ jobs:
           for flavor in doi isbn iana oasis xsf un ogc ietf w3c api amca \
             nesc ire ecma gb gost adobe plateau evs ccsds cen_cenelec nema \
             jis etsi doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs \
-            eu arxiv ansi wmo iho iala iec iso itu ieee nist bsi asme jcgm; do
+            eu arxiv ansi wmo iho iala iec iso itu ieee nist bsi asme jcgm omg; do
             cmp "pubid-grammar/artifacts/$flavor.json" \
                 "crates/pubid-core/artifacts/$flavor.json"
           done
@@ -164,6 +164,9 @@ jobs:
           cargo run -q -p pubid -- parse "JCGM GUM-1:2022-11-28" --flavor jcgm --json
           cargo run -q -p pubid -- parse "JCGM 17th Meeting (2012)" --flavor jcgm
           cargo run -q -p pubid -- parse "JCGM 100:2008/Amd.1:2026" --flavor jcgm
+          cargo run -q -p pubid -- parse "OMG AMI4CCM 1.0" --flavor omg
+          cargo run -q -p pubid -- parse "OMG UML 2.1.1 Superstructure" --flavor omg --json
+          cargo run -q -p pubid -- parse "OMG DDS 5 beta 3" --flavor omg
           # The URN surface, both namespace classes.
           cargo run -q -p pubid -- urn "XEP 0004"
           cargo run -q -p pubid -- urn "IHO B-12 2.0.3"

@@ -147,6 +147,9 @@ pub enum Identifier {
     /// series, the numbered meetings, the amendments and the
     /// corrigenda).
     Jcgm(crate::jcgm::JcgmIdentifier),
+    /// An OMG identifier (the single `pubid:omg:specification` leaf: the
+    /// spec-family acronym, its loose version and its document part).
+    Omg(crate::omg::OmgIdentifier),
 }
 
 impl Identifier {
@@ -190,6 +193,7 @@ impl Identifier {
             Identifier::Bsi(id) => id.to_hash(),
             Identifier::Asme(id) => id.to_hash(),
             Identifier::Jcgm(id) => id.to_hash(),
+            Identifier::Omg(id) => id.to_hash(),
         }
     }
 
@@ -233,6 +237,7 @@ impl Identifier {
             Identifier::Bsi(id) => id.to_human(),
             Identifier::Asme(id) => id.to_human(),
             Identifier::Jcgm(id) => id.to_human(),
+            Identifier::Omg(id) => id.to_human(),
         }
     }
 
@@ -276,6 +281,7 @@ impl Identifier {
             Identifier::Bsi(id) => Some(id.to_urn()),
             Identifier::Asme(id) => Some(id.to_urn()),
             Identifier::Jcgm(id) => Some(id.to_urn()),
+            Identifier::Omg(id) => Some(id.to_urn()),
         }
     }
 
@@ -379,6 +385,9 @@ impl Identifier {
             _ if kind.starts_with(crate::jcgm::KIND_PREFIX) => Ok(Identifier::Jcgm(
                 crate::jcgm::JcgmIdentifier::from_hash(hash)?,
             )),
+            _ if kind.starts_with(crate::omg::KIND_PREFIX) => {
+                Ok(Identifier::Omg(crate::omg::OmgIdentifier::from_hash(hash)?))
+            }
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -486,6 +495,7 @@ flavor_impls!(
     "bsi" => BsiImpl, Bsi, crate::bsi::BsiIdentifier, entry = crate::bsi::parse_entry,
     "asme" => AsmeImpl, Asme, crate::asme::AsmeIdentifier,
     "jcgm" => JcgmImpl, Jcgm, crate::jcgm::JcgmIdentifier,
+    "omg" => OmgImpl, Omg, crate::omg::OmgIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -927,6 +937,11 @@ vendored_corpora!(
         ("guide.yaml", JCGM_GUIDE),
         ("gum_guide.yaml", JCGM_GUM_GUIDE),
         ("meeting.yaml", JCGM_MEETING),
+    ],
+    "omg" => [
+        ("_negative.yaml", OMG_NEGATIVE),
+        ("_status.yaml", OMG_STATUS),
+        ("specification.yaml", OMG_SPECIFICATION),
     ],
 );
 

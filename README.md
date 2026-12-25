@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Thirty-six flavors are ported: `doi` (bootstrap), the
+Thirty-seven flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -319,7 +319,12 @@ corrigenda as supplement chains over their guide (`JCGM 100:2008/Amd 1:2026`
 with its dotted input-only spelling, `JCGM 101:2008/Cor 1:2009` and the
 word-form `JCGM 200:2008 Corrigendum`), with the base rebuilt from the
 artifact's flat `supp_*` captures, the date serialized flat as
-`year`/`month`/`day`, and the single-letter language faces `(E/F)`).
+`year`/`month`/`day`, and the single-letter language faces `(E/F)`), and the flavor-parity port `omg`
+(pubid#50: the single `pubid:omg:specification` leaf — the spec-family
+acronym as the URL segment (`UML`, `DDS-XTypes`, `EDMC-FIBO/BE`,
+`VSIPL++`, `smartant`), the loose versions (`1.0`, `2.5.1`, `5 beta 3`,
+`2.5 beta`), and the document part (`Superstructure`, `PDF`) that prints
+behind a space and makes the slash spelling a normalizing parse).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -361,7 +366,8 @@ passes except the one api ledger row (below), nothing hidden:
 | bsi    | 1,620       | 1,702  | 48                   | 1,702    | 1,620  | 1,620  | 1,620       |
 | asme   | 727         | 775    | 0                    | 775      | 727    | 727    | 727         |
 | jcgm   | 31          | 33     | 0                    | 33       | 31     | 31     | 31          |
-| **all**| **83,533**  | 93,646 | 196                  | 93,643   | 83,533 | 83,368 | 83,533      |
+| omg   | 21          | 21     | 5                    | 21       | 21     | 21     | 21          |
+| **all**| **83,554**  | 93,667 | 201                  | 93,664   | 83,554 | 83,389 | 83,554      |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -384,11 +390,12 @@ The `itu` slice carries no `_negative.yaml` and a clean ledger, so all
 cases, no `_negative.yaml`) so every one of its rows gates. The `bsi`
 slice is clean too — 1,620 gated cases plus 48 `_negative.yaml` rows
 rejected — so every one of its rows gates. The `asme` and `jcgm` slices
-are clean and carry no `_negative.yaml` (727 and 31 gated cases).
+are clean and carry no `_negative.yaml` (727 and 31 gated cases); the
+`omg` slice is clean with 21 gated cases plus 5 `_negative.yaml` rows.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 36 corpus slices measure 83,533 gated cases; `iec` is ported
+The 37 corpus slices measure 83,554 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe` and the five `_pfs`
 envelopes (`doi_pfs`, `calconnect_pfs`, `cen_pfs`, `etsi_pfs`,
 `bsi_pfs`) carry no conformance ground truth, so their artifacts are

@@ -478,6 +478,9 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         // publisher token; every JCGM face — the guides, the GUM series,
         // the meetings and the supplements — prints it first).
         "jcgm" => word == "JCGM",
+        // The OMG head (the gem's `Pubid::Omg::PREFIXES`, the sole
+        // publisher token; the parser also accepts no other leading word).
+        "omg" => word == "OMG",
         _ => false,
     }
 }

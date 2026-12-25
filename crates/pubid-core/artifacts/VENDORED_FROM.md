@@ -59,6 +59,7 @@ asme port (pubid-rs#50) vendors it at the unchanged pin.
 | nist | `53c283e8ce5ea8bce0d138c63f9088f7f92db33100de2c30b12dbbf979799052` |
 | oasis | `717fcfd6a61fc56c5f0dd33c181536e07e9bc16a511b415160af859bdea84cc5` |
 | ogc | `dc64972f391f51a537af35315c1954142e81c9b2810734745a92415576f3e3e9` |
+| omg | `8d439ce0f77d98a408a6a8e824d5752f9715575a4fbe74a2269f18507f3e773d` |
 | plateau | `1ab98d21716e79a656fa055e920439285b78ed76076ce52ebbf2d3de2c7f9cd6` |
 | un | `d201ee6387c0d45f84f18cb995a669d6d0f2d32a0b63f1627173623b0344c88a` |
 | w3c | `38fe8a4edcfa43b2f4d64f04187abaf40666439d7e1ad437ca3d1e3cdd8b6264` |
@@ -131,6 +132,13 @@ Notes:
   keeps the canonical number/date captures and the supplement layer
   rides as `supp_number` / `supp_date` (the flavor layer rebuilds the
   nested base).
+- `omg` is the flavor-parity port that followed (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/omg.json` at the same
+  `grammar_ref` snapshot (grammar main 1c8dc6ca — the envelope predates
+  the pin move and is unchanged by it). Its single `identifier` entry
+  binds the three flat string captures of the `lib/pubid/omg/parser.rb`
+  PEG port (`acronym`, `version`, `part`); the beta-label word-boundary
+  guards and the acronym charset live in the grammar.
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

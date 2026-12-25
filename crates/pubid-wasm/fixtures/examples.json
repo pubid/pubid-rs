@@ -796,6 +796,33 @@
       "urn": "urn:ogc:02:039:r1"
     }
   ],
+  "omg": [
+    {
+      "id": "omg.specification.0001",
+      "input": "OMG AMI4CCM 1.0",
+      "urn": "urn:omg"
+    },
+    {
+      "id": "omg.specification.0002",
+      "input": "OMG AMI4CCM 1.1",
+      "urn": "urn:omg"
+    },
+    {
+      "id": "omg.specification.0003",
+      "input": "OMG BPMN 2.0 beta 1",
+      "urn": "urn:omg"
+    },
+    {
+      "id": "omg.specification.0004",
+      "input": "OMG CORBA",
+      "urn": "urn:omg"
+    },
+    {
+      "id": "omg.specification.0005",
+      "input": "OMG DDS 1.4 PDF",
+      "urn": "urn:omg:-PDF"
+    }
+  ],
   "plateau": [
     {
       "id": "plateau.handbook.0001",

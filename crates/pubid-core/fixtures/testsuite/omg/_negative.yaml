@@ -1,0 +1,26 @@
+---
+- id: omg.neg.malformed.0001
+  input: OMG
+  expect:
+    error:
+      code: unclassified
+- id: omg.neg.malformed.0002
+  input: OMG 123
+  expect:
+    error:
+      code: unclassified
+- id: omg.neg.malformed.0003
+  input: foo OMG UML
+  expect:
+    error:
+      code: unclassified
+- id: omg.neg.malformed.0004
+  input: OMGuml
+  expect:
+    error:
+      code: unclassified
+- id: omg.neg.malformed.0005
+  input: OMG Model Driven Architecture Guide rev. 2.0
+  expect:
+    error:
+      code: unclassified

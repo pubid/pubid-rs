@@ -65,6 +65,7 @@ pub mod nesc;
 pub mod nist;
 pub mod oasis;
 pub mod ogc;
+pub mod omg;
 pub mod plateau;
 pub mod relation;
 pub mod resolver;
@@ -124,6 +125,7 @@ pub use nist::{
 };
 pub use oasis::OasisIdentifier;
 pub use ogc::OgcIdentifier;
+pub use omg::OmgIdentifier;
 pub use plateau::PlateauIdentifier;
 pub use relation::{
     equality_form, has_relations, relations_attested_match, valid_type, valid_types,
