@@ -71,6 +71,7 @@ pub mod plateau;
 pub mod relation;
 pub mod resolver;
 pub mod sae;
+pub mod tgpp;
 pub mod un;
 pub mod w3c;
 pub mod wmo;
@@ -139,6 +140,7 @@ pub use resolver::{
     Resolved, ResolverEntry, ResolverExample, ResolverTable,
 };
 pub use sae::{SaeDate, SaeIdentifier, SaeType};
+pub use tgpp::{TgppIdentifier, TgppKind};
 pub use un::UnIdentifier;
 pub use w3c::{W3cIdentifier, W3cKind};
 pub use wmo::{WmoIdentifier, WmoKind};

@@ -159,6 +159,11 @@ pub enum Identifier {
     /// reports, the manuals, the monographs, the data series, the
     /// technical reports, the adjuncts and the work items in progress).
     Astm(crate::astm::AstmIdentifier),
+    /// A 3GPP identifier (the two-class surface: the Technical
+    /// Specifications and the Technical Reports, with their suffixes,
+    /// hyphen parts, releases and versions). The testsuite directory is
+    /// `tgpp`; the `_type` and URN namespaces spell `3gpp`.
+    Tgpp(crate::tgpp::TgppIdentifier),
 }
 
 impl Identifier {
@@ -205,6 +210,7 @@ impl Identifier {
             Identifier::Omg(id) => id.to_hash(),
             Identifier::Sae(id) => id.to_hash(),
             Identifier::Astm(id) => id.to_hash(),
+            Identifier::Tgpp(id) => id.to_hash(),
         }
     }
 
@@ -251,6 +257,7 @@ impl Identifier {
             Identifier::Omg(id) => id.to_human(),
             Identifier::Sae(id) => id.to_human(),
             Identifier::Astm(id) => id.to_human(),
+            Identifier::Tgpp(id) => id.to_human(),
         }
     }
 
@@ -297,6 +304,7 @@ impl Identifier {
             Identifier::Omg(id) => Some(id.to_urn()),
             Identifier::Sae(id) => Some(id.to_urn()),
             Identifier::Astm(id) => Some(id.to_urn()),
+            Identifier::Tgpp(id) => Some(id.to_urn()),
         }
     }
 
@@ -409,6 +417,9 @@ impl Identifier {
             _ if kind.starts_with(crate::astm::KIND_PREFIX) => Ok(Identifier::Astm(
                 crate::astm::AstmIdentifier::from_hash(hash)?,
             )),
+            _ if kind.starts_with(crate::tgpp::KIND_PREFIX) => Ok(Identifier::Tgpp(
+                crate::tgpp::TgppIdentifier::from_hash(hash)?,
+            )),
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -519,6 +530,7 @@ flavor_impls!(
     "omg" => OmgImpl, Omg, crate::omg::OmgIdentifier,
     "sae" => SaeImpl, Sae, crate::sae::SaeIdentifier,
     "astm" => AstmImpl, Astm, crate::astm::AstmIdentifier,
+    "tgpp" => TgppImpl, Tgpp, crate::tgpp::TgppIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -982,6 +994,11 @@ vendored_corpora!(
         ("standard.yaml", ASTM_STANDARD),
         ("technical_report.yaml", ASTM_TECHNICAL_REPORT),
         ("work_in_progress.yaml", ASTM_WORK_IN_PROGRESS),
+    ],
+    "tgpp" => [
+        ("_status.yaml", TGPP_STATUS),
+        ("technical_report.yaml", TGPP_TECHNICAL_REPORT),
+        ("technical_specification.yaml", TGPP_TECHNICAL_SPECIFICATION),
     ],
 );
 

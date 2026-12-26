@@ -63,6 +63,7 @@ the unchanged pin.
 | ogc | `dc64972f391f51a537af35315c1954142e81c9b2810734745a92415576f3e3e9` |
 | omg | `8d439ce0f77d98a408a6a8e824d5752f9715575a4fbe74a2269f18507f3e773d` |
 | sae | `fe6cb574076c070174aff5cf0707803e55711b78442183ed3ec07c2857e0023b` |
+| tgpp | `8853d07131d9efddbcf93fec04461c36fb6dcb6ca7bc012f2b873771ac9b5e52` |
 | plateau | `1ab98d21716e79a656fa055e920439285b78ed76076ce52ebbf2d3de2c7f9cd6` |
 | un | `d201ee6387c0d45f84f18cb995a669d6d0f2d32a0b63f1627173623b0344c88a` |
 | w3c | `38fe8a4edcfa43b2f4d64f04187abaf40666439d7e1ad437ca3d1e3cdd8b6264` |
@@ -168,6 +169,15 @@ Notes:
   `DVD` markers, and the `type` token that names the class (`RR`, `MNL`,
   `MONO`, `DS`, `WK`, `ADJ`, `TR` and the no-separator `ISO/ASTMTR`) —
   which the flavor layer casts to the 9 ASTM classes.
+- `tgpp` is the flavor-parity port that followed (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/tgpp.json` at the same
+  `grammar_ref` snapshot (grammar main 1c8dc6ca — the envelope predates
+  the pin move and is unchanged by it). Its single `identifier` entry
+  binds the flat captures of the `lib/pubid/tgpp/parser.rb` PEG port
+  (`type`, `number`, `suffix`, `parts[].part`, `release`, `version`); the
+  optional `3GPP ` prefix and the mistyped-separator guard on the release
+  live in the grammar. (The Ruby module is `Pubid::Tgpp`; the `_type` and
+  URN namespaces spell `3gpp`.)
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.
