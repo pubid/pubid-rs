@@ -16,10 +16,9 @@
 //! compiled envelope binds the composed **number** directly, and its
 //! declared **supplement run** binds `supplement_kind` as the bare face
 //! (`A` / `C`) with the ordinal per item — the same last-wraps-first fold
-//! over the base standard the coded flavor builds. The declared typed
-//! stages, the `parts` list, the `ed.N` edition fold (`edition` →
-//! `version` + `is_edition`) and the `(YYYY-MM)` date are the coded
-//! flavor's own columns.
+//! over the base standard the coded flavor builds. The `parts` list, the
+//! `ed.N` edition fold (`edition` → `version` + `is_edition`) and the
+//! `(YYYY-MM)` date are the coded flavor's own columns.
 //!
 //! # Routing
 //!
