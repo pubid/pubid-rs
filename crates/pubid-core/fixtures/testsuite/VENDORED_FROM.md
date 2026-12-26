@@ -194,6 +194,13 @@ The `easc` slice is the port that followed: a byte copy of `tests/easc/`
 `_status.yaml` (clean, 0 known mismatches)) at the same ref — 167 gated
 rows and no negatives, so every row gates.
 
+The `calconnect` slice is the coded port that followed: a byte copy of
+`tests/calconnect/` (3 files — the single `standard.yaml` class fixture
+(189 rows), `_negative.yaml` (8 rows) and a clean `_status.yaml`) at the
+same ref. The compiled twin (`calconnect_pfs`) already carried this
+scheme's identity, so the coded lane reuses it and every row's hash /
+human / URN is byte-identical with the twin's.
+
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
 clone of the testsuite at the pinned ref, and fails the build when any
@@ -305,6 +312,10 @@ File sha256s at the pinned ref:
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `base.yaml` sha256 d209866cb1a21f6ad408a14017deda6d5c1ca33cf87c3d5b51201d907692ab0f
   - `corrigendum.yaml` sha256 2bd5f86db90ae2565f2e374faa0ec83c5ca1515886c6dc3ab2f4d2c44955f12b
+- calconnect:
+  - `_negative.yaml` sha256 7e1d16af4035763d528e84689613b9345a2f73f6a7202a49b400a62dd29c62e7
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `standard.yaml` sha256 8663bd90f031e1ff4f352f28172b6446cd869ee0a625b3b83b2298b7dd130f6f
 - cen_cenelec:
   - `_debt.yaml` sha256 5b3647cfe358700204f71ed8d6e4b4692512030915a3992f37b7fa28e36c5cc0
   - `_negative.yaml` sha256 73d00c55de056ec4f1e258377e4da030ee42e26e381edbe1b240e7bd61e43e28

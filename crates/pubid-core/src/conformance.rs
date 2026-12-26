@@ -602,6 +602,7 @@ flavor_impls!(
     "cie" => CieImpl, Cie, crate::cie::CieIdentifier,
     "bipm" => BipmImpl, Bipm, crate::bipm::BipmIdentifier,
     "easc" => EascImpl, Easc, crate::easc::EascIdentifier,
+    "calconnect" => CalconnectImpl, Calconnect, CalconnectIdentifier, entry = crate::calconnect::parse_entry,
 );
 
 // ---------------------------------------------------------------------------
@@ -1166,6 +1167,11 @@ vendored_corpora!(
         ("_status.yaml", EASC_STATUS),
         ("pmg.yaml", EASC_PMG),
         ("rmg.yaml", EASC_RMG),
+    ],
+    "calconnect" => [
+        ("_status.yaml", CALCONNECT_STATUS),
+        ("_negative.yaml", CALCONNECT_NEGATIVE),
+        ("standard.yaml", CALCONNECT_STANDARD),
     ],
 );
 

@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Fifty-one flavors are ported: `doi` (bootstrap), the
+Fifty-two flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -440,6 +440,14 @@ transliterations too) while the canonical render is always Cyrillic, the
 `В` defense variant is stored as the Latin `V`, the two- or four-digit
 year may sit behind an ASCII hyphen or a Russian typographic dash, and the
 URN is `urn:easc:<series>[:<variant>]:<number>[:<year>]`).
+and the coded port `calconnect` (pubid#50: the scheme whose compiled twin
+`calconnect_pfs` landed first and carries its identity — the coded lane
+parses `artifacts/calconnect.json` and returns that same
+`pubid:calconnect:standard` identity, so every row's hash / human / URN is
+byte-identical between the two lanes: `CC 11001:2024`, the `/series` faces
+`CC/DIR 10006:2019` / `CC/A 0812-1:2008` / `CC/WD 51017:2024-07-23`, the
+flat `year`/`month`/`day` date columns and the `urn:calconnect:` URNs; the
+`CC` leading token stays with the twin, which claimed it first).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -495,7 +503,8 @@ passes except the one api ledger row (below), nothing hidden:
 | cie   | 366         | 366    | 0                    | 366      | 366    | 366    | 366         |
 | bipm  | 107         | 112    | 5                    | 112      | 107    | 71     | 107         |
 | easc  | 167         | 167    | 0                    | 167      | 167    | 167    | 167         |
-| **all**| **111,370** | 121,633 | 367                 | 121,630  | 111,370 | 110,569 | 111,370    |
+| calconnect | 189     | 189    | 8                    | 189      | 189    | 189    | 189         |
+| **all**| **111,559** | 121,822 | 375                 | 121,819  | 111,559 | 110,758 | 111,559    |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -529,6 +538,7 @@ slice is clean with 830 gated cases (898 parses incl. its aliases) plus
 The `cie` slice is clean with 366 gated cases (no `_negative.yaml`).
 The `bipm` slice is clean with 107 gated cases plus 5 `_negative.yaml` rows.
 The `easc` slice is clean with 167 gated cases (no `_negative.yaml`).
+The `calconnect` slice is clean with 189 gated cases plus 8 `_negative.yaml` rows.
 The `doi_pfs` slice is the first PFS-compiled twin (pubid#50): clean (0
 known mismatches), 3 gated cases plus 4 `_negative.yaml` rows, and every
 row's hash / human / URN byte-identical with the coded `doi` slice's — the
@@ -578,7 +588,7 @@ and the `ed.N` edition folds onto `version` + `is_edition`.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 50 corpus slices measure 111,370 gated cases; `iec` is ported
+The 51 corpus slices measure 111,559 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe`
 carries no conformance ground truth yet, so its artifact is vendored
 without a ported flavor (the runner reports it as vendored-not-ported
