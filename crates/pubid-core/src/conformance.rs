@@ -186,6 +186,9 @@ pub enum Identifier {
     /// meetings, the Metrologia journal, the SI Brochure, the mises en
     /// pratique and the Consultative-Committee guides).
     Bipm(crate::bipm::BipmIdentifier),
+    /// An EASC identifier (the two interstate classes: the ПМГ rules and the
+    /// РМГ recommendations).
+    Easc(crate::easc::EascIdentifier),
 }
 
 impl Identifier {
@@ -238,6 +241,7 @@ impl Identifier {
             Identifier::Csa(id) => id.to_hash(),
             Identifier::Cie(id) => id.to_hash(),
             Identifier::Bipm(id) => id.to_hash(),
+            Identifier::Easc(id) => id.to_hash(),
         }
     }
 
@@ -290,6 +294,7 @@ impl Identifier {
             Identifier::Csa(id) => id.to_human(),
             Identifier::Cie(id) => id.to_human(),
             Identifier::Bipm(id) => id.to_human(),
+            Identifier::Easc(id) => id.to_human(),
         }
     }
 
@@ -342,6 +347,7 @@ impl Identifier {
             Identifier::Csa(id) => id.to_urn(),
             Identifier::Cie(id) => Some(id.to_urn()),
             Identifier::Bipm(id) => id.to_urn(),
+            Identifier::Easc(id) => Some(id.to_urn()),
         }
     }
 
@@ -472,6 +478,9 @@ impl Identifier {
             _ if kind.starts_with(crate::bipm::KIND_PREFIX) => Ok(Identifier::Bipm(
                 crate::bipm::BipmIdentifier::from_hash(hash)?,
             )),
+            _ if kind.starts_with(crate::easc::KIND_PREFIX) => Ok(Identifier::Easc(
+                crate::easc::EascIdentifier::from_hash(hash)?,
+            )),
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -592,6 +601,7 @@ flavor_impls!(
     "csa" => CsaImpl, Csa, crate::csa::CsaIdentifier,
     "cie" => CieImpl, Cie, crate::cie::CieIdentifier,
     "bipm" => BipmImpl, Bipm, crate::bipm::BipmIdentifier,
+    "easc" => EascImpl, Easc, crate::easc::EascIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -1151,6 +1161,11 @@ vendored_corpora!(
         ("mep.yaml", BIPM_MEP),
         ("metrologia_article.yaml", BIPM_METROLOGIA_ARTICLE),
         ("si_brochure.yaml", BIPM_SI_BROCHURE),
+    ],
+    "easc" => [
+        ("_status.yaml", EASC_STATUS),
+        ("pmg.yaml", EASC_PMG),
+        ("rmg.yaml", EASC_RMG),
     ],
 );
 

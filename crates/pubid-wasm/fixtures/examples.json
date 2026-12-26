@@ -438,6 +438,33 @@
       "urn": "urn:doi"
     }
   ],
+  "easc": [
+    {
+      "id": "easc.pmg.0001",
+      "input": "ПМГ 02-2008",
+      "urn": "urn:easc:pmg:02:2008"
+    },
+    {
+      "id": "easc.pmg.0002",
+      "input": "ПМГ 02-93",
+      "urn": "urn:easc:pmg:02:93"
+    },
+    {
+      "id": "easc.pmg.0003",
+      "input": "ПМГ 03-2011",
+      "urn": "urn:easc:pmg:03:2011"
+    },
+    {
+      "id": "easc.pmg.0004",
+      "input": "ПМГ 03-2016",
+      "urn": "urn:easc:pmg:03:2016"
+    },
+    {
+      "id": "easc.pmg.0005",
+      "input": "ПМГ 03-2025",
+      "urn": "urn:easc:pmg:03:2025"
+    }
+  ],
   "ecma": [
     {
       "id": "ecma.memento.0001",

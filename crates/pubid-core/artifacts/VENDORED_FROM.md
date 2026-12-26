@@ -43,6 +43,7 @@ the unchanged pin.
 | ecma | `c00b04261a47f398fcd8596a1610587b39d57b00bc06b49e718e8131c75472ad` |
 | etsi | `b0b4d7409cfbfd2112504ddd694272627cb554b32341c5c3bbfa151485e6d8fe` |
 | etsi_pfs | `6c75bc61d61a3909fcea629a4dee3a65b24d9221cb985d02d34ed9f87e91e47a` |
+| easc | `295b0f476f887df12edbf8b756ddf0f05d060660d5cef7984c02d9e801f1e327` |
 | eu | `451aebe27c5f41859237adc45681cc98ab9e570cb63b989dadfb8053b7ec870d` |
 | evs | `f85e9b1496cca980e4fb11cbdafad1ef3b6b12c5d05a85284a841c64086b6b9a` |
 | gb | `7724e6e1454eb7a680780e286a085049e85c1ef021ff5a35af16266c613d9b5f` |
@@ -261,6 +262,14 @@ Notes:
   `guide` — whose nested node carries the leaf captures; the builder
   dispatches on which key arrived and the pre-parse `update_codes` fold
   (`CIPM/2005-06(REV)` → `CIPM 2005-06`) stays in the flavor module.
+- `easc` is the flavor-parity port that followed (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/easc.json` at the same
+  `grammar_ref` snapshot (grammar main 1c8dc6ca — the envelope predates
+  the pin move and is unchanged by it). Its single `identifier` entry
+  binds the three flat captures of the surface form — `series` (ПМГ /
+  РМГ, or the Latin PMG / RMG), the optional defense `variant` (В / V)
+  and `number` with its `year` — which the builder maps onto the two
+  classes and the Latin canonical series.
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

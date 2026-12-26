@@ -189,6 +189,11 @@ The `bipm` slice is the port that followed: a byte copy of `tests/bipm/`
 (clean, 0 known mismatches)) at the same ref — 107 gated rows, every one
 gates.
 
+The `easc` slice is the port that followed: a byte copy of `tests/easc/`
+(3 files — the two class fixtures `rmg` (111 rows) and `pmg` (56), plus
+`_status.yaml` (clean, 0 known mismatches)) at the same ref — 167 gated
+rows and no negatives, so every row gates.
+
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
 clone of the testsuite at the pinned ref, and fails the build when any
@@ -368,6 +373,10 @@ File sha256s at the pinned ref:
   - `_negative.yaml` sha256 0a14710dcc63dfc47200fdd7d7b10bfd2e039a8ec52e748cffc78820adeaa44c
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `resource.yaml` sha256 31d7941c4e1465fde00e1ab92469a9a222bce84a214bf35f59fb9ad766e97878
+- easc:
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `pmg.yaml` sha256 47cb7a8ca643373f23f783974a2f7dcfe618a84bb58358961b8f6c2f33d2d2da
+  - `rmg.yaml` sha256 7c292db89cc73660b2eb93de580eea9526a4de9a330cf7bce3288c6575e11699
 - doi_pfs:
   - `_negative.yaml` sha256 f98f16b6e263c3fe7bc0fc5d1ab0b6ab9c57c55ddc80262e2e0e35d895316750
   - `_status.yaml` sha256 ee2181a50b0fb3634c7c7e4eb690c73c2b142d81b49bc124ce508fbddac97ac2

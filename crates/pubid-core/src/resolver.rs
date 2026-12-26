@@ -557,6 +557,12 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
             ) || upper.starts_with("SI BROCHURE")
                 || upper.starts_with("SI MEP")
         }
+        // The EASC heads (the gem's `Pubid::Easc::PREFIXES`): the Cyrillic
+        // canonical series and their Latin transliterations.
+        "easc" => matches!(
+            word,
+            "\u{41f}\u{41c}\u{413}" | "\u{420}\u{41c}\u{413}" | "PMG" | "RMG"
+        ),
         _ => false,
     }
 }
