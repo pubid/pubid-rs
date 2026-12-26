@@ -1,0 +1,16 @@
+---
+- id: bsi_pfs.amendment.0530
+  identifier:
+    _type: pubid:bsi:amendment
+    number: '1'
+    base:
+      _type: pubid:bsi:adopted-international-standard
+      base:
+        _type: pubid:iso:international-standard
+        number: '5593'
+        year: '1997'
+    year: '2007'
+  representations:
+    human: BS ISO 5593:1997/A1:2007
+    urn: urn:bsi:bs:5593:1997:amd:1:2007
+  style: v3

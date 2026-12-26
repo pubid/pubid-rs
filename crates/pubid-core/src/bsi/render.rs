@@ -657,7 +657,12 @@ fn render_amendment(id: &BsiIdentifier) -> String {
     }
     let mut compact = format!(
         "{}A{}",
-        id.separator.as_deref().unwrap_or("+"),
+        // The standalone supplement wrapper prints behind its slash
+        // (the compiled `bsi_pfs` twin's renderer). The coded corpus
+        // prints no top-level amendment: its members ride the
+        // consolidated run, where `render_consolidated` holds their own
+        // separator.
+        id.separator.as_deref().unwrap_or("/"),
         id.number.as_deref().unwrap_or("")
     );
     if let Some(year) = &id.year {
@@ -673,7 +678,9 @@ fn render_corrigendum(id: &BsiIdentifier) -> String {
         .as_ref()
         .map(|base| base.to_human())
         .unwrap_or_default();
-    result.push_str(id.separator.as_deref().unwrap_or("+"));
+    // The standalone supplement wrapper's slash join (see
+    // `render_amendment`).
+    result.push_str(id.separator.as_deref().unwrap_or("/"));
     result.push('C');
     if let Some(number) = &id.number {
         result.push_str(number);
@@ -946,31 +953,42 @@ fn hash_text(hash: &Value, key: &str) -> Option<String> {
     hash.get(key).and_then(Value::as_str).map(str::to_string)
 }
 
+/// One supplement member's URN chain: `:amd:` (amendment) or `:cor:`
+/// (corrigendum), the ordinal and the year.
+fn supplement_urn_chain(urn: &mut String, supplement: &BsiIdentifier) {
+    match supplement.kind {
+        Amendment => urn.push_str(":amd:"),
+        Corrigendum => urn.push_str(":cor:"),
+        _ => return,
+    }
+    urn.push_str(supplement.number.as_deref().unwrap_or(""));
+    if let Some(year) = &supplement.year {
+        urn.push(':');
+        urn.push_str(year);
+    }
+}
+
 fn consolidated_urn(id: &BsiIdentifier) -> Option<String> {
     let base = id.identifiers.first()?;
     let mut urn = base.to_urn();
     for supplement in &id.identifiers[1..] {
-        match supplement.kind {
-            Amendment => {
-                urn.push_str(":amd:");
-                urn.push_str(supplement.number.as_deref().unwrap_or(""));
-                if let Some(year) = &supplement.year {
-                    urn.push(':');
-                    urn.push_str(year);
-                }
-            }
-            Corrigendum => {
-                urn.push_str(":cor:");
-                urn.push_str(supplement.number.as_deref().unwrap_or(""));
-                if let Some(year) = &supplement.year {
-                    urn.push(':');
-                    urn.push_str(year);
-                }
-            }
-            _ => {}
-        }
+        supplement_urn_chain(&mut urn, supplement);
     }
     Some(urn)
+}
+
+/// A standalone supplement wrapper's URN: the base document's own URN
+/// then its chain (the compiled `bsi_pfs` twin prints this shape; the
+/// coded corpus prints no top-level amendment — its supplements ride the
+/// consolidated bundle, whose members get the same chain above).
+fn standalone_supplement_urn(id: &BsiIdentifier) -> String {
+    let mut urn = match id.base.as_deref() {
+        Some(BsiBase::Bsi(base)) => base.to_urn(),
+        Some(BsiBase::Foreign(base)) => base.to_urn().unwrap_or_default(),
+        None => format!("urn:bsi:{}", id.publisher_body().to_lowercase()),
+    };
+    supplement_urn_chain(&mut urn, id);
+    urn
 }
 
 impl BsiIdentifier {
@@ -978,6 +996,9 @@ impl BsiIdentifier {
     pub fn to_urn(&self) -> String {
         if self.kind == ConsolidatedIdentifier {
             return consolidated_urn(self).unwrap_or_default();
+        }
+        if matches!(self.kind, Amendment | Corrigendum) {
+            return standalone_supplement_urn(self);
         }
         let mut parts: Vec<String> = vec!["urn".to_string(), "bsi".to_string()];
         parts.push(self.publisher_body().to_lowercase());

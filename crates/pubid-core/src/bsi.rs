@@ -556,7 +556,11 @@ impl BsiBase {
 
 impl BsiIdentifier {
     /// An empty identifier of the given kind.
-    fn empty(kind: BsiKind) -> Self {
+    ///
+    /// `pub(crate)`: the compiled `bsi_pfs` twin builds the same identity
+    /// over its own bound map and starts from the same empty shape (one
+    /// scheme, one column set).
+    pub(crate) fn empty(kind: BsiKind) -> Self {
         BsiIdentifier {
             kind,
             publisher: None,
@@ -1047,7 +1051,7 @@ impl BsiIdentifier {
 
 // The builder (bound wire → identifier, the preparse folds) and the
 // renderers / URN / from_hash live in their own module files.
-mod build;
+pub(crate) mod build;
 mod render;
 
 #[cfg(test)]

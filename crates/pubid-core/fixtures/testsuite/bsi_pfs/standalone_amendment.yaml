@@ -1,0 +1,33 @@
+---
+- id: bsi_pfs.standalone_amendment.0001
+  identifier:
+    _type: pubid:bsi:standalone-amendment
+    number: '11015'
+  representations:
+    human: AMD 11015
+    urn: urn:bsi:bs:11015
+  style: v3
+- id: bsi_pfs.standalone_amendment.0002
+  identifier:
+    _type: pubid:bsi:standalone-amendment
+    number: '16019'
+  representations:
+    human: AMD 16019
+    urn: urn:bsi:bs:16019
+  style: v3
+- id: bsi_pfs.standalone_amendment.0003
+  identifier:
+    _type: pubid:bsi:standalone-amendment
+    number: '6262'
+  representations:
+    human: AMD 6262
+    urn: urn:bsi:bs:6262
+  style: v3
+- id: bsi_pfs.standalone_amendment.0004
+  identifier:
+    _type: pubid:bsi:standalone-amendment
+    number: '7602'
+  representations:
+    human: AMD 7602
+    urn: urn:bsi:bs:7602
+  style: v3

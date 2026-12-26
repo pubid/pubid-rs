@@ -1,0 +1,2898 @@
+---
+- id: bsi_pfs.british_standard.0005
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '10005'
+    year: '1995'
+  representations:
+    human: BS 10005:1995
+    urn: urn:bsi:bs:10005:1995
+  style: v3
+- id: bsi_pfs.british_standard.0006
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: 1000A
+    year: '1961'
+  representations:
+    human: BS 1000A:1961
+    urn: urn:bsi:bs:1000A:1961
+  style: v3
+- id: bsi_pfs.british_standard.0007
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: 1000C
+    year: '1963'
+  representations:
+    human: BS 1000C:1963
+    urn: urn:bsi:bs:1000C:1963
+  style: v3
+- id: bsi_pfs.british_standard.0008
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '10051'
+    year: '1994'
+  representations:
+    human: BS 10051:1994
+    urn: urn:bsi:bs:10051:1994
+  style: v3
+- id: bsi_pfs.british_standard.0009
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '10105'
+    year: '1996'
+  representations:
+    human: BS 10105:1996
+    urn: urn:bsi:bs:10105:1996
+  style: v3
+- id: bsi_pfs.british_standard.0011
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '10140'
+    year: '1997'
+  representations:
+    human: BS 10140:1997
+    urn: urn:bsi:bs:10140:1997
+  style: v3
+- id: bsi_pfs.british_standard.0012
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '10146'
+    year: '1998'
+  representations:
+    human: BS 10146:1998
+    urn: urn:bsi:bs:10146:1998
+  style: v3
+- id: bsi_pfs.british_standard.0013
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1016'
+    part: '107.2'
+    year: '1991'
+  representations:
+    human: BS 1016-107.2:1991
+    urn: urn:bsi:bs:1016:-107.2:1991
+  style: v3
+- id: bsi_pfs.british_standard.0014
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1016'
+    part: '108.2'
+    year: '1992'
+  representations:
+    human: BS 1016-108.2:1992
+    urn: urn:bsi:bs:1016:-108.2:1992
+  style: v3
+- id: bsi_pfs.british_standard.0015
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1016'
+    part: '10'
+    year: '1977'
+  representations:
+    human: BS 1016-10:1977
+    urn: urn:bsi:bs:1016:-10:1977
+  style: v3
+- id: bsi_pfs.british_standard.0016
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '10168'
+    year: '1999'
+  representations:
+    human: BS 10168:1999
+    urn: urn:bsi:bs:10168:1999
+  style: v3
+- id: bsi_pfs.british_standard.0017
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '10170'
+    year: '1999'
+  representations:
+    human: BS 10170:1999
+    urn: urn:bsi:bs:10170:1999
+  style: v3
+- id: bsi_pfs.british_standard.0018
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '10204'
+    year: '2002'
+  representations:
+    human: BS 10204:2002
+    urn: urn:bsi:bs:10204:2002
+  style: v3
+- id: bsi_pfs.british_standard.0019
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '10213'
+    year: '2001'
+  representations:
+    human: BS 10213:2001
+    urn: urn:bsi:bs:10213:2001
+  style: v3
+- id: bsi_pfs.british_standard.0020
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '10'
+    year: '1904'
+  representations:
+    human: BS 10:1904
+    urn: urn:bsi:bs:10:1904
+  style: v3
+- id: bsi_pfs.british_standard.0021
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '11'
+    year: '1905'
+  representations:
+    human: BS 11:1905
+    urn: urn:bsi:bs:11:1905
+  style: v3
+- id: bsi_pfs.british_standard.0022
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123000'
+    year: '2001'
+  representations:
+    human: BS 123000:2001
+    urn: urn:bsi:bs:123000:2001
+  style: v3
+- id: bsi_pfs.british_standard.0023
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123100'
+    part: '003'
+    year: '2001'
+  representations:
+    human: BS 123100-003:2001
+    urn: urn:bsi:bs:123100:-003:2001
+  style: v3
+- id: bsi_pfs.british_standard.0024
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123100'
+    year: '2001'
+  representations:
+    human: BS 123100:2001
+    urn: urn:bsi:bs:123100:2001
+  style: v3
+- id: bsi_pfs.british_standard.0025
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123200'
+    part: '003'
+    year: '2001'
+  representations:
+    human: BS 123200-003:2001
+    urn: urn:bsi:bs:123200:-003:2001
+  style: v3
+- id: bsi_pfs.british_standard.0026
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123200'
+    year: '2001'
+  representations:
+    human: BS 123200:2001
+    urn: urn:bsi:bs:123200:2001
+  style: v3
+- id: bsi_pfs.british_standard.0027
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123300'
+    part: '003'
+    year: '2001'
+  representations:
+    human: BS 123300-003:2001
+    urn: urn:bsi:bs:123300:-003:2001
+  style: v3
+- id: bsi_pfs.british_standard.0028
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123300'
+    year: '2001'
+  representations:
+    human: BS 123300:2001
+    urn: urn:bsi:bs:123300:2001
+  style: v3
+- id: bsi_pfs.british_standard.0029
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123400'
+    part: '003'
+    year: '2001'
+  representations:
+    human: BS 123400-003:2001
+    urn: urn:bsi:bs:123400:-003:2001
+  style: v3
+- id: bsi_pfs.british_standard.0030
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123400'
+    year: '2001'
+  representations:
+    human: BS 123400:2001
+    urn: urn:bsi:bs:123400:2001
+  style: v3
+- id: bsi_pfs.british_standard.0031
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123500'
+    part: '003'
+    year: '2001'
+  representations:
+    human: BS 123500-003:2001
+    urn: urn:bsi:bs:123500:-003:2001
+  style: v3
+- id: bsi_pfs.british_standard.0032
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123500'
+    year: '2001'
+  representations:
+    human: BS 123500:2001
+    urn: urn:bsi:bs:123500:2001
+  style: v3
+- id: bsi_pfs.british_standard.0033
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123600'
+    part: '003'
+    year: '2001'
+  representations:
+    human: BS 123600-003:2001
+    urn: urn:bsi:bs:123600:-003:2001
+  style: v3
+- id: bsi_pfs.british_standard.0034
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123600'
+    year: '2001'
+  representations:
+    human: BS 123600:2001
+    urn: urn:bsi:bs:123600:2001
+  style: v3
+- id: bsi_pfs.british_standard.0035
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123700'
+    part: '003'
+    year: '2001'
+  representations:
+    human: BS 123700-003:2001
+    urn: urn:bsi:bs:123700:-003:2001
+  style: v3
+- id: bsi_pfs.british_standard.0036
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123700'
+    year: '2001'
+  representations:
+    human: BS 123700:2001
+    urn: urn:bsi:bs:123700:2001
+  style: v3
+- id: bsi_pfs.british_standard.0037
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123800'
+    part: '003'
+    year: '2001'
+  representations:
+    human: BS 123800-003:2001
+    urn: urn:bsi:bs:123800:-003:2001
+  style: v3
+- id: bsi_pfs.british_standard.0038
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '123800'
+    year: '2001'
+  representations:
+    human: BS 123800:2001
+    urn: urn:bsi:bs:123800:2001
+  style: v3
+- id: bsi_pfs.british_standard.0039
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '12'
+    year: '1904'
+  representations:
+    human: BS 12:1904
+    urn: urn:bsi:bs:12:1904
+  style: v3
+- id: bsi_pfs.british_standard.0040
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '12'
+    year: '1907'
+  representations:
+    human: BS 12:1907
+    urn: urn:bsi:bs:12:1907
+  style: v3
+- id: bsi_pfs.british_standard.0041
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1344'
+    part: A1
+    year: '1960'
+  representations:
+    human: BS 1344-A1:1960
+    urn: urn:bsi:bs:1344:-A1:1960
+  style: v3
+- id: bsi_pfs.british_standard.0042
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1344'
+    part: A2
+    year: '1960'
+  representations:
+    human: BS 1344-A2:1960
+    urn: urn:bsi:bs:1344:-A2:1960
+  style: v3
+- id: bsi_pfs.british_standard.0043
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1365'
+    year: '1990'
+  representations:
+    human: BS 1365:1990
+    urn: urn:bsi:bs:1365:1990
+  style: v3
+- id: bsi_pfs.british_standard.0044
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '13'
+    year: '1905'
+  representations:
+    human: BS 13:1905
+    urn: urn:bsi:bs:13:1905
+  style: v3
+- id: bsi_pfs.british_standard.0045
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '13'
+    year: '1906'
+  representations:
+    human: BS 13:1906
+    urn: urn:bsi:bs:13:1906
+  style: v3
+- id: bsi_pfs.british_standard.0046
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1428'
+    part: A1
+    year: '1958'
+  representations:
+    human: BS 1428-A1:1958
+    urn: urn:bsi:bs:1428:-A1:1958
+  style: v3
+- id: bsi_pfs.british_standard.0047
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1428'
+    part: A2
+    year: '1959'
+  representations:
+    human: BS 1428-A2:1959
+    urn: urn:bsi:bs:1428:-A2:1959
+  style: v3
+- id: bsi_pfs.british_standard.0048
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1428'
+    part: B2
+    year: '1960'
+  representations:
+    human: BS 1428-B2:1960
+    urn: urn:bsi:bs:1428:-B2:1960
+  style: v3
+- id: bsi_pfs.british_standard.0049
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1428'
+    part: C1
+    year: '1954'
+  representations:
+    human: BS 1428-C1:1954
+    urn: urn:bsi:bs:1428:-C1:1954
+  style: v3
+- id: bsi_pfs.british_standard.0050
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1428'
+    part: D1
+    year: '1965'
+  representations:
+    human: BS 1428-D1:1965
+    urn: urn:bsi:bs:1428:-D1:1965
+  style: v3
+- id: bsi_pfs.british_standard.0051
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '14'
+    year: '1905'
+  representations:
+    human: BS 14:1905
+    urn: urn:bsi:bs:14:1905
+  style: v3
+- id: bsi_pfs.british_standard.0052
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '14'
+    year: '1907'
+  representations:
+    human: BS 14:1907
+    urn: urn:bsi:bs:14:1907
+  style: v3
+- id: bsi_pfs.british_standard.0053
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1502'
+    year: '1968'
+  representations:
+    human: BS 1502:1968
+    urn: urn:bsi:bs:1502:1968
+  style: v3
+- id: bsi_pfs.british_standard.0054
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1510'
+    year: '1958'
+  representations:
+    human: BS 1510:1958
+    urn: urn:bsi:bs:1510:1958
+  style: v3
+- id: bsi_pfs.british_standard.0055
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '15'
+    year: '1906'
+  representations:
+    human: BS 15:1906
+    urn: urn:bsi:bs:15:1906
+  style: v3
+- id: bsi_pfs.british_standard.0056
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '16'
+    year: '1905'
+  representations:
+    human: BS 16:1905
+    urn: urn:bsi:bs:16:1905
+  style: v3
+- id: bsi_pfs.british_standard.0057
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1741'
+    part: '10.1'
+    year: '1989'
+  representations:
+    human: BS 1741-10.1:1989
+    urn: urn:bsi:bs:1741:-10.1:1989
+  style: v3
+- id: bsi_pfs.british_standard.0058
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1741'
+    part: '10.2'
+    year: '1989'
+  representations:
+    human: BS 1741-10.2:1989
+    urn: urn:bsi:bs:1741:-10.2:1989
+  style: v3
+- id: bsi_pfs.british_standard.0059
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1741'
+    part: '11'
+    year: '1989'
+  representations:
+    human: BS 1741-11:1989
+    urn: urn:bsi:bs:1741:-11:1989
+  style: v3
+- id: bsi_pfs.british_standard.0060
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1741'
+    part: '1'
+    year: '1987'
+  representations:
+    human: BS 1741-1:1987
+    urn: urn:bsi:bs:1741:-1:1987
+  style: v3
+- id: bsi_pfs.british_standard.0061
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1741'
+    part: '5.1'
+    year: '1988'
+  representations:
+    human: BS 1741-5.1:1988
+    urn: urn:bsi:bs:1741:-5.1:1988
+  style: v3
+- id: bsi_pfs.british_standard.0062
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1741'
+    part: '5.2'
+    year: '1990'
+  representations:
+    human: BS 1741-5.2:1990
+    urn: urn:bsi:bs:1741:-5.2:1990
+  style: v3
+- id: bsi_pfs.british_standard.0063
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1741'
+    part: '6.1'
+    year: '1990'
+  representations:
+    human: BS 1741-6.1:1990
+    urn: urn:bsi:bs:1741:-6.1:1990
+  style: v3
+- id: bsi_pfs.british_standard.0064
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1741'
+    part: '6.2'
+    year: '1990'
+  representations:
+    human: BS 1741-6.2:1990
+    urn: urn:bsi:bs:1741:-6.2:1990
+  style: v3
+- id: bsi_pfs.british_standard.0065
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1741'
+    part: '7.1'
+    year: '1989'
+  representations:
+    human: BS 1741-7.1:1989
+    urn: urn:bsi:bs:1741:-7.1:1989
+  style: v3
+- id: bsi_pfs.british_standard.0066
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1741'
+    part: '7.2'
+    year: '1989'
+  representations:
+    human: BS 1741-7.2:1989
+    urn: urn:bsi:bs:1741:-7.2:1989
+  style: v3
+- id: bsi_pfs.british_standard.0067
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '17'
+    year: '1963'
+  representations:
+    human: BS 17:1963
+    urn: urn:bsi:bs:17:1963
+  style: v3
+- id: bsi_pfs.british_standard.0068
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1892'
+    part: '1'
+    year: '1986'
+  representations:
+    human: BS 1892-1:1986
+    urn: urn:bsi:bs:1892:-1:1986
+  style: v3
+- id: bsi_pfs.british_standard.0069
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1892'
+    part: '2.11'
+    year: '1989'
+  representations:
+    human: BS 1892-2.11:1989
+    urn: urn:bsi:bs:1892:-2.11:1989
+  style: v3
+- id: bsi_pfs.british_standard.0070
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '18'
+    year: '1907'
+  representations:
+    human: BS 18:1907
+    urn: urn:bsi:bs:18:1907
+  style: v3
+- id: bsi_pfs.british_standard.0071
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1902'
+    part: '5.11'
+    year: '1986'
+  representations:
+    human: BS 1902-5.11:1986
+    urn: urn:bsi:bs:1902:-5.11:1986
+  style: v3
+- id: bsi_pfs.british_standard.0072
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1902'
+    part: '5.13'
+    year: '1984'
+  representations:
+    human: BS 1902-5.13:1984
+    urn: urn:bsi:bs:1902:-5.13:1984
+  style: v3
+- id: bsi_pfs.british_standard.0073
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1902'
+    part: '5.14'
+    year: '1992'
+  representations:
+    human: BS 1902-5.14:1992
+    urn: urn:bsi:bs:1902:-5.14:1992
+  style: v3
+- id: bsi_pfs.british_standard.0074
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '1'
+    year: '1904'
+  representations:
+    human: BS 1:1904
+    urn: urn:bsi:bs:1:1904
+  style: v3
+- id: bsi_pfs.british_standard.0075
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '200'
+  representations:
+    human: BS 200
+    urn: urn:bsi:bs:200
+  style: v3
+- id: bsi_pfs.british_standard.0076
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2000'
+    part: '455'
+    year: '2001'
+  representations:
+    human: BS 2000-455:2001
+    urn: urn:bsi:bs:2000:-455:2001
+  style: v3
+- id: bsi_pfs.british_standard.0077
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2000'
+    part: '455'
+    year: '2011'
+  representations:
+    human: BS 2000-455:2011
+    urn: urn:bsi:bs:2000:-455:2011
+  style: v3
+- id: bsi_pfs.british_standard.0078
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2000'
+    part: '456'
+    year: '2000'
+  representations:
+    human: BS 2000-456:2000
+    urn: urn:bsi:bs:2000:-456:2000
+  style: v3
+- id: bsi_pfs.british_standard.0079
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2001'
+  representations:
+    human: BS 2001
+    urn: urn:bsi:bs:2001
+  style: v3
+- id: bsi_pfs.british_standard.0080
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '201'
+  representations:
+    human: BS 201
+    urn: urn:bsi:bs:201
+  style: v3
+- id: bsi_pfs.british_standard.0081
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '201'
+    year: '1995'
+  representations:
+    human: BS 201:1995
+    urn: urn:bsi:bs:201:1995
+  style: v3
+- id: bsi_pfs.british_standard.0082
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '201'
+    year: '1998'
+  representations:
+    human: BS 201:1998
+    urn: urn:bsi:bs:201:1998
+  style: v3
+- id: bsi_pfs.british_standard.0083
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '202'
+    year: '1995'
+  representations:
+    human: BS 202:1995
+    urn: urn:bsi:bs:202:1995
+  style: v3
+- id: bsi_pfs.british_standard.0084
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '202'
+    year: '1996'
+  representations:
+    human: BS 202:1996
+    urn: urn:bsi:bs:202:1996
+  style: v3
+- id: bsi_pfs.british_standard.0085
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '202'
+    year: '1997'
+  representations:
+    human: BS 202:1997
+    urn: urn:bsi:bs:202:1997
+  style: v3
+- id: bsi_pfs.british_standard.0086
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '203'
+  representations:
+    human: BS 203
+    urn: urn:bsi:bs:203
+  style: v3
+- id: bsi_pfs.british_standard.0087
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '203'
+    year: '1997'
+  representations:
+    human: BS 203:1997
+    urn: urn:bsi:bs:203:1997
+  style: v3
+- id: bsi_pfs.british_standard.0088
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '203'
+    year: '2000'
+  representations:
+    human: BS 203:2000
+    urn: urn:bsi:bs:203:2000
+  style: v3
+- id: bsi_pfs.british_standard.0089
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '206'
+  representations:
+    human: BS 206
+    urn: urn:bsi:bs:206
+  style: v3
+- id: bsi_pfs.british_standard.0090
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2062'
+    part: '2'
+    year: '1960'
+  representations:
+    human: BS 2062-2:1960
+    urn: urn:bsi:bs:2062:-2:1960
+  style: v3
+- id: bsi_pfs.british_standard.0091
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '207'
+  representations:
+    human: BS 207
+    urn: urn:bsi:bs:207
+  style: v3
+- id: bsi_pfs.british_standard.0092
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '20'
+    year: '1905'
+  representations:
+    human: BS 20:1905
+    urn: urn:bsi:bs:20:1905
+  style: v3
+- id: bsi_pfs.british_standard.0093
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '20'
+    year: '1908'
+  representations:
+    human: BS 20:1908
+    urn: urn:bsi:bs:20:1908
+  style: v3
+- id: bsi_pfs.british_standard.0094
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '210'
+  representations:
+    human: BS 210
+    urn: urn:bsi:bs:210
+  style: v3
+- id: bsi_pfs.british_standard.0095
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '21'
+    year: '1905'
+  representations:
+    human: BS 21:1905
+    urn: urn:bsi:bs:21:1905
+  style: v3
+- id: bsi_pfs.british_standard.0096
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '22'
+    part: '2'
+    year: '1992'
+  representations:
+    human: BS 22-2:1992
+    urn: urn:bsi:bs:22:-2:1992
+  style: v3
+- id: bsi_pfs.british_standard.0097
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '220'
+  representations:
+    human: BS 220
+    urn: urn:bsi:bs:220
+  style: v3
+- id: bsi_pfs.british_standard.0098
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '230'
+  representations:
+    human: BS 230
+    urn: urn:bsi:bs:230
+  style: v3
+- id: bsi_pfs.british_standard.0099
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '23'
+    year: '1905'
+  representations:
+    human: BS 23:1905
+    urn: urn:bsi:bs:23:1905
+  style: v3
+- id: bsi_pfs.british_standard.0100
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '24'
+    year: '1906'
+  representations:
+    human: BS 24:1906
+    urn: urn:bsi:bs:24:1906
+  style: v3
+- id: bsi_pfs.british_standard.0101
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '24'
+    year: '1907'
+  representations:
+    human: BS 24:1907
+    urn: urn:bsi:bs:24:1907
+  style: v3
+- id: bsi_pfs.british_standard.0102
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2654'
+    part: '3'
+    year: '1968'
+  representations:
+    human: BS 2654-3:1968
+    urn: urn:bsi:bs:2654:-3:1968
+  style: v3
+- id: bsi_pfs.british_standard.0103
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '26'
+    year: '1996'
+  representations:
+    human: BS 26:1996
+    urn: urn:bsi:bs:26:1996
+  style: v3
+- id: bsi_pfs.british_standard.0104
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2742'
+    year: '2009'
+  representations:
+    human: BS 2742:2009
+    urn: urn:bsi:bs:2742:2009
+  style: v3
+- id: bsi_pfs.british_standard.0105
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: 2742C
+    year: '1957'
+  representations:
+    human: BS 2742C:1957
+    urn: urn:bsi:bs:2742C:1957
+  style: v3
+- id: bsi_pfs.british_standard.0106
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: 2742M
+    year: '1960'
+  representations:
+    human: BS 2742M:1960
+    urn: urn:bsi:bs:2742M:1960
+  style: v3
+- id: bsi_pfs.british_standard.0107
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2782'
+    part: '0'
+    year: '2011'
+  representations:
+    human: BS 2782-0:2011
+    urn: urn:bsi:bs:2782:-0:2011
+  style: v3
+- id: bsi_pfs.british_standard.0108
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '27'
+    year: '1906'
+  representations:
+    human: BS 27:1906
+    urn: urn:bsi:bs:27:1906
+  style: v3
+- id: bsi_pfs.british_standard.0109
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '28'
+    year: '1906'
+  representations:
+    human: BS 28:1906
+    urn: urn:bsi:bs:28:1906
+  style: v3
+- id: bsi_pfs.british_standard.0110
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '28'
+    year: '1908'
+  representations:
+    human: BS 28:1908
+    urn: urn:bsi:bs:28:1908
+  style: v3
+- id: bsi_pfs.british_standard.0111
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '2901'
+    part: '2'
+    year: '1960'
+  representations:
+    human: BS 2901-2:1960
+    urn: urn:bsi:bs:2901:-2:1960
+  style: v3
+- id: bsi_pfs.british_standard.0112
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '29'
+    year: '1907'
+  representations:
+    human: BS 29:1907
+    urn: urn:bsi:bs:29:1907
+  style: v3
+- id: bsi_pfs.british_standard.0113
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3012'
+    year: '1970'
+  representations:
+    human: BS 3012:1970
+    urn: urn:bsi:bs:3012:1970
+  style: v3
+- id: bsi_pfs.british_standard.0114
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '302'
+    part: '5'
+    year: '1987'
+  representations:
+    human: BS 302-5:1987
+    urn: urn:bsi:bs:302:-5:1987
+  style: v3
+- id: bsi_pfs.british_standard.0115
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '31'
+    year: '1906'
+  representations:
+    human: BS 31:1906
+    urn: urn:bsi:bs:31:1906
+  style: v3
+- id: bsi_pfs.british_standard.0116
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '32'
+    year: '1907'
+  representations:
+    human: BS 32:1907
+    urn: urn:bsi:bs:32:1907
+  style: v3
+- id: bsi_pfs.british_standard.0117
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '33'
+    year: '1906'
+  representations:
+    human: BS 33:1906
+    urn: urn:bsi:bs:33:1906
+  style: v3
+- id: bsi_pfs.british_standard.0118
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3417'
+    part: '3'
+    year: '1986'
+  representations:
+    human: BS 3417-3:1986
+    urn: urn:bsi:bs:3417:-3:1986
+  style: v3
+- id: bsi_pfs.british_standard.0119
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3456'
+    part: A10
+    year: '1961'
+  representations:
+    human: BS 3456-A10:1961
+    urn: urn:bsi:bs:3456:-A10:1961
+  style: v3
+- id: bsi_pfs.british_standard.0120
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3456'
+    part: A12
+    year: '1962'
+  representations:
+    human: BS 3456-A12:1962
+    urn: urn:bsi:bs:3456:-A12:1962
+  style: v3
+- id: bsi_pfs.british_standard.0121
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3456'
+    part: A15
+    year: '1962'
+  representations:
+    human: BS 3456-A15:1962
+    urn: urn:bsi:bs:3456:-A15:1962
+  style: v3
+- id: bsi_pfs.british_standard.0122
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3456'
+    part: A17
+    year: '1962'
+  representations:
+    human: BS 3456-A17:1962
+    urn: urn:bsi:bs:3456:-A17:1962
+  style: v3
+- id: bsi_pfs.british_standard.0123
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3456'
+    part: A1
+    year: '1961'
+  representations:
+    human: BS 3456-A1:1961
+    urn: urn:bsi:bs:3456:-A1:1961
+  style: v3
+- id: bsi_pfs.british_standard.0124
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3456'
+    part: A2
+    year: '1961'
+  representations:
+    human: BS 3456-A2:1961
+    urn: urn:bsi:bs:3456:-A2:1961
+  style: v3
+- id: bsi_pfs.british_standard.0125
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3456'
+    part: A2
+    year: '1962'
+  representations:
+    human: BS 3456-A2:1962
+    urn: urn:bsi:bs:3456:-A2:1962
+  style: v3
+- id: bsi_pfs.british_standard.0126
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3456'
+    part: B2
+    year: '1961'
+  representations:
+    human: BS 3456-B2:1961
+    urn: urn:bsi:bs:3456:-B2:1961
+  style: v3
+- id: bsi_pfs.british_standard.0127
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3456'
+    part: B2
+    year: '1963'
+  representations:
+    human: BS 3456-B2:1963
+    urn: urn:bsi:bs:3456:-B2:1963
+  style: v3
+- id: bsi_pfs.british_standard.0128
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3483'
+    part: B2
+    year: '1974'
+  representations:
+    human: BS 3483-B2:1974
+    urn: urn:bsi:bs:3483:-B2:1974
+  style: v3
+- id: bsi_pfs.british_standard.0129
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3483'
+    part: C1
+    year: '1974'
+  representations:
+    human: BS 3483-C1:1974
+    urn: urn:bsi:bs:3483:-C1:1974
+  style: v3
+- id: bsi_pfs.british_standard.0130
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3483'
+    part: C1
+    year: '1980'
+  representations:
+    human: BS 3483-C1:1980
+    urn: urn:bsi:bs:3483:-C1:1980
+  style: v3
+- id: bsi_pfs.british_standard.0131
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '34'
+    year: '1906'
+  representations:
+    human: BS 34:1906
+    urn: urn:bsi:bs:34:1906
+  style: v3
+- id: bsi_pfs.british_standard.0132
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '34'
+    year: '1908'
+  representations:
+    human: BS 34:1908
+    urn: urn:bsi:bs:34:1908
+  style: v3
+- id: bsi_pfs.british_standard.0133
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3630'
+    part: '11'
+    year: '1970'
+  representations:
+    human: BS 3630-11:1970
+    urn: urn:bsi:bs:3630:-11:1970
+  style: v3
+- id: bsi_pfs.british_standard.0134
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '37'
+    year: '1907'
+  representations:
+    human: BS 37:1907
+    urn: urn:bsi:bs:37:1907
+  style: v3
+- id: bsi_pfs.british_standard.0135
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: 381C
+    year: '1996'
+  representations:
+    human: BS 381C:1996
+    urn: urn:bsi:bs:381C:1996
+  style: v3
+- id: bsi_pfs.british_standard.0136
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3821'
+    part: '1'
+    year: '1974'
+  representations:
+    human: BS 3821-1:1974
+    urn: urn:bsi:bs:3821:-1:1974
+  style: v3
+- id: bsi_pfs.british_standard.0137
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3821'
+    part: '2'
+    year: '1974'
+  representations:
+    human: BS 3821-2:1974
+    urn: urn:bsi:bs:3821:-2:1974
+  style: v3
+- id: bsi_pfs.british_standard.0138
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3821'
+    part: '3'
+    year: '1974'
+  representations:
+    human: BS 3821-3:1974
+    urn: urn:bsi:bs:3821:-3:1974
+  style: v3
+- id: bsi_pfs.british_standard.0139
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3823'
+    year: '1990'
+  representations:
+    human: BS 3823:1990
+    urn: urn:bsi:bs:3823:1990
+  style: v3
+- id: bsi_pfs.british_standard.0140
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3876'
+    part: '1'
+    year: '1990'
+  representations:
+    human: BS 3876-1:1990
+    urn: urn:bsi:bs:3876:-1:1990
+  style: v3
+- id: bsi_pfs.british_standard.0141
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3876'
+    part: '2'
+    year: '1990'
+  representations:
+    human: BS 3876-2:1990
+    urn: urn:bsi:bs:3876:-2:1990
+  style: v3
+- id: bsi_pfs.british_standard.0142
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3876'
+    part: '5'
+    year: '1990'
+  representations:
+    human: BS 3876-5:1990
+    urn: urn:bsi:bs:3876:-5:1990
+  style: v3
+- id: bsi_pfs.british_standard.0143
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3878'
+    year: '1982'
+  representations:
+    human: BS 3878:1982
+    urn: urn:bsi:bs:3878:1982
+  style: v3
+- id: bsi_pfs.british_standard.0144
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3884'
+    part: '1'
+    year: '1974'
+  representations:
+    human: BS 3884-1:1974
+    urn: urn:bsi:bs:3884:-1:1974
+  style: v3
+- id: bsi_pfs.british_standard.0145
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '388'
+    year: '1972'
+  representations:
+    human: BS 388:1972
+    urn: urn:bsi:bs:388:1972
+  style: v3
+- id: bsi_pfs.british_standard.0146
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '38'
+    year: '1907'
+  representations:
+    human: BS 38:1907
+    urn: urn:bsi:bs:38:1907
+  style: v3
+- id: bsi_pfs.british_standard.0147
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3900'
+    part: A1
+    year: '1965'
+  representations:
+    human: BS 3900-A1:1965
+    urn: urn:bsi:bs:3900:-A1:1965
+  style: v3
+- id: bsi_pfs.british_standard.0148
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3900'
+    part: A2
+    year: '1965'
+  representations:
+    human: BS 3900-A2:1965
+    urn: urn:bsi:bs:3900:-A2:1965
+  style: v3
+- id: bsi_pfs.british_standard.0149
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3900'
+    part: B15
+    year: '1987'
+  representations:
+    human: BS 3900-B15:1987
+    urn: urn:bsi:bs:3900:-B15:1987
+  style: v3
+- id: bsi_pfs.british_standard.0150
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3900'
+    part: B2
+    year: '1970'
+  representations:
+    human: BS 3900-B2:1970
+    urn: urn:bsi:bs:3900:-B2:1970
+  style: v3
+- id: bsi_pfs.british_standard.0151
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3900'
+    part: C1
+    year: '1965'
+  representations:
+    human: BS 3900-C1:1965
+    urn: urn:bsi:bs:3900:-C1:1965
+  style: v3
+- id: bsi_pfs.british_standard.0152
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3900'
+    part: D10
+    year: '1986'
+  representations:
+    human: BS 3900-D10:1986
+    urn: urn:bsi:bs:3900:-D10:1986
+  style: v3
+- id: bsi_pfs.british_standard.0153
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3900'
+    part: D11
+    year: '1998'
+  representations:
+    human: BS 3900-D11:1998
+    urn: urn:bsi:bs:3900:-D11:1998
+  style: v3
+- id: bsi_pfs.british_standard.0154
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3900'
+    part: D1
+    year: '1966'
+  representations:
+    human: BS 3900-D1:1966
+    urn: urn:bsi:bs:3900:-D1:1966
+  style: v3
+- id: bsi_pfs.british_standard.0155
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3900'
+    part: D1
+    year: '1970'
+  representations:
+    human: BS 3900-D1:1970
+    urn: urn:bsi:bs:3900:-D1:1970
+  style: v3
+- id: bsi_pfs.british_standard.0156
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3900'
+    part: D1
+    year: '1978'
+  representations:
+    human: BS 3900-D1:1978
+    urn: urn:bsi:bs:3900:-D1:1978
+  style: v3
+- id: bsi_pfs.british_standard.0157
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3900'
+    part: F6
+    year: '1976'
+  representations:
+    human: BS 3900-F6:1976
+    urn: urn:bsi:bs:3900:-F6:1976
+  style: v3
+- id: bsi_pfs.british_standard.0158
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3903'
+    year: '1977'
+  representations:
+    human: BS 3903:1977
+    urn: urn:bsi:bs:3903:1977
+  style: v3
+- id: bsi_pfs.british_standard.0159
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3905'
+    year: '1995'
+  representations:
+    human: BS 3905:1995
+    urn: urn:bsi:bs:3905:1995
+  style: v3
+- id: bsi_pfs.british_standard.0160
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3993'
+    year: '1966'
+  representations:
+    human: BS 3993:1966
+    urn: urn:bsi:bs:3993:1966
+  style: v3
+- id: bsi_pfs.british_standard.0161
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3996'
+    year: '1978'
+  representations:
+    human: BS 3996:1978
+    urn: urn:bsi:bs:3996:1978
+  style: v3
+- id: bsi_pfs.british_standard.0162
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '39'
+    year: '1907'
+  representations:
+    human: BS 39:1907
+    urn: urn:bsi:bs:39:1907
+  style: v3
+- id: bsi_pfs.british_standard.0163
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '3'
+    year: '1985'
+  representations:
+    human: BS 3:1985
+    urn: urn:bsi:bs:3:1985
+  style: v3
+- id: bsi_pfs.british_standard.0164
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4006'
+    year: '1992'
+  representations:
+    human: BS 4006:1992
+    urn: urn:bsi:bs:4006:1992
+  style: v3
+- id: bsi_pfs.british_standard.0165
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4008'
+    year: '2006'
+  representations:
+    human: BS 4008:2006
+    urn: urn:bsi:bs:4008:2006
+  style: v3
+- id: bsi_pfs.british_standard.0166
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4023'
+    year: '1975'
+  representations:
+    human: BS 4023:1975
+    urn: urn:bsi:bs:4023:1975
+  style: v3
+- id: bsi_pfs.british_standard.0167
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4034'
+    year: '1990'
+  representations:
+    human: BS 4034:1990
+    urn: urn:bsi:bs:4034:1990
+  style: v3
+- id: bsi_pfs.british_standard.0168
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4060'
+    year: '2006'
+  representations:
+    human: BS 4060:2006
+    urn: urn:bsi:bs:4060:2006
+  style: v3
+- id: bsi_pfs.british_standard.0169
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4073'
+    year: '1966'
+  representations:
+    human: BS 4073:1966
+    urn: urn:bsi:bs:4073:1966
+  style: v3
+- id: bsi_pfs.british_standard.0170
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4082'
+    part: '1'
+    year: '1969'
+  representations:
+    human: BS 4082-1:1969
+    urn: urn:bsi:bs:4082:-1:1969
+  style: v3
+- id: bsi_pfs.british_standard.0171
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4082'
+    part: '2'
+    year: '1969'
+  representations:
+    human: BS 4082-2:1969
+    urn: urn:bsi:bs:4082:-2:1969
+  style: v3
+- id: bsi_pfs.british_standard.0172
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4087'
+    year: '1989'
+  representations:
+    human: BS 4087:1989
+    urn: urn:bsi:bs:4087:1989
+  style: v3
+- id: bsi_pfs.british_standard.0173
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4094'
+    part: '1'
+    year: '1966'
+  representations:
+    human: BS 4094-1:1966
+    urn: urn:bsi:bs:4094:-1:1966
+  style: v3
+- id: bsi_pfs.british_standard.0174
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4094'
+    part: '2'
+    year: '1971'
+  representations:
+    human: BS 4094-2:1971
+    urn: urn:bsi:bs:4094:-2:1971
+  style: v3
+- id: bsi_pfs.british_standard.0175
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4098'
+    year: '1975'
+  representations:
+    human: BS 4098:1975
+    urn: urn:bsi:bs:4098:1975
+  style: v3
+- id: bsi_pfs.british_standard.0176
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4102'
+    year: '1998'
+  representations:
+    human: BS 4102:1998
+    urn: urn:bsi:bs:4102:1998
+  style: v3
+- id: bsi_pfs.british_standard.0177
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4105'
+    year: '1990'
+  representations:
+    human: BS 4105:1990
+    urn: urn:bsi:bs:4105:1990
+  style: v3
+- id: bsi_pfs.british_standard.0178
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4115'
+    year: '1993'
+  representations:
+    human: BS 4115:1993
+    urn: urn:bsi:bs:4115:1993
+  style: v3
+- id: bsi_pfs.british_standard.0179
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4116'
+    part: '4'
+    year: '1992'
+  representations:
+    human: BS 4116-4:1992
+    urn: urn:bsi:bs:4116:-4:1992
+  style: v3
+- id: bsi_pfs.british_standard.0180
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4130'
+    year: '1984'
+  representations:
+    human: BS 4130:1984
+    urn: urn:bsi:bs:4130:1984
+  style: v3
+- id: bsi_pfs.british_standard.0181
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4134'
+    year: '1990'
+  representations:
+    human: BS 4134:1990
+    urn: urn:bsi:bs:4134:1990
+  style: v3
+- id: bsi_pfs.british_standard.0182
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '41'
+    year: '1908'
+  representations:
+    human: BS 41:1908
+    urn: urn:bsi:bs:41:1908
+  style: v3
+- id: bsi_pfs.british_standard.0183
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4215'
+    part: '2'
+    year: '1987'
+  representations:
+    human: BS 4215-2:1987
+    urn: urn:bsi:bs:4215:-2:1987
+  style: v3
+- id: bsi_pfs.british_standard.0184
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '42'
+    year: '1909'
+  representations:
+    human: BS 42:1909
+    urn: urn:bsi:bs:42:1909
+  style: v3
+- id: bsi_pfs.british_standard.0185
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4300'
+    part: '16'
+    year: '1984'
+  representations:
+    human: BS 4300-16:1984
+    urn: urn:bsi:bs:4300:-16:1984
+  style: v3
+- id: bsi_pfs.british_standard.0186
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4300'
+    part: '2'
+    year: '1969'
+  representations:
+    human: BS 4300-2:1969
+    urn: urn:bsi:bs:4300:-2:1969
+  style: v3
+- id: bsi_pfs.british_standard.0187
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4300'
+    part: '4'
+    year: '1969'
+  representations:
+    human: BS 4300-4:1969
+    urn: urn:bsi:bs:4300:-4:1969
+  style: v3
+- id: bsi_pfs.british_standard.0188
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4300'
+    part: '5'
+    year: '1969'
+  representations:
+    human: BS 4300-5:1969
+    urn: urn:bsi:bs:4300:-5:1969
+  style: v3
+- id: bsi_pfs.british_standard.0189
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4308'
+    year: '1979'
+  representations:
+    human: BS 4308:1979
+    urn: urn:bsi:bs:4308:1979
+  style: v3
+- id: bsi_pfs.british_standard.0190
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '43'
+    year: '1909'
+  representations:
+    human: BS 43:1909
+    urn: urn:bsi:bs:43:1909
+  style: v3
+- id: bsi_pfs.british_standard.0191
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '449'
+    part: '2'
+    year: '1969'
+  representations:
+    human: BS 449-2:1969
+    urn: urn:bsi:bs:449:-2:1969
+  style: v3
+- id: bsi_pfs.british_standard.0192
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '44'
+    year: '1909'
+  representations:
+    human: BS 44:1909
+    urn: urn:bsi:bs:44:1909
+  style: v3
+- id: bsi_pfs.british_standard.0193
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4575'
+    part: '1'
+    year: '1979'
+  representations:
+    human: BS 4575-1:1979
+    urn: urn:bsi:bs:4575:-1:1979
+  style: v3
+- id: bsi_pfs.british_standard.0194
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '45'
+    year: '1909'
+  representations:
+    human: BS 45:1909
+    urn: urn:bsi:bs:45:1909
+  style: v3
+- id: bsi_pfs.british_standard.0195
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4626'
+    year: '1970'
+  representations:
+    human: BS 4626:1970
+    urn: urn:bsi:bs:4626:1970
+  style: v3
+- id: bsi_pfs.british_standard.0196
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '47'
+    year: '1909'
+  representations:
+    human: BS 47:1909
+    urn: urn:bsi:bs:47:1909
+  style: v3
+- id: bsi_pfs.british_standard.0197
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4884'
+    part: '1'
+    year: '1973'
+  representations:
+    human: BS 4884-1:1973
+    urn: urn:bsi:bs:4884:-1:1973
+  style: v3
+- id: bsi_pfs.british_standard.0198
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4884'
+    part: '2'
+    year: '1974'
+  representations:
+    human: BS 4884-2:1974
+    urn: urn:bsi:bs:4884:-2:1974
+  style: v3
+- id: bsi_pfs.british_standard.0199
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4891'
+    year: '1972'
+  representations:
+    human: BS 4891:1972
+    urn: urn:bsi:bs:4891:1972
+  style: v3
+- id: bsi_pfs.british_standard.0200
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4989'
+    year: '1984'
+  representations:
+    human: BS 4989:1984
+    urn: urn:bsi:bs:4989:1984
+  style: v3
+- id: bsi_pfs.british_standard.0201
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '499'
+    part: 2C
+    year: '1999'
+  representations:
+    human: BS 499-2C:1999
+    urn: urn:bsi:bs:499:-2C:1999
+  style: v3
+- id: bsi_pfs.british_standard.0202
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '49'
+    year: '1909'
+  representations:
+    human: BS 49:1909
+    urn: urn:bsi:bs:49:1909
+  style: v3
+- id: bsi_pfs.british_standard.0203
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '4'
+    year: '1903'
+  representations:
+    human: BS 4:1903
+    urn: urn:bsi:bs:4:1903
+  style: v3
+- id: bsi_pfs.british_standard.0204
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5000'
+    part: '11'
+    year: '1973'
+  representations:
+    human: BS 5000-11:1973
+    urn: urn:bsi:bs:5000:-11:1973
+  style: v3
+- id: bsi_pfs.british_standard.0205
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '511'
+  representations:
+    human: BS 511
+    urn: urn:bsi:bs:511
+  style: v3
+- id: bsi_pfs.british_standard.0206
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '1.2'
+    year: '1991'
+  representations:
+    human: BS 5131-1.2:1991
+    urn: urn:bsi:bs:5131:-1.2:1991
+  style: v3
+- id: bsi_pfs.british_standard.0207
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '1.3'
+    year: '1991'
+  representations:
+    human: BS 5131-1.3:1991
+    urn: urn:bsi:bs:5131:-1.3:1991
+  style: v3
+- id: bsi_pfs.british_standard.0208
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '1.6'
+    year: '1979'
+  representations:
+    human: BS 5131-1.6:1979
+    urn: urn:bsi:bs:5131:-1.6:1979
+  style: v3
+- id: bsi_pfs.british_standard.0209
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '1.7'
+    year: '1991'
+  representations:
+    human: BS 5131-1.7:1991
+    urn: urn:bsi:bs:5131:-1.7:1991
+  style: v3
+- id: bsi_pfs.british_standard.0210
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '1.8'
+    year: '1981'
+  representations:
+    human: BS 5131-1.8:1981
+    urn: urn:bsi:bs:5131:-1.8:1981
+  style: v3
+- id: bsi_pfs.british_standard.0211
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '1.9'
+    year: '1985'
+  representations:
+    human: BS 5131-1.9:1985
+    urn: urn:bsi:bs:5131:-1.9:1985
+  style: v3
+- id: bsi_pfs.british_standard.0212
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '2.11'
+    year: '1983'
+  representations:
+    human: BS 5131-2.11:1983
+    urn: urn:bsi:bs:5131:-2.11:1983
+  style: v3
+- id: bsi_pfs.british_standard.0213
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '2.1'
+    year: '1991'
+  representations:
+    human: BS 5131-2.1:1991
+    urn: urn:bsi:bs:5131:-2.1:1991
+  style: v3
+- id: bsi_pfs.british_standard.0214
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '2.7'
+    year: '1980'
+  representations:
+    human: BS 5131-2.7:1980
+    urn: urn:bsi:bs:5131:-2.7:1980
+  style: v3
+- id: bsi_pfs.british_standard.0215
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '3.1'
+    year: '1991'
+  representations:
+    human: BS 5131-3.1:1991
+    urn: urn:bsi:bs:5131:-3.1:1991
+  style: v3
+- id: bsi_pfs.british_standard.0216
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '3.4'
+    year: '1978'
+  representations:
+    human: BS 5131-3.4:1978
+    urn: urn:bsi:bs:5131:-3.4:1978
+  style: v3
+- id: bsi_pfs.british_standard.0217
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '3.5'
+    year: '1978'
+  representations:
+    human: BS 5131-3.5:1978
+    urn: urn:bsi:bs:5131:-3.5:1978
+  style: v3
+- id: bsi_pfs.british_standard.0218
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '3.6'
+    year: '1991'
+  representations:
+    human: BS 5131-3.6:1991
+    urn: urn:bsi:bs:5131:-3.6:1991
+  style: v3
+- id: bsi_pfs.british_standard.0219
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '3.7'
+    year: '1991'
+  representations:
+    human: BS 5131-3.7:1991
+    urn: urn:bsi:bs:5131:-3.7:1991
+  style: v3
+- id: bsi_pfs.british_standard.0220
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '4.1'
+    year: '1975'
+  representations:
+    human: BS 5131-4.1:1975
+    urn: urn:bsi:bs:5131:-4.1:1975
+  style: v3
+- id: bsi_pfs.british_standard.0221
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '4.2'
+    year: '1990'
+  representations:
+    human: BS 5131-4.2:1990
+    urn: urn:bsi:bs:5131:-4.2:1990
+  style: v3
+- id: bsi_pfs.british_standard.0222
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '4.5'
+    year: '1990'
+  representations:
+    human: BS 5131-4.5:1990
+    urn: urn:bsi:bs:5131:-4.5:1990
+  style: v3
+- id: bsi_pfs.british_standard.0223
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5131'
+    part: '4.6'
+    year: '1975'
+  representations:
+    human: BS 5131-4.6:1975
+    urn: urn:bsi:bs:5131:-4.6:1975
+  style: v3
+- id: bsi_pfs.british_standard.0224
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '526'
+  representations:
+    human: BS 526
+    urn: urn:bsi:bs:526
+  style: v3
+- id: bsi_pfs.british_standard.0225
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '526'
+    year: '2001'
+  representations:
+    human: BS 526:2001
+    urn: urn:bsi:bs:526:2001
+  style: v3
+- id: bsi_pfs.british_standard.0226
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: '0'
+    year: '1987'
+  representations:
+    human: BS 5350-0:1987
+    urn: urn:bsi:bs:5350:-0:1987
+  style: v3
+- id: bsi_pfs.british_standard.0227
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: A1
+    year: '1976'
+  representations:
+    human: BS 5350-A1:1976
+    urn: urn:bsi:bs:5350:-A1:1976
+  style: v3
+- id: bsi_pfs.british_standard.0228
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: A2
+    year: '1990'
+  representations:
+    human: BS 5350-A2:1990
+    urn: urn:bsi:bs:5350:-A2:1990
+  style: v3
+- id: bsi_pfs.british_standard.0229
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: B5
+    year: '1976'
+  representations:
+    human: BS 5350-B5:1976
+    urn: urn:bsi:bs:5350:-B5:1976
+  style: v3
+- id: bsi_pfs.british_standard.0230
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: B9
+    year: '1984'
+  representations:
+    human: BS 5350-B9:1984
+    urn: urn:bsi:bs:5350:-B9:1984
+  style: v3
+- id: bsi_pfs.british_standard.0231
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: C10
+    year: '1979'
+  representations:
+    human: BS 5350-C10:1979
+    urn: urn:bsi:bs:5350:-C10:1979
+  style: v3
+- id: bsi_pfs.british_standard.0232
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: C11
+    year: '1979'
+  representations:
+    human: BS 5350-C11:1979
+    urn: urn:bsi:bs:5350:-C11:1979
+  style: v3
+- id: bsi_pfs.british_standard.0233
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: C12
+    year: '1979'
+  representations:
+    human: BS 5350-C12:1979
+    urn: urn:bsi:bs:5350:-C12:1979
+  style: v3
+- id: bsi_pfs.british_standard.0234
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: C13
+    year: '1980'
+  representations:
+    human: BS 5350-C13:1980
+    urn: urn:bsi:bs:5350:-C13:1980
+  style: v3
+- id: bsi_pfs.british_standard.0235
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: C13
+    year: '1990'
+  representations:
+    human: BS 5350-C13:1990
+    urn: urn:bsi:bs:5350:-C13:1990
+  style: v3
+- id: bsi_pfs.british_standard.0236
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: C14
+    year: '1979'
+  representations:
+    human: BS 5350-C14:1979
+    urn: urn:bsi:bs:5350:-C14:1979
+  style: v3
+- id: bsi_pfs.british_standard.0237
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: C15
+    year: '1990'
+  representations:
+    human: BS 5350-C15:1990
+    urn: urn:bsi:bs:5350:-C15:1990
+  style: v3
+- id: bsi_pfs.british_standard.0238
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: C1
+    year: '1986'
+  representations:
+    human: BS 5350-C1:1986
+    urn: urn:bsi:bs:5350:-C1:1986
+  style: v3
+- id: bsi_pfs.british_standard.0239
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: C5
+    year: '2002'
+  representations:
+    human: BS 5350-C5:2002
+    urn: urn:bsi:bs:5350:-C5:2002
+  style: v3
+- id: bsi_pfs.british_standard.0240
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: C7
+    year: '1990'
+  representations:
+    human: BS 5350-C7:1990
+    urn: urn:bsi:bs:5350:-C7:1990
+  style: v3
+- id: bsi_pfs.british_standard.0241
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: D4
+    year: '1976'
+  representations:
+    human: BS 5350-D4:1976
+    urn: urn:bsi:bs:5350:-D4:1976
+  style: v3
+- id: bsi_pfs.british_standard.0242
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: E1
+    year: '1976'
+  representations:
+    human: BS 5350-E1:1976
+    urn: urn:bsi:bs:5350:-E1:1976
+  style: v3
+- id: bsi_pfs.british_standard.0243
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: G3
+    year: '1987'
+  representations:
+    human: BS 5350-G3:1987
+    urn: urn:bsi:bs:5350:-G3:1987
+  style: v3
+- id: bsi_pfs.british_standard.0244
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: H1
+    year: '1981'
+  representations:
+    human: BS 5350-H1:1981
+    urn: urn:bsi:bs:5350:-H1:1981
+  style: v3
+- id: bsi_pfs.british_standard.0245
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: H2
+    year: '1982'
+  representations:
+    human: BS 5350-H2:1982
+    urn: urn:bsi:bs:5350:-H2:1982
+  style: v3
+- id: bsi_pfs.british_standard.0246
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: H3
+    year: '1984'
+  representations:
+    human: BS 5350-H3:1984
+    urn: urn:bsi:bs:5350:-H3:1984
+  style: v3
+- id: bsi_pfs.british_standard.0247
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5350'
+    part: H4
+    year: '1984'
+  representations:
+    human: BS 5350-H4:1984
+    urn: urn:bsi:bs:5350:-H4:1984
+  style: v3
+- id: bsi_pfs.british_standard.0248
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5401'
+    year: '1982'
+  representations:
+    human: BS 5401:1982
+    urn: urn:bsi:bs:5401:1982
+  style: v3
+- id: bsi_pfs.british_standard.0249
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5406'
+    year: '1976'
+  representations:
+    human: BS 5406:1976
+    urn: urn:bsi:bs:5406:1976
+  style: v3
+- id: bsi_pfs.british_standard.0250
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5501'
+    part: '1'
+    year: '1977'
+  representations:
+    human: BS 5501-1:1977
+    urn: urn:bsi:bs:5501:-1:1977
+  style: v3
+- id: bsi_pfs.british_standard.0251
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5501'
+    part: '2'
+    year: '1977'
+  representations:
+    human: BS 5501-2:1977
+    urn: urn:bsi:bs:5501:-2:1977
+  style: v3
+- id: bsi_pfs.british_standard.0252
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5501'
+    part: '3'
+    year: '1977'
+  representations:
+    human: BS 5501-3:1977
+    urn: urn:bsi:bs:5501:-3:1977
+  style: v3
+- id: bsi_pfs.british_standard.0253
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5501'
+    part: '4'
+    year: '1977'
+  representations:
+    human: BS 5501-4:1977
+    urn: urn:bsi:bs:5501:-4:1977
+  style: v3
+- id: bsi_pfs.british_standard.0254
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5501'
+    part: '5'
+    year: '1977'
+  representations:
+    human: BS 5501-5:1977
+    urn: urn:bsi:bs:5501:-5:1977
+  style: v3
+- id: bsi_pfs.british_standard.0255
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5501'
+    part: '6'
+    year: '1977'
+  representations:
+    human: BS 5501-6:1977
+    urn: urn:bsi:bs:5501:-6:1977
+  style: v3
+- id: bsi_pfs.british_standard.0256
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5501'
+    part: '7'
+    year: '1977'
+  representations:
+    human: BS 5501-7:1977
+    urn: urn:bsi:bs:5501:-7:1977
+  style: v3
+- id: bsi_pfs.british_standard.0257
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5501'
+    part: '9'
+    year: '1982'
+  representations:
+    human: BS 5501-9:1982
+    urn: urn:bsi:bs:5501:-9:1982
+  style: v3
+- id: bsi_pfs.british_standard.0258
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5535'
+    year: '1978'
+  representations:
+    human: BS 5535:1978
+    urn: urn:bsi:bs:5535:1978
+  style: v3
+- id: bsi_pfs.british_standard.0259
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5547'
+    year: '1978'
+  representations:
+    human: BS 5547:1978
+    urn: urn:bsi:bs:5547:1978
+  style: v3
+- id: bsi_pfs.british_standard.0260
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: 1.3.3
+    year: '1980'
+  representations:
+    human: BS 5550-1.3.3:1980
+    urn: urn:bsi:bs:5550:-1.3.3:1980
+  style: v3
+- id: bsi_pfs.british_standard.0261
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: 2.12.1
+    year: '1993'
+  representations:
+    human: BS 5550-2.12.1:1993
+    urn: urn:bsi:bs:5550:-2.12.1:1993
+  style: v3
+- id: bsi_pfs.british_standard.0262
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: 2.7.2
+    year: '1982'
+  representations:
+    human: BS 5550-2.7.2:1982
+    urn: urn:bsi:bs:5550:-2.7.2:1982
+  style: v3
+- id: bsi_pfs.british_standard.0263
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: 2.9.3
+    year: '1980'
+  representations:
+    human: BS 5550-2.9.3:1980
+    urn: urn:bsi:bs:5550:-2.9.3:1980
+  style: v3
+- id: bsi_pfs.british_standard.0264
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: 3.1.2
+    year: '1978'
+  representations:
+    human: BS 5550-3.1.2:1978
+    urn: urn:bsi:bs:5550:-3.1.2:1978
+  style: v3
+- id: bsi_pfs.british_standard.0265
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: 3.10.1
+    year: '1980'
+  representations:
+    human: BS 5550-3.10.1:1980
+    urn: urn:bsi:bs:5550:-3.10.1:1980
+  style: v3
+- id: bsi_pfs.british_standard.0266
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: 3.10.2
+    year: '1980'
+  representations:
+    human: BS 5550-3.10.2:1980
+    urn: urn:bsi:bs:5550:-3.10.2:1980
+  style: v3
+- id: bsi_pfs.british_standard.0267
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: 3.12.1
+    year: '1979'
+  representations:
+    human: BS 5550-3.12.1:1979
+    urn: urn:bsi:bs:5550:-3.12.1:1979
+  style: v3
+- id: bsi_pfs.british_standard.0268
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: 3.9.1
+    year: '1980'
+  representations:
+    human: BS 5550-3.9.1:1980
+    urn: urn:bsi:bs:5550:-3.9.1:1980
+  style: v3
+- id: bsi_pfs.british_standard.0269
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: 5.4.1
+    year: '1986'
+  representations:
+    human: BS 5550-5.4.1:1986
+    urn: urn:bsi:bs:5550:-5.4.1:1986
+  style: v3
+- id: bsi_pfs.british_standard.0270
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: '6.4'
+    year: '1980'
+  representations:
+    human: BS 5550-6.4:1980
+    urn: urn:bsi:bs:5550:-6.4:1980
+  style: v3
+- id: bsi_pfs.british_standard.0271
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: 7.1.1
+    year: '1980'
+  representations:
+    human: BS 5550-7.1.1:1980
+    urn: urn:bsi:bs:5550:-7.1.1:1980
+  style: v3
+- id: bsi_pfs.british_standard.0272
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: 7.2.5
+    year: '1980'
+  representations:
+    human: BS 5550-7.2.5:1980
+    urn: urn:bsi:bs:5550:-7.2.5:1980
+  style: v3
+- id: bsi_pfs.british_standard.0273
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5550'
+    part: 7.5.4
+    year: '1981'
+  representations:
+    human: BS 5550-7.5.4:1981
+    urn: urn:bsi:bs:5550:-7.5.4:1981
+  style: v3
+- id: bsi_pfs.british_standard.0274
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5551'
+    part: 4.2.2
+    year: '1987'
+  representations:
+    human: BS 5551-4.2.2:1987
+    urn: urn:bsi:bs:5551:-4.2.2:1987
+  style: v3
+- id: bsi_pfs.british_standard.0275
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5551'
+    part: 4.2.3
+    year: '1987'
+  representations:
+    human: BS 5551-4.2.3:1987
+    urn: urn:bsi:bs:5551:-4.2.3:1987
+  style: v3
+- id: bsi_pfs.british_standard.0276
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5577'
+    year: '1999'
+  representations:
+    human: BS 5577:1999
+    urn: urn:bsi:bs:5577:1999
+  style: v3
+- id: bsi_pfs.british_standard.0277
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5601'
+    part: '2'
+    year: '1978'
+  representations:
+    human: BS 5601-2:1978
+    urn: urn:bsi:bs:5601:-2:1978
+  style: v3
+- id: bsi_pfs.british_standard.0278
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5924'
+    year: '1980'
+  representations:
+    human: BS 5924:1980
+    urn: urn:bsi:bs:5924:1980
+  style: v3
+- id: bsi_pfs.british_standard.0279
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '5944'
+    part: '3'
+    year: '1980'
+  representations:
+    human: BS 5944-3:1980
+    urn: urn:bsi:bs:5944:-3:1980
+  style: v3
+- id: bsi_pfs.british_standard.0280
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '60'
+    part: '2'
+    year: '1913'
+  representations:
+    human: BS 60-2:1913
+    urn: urn:bsi:bs:60:-2:1913
+  style: v3
+- id: bsi_pfs.british_standard.0281
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '6168'
+    year: '1987'
+  representations:
+    human: BS 6168:1987
+    urn: urn:bsi:bs:6168:1987
+  style: v3
+- id: bsi_pfs.british_standard.0282
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '6380'
+    year: '1983'
+  representations:
+    human: BS 6380:1983
+    urn: urn:bsi:bs:6380:1983
+  style: v3
+- id: bsi_pfs.british_standard.0283
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '6402'
+    year: '1983'
+  representations:
+    human: BS 6402:1983
+    urn: urn:bsi:bs:6402:1983
+  style: v3
+- id: bsi_pfs.british_standard.0285
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '7079'
+    part: D1
+    year: '1993'
+  representations:
+    human: BS 7079-D1:1993
+    urn: urn:bsi:bs:7079:-D1:1993
+  style: v3
+- id: bsi_pfs.british_standard.0286
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '7307'
+    year: '1986'
+  representations:
+    human: BS 7307:1986
+    urn: urn:bsi:bs:7307:1986
+  style: v3
+- id: bsi_pfs.british_standard.0288
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '7722'
+    year: '2006'
+  representations:
+    human: BS 7722:2006
+    urn: urn:bsi:bs:7722:2006
+  style: v3
+- id: bsi_pfs.british_standard.0290
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '7870'
+    part: '2'
+  representations:
+    human: BS 7870-2
+    urn: urn:bsi:bs:7870:-2
+  style: v3
+- id: bsi_pfs.british_standard.0291
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '7895'
+    year: '1997'
+  representations:
+    human: BS 7895:1997
+    urn: urn:bsi:bs:7895:1997
+  style: v3
+- id: bsi_pfs.british_standard.0292
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '812'
+    part: '113'
+    year: '1990'
+  representations:
+    human: BS 812-113:1990
+    urn: urn:bsi:bs:812:-113:1990
+  style: v3
+- id: bsi_pfs.british_standard.0293
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '857'
+    year: '1967'
+  representations:
+    human: BS 857:1967
+    urn: urn:bsi:bs:857:1967
+  style: v3
+- id: bsi_pfs.british_standard.0294
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '88'
+    part: '2'
+    year: '1975'
+  representations:
+    human: BS 88-2:1975
+    urn: urn:bsi:bs:88:-2:1975
+  style: v3
+- id: bsi_pfs.british_standard.0295
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '88'
+    part: '4'
+    year: '1976'
+  representations:
+    human: BS 88-4:1976
+    urn: urn:bsi:bs:88:-4:1976
+  style: v3
+- id: bsi_pfs.british_standard.0296
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '88'
+    part: '5'
+    year: '1980'
+  representations:
+    human: BS 88-5:1980
+    urn: urn:bsi:bs:88:-5:1980
+  style: v3
+- id: bsi_pfs.british_standard.0297
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '888'
+    year: '1982'
+  representations:
+    human: BS 888:1982
+    urn: urn:bsi:bs:888:1982
+  style: v3
+- id: bsi_pfs.british_standard.0298
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '903'
+    part: A12
+    year: '1958'
+  representations:
+    human: BS 903-A12:1958
+    urn: urn:bsi:bs:903:-A12:1958
+  style: v3
+- id: bsi_pfs.british_standard.0299
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '903'
+    part: A15
+    year: '1958'
+  representations:
+    human: BS 903-A15:1958
+    urn: urn:bsi:bs:903:-A15:1958
+  style: v3
+- id: bsi_pfs.british_standard.0300
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '903'
+    part: A16
+    year: '1956'
+  representations:
+    human: BS 903-A16:1956
+    urn: urn:bsi:bs:903:-A16:1956
+  style: v3
+- id: bsi_pfs.british_standard.0301
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '903'
+    part: A17
+    year: '1960'
+  representations:
+    human: BS 903-A17:1960
+    urn: urn:bsi:bs:903:-A17:1960
+  style: v3
+- id: bsi_pfs.british_standard.0302
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '903'
+    part: A18
+    year: '1956'
+  representations:
+    human: BS 903-A18:1956
+    urn: urn:bsi:bs:903:-A18:1956
+  style: v3
+- id: bsi_pfs.british_standard.0303
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '903'
+    part: A1
+    year: '1956'
+  representations:
+    human: BS 903-A1:1956
+    urn: urn:bsi:bs:903:-A1:1956
+  style: v3
+- id: bsi_pfs.british_standard.0304
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '903'
+    part: A21
+    year: '1961'
+  representations:
+    human: BS 903-A21:1961
+    urn: urn:bsi:bs:903:-A21:1961
+  style: v3
+- id: bsi_pfs.british_standard.0305
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '903'
+    part: A24
+    year: '1964'
+  representations:
+    human: BS 903-A24:1964
+    urn: urn:bsi:bs:903:-A24:1964
+  style: v3
+- id: bsi_pfs.british_standard.0306
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '903'
+    part: A25
+    year: '1964'
+  representations:
+    human: BS 903-A25:1964
+    urn: urn:bsi:bs:903:-A25:1964
+  style: v3
+- id: bsi_pfs.british_standard.0307
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '903'
+    part: C1
+    year: '1956'
+  representations:
+    human: BS 903-C1:1956
+    urn: urn:bsi:bs:903:-C1:1956
+  style: v3
+- id: bsi_pfs.british_standard.0308
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '939'
+    year: '2007'
+  representations:
+    human: BS 939:2007
+    urn: urn:bsi:bs:939:2007
+  style: v3
+- id: bsi_pfs.british_standard.0309
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '9450'
+    year: '1975'
+  representations:
+    human: BS 9450:1975
+    urn: urn:bsi:bs:9450:1975
+  style: v3
+- id: bsi_pfs.british_standard.0310
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '9760'
+    year: '1977'
+  representations:
+    human: BS 9760:1977
+    urn: urn:bsi:bs:9760:1977
+  style: v3
+- id: bsi_pfs.british_standard.0311
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '9'
+    year: '1904'
+  representations:
+    human: BS 9:1904
+    urn: urn:bsi:bs:9:1904
+  style: v3
+- id: bsi_pfs.british_standard.0312
+  identifier:
+    _type: pubid:bsi:british-standard
+    number: '9'
+    year: '1909'
+  representations:
+    human: BS 9:1909
+    urn: urn:bsi:bs:9:1909
+  style: v3

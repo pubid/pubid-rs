@@ -1565,7 +1565,10 @@ fn try_foreign(flavor: &str, raw: &str) -> Result<crate::conformance::Identifier
 
 /// The CEN adopted European norm wrapping a parsed ISO/IEC identifier
 /// (the reference's `CenCenelec::Identifiers::AdoptedEuropeanNorm.new`).
-fn cen_adopted_european_norm(
+///
+/// `pub(crate)`: the compiled `bsi_pfs` twin routes the same EN-published
+/// ISO/IEC adoption through the same wrapper.
+pub(crate) fn cen_adopted_european_norm(
     parsed: &crate::conformance::Identifier,
 ) -> Result<crate::conformance::Identifier> {
     let hash = serde_json::json!({

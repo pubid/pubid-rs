@@ -188,6 +188,33 @@
       "urn": "urn:bsi:bs:2742"
     }
   ],
+  "bsi_pfs": [
+    {
+      "id": "bsi_pfs.adopted_european_norm.0315",
+      "input": "BS EN 1073-2:2002",
+      "urn": "urn:bsi:bs:1073:-2:2002"
+    },
+    {
+      "id": "bsi_pfs.adopted_european_norm.0316",
+      "input": "BS EN 111000:1993",
+      "urn": "urn:bsi:bs:111000:1993"
+    },
+    {
+      "id": "bsi_pfs.adopted_european_norm.0317",
+      "input": "BS EN 111001:1996",
+      "urn": "urn:bsi:bs:111001:1996"
+    },
+    {
+      "id": "bsi_pfs.adopted_european_norm.0318",
+      "input": "BS EN 112000:1997",
+      "urn": "urn:bsi:bs:112000:1997"
+    },
+    {
+      "id": "bsi_pfs.adopted_european_norm.0319",
+      "input": "BS EN 112001:1997",
+      "urn": "urn:bsi:bs:112001:1997"
+    }
+  ],
   "calconnect_pfs": [
     {
       "id": "calconnect_pfs.standard.0001",

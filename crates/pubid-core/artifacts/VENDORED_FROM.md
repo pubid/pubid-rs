@@ -90,8 +90,13 @@ Notes:
   byte-copied at the same `grammar_ref` (gated by its own
   `tests/calconnect_pfs` slice — the crate carries no coded `calconnect`,
   so this twin is the scheme's identity model).
-- `adobe` and the remaining two `_pfs` envelopes (`etsi_pfs`, `bsi_pfs`)
-  are vendored-only: no ported flavor and no conformance ground truth;
+- `bsi_pfs` is the next PFS-compiled twin (pubid/pubid-rs#50): the
+  compiler output of pubid-grammar's `definitions/bsi.pfs`, byte-copied
+  at the same `grammar_ref` (gated by its own `tests/bsi_pfs` slice —
+  the twin builds the coded `bsi` identity over its own flat bound map,
+  the designation tokens and the adopted-base dispatch).
+- `adobe` and the remaining `_pfs` envelope (`etsi_pfs`) are
+  vendored-only: no ported flavor and no conformance ground truth;
   carried for the drift gate.
 - `iec` is ported as the scoped surface (no corpus gate — its module
   tests carry the gate); the other slices are byte copies of testsuite
