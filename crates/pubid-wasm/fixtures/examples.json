@@ -259,6 +259,23 @@
       "urn": "urn:doi"
     }
   ],
+  "doi_pfs": [
+    {
+      "id": "doi_pfs.resource.0001",
+      "input": "doi:10.1000/182",
+      "urn": "urn:doi"
+    },
+    {
+      "id": "doi_pfs.resource.0002",
+      "input": "doi:10.1006/jmbi.1998.2354",
+      "urn": "urn:doi"
+    },
+    {
+      "id": "doi_pfs.resource.0003",
+      "input": "doi:10.6028/NIST.2022-04-15.001",
+      "urn": "urn:doi"
+    }
+  ],
   "ecma": [
     {
       "id": "ecma.memento.0001",

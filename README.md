@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Forty-one flavors are ported: `doi` (bootstrap), the
+Forty-three flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -365,13 +365,21 @@ their base (rebuilt from the artifact's flat `base_*` captures), the
 `(E/F)` language tail and the `(all parts)` wrapper; the `type` / `stage`
 / `typed_stage` components serialize with every nil or EMPTY field
 dropped, which is why the published International Standard's empty type
-segment stays in the URN — `urn:idf:117:2016:`).
+segment stays in the URN — `urn:idf:117:2016:`), and the PFS-compiled
+twin `doi_pfs` (pubid#50: the compiled alias of the `doi` scheme — its
+grammar is pubid-grammar's `definitions/doi.pfs` compiled into the
+vendored envelope, and the definition declares the scheme-canonical wire
+tag and URN namespace, so the twin parses through its own envelope and
+returns the coded `doi` identity; the compiled pattern captures the whole
+`10.` registrar face where the coded grammar captures the digits behind
+its literal, which is the only difference between them).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
 | flavor | gated cases | parsed | rejected (negatives) | rendered | hashes | urns | deserializes |
 | ------ | ----------: | -----: | -------------------: | -------: | -----: | ---: | -----------: |
 | doi    | 3           | 6      | 4                    | 6        | 3      | 3    | 3            |
+| doi_pfs| 3           | 6      | 4                    | 6        | 3      | 3    | 3            |
 | isbn   | 3           | 5      | 4                    | 5        | 3      | 3    | 3            |
 | iana   | 30          | 30     | 5                    | 30       | 30     | 30   | 30           |
 | oasis  | 45          | 45     | 0                    | 45       | 45     | 45   | 45           |
@@ -412,7 +420,7 @@ passes except the one api ledger row (below), nothing hidden:
 | astm   | 248         | 260    | 0                    | 260      | 248    | 248    | 248         |
 | tgpp  | 32          | 32     | 0                    | 32       | 32     | 32     | 32          |
 | idf   | 77          | 127    | 9                    | 127      | 77     | 77     | 77          |
-| **all**| **83,926**  | 94,101 | 213                  | 94,098   | 83,926 | 83,761 | 83,926      |
+| **all**| **83,929**  | 94,107 | 217                  | 94,104   | 83,929 | 83,764 | 83,929      |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -441,15 +449,20 @@ gated cases plus 5 `_negative.yaml` rows; the `sae` slice is clean with 15
 gated cases plus 3 negatives; the `tgpp` slice is clean with 32 gated
 cases and no negatives; the `idf` slice is clean with 77 gated cases (127
 parses incl. its 50 aliases) plus 9 `_negative.yaml` rows.
+The `doi_pfs` slice is the first PFS-compiled twin (pubid#50): clean (0
+known mismatches), 3 gated cases plus 4 `_negative.yaml` rows, and every
+row's hash / human / URN byte-identical with the coded `doi` slice's — the
+twin is the compiled alias of the same scheme, so it parses through its
+own envelope and returns the coded `doi` identity.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 41 corpus slices measure 83,926 gated cases; `iec` is ported
-without a corpus slice (the scoped port). `adobe` and the five `_pfs`
-envelopes (`doi_pfs`, `calconnect_pfs`, `cen_pfs`, `etsi_pfs`,
-`bsi_pfs`) carry no conformance ground truth, so their artifacts are
-vendored without ported flavors (the runner reports them as
-vendored-not-ported rather than gating on invented ground truth).
+The 42 corpus slices measure 83,929 gated cases; `iec` is ported
+without a corpus slice (the scoped port). `adobe` and the remaining four
+`_pfs` envelopes (`calconnect_pfs`, `cen_pfs`, `etsi_pfs`, `bsi_pfs`)
+carry no conformance ground truth yet, so their artifacts are vendored
+without ported flavors (the runner reports them as vendored-not-ported
+rather than gating on invented ground truth).
 
 CI additionally runs the conformance binary against a full clone of
 pubid-testsuite at the pinned ref, not just the vendored slices.
