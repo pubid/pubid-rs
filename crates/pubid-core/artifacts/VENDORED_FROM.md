@@ -73,7 +73,13 @@ the unchanged pin.
 
 Notes:
 
-- `adobe` and the five `_pfs` envelopes (`doi_pfs`, `calconnect_pfs`,
+- `doi_pfs` is the PFS-compiled twin of the coded `doi` flavor
+  (pubid/pubid-rs#50): its envelope is the compiler output of
+  pubid-grammar's `definitions/doi.pfs`, byte-copied at the same
+  `grammar_ref` (the twin's own `tests/doi_pfs` slice gates it — the
+  twin reuses the coded `doi` identity, so `to_hash`, the human and the
+  URN are the coded flavor's own bytes).
+- `adobe` and the remaining four `_pfs` envelopes (`calconnect_pfs`,
   `cen_pfs`, `etsi_pfs`, `bsi_pfs`) are vendored-only: no ported flavor
   and no conformance ground truth; carried for the drift gate.
 - `iec` is ported as the scoped surface (no corpus gate — its module

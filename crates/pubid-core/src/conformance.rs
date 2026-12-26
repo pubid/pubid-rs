@@ -501,6 +501,7 @@ macro_rules! flavor_impls {
 
 flavor_impls!(
     "doi" => DoiImpl, Doi, crate::doi::DoiIdentifier,
+    "doi_pfs" => DoiPfsImpl, Doi, crate::doi::DoiIdentifier, entry = crate::doi_pfs::parse_entry,
     "isbn" => IsbnImpl, Isbn, IsbnIdentifier,
     "iana" => IanaImpl, Iana, IanaIdentifier,
     "oasis" => OasisImpl, Oasis, OasisIdentifier,
@@ -691,6 +692,10 @@ macro_rules! vendored_corpora {
 
 vendored_corpora!(
     "doi" => [("resource.yaml", DOI_RESOURCE), ("_negative.yaml", DOI_NEGATIVE), ("_status.yaml", DOI_STATUS)],
+    "doi_pfs" => [
+        ("resource.yaml", DOI_PFS_RESOURCE), ("_negative.yaml", DOI_PFS_NEGATIVE),
+        ("_status.yaml", DOI_PFS_STATUS),
+    ],
     "isbn" => [("book.yaml", ISBN_BOOK), ("_negative.yaml", ISBN_NEGATIVE), ("_status.yaml", ISBN_STATUS)],
     "iana" => [("registry.yaml", IANA_REGISTRY), ("_negative.yaml", IANA_NEGATIVE), ("_status.yaml", IANA_STATUS)],
     "oasis" => [("standard.yaml", OASIS_STANDARD), ("_status.yaml", OASIS_STATUS)],

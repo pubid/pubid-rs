@@ -130,6 +130,8 @@ jobs:
           # every command once in text mode and once in JSON mode.
           cargo run -q -p pubid -- parse "doi:10.1000/182" --flavor doi
           cargo run -q -p pubid -- parse "doi:10.1000/182" --flavor doi --json
+          cargo run -q -p pubid -- parse "doi:10.1000/182" --flavor doi_pfs
+          cargo run -q -p pubid -- parse "DOI:10.6028/NIST.2022-04-15.001" --flavor doi_pfs --json
           cargo run -q -p pubid -- parse "ISBN 978-0-306-40615-7" --flavor isbn --json
           cargo run -q -p pubid -- parse "OGC 06-121r9" --flavor ogc
           cargo run -q -p pubid -- parse "draft-ietf-httpbis-messaging-19" --flavor ietf

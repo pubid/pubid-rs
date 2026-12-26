@@ -97,6 +97,15 @@ normalizations the corpus attests (the space-separated stage words
 `…/AMD 1:2023`; the glued `AMD1` → `AMD 1`; the dated all-parts form
 `IDF 146:2003 (all parts)` → `IDF 146 (all parts)`; exporter metadata,
 not corpus rows — the aliases ride on their class fixtures).
+The `doi_pfs` slice is the PFS-compiled-twin port (pubid/pubid-rs#50): a
+byte copy of `tests/doi_pfs/` (3 files — the single `resource.yaml` class
+fixture, `_negative.yaml`, `_status.yaml`) at the same ref — its
+`_status.yaml` is clean (0 known mismatches, 0 unabsorbed debt), so all 3
+gated rows and the 4 negatives gate. The twin is the coded `doi` scheme's
+compiled alias: every row's hash, human and URN is byte-identical with the
+coded `doi` slice's (the definition declares the scheme-canonical wire tag
+`pubid:doi:resource` and the scheme's URN namespace), so the port reuses the
+coded `doi` identity and adds no model of its own.
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -204,6 +213,10 @@ File sha256s at the pinned ref:
   - `_negative.yaml` sha256 0a14710dcc63dfc47200fdd7d7b10bfd2e039a8ec52e748cffc78820adeaa44c
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `resource.yaml` sha256 31d7941c4e1465fde00e1ab92469a9a222bce84a214bf35f59fb9ad766e97878
+- doi_pfs:
+  - `_negative.yaml` sha256 f98f16b6e263c3fe7bc0fc5d1ab0b6ab9c57c55ddc80262e2e0e35d895316750
+  - `_status.yaml` sha256 ee2181a50b0fb3634c7c7e4eb690c73c2b142d81b49bc124ce508fbddac97ac2
+  - `resource.yaml` sha256 78eb6633c2d3ef510e5247bf745f222e50eeb416439ea21a7c38b35ed9d1b80a
 - ecma:
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `memento.yaml` sha256 a4fbb12f195a199daa7fa6a2860fd0c7b88e80500ee85e75636e5aa5eb1c3a48

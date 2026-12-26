@@ -18,6 +18,10 @@
 //!   gem #772/#777) and `iec` (the consolidated-chain surface, the
 //!   `+AMD+COR` composition, gem pubid#788 — the full flavor port
 //!   follows)
+//! - the PFS-compiled twins: `doi_pfs` (pubid#50 — the compiled alias of
+//!   a coded scheme, parsing through its own envelope and returning the
+//!   coded flavor's identity, which the definition's scheme-canonical
+//!   wire tag and URN namespace make byte-identical)
 //! - `bound`: the shared bound-hash / canonical-hash readers
 //! - `conformance`: the corpus wire contract and the checker
 //! - `Pubid` / `materialize_from_schema`: the schema-driven
@@ -36,6 +40,7 @@ pub mod ccsds;
 pub mod cen_cenelec;
 pub mod conformance;
 pub mod doi;
+pub mod doi_pfs;
 pub mod ecma;
 pub mod error;
 pub mod etsi;
