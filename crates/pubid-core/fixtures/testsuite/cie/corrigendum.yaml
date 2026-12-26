@@ -1,0 +1,43 @@
+---
+- id: cie.corrigendum.0146
+  identifier:
+    _type: pubid:cie:corrigendum
+    number: '1'
+    base:
+      _type: pubid:cie:supplement
+      number: '1'
+      part: '4'
+      base:
+        _type: pubid:cie:standard
+        number: '198'
+        year: '2011'
+    year: '2013'
+  representations:
+    human: CIE 198-SP1.4:2011/Cor1:2013
+    urn: urn:cie:cie:2013:sep.current
+  style: v3
+- id: cie.corrigendum.0184
+  identifier:
+    _type: pubid:cie:corrigendum
+    number: '1'
+    base:
+      _type: pubid:cie:standard
+      number: '232'
+      year: '2019'
+    year: '2020'
+  representations:
+    human: CIE 232:2019/Cor1:2020
+    urn: urn:cie:cie:2020:sep.current
+  style: v3
+- id: cie.corrigendum.0204
+  identifier:
+    _type: pubid:cie:corrigendum
+    number: '1'
+    base:
+      _type: pubid:cie:standard
+      number: '249'
+      year: '2022'
+  representations:
+    human: CIE 249:2022-Cor1
+    urn: urn:cie:cie
+  style: v3

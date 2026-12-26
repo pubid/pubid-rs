@@ -170,6 +170,18 @@ re-ordered behind the amendment (`… (R2023)/A2:24` → `…/A2:24 (R2023)`);
 exporter metadata, not corpus rows — the aliases ride on their class
 fixtures).
 
+The `cie` slice is the port that followed: a byte copy of `tests/cie/`
+(12 files — the ten class fixtures `standard` (262 rows), `conference`
+(45), `joint_published` (23), `identical` (16), `proceedings` (11),
+`corrigendum` (3), `supplement` (3), `bundle` (1), `dual_published` (1),
+`tutorial_bundle` (1), `_status.yaml` (clean, 0 known mismatches) plus
+the exporter's `_normalization.yaml` metadata) at the same ref — its
+`_status.yaml` is clean and it carries no `_negative.yaml`, so all 366
+gated rows gate. The `_normalization.yaml` records the spelling
+normalizations the corpus attests (the `/E2007` → `/E:2007` language-year
+repair; exporter metadata, not corpus rows — the aliases ride on their
+class fixtures).
+
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
 clone of the testsuite at the pinned ref, and fails the build when any
@@ -323,6 +335,19 @@ File sha256s at the pinned ref:
   - `package.yaml` sha256 27c7e03774bcfbe1b0e776de3be52bf5bec1a38d06f95bf9c8d85c96280e2c73
   - `series.yaml` sha256 82c4a6e5b3e0034b9cef0a269e046710a8e30a5e761230a6fa0d6b97a4cb4ef6
   - `standard.yaml` sha256 1601ae8184290c86e7342e59f9d0381fce264c3596066a8de9246b840ad5b605
+- cie:
+  - `_normalization.yaml` sha256 eec38d68a860e2c50b56d9f6725a53a37c5d74ba08aeb72e6c7d7e070bfff5b5
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `bundle.yaml` sha256 6aad26a9bd7a4d1d67f4d80ef957922f88b972e5a578323cfee3b914dfaa1e1e
+  - `conference.yaml` sha256 65d83aa992011527df704ee91640cd4a7b8bc98ea9576f42be222b3438f2d16c
+  - `corrigendum.yaml` sha256 cbe6be9186e0970d68fbe549ecf3d4a5a0857cde021a4593b33d4742c78cc815
+  - `dual_published.yaml` sha256 f106e0bc4f8b8e7367a9effb106a771b0ac11d1e281e017b15eb39e96098daac
+  - `identical.yaml` sha256 82a36f4e05d98472c57b7391d29b031f0c8f38cdf169f81f816582d5199e406f
+  - `joint_published.yaml` sha256 1d11e695c78cb39ac7342619f28cd39f883dc3dd2422a01244c450695b84441f
+  - `proceedings.yaml` sha256 283bc37ddceb67b8610a69642d0c88a1c63cd57ba021bb26129a183fe39876f4
+  - `standard.yaml` sha256 0768c6a0579078738da1549a5fe5a5acc2da4a99fb6aa2c7eb0792e26e57606b
+  - `supplement.yaml` sha256 a7371101beab16421f8bd288a636264f6f93468bd507b63e4105f45e727797ac
+  - `tutorial_bundle.yaml` sha256 ebe7103a2f3a6d0592c6210f7e51bf8f4879cdd90027a8985f6eaf28d1195b66
 - doi:
   - `_negative.yaml` sha256 0a14710dcc63dfc47200fdd7d7b10bfd2e039a8ec52e748cffc78820adeaa44c
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f

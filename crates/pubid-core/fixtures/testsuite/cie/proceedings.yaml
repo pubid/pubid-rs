@@ -1,0 +1,100 @@
+---
+- id: cie.proceedings.0257
+  identifier:
+    _type: pubid:cie:proceedings
+    number: IP04
+    page: 10-16
+  representations:
+    human: CIE IP04 10-16
+    urn: urn:cie:cie
+  style: v3
+- id: cie.proceedings.0280
+  identifier:
+    _type: pubid:cie:proceedings
+    number: OP02
+    page: 1-5
+  representations:
+    human: CIE OP02 1-5
+    urn: urn:cie:cie
+  style: v3
+- id: cie.proceedings.0281
+  identifier:
+    _type: pubid:cie:proceedings
+    number: PO01
+    page: 404-407
+  representations:
+    human: CIE PO01 404-407
+    urn: urn:cie:cie
+  style: v3
+- id: cie.proceedings.0282
+  identifier:
+    _type: pubid:cie:proceedings
+    number: PP06
+    page: 265-270
+  representations:
+    human: CIE PP06 265-270
+    urn: urn:cie:cie
+  style: v3
+- id: cie.proceedings.0315
+  identifier:
+    _type: pubid:cie:proceedings
+    number: WP01
+    page: 1-6
+  representations:
+    human: CIE WP01 1-6
+    urn: urn:cie:cie
+  style: v3
+- id: cie.proceedings.0355
+  identifier:
+    _type: pubid:cie:proceedings
+    number: IP01
+    conference: '043'
+  representations:
+    human: CIE x043-IP01
+    urn: urn:cie:cie
+  style: v3
+- id: cie.proceedings.0356
+  identifier:
+    _type: pubid:cie:proceedings
+    number: OP01
+    conference: '043'
+  representations:
+    human: CIE x043-OP01
+    urn: urn:cie:cie
+  style: v3
+- id: cie.proceedings.0357
+  identifier:
+    _type: pubid:cie:proceedings
+    number: PO05
+    conference: '043'
+  representations:
+    human: CIE x043-PO05
+    urn: urn:cie:cie
+  style: v3
+- id: cie.proceedings.0358
+  identifier:
+    _type: pubid:cie:proceedings
+    number: PP12
+    conference: '043'
+  representations:
+    human: CIE x043-PP12
+    urn: urn:cie:cie
+  style: v3
+- id: cie.proceedings.0359
+  identifier:
+    _type: pubid:cie:proceedings
+    number: WP03
+    conference: '043'
+  representations:
+    human: CIE x043-WP03
+    urn: urn:cie:cie
+  style: v3
+- id: cie.proceedings.0364
+  identifier:
+    _type: pubid:cie:proceedings
+    number: P03
+    conference: '049'
+  representations:
+    human: CIE x049-P03
+    urn: urn:cie:cie
+  style: v3

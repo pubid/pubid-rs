@@ -99,6 +99,7 @@ vendored_artifacts!(
     "tgpp" => TGPP_ARTIFACT, tgpp_artifact,
     "idf" => IDF_ARTIFACT, idf_artifact,
     "csa" => CSA_ARTIFACT, csa_artifact,
+    "cie" => CIE_ARTIFACT, cie_artifact,
 );
 
 /// A flavor's artifact by name; `None` when the crate carries no
@@ -154,6 +155,7 @@ pub fn flavor_artifact(flavor: &str) -> Option<Result<&'static PargArtifact>> {
         "tgpp" => Some(tgpp_artifact()),
         "idf" => Some(idf_artifact()),
         "csa" => Some(csa_artifact()),
+        "cie" => Some(cie_artifact()),
         _ => None,
     }
 }

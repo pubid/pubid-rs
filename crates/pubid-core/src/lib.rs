@@ -50,6 +50,7 @@ pub mod calconnect_pfs;
 pub mod ccsds;
 pub mod cen_cenelec;
 pub mod cen_pfs;
+pub mod cie;
 pub mod conformance;
 pub mod csa;
 pub mod doi;
@@ -110,6 +111,7 @@ pub use bsi::{BsiIdentifier, BsiKind, BsiStage};
 pub use calconnect_pfs::CalconnectIdentifier;
 pub use ccsds::CcsdsIdentifier;
 pub use cen_cenelec::CenIdentifier;
+pub use cie::{CieIdentifier, CieKind, CieLanguage};
 pub use conformance::{
     doi_vendored, flavor_impl, implemented_flavors, vendored_corpus, AmcaImpl, ApiImpl, DoiImpl,
     FlavorCorpus, FlavorImpl, FlavorReport, IanaImpl, IetfImpl, IreImpl, IsbnImpl, NescImpl,

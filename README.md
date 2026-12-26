@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Forty-eight flavors are ported: `doi` (bootstrap), the
+Forty-nine flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -413,7 +413,17 @@ the year carries a format cluster the `exclude` resets as a whole
 (`year_format`, `year_prefix`, `original_year_4digit`, `french`), the
 reaffirmation's printed width decides the space before `(R…)`, and
 only the three single-document classes print a URN — the containers
-and adoption wrappers render none, exactly as the reference's).
+and adoption wrappers render none, exactly as the reference's), and
+the flavor-parity port `cie` (pubid#50: the ten-class CIE surface —
+the standards (`CIE 015:2018`, the `S`-prefixed `CIE S 017/E:2011`, the
+`D` series, the `DIS` draft stage), the joint publications, the dual
+published standards, the identical-to-ISO documents, the conferences and
+the proceedings papers, the tutorial bundles, the `-SPn` supplements, the
+`/CorN` corrigenda (the numbered slash face and the consolidated
+`CIE 249:2022-Cor1` dash face) and the comma-list bundles; `style` is the
+sole separator and era field (`current`/`legacy`/`slash`), the
+`language` component carries its four printed formats, and the builder
+narrows one attribute hash per class).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -466,7 +476,8 @@ passes except the one api ledger row (below), nothing hidden:
 | tgpp  | 32          | 32     | 0                    | 32       | 32     | 32     | 32          |
 | idf   | 77          | 127    | 9                    | 127      | 77     | 77     | 77          |
 | csa   | 830         | 898    | 80                   | 898      | 830    | 230    | 830         |
-| **all**| **110,730** | 120,993 | 362                 | 120,990  | 110,730 | 109,965 | 110,730    |
+| cie   | 366         | 366    | 0                    | 366      | 366    | 366    | 366         |
+| **all**| **111,096** | 121,359 | 362                 | 121,356  | 111,096 | 110,331 | 111,096    |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -497,6 +508,7 @@ cases and no negatives; the `idf` slice is clean with 77 gated cases (127
 parses incl. its 50 aliases) plus 9 `_negative.yaml` rows; the `csa`
 slice is clean with 830 gated cases (898 parses incl. its aliases) plus
 80 `_negative.yaml` rows.
+The `cie` slice is clean with 366 gated cases (no `_negative.yaml`).
 The `doi_pfs` slice is the first PFS-compiled twin (pubid#50): clean (0
 known mismatches), 3 gated cases plus 4 `_negative.yaml` rows, and every
 row's hash / human / URN byte-identical with the coded `doi` slice's — the
@@ -546,7 +558,7 @@ and the `ed.N` edition folds onto `version` + `is_edition`.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 47 corpus slices measure 110,730 gated cases; `iec` is ported
+The 48 corpus slices measure 111,096 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe`
 carries no conformance ground truth yet, so its artifact is vendored
 without a ported flavor (the runner reports it as vendored-not-ported

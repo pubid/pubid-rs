@@ -1,0 +1,9 @@
+---
+- id: cie.tutorial_bundle.0314
+  identifier:
+    _type: pubid:cie:tutorial-bundle
+    number: '1'
+  representations:
+    human: CIE Tutorials Bundle 1
+    urn: urn:cie:bundle:cie:tut-bundle.1
+  style: v3

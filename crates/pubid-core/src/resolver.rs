@@ -529,6 +529,9 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
                 || word.starts_with("CAN/CSA-")
                 || word.starts_with("CAN3-")
         }
+        // The CIE head (the gem's `Pubid::Cie::PREFIXES`, the sole
+        // publisher token; every CIE class prints it first).
+        "cie" => word == "CIE",
         _ => false,
     }
 }

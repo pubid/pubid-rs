@@ -177,6 +177,11 @@ pub enum Identifier {
     /// and international adoption wrappers, the packages, the bundles and
     /// the combined designations).
     Csa(crate::csa::CsaIdentifier),
+    /// A CIE identifier (the ten-class surface: the standards, the joint /
+    /// dual published documents, the identical documents, the conferences
+    /// and their proceedings papers, the tutorial bundles, the supplements,
+    /// the corrigenda and the comma-list bundles).
+    Cie(crate::cie::CieIdentifier),
 }
 
 impl Identifier {
@@ -227,6 +232,7 @@ impl Identifier {
             Identifier::Idf(id) => id.to_hash(),
             Identifier::Calconnect(id) => id.to_hash(),
             Identifier::Csa(id) => id.to_hash(),
+            Identifier::Cie(id) => id.to_hash(),
         }
     }
 
@@ -277,6 +283,7 @@ impl Identifier {
             Identifier::Idf(id) => id.to_human(),
             Identifier::Calconnect(id) => id.to_human(),
             Identifier::Csa(id) => id.to_human(),
+            Identifier::Cie(id) => id.to_human(),
         }
     }
 
@@ -327,6 +334,7 @@ impl Identifier {
             Identifier::Idf(id) => Some(id.to_urn()),
             Identifier::Calconnect(id) => Some(id.to_urn()),
             Identifier::Csa(id) => id.to_urn(),
+            Identifier::Cie(id) => Some(id.to_urn()),
         }
     }
 
@@ -451,6 +459,9 @@ impl Identifier {
             _ if kind.starts_with(crate::csa::KIND_PREFIX) => {
                 Ok(Identifier::Csa(crate::csa::CsaIdentifier::from_hash(hash)?))
             }
+            _ if kind.starts_with(crate::cie::KIND_PREFIX) => {
+                Ok(Identifier::Cie(crate::cie::CieIdentifier::from_hash(hash)?))
+            }
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -569,6 +580,7 @@ flavor_impls!(
     "tgpp" => TgppImpl, Tgpp, crate::tgpp::TgppIdentifier,
     "idf" => IdfImpl, Idf, crate::idf::IdfIdentifier,
     "csa" => CsaImpl, Csa, crate::csa::CsaIdentifier,
+    "cie" => CieImpl, Cie, crate::cie::CieIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -1105,6 +1117,19 @@ vendored_corpora!(
         ("package.yaml", CSA_PACKAGE),
         ("series.yaml", CSA_SERIES),
         ("standard.yaml", CSA_STANDARD),
+    ],
+    "cie" => [
+        ("_status.yaml", CIE_STATUS),
+        ("bundle.yaml", CIE_BUNDLE),
+        ("conference.yaml", CIE_CONFERENCE),
+        ("corrigendum.yaml", CIE_CORRIGENDUM),
+        ("dual_published.yaml", CIE_DUAL_PUBLISHED),
+        ("identical.yaml", CIE_IDENTICAL),
+        ("joint_published.yaml", CIE_JOINT_PUBLISHED),
+        ("proceedings.yaml", CIE_PROCEEDINGS),
+        ("standard.yaml", CIE_STANDARD),
+        ("supplement.yaml", CIE_SUPPLEMENT),
+        ("tutorial_bundle.yaml", CIE_TUTORIAL_BUNDLE),
     ],
 );
 
