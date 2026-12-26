@@ -1,0 +1,1599 @@
+---
+- id: idf.international_standard.0001
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '117'
+    year: '2016'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 117:2016
+    urn: 'urn:idf:117:2016:'
+  style: v3
+- id: idf.international_standard.0002
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '123'
+    stage_iteration: '2'
+    year: '2010'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 123.2:2010
+    urn: 'urn:idf:123:2010:iter-2:'
+  style: v3
+- id: idf.international_standard.0003
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '123'
+    year: '2020'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 123:2020
+    urn: 'urn:idf:123:2020:'
+  style: v3
+- id: idf.international_standard.0004
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '124'
+    part: '2'
+    subpart: '3'
+    year: '2005'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 124-2-3:2005
+    urn: 'urn:idf:124:-2:-3:2005:'
+  style: v3
+- id: idf.international_standard.0005
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '124'
+    part: '2'
+    year: '2005'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 124-2:2005
+    urn: 'urn:idf:124:-2:2005:'
+  style: v3
+- id: idf.international_standard.0006
+  identifier:
+    _type: pubid:idf:international-standard
+    number: 125A
+    year: '1988'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 125A:1988
+    urn: 'urn:idf:125A:1988:'
+  style: v3
+- id: idf.international_standard.0008
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '141'
+    part: '1'
+    year: '2018'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 141-1:2018
+    urn: 'urn:idf:141:-1:2018:'
+  style: v3
+- id: idf.international_standard.0010
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '146'
+    year: '2003'
+    languages:
+    - code: en
+    - code: fr
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 146:2003(en,fr)
+    urn: urn:idf:146:2003::en,fr
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF 146:2003(E/F)
+    style: v3
+- id: idf.international_standard.0014
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '148'
+    part: '1'
+    stage_iteration: '2'
+    year: '2008'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 148-1.2:2008
+    urn: 'urn:idf:148:-1:2008:iter-2:'
+  style: v3
+- id: idf.international_standard.0017
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '171'
+    year: '2017'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 171:2017
+    urn: 'urn:idf:171:2017:'
+  style: v3
+- id: idf.international_standard.0018
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '172'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 172
+    urn: 'urn:idf:172:'
+  style: v3
+- id: idf.international_standard.0019
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '193'
+    part: '3'
+    year: '2015'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 193-3:2015
+    urn: 'urn:idf:193:-3:2015:'
+  style: v3
+- id: idf.international_standard.0020
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '1'
+    year: '2010'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 1:2010
+    urn: 'urn:idf:1:2010:'
+  style: v3
+- id: idf.international_standard.0021
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '20'
+    part: '4'
+    year: '2016'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 20-4:2016
+    urn: 'urn:idf:20:-4:2016:'
+  style: v3
+- id: idf.international_standard.0022
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '259'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 259
+    urn: 'urn:idf:259:'
+  style: v3
+- id: idf.international_standard.0023
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '262'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 262
+    urn: 'urn:idf:262:'
+  style: v3
+- id: idf.international_standard.0024
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '263'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 263
+    urn: 'urn:idf:263:'
+  style: v3
+- id: idf.international_standard.0025
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '80'
+    part: '1'
+    year: '2001'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 80-1:2001
+    urn: 'urn:idf:80:-1:2001:'
+  style: v3
+- id: idf.international_standard.0026
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '87'
+    year: '2019'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 87:2019
+    urn: 'urn:idf:87:2019:'
+  style: v3
+- id: idf.international_standard.0027
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '99'
+    year: '2009'
+    publisher:
+      body: IDF
+    type:
+      name: International Standard
+      type_code: is
+    stage:
+      name: International Standard
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+    typed_stage:
+      name: International Standard
+      code: is
+      type_code: is
+      stage_code: published
+      abbr:
+      - ''
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF 99:2009
+    urn: 'urn:idf:99:2009:'
+  style: v3
+- id: idf.international_standard.0028
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '280'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Approved Work Item for International Standard
+      abbr: AWI
+      type_code: is
+    stage:
+      name: Approved Work Item for International Standard
+      stage_code: awi
+      harmonized_stages:
+      - '10.99'
+      - '20.00'
+      abbr: AWI
+    typed_stage:
+      name: Approved Work Item for International Standard
+      code: awiis
+      type_code: is
+      stage_code: awi
+      abbr:
+      - AWI
+      harmonized_stages:
+      - '10.99'
+      - '20.00'
+  representations:
+    human: IDF/AWI 280:2023
+    urn: urn:idf:280:2023:awi
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF AWI 280:2023
+    style: v3
+- id: idf.international_standard.0029
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '75'
+    year: '2024'
+    publisher:
+      body: IDF
+    type:
+      name: Approved Work Item for International Standard
+      abbr: AWI
+      type_code: is
+    stage:
+      name: Approved Work Item for International Standard
+      stage_code: awi
+      harmonized_stages:
+      - '10.99'
+      - '20.00'
+      abbr: AWI
+    typed_stage:
+      name: Approved Work Item for International Standard
+      code: awiis
+      type_code: is
+      stage_code: awi
+      abbr:
+      - AWI
+      harmonized_stages:
+      - '10.99'
+      - '20.00'
+  representations:
+    human: IDF/AWI 75:2024
+    urn: urn:idf:75:2024:awi
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF AWI 75:2024
+    style: v3
+- id: idf.international_standard.0033
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '123'
+    stage_iteration: '2'
+    publisher:
+      body: IDF
+    type:
+      name: Committee Draft for International Standard
+      abbr: CD
+      type_code: is
+    stage:
+      name: Committee Draft for International Standard
+      stage_code: cd
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+      abbr: CD
+    typed_stage:
+      name: Committee Draft for International Standard
+      code: cdis
+      type_code: is
+      stage_code: cd
+      abbr:
+      - CD
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+  representations:
+    human: IDF/CD 123.2
+    urn: urn:idf:123:iter-2:cd
+  style: v3
+- id: idf.international_standard.0034
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '123'
+    stage_iteration: '2'
+    year: '2010'
+    publisher:
+      body: IDF
+    type:
+      name: Committee Draft for International Standard
+      abbr: CD
+      type_code: is
+    stage:
+      name: Committee Draft for International Standard
+      stage_code: cd
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+      abbr: CD
+    typed_stage:
+      name: Committee Draft for International Standard
+      code: cdis
+      type_code: is
+      stage_code: cd
+      abbr:
+      - CD
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+  representations:
+    human: IDF/CD 123.2:2010
+    urn: urn:idf:123:2010:iter-2:cd
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF CD2 123:2010
+    style: v3
+- id: idf.international_standard.0035
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '190'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Committee Draft for International Standard
+      abbr: CD
+      type_code: is
+    stage:
+      name: Committee Draft for International Standard
+      stage_code: cd
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+      abbr: CD
+    typed_stage:
+      name: Committee Draft for International Standard
+      code: cdis
+      type_code: is
+      stage_code: cd
+      abbr:
+      - CD
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+  representations:
+    human: IDF/CD 190:2023
+    urn: urn:idf:190:2023:cd
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF CD 190:2023
+    style: v3
+- id: idf.international_standard.0036
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '95'
+    year: '2022'
+    publisher:
+      body: IDF
+    type:
+      name: Committee Draft for International Standard
+      abbr: CD
+      type_code: is
+    stage:
+      name: Committee Draft for International Standard
+      stage_code: cd
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+      abbr: CD
+    typed_stage:
+      name: Committee Draft for International Standard
+      code: cdis
+      type_code: is
+      stage_code: cd
+      abbr:
+      - CD
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+  representations:
+    human: IDF/CD 95:2022
+    urn: urn:idf:95:2022:cd
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF CD 95:2022
+    style: v3
+- id: idf.international_standard.0039
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '145'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Draft International Standard
+      abbr: DIS
+      type_code: is
+    stage:
+      name: Draft International Standard
+      stage_code: dis
+      harmonized_stages:
+      - '40.00'
+      - '40.20'
+      - '40.60'
+      - '40.92'
+      - '40.93'
+      - '40.98'
+      - '40.99'
+      abbr: DIS
+    typed_stage:
+      name: Draft International Standard
+      code: dis
+      type_code: is
+      stage_code: dis
+      abbr:
+      - DIS
+      - FPD
+      harmonized_stages:
+      - '40.00'
+      - '40.20'
+      - '40.60'
+      - '40.92'
+      - '40.93'
+      - '40.98'
+      - '40.99'
+  representations:
+    human: IDF/DIS 145:2023
+    urn: urn:idf:145:2023:dis
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF FPD 145:2023
+    style: v3
+- id: idf.international_standard.0040
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '160'
+    year: '2022'
+    publisher:
+      body: IDF
+    type:
+      name: Draft International Standard
+      abbr: DIS
+      type_code: is
+    stage:
+      name: Draft International Standard
+      stage_code: dis
+      harmonized_stages:
+      - '40.00'
+      - '40.20'
+      - '40.60'
+      - '40.92'
+      - '40.93'
+      - '40.98'
+      - '40.99'
+      abbr: DIS
+    typed_stage:
+      name: Draft International Standard
+      code: dis
+      type_code: is
+      stage_code: dis
+      abbr:
+      - DIS
+      - FPD
+      harmonized_stages:
+      - '40.00'
+      - '40.20'
+      - '40.60'
+      - '40.92'
+      - '40.93'
+      - '40.98'
+      - '40.99'
+  representations:
+    human: IDF/DIS 160:2022
+    urn: urn:idf:160:2022:dis
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF DIS 160:2022
+    style: v3
+- id: idf.international_standard.0043
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '130'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Final Committee Draft for International Standard
+      abbr: FCD
+      type_code: is
+    stage:
+      name: Final Committee Draft for International Standard
+      stage_code: fcd
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+      abbr: FCD
+    typed_stage:
+      name: Final Committee Draft for International Standard
+      code: fcdis
+      type_code: is
+      stage_code: fcd
+      abbr:
+      - FCD
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+  representations:
+    human: IDF/FCD 130:2023
+    urn: urn:idf:130:2023:fcd
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF FCD 130:2023
+    style: v3
+- id: idf.international_standard.0044
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '210'
+    year: '2024'
+    publisher:
+      body: IDF
+    type:
+      name: Final Committee Draft for International Standard
+      abbr: FCD
+      type_code: is
+    stage:
+      name: Final Committee Draft for International Standard
+      stage_code: fcd
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+      abbr: FCD
+    typed_stage:
+      name: Final Committee Draft for International Standard
+      code: fcdis
+      type_code: is
+      stage_code: fcd
+      abbr:
+      - FCD
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+  representations:
+    human: IDF/FCD 210:2024
+    urn: urn:idf:210:2024:fcd
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF FCD 210:2024
+    style: v3
+- id: idf.international_standard.0045
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '110'
+    year: '2022'
+    publisher:
+      body: IDF
+    type:
+      name: Final Draft International Standard
+      abbr: FDIS
+      type_code: is
+    stage:
+      name: Final Draft International Standard
+      stage_code: fdis
+      harmonized_stages:
+      - '50.00'
+      - '50.20'
+      - '50.60'
+      - '50.92'
+      - '50.98'
+      - '50.99'
+      abbr: FDIS
+    typed_stage:
+      name: Final Draft International Standard
+      code: fdis
+      type_code: is
+      stage_code: fdis
+      abbr:
+      - FDIS
+      harmonized_stages:
+      - '50.00'
+      - '50.20'
+      - '50.60'
+      - '50.92'
+      - '50.98'
+      - '50.99'
+  representations:
+    human: IDF/FDIS 110:2022
+    urn: urn:idf:110:2022:fdis
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF FDIS 110:2022
+    style: v3
+- id: idf.international_standard.0046
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '195'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Final Draft International Standard
+      abbr: FDIS
+      type_code: is
+    stage:
+      name: Final Draft International Standard
+      stage_code: fdis
+      harmonized_stages:
+      - '50.00'
+      - '50.20'
+      - '50.60'
+      - '50.92'
+      - '50.98'
+      - '50.99'
+      abbr: FDIS
+    typed_stage:
+      name: Final Draft International Standard
+      code: fdis
+      type_code: is
+      stage_code: fdis
+      abbr:
+      - FDIS
+      harmonized_stages:
+      - '50.00'
+      - '50.20'
+      - '50.60'
+      - '50.92'
+      - '50.98'
+      - '50.99'
+  representations:
+    human: IDF/FDIS 195:2023
+    urn: urn:idf:195:2023:fdis
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF FDIS 195:2023
+    style: v3
+- id: idf.international_standard.0049
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '180'
+    year: '2021'
+    publisher:
+      body: IDF
+    type:
+      name: New Work Item Proposal for International Standard
+      abbr: NP
+      type_code: is
+    stage:
+      name: New Work Item Proposal for International Standard
+      stage_code: np
+      harmonized_stages:
+      - '10.00'
+      - '10.20'
+      - '10.60'
+      - '10.92'
+      - '10.93'
+      - '10.98'
+      abbr: NP
+    typed_stage:
+      name: New Work Item Proposal for International Standard
+      code: isnp
+      type_code: is
+      stage_code: np
+      abbr:
+      - NP
+      - NWIP
+      harmonized_stages:
+      - '10.00'
+      - '10.20'
+      - '10.60'
+      - '10.92'
+      - '10.93'
+      - '10.98'
+  representations:
+    human: IDF/NP 180:2021
+    urn: urn:idf:180:2021:np
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF NWIP 180:2021
+    style: v3
+- id: idf.international_standard.0050
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '260'
+    year: '2022'
+    publisher:
+      body: IDF
+    type:
+      name: New Work Item Proposal for International Standard
+      abbr: NP
+      type_code: is
+    stage:
+      name: New Work Item Proposal for International Standard
+      stage_code: np
+      harmonized_stages:
+      - '10.00'
+      - '10.20'
+      - '10.60'
+      - '10.92'
+      - '10.93'
+      - '10.98'
+      abbr: NP
+    typed_stage:
+      name: New Work Item Proposal for International Standard
+      code: isnp
+      type_code: is
+      stage_code: np
+      abbr:
+      - NP
+      - NWIP
+      harmonized_stages:
+      - '10.00'
+      - '10.20'
+      - '10.60'
+      - '10.92'
+      - '10.93'
+      - '10.98'
+  representations:
+    human: IDF/NP 260:2022
+    urn: urn:idf:260:2022:np
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF NP 260:2022
+    style: v3
+- id: idf.international_standard.0055
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '100'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Proof International Standard
+      abbr: PRF
+      type_code: is
+    stage:
+      name: Proof International Standard
+      stage_code: prf
+      harmonized_stages:
+      - '60.00'
+      abbr: PRF
+    typed_stage:
+      name: Proof International Standard
+      code: prfis
+      type_code: is
+      stage_code: prf
+      abbr:
+      - PRF
+      - Fpr
+      harmonized_stages:
+      - '60.00'
+  representations:
+    human: IDF/PRF 100:2023
+    urn: urn:idf:100:2023:prf
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF PRF 100:2023
+    style: v3
+- id: idf.international_standard.0056
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '170'
+    year: '2024'
+    publisher:
+      body: IDF
+    type:
+      name: Proof International Standard
+      abbr: PRF
+      type_code: is
+    stage:
+      name: Proof International Standard
+      stage_code: prf
+      harmonized_stages:
+      - '60.00'
+      abbr: PRF
+    typed_stage:
+      name: Proof International Standard
+      code: prfis
+      type_code: is
+      stage_code: prf
+      abbr:
+      - PRF
+      - Fpr
+      harmonized_stages:
+      - '60.00'
+  representations:
+    human: IDF/PRF 170:2024
+    urn: urn:idf:170:2024:prf
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF Fpr 170:2024
+    style: v3
+- id: idf.international_standard.0059
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '150'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Proposed Work Item for International Standard
+      abbr: PWI
+      type_code: is
+    stage:
+      name: Proposed Work Item for International Standard
+      stage_code: pwi
+      harmonized_stages:
+      - '00.00'
+      - '00.20'
+      - '00.60'
+      - '00.92'
+      - '00.93'
+      - '00.98'
+      - '00.99'
+      abbr: PWI
+    typed_stage:
+      name: Proposed Work Item for International Standard
+      code: pwiis
+      type_code: is
+      stage_code: pwi
+      abbr:
+      - PWI
+      harmonized_stages:
+      - '00.00'
+      - '00.20'
+      - '00.60'
+      - '00.92'
+      - '00.93'
+      - '00.98'
+      - '00.99'
+  representations:
+    human: IDF/PWI 150:2023
+    urn: urn:idf:150:2023:pwi
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF PWI 150:2023
+    style: v3
+- id: idf.international_standard.0060
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '201'
+    year: '2024'
+    publisher:
+      body: IDF
+    type:
+      name: Proposed Work Item for International Standard
+      abbr: PWI
+      type_code: is
+    stage:
+      name: Proposed Work Item for International Standard
+      stage_code: pwi
+      harmonized_stages:
+      - '00.00'
+      - '00.20'
+      - '00.60'
+      - '00.92'
+      - '00.93'
+      - '00.98'
+      - '00.99'
+      abbr: PWI
+    typed_stage:
+      name: Proposed Work Item for International Standard
+      code: pwiis
+      type_code: is
+      stage_code: pwi
+      abbr:
+      - PWI
+      harmonized_stages:
+      - '00.00'
+      - '00.20'
+      - '00.60'
+      - '00.92'
+      - '00.93'
+      - '00.98'
+      - '00.99'
+  representations:
+    human: IDF/PWI 201:2024
+    urn: urn:idf:201:2024:pwi
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF PWI 201:2024
+    style: v3
+- id: idf.international_standard.0070
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '220'
+    year: '2022'
+    publisher:
+      body: IDF
+    type:
+      name: Working Draft for International Standard
+      abbr: WD
+      type_code: is
+    stage:
+      name: Working Draft for International Standard
+      stage_code: wd
+      harmonized_stages:
+      - '20.20'
+      - '20.60'
+      - '20.92'
+      - '20.93'
+      - '20.98'
+      - '20.99'
+      abbr: WD
+    typed_stage:
+      name: Working Draft for International Standard
+      code: wdis
+      type_code: is
+      stage_code: wd
+      abbr:
+      - WD
+      harmonized_stages:
+      - '20.20'
+      - '20.60'
+      - '20.92'
+      - '20.93'
+      - '20.98'
+      - '20.99'
+  representations:
+    human: IDF/WD 220:2022
+    urn: urn:idf:220:2022:wd
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF WD 220:2022
+    style: v3
+- id: idf.international_standard.0071
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '244'
+    publisher:
+      body: IDF
+    type:
+      name: Working Draft for International Standard
+      abbr: WD
+      type_code: is
+    stage:
+      name: Working Draft for International Standard
+      stage_code: wd
+      harmonized_stages:
+      - '20.20'
+      - '20.60'
+      - '20.92'
+      - '20.93'
+      - '20.98'
+      - '20.99'
+      abbr: WD
+    typed_stage:
+      name: Working Draft for International Standard
+      code: wdis
+      type_code: is
+      stage_code: wd
+      abbr:
+      - WD
+      harmonized_stages:
+      - '20.20'
+      - '20.60'
+      - '20.92'
+      - '20.93'
+      - '20.98'
+      - '20.99'
+  representations:
+    human: IDF/WD 244
+    urn: urn:idf:244:wd
+  style: v3
+- id: idf.international_standard.0072
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '88'
+    year: '2021'
+    publisher:
+      body: IDF
+    type:
+      name: Working Draft for International Standard
+      abbr: WD
+      type_code: is
+    stage:
+      name: Working Draft for International Standard
+      stage_code: wd
+      harmonized_stages:
+      - '20.20'
+      - '20.60'
+      - '20.92'
+      - '20.93'
+      - '20.98'
+      - '20.99'
+      abbr: WD
+    typed_stage:
+      name: Working Draft for International Standard
+      code: wdis
+      type_code: is
+      stage_code: wd
+      abbr:
+      - WD
+      harmonized_stages:
+      - '20.20'
+      - '20.60'
+      - '20.92'
+      - '20.93'
+      - '20.98'
+      - '20.99'
+  representations:
+    human: IDF/WD 88:2021
+    urn: urn:idf:88:2021:wd
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF WD 88:2021
+    style: v3
+- id: idf.international_standard.0075
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '60'
+    year: '2021'
+    publisher:
+      body: IDF
+    type:
+      name: Withdrawal Approved
+      abbr: WDA
+      type_code: is
+    stage:
+      name: Withdrawal Approved
+      stage_code: wda
+      harmonized_stages:
+      - '90.93'
+      abbr: WDA
+    typed_stage:
+      name: Withdrawal Approved
+      code: wda
+      type_code: is
+      stage_code: wda
+      abbr:
+      - WDA
+      harmonized_stages:
+      - '90.93'
+  representations:
+    human: IDF/WDA 60:2021
+    urn: urn:idf:60:2021:wda
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF WDA 60:2021
+    style: v3
+- id: idf.international_standard.0076
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '40'
+    year: '2019'
+    publisher:
+      body: IDF
+    type:
+      name: Withdrawal Archived
+      abbr: WDAR
+      type_code: is
+    stage:
+      name: Withdrawal Archived
+      stage_code: wdar
+      harmonized_stages:
+      - '95.99'
+      abbr: WDAR
+    typed_stage:
+      name: Withdrawal Archived
+      code: wdar
+      type_code: is
+      stage_code: wdar
+      abbr:
+      - WDAR
+      harmonized_stages:
+      - '95.99'
+  representations:
+    human: IDF/WDAR 40:2019
+    urn: urn:idf:40:2019:wdar
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF WDAR 40:2019
+    style: v3
+- id: idf.international_standard.0077
+  identifier:
+    _type: pubid:idf:international-standard
+    number: '50'
+    year: '2020'
+    publisher:
+      body: IDF
+    type:
+      name: Proposed for Withdrawal
+      abbr: WDR
+      type_code: is
+    stage:
+      name: Proposed for Withdrawal
+      stage_code: wdr
+      harmonized_stages:
+      - '90.92'
+      abbr: WDR
+    typed_stage:
+      name: Proposed for Withdrawal
+      code: wdr
+      type_code: is
+      stage_code: wdr
+      abbr:
+      - WDR
+      harmonized_stages:
+      - '90.92'
+  representations:
+    human: IDF/WDR 50:2020
+    urn: urn:idf:50:2020:wdr
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF WDR 50:2020
+    style: v3

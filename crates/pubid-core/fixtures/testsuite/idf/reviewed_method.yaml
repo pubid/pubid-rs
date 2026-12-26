@@ -1,0 +1,1003 @@
+---
+- id: idf.reviewed_method.0030
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '123'
+    year: '2020'
+    publisher:
+      body: IDF
+    type:
+      name: Approved Work Item for Reviewed Method
+      abbr: AWI RM
+      type_code: rm
+    stage:
+      name: Approved Work Item for Reviewed Method
+      stage_code: awi
+      harmonized_stages:
+      - '10.99'
+      - '20.00'
+      abbr: AWI RM
+    typed_stage:
+      name: Approved Work Item for Reviewed Method
+      code: awirm
+      type_code: rm
+      stage_code: awi
+      abbr:
+      - AWI RM
+      harmonized_stages:
+      - '10.99'
+      - '20.00'
+  representations:
+    human: IDF/AWI RM 123:2020
+    urn: urn:idf:123:2020:awirm
+  style: v3
+- id: idf.reviewed_method.0031
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '210'
+    year: '2024'
+    publisher:
+      body: IDF
+    type:
+      name: Approved Work Item for Reviewed Method
+      abbr: AWI RM
+      type_code: rm
+    stage:
+      name: Approved Work Item for Reviewed Method
+      stage_code: awi
+      harmonized_stages:
+      - '10.99'
+      - '20.00'
+      abbr: AWI RM
+    typed_stage:
+      name: Approved Work Item for Reviewed Method
+      code: awirm
+      type_code: rm
+      stage_code: awi
+      abbr:
+      - AWI RM
+      harmonized_stages:
+      - '10.99'
+      - '20.00'
+  representations:
+    human: IDF/AWI RM 210:2024
+    urn: urn:idf:210:2024:awirm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF AWI RM 210:2024
+    style: v3
+- id: idf.reviewed_method.0032
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '270'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Approved Work Item for Reviewed Method
+      abbr: AWI RM
+      type_code: rm
+    stage:
+      name: Approved Work Item for Reviewed Method
+      stage_code: awi
+      harmonized_stages:
+      - '10.99'
+      - '20.00'
+      abbr: AWI RM
+    typed_stage:
+      name: Approved Work Item for Reviewed Method
+      code: awirm
+      type_code: rm
+      stage_code: awi
+      abbr:
+      - AWI RM
+      harmonized_stages:
+      - '10.99'
+      - '20.00'
+  representations:
+    human: IDF/AWI RM 270:2023
+    urn: urn:idf:270:2023:awirm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF AWI RM 270:2023
+    style: v3
+- id: idf.reviewed_method.0037
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '185'
+    year: '2022'
+    publisher:
+      body: IDF
+    type:
+      name: Committee Draft Reviewed Method
+      abbr: CD RM
+      type_code: rm
+    stage:
+      name: Committee Draft Reviewed Method
+      stage_code: cd
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+      abbr: CD RM
+    typed_stage:
+      name: Committee Draft Reviewed Method
+      code: cdrm
+      type_code: rm
+      stage_code: cd
+      abbr:
+      - CD RM
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+  representations:
+    human: IDF/CD RM 185:2022
+    urn: urn:idf:185:2022:cdrm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF CD RM 185:2022
+    style: v3
+- id: idf.reviewed_method.0038
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '215'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Committee Draft Reviewed Method
+      abbr: CD RM
+      type_code: rm
+    stage:
+      name: Committee Draft Reviewed Method
+      stage_code: cd
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+      abbr: CD RM
+    typed_stage:
+      name: Committee Draft Reviewed Method
+      code: cdrm
+      type_code: rm
+      stage_code: cd
+      abbr:
+      - CD RM
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+  representations:
+    human: IDF/CD RM 215:2023
+    urn: urn:idf:215:2023:cdrm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF CD RM 215:2023
+    style: v3
+- id: idf.reviewed_method.0041
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '155'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Draft Reviewed Method
+      abbr: DRM
+      type_code: rm
+    stage:
+      name: Draft Reviewed Method
+      harmonized_stages:
+      - '40.00'
+      - '40.20'
+      - '40.60'
+      - '40.92'
+      - '40.93'
+      - '40.98'
+      - '40.99'
+      abbr: DRM
+    typed_stage:
+      name: Draft Reviewed Method
+      code: drm
+      type_code: rm
+      abbr:
+      - DRM
+      harmonized_stages:
+      - '40.00'
+      - '40.20'
+      - '40.60'
+      - '40.92'
+      - '40.93'
+      - '40.98'
+      - '40.99'
+  representations:
+    human: IDF/DRM 155:2023
+    urn: urn:idf:155:2023:drm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF DRM 155:2023
+    style: v3
+- id: idf.reviewed_method.0042
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '165'
+    year: '2022'
+    publisher:
+      body: IDF
+    type:
+      name: Draft Reviewed Method
+      abbr: DRM
+      type_code: rm
+    stage:
+      name: Draft Reviewed Method
+      harmonized_stages:
+      - '40.00'
+      - '40.20'
+      - '40.60'
+      - '40.92'
+      - '40.93'
+      - '40.98'
+      - '40.99'
+      abbr: DRM
+    typed_stage:
+      name: Draft Reviewed Method
+      code: drm
+      type_code: rm
+      abbr:
+      - DRM
+      harmonized_stages:
+      - '40.00'
+      - '40.20'
+      - '40.60'
+      - '40.92'
+      - '40.93'
+      - '40.98'
+      - '40.99'
+  representations:
+    human: IDF/DRM 165:2022
+    urn: urn:idf:165:2022:drm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF DRM 165:2022
+    style: v3
+- id: idf.reviewed_method.0047
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '135'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Final Draft Reviewed Method
+      abbr: FDRM
+      type_code: rm
+    stage:
+      name: Final Draft Reviewed Method
+      harmonized_stages:
+      - '50.00'
+      - '50.20'
+      - '50.60'
+      - '50.92'
+      - '50.98'
+      - '50.99'
+      abbr: FDRM
+    typed_stage:
+      name: Final Draft Reviewed Method
+      code: fdrm
+      type_code: rm
+      abbr:
+      - FDRM
+      harmonized_stages:
+      - '50.00'
+      - '50.20'
+      - '50.60'
+      - '50.92'
+      - '50.98'
+      - '50.99'
+  representations:
+    human: IDF/FDRM 135:2023
+    urn: urn:idf:135:2023:fdrm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF FDRM 135:2023
+    style: v3
+- id: idf.reviewed_method.0048
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '145'
+    year: '2022'
+    publisher:
+      body: IDF
+    type:
+      name: Final Draft Reviewed Method
+      abbr: FDRM
+      type_code: rm
+    stage:
+      name: Final Draft Reviewed Method
+      harmonized_stages:
+      - '50.00'
+      - '50.20'
+      - '50.60'
+      - '50.92'
+      - '50.98'
+      - '50.99'
+      abbr: FDRM
+    typed_stage:
+      name: Final Draft Reviewed Method
+      code: fdrm
+      type_code: rm
+      abbr:
+      - FDRM
+      harmonized_stages:
+      - '50.00'
+      - '50.20'
+      - '50.60'
+      - '50.92'
+      - '50.98'
+      - '50.99'
+  representations:
+    human: IDF/FDRM 145:2022
+    urn: urn:idf:145:2022:fdrm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF FDRM 145:2022
+    style: v3
+- id: idf.reviewed_method.0051
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '190'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: New Work Item Proposal for Reviewed Method
+      abbr: NP RM
+      type_code: rm
+    stage:
+      name: New Work Item Proposal for Reviewed Method
+      stage_code: np
+      harmonized_stages:
+      - '10.00'
+      - '10.20'
+      - '10.60'
+      - '10.92'
+      - '10.93'
+      - '10.98'
+      abbr: NP RM
+    typed_stage:
+      name: New Work Item Proposal for Reviewed Method
+      code: nprm
+      type_code: rm
+      stage_code: np
+      abbr:
+      - NP RM
+      harmonized_stages:
+      - '10.00'
+      - '10.20'
+      - '10.60'
+      - '10.92'
+      - '10.93'
+      - '10.98'
+  representations:
+    human: IDF/NP RM 190:2023
+    urn: urn:idf:190:2023:nprm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF NP RM 190:2023
+    style: v3
+- id: idf.reviewed_method.0052
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '260'
+    year: '2022'
+    publisher:
+      body: IDF
+    type:
+      name: New Work Item Proposal for Reviewed Method
+      abbr: NP RM
+      type_code: rm
+    stage:
+      name: New Work Item Proposal for Reviewed Method
+      stage_code: np
+      harmonized_stages:
+      - '10.00'
+      - '10.20'
+      - '10.60'
+      - '10.92'
+      - '10.93'
+      - '10.98'
+      abbr: NP RM
+    typed_stage:
+      name: New Work Item Proposal for Reviewed Method
+      code: nprm
+      type_code: rm
+      stage_code: np
+      abbr:
+      - NP RM
+      harmonized_stages:
+      - '10.00'
+      - '10.20'
+      - '10.60'
+      - '10.92'
+      - '10.93'
+      - '10.98'
+  representations:
+    human: IDF/NP RM 260:2022
+    urn: urn:idf:260:2022:nprm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF NP RM 260:2022
+    style: v3
+- id: idf.reviewed_method.0053
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '175'
+    year: '2024'
+    publisher:
+      body: IDF
+    type:
+      name: Proposed Draft Reviewed Method
+      abbr: PDRM
+      type_code: rm
+    stage:
+      name: Proposed Draft Reviewed Method
+      stage_code: cd
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+      abbr: PDRM
+    typed_stage:
+      name: Proposed Draft Reviewed Method
+      code: pdrm
+      type_code: rm
+      stage_code: cd
+      abbr:
+      - PDRM
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+  representations:
+    human: IDF/PDRM 175:2024
+    urn: urn:idf:175:2024:pdrm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF PDRM 175:2024
+    style: v3
+- id: idf.reviewed_method.0054
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '195'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Proposed Draft Reviewed Method
+      abbr: PDRM
+      type_code: rm
+    stage:
+      name: Proposed Draft Reviewed Method
+      stage_code: cd
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+      abbr: PDRM
+    typed_stage:
+      name: Proposed Draft Reviewed Method
+      code: pdrm
+      type_code: rm
+      stage_code: cd
+      abbr:
+      - PDRM
+      harmonized_stages:
+      - '30.00'
+      - '30.20'
+      - '30.60'
+      - '30.92'
+      - '30.93'
+      - '30.98'
+      - '30.99'
+  representations:
+    human: IDF/PDRM 195:2023
+    urn: urn:idf:195:2023:pdrm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF PDRM 195:2023
+    style: v3
+- id: idf.reviewed_method.0057
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '115'
+    year: '2024'
+    publisher:
+      body: IDF
+    type:
+      name: Proof Reviewed Method
+      abbr: PRF RM
+      type_code: rm
+    stage:
+      name: Proof Reviewed Method
+      stage_code: prf
+      harmonized_stages:
+      - '50.00'
+      - '50.20'
+      - '50.60'
+      - '50.92'
+      - '50.98'
+      - '50.99'
+      abbr: PRF RM
+    typed_stage:
+      name: Proof Reviewed Method
+      code: prfrm
+      type_code: rm
+      stage_code: prf
+      abbr:
+      - PRF RM
+      harmonized_stages:
+      - '50.00'
+      - '50.20'
+      - '50.60'
+      - '50.92'
+      - '50.98'
+      - '50.99'
+  representations:
+    human: IDF/PRF RM 115:2024
+    urn: urn:idf:115:2024:prfrm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF PRF RM 115:2024
+    style: v3
+- id: idf.reviewed_method.0058
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '125'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Proof Reviewed Method
+      abbr: PRF RM
+      type_code: rm
+    stage:
+      name: Proof Reviewed Method
+      stage_code: prf
+      harmonized_stages:
+      - '50.00'
+      - '50.20'
+      - '50.60'
+      - '50.92'
+      - '50.98'
+      - '50.99'
+      abbr: PRF RM
+    typed_stage:
+      name: Proof Reviewed Method
+      code: prfrm
+      type_code: rm
+      stage_code: prf
+      abbr:
+      - PRF RM
+      harmonized_stages:
+      - '50.00'
+      - '50.20'
+      - '50.60'
+      - '50.92'
+      - '50.98'
+      - '50.99'
+  representations:
+    human: IDF/PRF RM 125:2023
+    urn: urn:idf:125:2023:prfrm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF PRF RM 125:2023
+    style: v3
+- id: idf.reviewed_method.0061
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '220'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Proposed Work Item for Reviewed Method
+      abbr: PWI RM
+      type_code: rm
+    stage:
+      name: Proposed Work Item for Reviewed Method
+      stage_code: pwi
+      harmonized_stages:
+      - '00.00'
+      - '00.20'
+      - '00.60'
+      - '00.92'
+      - '00.93'
+      - '00.98'
+      - '00.99'
+      abbr: PWI RM
+    typed_stage:
+      name: Proposed Work Item for Reviewed Method
+      code: pwirm
+      type_code: rm
+      stage_code: pwi
+      abbr:
+      - PWI RM
+      harmonized_stages:
+      - '00.00'
+      - '00.20'
+      - '00.60'
+      - '00.92'
+      - '00.93'
+      - '00.98'
+      - '00.99'
+  representations:
+    human: IDF/PWI RM 220:2023
+    urn: urn:idf:220:2023:pwirm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF PWI RM 220:2023
+    style: v3
+- id: idf.reviewed_method.0062
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '240'
+    year: '2024'
+    publisher:
+      body: IDF
+    type:
+      name: Proposed Work Item for Reviewed Method
+      abbr: PWI RM
+      type_code: rm
+    stage:
+      name: Proposed Work Item for Reviewed Method
+      stage_code: pwi
+      harmonized_stages:
+      - '00.00'
+      - '00.20'
+      - '00.60'
+      - '00.92'
+      - '00.93'
+      - '00.98'
+      - '00.99'
+      abbr: PWI RM
+    typed_stage:
+      name: Proposed Work Item for Reviewed Method
+      code: pwirm
+      type_code: rm
+      stage_code: pwi
+      abbr:
+      - PWI RM
+      harmonized_stages:
+      - '00.00'
+      - '00.20'
+      - '00.60'
+      - '00.92'
+      - '00.93'
+      - '00.98'
+      - '00.99'
+  representations:
+    human: IDF/PWI RM 240:2024
+    urn: urn:idf:240:2024:pwirm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF PWI RM 240:2024
+    style: v3
+- id: idf.reviewed_method.0063
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '180'
+    year: '2018'
+    publisher:
+      body: IDF
+    type:
+      name: Published Reviewed Method
+      abbr: RM
+      type_code: rm
+    stage:
+      name: Published Reviewed Method
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: RM
+    typed_stage:
+      name: Published Reviewed Method
+      code: pubrm
+      type_code: rm
+      stage_code: published
+      abbr:
+      - RM
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF/RM 180:2018
+    urn: urn:idf:180:2018:rm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF RM 180:2018
+    style: v3
+- id: idf.reviewed_method.0064
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '200'
+    year: '2015'
+    publisher:
+      body: IDF
+    type:
+      name: Published Reviewed Method
+      abbr: RM
+      type_code: rm
+    stage:
+      name: Published Reviewed Method
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: RM
+    typed_stage:
+      name: Published Reviewed Method
+      code: pubrm
+      type_code: rm
+      stage_code: published
+      abbr:
+      - RM
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF/RM 200:2015
+    urn: urn:idf:200:2015:rm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF RM 200:2015
+    style: v3
+- id: idf.reviewed_method.0065
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '208'
+    publisher:
+      body: IDF
+    type:
+      name: Published Reviewed Method
+      abbr: RM
+      type_code: rm
+    stage:
+      name: Published Reviewed Method
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: RM
+    typed_stage:
+      name: Published Reviewed Method
+      code: pubrm
+      type_code: rm
+      stage_code: published
+      abbr:
+      - RM
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF/RM 208
+    urn: urn:idf:208:rm
+  style: v3
+- id: idf.reviewed_method.0066
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '233'
+    part: '1'
+    year: '2017'
+    publisher:
+      body: IDF
+    type:
+      name: Published Reviewed Method
+      abbr: RM
+      type_code: rm
+    stage:
+      name: Published Reviewed Method
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: RM
+    typed_stage:
+      name: Published Reviewed Method
+      code: pubrm
+      type_code: rm
+      stage_code: published
+      abbr:
+      - RM
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF/RM 233-1:2017
+    urn: urn:idf:233:-1:2017:rm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF RM 233-1:2017
+    style: v3
+- id: idf.reviewed_method.0067
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '254'
+    year: '2022'
+    publisher:
+      body: IDF
+    type:
+      name: Published Reviewed Method
+      abbr: RM
+      type_code: rm
+    stage:
+      name: Published Reviewed Method
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: RM
+    typed_stage:
+      name: Published Reviewed Method
+      code: pubrm
+      type_code: rm
+      stage_code: published
+      abbr:
+      - RM
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF/RM 254:2022
+    urn: urn:idf:254:2022:rm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF RM 254:2022
+    style: v3
+- id: idf.reviewed_method.0069
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '82'
+    year: '2004'
+    publisher:
+      body: IDF
+    type:
+      name: Published Reviewed Method
+      abbr: RM
+      type_code: rm
+    stage:
+      name: Published Reviewed Method
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: RM
+    typed_stage:
+      name: Published Reviewed Method
+      code: pubrm
+      type_code: rm
+      stage_code: published
+      abbr:
+      - RM
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: IDF/RM 82:2004
+    urn: urn:idf:82:2004:rm
+  style: v3
+- id: idf.reviewed_method.0073
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '205'
+    year: '2023'
+    publisher:
+      body: IDF
+    type:
+      name: Working Draft Reviewed Method
+      abbr: WD RM
+      type_code: rm
+    stage:
+      name: Working Draft Reviewed Method
+      stage_code: wd
+      harmonized_stages:
+      - '20.20'
+      - '20.60'
+      - '20.92'
+      - '20.93'
+      - '20.98'
+      - '20.99'
+      abbr: WD RM
+    typed_stage:
+      name: Working Draft Reviewed Method
+      code: wdrm
+      type_code: rm
+      stage_code: wd
+      abbr:
+      - WD RM
+      harmonized_stages:
+      - '20.20'
+      - '20.60'
+      - '20.92'
+      - '20.93'
+      - '20.98'
+      - '20.99'
+  representations:
+    human: IDF/WD RM 205:2023
+    urn: urn:idf:205:2023:wdrm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF WD RM 205:2023
+    style: v3
+- id: idf.reviewed_method.0074
+  identifier:
+    _type: pubid:idf:reviewed-method
+    number: '230'
+    year: '2022'
+    publisher:
+      body: IDF
+    type:
+      name: Working Draft Reviewed Method
+      abbr: WD RM
+      type_code: rm
+    stage:
+      name: Working Draft Reviewed Method
+      stage_code: wd
+      harmonized_stages:
+      - '20.20'
+      - '20.60'
+      - '20.92'
+      - '20.93'
+      - '20.98'
+      - '20.99'
+      abbr: WD RM
+    typed_stage:
+      name: Working Draft Reviewed Method
+      code: wdrm
+      type_code: rm
+      stage_code: wd
+      abbr:
+      - WD RM
+      harmonized_stages:
+      - '20.20'
+      - '20.60'
+      - '20.92'
+      - '20.93'
+      - '20.98'
+      - '20.99'
+  representations:
+    human: IDF/WD RM 230:2022
+    urn: urn:idf:230:2022:wdrm
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF WD RM 230:2022
+    style: v3

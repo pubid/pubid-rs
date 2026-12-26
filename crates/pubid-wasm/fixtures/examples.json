@@ -475,6 +475,33 @@
       "urn": "urn:iana:_6tisch"
     }
   ],
+  "idf": [
+    {
+      "id": "idf.all_parts.0009",
+      "input": "IDF 146 (all parts)",
+      "urn": "urn:idf:146:"
+    },
+    {
+      "id": "idf.amendment.0007",
+      "input": "IDF 140-1:2007/AMD 1:2012",
+      "urn": "urn:idf:140:-1:2007:amd:1:2012"
+    },
+    {
+      "id": "idf.amendment.0011",
+      "input": "IDF 146:2003/AMD 1.2:2023",
+      "urn": "urn:idf:146:2003:amd:1:iter-2:2023"
+    },
+    {
+      "id": "idf.amendment.0012",
+      "input": "IDF 146:2003/AMD 1:2023",
+      "urn": "urn:idf:146:2003:amd:1:2023"
+    },
+    {
+      "id": "idf.amendment.0013",
+      "input": "IDF 146:2003/AMD 1:2023(en)",
+      "urn": "urn:idf:146:2003:amd:1:2023:en"
+    }
+  ],
   "ieee": [
     {
       "id": "ieee.adopted_standard.0003",

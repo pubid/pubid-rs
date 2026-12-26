@@ -47,6 +47,7 @@ pub mod gost;
 pub mod graph;
 pub mod iala;
 pub mod iana;
+pub mod idf;
 pub mod iec;
 pub mod ieee;
 pub mod ieee_code;
@@ -111,6 +112,7 @@ pub use graph::{
 };
 pub use iala::{IalaIdentifier, IalaKind};
 pub use iana::IanaIdentifier;
+pub use idf::{IdfIdentifier, IdfKind, IdfTypedStage, TYPED_STAGES as IDF_TYPED_STAGES};
 pub use iec::{IecDocument, IecIdentifier, IecKind, IecSupplement};
 pub use ieee::{AdoptedIdentifier, IeeeIdentifier, IeeeKind, IeeeRelationship, IeeeTypedStage};
 pub use ietf::{IetfIdentifier, IetfKind};

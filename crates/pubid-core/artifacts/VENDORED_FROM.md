@@ -48,6 +48,7 @@ the unchanged pin.
 | iana | `4eed6e4bc7585958653ac12df6395099a30126e259b54a1c70f88e1ca5f4aed0` |
 | iec | `68259ffe3c5a7f781ac174c39980dfccf7fd287067a08a3e863fa955b0623e60` |
 | ietf | `ed459ebebc336daf1af9e1b9ae0f27f19c873ad00fe994165f9920d7de957825` |
+| idf | `f5a6b9e241c8a5fa278dbe0b0f8be09ebb384aaee0459bba308c544103e1856f` |
 | ieee | `82a7148686c2203c47781709f2243166f1e47fa20800b3219d1b997e8a9280ba` |
 | iho | `2f61c05dd5b009288f33c327dd119dc8f8f447d484d54f1ab233c572b940fddb` |
 | iso | `7b214a5b381a92e01ad43d89a0a47c4e156fee1165a0053c43f59d2462bac346` |
@@ -178,6 +179,16 @@ Notes:
   optional `3GPP ` prefix and the mistyped-separator guard on the release
   live in the grammar. (The Ruby module is `Pubid::Tgpp`; the `_type` and
   URN namespaces spell `3gpp`.)
+- `idf` is the flavor-parity port that followed (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/idf.json` at the same
+  `grammar_ref` snapshot (grammar main 1c8dc6ca — the envelope predates
+  the pin move and is unchanged by it). Its single `identifier` entry
+  binds the flat captures of the `lib/pubid/idf/parser.rb` PEG port
+  (`publisher`, `number_with_part`, `date`, `stage_iteration`,
+  `type_with_stage`, `languages`, `all_parts`) plus the supplement base
+  portion under `base_*` names (the bindings cannot nest), and it bakes
+  the two typed-stage tables the `alt from_table` rules read
+  (`idf_typed_stages`, `idf_typed_stages_supplements`).
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

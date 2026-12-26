@@ -509,6 +509,10 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         // `3GPP TS …` form; the bare document types TR / TS are
         // ambiguous — JIS uses them too — and are excluded).
         "tgpp" => word == "3GPP",
+        // The IDF head (the gem's `Pubid::Idf::PREFIXES`, the sole
+        // publisher token; the draft stages and the Reviewed Methods
+        // follow the `IDF/` slash and are excluded).
+        "idf" => word == "IDF",
         _ => false,
     }
 }

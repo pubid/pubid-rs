@@ -164,6 +164,10 @@ pub enum Identifier {
     /// hyphen parts, releases and versions). The testsuite directory is
     /// `tgpp`; the `_type` and URN namespaces spell `3gpp`.
     Tgpp(crate::tgpp::TgppIdentifier),
+    /// An IDF identifier (the five-class surface: the International
+    /// Standards, the Reviewed Methods, the amendments and corrigenda over
+    /// their base, and the all-parts wrapper).
+    Idf(crate::idf::IdfIdentifier),
 }
 
 impl Identifier {
@@ -211,6 +215,7 @@ impl Identifier {
             Identifier::Sae(id) => id.to_hash(),
             Identifier::Astm(id) => id.to_hash(),
             Identifier::Tgpp(id) => id.to_hash(),
+            Identifier::Idf(id) => id.to_hash(),
         }
     }
 
@@ -258,6 +263,7 @@ impl Identifier {
             Identifier::Sae(id) => id.to_human(),
             Identifier::Astm(id) => id.to_human(),
             Identifier::Tgpp(id) => id.to_human(),
+            Identifier::Idf(id) => id.to_human(),
         }
     }
 
@@ -305,6 +311,7 @@ impl Identifier {
             Identifier::Sae(id) => Some(id.to_urn()),
             Identifier::Astm(id) => Some(id.to_urn()),
             Identifier::Tgpp(id) => Some(id.to_urn()),
+            Identifier::Idf(id) => Some(id.to_urn()),
         }
     }
 
@@ -420,6 +427,9 @@ impl Identifier {
             _ if kind.starts_with(crate::tgpp::KIND_PREFIX) => Ok(Identifier::Tgpp(
                 crate::tgpp::TgppIdentifier::from_hash(hash)?,
             )),
+            _ if kind.starts_with(crate::idf::KIND_PREFIX) => {
+                Ok(Identifier::Idf(crate::idf::IdfIdentifier::from_hash(hash)?))
+            }
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -531,6 +541,7 @@ flavor_impls!(
     "sae" => SaeImpl, Sae, crate::sae::SaeIdentifier,
     "astm" => AstmImpl, Astm, crate::astm::AstmIdentifier,
     "tgpp" => TgppImpl, Tgpp, crate::tgpp::TgppIdentifier,
+    "idf" => IdfImpl, Idf, crate::idf::IdfIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -999,6 +1010,15 @@ vendored_corpora!(
         ("_status.yaml", TGPP_STATUS),
         ("technical_report.yaml", TGPP_TECHNICAL_REPORT),
         ("technical_specification.yaml", TGPP_TECHNICAL_SPECIFICATION),
+    ],
+    "idf" => [
+        ("_status.yaml", IDF_STATUS),
+        ("all_parts.yaml", IDF_ALL_PARTS),
+        ("amendment.yaml", IDF_AMENDMENT),
+        ("corrigendum.yaml", IDF_CORRIGENDUM),
+        ("international_standard.yaml", IDF_INTERNATIONAL_STANDARD),
+        ("reviewed_method.yaml", IDF_REVIEWED_METHOD),
+        ("_negative.yaml", IDF_NEGATIVE),
     ],
 );
 

@@ -1,0 +1,67 @@
+---
+- id: idf.debt.9fa0a86af78d
+  input: IDF
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', ''/'', ''AWI RM'', ''PRF RM'', ''PWI RM'', ''CD RM'',
+    ''NP RM'', ''WD RM'', ''FDIS'', ''FDRM'', ''NWIP'', ''PDRM'', ''WDAR'', ''AMD'',
+    ''AWI'', ''COR'', ''DIS'', ''DRM'', ''FCD'', ''FPD'', ''Fpr'', ''PR'
+- id: idf.debt.782d98f691b4
+  input: 'IDF 123:'
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''19'', ''20''] at line 1 char 9.'
+- id: idf.debt.a26f97cb3cf2
+  input: IDF/XYZ 123:2010
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['':'', '' '', ''/'', ''('', ''(all parts)''] at line 1 char 9.'
+- id: idf.debt.763652b0af5d
+  input: 123:2010
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''IDF''] at line 1 char 1.'
+- id: idf.debt.3a84435f6051
+  input: IDF 123:20
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x39]] at line 1 char 11.'
+- id: idf.debt.743e649cd75f
+  input: IDF 146:2003/AMD:2023
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', [\x30-\x39], [\x41-\x5a], [\x61-\x7a], [_]] at line 1
+    char 17.'
+- id: idf.debt.6641f71325fc
+  input: IDF 146:2003/
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', ''AMD'', ''COR''] at line 1 char 14.'
+- id: idf.debt.0c4e50efdf5c
+  input: IDF/E/F 146:2003
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', ''AMD'', ''COR''] at line 1 char 7.'
+- id: idf.debt.0a0d42738aea
+  input: IEC 146:2003
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''IDF''] at line 1 char 1.'

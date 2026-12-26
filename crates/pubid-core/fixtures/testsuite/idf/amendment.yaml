@@ -1,0 +1,322 @@
+---
+- id: idf.amendment.0007
+  identifier:
+    _type: pubid:idf:amendment
+    number: '1'
+    year: '2012'
+    type:
+      name: Amendment
+      abbr: AMD
+      type_code: amd
+    stage:
+      name: Amendment
+      stage_code: published
+      abbr: AMD
+    typed_stage:
+      name: Amendment
+      code: published
+      type_code: amd
+      stage_code: published
+      abbr:
+      - AMD
+      short_abbr: AMD
+      long_abbr: AMD
+    base:
+      _type: pubid:idf:international-standard
+      number: '140'
+      part: '1'
+      year: '2007'
+      publisher:
+        body: IDF
+      type:
+        name: International Standard
+        type_code: is
+      stage:
+        name: International Standard
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+      typed_stage:
+        name: International Standard
+        code: is
+        type_code: is
+        stage_code: published
+        abbr:
+        - ''
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+  representations:
+    human: IDF 140-1:2007/AMD 1:2012
+    urn: urn:idf:140:-1:2007:amd:1:2012
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF 140-1:2007 / AMD1:2012
+    style: v3
+- id: idf.amendment.0011
+  identifier:
+    _type: pubid:idf:amendment
+    number: '1'
+    stage_iteration: '2'
+    year: '2023'
+    type:
+      name: Amendment
+      abbr: AMD
+      type_code: amd
+    stage:
+      name: Amendment
+      stage_code: published
+      abbr: AMD
+    typed_stage:
+      name: Amendment
+      code: published
+      type_code: amd
+      stage_code: published
+      abbr:
+      - AMD
+      short_abbr: AMD
+      long_abbr: AMD
+    base:
+      _type: pubid:idf:international-standard
+      number: '146'
+      year: '2003'
+      publisher:
+        body: IDF
+      type:
+        name: International Standard
+        type_code: is
+      stage:
+        name: International Standard
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+      typed_stage:
+        name: International Standard
+        code: is
+        type_code: is
+        stage_code: published
+        abbr:
+        - ''
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+  representations:
+    human: IDF 146:2003/AMD 1.2:2023
+    urn: urn:idf:146:2003:amd:1:iter-2:2023
+  style: v3
+- id: idf.amendment.0012
+  identifier:
+    _type: pubid:idf:amendment
+    number: '1'
+    year: '2023'
+    type:
+      name: Amendment
+      abbr: AMD
+      type_code: amd
+    stage:
+      name: Amendment
+      stage_code: published
+      abbr: AMD
+    typed_stage:
+      name: Amendment
+      code: published
+      type_code: amd
+      stage_code: published
+      abbr:
+      - AMD
+      short_abbr: AMD
+      long_abbr: AMD
+    base:
+      _type: pubid:idf:international-standard
+      number: '146'
+      year: '2003'
+      publisher:
+        body: IDF
+      type:
+        name: International Standard
+        type_code: is
+      stage:
+        name: International Standard
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+      typed_stage:
+        name: International Standard
+        code: is
+        type_code: is
+        stage_code: published
+        abbr:
+        - ''
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+  representations:
+    human: IDF 146:2003/AMD 1:2023
+    urn: urn:idf:146:2003:amd:1:2023
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF 146:2003 / AMD 1:2023
+    style: v3
+- id: idf.amendment.0013
+  identifier:
+    _type: pubid:idf:amendment
+    number: '1'
+    year: '2023'
+    languages:
+    - code: en
+    type:
+      name: Amendment
+      abbr: AMD
+      type_code: amd
+    stage:
+      name: Amendment
+      stage_code: published
+      abbr: AMD
+    typed_stage:
+      name: Amendment
+      code: published
+      type_code: amd
+      stage_code: published
+      abbr:
+      - AMD
+      short_abbr: AMD
+      long_abbr: AMD
+    base:
+      _type: pubid:idf:international-standard
+      number: '146'
+      year: '2003'
+      publisher:
+        body: IDF
+      type:
+        name: International Standard
+        type_code: is
+      stage:
+        name: International Standard
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+      typed_stage:
+        name: International Standard
+        code: is
+        type_code: is
+        stage_code: published
+        abbr:
+        - ''
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+  representations:
+    human: IDF 146:2003/AMD 1:2023(en)
+    urn: urn:idf:146:2003:amd:1:2023:en
+  style: v3
+- id: idf.amendment.0016
+  identifier:
+    _type: pubid:idf:amendment
+    number: '1'
+    year: '2023'
+    type:
+      name: Amendment
+      abbr: AMD
+      type_code: amd
+    stage:
+      name: Amendment
+      stage_code: published
+      abbr: AMD
+    typed_stage:
+      name: Amendment
+      code: published
+      type_code: amd
+      stage_code: published
+      abbr:
+      - AMD
+      short_abbr: AMD
+      long_abbr: AMD
+    base:
+      _type: pubid:idf:international-standard
+      number: '150'
+      year: '1990'
+      publisher:
+        body: IDF
+      type:
+        name: International Standard
+        type_code: is
+      stage:
+        name: International Standard
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+      typed_stage:
+        name: International Standard
+        code: is
+        type_code: is
+        stage_code: published
+        abbr:
+        - ''
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+  representations:
+    human: IDF 150:1990/AMD 1:2023
+    urn: urn:idf:150:1990:amd:1:2023
+  style: v3
+- id: idf.amendment.0068
+  identifier:
+    _type: pubid:idf:amendment
+    number: '1'
+    year: '2023'
+    type:
+      name: Amendment
+      abbr: AMD
+      type_code: amd
+    stage:
+      name: Amendment
+      stage_code: published
+      abbr: AMD
+    typed_stage:
+      name: Amendment
+      code: published
+      type_code: amd
+      stage_code: published
+      abbr:
+      - AMD
+      short_abbr: AMD
+      long_abbr: AMD
+    base:
+      _type: pubid:idf:reviewed-method
+      number: '254'
+      year: '2022'
+      publisher:
+        body: IDF
+      type:
+        name: Published Reviewed Method
+        abbr: RM
+        type_code: rm
+      stage:
+        name: Published Reviewed Method
+        stage_code: published
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+        abbr: RM
+      typed_stage:
+        name: Published Reviewed Method
+        code: pubrm
+        type_code: rm
+        stage_code: published
+        abbr:
+        - RM
+        harmonized_stages:
+        - '60.00'
+        - '60.60'
+  representations:
+    human: IDF/RM 254:2022/AMD 1:2023
+    urn: urn:idf:254:2022:rm:amd:1:2023
+  style: v3
+  non_normalized_aliases:
+  - spelling: IDF RM 254:2022/AMD 1:2023
+    style: v3

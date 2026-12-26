@@ -1,0 +1,46 @@
+---
+- id: idf.neg.international_standard.0001
+  input: 'IDF 123:'
+  expect:
+    error:
+      code: unclassified
+- id: idf.neg.international_standard.0002
+  input: IDF 123:20
+  expect:
+    error:
+      code: unclassified
+- id: idf.neg.international_standard.0003
+  input: IDF 146:2003/AMD:2023
+  expect:
+    error:
+      code: unclassified
+- id: idf.neg.international_standard.0004
+  input: IDF 146:2003/
+  expect:
+    error:
+      code: unclassified
+- id: idf.neg.unknown.0001
+  input: IDF
+  expect:
+    error:
+      code: unclassified
+- id: idf.neg.unknown.0002
+  input: IDF/XYZ 123:2010
+  expect:
+    error:
+      code: unclassified
+- id: idf.neg.unknown.0003
+  input: 123:2010
+  expect:
+    error:
+      code: unclassified
+- id: idf.neg.unknown.0004
+  input: IDF/E/F 146:2003
+  expect:
+    error:
+      code: unclassified
+- id: idf.neg.unknown.0005
+  input: IEC 146:2003
+  expect:
+    error:
+      code: unclassified
