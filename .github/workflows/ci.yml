@@ -57,7 +57,7 @@ jobs:
             nesc ire ecma gb gost adobe plateau evs ccsds cen_cenelec nema \
             jis etsi doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs \
             eu arxiv ansi wmo iho iala iec iso itu ieee nist bsi asme jcgm omg \
-            sae astm tgpp idf csa cie bipm easc; do
+            sae astm tgpp idf csa cie bipm easc calconnect; do
             cmp "pubid-grammar/artifacts/$flavor.json" \
                 "crates/pubid-core/artifacts/$flavor.json"
           done
@@ -207,6 +207,8 @@ jobs:
           cargo run -q -p pubid -- parse "ПМГ 03-2025" --flavor easc
           cargo run -q -p pubid -- parse "РМГ 151-2025" --flavor easc --json
           cargo run -q -p pubid -- parse "ПМГ В 31-2001" --flavor easc
+          cargo run -q -p pubid -- parse "CC 11001:2024" --flavor calconnect
+          cargo run -q -p pubid -- parse "CC/WD 51017:2024-07-23" --flavor calconnect --json
           # The URN surface, both namespace classes.
           cargo run -q -p pubid -- urn "XEP 0004"
           cargo run -q -p pubid -- urn "IHO B-12 2.0.3"

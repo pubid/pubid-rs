@@ -33,6 +33,7 @@ the unchanged pin.
 | bipm | `1d05fe3efc55d796ccb929a0cadafa77679469a3152ab4cd0074d42b99e82f0c` |
 | bsi_pfs | `7663b22e3f164e290596d2dcc554c271121e537e46721b8be9806f233b2525d0` |
 | calconnect_pfs | `c7dc1a203d4012a43c001dba32b49858f9a9473063f497f94e503c697648c9a7` |
+| calconnect | `39dc5ab533aa941e6dd11885c0f6ad2f8eec71ec8312a99ff62bb8315615992e` |
 | ccsds | `b378059148e23ec1404e7143245f2cc775b8c6e5173c02b5fa367596a039b55a` |
 | cen_cenelec | `dbd03897f56d29f42632300dde0523b0468ef8013d65eff6c86380b629e074d9` |
 | cen_pfs | `b3bde572a8375fdec6122ab28db36cafdd431e17000a7ba9473372b29111443b` |
@@ -270,6 +271,15 @@ Notes:
   РМГ, or the Latin PMG / RMG), the optional defense `variant` (В / V)
   and `number` with its `year` — which the builder maps onto the two
   classes and the Latin canonical series.
+- `calconnect` is the coded port of the scheme whose compiled twin landed
+  first (pubid/pubid-rs#50): its envelope is a byte copy of
+  `artifacts/calconnect.json` at the same `grammar_ref` snapshot (grammar
+  main 1c8dc6ca — the envelope predates the pin move and is unchanged by
+  it). Its single `identifier` entry binds the flat captures the code reads
+  positionally (`number`, `series`, `year`, `month`, `day`, plus the `slash`
+  / `colon` separator tokens) into the SAME identity the twin
+  (`calconnect_pfs`) carries, so every row's hash / human / URN is
+  byte-identical between the two lanes.
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

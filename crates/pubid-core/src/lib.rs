@@ -47,6 +47,7 @@ pub mod bipm;
 pub mod bound;
 pub mod bsi;
 pub mod bsi_pfs;
+pub mod calconnect;
 pub mod calconnect_pfs;
 pub mod ccsds;
 pub mod cen_cenelec;
