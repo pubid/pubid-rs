@@ -515,6 +515,7 @@ flavor_impls!(
     "cen_pfs" => CenPfsImpl, CenCenelec, CenIdentifier, entry = crate::cen_pfs::parse_entry,
     "calconnect_pfs" => CalconnectPfsImpl, Calconnect, CalconnectIdentifier,
     "bsi_pfs" => BsiPfsImpl, Bsi, crate::bsi::BsiIdentifier, entry = crate::bsi_pfs::parse_entry,
+    "etsi_pfs" => EtsiPfsImpl, Etsi, crate::etsi::EtsiIdentifier, entry = crate::etsi_pfs::parse_entry,
     "isbn" => IsbnImpl, Isbn, IsbnIdentifier,
     "iana" => IanaImpl, Iana, IanaIdentifier,
     "oasis" => OasisImpl, Oasis, OasisIdentifier,
@@ -751,6 +752,12 @@ vendored_corpora!(
         ("technical_specification.yaml", BSI_PFS_TECHNICAL_SPECIFICATION),
         ("_negative.yaml", BSI_PFS_NEGATIVE),
         ("_status.yaml", BSI_PFS_STATUS),
+    ],
+    "etsi_pfs" => [
+        ("etsi_standard.yaml", ETSI_PFS_ETSI_STANDARD),
+        ("amendment.yaml", ETSI_PFS_AMENDMENT),
+        ("corrigendum.yaml", ETSI_PFS_CORRIGENDUM),
+        ("_status.yaml", ETSI_PFS_STATUS),
     ],
     "api" => [
         ("bulletin.yaml", API_BULLETIN),

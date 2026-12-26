@@ -95,9 +95,13 @@ Notes:
   at the same `grammar_ref` (gated by its own `tests/bsi_pfs` slice —
   the twin builds the coded `bsi` identity over its own flat bound map,
   the designation tokens and the adopted-base dispatch).
-- `adobe` and the remaining `_pfs` envelope (`etsi_pfs`) are
-  vendored-only: no ported flavor and no conformance ground truth;
-  carried for the drift gate.
+- `etsi_pfs` is the fifth and last PFS-compiled twin (pubid/pubid-rs#50):
+  the compiler output of pubid-grammar's `definitions/etsi.pfs`,
+  byte-copied at the same `grammar_ref` (gated by its own
+  `tests/etsi_pfs` slice — the twin builds the coded `etsi` identity
+  over the compiled bound map).
+- `adobe` is vendored-only: no ported flavor and no conformance ground
+  truth; carried for the drift gate.
 - `iec` is ported as the scoped surface (no corpus gate — its module
   tests carry the gate); the other slices are byte copies of testsuite
   main.

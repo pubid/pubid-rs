@@ -131,6 +131,18 @@ flavor, so this twin is the scheme's identity: the definition declares
 `pubid:calconnect:standard` and the `calconnect` URN namespace, and the
 model (the series, number and flat publication date) lives in
 `crates/pubid-core/src/calconnect_pfs.rs`.
+The `etsi_pfs` slice is the fifth and last PFS-compiled-twin port
+(pubid/pubid-rs#50): a byte copy of `tests/etsi_pfs/` (4 files — the
+`etsi_standard.yaml` class fixture (24,550 rows), `amendment.yaml` (119),
+`corrigendum.yaml` (49), `_status.yaml`) at the same ref — its
+`_status.yaml` is clean (`clean: true`, 0 known mismatches, 0 unabsorbed
+debt) and it carries no `_negative.yaml`, so all 24,718 gated rows count.
+Every row's hash, human and URN is byte-identical with a coded `etsi`
+row (the definition declares the scheme's `pubid:etsi:` wire tags and the
+`etsi` URN namespace), so the twin builds the coded `etsi` identity and
+reuses the coded renderers; only the bound wire map differs (the composed
+number face binds directly, the `supplement_kind` run binds the bare
+face `A` / `C`).
 The `bsi_pfs` slice is the fourth PFS-compiled-twin port (pubid/pubid-rs#50):
 a byte copy of `tests/bsi_pfs/` (14 files — the 10 class fixtures,
 `_negative.yaml` (48 rows), `_status.yaml`, plus the exporter's `_debt.yaml`
@@ -300,6 +312,11 @@ File sha256s at the pinned ref:
   - `amendment.yaml` sha256 0c63f2f2163cfeced4502e2efe9af78990b820ba22618a19ae649953f6f389e8
   - `corrigendum.yaml` sha256 bc891e0fa97dfce4d70dbdeff7392d9ab9425034379c4f09f90d8ade24ebaf4a
   - `etsi_standard.yaml` sha256 d36e47a4c7c478d60e1427d43414972c0d7f2e023ed787d75ab76833e7e49fcd
+- etsi_pfs:
+  - `_status.yaml` sha256 e404f68d9f6b5927f77dda0347fb71d3caa689b33f88e8f9478a11642fb2a271
+  - `amendment.yaml` sha256 de60359f0a42c19209cfb21493caa4b5c3844f801c1c34162a4e8fe4462ba5c3
+  - `corrigendum.yaml` sha256 5841b6b2c603f36071519beca24bb263a10176dac845f14c6629b891f6beb76d
+  - `etsi_standard.yaml` sha256 e04707394301a7b8abc741c7892056414be25a9923ee18b7bb0c94a7c76c4670
 - eu:
   - `_negative.yaml` sha256 c206bebcd161ddcc3b3b12045e2898e2e03ebf9317b78a1b61be92540f667d96
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
