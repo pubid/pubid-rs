@@ -1,0 +1,120 @@
+---
+- id: bipm.si_brochure.0009
+  identifier:
+    _type: pubid:bipm:si-brochure
+    number: 9e
+    edition: 9e
+  representations:
+    human: BIPM SI Brochure 9e
+    urn: 'urn:bipm:v1:bipm:si-brochure:9::'
+  style: v3
+- id: bipm.si_brochure.0010
+  identifier:
+    _type: pubid:bipm:si-brochure
+    number: 9e
+    edition: 9e
+    years: '2019'
+  representations:
+    human: BIPM SI Brochure 9e (2019)
+    urn: urn:bipm:v1:bipm:si-brochure:9::2019
+  style: v3
+  non_normalized_aliases:
+  - spelling: SI Brochure 9th edition (2019)
+    style: v3
+- id: bipm.si_brochure.0011
+  identifier:
+    _type: pubid:bipm:si-brochure
+    number: 9e
+    language: E
+    edition: 9e
+    years: '2019'
+  representations:
+    human: BIPM SI Brochure 9e (2019, E)
+    urn: urn:bipm:v1:bipm:si-brochure:9::2019
+  style: v3
+- id: bipm.si_brochure.0012
+  identifier:
+    _type: pubid:bipm:si-brochure
+    number: 9e
+    language: E
+    edition: 9e
+  representations:
+    human: BIPM SI Brochure 9e (E)
+    urn: 'urn:bipm:v1:bipm:si-brochure:9::'
+  style: v3
+- id: bipm.si_brochure.0013
+  identifier:
+    _type: pubid:bipm:si-brochure
+    number: 9e
+    edition: 9e
+    version: v3.01
+    years: 2019/2024
+  representations:
+    human: BIPM SI Brochure 9e v3.01 (2019/2024)
+    urn: urn:bipm:v1:bipm:si-brochure:9:3.01:2024
+  style: v3
+- id: bipm.si_brochure.0014
+  identifier:
+    _type: pubid:bipm:si-brochure
+    number: 9e
+    language: E
+    edition: 9e
+    version: v3.01
+    years: 2019/2024
+  representations:
+    human: BIPM SI Brochure 9e v3.01 (2019/2024, E)
+    urn: urn:bipm:v1:bipm:si-brochure:9:3.01:2024
+  style: v3
+- id: bipm.si_brochure.0015
+  identifier:
+    _type: pubid:bipm:si-brochure
+    number: Appendix 3
+    variant: Appendix 3
+  representations:
+    human: BIPM SI Brochure Appendix 3
+    urn: 'urn:bipm:v1:bipm:si-brochure:::'
+  style: v3
+- id: bipm.si_brochure.0016
+  identifier:
+    _type: pubid:bipm:si-brochure
+    number: Concise
+    variant: Concise
+  representations:
+    human: BIPM SI Brochure Concise
+    urn: 'urn:bipm:v1:bipm:si-brochure:::'
+  style: v3
+- id: bipm.si_brochure.0017
+  identifier:
+    _type: pubid:bipm:si-brochure
+    number: FAQ
+    variant: FAQ
+  representations:
+    human: BIPM SI Brochure FAQ
+    urn: 'urn:bipm:v1:bipm:si-brochure:::'
+  style: v3
+- id: bipm.si_brochure.0018
+  identifier:
+    _type: pubid:bipm:si-brochure
+    number: 9e
+    language: F
+    edition: 9e
+    years: '2024'
+  representations:
+    human: BIPM SI Brochure sur le SI 9e (2024, F)
+    urn: urn:bipm:v1:bipm:si-brochure:9::2024
+  style: v3
+- id: bipm.si_brochure.0019
+  identifier:
+    _type: pubid:bipm:si-brochure
+    number: 9e
+    language: F
+    edition: 9e
+    version: v3.01
+    years: 2019/2024
+  representations:
+    human: BIPM SI Brochure sur le SI 9e v3.01 (2019/2024, F)
+    urn: urn:bipm:v1:bipm:si-brochure:9:3.01:2024
+  style: v3
+  non_normalized_aliases:
+  - spelling: Brochure sur le SI 9e v3.01 (2019/2024, F)
+    style: v3

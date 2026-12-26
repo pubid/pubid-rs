@@ -182,6 +182,13 @@ normalizations the corpus attests (the `/E2007` → `/E:2007` language-year
 repair; exporter metadata, not corpus rows — the aliases ride on their
 class fixtures).
 
+The `bipm` slice is the port that followed: a byte copy of `tests/bipm/`
+(8 files — the six class fixtures `committee_document` (36 rows),
+`mep` (24), `meeting` (15), `guide` (12), `si_brochure` (11),
+`metrologia_article` (9), `_negative.yaml` (5 rows), `_status.yaml`
+(clean, 0 known mismatches)) at the same ref — 107 gated rows, every one
+gates.
+
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
 clone of the testsuite at the pinned ref, and fails the build when any
@@ -261,6 +268,15 @@ File sha256s at the pinned ref:
   - `technical_specification.yaml` sha256 73f22aa3b43c309d0b7d44ad602ae28be16b7dd6b328e16ccf1cd3bd18551589
   - `test_method.yaml` sha256 b06a7ec4133183e1bd3db916605757ec5f99231731d7edd50273a8146cb5f709
   - `value_added_publication.yaml` sha256 a274d904f5b3a96b8a717f6933ecec892aa7e376d55547e75f7a0577a3a283fb
+- bipm:
+  - `_negative.yaml` sha256 37cf5ab258130666be94ca74830e68309c8139d3d907320443c94c187babb063
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `committee_document.yaml` sha256 fc91ca27b2ddb0fb23be035c21ee88c22206c8d3fd94fda29ae407eca3273bd9
+  - `guide.yaml` sha256 021b4bfdf5de3d2976a647be0cb38d5cda1333e0f3d56d93e25a32d158d3f533
+  - `meeting.yaml` sha256 75f4427f109924cf23857b48729f429f60c7f698548ead23fa4fa44a7d043f36
+  - `mep.yaml` sha256 3e9ed2f35468fdb2c19c8aeb343e8d6e2474fbd9e724a98f8ae209fa215d72b7
+  - `metrologia_article.yaml` sha256 97db3329d6e22c07a85bd2b4b784b9887f2af2679f29cbfdc2c12981db83d8d9
+  - `si_brochure.yaml` sha256 cda52c647a94af19d0e741f8d58af0a24542d9ebf0fe2f10c5168a1a2ffc0a1f
 - bsi_pfs:
   - `_debt.yaml` sha256 889f8f7becd9cd380cb92a74083e1db1d51a01b7f9f445d404f1c15f9b1caec1
   - `_negative.yaml` sha256 d9a9381c7ce1c9a524f064435f4cfd8ee5028e71c1c451278a8cfa6fe1599b7d

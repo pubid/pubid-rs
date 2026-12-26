@@ -161,6 +161,33 @@
       "urn": "urn:astm:std:11-S1"
     }
   ],
+  "bipm": [
+    {
+      "id": "bipm.committee_document.0001",
+      "input": "Action JCRB/10-1 (2003)",
+      "urn": "urn:bipm:v1:jcrb:action:10-1:2003"
+    },
+    {
+      "id": "bipm.committee_document.0042",
+      "input": "CCEM REC 1 (2005)",
+      "urn": "urn:bipm:v1:ccem:recommendation:1:2005"
+    },
+    {
+      "id": "bipm.committee_document.0043",
+      "input": "CCEM REC 1 (2005, F)",
+      "urn": "urn:bipm:v1:ccem:recommendation:1:2005"
+    },
+    {
+      "id": "bipm.committee_document.0045",
+      "input": "CCL Recommendation 1",
+      "urn": "urn:bipm:v1:ccl:recommendation:1"
+    },
+    {
+      "id": "bipm.committee_document.0046",
+      "input": "CCL Recommendation 1 (2001)",
+      "urn": "urn:bipm:v1:ccl:recommendation:1:2001"
+    }
+  ],
   "bsi": [
     {
       "id": "bsi.addendum_document.0115",

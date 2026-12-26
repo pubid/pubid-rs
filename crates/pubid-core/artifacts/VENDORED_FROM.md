@@ -30,6 +30,7 @@ the unchanged pin.
 | astm | `cfd60fea03d606f98df6be40847a09ca4c5f7d193d2421cec27c563442545311` |
 | arxiv | `4141a4489eff22ed82e64c46ab3d7b444fa694c75e53b622c6ee7b428ca20c31` |
 | bsi | `1e8e1377dfe8bea4cfe234e2ae5b523ab3889cad84ea3889834e92f5e7f55cd3` |
+| bipm | `1d05fe3efc55d796ccb929a0cadafa77679469a3152ab4cd0074d42b99e82f0c` |
 | bsi_pfs | `7663b22e3f164e290596d2dcc554c271121e537e46721b8be9806f233b2525d0` |
 | calconnect_pfs | `c7dc1a203d4012a43c001dba32b49858f9a9473063f497f94e503c697648c9a7` |
 | ccsds | `b378059148e23ec1404e7143245f2cc775b8c6e5173c02b5fa367596a039b55a` |
@@ -248,6 +249,18 @@ Notes:
   `iec_identifier`, `supplement_number`, `cor_number`, `bundle_number`,
   `bundle_items`) — over which the flavor layer runs the reference's
   builder (one attribute hash narrowed per class).
+- `bipm` is the flavor-parity port that followed (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/bipm.json` at the same
+  `grammar_ref` snapshot (grammar main 1c8dc6ca — the envelope predates
+  the pin move and is unchanged by it). Its single `identifier` entry
+  binds one branch per parse shape — `committee_short`,
+  `committee_prefixed`, `committee_long_en`, `committee_bare`,
+  `committee_long_fr`, `meeting_en`, `meeting_fr`, `metrologia`,
+  `si_brochure`, `si_brochure_variant`, `si_brochure_section`,
+  `si_brochure_ordinal_edition`, `si_brochure_bare_edition`, `mep`,
+  `guide` — whose nested node carries the leaf captures; the builder
+  dispatches on which key arrived and the pre-parse `update_codes` fold
+  (`CIPM/2005-06(REV)` → `CIPM 2005-06`) stays in the flavor module.
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

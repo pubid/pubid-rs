@@ -532,6 +532,31 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         // The CIE head (the gem's `Pubid::Cie::PREFIXES`, the sole
         // publisher token; every CIE class prints it first).
         "cie" => word == "CIE",
+        // The BIPM heads (the gem's `Pubid::Bipm::PREFIXES`): the publisher
+        // token, the journal, the two SI-family series tokens that lead a
+        // reference on their own (`SI Brochure …`, `SI MEP …`) and the 13
+        // committee acronyms.
+        "bipm" => {
+            matches!(
+                word,
+                "BIPM"
+                    | "METROLOGIA"
+                    | "CIPM"
+                    | "CGPM"
+                    | "JCRB"
+                    | "CCTF"
+                    | "CCQM"
+                    | "CCT"
+                    | "CCL"
+                    | "CCAUV"
+                    | "CCU"
+                    | "CCM"
+                    | "CCEM"
+                    | "CCPR"
+                    | "CCRI"
+            ) || upper.starts_with("SI BROCHURE")
+                || upper.starts_with("SI MEP")
+        }
         _ => false,
     }
 }
