@@ -56,6 +56,7 @@ pub mod conformance;
 pub mod csa;
 pub mod doi;
 pub mod doi_pfs;
+pub mod easc;
 pub mod ecma;
 pub mod error;
 pub mod etsi;
@@ -120,6 +121,7 @@ pub use conformance::{
     OasisImpl, OgcImpl, Outcome, Tally, UnImpl, W3cImpl, XsfImpl, VENDORED_CORPORA,
 };
 pub use doi::DoiIdentifier;
+pub use easc::{EascIdentifier, EascKind};
 pub use ecma::{EcmaIdentifier, EcmaKind};
 pub use error::{Error, Result};
 pub use etsi::EtsiIdentifier;

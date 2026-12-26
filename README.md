@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Fifty flavors are ported: `doi` (bootstrap), the
+Fifty-one flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -433,7 +433,13 @@ the year ranges, the French `sur le SI` phrase and the derived products),
 the mises en pratique and the Consultative-Committee guides; the `year` is
 an integer, `form` defaults to `short` so the canonical hash drops it, and
 the URNs are the guide-of-record's `v1` faces — the MEP and the guide
-carry none).
+carry none), and the flavor-parity port `easc` (pubid#50: the two
+EASC interstate classes — the `ПМГ` rules and the `РМГ` recommendations, `<series>
+[В ]<number>[-<year>]`; both scripts parse (the Latin `PMG` / `RMG` / `V`
+transliterations too) while the canonical render is always Cyrillic, the
+`В` defense variant is stored as the Latin `V`, the two- or four-digit
+year may sit behind an ASCII hyphen or a Russian typographic dash, and the
+URN is `urn:easc:<series>[:<variant>]:<number>[:<year>]`).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -488,7 +494,8 @@ passes except the one api ledger row (below), nothing hidden:
 | csa   | 830         | 898    | 80                   | 898      | 830    | 230    | 830         |
 | cie   | 366         | 366    | 0                    | 366      | 366    | 366    | 366         |
 | bipm  | 107         | 112    | 5                    | 112      | 107    | 71     | 107         |
-| **all**| **111,203** | 121,466 | 367                 | 121,463  | 111,203 | 110,402 | 111,203    |
+| easc  | 167         | 167    | 0                    | 167      | 167    | 167    | 167         |
+| **all**| **111,370** | 121,633 | 367                 | 121,630  | 111,370 | 110,569 | 111,370    |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -521,6 +528,7 @@ slice is clean with 830 gated cases (898 parses incl. its aliases) plus
 80 `_negative.yaml` rows.
 The `cie` slice is clean with 366 gated cases (no `_negative.yaml`).
 The `bipm` slice is clean with 107 gated cases plus 5 `_negative.yaml` rows.
+The `easc` slice is clean with 167 gated cases (no `_negative.yaml`).
 The `doi_pfs` slice is the first PFS-compiled twin (pubid#50): clean (0
 known mismatches), 3 gated cases plus 4 `_negative.yaml` rows, and every
 row's hash / human / URN byte-identical with the coded `doi` slice's — the
@@ -570,7 +578,7 @@ and the `ed.N` edition folds onto `version` + `is_edition`.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 49 corpus slices measure 111,203 gated cases; `iec` is ported
+The 50 corpus slices measure 111,370 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe`
 carries no conformance ground truth yet, so its artifact is vendored
 without a ported flavor (the runner reports it as vendored-not-ported
