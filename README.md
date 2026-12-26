@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Forty-four flavors are ported: `doi` (bootstrap), the
+Forty-five flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -383,7 +383,12 @@ type-position and publisher-position tokens select the class, the
 folds into the
 amendment/corrigendum wrapper or the consolidated edition, and the
 adopted-base dispatch carries the ENV switch, the glued edition face and
-the implicit IEC adoption)),
+the implicit IEC adoption)), and the PFS-compiled twin `calconnect_pfs`
+(pubid#50: the compiled CalConnect scheme — the crate carries no coded
+`calconnect`, so the twin is the scheme's identity; `CC 11001:2024`, the
+`CC/DIR` series faces, `CC/WD 51017:2024-07-23`, the flat
+`year`/`month`/`day` date columns, the human's month+day-conditional
+calendar tail and the `urn:calconnect:` URN).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -392,6 +397,7 @@ passes except the one api ledger row (below), nothing hidden:
 | doi    | 3           | 6      | 4                    | 6        | 3      | 3    | 3            |
 | doi_pfs| 3           | 6      | 4                    | 6        | 3      | 3    | 3            |
 | cen_pfs| 200         | 200    | 9                    | 200      | 200    | 200  | 200          |
+| calconnect_pfs| 189    | 189    | 8                    | 189      | 189    | 189  | 189          |
 | isbn   | 3           | 5      | 4                    | 5        | 3      | 3    | 3            |
 | iana   | 30          | 30     | 5                    | 30       | 30     | 30   | 30           |
 | oasis  | 45          | 45     | 0                    | 45       | 45     | 45   | 45           |
@@ -432,7 +438,7 @@ passes except the one api ledger row (below), nothing hidden:
 | astm   | 248         | 260    | 0                    | 260      | 248    | 248    | 248         |
 | tgpp  | 32          | 32     | 0                    | 32       | 32     | 32     | 32          |
 | idf   | 77          | 127    | 9                    | 127      | 77     | 77     | 77          |
-| **all**| **84,129**  | 94,307 | 226                  | 94,304   | 84,129 | 83,964 | 84,129      |
+| **all**| **84,318**  | 94,496 | 234                  | 94,493   | 84,318 | 84,153 | 84,318      |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -473,12 +479,21 @@ with a coded `cen_cenelec` row, so the twin builds the coded `cen_cenelec`
 identity (the flat `part`/`part_separator` bound map, the declared
 type/stage tokens, the `supplement_kind` run, the adopted-base dispatch)
 and reuses the coded renderers.
+The `calconnect_pfs` slice is the third PFS-compiled twin (pubid#50): clean
+(0 known mismatches), the single `standard.yaml` class fixture (189 gated
+cases) plus 8 `_negative.yaml` rows. The crate carries no coded
+`calconnect` flavor, so this twin IS the scheme's identity: the definition
+declares `pubid:calconnect:standard` and the `calconnect` URN namespace,
+and the model (the series, the number and the flat publication date — the
+human prints the calendar tail only when both month and day are present,
+the URN joins the date group with `-`) lives in
+`crates/pubid-core/src/calconnect_pfs.rs`.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 43 corpus slices measure 84,129 gated cases; `iec` is ported
-without a corpus slice (the scoped port). `adobe` and the remaining three
-`_pfs` envelopes (`calconnect_pfs`, `etsi_pfs`, `bsi_pfs`)
+The 44 corpus slices measure 84,318 gated cases; `iec` is ported
+without a corpus slice (the scoped port). `adobe` and the remaining two
+`_pfs` envelopes (`etsi_pfs`, `bsi_pfs`)
 carry no conformance ground truth yet, so their artifacts are vendored
 without ported flavors (the runner reports them as vendored-not-ported
 rather than gating on invented ground truth).

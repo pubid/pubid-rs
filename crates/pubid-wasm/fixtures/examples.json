@@ -188,6 +188,33 @@
       "urn": "urn:bsi:bs:2742"
     }
   ],
+  "calconnect_pfs": [
+    {
+      "id": "calconnect_pfs.standard.0001",
+      "input": "CC 11001:2024",
+      "urn": "urn:calconnect:11001:2024"
+    },
+    {
+      "id": "calconnect_pfs.standard.0002",
+      "input": "CC 18011",
+      "urn": "urn:calconnect:18011"
+    },
+    {
+      "id": "calconnect_pfs.standard.0003",
+      "input": "CC 18011:2018",
+      "urn": "urn:calconnect:18011:2018"
+    },
+    {
+      "id": "calconnect_pfs.standard.0004",
+      "input": "CC 18012:2018",
+      "urn": "urn:calconnect:18012:2018"
+    },
+    {
+      "id": "calconnect_pfs.standard.0005",
+      "input": "CC 51008:2024",
+      "urn": "urn:calconnect:51008:2024"
+    }
+  ],
   "ccsds": [
     {
       "id": "ccsds.base.0001",

@@ -121,6 +121,16 @@ differ (flat `part`/`part_separator`, the declared type/stage tokens, the
 `supplement_kind` run, the adopted-base dispatch). The `_debt.yaml`
 records the 18 unabsorbed rows of the coded parent's inventory — the
 fail-closed rejection ledger, not corpus rows.
+The `calconnect_pfs` slice is the next PFS-compiled-twin port
+(pubid/pubid-rs#50): a byte copy of `tests/calconnect_pfs/` (3 files — the
+single `standard.yaml` class fixture, `_negative.yaml` (8 rows),
+`_status.yaml`) at the same ref — its `_status.yaml` is clean
+(`clean: true`, 0 known mismatches, 0 unabsorbed debt), so all 189 gated
+rows and the 8 negatives gate. The crate carries no coded `calconnect`
+flavor, so this twin is the scheme's identity: the definition declares
+`pubid:calconnect:standard` and the `calconnect` URN namespace, and the
+model (the series, number and flat publication date) lives in
+`crates/pubid-core/src/calconnect_pfs.rs`.
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -201,6 +211,10 @@ File sha256s at the pinned ref:
   - `technical_specification.yaml` sha256 73f22aa3b43c309d0b7d44ad602ae28be16b7dd6b328e16ccf1cd3bd18551589
   - `test_method.yaml` sha256 b06a7ec4133183e1bd3db916605757ec5f99231731d7edd50273a8146cb5f709
   - `value_added_publication.yaml` sha256 a274d904f5b3a96b8a717f6933ecec892aa7e376d55547e75f7a0577a3a283fb
+- calconnect_pfs:
+  - `_negative.yaml` sha256 330c3026827de133eeefc5e48dbac8aab8a6f43ff78656998027049f12f59917
+  - `_status.yaml` sha256 42e3ca0e9b8bbea57c9f2688c8afa375949f958eec83f45930bf033dc59aed6e
+  - `standard.yaml` sha256 9874a8bcd746cd9479de19028e6931076face8657e20830494f4319725c857ae
 - ccsds:
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `base.yaml` sha256 d209866cb1a21f6ad408a14017deda6d5c1ca33cf87c3d5b51201d907692ab0f

@@ -32,10 +32,10 @@ use crate::plateau::PlateauKind;
 pub use crate::wmo::WmoKind;
 pub use crate::{
     AmcaIdentifier, AnsiIdentifier, ApiIdentifier, ArxivIdentifier, AsmeIdentifier, AstmIdentifier,
-    CcsdsIdentifier, CenIdentifier, EcmaIdentifier, EtsiIdentifier, EuIdentifier, EvsIdentifier,
-    GbIdentifier, GostIdentifier, IanaIdentifier, IeeeIdentifier, IetfIdentifier, IreIdentifier,
-    IsbnIdentifier, JisIdentifier, NescIdentifier, OasisIdentifier, OgcIdentifier,
-    PlateauIdentifier, UnIdentifier, W3cIdentifier, WmoIdentifier, XsfIdentifier,
+    CalconnectIdentifier, CcsdsIdentifier, CenIdentifier, EcmaIdentifier, EtsiIdentifier,
+    EuIdentifier, EvsIdentifier, GbIdentifier, GostIdentifier, IanaIdentifier, IeeeIdentifier,
+    IetfIdentifier, IreIdentifier, IsbnIdentifier, JisIdentifier, NescIdentifier, OasisIdentifier,
+    OgcIdentifier, PlateauIdentifier, UnIdentifier, W3cIdentifier, WmoIdentifier, XsfIdentifier,
 };
 
 // ---------------------------------------------------------------------------
@@ -168,6 +168,10 @@ pub enum Identifier {
     /// Standards, the Reviewed Methods, the amendments and corrigenda over
     /// their base, and the all-parts wrapper).
     Idf(crate::idf::IdfIdentifier),
+    /// A CalConnect identifier (the single `pubid:calconnect:standard`
+    /// class: the series, number and flat publication date). The testsuite
+    /// directory is `calconnect_pfs`; the `_type` spells the scheme.
+    Calconnect(crate::calconnect_pfs::CalconnectIdentifier),
 }
 
 impl Identifier {
@@ -216,6 +220,7 @@ impl Identifier {
             Identifier::Astm(id) => id.to_hash(),
             Identifier::Tgpp(id) => id.to_hash(),
             Identifier::Idf(id) => id.to_hash(),
+            Identifier::Calconnect(id) => id.to_hash(),
         }
     }
 
@@ -264,6 +269,7 @@ impl Identifier {
             Identifier::Astm(id) => id.to_human(),
             Identifier::Tgpp(id) => id.to_human(),
             Identifier::Idf(id) => id.to_human(),
+            Identifier::Calconnect(id) => id.to_human(),
         }
     }
 
@@ -312,6 +318,7 @@ impl Identifier {
             Identifier::Astm(id) => Some(id.to_urn()),
             Identifier::Tgpp(id) => Some(id.to_urn()),
             Identifier::Idf(id) => Some(id.to_urn()),
+            Identifier::Calconnect(id) => Some(id.to_urn()),
         }
     }
 
@@ -430,6 +437,9 @@ impl Identifier {
             _ if kind.starts_with(crate::idf::KIND_PREFIX) => {
                 Ok(Identifier::Idf(crate::idf::IdfIdentifier::from_hash(hash)?))
             }
+            crate::calconnect_pfs::CalconnectIdentifier::TYPE => Ok(Identifier::Calconnect(
+                crate::calconnect_pfs::CalconnectIdentifier::from_hash(hash)?,
+            )),
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -503,6 +513,7 @@ flavor_impls!(
     "doi" => DoiImpl, Doi, crate::doi::DoiIdentifier,
     "doi_pfs" => DoiPfsImpl, Doi, crate::doi::DoiIdentifier, entry = crate::doi_pfs::parse_entry,
     "cen_pfs" => CenPfsImpl, CenCenelec, CenIdentifier, entry = crate::cen_pfs::parse_entry,
+    "calconnect_pfs" => CalconnectPfsImpl, Calconnect, CalconnectIdentifier,
     "isbn" => IsbnImpl, Isbn, IsbnIdentifier,
     "iana" => IanaImpl, Iana, IanaIdentifier,
     "oasis" => OasisImpl, Oasis, OasisIdentifier,
@@ -720,6 +731,11 @@ vendored_corpora!(
         ("superseded_recommendation.yaml", W3C_SUPERSEDED_RECOMMENDATION),
         ("working_draft.yaml", W3C_WORKING_DRAFT),
         ("_status.yaml", W3C_STATUS),
+    ],
+    "calconnect_pfs" => [
+        ("standard.yaml", CALCONNECT_PFS_STANDARD),
+        ("_negative.yaml", CALCONNECT_PFS_NEGATIVE),
+        ("_status.yaml", CALCONNECT_PFS_STATUS),
     ],
     "api" => [
         ("bulletin.yaml", API_BULLETIN),

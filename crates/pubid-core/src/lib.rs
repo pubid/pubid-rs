@@ -21,9 +21,11 @@
 //! - the PFS-compiled twins: `doi_pfs` (pubid#50 — the compiled alias of
 //!   a coded scheme, parsing through its own envelope and returning the
 //!   coded flavor's identity, which the definition's scheme-canonical
-//!   wire tag and URN namespace make byte-identical) and `cen_pfs` (the
+//!   wire tag and URN namespace make byte-identical), `cen_pfs` (the
 //!   same scheme alias over the CEN/CENELEC identity, with its own
-//!   builder for the compiled bound map)
+//!   builder for the compiled bound map) and `calconnect_pfs` (the
+//!   compiled CalConnect scheme — the crate carries no coded
+//!   `calconnect`, so the twin is the scheme's identity)
 //! - `bound`: the shared bound-hash / canonical-hash readers
 //! - `conformance`: the corpus wire contract and the checker
 //! - `Pubid` / `materialize_from_schema`: the schema-driven
@@ -38,6 +40,7 @@ pub mod asme;
 pub mod astm;
 pub mod bound;
 pub mod bsi;
+pub mod calconnect_pfs;
 pub mod ccsds;
 pub mod cen_cenelec;
 pub mod cen_pfs;
@@ -96,6 +99,7 @@ pub use arxiv::ArxivIdentifier;
 pub use asme::AsmeIdentifier;
 pub use astm::{AstmIdentifier, AstmKind};
 pub use bsi::{BsiIdentifier, BsiKind, BsiStage};
+pub use calconnect_pfs::CalconnectIdentifier;
 pub use ccsds::CcsdsIdentifier;
 pub use cen_cenelec::CenIdentifier;
 pub use conformance::{
