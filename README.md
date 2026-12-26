@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Forty-six flavors are ported: `doi` (bootstrap), the
+Forty-seven flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -396,7 +396,12 @@ the lead token's owning flavor (the `EN ISO …` / `EN IEC …` faces strip
 `EN` and parse ISO / IEC directly, wrapped in the CEN adopted European
 norm), the glued `ED` face lifts onto the wrapper, and the
 `supplement_kind` run is the consolidated edition or the standalone
-amendment).
+amendment), and the PFS-compiled twin `etsi_pfs` (pubid#50: the compiled
+ETSI alias — the largest corpus a compiled flavor is bracketed against
+(24,718 rows): the composed number face binds directly, the
+`supplement_kind` run binds the bare face `A` / `C` and folds
+last-wraps-first over the base standard, and the `ed.N` edition folds
+onto `version` + `is_edition`).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -407,6 +412,7 @@ passes except the one api ledger row (below), nothing hidden:
 | cen_pfs| 200         | 200    | 9                    | 200      | 200    | 200  | 200          |
 | calconnect_pfs| 189    | 189    | 8                    | 189      | 189    | 189  | 189          |
 | bsi_pfs| 864         | 881    | 48                   | 881      | 864    | 864  | 864          |
+| etsi_pfs| 24,718     | 24,718 | 0                    | 24,718   | 24,718 | 24,718| 24,718      |
 | isbn   | 3           | 5      | 4                    | 5        | 3      | 3    | 3            |
 | iana   | 30          | 30     | 5                    | 30       | 30     | 30   | 30           |
 | oasis  | 45          | 45     | 0                    | 45       | 45     | 45   | 45           |
@@ -447,7 +453,7 @@ passes except the one api ledger row (below), nothing hidden:
 | astm   | 248         | 260    | 0                    | 260      | 248    | 248    | 248         |
 | tgpp  | 32          | 32     | 0                    | 32       | 32     | 32     | 32          |
 | idf   | 77          | 127    | 9                    | 127      | 77     | 77     | 77          |
-| **all**| **85,182**  | 95,377 | 282                  | 95,374   | 85,182 | 85,017 | 85,182      |
+| **all**| **109,900** | 120,095 | 282                 | 120,092  | 109,900 | 109,735 | 109,900    |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -513,14 +519,22 @@ norm), the glued edition face lifts onto the wrapper, and the
 `supplement_kind` run is the consolidated edition or the standalone
 amendment (the coded renderer's standalone supplement prints behind its
 slash and carries its `:amd:` / `:cor:` URN chain).
+The `etsi_pfs` slice is the fifth and last PFS-compiled twin (pubid#50):
+clean (0 known mismatches), the `etsi_standard.yaml` class fixture (24,550
+rows), `amendment.yaml` (119) and `corrigendum.yaml` (49) — 24,718 gated
+cases and no `_negative.yaml`. Every row's hash / human / URN is
+byte-identical with a coded `etsi` row, so the twin builds the coded
+`etsi` identity: the composed number face binds directly (no input-tail
+re-read), the `supplement_kind` run binds the bare face `A` / `C` with
+the ordinal per item and folds last-wraps-first over the base standard,
+and the `ed.N` edition folds onto `version` + `is_edition`.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 45 corpus slices measure 85,182 gated cases; `iec` is ported
-without a corpus slice (the scoped port). `adobe` and the remaining
-`_pfs` envelope (`etsi_pfs`)
-carry no conformance ground truth yet, so their artifacts are vendored
-without ported flavors (the runner reports them as vendored-not-ported
+The 46 corpus slices measure 109,900 gated cases; `iec` is ported
+without a corpus slice (the scoped port). `adobe`
+carries no conformance ground truth yet, so its artifact is vendored
+without a ported flavor (the runner reports it as vendored-not-ported
 rather than gating on invented ground truth).
 
 CI additionally runs the conformance binary against a full clone of

@@ -27,7 +27,10 @@
 //!   compiled CalConnect scheme — the crate carries no coded
 //!   `calconnect`, so the twin is the scheme's identity) and `bsi_pfs`
 //!   (the compiled BSI catalogue alias: designation tokens, the
-//!   adopted-base dispatch and the supplement run)
+//!   adopted-base dispatch and the supplement run), and `etsi_pfs` (the
+//!   compiled ETSI alias — the largest corpus a compiled flavor is
+//!   bracketed against: the composed number binds directly and the
+//!   `supplement_kind` run binds the bare face `A` / `C`)
 //! - `bound`: the shared bound-hash / canonical-hash readers
 //! - `conformance`: the corpus wire contract and the checker
 //! - `Pubid` / `materialize_from_schema`: the schema-driven
@@ -53,6 +56,7 @@ pub mod doi_pfs;
 pub mod ecma;
 pub mod error;
 pub mod etsi;
+pub mod etsi_pfs;
 pub mod eu;
 pub mod evs;
 pub mod gb;

@@ -411,6 +411,33 @@
       "urn": "urn:etsi:ets:300 012:ed.1:1996-03"
     }
   ],
+  "etsi_pfs": [
+    {
+      "id": "etsi_pfs.etsi_standard.0001",
+      "input": "ETSI EG 200 053 V1.5.1 (2004-06)",
+      "urn": "urn:etsi:eg:200 053:v1.5.1:2004-06"
+    },
+    {
+      "id": "etsi_pfs.etsi_standard.0002",
+      "input": "ETSI EG 200 234 V1.2.2 (2000-02)",
+      "urn": "urn:etsi:eg:200 234:v1.2.2:2000-02"
+    },
+    {
+      "id": "etsi_pfs.etsi_standard.0003",
+      "input": "ETSI EG 200 351 V2.2.2 (1998-09)",
+      "urn": "urn:etsi:eg:200 351:v2.2.2:1998-09"
+    },
+    {
+      "id": "etsi_pfs.etsi_standard.0004",
+      "input": "ETSI EG 200 351 V3.2.1 (2000-09)",
+      "urn": "urn:etsi:eg:200 351:v3.2.1:2000-09"
+    },
+    {
+      "id": "etsi_pfs.etsi_standard.0005",
+      "input": "ETSI EG 200 351 V4.1.1 (2001-10)",
+      "urn": "urn:etsi:eg:200 351:v4.1.1:2001-10"
+    }
+  ],
   "eu": [
     {
       "id": "eu.regulation.0008",
