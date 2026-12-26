@@ -517,6 +517,18 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         // sole publisher token; the series follows the `CC/` slash, so the
         // head token carries the vote on the series faces too).
         "calconnect_pfs" => head == "CC",
+        // The CSA head (the gem's `Pubid::Csa::PREFIXES`: `CAN/CSA`,
+        // `CAN3`, `CSA`). The national wrappers print a dash-glued code
+        // after the prefix (`CAN/CSA-Z662:23`, `CAN3-Z299.0-86`), so the
+        // dash-joined spelling counts too; the code-only faces the corpus
+        // normalizes to (`B651HB-18`) carry no publisher token at all and
+        // stay unowned.
+        "csa" => {
+            word == "CSA"
+                || word == "CAN/CSA"
+                || word.starts_with("CAN/CSA-")
+                || word.starts_with("CAN3-")
+        }
         _ => false,
     }
 }

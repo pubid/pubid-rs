@@ -323,6 +323,33 @@
       "urn": "urn:cen:en:iec:60065:2014"
     }
   ],
+  "csa": [
+    {
+      "id": "csa.bundled.0149",
+      "input": "CAN/CSA-C22.2-60601-1-6:11 + A1:15 + A2:21 (R2021)",
+      "urn": null
+    },
+    {
+      "id": "csa.bundled.0150",
+      "input": "CAN/CSA-C22.2-60601-1-8:08 + A1:14 + A2:21 (R2023)",
+      "urn": null
+    },
+    {
+      "id": "csa.bundled.0151",
+      "input": "CAN/CSA-C22.2-60601-1-9:15 + A1:15 + A2:21 (R2024)",
+      "urn": null
+    },
+    {
+      "id": "csa.bundled.0152",
+      "input": "CAN/CSA-C22.2-60601-1:14 + A2:22 (R2022)",
+      "urn": null
+    },
+    {
+      "id": "csa.bundled.0153",
+      "input": "CAN/CSA-C22.2-60601-2-4:12 + A1:19 (R2021)",
+      "urn": null
+    }
+  ],
   "doi": [
     {
       "id": "doi.resource.0001",

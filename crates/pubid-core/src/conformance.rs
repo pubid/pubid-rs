@@ -172,6 +172,11 @@ pub enum Identifier {
     /// class: the series, number and flat publication date). The testsuite
     /// directory is `calconnect_pfs`; the `_type` spells the scheme.
     Calconnect(crate::calconnect_pfs::CalconnectIdentifier),
+    /// A CSA identifier (the eight-class catalogue surface: the standards,
+    /// the SERIES designations, the Canadian Electrical Code, the national
+    /// and international adoption wrappers, the packages, the bundles and
+    /// the combined designations).
+    Csa(crate::csa::CsaIdentifier),
 }
 
 impl Identifier {
@@ -221,6 +226,7 @@ impl Identifier {
             Identifier::Tgpp(id) => id.to_hash(),
             Identifier::Idf(id) => id.to_hash(),
             Identifier::Calconnect(id) => id.to_hash(),
+            Identifier::Csa(id) => id.to_hash(),
         }
     }
 
@@ -270,6 +276,7 @@ impl Identifier {
             Identifier::Tgpp(id) => id.to_human(),
             Identifier::Idf(id) => id.to_human(),
             Identifier::Calconnect(id) => id.to_human(),
+            Identifier::Csa(id) => id.to_human(),
         }
     }
 
@@ -319,6 +326,7 @@ impl Identifier {
             Identifier::Tgpp(id) => Some(id.to_urn()),
             Identifier::Idf(id) => Some(id.to_urn()),
             Identifier::Calconnect(id) => Some(id.to_urn()),
+            Identifier::Csa(id) => id.to_urn(),
         }
     }
 
@@ -440,6 +448,9 @@ impl Identifier {
             crate::calconnect_pfs::CalconnectIdentifier::TYPE => Ok(Identifier::Calconnect(
                 crate::calconnect_pfs::CalconnectIdentifier::from_hash(hash)?,
             )),
+            _ if kind.starts_with(crate::csa::KIND_PREFIX) => {
+                Ok(Identifier::Csa(crate::csa::CsaIdentifier::from_hash(hash)?))
+            }
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -557,6 +568,7 @@ flavor_impls!(
     "astm" => AstmImpl, Astm, crate::astm::AstmIdentifier,
     "tgpp" => TgppImpl, Tgpp, crate::tgpp::TgppIdentifier,
     "idf" => IdfImpl, Idf, crate::idf::IdfIdentifier,
+    "csa" => CsaImpl, Csa, crate::csa::CsaIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -1081,6 +1093,18 @@ vendored_corpora!(
         ("international_standard.yaml", IDF_INTERNATIONAL_STANDARD),
         ("reviewed_method.yaml", IDF_REVIEWED_METHOD),
         ("_negative.yaml", IDF_NEGATIVE),
+    ],
+    "csa" => [
+        ("_status.yaml", CSA_STATUS),
+        ("_negative.yaml", CSA_NEGATIVE),
+        ("bundled.yaml", CSA_BUNDLED),
+        ("canadian_adopted.yaml", CSA_CANADIAN_ADOPTED),
+        ("cec.yaml", CSA_CEC),
+        ("combined.yaml", CSA_COMBINED),
+        ("csa_adopted.yaml", CSA_CSA_ADOPTED),
+        ("package.yaml", CSA_PACKAGE),
+        ("series.yaml", CSA_SERIES),
+        ("standard.yaml", CSA_STANDARD),
     ],
 );
 

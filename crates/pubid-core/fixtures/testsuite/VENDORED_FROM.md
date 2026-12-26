@@ -154,6 +154,22 @@ byte-identical with a coded `bsi` row; the one exception is the standalone
 as a consolidated edition, the compiled twin as a bare amendment over the
 adopted international standard).
 
+The `csa` slice is the port that followed: a byte copy of `tests/csa/`
+(12 files — the seven class fixtures `canadian_adopted` (475 rows),
+`standard` (177), `csa_adopted` (100), `cec` (43), `series` (10),
+`package` (12), `combined` (8) and `bundled` (5), `_negative.yaml`
+(80 rows), `_status.yaml`, plus the exporter's `_debt.yaml` /
+`_normalization.yaml` metadata) at the same ref — its `_status.yaml` is
+clean (0 known mismatches), so all 830 gated rows and the 80 negatives
+gate. The `_normalization.yaml` records the spelling normalizations the
+corpus attests (the `(CONSOLIDATED)` marker stripped from the bundled
+faces, `NO.` folded into the normalized dash code
+(`CAN/CSA-C22.2 NO. 60601-1-6:11 + A1:15 + A2:21` →
+`CAN/CSA-C22.2-60601-1-6:11 + A1:15 + A2:21`), the reaffirmation
+re-ordered behind the amendment (`… (R2023)/A2:24` → `…/A2:24 (R2023)`);
+exporter metadata, not corpus rows — the aliases ride on their class
+fixtures).
+
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
 clone of the testsuite at the pinned ref, and fails the build when any
@@ -294,6 +310,19 @@ File sha256s at the pinned ref:
   - `harmonization_document.yaml` sha256 8c3f9cf0bd321ca212a17998dbe806a78600e5f8196b3863132caab872ac419e
   - `technical_report.yaml` sha256 36693be5b69c7d53615725ace82fc56c4ef48aa5601ee09fb19e3b95cffc0a81
   - `technical_specification.yaml` sha256 22fda5d58d3c6dc7b25469955fe71048a9ec78d16f43646edcba7336d358a5ee
+- csa:
+  - `_debt.yaml` sha256 d7a0c0d64ba6414ad21974d7a5e49595102224aec39558c7a5a91058d0c8617d
+  - `_negative.yaml` sha256 6a9c33056bab085e9c30bcdc2c84d80bbb1af25c1b34d451e6697069c0b13e6e
+  - `_normalization.yaml` sha256 49c58ea629f5eb85f33e6a9445bf2af1b3efbfc61704acc8681995776ec031b8
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `bundled.yaml` sha256 3c303ed3269ebd496c95ffc807a25a6e471cdbfea7ed34b6b16842b5401b2e51
+  - `canadian_adopted.yaml` sha256 65e0488e4f62310d9ef4e98fefeb339570358b7e8d843b23252fa56c58efa87b
+  - `cec.yaml` sha256 977c1926c5869e19ea79221d6926b10a6b2a8327cf4bcb68d931ecff53fc43f4
+  - `combined.yaml` sha256 014da98baae62f328ff17b72a3ab4521c1335f06aafc62be0a061a0dcb89e19d
+  - `csa_adopted.yaml` sha256 1bf408b459ac98448b39e911b6b213f39f92dbd427aab0f98f8105ca99e3e4cb
+  - `package.yaml` sha256 27c7e03774bcfbe1b0e776de3be52bf5bec1a38d06f95bf9c8d85c96280e2c73
+  - `series.yaml` sha256 82c4a6e5b3e0034b9cef0a269e046710a8e30a5e761230a6fa0d6b97a4cb4ef6
+  - `standard.yaml` sha256 1601ae8184290c86e7342e59f9d0381fce264c3596066a8de9246b840ad5b605
 - doi:
   - `_negative.yaml` sha256 0a14710dcc63dfc47200fdd7d7b10bfd2e039a8ec52e748cffc78820adeaa44c
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
