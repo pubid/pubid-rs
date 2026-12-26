@@ -79,9 +79,15 @@ Notes:
   `grammar_ref` (the twin's own `tests/doi_pfs` slice gates it — the
   twin reuses the coded `doi` identity, so `to_hash`, the human and the
   URN are the coded flavor's own bytes).
-- `adobe` and the remaining four `_pfs` envelopes (`calconnect_pfs`,
-  `cen_pfs`, `etsi_pfs`, `bsi_pfs`) are vendored-only: no ported flavor
-  and no conformance ground truth; carried for the drift gate.
+- `cen_pfs` is the next PFS-compiled twin (pubid/pubid-rs#50): the
+  compiler output of pubid-grammar's `definitions/cen.pfs`, byte-copied
+  at the same `grammar_ref` (gated by its own `tests/cen_pfs` slice —
+  the twin builds the coded `cen_cenelec` identity and reuses the coded
+  flavor's renderers, so only the bound wire map and the builder that
+  reads it differ).
+- `adobe` and the remaining three `_pfs` envelopes (`calconnect_pfs`,
+  `etsi_pfs`, `bsi_pfs`) are vendored-only: no ported flavor and no
+  conformance ground truth; carried for the drift gate.
 - `iec` is ported as the scoped surface (no corpus gate — its module
   tests carry the gate); the other slices are byte copies of testsuite
   main.

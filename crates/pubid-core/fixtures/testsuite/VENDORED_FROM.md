@@ -106,6 +106,21 @@ compiled alias: every row's hash, human and URN is byte-identical with the
 coded `doi` slice's (the definition declares the scheme-canonical wire tag
 `pubid:doi:resource` and the scheme's URN namespace), so the port reuses the
 coded `doi` identity and adds no model of its own.
+The `cen_pfs` slice is the next PFS-compiled-twin port (pubid/pubid-rs#50):
+a byte copy of `tests/cen_pfs/` (18 files — the 14 class fixtures,
+`_negative.yaml` (9 rows), `_status.yaml`, plus the exporter's `_debt.yaml`
+/ `_normalization.yaml` metadata; the two metadata files are vendored for
+the drift gate and registered nowhere, exactly like `bsi`'s) at the same
+ref — its `_status.yaml` is clean (`clean: true`, 0 known mismatches), so
+all 200 gated rows and the 9 negatives gate. Every row's hash, human and
+URN is byte-identical with a coded `cen_cenelec` row (the definition
+declares the scheme's `pubid:cencenelec:` wire tags and the `cen` URN
+namespace), so the port builds the coded `cen_cenelec` identity and reuses
+the coded renderers; only the bound wire map and the builder that reads it
+differ (flat `part`/`part_separator`, the declared type/stage tokens, the
+`supplement_kind` run, the adopted-base dispatch). The `_debt.yaml`
+records the 18 unabsorbed rows of the coded parent's inventory — the
+fail-closed rejection ledger, not corpus rows.
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -209,6 +224,25 @@ File sha256s at the pinned ref:
   - `harmonization_document.yaml` sha256 c1a5a88bfc609b6625a560a9b51911e5afd4664b91ba7962404801ddc726aaf6
   - `technical_report.yaml` sha256 d7f73dea933acf66c1c7b9db46f04c8b6b7746de14e918e004716da2f9ac2b5e
   - `technical_specification.yaml` sha256 030b024c5a18c4a69e58da473189c74eb576dc4858272c24bcf168995b0dd1c7
+- cen_pfs:
+  - `_debt.yaml` sha256 3ea2870267bb4373e2d4b0f8a6524886a74c84f3c4787d7f0345de31b0258c08
+  - `_negative.yaml` sha256 5fe48e293a4cef037450173901a3311e47410399bdd9c085fb4d65a01934f7a8
+  - `_normalization.yaml` sha256 59e2961a79dcbb6db2502965518ee888ab475fbd6fc41afdb00d61680d53447a
+  - `_status.yaml` sha256 c5cb480cbcb382a1095fa63fa1c189ec34a5a27553551c0b8799215fc5fe3551
+  - `adopted_european_norm.yaml` sha256 2cd7a09404bd4bf703b15a74f65a2b405a00cbeea29989c72955295180854959
+  - `amendment.yaml` sha256 12558585618ef890f429f160f1a6424a7909e572092f671fe88c1158fa1b5993
+  - `cen_report.yaml` sha256 0e401f2efe3d75f9103c3fc1b2a28728d79619df575eab362ffd697b57f11e94
+  - `cen_workshop_agreement.yaml` sha256 d1eded374a7af55d42688423f9ed5f7c3d88d59d5bd1ebb9390a097d8ec1716a
+  - `consolidated_identifier.yaml` sha256 f58c243cb89d0536e12abcfc0aea84a44c3e3d8df12f3ed3538436b531f3a95d
+  - `corrigendum.yaml` sha256 27ed5914291e6dbf525124800711291787dd5193e55314f9abbe72e6e2161d17
+  - `european_norm.yaml` sha256 74d715a22cd1868c64e4bf916e2e26d98007a5b552933cc930656e49c27723b4
+  - `european_prestandard.yaml` sha256 8ee222dccdbcf28202cb21e7bc2cb302cad6d6121c319222de04034b3a1f41c1
+  - `european_specification.yaml` sha256 ce0c7bc462e98073da8fa510a82964eed6975bf2aa8455ddef73bd81d91141b2
+  - `fragment.yaml` sha256 74c0a8a53ae9c91cefe72e70b23b483dd2bf736d24b72cf5734d7038d75f7f65
+  - `guide.yaml` sha256 5daad3361eb8cbb82744aadef6c119e5c0d85ffdef22701586c8fa99b8b47354
+  - `harmonization_document.yaml` sha256 8c3f9cf0bd321ca212a17998dbe806a78600e5f8196b3863132caab872ac419e
+  - `technical_report.yaml` sha256 36693be5b69c7d53615725ace82fc56c4ef48aa5601ee09fb19e3b95cffc0a81
+  - `technical_specification.yaml` sha256 22fda5d58d3c6dc7b25469955fe71048a9ec78d16f43646edcba7336d358a5ee
 - doi:
   - `_negative.yaml` sha256 0a14710dcc63dfc47200fdd7d7b10bfd2e039a8ec52e748cffc78820adeaa44c
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f

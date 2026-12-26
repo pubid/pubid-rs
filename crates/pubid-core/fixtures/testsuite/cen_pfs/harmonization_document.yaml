@@ -1,0 +1,77 @@
+---
+- id: cen_pfs.harmonization_document.0182
+  identifier:
+    _type: pubid:cencenelec:harmonization-document
+    number: '1215'
+    part: '2'
+    year: '1988'
+  representations:
+    human: HD 1215-2:1988
+    urn: urn:cen:hd:1215-2:1988
+  style: v3
+- id: cen_pfs.harmonization_document.0184
+  identifier:
+    _type: pubid:cencenelec:harmonization-document
+    number: '384'
+    part: '7.711'
+    year: '2003'
+    part_separator: "."
+    sheet: '1'
+  representations:
+    human: HD 384.7.711 S1:2003
+    urn: urn:cen:hd:384-7.711:sheet:1:2003
+  style: v3
+- id: cen_pfs.harmonization_document.0187
+  identifier:
+    _type: pubid:cencenelec:harmonization-document
+    number: '60269'
+    part: '3'
+  representations:
+    human: HD 60269-3
+    urn: urn:cen:hd:60269-3
+  style: v3
+- id: cen_pfs.harmonization_document.0189
+  identifier:
+    _type: pubid:cencenelec:harmonization-document
+    number: '60364'
+    part: 7-725
+  representations:
+    human: HD 60364-7-725
+    urn: urn:cen:hd:60364-7-725
+  style: v3
+- id: cen_pfs.harmonization_document.0190
+  identifier:
+    _type: pubid:cencenelec:harmonization-document
+    number: '629'
+    part: '1'
+    year: '2019'
+    part_separator: "."
+    sheet: '3'
+  representations:
+    human: HD 629.1 S3:2019
+    urn: urn:cen:hd:629-1:sheet:3:2019
+  style: v3
+- id: cen_pfs.harmonization_document.0191
+  identifier:
+    _type: pubid:cencenelec:harmonization-document
+    number: '629'
+    part: '2'
+    year: '2024'
+    part_separator: "."
+    sheet: '3'
+  representations:
+    human: HD 629.2 S3:2024
+    urn: urn:cen:hd:629-2:sheet:3:2024
+  style: v3
+- id: cen_pfs.harmonization_document.0192
+  identifier:
+    _type: pubid:cencenelec:harmonization-document
+    number: '629'
+    part: '3'
+    year: '2024'
+    part_separator: "."
+    sheet: '1'
+  representations:
+    human: HD 629.3 S1:2024
+    urn: urn:cen:hd:629-3:sheet:1:2024
+  style: v3
