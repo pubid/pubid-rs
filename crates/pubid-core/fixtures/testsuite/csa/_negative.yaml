@@ -1,0 +1,401 @@
+---
+- id: csa.neg.bundled.0001
+  input: CAN/CSA-C22.2 NO. 60745-2-3-07/A1:13 + A2:13 (R2022)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.bundled.0002
+  input: CAN/CSA-E60335-2-30:13 + A1:21 + A2:21 (2022) (CONSOLIDATED)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0001
+  input: CAN/CSA-C22.2 NO. 60079-18A:16 (R2021)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0002
+  input: CAN/CSA-C22.2 NO. 60079-7A:16 (R2021)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0003
+  input: CAN/CSA-C22.2 NO. 60601-2-4A:12 (R2021)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0004
+  input: CAN/CSA-C22.2 NO. 60601-2-52A:11 (R2021)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0005
+  input: CAN/CSA-C22.2 NO. 60601-2-8A:12 (R2021)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0006
+  input: CAN/CSA-C22.2 NO. 60745-2-1-04/A1:10 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0007
+  input: CAN/CSA-C22.2 NO. 60745-2-11-04/A1:09 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0008
+  input: CAN/CSA-C22.2 NO. 60745-2-14-04/A1:07 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0009
+  input: CAN/CSA-C22.2 NO. 60745-2-14-04/A2:11 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0010
+  input: CAN/CSA-C22.2 NO. 60745-2-2-04/A1:09 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0011
+  input: CAN/CSA-C22.2 NO. 60745-2-4-04/A1:09 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0012
+  input: CAN/CSA-C22.2 NO. 60745-2-6-04/A1:06 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0013
+  input: CAN/CSA-C22.2 NO. 60745-2-6-04/A2:09 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0014
+  input: CAN/CSA-C22.2 NO. 60745-2-8-04/A1:09 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0015
+  input: CAN/CSA-C22.2 NO. 60745-2-9-04/A1:09 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0016
+  input: CAN/CSA-C22.2 NO. 60950-1A-07 (R2021)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0017
+  input: CAN/CSA-C22.2 NO. 60950-1B-07 (R2021)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0018
+  input: CAN/CSA-C22.2 NO. 61010-1-12/A1:18 (R2022)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0019
+  input: CAN/CSA-C22.2 NO. 61010-2-042-98(R03)PDF
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0020
+  input: CAN/CSA-C22.2 NO. 61010-2-043-98(R03)PDF
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0021
+  input: CAN/CSA-C61000-2-12:04 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0022
+  input: CAN/CSA-C61000-3-13-09 (R2022)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0023
+  input: CAN/CSA-CEI/IEC CISPR 13-09 (R2014)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0024
+  input: CAN/CSA-CEI/IEC CISPR 20:08 (R2018)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0025
+  input: CAN/CSA-E335-2-18-94 (R2001)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0026
+  input: CAN/CSA-E335-2-19-94 (R2001)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0027
+  input: CAN/CSA-E335-2-20-94 (R2001)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0028
+  input: CAN/CSA-E335-2-33-94 (R2004)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0029
+  input: CAN/CSA-E335-2-57-94 (R2004)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0030
+  input: CAN/CSA-E335-2-63-94 (R2004)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0031
+  input: CAN/CSA-E335-2-66-95 (R2005)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0032
+  input: CAN/CSA-E598-2-10-98 (R2017)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0033
+  input: CAN/CSA-E598-2-17-98 (R2017)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0034
+  input: CAN/CSA-E598-2-19-98 (R2017)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0035
+  input: CAN/CSA-E60335-2-14:05 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0036
+  input: CAN/CSA-E60335-2-26:13 (R2022)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0037
+  input: CAN/CSA-E60335-2-30:13 (R2022)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0038
+  input: CAN/CSA-E60335-2-30:13/A1:21 (R2022)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0039
+  input: CAN/CSA-E60335-2-30:13/A2:21 (R2022)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0040
+  input: CAN/CSA-E60335-2-53:05 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0041
+  input: CAN/CSA-E60335-2-58-01 (R2006)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0042
+  input: CAN/CSA-E60335-2-62-01 (R2006)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0043
+  input: CAN/CSA-E60335-2-71-06
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0044
+  input: CAN/CSA-E60335-2-79:09 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0045
+  input: CAN/CSA-E60730-2-10:13 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0046
+  input: CAN/CSA-IEC CISPR 16-1-1:18 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0047
+  input: CAN/CSA-IEC CISPR 16-2-3:18 (R2023)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0048
+  input: CAN/CSA-IEC/TR 62443-2-3:17 (R2022)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0049
+  input: CAN/CSA-IEC/TR 62443-3-1:17 (R2022)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0050
+  input: CAN/CSA-IEC/TS 62443-1-1:17 (R2022)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0051
+  input: CAN/CSA-ISO 10993.11-98 (R2003)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0052
+  input: CAN/CSA-ISO 10993.12-98 (R2002)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0053
+  input: CAN/CSA-ISO 10993.2-97 (R2009)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0054
+  input: CAN/CSA-ISO 10993.3-97 (R2009)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0055
+  input: CAN/CSA-ISO 10993.4-97 (R2006)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0056
+  input: CAN/CSA-ISO 10993.6-97 (R2009)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0057
+  input: CAN/CSA-ISO 10993.7-98 (R2009)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0058
+  input: CAN/CSA-ISO 5841.1-97 (R2001)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0059
+  input: CAN/CSA-ISO 9703.1-97 (R2006)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0060
+  input: CAN/CSA-ISO 9703.2-97 (R2006)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0061
+  input: CAN/CSA-ISO/IEC 10179A-96 (R2014)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0062
+  input: CAN/CSA-ISO/IEC 10179B-96 (R2014)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0063
+  input: CAN/CSA-ISO/IEC 10279A-94 (R2013)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0064
+  input: CAN/CSA-ISO/IEC 10742A-94 (R2013)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0065
+  input: CAN/CSA-ISO/IEC 10742B-94 (R2013)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0066
+  input: CAN/CSA-ISO/IEC 10742C-94 (R2013)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0067
+  input: CAN/CSA-ISO/IEC 10747A-95 (R2013)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0068
+  input: CSA B125.5:22/IAPMO Z600-2022
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0069
+  input: CSA/ANSI B22734:23
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0070
+  input: CSA/ANSI LNG 3.10:22
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0071
+  input: CSA/ANSI PRD 1:20
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0072
+  input: CSA/ANSI Z83.11:25/CSA 1.8:25
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.combined.0073
+  input: CSA/ANSI 3.21:19 (R2024)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.series.0001
+  input: CAN/CSA-C22.2 NO. 231 SERIES-M89 (R2001)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.standard.0001
+  input: CSA C22.2 NO. 231SP-M1990 (R1996)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.standard.0002
+  input: CSA A440S1:19 (R2022)
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.standard.0003
+  input: CSA A440S1:25
+  expect:
+    error:
+      code: unclassified
+- id: csa.neg.standard.0004
+  input: CSA AMERICA INTERIM REQUIREMENT 1.09
+  expect:
+    error:
+      code: unclassified

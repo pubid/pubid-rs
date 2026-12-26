@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Forty-seven flavors are ported: `doi` (bootstrap), the
+Forty-eight flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -355,7 +355,7 @@ the hyphen parts (`29.198-04-1`), the verbatim release tokens (`REL-4`,
 optional (the bare `3GPP TS 23.207` partial reference); the canonical
 render omits the `3GPP ` token, the URN drops only its trailing empty
 segments; the `_type` / URN namespaces spell `3gpp` while the module and
-the testsuite directory spell `tgpp`)., and the flavor-parity port `idf` (pubid#50: the
+the testsuite directory spell `tgpp`), and the flavor-parity port `idf` (pubid#50: the
 five-class IDF surface — the International Standards and the Reviewed
 Methods on the 25-row typed-stage registry (the `PWI` … `FDIS` and
 `PWI RM` … `PRF RM` ladders, the withdrawal stages, `NWIP` / `FPD` /
@@ -401,7 +401,19 @@ ETSI alias — the largest corpus a compiled flavor is bracketed against
 (24,718 rows): the composed number face binds directly, the
 `supplement_kind` run binds the bare face `A` / `C` and folds
 last-wraps-first over the base standard, and the `ed.N` edition folds
-onto `version` + `is_edition`).
+onto `version` + `is_edition`),
+and the flavor-parity
+port `csa` (pubid#50: the eight-class CSA catalogue surface — the
+standards, the SERIES designations, the Canadian Electrical Code
+(`CSA C22.2 NO. 286:23`), the `CAN/CSA-` and `CAN3-` national adoption
+wrappers and the `CSA ISO/IEC …` international one (which hands the
+wrapped document to the ISO / IEC flavor), the packages, the bundles
+(`… + A1:15 + A2:21`) and the slash and comma combined designations;
+the year carries a format cluster the `exclude` resets as a whole
+(`year_format`, `year_prefix`, `original_year_4digit`, `french`), the
+reaffirmation's printed width decides the space before `(R…)`, and
+only the three single-document classes print a URN — the containers
+and adoption wrappers render none, exactly as the reference's).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -453,7 +465,8 @@ passes except the one api ledger row (below), nothing hidden:
 | astm   | 248         | 260    | 0                    | 260      | 248    | 248    | 248         |
 | tgpp  | 32          | 32     | 0                    | 32       | 32     | 32     | 32          |
 | idf   | 77          | 127    | 9                    | 127      | 77     | 77     | 77          |
-| **all**| **109,900** | 120,095 | 282                 | 120,092  | 109,900 | 109,735 | 109,900    |
+| csa   | 830         | 898    | 80                   | 898      | 830    | 230    | 830         |
+| **all**| **110,730** | 120,993 | 362                 | 120,990  | 110,730 | 109,965 | 110,730    |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -481,7 +494,9 @@ gated cases), so all of their rows gate; the `omg` slice is clean with 21
 gated cases plus 5 `_negative.yaml` rows; the `sae` slice is clean with 15
 gated cases plus 3 negatives; the `tgpp` slice is clean with 32 gated
 cases and no negatives; the `idf` slice is clean with 77 gated cases (127
-parses incl. its 50 aliases) plus 9 `_negative.yaml` rows.
+parses incl. its 50 aliases) plus 9 `_negative.yaml` rows; the `csa`
+slice is clean with 830 gated cases (898 parses incl. its aliases) plus
+80 `_negative.yaml` rows.
 The `doi_pfs` slice is the first PFS-compiled twin (pubid#50): clean (0
 known mismatches), 3 gated cases plus 4 `_negative.yaml` rows, and every
 row's hash / human / URN byte-identical with the coded `doi` slice's — the
@@ -531,7 +546,7 @@ and the `ed.N` edition folds onto `version` + `is_edition`.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 46 corpus slices measure 109,900 gated cases; `iec` is ported
+The 47 corpus slices measure 110,730 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe`
 carries no conformance ground truth yet, so its artifact is vendored
 without a ported flavor (the runner reports it as vendored-not-ported

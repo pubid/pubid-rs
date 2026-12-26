@@ -35,6 +35,7 @@ the unchanged pin.
 | ccsds | `b378059148e23ec1404e7143245f2cc775b8c6e5173c02b5fa367596a039b55a` |
 | cen_cenelec | `dbd03897f56d29f42632300dde0523b0468ef8013d65eff6c86380b629e074d9` |
 | cen_pfs | `b3bde572a8375fdec6122ab28db36cafdd431e17000a7ba9473372b29111443b` |
+| csa | `619118be2348776b4e148f6632743a28753a41c28fa321cbe5accd8debf712b8` |
 | doi | `448dba29b6222e87d41da3a06ae2cc23702822ff25a34dcece2b8215268efd6b` |
 | doi_pfs | `a9131d620659403a4ef7f1ac3c11c5d2b81dcafeac26265d07a350db2b731be9` |
 | ecma | `c00b04261a47f398fcd8596a1610587b39d57b00bc06b49e718e8131c75472ad` |
@@ -215,6 +216,24 @@ Notes:
   portion under `base_*` names (the bindings cannot nest), and it bakes
   the two typed-stage tables the `alt from_table` rules read
   (`idf_typed_stages`, `idf_typed_stages_supplements`).
+- `csa` is the flavor-parity port that followed (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/csa.json` at the same
+  `grammar_ref` snapshot (grammar main 1c8dc6ca — the envelope predates
+  the pin move and is unchanged by it). Its single `identifier` entry
+  binds the flat captures of the `lib/pubid/csa/parser.rb` PEG port
+  (`has_publisher`, `code`, `no_notation`, `no_number`, `year`,
+  `year_prefix`, `colon_format` / `dash_format`, the reaffirmation pair,
+  `series`, `series_prefix`, `series_type`, `cec_part`, the `adoption_*`
+  captures of the international-adoption face, `amendment_number`,
+  `package_portion`, `plus_separator`, `comma_separator`) and, for a
+  bundle or a combined designation, the position-indexed
+  `csa_code_part[]` group whose members carry `part_`-prefixed copies of
+  the same captures (the edition-2 spelling of the reference's nested
+  `first`/`second`/`third` triple). The pre-parse layer the grammar
+  cannot see — the `CAN/` and `CAN3-` national wrappers, the `(Rnnnn)`
+  peel, the `CONSOLIDATED` marker, the `CEI` → `IEC` spelling, the
+  `PACKAGE` split, the dash-year detection and the ISO / IEC hand-off
+  for the international adoptions — stays in the flavor module.
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

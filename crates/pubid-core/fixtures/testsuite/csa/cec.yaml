@@ -1,0 +1,686 @@
+---
+- id: csa.cec.0578
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-0
+    no_number: '0'
+    year: '2020'
+    year_format: colon
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 0:20
+    urn: urn:csa:csa:C22.2-0:no.0:20
+  style: v3
+- id: csa.cec.0579
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-1
+    no_number: '1'
+    year: '2004'
+    year_format: dash
+    reaffirmation: '2009'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 1-04 (R2009)
+    urn: urn:csa:csa:C22.2-1:no.1:04:reaff.2009:format.dash
+  style: v3
+- id: csa.cec.0580
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-100
+    no_number: '100'
+    year: '2014'
+    year_format: colon
+    reaffirmation: '2024'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 100:14 (R2024)
+    urn: urn:csa:csa:C22.2-100:no.100:14:reaff.2024
+  style: v3
+- id: csa.cec.0581
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-109
+    no_number: '109'
+    year: '2017'
+    year_format: dash
+    reaffirmation: '2022'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 109-17 (R2022)
+    urn: urn:csa:csa:C22.2-109:no.109:17:reaff.2022:format.dash
+  style: v3
+- id: csa.cec.0582
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-125
+    no_number: '125'
+    year: '1984'
+    year_format: dash
+    year_prefix: M
+    reaffirmation: '2004'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 125-M84 (R2004)
+    urn: urn:csa:csa:C22.2-125:no.125:M1984:reaff.2004:format.dash
+  style: v3
+  non_normalized_aliases:
+  - spelling: CSA C22.2 NO. 125-M1984 (R2004)
+    style: v3
+- id: csa.cec.0583
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-137
+    no_number: '137'
+    year: '2018'
+    year_format: dash
+    reaffirmation: '2022'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 137-18 (R2022)
+    urn: urn:csa:csa:C22.2-137:no.137:18:reaff.2022:format.dash
+  style: v3
+- id: csa.cec.0584
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-14
+    no_number: '14'
+    year: '2018'
+    year_format: dash
+    reaffirmation: '2022'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 14-18 (R2022)
+    urn: urn:csa:csa:C22.2-14:no.14:18:reaff.2022:format.dash
+  style: v3
+- id: csa.cec.0585
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-142
+    no_number: '142'
+    year: '1987'
+    year_format: dash
+    year_prefix: M
+    reaffirmation: '2014'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 142-M87 (R2014)
+    urn: urn:csa:csa:C22.2-142:no.142:M1987:reaff.2014:format.dash
+  style: v3
+  non_normalized_aliases:
+  - spelling: CSA C22.2 NO. 142-M1987 (R2014)
+    style: v3
+- id: csa.cec.0586
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-144.1
+    no_number: '144.1'
+    year: '2016'
+    year_format: dash
+    reaffirmation: '2020'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 144.1-16 (R2020)
+    urn: urn:csa:csa:C22.2-144.1:no.144.1:16:reaff.2020:format.dash
+  style: v3
+- id: csa.cec.0587
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-150
+    no_number: '150'
+    year: '2016'
+    year_format: dash
+    reaffirmation: '2021'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 150-16 (R2021)
+    urn: urn:csa:csa:C22.2-150:no.150:16:reaff.2021:format.dash
+  style: v3
+- id: csa.cec.0588
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-151
+    no_number: '151'
+    year: '1986'
+    year_format: dash
+    year_prefix: M
+    reaffirmation: '2009'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 151-M86 (R2009)
+    urn: urn:csa:csa:C22.2-151:no.151:M1986:reaff.2009:format.dash
+  style: v3
+  non_normalized_aliases:
+  - spelling: CSA C22.2 NO. 151-M1986 (R2009)
+    style: v3
+- id: csa.cec.0589
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-168
+    no_number: '168'
+    year: '1981'
+    year_format: dash
+    year_prefix: M
+    reaffirmation: '2004'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 168-M81 (R2004)
+    urn: urn:csa:csa:C22.2-168:no.168:M1981:reaff.2004:format.dash
+  style: v3
+  non_normalized_aliases:
+  - spelling: CSA C22.2 NO. 168-M1981 (R2004)
+    style: v3
+- id: csa.cec.0590
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-174
+    no_number: '174'
+    year: '2018'
+    year_format: dash
+    reaffirmation: '2022'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 174-18 (R2022)
+    urn: urn:csa:csa:C22.2-174:no.174:18:reaff.2022:format.dash
+  style: v3
+- id: csa.cec.0591
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-178-1978
+    no_number: 178-1978
+    reaffirmation: '2006'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 178-1978 (R2006)
+    urn: urn:csa:csa:C22.2-178-1978:no.178-1978:reaff.2006
+  style: v3
+- id: csa.cec.0592
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-182.3
+    no_number: '182.3'
+    year: '2016'
+    year_format: dash
+    reaffirmation: '2021'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 182.3-16 (R2021)
+    urn: urn:csa:csa:C22.2-182.3:no.182.3:16:reaff.2021:format.dash
+  style: v3
+- id: csa.cec.0593
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-183.1
+    no_number: '183.1'
+    year: '1982'
+    year_format: dash
+    year_prefix: M
+    reaffirmation: '2018'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 183.1-M82 (R2018)
+    urn: urn:csa:csa:C22.2-183.1:no.183.1:M1982:reaff.2018:format.dash
+  style: v3
+  non_normalized_aliases:
+  - spelling: CSA C22.2 NO. 183.1-M1982 (R2018)
+    style: v3
+- id: csa.cec.0594
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-183.2
+    no_number: '183.2'
+    year: '1983'
+    year_format: dash
+    year_prefix: M
+    reaffirmation: '2018'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 183.2-M83 (R2018)
+    urn: urn:csa:csa:C22.2-183.2:no.183.2:M1983:reaff.2018:format.dash
+  style: v3
+  non_normalized_aliases:
+  - spelling: CSA C22.2 NO. 183.2-M1983 (R2018)
+    style: v3
+- id: csa.cec.0595
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-200
+    no_number: '200'
+    year: '1985'
+    year_format: dash
+    year_prefix: M
+    reaffirmation: '2004'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 200-M85 (R2004)
+    urn: urn:csa:csa:C22.2-200:no.200:M1985:reaff.2004:format.dash
+  style: v3
+  non_normalized_aliases:
+  - spelling: CSA C22.2 NO. 200-M1985 (R2004)
+    style: v3
+- id: csa.cec.0596
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-21
+    no_number: '21'
+    year: '2018'
+    year_format: dash
+    reaffirmation: '2023'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 21-18 (R2023)
+    urn: urn:csa:csa:C22.2-21:no.21:18:reaff.2023:format.dash
+  style: v3
+- id: csa.cec.0597
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-211.0
+    no_number: '211.0'
+    year: '2003'
+    year_format: dash
+    reaffirmation: '2022'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 211.0-03 (R2022)
+    urn: urn:csa:csa:C22.2-211.0:no.211.0:03:reaff.2022:format.dash
+  style: v3
+- id: csa.cec.0598
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-211.3
+    no_number: '211.3'
+    year: '1996'
+    year_format: dash
+    reaffirmation: '2007'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 211.3-96 (R2007)
+    urn: urn:csa:csa:C22.2-211.3:no.211.3:1996:reaff.2007:format.dash
+  style: v3
+- id: csa.cec.0599
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-213
+    no_number: '213'
+    year: '2017'
+    year_format: dash
+    reaffirmation: '2022'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 213-17 (R2022)
+    urn: urn:csa:csa:C22.2-213:no.213:17:reaff.2022:format.dash
+  style: v3
+- id: csa.cec.0600
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-22
+    no_number: '22'
+    year: '2018'
+    year_format: dash
+    reaffirmation: '2022'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 22-18 (R2022)
+    urn: urn:csa:csa:C22.2-22:no.22:18:reaff.2022:format.dash
+  style: v3
+- id: csa.cec.0601
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-241
+    no_number: '241'
+    year: '1997'
+    year_format: dash
+    reaffirmation: '2005'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 241-97 (R2005)
+    urn: urn:csa:csa:C22.2-241:no.241:1997:reaff.2005:format.dash
+  style: v3
+- id: csa.cec.0602
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-2459
+    no_number: '2459'
+    year: '2008'
+    year_format: dash
+    reaffirmation: '2022'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 2459-08 (R2022)
+    urn: urn:csa:csa:C22.2-2459:no.2459:08:reaff.2022:format.dash
+  style: v3
+- id: csa.cec.0603
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-248.10
+    no_number: '248.10'
+    year: '2011'
+    year_format: dash
+    reaffirmation: '2020'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 248.10-11 (R2020)
+    urn: urn:csa:csa:C22.2-248.10:no.248.10:11:reaff.2020:format.dash
+  style: v3
+- id: csa.cec.0604
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-286
+    no_number: '286'
+    year: '2023'
+    year_format: colon
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 286:23
+    urn: urn:csa:csa:C22.2-286:no.286:23
+  style: v3
+- id: csa.cec.0605
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-29
+    no_number: '29'
+    year: '2015'
+    year_format: dash
+    reaffirmation: '2024'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 29-15 (R2024)
+    urn: urn:csa:csa:C22.2-29:no.29:15:reaff.2024:format.dash
+  style: v3
+- id: csa.cec.0606
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-327
+    no_number: '327'
+    year: '2018'
+    year_format: dash
+    reaffirmation: '2023'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 327-18 (R2023)
+    urn: urn:csa:csa:C22.2-327:no.327:18:reaff.2023:format.dash
+  style: v3
+- id: csa.cec.0607
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-38
+    no_number: '38'
+    year: '2018'
+    year_format: dash
+    reaffirmation: '2022'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 38-18 (R2022)
+    urn: urn:csa:csa:C22.2-38:no.38:18:reaff.2022:format.dash
+  style: v3
+- id: csa.cec.0608
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-45
+    no_number: '45'
+    year: '1981'
+    year_format: dash
+    year_prefix: M
+    reaffirmation: '2008'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 45-M81 (R2008)
+    urn: urn:csa:csa:C22.2-45:no.45:M1981:reaff.2008:format.dash
+  style: v3
+  non_normalized_aliases:
+  - spelling: CSA C22.2 NO. 45-M1981 (R2008)
+    style: v3
+- id: csa.cec.0609
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-46
+    no_number: '46'
+    year: '2013'
+    year_format: dash
+    reaffirmation: '2022'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 46-13 (R2022)
+    urn: urn:csa:csa:C22.2-46:no.46:13:reaff.2022:format.dash
+  style: v3
+- id: csa.cec.0610
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-6
+    no_number: '6'
+    year: '1984'
+    year_format: dash
+    year_prefix: M
+    reaffirmation: '2000'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 6-M84 (R2000)
+    urn: urn:csa:csa:C22.2-6:no.6:M1984:reaff.2000:format.dash
+  style: v3
+  non_normalized_aliases:
+  - spelling: CSA C22.2 NO. 6-M1984 (R2000)
+    style: v3
+- id: csa.cec.0611
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-61
+    no_number: '61'
+    year: '2016'
+    year_format: dash
+    reaffirmation: '2021'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 61-16 (R2021)
+    urn: urn:csa:csa:C22.2-61:no.61:16:reaff.2021:format.dash
+  style: v3
+- id: csa.cec.0612
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-66
+    no_number: '66'
+    year: '1988'
+    year_format: dash
+    reaffirmation: '2001'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 66-88 (R2001)
+    urn: urn:csa:csa:C22.2-66:no.66:1988:reaff.2001:format.dash
+  style: v3
+  non_normalized_aliases:
+  - spelling: CSA C22.2 NO. 66-1988 (R2001)
+    style: v3
+- id: csa.cec.0613
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-66.1
+    no_number: '66.1'
+    year: '2006'
+    year_format: dash
+    reaffirmation: '2020'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 66.1-06 (R2020)
+    urn: urn:csa:csa:C22.2-66.1:no.66.1:06:reaff.2020:format.dash
+  style: v3
+- id: csa.cec.0614
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-66.3
+    no_number: '66.3'
+    year: '2006'
+    year_format: dash
+    reaffirmation: '2020'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 66.3-06 (R2020)
+    urn: urn:csa:csa:C22.2-66.3:no.66.3:06:reaff.2020:format.dash
+  style: v3
+- id: csa.cec.0615
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-73
+    no_number: '73'
+    year: '1953'
+    year_format: dash
+    reaffirmation: '2013'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 73-53 (R2013)
+    urn: urn:csa:csa:C22.2-73:no.73:1953:reaff.2013:format.dash
+  style: v3
+  non_normalized_aliases:
+  - spelling: CSA C22.2 NO. 73-1953 (R2013)
+    style: v3
+- id: csa.cec.0616
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-89
+    no_number: '89'
+    year: '2015'
+    year_format: dash
+    reaffirmation: '2020'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 89-15 (R2020)
+    urn: urn:csa:csa:C22.2-89:no.89:15:reaff.2020:format.dash
+  style: v3
+- id: csa.cec.0617
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-9.0
+    no_number: '9.0'
+    year: '1996'
+    year_format: dash
+    reaffirmation: '2016'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 9.0-96 (R2016)
+    urn: urn:csa:csa:C22.2-9.0:no.9.0:1996:reaff.2016:format.dash
+  style: v3
+- id: csa.cec.0618
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.2-98
+    no_number: '98'
+    year: '1954'
+    year_format: dash
+    reaffirmation: '2012'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.2
+  representations:
+    human: CSA C22.2 NO. 98-54 (R2012)
+    urn: urn:csa:csa:C22.2-98:no.98:1954:reaff.2012:format.dash
+  style: v3
+  non_normalized_aliases:
+  - spelling: CSA C22.2 NO. 98-1954 (R2012)
+    style: v3
+- id: csa.cec.0619
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.3-4
+    no_number: '4'
+    year: '1974'
+    year_format: dash
+    reaffirmation: '2020'
+    original_reaffirmation_4digit: true
+    publisher_prefix: CSA
+    cec_part: C22.3
+  representations:
+    human: CSA C22.3 NO. 4-74 (R2020)
+    urn: urn:csa:csa:C22.3-4:no.4:1974:reaff.2020:format.dash
+  style: v3
+  non_normalized_aliases:
+  - spelling: CSA C22.3 NO. 4-1974 (R2020)
+    style: v3
+- id: csa.cec.0620
+  identifier:
+    _type: pubid:csa:cec
+    number: C22.3-7
+    no_number: '7'
+    year: '2020'
+    year_format: colon
+    publisher_prefix: CSA
+    cec_part: C22.3
+  representations:
+    human: CSA C22.3 NO. 7:20
+    urn: urn:csa:csa:C22.3-7:no.7:20
+  style: v3

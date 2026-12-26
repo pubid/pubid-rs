@@ -1,0 +1,129 @@
+---
+- id: csa.series.0512
+  identifier:
+    _type: pubid:csa:series
+    number: A165
+    year: '2014'
+    year_format: colon
+    reaffirmation: '2024'
+    original_reaffirmation_4digit: true
+    series: true
+    publisher_prefix: CSA
+  representations:
+    human: CSA A165 SERIES:14 (R2024)
+    urn: urn:csa:csa:A165:series.true:14:reaff.2024
+  style: v3
+- id: csa.series.0518
+  identifier:
+    _type: pubid:csa:series
+    number: A257
+    year: '2024'
+    year_format: colon
+    series: true
+    publisher_prefix: CSA
+  representations:
+    human: CSA A257 SERIES:24
+    urn: urn:csa:csa:A257:series.true:24
+  style: v3
+- id: csa.series.0538
+  identifier:
+    _type: pubid:csa:series
+    number: B126
+    year: '2013'
+    year_format: colon
+    reaffirmation: '2023'
+    original_reaffirmation_4digit: true
+    series: true
+    publisher_prefix: CSA
+  representations:
+    human: CSA B126 SERIES:13 (R2023)
+    urn: urn:csa:csa:B126:series.true:13:reaff.2023
+  style: v3
+- id: csa.series.0547
+  identifier:
+    _type: pubid:csa:series
+    number: B139
+    year: '2019'
+    year_format: colon
+    series: true
+    publisher_prefix: CSA
+  representations:
+    human: CSA B139 SERIES:19
+    urn: urn:csa:csa:B139:series.true:19
+  style: v3
+- id: csa.series.0548
+  identifier:
+    _type: pubid:csa:series
+    number: B139
+    year: '2024'
+    year_format: colon
+    series: true
+    publisher_prefix: CSA
+  representations:
+    human: CSA B139 SERIES:24
+    urn: urn:csa:csa:B139:series.true:24
+  style: v3
+- id: csa.series.0550
+  identifier:
+    _type: pubid:csa:series
+    number: B140.1
+    year: '2022'
+    year_format: colon
+    series: true
+    publisher_prefix: CSA
+  representations:
+    human: CSA B140.1 SERIES:22
+    urn: urn:csa:csa:B140.1:series.true:22
+  style: v3
+- id: csa.series.0730
+  identifier:
+    _type: pubid:csa:series
+    number: Z240
+    year: '2016'
+    year_format: colon
+    reaffirmation: '2025'
+    original_reaffirmation_4digit: true
+    series_prefix: MH
+    series: true
+    publisher_prefix: CSA
+  representations:
+    human: CSA Z240 MH SERIES:16 (R2025)
+    urn: urn:csa:csa:Z240:series.true:series.MH:16:reaff.2025
+  style: v3
+- id: csa.series.0731
+  identifier:
+    _type: pubid:csa:series
+    number: Z240
+    year: '2023'
+    year_format: colon
+    series_prefix: RV
+    series: true
+    publisher_prefix: CSA
+  representations:
+    human: CSA Z240 RV SERIES:23
+    urn: urn:csa:csa:Z240:series.true:series.RV:23
+  style: v3
+- id: csa.series.0745
+  identifier:
+    _type: pubid:csa:series
+    number: Z245.20
+    year: '2022'
+    year_format: colon
+    series: true
+    publisher_prefix: CSA
+  representations:
+    human: CSA Z245.20 SERIES:22
+    urn: urn:csa:csa:Z245.20:series.true:22
+  style: v3
+- id: csa.series.0790
+  identifier:
+    _type: pubid:csa:series
+    number: Z341
+    year: '2022'
+    year_format: colon
+    series: true
+    publisher_prefix: CSA
+  representations:
+    human: CSA Z341 SERIES:22
+    urn: urn:csa:csa:Z341:series.true:22
+  style: v3

@@ -51,6 +51,7 @@ pub mod ccsds;
 pub mod cen_cenelec;
 pub mod cen_pfs;
 pub mod conformance;
+pub mod csa;
 pub mod doi;
 pub mod doi_pfs;
 pub mod ecma;
