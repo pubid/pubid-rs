@@ -107,7 +107,10 @@ impl CenKind {
 
     /// The publisher the class defaults to (only a different captured
     /// publisher lands on the wire).
-    fn default_publisher(self) -> Option<&'static str> {
+    ///
+    /// `pub(crate)`: the compiled `cen_pfs` twin reads the same table
+    /// (one scheme, one publisher-per-class mapping).
+    pub(crate) fn default_publisher(self) -> Option<&'static str> {
         match self {
             CenWorkshopAgreement => Some("CWA"),
             HarmonizationDocument => Some("HD"),
@@ -1074,7 +1077,10 @@ fn empty_identifier(kind: CenKind) -> CenIdentifier {
 /// The adopted-string cast: origin token → the bounded ISO/IEC faces.
 /// Unknown origins stay foreign references (rendered from their
 /// captured text).
-fn parse_adopted_string(raw: &str) -> Result<CenAdopted> {
+///
+/// `pub(crate)`: the compiled `cen_pfs` twin hands its captured adopted
+/// run through the same cast (one scheme, one adopted-string reading).
+pub(crate) fn parse_adopted_string(raw: &str) -> Result<CenAdopted> {
     let raw = raw.trim();
     let (iso_like, copublishers, rest) = if let Some(rest) = raw.strip_prefix("ISO/TS") {
         (IsoLike::TechnicalSpecification, Vec::new(), rest)

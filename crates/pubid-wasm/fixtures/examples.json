@@ -242,6 +242,33 @@
       "urn": "urn:cen:en:13253:2000:amd:1:2005"
     }
   ],
+  "cen_pfs": [
+    {
+      "id": "cen_pfs.adopted_european_norm.0006",
+      "input": "CEN ISO/TS 21003-7",
+      "urn": "urn:cen:cen:iso:ts:21003-7"
+    },
+    {
+      "id": "cen_pfs.adopted_european_norm.0007",
+      "input": "CEN ISO/TS 21003-7:2008",
+      "urn": "urn:cen:cen:iso:ts:21003-7:2008"
+    },
+    {
+      "id": "cen_pfs.adopted_european_norm.0009",
+      "input": "CEN ISO/TS 21003-7:2019",
+      "urn": "urn:cen:cen:iso:ts:21003-7:2019"
+    },
+    {
+      "id": "cen_pfs.adopted_european_norm.0052",
+      "input": "CR ISO 13434:1999",
+      "urn": "urn:cen:cr:iso:13434:1999"
+    },
+    {
+      "id": "cen_pfs.adopted_european_norm.0138",
+      "input": "EN 60065:2014",
+      "urn": "urn:cen:en:iec:60065:2014"
+    }
+  ],
   "doi": [
     {
       "id": "doi.resource.0001",

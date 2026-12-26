@@ -21,7 +21,9 @@
 //! - the PFS-compiled twins: `doi_pfs` (pubid#50 — the compiled alias of
 //!   a coded scheme, parsing through its own envelope and returning the
 //!   coded flavor's identity, which the definition's scheme-canonical
-//!   wire tag and URN namespace make byte-identical)
+//!   wire tag and URN namespace make byte-identical) and `cen_pfs` (the
+//!   same scheme alias over the CEN/CENELEC identity, with its own
+//!   builder for the compiled bound map)
 //! - `bound`: the shared bound-hash / canonical-hash readers
 //! - `conformance`: the corpus wire contract and the checker
 //! - `Pubid` / `materialize_from_schema`: the schema-driven
@@ -38,6 +40,7 @@ pub mod bound;
 pub mod bsi;
 pub mod ccsds;
 pub mod cen_cenelec;
+pub mod cen_pfs;
 pub mod conformance;
 pub mod doi;
 pub mod doi_pfs;

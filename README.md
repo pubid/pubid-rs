@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Forty-three flavors are ported: `doi` (bootstrap), the
+Forty-four flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -372,7 +372,18 @@ vendored envelope, and the definition declares the scheme-canonical wire
 tag and URN namespace, so the twin parses through its own envelope and
 returns the coded `doi` identity; the compiled pattern captures the whole
 `10.` registrar face where the coded grammar captures the digits behind
-its literal, which is the only difference between them).
+its literal, which is the only difference between them), and the
+PFS-compiled twin `cen_pfs` (pubid#50: the compiled alias of the
+`cen_cenelec` scheme — the definition declares the `pubid:cencenelec:`
+wire tags and the `cen` URN namespace, so the twin builds the coded
+`cen_cenelec` identity over its own flat bound map: the declared
+type-position and publisher-position tokens select the class, the
+`prEN`/`FprEN` draft stages serialize as their typed-stage codes, the
+`part` / `part_separator` columns bind flat, the `supplement_kind` run
+folds into the
+amendment/corrigendum wrapper or the consolidated edition, and the
+adopted-base dispatch carries the ENV switch, the glued edition face and
+the implicit IEC adoption)),
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -380,6 +391,7 @@ passes except the one api ledger row (below), nothing hidden:
 | ------ | ----------: | -----: | -------------------: | -------: | -----: | ---: | -----------: |
 | doi    | 3           | 6      | 4                    | 6        | 3      | 3    | 3            |
 | doi_pfs| 3           | 6      | 4                    | 6        | 3      | 3    | 3            |
+| cen_pfs| 200         | 200    | 9                    | 200      | 200    | 200  | 200          |
 | isbn   | 3           | 5      | 4                    | 5        | 3      | 3    | 3            |
 | iana   | 30          | 30     | 5                    | 30       | 30     | 30   | 30           |
 | oasis  | 45          | 45     | 0                    | 45       | 45     | 45   | 45           |
@@ -420,7 +432,7 @@ passes except the one api ledger row (below), nothing hidden:
 | astm   | 248         | 260    | 0                    | 260      | 248    | 248    | 248         |
 | tgpp  | 32          | 32     | 0                    | 32       | 32     | 32     | 32          |
 | idf   | 77          | 127    | 9                    | 127      | 77     | 77     | 77          |
-| **all**| **83,929**  | 94,107 | 217                  | 94,104   | 83,929 | 83,764 | 83,929      |
+| **all**| **84,129**  | 94,307 | 226                  | 94,304   | 84,129 | 83,964 | 84,129      |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -454,12 +466,19 @@ known mismatches), 3 gated cases plus 4 `_negative.yaml` rows, and every
 row's hash / human / URN byte-identical with the coded `doi` slice's — the
 twin is the compiled alias of the same scheme, so it parses through its
 own envelope and returns the coded `doi` identity.
+The `cen_pfs` slice is the second PFS-compiled twin (pubid#50): clean (0
+known mismatches), the 14 class fixtures (200 gated cases) plus 9
+`_negative.yaml` rows; every row's hash / human / URN is byte-identical
+with a coded `cen_cenelec` row, so the twin builds the coded `cen_cenelec`
+identity (the flat `part`/`part_separator` bound map, the declared
+type/stage tokens, the `supplement_kind` run, the adopted-base dispatch)
+and reuses the coded renderers.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 42 corpus slices measure 83,929 gated cases; `iec` is ported
-without a corpus slice (the scoped port). `adobe` and the remaining four
-`_pfs` envelopes (`calconnect_pfs`, `cen_pfs`, `etsi_pfs`, `bsi_pfs`)
+The 43 corpus slices measure 84,129 gated cases; `iec` is ported
+without a corpus slice (the scoped port). `adobe` and the remaining three
+`_pfs` envelopes (`calconnect_pfs`, `etsi_pfs`, `bsi_pfs`)
 carry no conformance ground truth yet, so their artifacts are vendored
 without ported flavors (the runner reports them as vendored-not-ported
 rather than gating on invented ground truth).

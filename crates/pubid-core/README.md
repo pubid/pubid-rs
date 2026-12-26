@@ -39,12 +39,12 @@ let resolved = pubid::resolve("RFC 9110", None).expect("attested");
 let chain = pubid::graph::chain("IEC 60335-1:2001", None).expect("attested");
 ```
 
-The ported flavors today (43 of the 53-flavor corpus; the parity gap is
+The ported flavors today (44 of the 53-flavor corpus; the parity gap is
 [pubid/pubid-rs#50](https://github.com/pubid/pubid-rs/issues/50)): doi,
-doi_pfs, isbn, iana, oasis, xsf, un, ogc, ietf, w3c, api, amca, nesc, ire,
-ansi, ecma, gb, gost, cen_cenelec, evs, ccsds, plateau, jis, etsi, eu,
-arxiv, wmo, iho, iala, iec, nema, iso, itu, ieee, nist, bsi, asme, jcgm,
-omg, sae, astm, tgpp, idf.
+doi_pfs, cen_pfs, isbn, iana, oasis, xsf, un, ogc, ietf, w3c, api, amca,
+nesc, ire, ansi, ecma, gb, gost, cen_cenelec, evs, ccsds, plateau, jis,
+etsi, eu, arxiv, wmo, iho, iala, iec, nema, iso, itu, ieee, nist, bsi,
+asme, jcgm, omg, sae, astm, tgpp, idf.
 
 ## Command line
 

@@ -132,6 +132,8 @@ jobs:
           cargo run -q -p pubid -- parse "doi:10.1000/182" --flavor doi --json
           cargo run -q -p pubid -- parse "doi:10.1000/182" --flavor doi_pfs
           cargo run -q -p pubid -- parse "DOI:10.6028/NIST.2022-04-15.001" --flavor doi_pfs --json
+          cargo run -q -p pubid -- parse "EN 12464-1:2011" --flavor cen_pfs
+          cargo run -q -p pubid -- parse "EN 285:2015+A1:2021" --flavor cen_pfs --json
           cargo run -q -p pubid -- parse "ISBN 978-0-306-40615-7" --flavor isbn --json
           cargo run -q -p pubid -- parse "OGC 06-121r9" --flavor ogc
           cargo run -q -p pubid -- parse "draft-ietf-httpbis-messaging-19" --flavor ietf
