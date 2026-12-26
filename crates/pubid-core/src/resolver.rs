@@ -513,6 +513,10 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         // publisher token; the draft stages and the Reviewed Methods
         // follow the `IDF/` slash and are excluded).
         "idf" => word == "IDF",
+        // The CalConnect head (the gem's `Pubid::Calconnect::PREFIXES`, the
+        // sole publisher token; the series follows the `CC/` slash, so the
+        // head token carries the vote on the series faces too).
+        "calconnect_pfs" => head == "CC",
         _ => false,
     }
 }
