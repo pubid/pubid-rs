@@ -23,9 +23,11 @@
 //!   coded flavor's identity, which the definition's scheme-canonical
 //!   wire tag and URN namespace make byte-identical), `cen_pfs` (the
 //!   same scheme alias over the CEN/CENELEC identity, with its own
-//!   builder for the compiled bound map) and `calconnect_pfs` (the
+//!   builder for the compiled bound map), `calconnect_pfs` (the
 //!   compiled CalConnect scheme — the crate carries no coded
-//!   `calconnect`, so the twin is the scheme's identity)
+//!   `calconnect`, so the twin is the scheme's identity) and `bsi_pfs`
+//!   (the compiled BSI catalogue alias: designation tokens, the
+//!   adopted-base dispatch and the supplement run)
 //! - `bound`: the shared bound-hash / canonical-hash readers
 //! - `conformance`: the corpus wire contract and the checker
 //! - `Pubid` / `materialize_from_schema`: the schema-driven
@@ -40,6 +42,7 @@ pub mod asme;
 pub mod astm;
 pub mod bound;
 pub mod bsi;
+pub mod bsi_pfs;
 pub mod calconnect_pfs;
 pub mod ccsds;
 pub mod cen_cenelec;

@@ -131,6 +131,16 @@ flavor, so this twin is the scheme's identity: the definition declares
 `pubid:calconnect:standard` and the `calconnect` URN namespace, and the
 model (the series, number and flat publication date) lives in
 `crates/pubid-core/src/calconnect_pfs.rs`.
+The `bsi_pfs` slice is the fourth PFS-compiled-twin port (pubid/pubid-rs#50):
+a byte copy of `tests/bsi_pfs/` (14 files — the 10 class fixtures,
+`_negative.yaml` (48 rows), `_status.yaml`, plus the exporter's `_debt.yaml`
+/ `_normalization.yaml` metadata vendored for the drift gate only) at the
+same ref — its `_status.yaml` is clean (`clean: true`, 0 known mismatches),
+so all 864 gated rows and the 48 negatives gate. 863 of the 864 rows are
+byte-identical with a coded `bsi` row; the one exception is the standalone
+`BS ISO 5593:1997/A1:2007` amendment (the coded flavor models that input
+as a consolidated edition, the compiled twin as a bare amendment over the
+adopted international standard).
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -211,6 +221,21 @@ File sha256s at the pinned ref:
   - `technical_specification.yaml` sha256 73f22aa3b43c309d0b7d44ad602ae28be16b7dd6b328e16ccf1cd3bd18551589
   - `test_method.yaml` sha256 b06a7ec4133183e1bd3db916605757ec5f99231731d7edd50273a8146cb5f709
   - `value_added_publication.yaml` sha256 a274d904f5b3a96b8a717f6933ecec892aa7e376d55547e75f7a0577a3a283fb
+- bsi_pfs:
+  - `_debt.yaml` sha256 889f8f7becd9cd380cb92a74083e1db1d51a01b7f9f445d404f1c15f9b1caec1
+  - `_negative.yaml` sha256 d9a9381c7ce1c9a524f064435f4cfd8ee5028e71c1c451278a8cfa6fe1599b7d
+  - `_normalization.yaml` sha256 2f5a7932c49baa2baf60cc4c07d00da7bbbd0b29f0ef611a09c099e15fdc6013
+  - `_status.yaml` sha256 c435aa5cb4ad7c69d9498bcd97ff3ac10a286e118da524672365dbe668c9df57
+  - `adopted_european_norm.yaml` sha256 66f858b16392680c8c7ab49e1f80e498466edb0132eab6ea1fd0bbf7bd53e4e0
+  - `adopted_international_standard.yaml` sha256 e10bae56f79267d721d571ca0b37c4208189d1668597054d65e2542294512964
+  - `amendment.yaml` sha256 73f3c82f820ff1b74f9f677b7665a61cef56d1404f1b454259dd174f07d21dc1
+  - `british_standard.yaml` sha256 f20a506f558dd2eb1c3297cd98310d20a9983ddcf801034fcfaa2b5f5ff304f1
+  - `consolidated_identifier.yaml` sha256 2894202ab7202f19a018f4d09c5db272985cbd5e0e21f3a6209cf71dbb3eab1a
+  - `draft_document.yaml` sha256 e52a3e146a948916e64ac46b275b07b910af8a4e86a06db537472e736d9368d4
+  - `publicly_available_specification.yaml` sha256 4f4590bc8fcb439f5c020d483af11b7c89df30ac8cf434b3cba6baf96734c0ce
+  - `published_document.yaml` sha256 6e578a6a987ed4343f4f975dcd39cfe12a2c6f964681415b838a6df6cba5d8c0
+  - `standalone_amendment.yaml` sha256 75b2e20af0ee1023b7f071c3ea40856314b6f89ed4e6be9b57aacc3eb9d8cd05
+  - `technical_specification.yaml` sha256 687636f80590d7fe798b531e633f85401bca5dd56a6d3ddf173cd9a7a1c0c7b9
 - calconnect_pfs:
   - `_negative.yaml` sha256 330c3026827de133eeefc5e48dbac8aab8a6f43ff78656998027049f12f59917
   - `_status.yaml` sha256 42e3ca0e9b8bbea57c9f2688c8afa375949f958eec83f45930bf033dc59aed6e

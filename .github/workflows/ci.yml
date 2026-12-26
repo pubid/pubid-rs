@@ -136,6 +136,9 @@ jobs:
           cargo run -q -p pubid -- parse "EN 285:2015+A1:2021" --flavor cen_pfs --json
           cargo run -q -p pubid -- parse "CC 11001:2024" --flavor calconnect_pfs
           cargo run -q -p pubid -- parse "CC/WD 51017:2024-07-23" --flavor calconnect_pfs --json
+          cargo run -q -p pubid -- parse "BS 10005:1995" --flavor bsi_pfs
+          cargo run -q -p pubid -- parse "PD 5730" --flavor bsi_pfs --json
+          cargo run -q -p pubid -- parse "BS EN ISO 105-B06:2020" --flavor bsi_pfs
           cargo run -q -p pubid -- parse "ISBN 978-0-306-40615-7" --flavor isbn --json
           cargo run -q -p pubid -- parse "OGC 06-121r9" --flavor ogc
           cargo run -q -p pubid -- parse "draft-ietf-httpbis-messaging-19" --flavor ietf

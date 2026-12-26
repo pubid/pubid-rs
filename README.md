@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Forty-five flavors are ported: `doi` (bootstrap), the
+Forty-six flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -388,7 +388,15 @@ the implicit IEC adoption)), and the PFS-compiled twin `calconnect_pfs`
 `calconnect`, so the twin is the scheme's identity; `CC 11001:2024`, the
 `CC/DIR` series faces, `CC/WD 51017:2024-07-23`, the flat
 `year`/`month`/`day` date columns, the human's month+day-conditional
-calendar tail and the `urn:calconnect:` URN).
+calendar tail and the `urn:calconnect:` URN), and the PFS-compiled twin
+`bsi_pfs` (pubid#50: the compiled BSI catalogue alias — the designation
+tokens `PAS` / `PD` / `DD` / `TS` carry the typed-stage trio and the
+face-only `AMD` its class, the adopted-base dispatch parses the run with
+the lead token's owning flavor (the `EN ISO …` / `EN IEC …` faces strip
+`EN` and parse ISO / IEC directly, wrapped in the CEN adopted European
+norm), the glued `ED` face lifts onto the wrapper, and the
+`supplement_kind` run is the consolidated edition or the standalone
+amendment).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -398,6 +406,7 @@ passes except the one api ledger row (below), nothing hidden:
 | doi_pfs| 3           | 6      | 4                    | 6        | 3      | 3    | 3            |
 | cen_pfs| 200         | 200    | 9                    | 200      | 200    | 200  | 200          |
 | calconnect_pfs| 189    | 189    | 8                    | 189      | 189    | 189  | 189          |
+| bsi_pfs| 864         | 881    | 48                   | 881      | 864    | 864  | 864          |
 | isbn   | 3           | 5      | 4                    | 5        | 3      | 3    | 3            |
 | iana   | 30          | 30     | 5                    | 30       | 30     | 30   | 30           |
 | oasis  | 45          | 45     | 0                    | 45       | 45     | 45   | 45           |
@@ -438,7 +447,7 @@ passes except the one api ledger row (below), nothing hidden:
 | astm   | 248         | 260    | 0                    | 260      | 248    | 248    | 248         |
 | tgpp  | 32          | 32     | 0                    | 32       | 32     | 32     | 32          |
 | idf   | 77          | 127    | 9                    | 127      | 77     | 77     | 77          |
-| **all**| **84,318**  | 94,496 | 234                  | 94,493   | 84,318 | 84,153 | 84,318      |
+| **all**| **85,182**  | 95,377 | 282                  | 95,374   | 85,182 | 85,017 | 85,182      |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -488,12 +497,28 @@ and the model (the series, the number and the flat publication date — the
 human prints the calendar tail only when both month and day are present,
 the URN joins the date group with `-`) lives in
 `crates/pubid-core/src/calconnect_pfs.rs`.
+The `bsi_pfs` slice is the fourth PFS-compiled twin (pubid#50): clean (0
+known mismatches); the 10 class fixtures (864 gated cases / 881 parses
+incl. its 17 aliases) plus 48 `_negative.yaml` rows. 863 of the 864 rows
+are byte-identical with a coded `bsi` row; the one exception is the
+standalone `BS ISO 5593:1997/A1:2007` amendment (the coded flavor models
+that input as a consolidated edition, the compiled twin as a bare
+amendment over the adopted international standard). The twin builds the
+coded `bsi` identity over its own flat bound map: the designation tokens
+(`PAS` / `PD` / `DD` / `TS`, plus the face-only `AMD`) carry the
+typed-stage trio, the adopted-base dispatch parses the run with the lead
+token's owning flavor (the `EN ISO …` / `EN IEC …` faces strip the `EN`
+token and parse ISO / IEC directly, wrapped in the CEN adopted European
+norm), the glued edition face lifts onto the wrapper, and the
+`supplement_kind` run is the consolidated edition or the standalone
+amendment (the coded renderer's standalone supplement prints behind its
+slash and carries its `:amd:` / `:cor:` URN chain).
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 44 corpus slices measure 84,318 gated cases; `iec` is ported
-without a corpus slice (the scoped port). `adobe` and the remaining two
-`_pfs` envelopes (`etsi_pfs`, `bsi_pfs`)
+The 45 corpus slices measure 85,182 gated cases; `iec` is ported
+without a corpus slice (the scoped port). `adobe` and the remaining
+`_pfs` envelope (`etsi_pfs`)
 carry no conformance ground truth yet, so their artifacts are vendored
 without ported flavors (the runner reports them as vendored-not-ported
 rather than gating on invented ground truth).
