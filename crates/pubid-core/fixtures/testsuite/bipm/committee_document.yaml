@@ -1,0 +1,429 @@
+---
+- id: bipm.committee_document.0001
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: JCRB
+    type_code: ACT
+    number: 10-1
+    year: 2003
+    language: F
+    form: long
+  representations:
+    human: Action JCRB/10-1 (2003)
+    urn: urn:bipm:v1:jcrb:action:10-1:2003
+  style: v3
+- id: bipm.committee_document.0042
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CCEM
+    type_code: REC
+    number: '1'
+    year: 2005
+  representations:
+    human: CCEM REC 1 (2005)
+    urn: urn:bipm:v1:ccem:recommendation:1:2005
+  style: v3
+- id: bipm.committee_document.0043
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CCEM
+    type_code: REC
+    number: '1'
+    year: 2005
+    language: F
+  representations:
+    human: CCEM REC 1 (2005, F)
+    urn: urn:bipm:v1:ccem:recommendation:1:2005
+  style: v3
+- id: bipm.committee_document.0045
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CCL
+    type_code: REC
+    number: '1'
+    language: E
+    form: long
+  representations:
+    human: CCL Recommendation 1
+    urn: urn:bipm:v1:ccl:recommendation:1
+  style: v3
+- id: bipm.committee_document.0046
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CCL
+    type_code: REC
+    number: '1'
+    year: 2001
+    language: E
+    form: long
+  representations:
+    human: CCL Recommendation 1 (2001)
+    urn: urn:bipm:v1:ccl:recommendation:1:2001
+  style: v3
+- id: bipm.committee_document.0052
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CCTF
+    type_code: REC
+    number: '2'
+  representations:
+    human: CCTF REC 2
+    urn: urn:bipm:v1:cctf:recommendation:2
+  style: v3
+- id: bipm.committee_document.0053
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CCTF
+    type_code: REC
+    number: '2'
+    year: 2012
+  representations:
+    human: CCTF REC 2 (2012)
+    urn: urn:bipm:v1:cctf:recommendation:2:2012
+  style: v3
+- id: bipm.committee_document.0054
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CCTF
+    type_code: REC
+    number: '2'
+    year: 2012
+    language: E
+  representations:
+    human: CCTF REC 2 (2012, E)
+    urn: urn:bipm:v1:cctf:recommendation:2:2012
+  style: v3
+- id: bipm.committee_document.0055
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CCTF
+    type_code: REC
+    number: '2'
+    year: 2012
+    language: F
+  representations:
+    human: CCTF REC 2 (2012, F)
+    urn: urn:bipm:v1:cctf:recommendation:2:2012
+  style: v3
+- id: bipm.committee_document.0058
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CGPM
+    type_code: DECL
+  representations:
+    human: CGPM DECL
+    urn: 'urn:bipm:v1:cgpm:statement:'
+  style: v3
+- id: bipm.committee_document.0059
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CGPM
+    type_code: DECL
+    year: 1889
+  representations:
+    human: CGPM DECL (1889)
+    urn: urn:bipm:v1:cgpm:statement::1889
+  style: v3
+- id: bipm.committee_document.0060
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CGPM
+    type_code: DECL
+    year: 1889
+    language: E
+  representations:
+    human: CGPM DECL (1889, E)
+    urn: urn:bipm:v1:cgpm:statement::1889
+  style: v3
+- id: bipm.committee_document.0061
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CGPM
+    type_code: RES
+    number: '1'
+    year: 1927
+  representations:
+    human: CGPM RES 1 (1927)
+    urn: urn:bipm:v1:cgpm:resolution:1:1927
+  style: v3
+- id: bipm.committee_document.0062
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CGPM
+    type_code: RES
+    number: '1'
+    year: 1948
+  representations:
+    human: CGPM RES 1 (1948)
+    urn: urn:bipm:v1:cgpm:resolution:1:1948
+  style: v3
+- id: bipm.committee_document.0063
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CGPM
+    type_code: RES
+    number: '1'
+    year: 1927
+    language: E
+    form: long
+  representations:
+    human: CGPM Resolution 1 (1927)
+    urn: urn:bipm:v1:cgpm:resolution:1:1927
+  style: v3
+- id: bipm.committee_document.0064
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CGPM
+    type_code: DECL
+    year: 1889
+    language: E
+    form: long
+  representations:
+    human: CGPM Statement (1889)
+    urn: urn:bipm:v1:cgpm:statement::1889
+  style: v3
+- id: bipm.committee_document.0065
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CGPM
+    type_code: DECL
+    number: '1'
+    year: 1901
+    language: E
+    form: long
+  representations:
+    human: CGPM Statement 1 (1901)
+    urn: urn:bipm:v1:cgpm:statement:1:1901
+  style: v3
+- id: bipm.committee_document.0068
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CIPM
+    number: 2005-06
+  representations:
+    human: CIPM 2005-06
+    urn: urn:bipm:v1:cipm::2005-06
+  style: v3
+- id: bipm.committee_document.0069
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CIPM
+    number: 2005-06
+    year: 2005
+  representations:
+    human: CIPM 2005-06 (2005)
+    urn: urn:bipm:v1:cipm::2005-06:2005
+  style: v3
+- id: bipm.committee_document.0070
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CIPM
+    type_code: DECL
+    year: 1964
+    language: F
+  representations:
+    human: CIPM DECL (1964, F)
+    urn: urn:bipm:v1:cipm:statement::1964
+  style: v3
+- id: bipm.committee_document.0071
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CIPM
+    type_code: DECN
+    number: 101-1
+    year: 2012
+  representations:
+    human: CIPM DECN 101-1 (2012)
+    urn: urn:bipm:v1:cipm:decision:101-1:2012
+  style: v3
+- id: bipm.committee_document.0072
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CIPM
+    type_code: DECN
+    number: 101-1
+    year: 2012
+    language: E
+  representations:
+    human: CIPM DECN 101-1 (2012, E)
+    urn: urn:bipm:v1:cipm:decision:101-1:2012
+  style: v3
+  non_normalized_aliases:
+  - spelling: BIPM DECN CIPM/101-1 (2012, EN)
+    style: v3
+- id: bipm.committee_document.0073
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CIPM
+    type_code: DECN
+    number: 101-1
+    year: 2012
+    language: F
+  representations:
+    human: CIPM DECN 101-1 (2012, F)
+    urn: urn:bipm:v1:cipm:decision:101-1:2012
+  style: v3
+  non_normalized_aliases:
+  - spelling: BIPM DECN CIPM/101-1 (2012, FR)
+    style: v3
+- id: bipm.committee_document.0074
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CIPM
+    type_code: DECN
+    number: '111'
+    year: 2022
+    language: F
+  representations:
+    human: CIPM DECN 111 (2022, F)
+    urn: urn:bipm:v1:cipm:decision:111:2022
+  style: v3
+- id: bipm.committee_document.0075
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CIPM
+    type_code: DECN
+    number: 111-10
+    year: 2022
+    language: F
+  representations:
+    human: CIPM DECN 111-10 (2022, F)
+    urn: urn:bipm:v1:cipm:decision:111-10:2022
+  style: v3
+- id: bipm.committee_document.0076
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CIPM
+    type_code: DECN
+    number: 111-10-2
+    year: 2022
+    language: F
+  representations:
+    human: CIPM DECN 111-10-2 (2022, F)
+    urn: urn:bipm:v1:cipm:decision:111-10-2:2022
+  style: v3
+- id: bipm.committee_document.0077
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CIPM
+    type_code: DECN
+    number: '112'
+    year: 2022
+    language: F
+    appendix: '3'
+  representations:
+    human: CIPM DECN 112 A3 (2022, F)
+    urn: urn:bipm:v1:cipm:decision:112-a3:2022
+  style: v3
+- id: bipm.committee_document.0078
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CIPM
+    type_code: DECN
+    number: '112'
+    year: 2022
+    language: F
+    appendix: '3'
+    annex: '5'
+  representations:
+    human: CIPM DECN 112 A3.5 (2022, F)
+    urn: urn:bipm:v1:cipm:decision:112-a3.5:2022
+  style: v3
+- id: bipm.committee_document.0079
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CIPM
+    type_code: DECN
+    number: 111-10
+    year: 2022
+    language: F
+    form: long
+  representations:
+    human: Décision CIPM/111-10 (2022)
+    urn: urn:bipm:v1:cipm:decision:111-10:2022
+  style: v3
+- id: bipm.committee_document.0080
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: JCRB
+    type_code: ACT
+    number: 10-1
+    year: 2003
+  representations:
+    human: JCRB ACT 10-1 (2003)
+    urn: urn:bipm:v1:jcrb:action:10-1:2003
+  style: v3
+- id: bipm.committee_document.0081
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: JCRB
+    type_code: ACT
+    number: 10-1
+    year: 2003
+    language: E
+  representations:
+    human: JCRB ACT 10-1 (2003, E)
+    urn: urn:bipm:v1:jcrb:action:10-1:2003
+  style: v3
+- id: bipm.committee_document.0082
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: JCRB
+    type_code: ACT
+    number: 10-10
+    year: 2003
+  representations:
+    human: JCRB ACT 10-10 (2003)
+    urn: urn:bipm:v1:jcrb:action:10-10:2003
+  style: v3
+- id: bipm.committee_document.0093
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CCL
+    type_code: REC
+    number: '1'
+    language: F
+    form: long
+  representations:
+    human: Recommandation CCL/1
+    urn: urn:bipm:v1:ccl:recommendation:1
+  style: v3
+- id: bipm.committee_document.0094
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CCL
+    type_code: REC
+    number: '1'
+    year: 2001
+    language: F
+    form: long
+  representations:
+    human: Recommandation CCL/1 (2001)
+    urn: urn:bipm:v1:ccl:recommendation:1:2001
+  style: v3
+- id: bipm.committee_document.0095
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: JCRB
+    type_code: REC
+    number: 43-1
+    year: 2021
+    language: F
+    form: long
+  representations:
+    human: Recommandation JCRB/43-1 (2021)
+    urn: urn:bipm:v1:jcrb:recommendation:43-1:2021
+  style: v3
+- id: bipm.committee_document.0096
+  identifier:
+    _type: pubid:bipm:committee-document
+    group: CGPM
+    type_code: RES
+    number: '1'
+    year: 1927
+    language: F
+    form: long
+  representations:
+    human: Résolution CGPM/1 (1927)
+    urn: urn:bipm:v1:cgpm:resolution:1:1927
+  style: v3

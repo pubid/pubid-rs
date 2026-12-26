@@ -43,6 +43,7 @@ pub mod artifact;
 pub mod arxiv;
 pub mod asme;
 pub mod astm;
+pub mod bipm;
 pub mod bound;
 pub mod bsi;
 pub mod bsi_pfs;
@@ -107,6 +108,7 @@ pub use artifact::{doi_artifact, flavor_artifact, load_artifact, VENDORED_FLAVOR
 pub use arxiv::ArxivIdentifier;
 pub use asme::AsmeIdentifier;
 pub use astm::{AstmIdentifier, AstmKind};
+pub use bipm::{BipmIdentifier, BipmKind};
 pub use bsi::{BsiIdentifier, BsiKind, BsiStage};
 pub use calconnect_pfs::CalconnectIdentifier;
 pub use ccsds::CcsdsIdentifier;

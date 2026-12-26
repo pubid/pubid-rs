@@ -1437,12 +1437,17 @@ fn extract_reaffirmation(input: &str) -> (Option<String>, bool, String) {
     };
     let spelled = &caps[1];
     let was_4digit = spelled.len() == 4;
-    let year = if was_4digit {
-        spelled.to_string()
-    } else if spelled.parse::<u32>().unwrap_or(99) < 50 {
-        format!("20{spelled}")
+    // The reference widens only the two-digit spelling to a four-digit year
+    // (`if reaffirm_year.length == 2`); a three-digit capture (a mutant the
+    // grammar accepts through the `\d{2,4}` peel) is kept verbatim.
+    let year = if spelled.len() == 2 {
+        if spelled.parse::<u32>().unwrap_or(99) < 50 {
+            format!("20{spelled}")
+        } else {
+            format!("19{spelled}")
+        }
     } else {
-        format!("19{spelled}")
+        spelled.to_string()
     };
     let rest = reaffirmation_strip_re().replace(input, "").into_owned();
     (Some(year), was_4digit, rest)
@@ -2365,6 +2370,7 @@ mod tests {
     fn round_trips_through_the_hash() {
         for input in [
             "CSA B149.1:20",
+            "CAN/CSA-C22.2 NO. 60601-1-1-02 (R011)",
             "CSA B149.1:F20",
             "B651HB-18",
             "CSA A165 SERIES:14 (R2024)",

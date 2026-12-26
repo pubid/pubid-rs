@@ -100,6 +100,7 @@ vendored_artifacts!(
     "idf" => IDF_ARTIFACT, idf_artifact,
     "csa" => CSA_ARTIFACT, csa_artifact,
     "cie" => CIE_ARTIFACT, cie_artifact,
+    "bipm" => BIPM_ARTIFACT, bipm_artifact,
 );
 
 /// A flavor's artifact by name; `None` when the crate carries no
@@ -156,6 +157,7 @@ pub fn flavor_artifact(flavor: &str) -> Option<Result<&'static PargArtifact>> {
         "idf" => Some(idf_artifact()),
         "csa" => Some(csa_artifact()),
         "cie" => Some(cie_artifact()),
+        "bipm" => Some(bipm_artifact()),
         _ => None,
     }
 }

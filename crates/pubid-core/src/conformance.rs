@@ -182,6 +182,10 @@ pub enum Identifier {
     /// and their proceedings papers, the tutorial bundles, the supplements,
     /// the corrigenda and the comma-list bundles).
     Cie(crate::cie::CieIdentifier),
+    /// A BIPM identifier (the six families: the committee documents, the
+    /// meetings, the Metrologia journal, the SI Brochure, the mises en
+    /// pratique and the Consultative-Committee guides).
+    Bipm(crate::bipm::BipmIdentifier),
 }
 
 impl Identifier {
@@ -233,6 +237,7 @@ impl Identifier {
             Identifier::Calconnect(id) => id.to_hash(),
             Identifier::Csa(id) => id.to_hash(),
             Identifier::Cie(id) => id.to_hash(),
+            Identifier::Bipm(id) => id.to_hash(),
         }
     }
 
@@ -284,6 +289,7 @@ impl Identifier {
             Identifier::Calconnect(id) => id.to_human(),
             Identifier::Csa(id) => id.to_human(),
             Identifier::Cie(id) => id.to_human(),
+            Identifier::Bipm(id) => id.to_human(),
         }
     }
 
@@ -335,6 +341,7 @@ impl Identifier {
             Identifier::Calconnect(id) => Some(id.to_urn()),
             Identifier::Csa(id) => id.to_urn(),
             Identifier::Cie(id) => Some(id.to_urn()),
+            Identifier::Bipm(id) => id.to_urn(),
         }
     }
 
@@ -462,6 +469,9 @@ impl Identifier {
             _ if kind.starts_with(crate::cie::KIND_PREFIX) => {
                 Ok(Identifier::Cie(crate::cie::CieIdentifier::from_hash(hash)?))
             }
+            _ if kind.starts_with(crate::bipm::KIND_PREFIX) => Ok(Identifier::Bipm(
+                crate::bipm::BipmIdentifier::from_hash(hash)?,
+            )),
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -581,6 +591,7 @@ flavor_impls!(
     "idf" => IdfImpl, Idf, crate::idf::IdfIdentifier,
     "csa" => CsaImpl, Csa, crate::csa::CsaIdentifier,
     "cie" => CieImpl, Cie, crate::cie::CieIdentifier,
+    "bipm" => BipmImpl, Bipm, crate::bipm::BipmIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -1130,6 +1141,16 @@ vendored_corpora!(
         ("standard.yaml", CIE_STANDARD),
         ("supplement.yaml", CIE_SUPPLEMENT),
         ("tutorial_bundle.yaml", CIE_TUTORIAL_BUNDLE),
+    ],
+    "bipm" => [
+        ("_status.yaml", BIPM_STATUS),
+        ("_negative.yaml", BIPM_NEGATIVE),
+        ("committee_document.yaml", BIPM_COMMITTEE_DOCUMENT),
+        ("guide.yaml", BIPM_GUIDE),
+        ("meeting.yaml", BIPM_MEETING),
+        ("mep.yaml", BIPM_MEP),
+        ("metrologia_article.yaml", BIPM_METROLOGIA_ARTICLE),
+        ("si_brochure.yaml", BIPM_SI_BROCHURE),
     ],
 );
 
