@@ -57,7 +57,7 @@ jobs:
             nesc ire ecma gb gost adobe plateau evs ccsds cen_cenelec nema \
             jis etsi doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs \
             eu arxiv ansi wmo iho iala iec iso itu ieee nist bsi asme jcgm omg \
-            sae astm tgpp idf csa; do
+            sae astm tgpp idf csa cie; do
             cmp "pubid-grammar/artifacts/$flavor.json" \
                 "crates/pubid-core/artifacts/$flavor.json"
           done
@@ -196,6 +196,10 @@ jobs:
           cargo run -q -p pubid -- parse "CSA C22.2 NO. 286:23" --flavor csa --json
           cargo run -q -p pubid -- parse "CAN/CSA-C22.2-60601-1-6:11 + A1:15 + A2:21 (R2021)" --flavor csa
           cargo run -q -p pubid -- parse "CSA ISO/IEC 8824-1:22" --flavor csa
+          cargo run -q -p pubid -- parse "CIE 015:2018" --flavor cie
+          cargo run -q -p pubid -- parse "CIE S 017/E:2011" --flavor cie --json
+          cargo run -q -p pubid -- parse "CIE 232:2019/Cor1:2020" --flavor cie
+          cargo run -q -p pubid -- parse "CIE 198-SP1.1:2011,198-SP1.2:2011" --flavor cie
           # The URN surface, both namespace classes.
           cargo run -q -p pubid -- urn "XEP 0004"
           cargo run -q -p pubid -- urn "IHO B-12 2.0.3"

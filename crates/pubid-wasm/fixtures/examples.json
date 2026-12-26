@@ -323,6 +323,33 @@
       "urn": "urn:cen:en:iec:60065:2014"
     }
   ],
+  "cie": [
+    {
+      "id": "cie.bundle.0145",
+      "input": "CIE 198-SP1.1:2011,198-SP1.2:2011,198-SP1.3:2011,198-SP1.4:2011",
+      "urn": "urn:cie:bundle:cie:bundle.CIE 198-SP1.1:2011,198-SP1.2:2011,198-SP1.3:2011,198-SP1.4:2011"
+    },
+    {
+      "id": "cie.conference.0316",
+      "input": "CIE x005-1992",
+      "urn": "urn:cie:cie:1992:sep.legacy"
+    },
+    {
+      "id": "cie.conference.0317",
+      "input": "CIE x006-1991",
+      "urn": "urn:cie:cie:1991:sep.legacy"
+    },
+    {
+      "id": "cie.conference.0318",
+      "input": "CIE x007-1993",
+      "urn": "urn:cie:cie:1993:sep.legacy"
+    },
+    {
+      "id": "cie.conference.0319",
+      "input": "CIE x008-1994",
+      "urn": "urn:cie:cie:1994:sep.legacy"
+    }
+  ],
   "csa": [
     {
       "id": "csa.bundled.0149",

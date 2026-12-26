@@ -1,0 +1,256 @@
+---
+- id: cie.joint_published.0256
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '017'
+    part: '4'
+    style: legacy
+    year: '1987'
+    copublisher: IEC
+  representations:
+    human: CIE IEC 017.4-1987
+    urn: urn:cie:joint-pub:cie-iec:017/4:1987:sep.legacy
+  style: v3
+- id: cie.joint_published.0258
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '10916'
+    year: '2024'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 10916:2024
+    urn: urn:cie:joint-pub:cie-iso:10916:2024:sep.current
+  style: v3
+- id: cie.joint_published.0259
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '11664'
+    part: '1'
+    year: '2019'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 11664-1:2019
+    urn: urn:cie:joint-pub:cie-iso:11664-1:2019:sep.current
+  style: v3
+- id: cie.joint_published.0260
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '11664'
+    part: '2'
+    year: '2022'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 11664-2:2022
+    urn: urn:cie:joint-pub:cie-iso:11664-2:2022:sep.current
+  style: v3
+- id: cie.joint_published.0261
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '11664'
+    part: '3'
+    year: '2019'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 11664-3:2019
+    urn: urn:cie:joint-pub:cie-iso:11664-3:2019:sep.current
+  style: v3
+- id: cie.joint_published.0262
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '11664'
+    part: '4'
+    year: '2019'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 11664-4:2019
+    urn: urn:cie:joint-pub:cie-iso:11664-4:2019:sep.current
+  style: v3
+- id: cie.joint_published.0263
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '11664'
+    part: '5'
+    year: '2016'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 11664-5:2016
+    urn: urn:cie:joint-pub:cie-iso:11664-5:2016:sep.current
+  style: v3
+- id: cie.joint_published.0264
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '11664'
+    part: '5'
+    year: '2024'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 11664-5:2024
+    urn: urn:cie:joint-pub:cie-iso:11664-5:2024:sep.current
+  style: v3
+- id: cie.joint_published.0265
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '11664'
+    part: '6'
+    year: '2014'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 11664-6:2014
+    urn: urn:cie:joint-pub:cie-iso:11664-6:2014:sep.current
+  style: v3
+- id: cie.joint_published.0266
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '11664'
+    part: '6'
+    year: '2022'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 11664-6:2022
+    urn: urn:cie:joint-pub:cie-iso:11664-6:2022:sep.current
+  style: v3
+- id: cie.joint_published.0267
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '17166'
+    year: '2019'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 17166:2019
+    urn: urn:cie:joint-pub:cie-iso:17166:2019:sep.current
+  style: v3
+- id: cie.joint_published.0268
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '19476'
+    year: '2014'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 19476:2014
+    urn: urn:cie:joint-pub:cie-iso:19476:2014:sep.current
+  style: v3
+- id: cie.joint_published.0269
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '20086'
+    year: '2019'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 20086:2019
+    urn: urn:cie:joint-pub:cie-iso:20086:2019:sep.current
+  style: v3
+- id: cie.joint_published.0270
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '23539'
+    year: '2023'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 23539:2023
+    urn: urn:cie:joint-pub:cie-iso:23539:2023:sep.current
+  style: v3
+- id: cie.joint_published.0271
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '23603'
+    year: '2024'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 23603:2024
+    urn: urn:cie:joint-pub:cie-iso:23603:2024:sep.current
+  style: v3
+- id: cie.joint_published.0272
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '28077'
+    year: '2016'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 28077:2016
+    urn: urn:cie:joint-pub:cie-iso:28077:2016:sep.current
+  style: v3
+- id: cie.joint_published.0273
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '28077'
+    year: '2024'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 28077:2024
+    urn: urn:cie:joint-pub:cie-iso:28077:2024:sep.current
+  style: v3
+- id: cie.joint_published.0274
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '8995'
+    part: '1'
+    year: '2025'
+    copublisher: ISO
+    language:
+      code: en
+      format: paren
+  representations:
+    human: CIE ISO 8995-1:2025(en)
+    urn: urn:cie:joint-pub:cie-iso:8995-1:2025:en:paren:sep.current
+  style: v3
+- id: cie.joint_published.0275
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '8995'
+    part: '3'
+    year: '2018'
+    copublisher: ISO
+  representations:
+    human: CIE ISO 8995-3:2018
+    urn: urn:cie:joint-pub:cie-iso:8995-3:2018:sep.current
+  style: v3
+- id: cie.joint_published.0276
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '23539'
+    stage: DIS
+    year: '2021'
+    copublisher: ISO
+  representations:
+    human: CIE ISO DIS 23539:2021
+    urn: urn:cie:joint-pub:cie-iso:23539:2021:dis:sep.current
+  style: v3
+- id: cie.joint_published.0277
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '21783'
+    year: '2022'
+    copublisher: ISO
+    language:
+      code: E
+      format: paren
+    doc_type: TR
+  representations:
+    human: CIE ISO TR 21783:2022(E)
+    urn: urn:cie:joint-pub:cie-iso:21783:2022:e:paren:sep.current:doctype.TR
+  style: v3
+- id: cie.joint_published.0278
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '22012'
+    year: '2019'
+    copublisher: ISO
+    doc_type: TS
+  representations:
+    human: CIE ISO TS 22012:2019
+    urn: urn:cie:joint-pub:cie-iso:22012:2019:sep.current:doctype.TS
+  style: v3
+- id: cie.joint_published.0279
+  identifier:
+    _type: pubid:cie:joint-published
+    number: '3092'
+    year: '2023'
+    copublisher: ISO/CIE
+    language:
+      code: E
+      format: paren
+    doc_type: TR
+  representations:
+    human: CIE ISO/CIE TR 3092:2023(E)
+    urn: urn:cie:joint-pub:cie-iso/cie:3092:2023:e:paren:sep.current:doctype.TR
+  style: v3

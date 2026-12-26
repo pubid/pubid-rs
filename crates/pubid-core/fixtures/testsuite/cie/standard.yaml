@@ -1,0 +1,2583 @@
+---
+- id: cie.standard.0001
+  identifier:
+    _type: pubid:cie:standard
+    number: '001'
+    style: legacy
+    year: '1980'
+  representations:
+    human: CIE 001-1980
+    urn: urn:cie:cie:001:1980:sep.legacy
+  style: v3
+- id: cie.standard.0002
+  identifier:
+    _type: pubid:cie:standard
+    number: '015'
+  representations:
+    human: CIE 015
+    urn: urn:cie:cie:015
+  style: v3
+- id: cie.standard.0003
+  identifier:
+    _type: pubid:cie:standard
+    number: '015'
+    year: '2018'
+  representations:
+    human: CIE 015:2018
+    urn: urn:cie:cie:015:2018:sep.current
+  style: v3
+- id: cie.standard.0004
+  identifier:
+    _type: pubid:cie:standard
+    number: '016'
+    style: legacy
+    year: '1970'
+  representations:
+    human: CIE 016-1970
+    urn: urn:cie:cie:016:1970:sep.legacy
+  style: v3
+- id: cie.standard.0005
+  identifier:
+    _type: pubid:cie:standard
+    number: '018'
+    style: legacy
+    year: '1983'
+    iteration: '2'
+  representations:
+    human: CIE 018.2-1983
+    urn: urn:cie:cie:018.2:1983:sep.legacy
+  style: v3
+- id: cie.standard.0006
+  identifier:
+    _type: pubid:cie:standard
+    number: '018'
+    year: '2019'
+  representations:
+    human: CIE 018:2019
+    urn: urn:cie:cie:018:2019:sep.current
+  style: v3
+- id: cie.standard.0007
+  identifier:
+    _type: pubid:cie:standard
+    number: '023'
+    style: legacy
+    year: '1973'
+  representations:
+    human: CIE 023-1973
+    urn: urn:cie:cie:023:1973:sep.legacy
+  style: v3
+- id: cie.standard.0008
+  identifier:
+    _type: pubid:cie:standard
+    number: '031'
+    style: legacy
+    year: '1976'
+  representations:
+    human: CIE 031-1976
+    urn: urn:cie:cie:031:1976:sep.legacy
+  style: v3
+- id: cie.standard.0009
+  identifier:
+    _type: pubid:cie:standard
+    number: '034'
+    style: legacy
+    year: '1977'
+  representations:
+    human: CIE 034-1977
+    urn: urn:cie:cie:034:1977:sep.legacy
+  style: v3
+- id: cie.standard.0010
+  identifier:
+    _type: pubid:cie:standard
+    number: '039'
+    style: legacy
+    year: '1983'
+    iteration: '2'
+  representations:
+    human: CIE 039.2-1983
+    urn: urn:cie:cie:039.2:1983:sep.legacy
+  style: v3
+- id: cie.standard.0011
+  identifier:
+    _type: pubid:cie:standard
+    number: '040'
+    style: legacy
+    year: '1978'
+  representations:
+    human: CIE 040-1978
+    urn: urn:cie:cie:040:1978:sep.legacy
+  style: v3
+- id: cie.standard.0012
+  identifier:
+    _type: pubid:cie:standard
+    number: '041'
+    style: legacy
+    year: '1978'
+  representations:
+    human: CIE 041-1978
+    urn: urn:cie:cie:041:1978:sep.legacy
+  style: v3
+- id: cie.standard.0013
+  identifier:
+    _type: pubid:cie:standard
+    number: '047'
+    style: legacy
+    year: '1979'
+  representations:
+    human: CIE 047-1979
+    urn: urn:cie:cie:047:1979:sep.legacy
+  style: v3
+- id: cie.standard.0014
+  identifier:
+    _type: pubid:cie:standard
+    number: '048'
+    style: legacy
+    year: '1980'
+  representations:
+    human: CIE 048-1980
+    urn: urn:cie:cie:048:1980:sep.legacy
+  style: v3
+- id: cie.standard.0015
+  identifier:
+    _type: pubid:cie:standard
+    number: '049'
+    style: legacy
+    year: '1981'
+  representations:
+    human: CIE 049-1981
+    urn: urn:cie:cie:049:1981:sep.legacy
+  style: v3
+- id: cie.standard.0016
+  identifier:
+    _type: pubid:cie:standard
+    number: '052'
+    style: legacy
+    year: '1982'
+  representations:
+    human: CIE 052-1982
+    urn: urn:cie:cie:052:1982:sep.legacy
+  style: v3
+- id: cie.standard.0017
+  identifier:
+    _type: pubid:cie:standard
+    number: '053'
+    style: legacy
+    year: '1982'
+  representations:
+    human: CIE 053-1982
+    urn: urn:cie:cie:053:1982:sep.legacy
+  style: v3
+- id: cie.standard.0018
+  identifier:
+    _type: pubid:cie:standard
+    number: '055'
+    style: legacy
+    year: '1983'
+  representations:
+    human: CIE 055-1983
+    urn: urn:cie:cie:055:1983:sep.legacy
+  style: v3
+- id: cie.standard.0019
+  identifier:
+    _type: pubid:cie:standard
+    number: '063'
+    style: legacy
+    year: '1984'
+  representations:
+    human: CIE 063-1984
+    urn: urn:cie:cie:063:1984:sep.legacy
+  style: v3
+- id: cie.standard.0020
+  identifier:
+    _type: pubid:cie:standard
+    number: '064'
+    style: legacy
+    year: '1984'
+  representations:
+    human: CIE 064-1984
+    urn: urn:cie:cie:064:1984:sep.legacy
+  style: v3
+- id: cie.standard.0021
+  identifier:
+    _type: pubid:cie:standard
+    number: '066'
+    style: legacy
+    year: '1984'
+  representations:
+    human: CIE 066-1984
+    urn: urn:cie:cie:066:1984:sep.legacy
+  style: v3
+- id: cie.standard.0022
+  identifier:
+    _type: pubid:cie:standard
+    number: '069'
+    style: legacy
+    year: '1987'
+  representations:
+    human: CIE 069-1987
+    urn: urn:cie:cie:069:1987:sep.legacy
+  style: v3
+- id: cie.standard.0023
+  identifier:
+    _type: pubid:cie:standard
+    number: '070'
+    style: legacy
+    year: '1987'
+  representations:
+    human: CIE 070-1987
+    urn: urn:cie:cie:070:1987:sep.legacy
+  style: v3
+- id: cie.standard.0024
+  identifier:
+    _type: pubid:cie:standard
+    number: '073'
+    style: legacy
+    year: '1988'
+  representations:
+    human: CIE 073-1988
+    urn: urn:cie:cie:073:1988:sep.legacy
+  style: v3
+- id: cie.standard.0025
+  identifier:
+    _type: pubid:cie:standard
+    number: '074'
+    style: legacy
+    year: '1988'
+  representations:
+    human: CIE 074-1988
+    urn: urn:cie:cie:074:1988:sep.legacy
+  style: v3
+- id: cie.standard.0026
+  identifier:
+    _type: pubid:cie:standard
+    number: '079'
+    style: legacy
+    year: '1988'
+  representations:
+    human: CIE 079-1988
+    urn: urn:cie:cie:079:1988:sep.legacy
+  style: v3
+- id: cie.standard.0027
+  identifier:
+    _type: pubid:cie:standard
+    number: '080'
+    style: legacy
+    year: '1989'
+  representations:
+    human: CIE 080-1989
+    urn: urn:cie:cie:080:1989:sep.legacy
+  style: v3
+- id: cie.standard.0028
+  identifier:
+    _type: pubid:cie:standard
+    number: '083'
+    style: legacy
+    year: '1989'
+  representations:
+    human: CIE 083-1989
+    urn: urn:cie:cie:083:1989:sep.legacy
+  style: v3
+- id: cie.standard.0029
+  identifier:
+    _type: pubid:cie:standard
+    number: '083'
+    year: '2019'
+  representations:
+    human: CIE 083:2019
+    urn: urn:cie:cie:083:2019:sep.current
+  style: v3
+- id: cie.standard.0030
+  identifier:
+    _type: pubid:cie:standard
+    number: '084'
+    style: legacy
+    year: '1989'
+  representations:
+    human: CIE 084-1989
+    urn: urn:cie:cie:084:1989:sep.legacy
+  style: v3
+- id: cie.standard.0031
+  identifier:
+    _type: pubid:cie:standard
+    number: '086'
+    style: legacy
+    year: '1990'
+  representations:
+    human: CIE 086-1990
+    urn: urn:cie:cie:086:1990:sep.legacy
+  style: v3
+- id: cie.standard.0032
+  identifier:
+    _type: pubid:cie:standard
+    number: '088'
+    year: '2004'
+  representations:
+    human: CIE 088:2004
+    urn: urn:cie:cie:088:2004:sep.current
+  style: v3
+- id: cie.standard.0033
+  identifier:
+    _type: pubid:cie:standard
+    number: '090'
+    style: legacy
+    year: '1991'
+  representations:
+    human: CIE 090-1991
+    urn: urn:cie:cie:090:1991:sep.legacy
+  style: v3
+- id: cie.standard.0034
+  identifier:
+    _type: pubid:cie:standard
+    number: '097'
+    style: legacy
+    year: '1992'
+  representations:
+    human: CIE 097-1992
+    urn: urn:cie:cie:097:1992:sep.legacy
+  style: v3
+- id: cie.standard.0035
+  identifier:
+    _type: pubid:cie:standard
+    number: '100'
+    style: legacy
+    year: '1992'
+  representations:
+    human: CIE 100-1992
+    urn: urn:cie:cie:100:1992:sep.legacy
+  style: v3
+- id: cie.standard.0036
+  identifier:
+    _type: pubid:cie:standard
+    number: '101'
+    style: legacy
+    year: '1993'
+  representations:
+    human: CIE 101-1993
+    urn: urn:cie:cie:101:1993:sep.legacy
+  style: v3
+- id: cie.standard.0037
+  identifier:
+    _type: pubid:cie:standard
+    number: '102'
+    style: legacy
+    year: '1993'
+  representations:
+    human: CIE 102-1993
+    urn: urn:cie:cie:102:1993:sep.legacy
+  style: v3
+- id: cie.standard.0038
+  identifier:
+    _type: pubid:cie:standard
+    number: '103'
+    style: legacy
+    year: '1993'
+  representations:
+    human: CIE 103-1993
+    urn: urn:cie:cie:103:1993:sep.legacy
+  style: v3
+- id: cie.standard.0039
+  identifier:
+    _type: pubid:cie:standard
+    number: '104'
+    style: legacy
+    year: '1993'
+  representations:
+    human: CIE 104-1993
+    urn: urn:cie:cie:104:1993:sep.legacy
+  style: v3
+- id: cie.standard.0040
+  identifier:
+    _type: pubid:cie:standard
+    number: '105'
+    style: legacy
+    year: '1993'
+  representations:
+    human: CIE 105-1993
+    urn: urn:cie:cie:105:1993:sep.legacy
+  style: v3
+- id: cie.standard.0041
+  identifier:
+    _type: pubid:cie:standard
+    number: '106'
+    style: legacy
+    year: '1993'
+  representations:
+    human: CIE 106-1993
+    urn: urn:cie:cie:106:1993:sep.legacy
+  style: v3
+- id: cie.standard.0042
+  identifier:
+    _type: pubid:cie:standard
+    number: '107'
+    style: legacy
+    year: '1994'
+  representations:
+    human: CIE 107-1994
+    urn: urn:cie:cie:107:1994:sep.legacy
+  style: v3
+- id: cie.standard.0043
+  identifier:
+    _type: pubid:cie:standard
+    number: '108'
+    style: legacy
+    year: '1994'
+  representations:
+    human: CIE 108-1994
+    urn: urn:cie:cie:108:1994:sep.legacy
+  style: v3
+- id: cie.standard.0044
+  identifier:
+    _type: pubid:cie:standard
+    number: '109'
+    style: legacy
+    year: '1994'
+  representations:
+    human: CIE 109-1994
+    urn: urn:cie:cie:109:1994:sep.legacy
+  style: v3
+- id: cie.standard.0045
+  identifier:
+    _type: pubid:cie:standard
+    number: '110'
+    style: legacy
+    year: '1994'
+  representations:
+    human: CIE 110-1994
+    urn: urn:cie:cie:110:1994:sep.legacy
+  style: v3
+- id: cie.standard.0046
+  identifier:
+    _type: pubid:cie:standard
+    number: '111'
+    style: legacy
+    year: '1994'
+  representations:
+    human: CIE 111-1994
+    urn: urn:cie:cie:111:1994:sep.legacy
+  style: v3
+- id: cie.standard.0047
+  identifier:
+    _type: pubid:cie:standard
+    number: '112'
+    style: legacy
+    year: '1994'
+  representations:
+    human: CIE 112-1994
+    urn: urn:cie:cie:112:1994:sep.legacy
+  style: v3
+- id: cie.standard.0048
+  identifier:
+    _type: pubid:cie:standard
+    number: '113'
+    style: legacy
+    year: '1995'
+  representations:
+    human: CIE 113-1995
+    urn: urn:cie:cie:113:1995:sep.legacy
+  style: v3
+- id: cie.standard.0049
+  identifier:
+    _type: pubid:cie:standard
+    number: '114'
+    style: legacy
+    year: '1994'
+  representations:
+    human: CIE 114-1994
+    urn: urn:cie:cie:114:1994:sep.legacy
+  style: v3
+- id: cie.standard.0050
+  identifier:
+    _type: pubid:cie:standard
+    number: '115'
+    style: legacy
+    year: '1995'
+  representations:
+    human: CIE 115-1995
+    urn: urn:cie:cie:115:1995:sep.legacy
+  style: v3
+- id: cie.standard.0051
+  identifier:
+    _type: pubid:cie:standard
+    number: '115'
+    year: '2010'
+  representations:
+    human: CIE 115:2010
+    urn: urn:cie:cie:115:2010:sep.current
+  style: v3
+- id: cie.standard.0052
+  identifier:
+    _type: pubid:cie:standard
+    number: '116'
+    style: legacy
+    year: '1995'
+  representations:
+    human: CIE 116-1995
+    urn: urn:cie:cie:116:1995:sep.legacy
+  style: v3
+- id: cie.standard.0053
+  identifier:
+    _type: pubid:cie:standard
+    number: '117'
+    style: legacy
+    year: '1995'
+  representations:
+    human: CIE 117-1995
+    urn: urn:cie:cie:117:1995:sep.legacy
+  style: v3
+- id: cie.standard.0054
+  identifier:
+    _type: pubid:cie:standard
+    number: '118'
+    style: legacy
+    year: '1995'
+  representations:
+    human: CIE 118-1995
+    urn: urn:cie:cie:118:1995:sep.legacy
+  style: v3
+- id: cie.standard.0055
+  identifier:
+    _type: pubid:cie:standard
+    number: '119'
+    style: legacy
+    year: '1995'
+  representations:
+    human: CIE 119-1995
+    urn: urn:cie:cie:119:1995:sep.legacy
+  style: v3
+- id: cie.standard.0056
+  identifier:
+    _type: pubid:cie:standard
+    number: '121'
+    style: legacy
+    year: '1996'
+  representations:
+    human: CIE 121-1996
+    urn: urn:cie:cie:121:1996:sep.legacy
+  style: v3
+- id: cie.standard.0058
+  identifier:
+    _type: pubid:cie:standard
+    number: '122'
+    style: legacy
+    year: '1996'
+  representations:
+    human: CIE 122-1996
+    urn: urn:cie:cie:122:1996:sep.legacy
+  style: v3
+- id: cie.standard.0059
+  identifier:
+    _type: pubid:cie:standard
+    number: '123'
+    style: legacy
+    year: '1997'
+  representations:
+    human: CIE 123-1997
+    urn: urn:cie:cie:123:1997:sep.legacy
+  style: v3
+- id: cie.standard.0060
+  identifier:
+    _type: pubid:cie:standard
+    number: '124'
+    style: legacy
+    year: '1997'
+  representations:
+    human: CIE 124-1997
+    urn: urn:cie:cie:124:1997:sep.legacy
+  style: v3
+- id: cie.standard.0061
+  identifier:
+    _type: pubid:cie:standard
+    number: '125'
+    style: legacy
+    year: '1997'
+  representations:
+    human: CIE 125-1997
+    urn: urn:cie:cie:125:1997:sep.legacy
+  style: v3
+- id: cie.standard.0062
+  identifier:
+    _type: pubid:cie:standard
+    number: '126'
+    style: legacy
+    year: '1997'
+  representations:
+    human: CIE 126-1997
+    urn: urn:cie:cie:126:1997:sep.legacy
+  style: v3
+- id: cie.standard.0063
+  identifier:
+    _type: pubid:cie:standard
+    number: '127'
+    year: '2007'
+  representations:
+    human: CIE 127:2007
+    urn: urn:cie:cie:127:2007:sep.current
+  style: v3
+- id: cie.standard.0064
+  identifier:
+    _type: pubid:cie:standard
+    number: '128'
+    style: legacy
+    year: '1998'
+  representations:
+    human: CIE 128-1998
+    urn: urn:cie:cie:128:1998:sep.legacy
+  style: v3
+- id: cie.standard.0065
+  identifier:
+    _type: pubid:cie:standard
+    number: '129'
+    style: legacy
+    year: '1998'
+  representations:
+    human: CIE 129-1998
+    urn: urn:cie:cie:129:1998:sep.legacy
+  style: v3
+- id: cie.standard.0066
+  identifier:
+    _type: pubid:cie:standard
+    number: '13'
+    style: legacy
+    year: '1995'
+    iteration: '3'
+  representations:
+    human: CIE 13.3-1995
+    urn: urn:cie:cie:13.3:1995:sep.legacy
+  style: v3
+- id: cie.standard.0067
+  identifier:
+    _type: pubid:cie:standard
+    number: '130'
+    style: legacy
+    year: '1998'
+  representations:
+    human: CIE 130-1998
+    urn: urn:cie:cie:130:1998:sep.legacy
+  style: v3
+- id: cie.standard.0068
+  identifier:
+    _type: pubid:cie:standard
+    number: '132'
+    style: legacy
+    year: '1999'
+  representations:
+    human: CIE 132-1999
+    urn: urn:cie:cie:132:1999:sep.legacy
+  style: v3
+- id: cie.standard.0069
+  identifier:
+    _type: pubid:cie:standard
+    number: '133'
+    style: legacy
+    year: '1999'
+  representations:
+    human: CIE 133-1999
+    urn: urn:cie:cie:133:1999:sep.legacy
+  style: v3
+- id: cie.standard.0070
+  identifier:
+    _type: pubid:cie:standard
+    number: '134'
+    style: legacy
+    year: '1999'
+  representations:
+    human: CIE 134-1999
+    urn: urn:cie:cie:134:1999:sep.legacy
+  style: v3
+- id: cie.standard.0071
+  identifier:
+    _type: pubid:cie:standard
+    number: '135'
+    style: legacy
+    year: '1999'
+  representations:
+    human: CIE 135-1999
+    urn: urn:cie:cie:135:1999:sep.legacy
+  style: v3
+- id: cie.standard.0072
+  identifier:
+    _type: pubid:cie:standard
+    number: '136'
+    style: legacy
+    year: '2000'
+  representations:
+    human: CIE 136-2000
+    urn: urn:cie:cie:136:2000:sep.legacy
+  style: v3
+- id: cie.standard.0073
+  identifier:
+    _type: pubid:cie:standard
+    number: '137'
+    style: legacy
+    year: '2000'
+  representations:
+    human: CIE 137-2000
+    urn: urn:cie:cie:137:2000:sep.legacy
+  style: v3
+- id: cie.standard.0074
+  identifier:
+    _type: pubid:cie:standard
+    number: '138'
+    style: legacy
+    year: '2000'
+  representations:
+    human: CIE 138-2000
+    urn: urn:cie:cie:138:2000:sep.legacy
+  style: v3
+- id: cie.standard.0075
+  identifier:
+    _type: pubid:cie:standard
+    number: '139'
+    style: legacy
+    year: '2001'
+  representations:
+    human: CIE 139-2001
+    urn: urn:cie:cie:139:2001:sep.legacy
+  style: v3
+- id: cie.standard.0076
+  identifier:
+    _type: pubid:cie:standard
+    number: '140'
+    style: legacy
+    year: '2000'
+  representations:
+    human: CIE 140-2000
+    urn: urn:cie:cie:140:2000:sep.legacy
+  style: v3
+- id: cie.standard.0077
+  identifier:
+    _type: pubid:cie:standard
+    number: '140'
+    year: '2019'
+  representations:
+    human: CIE 140:2019
+    urn: urn:cie:cie:140:2019:sep.current
+  style: v3
+- id: cie.standard.0078
+  identifier:
+    _type: pubid:cie:standard
+    number: '141'
+    style: legacy
+    year: '2001'
+  representations:
+    human: CIE 141-2001
+    urn: urn:cie:cie:141:2001:sep.legacy
+  style: v3
+- id: cie.standard.0079
+  identifier:
+    _type: pubid:cie:standard
+    number: '142'
+    style: legacy
+    year: '2001'
+  representations:
+    human: CIE 142-2001
+    urn: urn:cie:cie:142:2001:sep.legacy
+  style: v3
+- id: cie.standard.0080
+  identifier:
+    _type: pubid:cie:standard
+    number: '143'
+    style: legacy
+    year: '2001'
+  representations:
+    human: CIE 143-2001
+    urn: urn:cie:cie:143:2001:sep.legacy
+  style: v3
+- id: cie.standard.0081
+  identifier:
+    _type: pubid:cie:standard
+    number: '144'
+    year: '2001'
+  representations:
+    human: CIE 144:2001
+    urn: urn:cie:cie:144:2001:sep.current
+  style: v3
+- id: cie.standard.0082
+  identifier:
+    _type: pubid:cie:standard
+    number: '145'
+    year: '2002'
+  representations:
+    human: CIE 145:2002
+    urn: urn:cie:cie:145:2002:sep.current
+  style: v3
+- id: cie.standard.0083
+  identifier:
+    _type: pubid:cie:standard
+    number: '146'
+    part: '147'
+    year: '2002'
+    part_separator: slash
+  representations:
+    human: CIE 146/147:2002
+    urn: urn:cie:cie:146/147:2002:sep.current
+  style: v3
+- id: cie.standard.0084
+  identifier:
+    _type: pubid:cie:standard
+    number: '148'
+    year: '2002'
+  representations:
+    human: CIE 148:2002
+    urn: urn:cie:cie:148:2002:sep.current
+  style: v3
+- id: cie.standard.0085
+  identifier:
+    _type: pubid:cie:standard
+    number: '149'
+    year: '2002'
+  representations:
+    human: CIE 149:2002
+    urn: urn:cie:cie:149:2002:sep.current
+  style: v3
+- id: cie.standard.0086
+  identifier:
+    _type: pubid:cie:standard
+    number: '150'
+    year: '2003'
+  representations:
+    human: CIE 150:2003
+    urn: urn:cie:cie:150:2003:sep.current
+  style: v3
+- id: cie.standard.0087
+  identifier:
+    _type: pubid:cie:standard
+    number: '150'
+    year: '2017'
+  representations:
+    human: CIE 150:2017
+    urn: urn:cie:cie:150:2017:sep.current
+  style: v3
+- id: cie.standard.0088
+  identifier:
+    _type: pubid:cie:standard
+    number: '151'
+    year: '2003'
+  representations:
+    human: CIE 151:2003
+    urn: urn:cie:cie:151:2003:sep.current
+  style: v3
+- id: cie.standard.0089
+  identifier:
+    _type: pubid:cie:standard
+    number: '152'
+    year: '2003'
+  representations:
+    human: CIE 152:2003
+    urn: urn:cie:cie:152:2003:sep.current
+  style: v3
+- id: cie.standard.0090
+  identifier:
+    _type: pubid:cie:standard
+    number: '153'
+    year: '2003'
+  representations:
+    human: CIE 153:2003
+    urn: urn:cie:cie:153:2003:sep.current
+  style: v3
+- id: cie.standard.0091
+  identifier:
+    _type: pubid:cie:standard
+    number: '154'
+    year: '2003'
+  representations:
+    human: CIE 154:2003
+    urn: urn:cie:cie:154:2003:sep.current
+  style: v3
+- id: cie.standard.0092
+  identifier:
+    _type: pubid:cie:standard
+    number: '155'
+    year: '2003'
+  representations:
+    human: CIE 155:2003
+    urn: urn:cie:cie:155:2003:sep.current
+  style: v3
+- id: cie.standard.0093
+  identifier:
+    _type: pubid:cie:standard
+    number: '155'
+    year: '2003'
+    language:
+      code: RU
+      format: paren_year
+      translation_year: '2021'
+  representations:
+    human: CIE 155:2003 (RU-2021)
+    urn: urn:cie:cie:155:2003:ru:paren_year:sep.current
+  style: v3
+- id: cie.standard.0094
+  identifier:
+    _type: pubid:cie:standard
+    number: '156'
+    year: '2004'
+  representations:
+    human: CIE 156:2004
+    urn: urn:cie:cie:156:2004:sep.current
+  style: v3
+- id: cie.standard.0095
+  identifier:
+    _type: pubid:cie:standard
+    number: '157'
+    year: '2004'
+  representations:
+    human: CIE 157:2004
+    urn: urn:cie:cie:157:2004:sep.current
+  style: v3
+- id: cie.standard.0096
+  identifier:
+    _type: pubid:cie:standard
+    number: '158'
+    year: '2004'
+  representations:
+    human: CIE 158:2004
+    urn: urn:cie:cie:158:2004:sep.current
+  style: v3
+- id: cie.standard.0097
+  identifier:
+    _type: pubid:cie:standard
+    number: '158'
+    year: '2009'
+  representations:
+    human: CIE 158:2009
+    urn: urn:cie:cie:158:2009:sep.current
+  style: v3
+- id: cie.standard.0098
+  identifier:
+    _type: pubid:cie:standard
+    number: '159'
+    year: '2004'
+  representations:
+    human: CIE 159:2004
+    urn: urn:cie:cie:159:2004:sep.current
+  style: v3
+- id: cie.standard.0099
+  identifier:
+    _type: pubid:cie:standard
+    number: '15'
+    year: '2004'
+  representations:
+    human: CIE 15:2004
+    urn: urn:cie:cie:15:2004:sep.current
+  style: v3
+- id: cie.standard.0100
+  identifier:
+    _type: pubid:cie:standard
+    number: '160'
+    year: '2004'
+  representations:
+    human: CIE 160:2004
+    urn: urn:cie:cie:160:2004:sep.current
+  style: v3
+- id: cie.standard.0101
+  identifier:
+    _type: pubid:cie:standard
+    number: '161'
+    year: '2004'
+  representations:
+    human: CIE 161:2004
+    urn: urn:cie:cie:161:2004:sep.current
+  style: v3
+- id: cie.standard.0102
+  identifier:
+    _type: pubid:cie:standard
+    number: '162'
+    year: '2004'
+  representations:
+    human: CIE 162:2004
+    urn: urn:cie:cie:162:2004:sep.current
+  style: v3
+- id: cie.standard.0103
+  identifier:
+    _type: pubid:cie:standard
+    number: '162'
+    year: '2010'
+  representations:
+    human: CIE 162:2010
+    urn: urn:cie:cie:162:2010:sep.current
+  style: v3
+- id: cie.standard.0104
+  identifier:
+    _type: pubid:cie:standard
+    number: '163'
+    year: '2004'
+  representations:
+    human: CIE 163:2004
+    urn: urn:cie:cie:163:2004:sep.current
+  style: v3
+- id: cie.standard.0105
+  identifier:
+    _type: pubid:cie:standard
+    number: '164'
+    year: '2005'
+  representations:
+    human: CIE 164:2005
+    urn: urn:cie:cie:164:2005:sep.current
+  style: v3
+- id: cie.standard.0106
+  identifier:
+    _type: pubid:cie:standard
+    number: '165'
+    year: '2005'
+  representations:
+    human: CIE 165:2005
+    urn: urn:cie:cie:165:2005:sep.current
+  style: v3
+- id: cie.standard.0107
+  identifier:
+    _type: pubid:cie:standard
+    number: '166'
+    year: '2005'
+  representations:
+    human: CIE 166:2005
+    urn: urn:cie:cie:166:2005:sep.current
+  style: v3
+- id: cie.standard.0108
+  identifier:
+    _type: pubid:cie:standard
+    number: '167'
+    year: '2005'
+  representations:
+    human: CIE 167:2005
+    urn: urn:cie:cie:167:2005:sep.current
+  style: v3
+- id: cie.standard.0109
+  identifier:
+    _type: pubid:cie:standard
+    number: '168'
+    year: '2005'
+  representations:
+    human: CIE 168:2005
+    urn: urn:cie:cie:168:2005:sep.current
+  style: v3
+- id: cie.standard.0110
+  identifier:
+    _type: pubid:cie:standard
+    number: '169'
+    year: '2005'
+  representations:
+    human: CIE 169:2005
+    urn: urn:cie:cie:169:2005:sep.current
+  style: v3
+- id: cie.standard.0111
+  identifier:
+    _type: pubid:cie:standard
+    number: '170'
+    part: '1'
+    year: '2006'
+    part_separator: dash
+  representations:
+    human: CIE 170-1:2006
+    urn: urn:cie:cie:170-1:2006:sep.current
+  style: v3
+- id: cie.standard.0112
+  identifier:
+    _type: pubid:cie:standard
+    number: '170'
+    part: '2'
+    year: '2015'
+    part_separator: dash
+  representations:
+    human: CIE 170-2:2015
+    urn: urn:cie:cie:170-2:2015:sep.current
+  style: v3
+- id: cie.standard.0113
+  identifier:
+    _type: pubid:cie:standard
+    number: '171'
+    year: '2006'
+  representations:
+    human: CIE 171:2006
+    urn: urn:cie:cie:171:2006:sep.current
+  style: v3
+- id: cie.standard.0114
+  identifier:
+    _type: pubid:cie:standard
+    number: '172'
+    year: '2006'
+  representations:
+    human: CIE 172:2006
+    urn: urn:cie:cie:172:2006:sep.current
+  style: v3
+- id: cie.standard.0115
+  identifier:
+    _type: pubid:cie:standard
+    number: '173'
+    year: '2006'
+  representations:
+    human: CIE 173:2006
+    urn: urn:cie:cie:173:2006:sep.current
+  style: v3
+- id: cie.standard.0116
+  identifier:
+    _type: pubid:cie:standard
+    number: '173'
+    year: '2012'
+  representations:
+    human: CIE 173:2012
+    urn: urn:cie:cie:173:2012:sep.current
+  style: v3
+- id: cie.standard.0117
+  identifier:
+    _type: pubid:cie:standard
+    number: '174'
+    year: '2006'
+  representations:
+    human: CIE 174:2006
+    urn: urn:cie:cie:174:2006:sep.current
+  style: v3
+- id: cie.standard.0118
+  identifier:
+    _type: pubid:cie:standard
+    number: '175'
+    year: '2006'
+  representations:
+    human: CIE 175:2006
+    urn: urn:cie:cie:175:2006:sep.current
+  style: v3
+- id: cie.standard.0119
+  identifier:
+    _type: pubid:cie:standard
+    number: '176'
+    year: '2006'
+  representations:
+    human: CIE 176:2006
+    urn: urn:cie:cie:176:2006:sep.current
+  style: v3
+- id: cie.standard.0120
+  identifier:
+    _type: pubid:cie:standard
+    number: '177'
+    year: '2007'
+  representations:
+    human: CIE 177:2007
+    urn: urn:cie:cie:177:2007:sep.current
+  style: v3
+- id: cie.standard.0121
+  identifier:
+    _type: pubid:cie:standard
+    number: '178'
+    year: '2007'
+  representations:
+    human: CIE 178:2007
+    urn: urn:cie:cie:178:2007:sep.current
+  style: v3
+- id: cie.standard.0122
+  identifier:
+    _type: pubid:cie:standard
+    number: '179'
+    year: '2007'
+  representations:
+    human: CIE 179:2007
+    urn: urn:cie:cie:179:2007:sep.current
+  style: v3
+- id: cie.standard.0123
+  identifier:
+    _type: pubid:cie:standard
+    number: '180'
+    year: '2007'
+  representations:
+    human: CIE 180:2007
+    urn: urn:cie:cie:180:2007:sep.current
+  style: v3
+- id: cie.standard.0124
+  identifier:
+    _type: pubid:cie:standard
+    number: '181'
+    year: '2007'
+  representations:
+    human: CIE 181:2007
+    urn: urn:cie:cie:181:2007:sep.current
+  style: v3
+- id: cie.standard.0125
+  identifier:
+    _type: pubid:cie:standard
+    number: '182'
+    year: '2007'
+  representations:
+    human: CIE 182:2007
+    urn: urn:cie:cie:182:2007:sep.current
+  style: v3
+- id: cie.standard.0126
+  identifier:
+    _type: pubid:cie:standard
+    number: '183'
+    year: '2008'
+  representations:
+    human: CIE 183:2008
+    urn: urn:cie:cie:183:2008:sep.current
+  style: v3
+- id: cie.standard.0127
+  identifier:
+    _type: pubid:cie:standard
+    number: '184'
+    year: '2009'
+  representations:
+    human: CIE 184:2009
+    urn: urn:cie:cie:184:2009:sep.current
+  style: v3
+- id: cie.standard.0128
+  identifier:
+    _type: pubid:cie:standard
+    number: '185'
+    year: '2009'
+  representations:
+    human: CIE 185:2009
+    urn: urn:cie:cie:185:2009:sep.current
+  style: v3
+- id: cie.standard.0129
+  identifier:
+    _type: pubid:cie:standard
+    number: '186'
+    year: '2010'
+  representations:
+    human: CIE 186:2010
+    urn: urn:cie:cie:186:2010:sep.current
+  style: v3
+- id: cie.standard.0130
+  identifier:
+    _type: pubid:cie:standard
+    number: '187'
+    style: legacy
+    year: '2010'
+    language:
+      code: RU
+      format: paren_year
+      translation_year: '2020'
+  representations:
+    human: CIE 187-2010 (RU-2020)
+    urn: urn:cie:cie:187:2010:ru:paren_year:sep.legacy
+  style: v3
+- id: cie.standard.0131
+  identifier:
+    _type: pubid:cie:standard
+    number: '187'
+    year: '2010'
+  representations:
+    human: CIE 187:2010
+    urn: urn:cie:cie:187:2010:sep.current
+  style: v3
+- id: cie.standard.0132
+  identifier:
+    _type: pubid:cie:standard
+    number: '188'
+    year: '2010'
+  representations:
+    human: CIE 188:2010
+    urn: urn:cie:cie:188:2010:sep.current
+  style: v3
+- id: cie.standard.0133
+  identifier:
+    _type: pubid:cie:standard
+    number: '189'
+    year: '2010'
+  representations:
+    human: CIE 189:2010
+    urn: urn:cie:cie:189:2010:sep.current
+  style: v3
+- id: cie.standard.0134
+  identifier:
+    _type: pubid:cie:standard
+    number: '19'
+    part: '2'
+    style: legacy
+    year: '1981'
+    iteration: '1'
+  representations:
+    human: CIE 19/2.1-1981
+    urn: urn:cie:cie:19/2.1:1981:sep.legacy
+  style: v3
+- id: cie.standard.0135
+  identifier:
+    _type: pubid:cie:standard
+    number: '19'
+    part: '2'
+    style: legacy
+    year: '1981'
+    iteration: '2'
+  representations:
+    human: CIE 19/2.2-1981
+    urn: urn:cie:cie:19/2.2:1981:sep.legacy
+  style: v3
+- id: cie.standard.0136
+  identifier:
+    _type: pubid:cie:standard
+    number: '190'
+    year: '2010'
+  representations:
+    human: CIE 190:2010
+    urn: urn:cie:cie:190:2010:sep.current
+  style: v3
+- id: cie.standard.0137
+  identifier:
+    _type: pubid:cie:standard
+    number: '191'
+    year: '2010'
+  representations:
+    human: CIE 191:2010
+    urn: urn:cie:cie:191:2010:sep.current
+  style: v3
+- id: cie.standard.0138
+  identifier:
+    _type: pubid:cie:standard
+    number: '192'
+    year: '2010'
+  representations:
+    human: CIE 192:2010
+    urn: urn:cie:cie:192:2010:sep.current
+  style: v3
+- id: cie.standard.0139
+  identifier:
+    _type: pubid:cie:standard
+    number: '193'
+    year: '2010'
+  representations:
+    human: CIE 193:2010
+    urn: urn:cie:cie:193:2010:sep.current
+  style: v3
+- id: cie.standard.0140
+  identifier:
+    _type: pubid:cie:standard
+    number: '194'
+    year: '2011'
+  representations:
+    human: CIE 194:2011
+    urn: urn:cie:cie:194:2011:sep.current
+  style: v3
+- id: cie.standard.0141
+  identifier:
+    _type: pubid:cie:standard
+    number: '195'
+    year: '2011'
+  representations:
+    human: CIE 195:2011
+    urn: urn:cie:cie:195:2011:sep.current
+  style: v3
+- id: cie.standard.0142
+  identifier:
+    _type: pubid:cie:standard
+    number: '196'
+    year: '2011'
+  representations:
+    human: CIE 196:2011
+    urn: urn:cie:cie:196:2011:sep.current
+  style: v3
+- id: cie.standard.0143
+  identifier:
+    _type: pubid:cie:standard
+    number: '197'
+    year: '2011'
+  representations:
+    human: CIE 197:2011
+    urn: urn:cie:cie:197:2011:sep.current
+  style: v3
+- id: cie.standard.0144
+  identifier:
+    _type: pubid:cie:standard
+    number: '198'
+  representations:
+    human: CIE 198
+    urn: urn:cie:cie:198
+  style: v3
+- id: cie.standard.0148
+  identifier:
+    _type: pubid:cie:standard
+    number: '198'
+    year: '2011'
+  representations:
+    human: CIE 198:2011
+    urn: urn:cie:cie:198:2011:sep.current
+  style: v3
+- id: cie.standard.0149
+  identifier:
+    _type: pubid:cie:standard
+    number: '199'
+    year: '2011'
+  representations:
+    human: CIE 199:2011
+    urn: urn:cie:cie:199:2011:sep.current
+  style: v3
+- id: cie.standard.0150
+  identifier:
+    _type: pubid:cie:standard
+    number: '200'
+    year: '2011'
+  representations:
+    human: CIE 200:2011
+    urn: urn:cie:cie:200:2011:sep.current
+  style: v3
+- id: cie.standard.0151
+  identifier:
+    _type: pubid:cie:standard
+    number: '201'
+    year: '2011'
+  representations:
+    human: CIE 201:2011
+    urn: urn:cie:cie:201:2011:sep.current
+  style: v3
+- id: cie.standard.0152
+  identifier:
+    _type: pubid:cie:standard
+    number: '202'
+    year: '2011'
+  representations:
+    human: CIE 202:2011
+    urn: urn:cie:cie:202:2011:sep.current
+  style: v3
+- id: cie.standard.0153
+  identifier:
+    _type: pubid:cie:standard
+    number: '203'
+    year: '2012'
+  representations:
+    human: CIE 203:2012
+    urn: urn:cie:cie:203:2012:sep.current
+  style: v3
+- id: cie.standard.0154
+  identifier:
+    _type: pubid:cie:standard
+    number: '204'
+    year: '2013'
+  representations:
+    human: CIE 204:2013
+    urn: urn:cie:cie:204:2013:sep.current
+  style: v3
+- id: cie.standard.0155
+  identifier:
+    _type: pubid:cie:standard
+    number: '205'
+    year: '2013'
+  representations:
+    human: CIE 205:2013
+    urn: urn:cie:cie:205:2013:sep.current
+  style: v3
+- id: cie.standard.0156
+  identifier:
+    _type: pubid:cie:standard
+    number: '206'
+    year: '2014'
+  representations:
+    human: CIE 206:2014
+    urn: urn:cie:cie:206:2014:sep.current
+  style: v3
+- id: cie.standard.0157
+  identifier:
+    _type: pubid:cie:standard
+    number: '207'
+    year: '2014'
+  representations:
+    human: CIE 207:2014
+    urn: urn:cie:cie:207:2014:sep.current
+  style: v3
+- id: cie.standard.0158
+  identifier:
+    _type: pubid:cie:standard
+    number: '208'
+    year: '2014'
+  representations:
+    human: CIE 208:2014
+    urn: urn:cie:cie:208:2014:sep.current
+  style: v3
+- id: cie.standard.0159
+  identifier:
+    _type: pubid:cie:standard
+    number: '209'
+    year: '2014'
+  representations:
+    human: CIE 209:2014
+    urn: urn:cie:cie:209:2014:sep.current
+  style: v3
+- id: cie.standard.0160
+  identifier:
+    _type: pubid:cie:standard
+    number: '210'
+    year: '2014'
+  representations:
+    human: CIE 210:2014
+    urn: urn:cie:cie:210:2014:sep.current
+  style: v3
+- id: cie.standard.0161
+  identifier:
+    _type: pubid:cie:standard
+    number: '211'
+    year: '2014'
+  representations:
+    human: CIE 211:2014
+    urn: urn:cie:cie:211:2014:sep.current
+  style: v3
+- id: cie.standard.0162
+  identifier:
+    _type: pubid:cie:standard
+    number: '212'
+    year: '2014'
+  representations:
+    human: CIE 212:2014
+    urn: urn:cie:cie:212:2014:sep.current
+  style: v3
+- id: cie.standard.0163
+  identifier:
+    _type: pubid:cie:standard
+    number: '213'
+    year: '2014'
+  representations:
+    human: CIE 213:2014
+    urn: urn:cie:cie:213:2014:sep.current
+  style: v3
+- id: cie.standard.0164
+  identifier:
+    _type: pubid:cie:standard
+    number: '214'
+    year: '2014'
+  representations:
+    human: CIE 214:2014
+    urn: urn:cie:cie:214:2014:sep.current
+  style: v3
+- id: cie.standard.0165
+  identifier:
+    _type: pubid:cie:standard
+    number: '215'
+    year: '2014'
+  representations:
+    human: CIE 215:2014
+    urn: urn:cie:cie:215:2014:sep.current
+  style: v3
+- id: cie.standard.0166
+  identifier:
+    _type: pubid:cie:standard
+    number: '216'
+    year: '2015'
+  representations:
+    human: CIE 216:2015
+    urn: urn:cie:cie:216:2015:sep.current
+  style: v3
+- id: cie.standard.0167
+  identifier:
+    _type: pubid:cie:standard
+    number: '217'
+    year: '2016'
+  representations:
+    human: CIE 217:2016
+    urn: urn:cie:cie:217:2016:sep.current
+  style: v3
+- id: cie.standard.0168
+  identifier:
+    _type: pubid:cie:standard
+    number: '218'
+    year: '2016'
+  representations:
+    human: CIE 218:2016
+    urn: urn:cie:cie:218:2016:sep.current
+  style: v3
+- id: cie.standard.0169
+  identifier:
+    _type: pubid:cie:standard
+    number: '219'
+    year: '2016'
+  representations:
+    human: CIE 219:2016
+    urn: urn:cie:cie:219:2016:sep.current
+  style: v3
+- id: cie.standard.0170
+  identifier:
+    _type: pubid:cie:standard
+    number: '220'
+    year: '2016'
+  representations:
+    human: CIE 220:2016
+    urn: urn:cie:cie:220:2016:sep.current
+  style: v3
+- id: cie.standard.0171
+  identifier:
+    _type: pubid:cie:standard
+    number: '221'
+    year: '2016'
+  representations:
+    human: CIE 221:2016
+    urn: urn:cie:cie:221:2016:sep.current
+  style: v3
+- id: cie.standard.0172
+  identifier:
+    _type: pubid:cie:standard
+    number: '222'
+    year: '2017'
+  representations:
+    human: CIE 222:2017
+    urn: urn:cie:cie:222:2017:sep.current
+  style: v3
+- id: cie.standard.0173
+  identifier:
+    _type: pubid:cie:standard
+    number: '223'
+    year: '2017'
+  representations:
+    human: CIE 223:2017
+    urn: urn:cie:cie:223:2017:sep.current
+  style: v3
+- id: cie.standard.0174
+  identifier:
+    _type: pubid:cie:standard
+    number: '224'
+    year: '2017'
+  representations:
+    human: CIE 224:2017
+    urn: urn:cie:cie:224:2017:sep.current
+  style: v3
+- id: cie.standard.0175
+  identifier:
+    _type: pubid:cie:standard
+    number: '225'
+    year: '2017'
+  representations:
+    human: CIE 225:2017
+    urn: urn:cie:cie:225:2017:sep.current
+  style: v3
+- id: cie.standard.0176
+  identifier:
+    _type: pubid:cie:standard
+    number: '226'
+    year: '2017'
+  representations:
+    human: CIE 226:2017
+    urn: urn:cie:cie:226:2017:sep.current
+  style: v3
+- id: cie.standard.0177
+  identifier:
+    _type: pubid:cie:standard
+    number: '227'
+    year: '2017'
+  representations:
+    human: CIE 227:2017
+    urn: urn:cie:cie:227:2017:sep.current
+  style: v3
+- id: cie.standard.0178
+  identifier:
+    _type: pubid:cie:standard
+    number: '228'
+    year: '2018'
+  representations:
+    human: CIE 228:2018
+    urn: urn:cie:cie:228:2018:sep.current
+  style: v3
+- id: cie.standard.0179
+  identifier:
+    _type: pubid:cie:standard
+    number: '229'
+    year: '2018'
+  representations:
+    human: CIE 229:2018
+    urn: urn:cie:cie:229:2018:sep.current
+  style: v3
+- id: cie.standard.0180
+  identifier:
+    _type: pubid:cie:standard
+    number: '230'
+    year: '2019'
+  representations:
+    human: CIE 230:2019
+    urn: urn:cie:cie:230:2019:sep.current
+  style: v3
+- id: cie.standard.0181
+  identifier:
+    _type: pubid:cie:standard
+    number: '231'
+    year: '2019'
+  representations:
+    human: CIE 231:2019
+    urn: urn:cie:cie:231:2019:sep.current
+  style: v3
+- id: cie.standard.0182
+  identifier:
+    _type: pubid:cie:standard
+    number: '232'
+    year: '2019'
+  representations:
+    human: CIE 232:2019
+    urn: urn:cie:cie:232:2019:sep.current
+  style: v3
+- id: cie.standard.0183
+  identifier:
+    _type: pubid:cie:standard
+    number: '232'
+    year: '2019'
+    language:
+      code: DE
+      format: paren
+  representations:
+    human: CIE 232:2019(DE)
+    urn: urn:cie:cie:232:2019:de:paren:sep.current
+  style: v3
+- id: cie.standard.0185
+  identifier:
+    _type: pubid:cie:standard
+    number: '233'
+    year: '2019'
+  representations:
+    human: CIE 233:2019
+    urn: urn:cie:cie:233:2019:sep.current
+  style: v3
+- id: cie.standard.0186
+  identifier:
+    _type: pubid:cie:standard
+    number: '234'
+    year: '2019'
+  representations:
+    human: CIE 234:2019
+    urn: urn:cie:cie:234:2019:sep.current
+  style: v3
+- id: cie.standard.0187
+  identifier:
+    _type: pubid:cie:standard
+    number: '235'
+    year: '2019'
+  representations:
+    human: CIE 235:2019
+    urn: urn:cie:cie:235:2019:sep.current
+  style: v3
+- id: cie.standard.0188
+  identifier:
+    _type: pubid:cie:standard
+    number: '236'
+    year: '2019'
+  representations:
+    human: CIE 236:2019
+    urn: urn:cie:cie:236:2019:sep.current
+  style: v3
+- id: cie.standard.0189
+  identifier:
+    _type: pubid:cie:standard
+    number: '237'
+    year: '2020'
+  representations:
+    human: CIE 237:2020
+    urn: urn:cie:cie:237:2020:sep.current
+  style: v3
+- id: cie.standard.0190
+  identifier:
+    _type: pubid:cie:standard
+    number: '238'
+    year: '2020'
+  representations:
+    human: CIE 238:2020
+    urn: urn:cie:cie:238:2020:sep.current
+  style: v3
+- id: cie.standard.0191
+  identifier:
+    _type: pubid:cie:standard
+    number: '239'
+    year: '2020'
+  representations:
+    human: CIE 239:2020
+    urn: urn:cie:cie:239:2020:sep.current
+  style: v3
+- id: cie.standard.0192
+  identifier:
+    _type: pubid:cie:standard
+    number: '240'
+    year: '2020'
+  representations:
+    human: CIE 240:2020
+    urn: urn:cie:cie:240:2020:sep.current
+  style: v3
+- id: cie.standard.0193
+  identifier:
+    _type: pubid:cie:standard
+    number: '241'
+    year: '2020'
+  representations:
+    human: CIE 241:2020
+    urn: urn:cie:cie:241:2020:sep.current
+  style: v3
+- id: cie.standard.0194
+  identifier:
+    _type: pubid:cie:standard
+    number: '242'
+    year: '2020'
+  representations:
+    human: CIE 242:2020
+    urn: urn:cie:cie:242:2020:sep.current
+  style: v3
+- id: cie.standard.0195
+  identifier:
+    _type: pubid:cie:standard
+    number: '243'
+    year: '2021'
+  representations:
+    human: CIE 243:2021
+    urn: urn:cie:cie:243:2021:sep.current
+  style: v3
+- id: cie.standard.0196
+  identifier:
+    _type: pubid:cie:standard
+    number: '243'
+    year: '2021'
+    language:
+      code: CN
+      format: paren
+  representations:
+    human: CIE 243:2021(CN)
+    urn: urn:cie:cie:243:2021:cn:paren:sep.current
+  style: v3
+- id: cie.standard.0197
+  identifier:
+    _type: pubid:cie:standard
+    number: '243'
+    year: '2021'
+    language:
+      code: ES
+      format: paren
+  representations:
+    human: CIE 243:2021(ES)
+    urn: urn:cie:cie:243:2021:es:paren:sep.current
+  style: v3
+- id: cie.standard.0198
+  identifier:
+    _type: pubid:cie:standard
+    number: '244'
+    year: '2021'
+  representations:
+    human: CIE 244:2021
+    urn: urn:cie:cie:244:2021:sep.current
+  style: v3
+- id: cie.standard.0199
+  identifier:
+    _type: pubid:cie:standard
+    number: '245'
+    year: '2021'
+  representations:
+    human: CIE 245:2021
+    urn: urn:cie:cie:245:2021:sep.current
+  style: v3
+- id: cie.standard.0200
+  identifier:
+    _type: pubid:cie:standard
+    number: '246'
+    year: '2021'
+  representations:
+    human: CIE 246:2021
+    urn: urn:cie:cie:246:2021:sep.current
+  style: v3
+- id: cie.standard.0201
+  identifier:
+    _type: pubid:cie:standard
+    number: '247'
+    year: '2021'
+  representations:
+    human: CIE 247:2021
+    urn: urn:cie:cie:247:2021:sep.current
+  style: v3
+- id: cie.standard.0202
+  identifier:
+    _type: pubid:cie:standard
+    number: '248'
+    year: '2022'
+  representations:
+    human: CIE 248:2022
+    urn: urn:cie:cie:248:2022:sep.current
+  style: v3
+- id: cie.standard.0203
+  identifier:
+    _type: pubid:cie:standard
+    number: '249'
+    year: '2022'
+  representations:
+    human: CIE 249:2022
+    urn: urn:cie:cie:249:2022:sep.current
+  style: v3
+- id: cie.standard.0205
+  identifier:
+    _type: pubid:cie:standard
+    number: '250'
+    year: '2022'
+  representations:
+    human: CIE 250:2022
+    urn: urn:cie:cie:250:2022:sep.current
+  style: v3
+- id: cie.standard.0206
+  identifier:
+    _type: pubid:cie:standard
+    number: '251'
+    year: '2023'
+  representations:
+    human: CIE 251:2023
+    urn: urn:cie:cie:251:2023:sep.current
+  style: v3
+- id: cie.standard.0207
+  identifier:
+    _type: pubid:cie:standard
+    number: '252'
+    year: '2024'
+  representations:
+    human: CIE 252:2024
+    urn: urn:cie:cie:252:2024:sep.current
+  style: v3
+- id: cie.standard.0208
+  identifier:
+    _type: pubid:cie:standard
+    number: '253'
+    year: '2024'
+  representations:
+    human: CIE 253:2024
+    urn: urn:cie:cie:253:2024:sep.current
+  style: v3
+- id: cie.standard.0209
+  identifier:
+    _type: pubid:cie:standard
+    number: '254'
+    year: '2024'
+  representations:
+    human: CIE 254:2024
+    urn: urn:cie:cie:254:2024:sep.current
+  style: v3
+- id: cie.standard.0210
+  identifier:
+    _type: pubid:cie:standard
+    number: '255'
+    year: '2025'
+  representations:
+    human: CIE 255:2025
+    urn: urn:cie:cie:255:2025:sep.current
+  style: v3
+- id: cie.standard.0211
+  identifier:
+    _type: pubid:cie:standard
+    number: '256'
+    year: '2025'
+  representations:
+    human: CIE 256:2025
+    urn: urn:cie:cie:256:2025:sep.current
+  style: v3
+- id: cie.standard.0212
+  identifier:
+    _type: pubid:cie:standard
+    number: '32'
+    style: legacy
+    year: '1977'
+  representations:
+    human: CIE 32-1977
+    urn: urn:cie:cie:32:1977:sep.legacy
+  style: v3
+- id: cie.standard.0213
+  identifier:
+    _type: pubid:cie:standard
+    number: '33'
+    style: legacy
+    year: '1977'
+  representations:
+    human: CIE 33-1977
+    urn: urn:cie:cie:33:1977:sep.legacy
+  style: v3
+- id: cie.standard.0214
+  identifier:
+    _type: pubid:cie:standard
+    number: '38'
+    style: legacy
+    year: '1977'
+  representations:
+    human: CIE 38-1977
+    urn: urn:cie:cie:38:1977:sep.legacy
+  style: v3
+- id: cie.standard.0215
+  identifier:
+    _type: pubid:cie:standard
+    number: '42'
+    style: legacy
+    year: '1978'
+  representations:
+    human: CIE 42-1978
+    urn: urn:cie:cie:42:1978:sep.legacy
+  style: v3
+- id: cie.standard.0216
+  identifier:
+    _type: pubid:cie:standard
+    number: '43'
+    style: legacy
+    year: '1979'
+  representations:
+    human: CIE 43-1979
+    urn: urn:cie:cie:43:1979:sep.legacy
+  style: v3
+- id: cie.standard.0217
+  identifier:
+    _type: pubid:cie:standard
+    number: '44'
+    style: legacy
+    year: '1979'
+  representations:
+    human: CIE 44-1979
+    urn: urn:cie:cie:44:1979:sep.legacy
+  style: v3
+- id: cie.standard.0218
+  identifier:
+    _type: pubid:cie:standard
+    number: '45'
+    style: legacy
+    year: '1979'
+  representations:
+    human: CIE 45-1979
+    urn: urn:cie:cie:45:1979:sep.legacy
+  style: v3
+- id: cie.standard.0219
+  identifier:
+    _type: pubid:cie:standard
+    number: '46'
+    style: legacy
+    year: '1979'
+  representations:
+    human: CIE 46-1979
+    urn: urn:cie:cie:46:1979:sep.legacy
+  style: v3
+- id: cie.standard.0220
+  identifier:
+    _type: pubid:cie:standard
+    number: '51'
+    style: legacy
+    year: '1999'
+    iteration: '2'
+  representations:
+    human: CIE 51.2-1999
+    urn: urn:cie:cie:51.2:1999:sep.legacy
+  style: v3
+- id: cie.standard.0221
+  identifier:
+    _type: pubid:cie:standard
+    number: '54'
+    style: legacy
+    year: '2001'
+    iteration: '2'
+  representations:
+    human: CIE 54.2-2001
+    urn: urn:cie:cie:54.2:2001:sep.legacy
+  style: v3
+- id: cie.standard.0222
+  identifier:
+    _type: pubid:cie:standard
+    number: '57'
+    style: legacy
+    year: '1983'
+  representations:
+    human: CIE 57-1983
+    urn: urn:cie:cie:57:1983:sep.legacy
+  style: v3
+- id: cie.standard.0223
+  identifier:
+    _type: pubid:cie:standard
+    number: '58'
+    style: legacy
+    year: '1983'
+  representations:
+    human: CIE 58-1983
+    urn: urn:cie:cie:58:1983:sep.legacy
+  style: v3
+- id: cie.standard.0224
+  identifier:
+    _type: pubid:cie:standard
+    number: '59'
+    style: legacy
+    year: '1984'
+  representations:
+    human: CIE 59-1984
+    urn: urn:cie:cie:59:1984:sep.legacy
+  style: v3
+- id: cie.standard.0225
+  identifier:
+    _type: pubid:cie:standard
+    number: '61'
+    style: legacy
+    year: '1984'
+  representations:
+    human: CIE 61-1984
+    urn: urn:cie:cie:61:1984:sep.legacy
+  style: v3
+- id: cie.standard.0226
+  identifier:
+    _type: pubid:cie:standard
+    number: '62'
+    style: legacy
+    year: '1984'
+  representations:
+    human: CIE 62-1984
+    urn: urn:cie:cie:62:1984:sep.legacy
+  style: v3
+- id: cie.standard.0227
+  identifier:
+    _type: pubid:cie:standard
+    number: '65'
+    style: legacy
+    year: '1985'
+  representations:
+    human: CIE 65-1985
+    urn: urn:cie:cie:65:1985:sep.legacy
+  style: v3
+- id: cie.standard.0228
+  identifier:
+    _type: pubid:cie:standard
+    number: '67'
+    style: legacy
+    year: '1986'
+  representations:
+    human: CIE 67-1986
+    urn: urn:cie:cie:67:1986:sep.legacy
+  style: v3
+- id: cie.standard.0229
+  identifier:
+    _type: pubid:cie:standard
+    number: '72'
+    style: legacy
+    year: '1987'
+  representations:
+    human: CIE 72-1987
+    urn: urn:cie:cie:72:1987:sep.legacy
+  style: v3
+- id: cie.standard.0230
+  identifier:
+    _type: pubid:cie:standard
+    number: '75'
+    style: legacy
+    year: '1988'
+  representations:
+    human: CIE 75-1988
+    urn: urn:cie:cie:75:1988:sep.legacy
+  style: v3
+- id: cie.standard.0231
+  identifier:
+    _type: pubid:cie:standard
+    number: '76'
+    style: legacy
+    year: '1988'
+  representations:
+    human: CIE 76-1988
+    urn: urn:cie:cie:76:1988:sep.legacy
+  style: v3
+- id: cie.standard.0232
+  identifier:
+    _type: pubid:cie:standard
+    number: '77'
+    style: legacy
+    year: '1988'
+  representations:
+    human: CIE 77-1988
+    urn: urn:cie:cie:77:1988:sep.legacy
+  style: v3
+- id: cie.standard.0233
+  identifier:
+    _type: pubid:cie:standard
+    number: '78'
+    style: legacy
+    year: '1988'
+  representations:
+    human: CIE 78-1988
+    urn: urn:cie:cie:78:1988:sep.legacy
+  style: v3
+- id: cie.standard.0234
+  identifier:
+    _type: pubid:cie:standard
+    number: '81'
+    style: legacy
+    year: '1989'
+  representations:
+    human: CIE 81-1989
+    urn: urn:cie:cie:81:1989:sep.legacy
+  style: v3
+- id: cie.standard.0235
+  identifier:
+    _type: pubid:cie:standard
+    number: '82'
+    style: legacy
+    year: '1990'
+  representations:
+    human: CIE 82-1990
+    urn: urn:cie:cie:82:1990:sep.legacy
+  style: v3
+- id: cie.standard.0236
+  identifier:
+    _type: pubid:cie:standard
+    number: '85'
+    style: legacy
+    year: '1989'
+  representations:
+    human: CIE 85-1989
+    urn: urn:cie:cie:85:1989:sep.legacy
+  style: v3
+- id: cie.standard.0237
+  identifier:
+    _type: pubid:cie:standard
+    number: '87'
+    style: legacy
+    year: '1990'
+  representations:
+    human: CIE 87-1990
+    urn: urn:cie:cie:87:1990:sep.legacy
+  style: v3
+- id: cie.standard.0238
+  identifier:
+    _type: pubid:cie:standard
+    number: '89'
+    style: legacy
+    year: '1991'
+  representations:
+    human: CIE 89-1991
+    urn: urn:cie:cie:89:1991:sep.legacy
+  style: v3
+- id: cie.standard.0239
+  identifier:
+    _type: pubid:cie:standard
+    number: '93'
+    style: legacy
+    year: '1992'
+  representations:
+    human: CIE 93-1992
+    urn: urn:cie:cie:93:1992:sep.legacy
+  style: v3
+- id: cie.standard.0240
+  identifier:
+    _type: pubid:cie:standard
+    number: '94'
+    style: legacy
+    year: '1993'
+  representations:
+    human: CIE 94-1993
+    urn: urn:cie:cie:94:1993:sep.legacy
+  style: v3
+- id: cie.standard.0241
+  identifier:
+    _type: pubid:cie:standard
+    number: '95'
+    style: legacy
+    year: '1992'
+  representations:
+    human: CIE 95-1992
+    urn: urn:cie:cie:95:1992:sep.legacy
+  style: v3
+- id: cie.standard.0242
+  identifier:
+    _type: pubid:cie:standard
+    number: '96'
+    style: legacy
+    year: '1992'
+  representations:
+    human: CIE 96-1992
+    urn: urn:cie:cie:96:1992:sep.legacy
+  style: v3
+- id: cie.standard.0243
+  identifier:
+    _type: pubid:cie:standard
+    number: '97'
+    year: '2005'
+  representations:
+    human: CIE 97:2005
+    urn: urn:cie:cie:97:2005:sep.current
+  style: v3
+- id: cie.standard.0244
+  identifier:
+    _type: pubid:cie:standard
+    number: '98'
+    style: legacy
+    year: '1992'
+  representations:
+    human: CIE 98-1992
+    urn: urn:cie:cie:98:1992:sep.legacy
+  style: v3
+- id: cie.standard.0245
+  identifier:
+    _type: pubid:cie:standard
+    number: '99'
+    style: legacy
+    year: '1992'
+  representations:
+    human: CIE 99-1992
+    urn: urn:cie:cie:99:1992:sep.legacy
+  style: v3
+- id: cie.standard.0246
+  identifier:
+    _type: pubid:cie:standard
+    number: '001'
+    style: legacy
+    year: '2006'
+    d_prefix: true
+  representations:
+    human: CIE D001-2006
+    urn: urn:cie:cie:001:2006:sep.legacy
+  style: v3
+- id: cie.standard.0247
+  identifier:
+    _type: pubid:cie:standard
+    number: '002'
+    year: '2004'
+    d_prefix: true
+  representations:
+    human: CIE D002:2004
+    urn: urn:cie:cie:002:2004:sep.current
+  style: v3
+- id: cie.standard.0248
+  identifier:
+    _type: pubid:cie:standard
+    number: '007'
+    style: legacy
+    year: '1994'
+    d_prefix: true
+  representations:
+    human: CIE D007-1994
+    urn: urn:cie:cie:007:1994:sep.legacy
+  style: v3
+- id: cie.standard.0249
+  identifier:
+    _type: pubid:cie:standard
+    number: '008'
+    style: legacy
+    year: '1995'
+    d_prefix: true
+  representations:
+    human: CIE D008-1995
+    urn: urn:cie:cie:008:1995:sep.legacy
+  style: v3
+- id: cie.standard.0250
+  identifier:
+    _type: pubid:cie:standard
+    number: '024'
+    stage: DIS
+    year: '2013'
+    language:
+      code: E
+      format: slash_colon
+  representations:
+    human: CIE DIS 024/E:2013
+    urn: urn:cie:cie:024:2013:e:slash_colon:dis:sep.current
+  style: v3
+- id: cie.standard.0252
+  identifier:
+    _type: pubid:cie:standard
+    number: '025'
+    stage: DIS
+    year: '2014'
+    language:
+      code: E
+      format: slash_colon
+  representations:
+    human: CIE DIS 025/E:2014
+    urn: urn:cie:cie:025:2014:e:slash_colon:dis:sep.current
+  style: v3
+- id: cie.standard.0253
+  identifier:
+    _type: pubid:cie:standard
+    number: '026'
+    stage: DIS
+    year: '2018'
+    language:
+      code: E
+      format: slash_colon
+  representations:
+    human: CIE DIS 026/E:2018
+    urn: urn:cie:cie:026:2018:e:slash_colon:dis:sep.current
+  style: v3
+- id: cie.standard.0254
+  identifier:
+    _type: pubid:cie:standard
+    number: '027'
+    stage: DIS
+    year: '2021'
+  representations:
+    human: CIE DIS 027:2021
+    urn: urn:cie:cie:027:2021:dis:sep.current
+  style: v3
+- id: cie.standard.0255
+  identifier:
+    _type: pubid:cie:standard
+    number: '023'
+    stage: DS
+    year: '2012'
+    language:
+      code: E
+      format: slash_colon
+  representations:
+    human: CIE DS 023/E:2012
+    urn: urn:cie:cie:023:2012:e:slash_colon:ds:sep.current
+  style: v3
+- id: cie.standard.0283
+  identifier:
+    _type: pubid:cie:standard
+    number: '004'
+    style: legacy
+    year: '2001'
+    s_prefix: true
+    language:
+      code: E
+      format: slash
+  representations:
+    human: CIE S 004/E-2001
+    urn: urn:cie:s:cie:004:2001:e:slash:sep.legacy
+  style: v3
+- id: cie.standard.0284
+  identifier:
+    _type: pubid:cie:standard
+    number: '006'
+    style: slash
+    year: '1998'
+    iteration: '1'
+    s_prefix: true
+  representations:
+    human: CIE S 006.1/1998
+    urn: urn:cie:s:cie:006.1:1998:sep.slash
+  style: v3
+- id: cie.standard.0286
+  identifier:
+    _type: pubid:cie:standard
+    number: '007'
+    style: slash
+    year: '1998'
+    s_prefix: true
+  representations:
+    human: CIE S 007/1998
+    urn: urn:cie:s:cie:007:1998:sep.slash
+  style: v3
+- id: cie.standard.0288
+  identifier:
+    _type: pubid:cie:standard
+    number: '007'
+    style: legacy
+    year: '1998'
+    s_prefix: true
+    language:
+      code: G
+      format: slash
+  representations:
+    human: CIE S 007/G-1998
+    urn: urn:cie:s:cie:007:1998:g:slash:sep.legacy
+  style: v3
+- id: cie.standard.0290
+  identifier:
+    _type: pubid:cie:standard
+    number: '009'
+    year: '2002'
+    s_prefix: true
+    language:
+      code: G
+      format: slash_colon
+  representations:
+    human: CIE S 009/G:2002
+    urn: urn:cie:s:cie:009:2002:g:slash_colon:sep.current
+  style: v3
+- id: cie.standard.0295
+  identifier:
+    _type: pubid:cie:standard
+    number: '013'
+    year: '2003'
+    s_prefix: true
+    language:
+      code: E
+      format: slash_colon
+  representations:
+    human: CIE S 013/E:2003
+    urn: urn:cie:s:cie:013:2003:e:slash_colon:sep.current
+  style: v3
+- id: cie.standard.0300
+  identifier:
+    _type: pubid:cie:standard
+    number: '014'
+    part: '3'
+    year: '2011'
+    part_separator: dash
+    s_prefix: true
+    language:
+      code: E
+      format: slash_colon
+  representations:
+    human: CIE S 014-3/E:2011
+    urn: urn:cie:s:cie:014-3:2011:e:slash_colon:sep.current
+  style: v3
+- id: cie.standard.0302
+  identifier:
+    _type: pubid:cie:standard
+    number: '014'
+    part: '4'
+    year: '2007'
+    part_separator: dash
+    s_prefix: true
+    language:
+      code: E
+      format: slash_colon
+  representations:
+    human: CIE S 014-4/E:2007
+    urn: urn:cie:s:cie:014-4:2007:e:slash_colon:sep.current
+  style: v3
+- id: cie.standard.0304
+  identifier:
+    _type: pubid:cie:standard
+    number: '014'
+    part: '5'
+    year: '2009'
+    part_separator: dash
+    s_prefix: true
+    language:
+      code: E
+      format: slash_colon
+  representations:
+    human: CIE S 014-5/E:2009
+    urn: urn:cie:s:cie:014-5:2009:e:slash_colon:sep.current
+  style: v3
+- id: cie.standard.0306
+  identifier:
+    _type: pubid:cie:standard
+    number: '014'
+    part: '6'
+    year: '2013'
+    part_separator: dash
+    s_prefix: true
+    language:
+      code: E
+      format: slash_colon
+  representations:
+    human: CIE S 014-6/E:2013
+    urn: urn:cie:s:cie:014-6:2013:e:slash_colon:sep.current
+  style: v3
+- id: cie.standard.0307
+  identifier:
+    _type: pubid:cie:standard
+    number: '015'
+    year: '2005'
+    s_prefix: true
+    language:
+      code: E
+      format: slash_colon
+  representations:
+    human: CIE S 015/E:2005
+    urn: urn:cie:s:cie:015:2005:e:slash_colon:sep.current
+  style: v3
+- id: cie.standard.0309
+  identifier:
+    _type: pubid:cie:standard
+    number: '017'
+    year: '2011'
+    s_prefix: true
+    language:
+      code: E
+      format: slash_colon
+  representations:
+    human: CIE S 017/E:2011
+    urn: urn:cie:s:cie:017:2011:e:slash_colon:sep.current
+  style: v3
+- id: cie.standard.0310
+  identifier:
+    _type: pubid:cie:standard
+    number: '017'
+    year: '2020'
+    s_prefix: true
+    language:
+      code: E
+      format: slash_colon
+  representations:
+    human: CIE S 017/E:2020
+    urn: urn:cie:s:cie:017:2020:e:slash_colon:sep.current
+  style: v3
+- id: cie.standard.0312
+  identifier:
+    _type: pubid:cie:standard
+    number: '020'
+    year: '2007'
+    s_prefix: true
+    language:
+      code: E
+      format: slash_colon
+  representations:
+    human: CIE S 020/E:2007
+    urn: urn:cie:s:cie:020:2007:e:slash_colon:sep.current
+  style: v3

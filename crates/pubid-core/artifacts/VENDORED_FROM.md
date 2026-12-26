@@ -36,6 +36,7 @@ the unchanged pin.
 | cen_cenelec | `dbd03897f56d29f42632300dde0523b0468ef8013d65eff6c86380b629e074d9` |
 | cen_pfs | `b3bde572a8375fdec6122ab28db36cafdd431e17000a7ba9473372b29111443b` |
 | csa | `619118be2348776b4e148f6632743a28753a41c28fa321cbe5accd8debf712b8` |
+| cie | `ab2beeb486ae317aafbf3e224d1428bc73efeccefc3463f112969ef926e3e84` |
 | doi | `448dba29b6222e87d41da3a06ae2cc23702822ff25a34dcece2b8215268efd6b` |
 | doi_pfs | `a9131d620659403a4ef7f1ac3c11c5d2b81dcafeac26265d07a350db2b731be9` |
 | ecma | `c00b04261a47f398fcd8596a1610587b39d57b00bc06b49e718e8131c75472ad` |
@@ -234,6 +235,19 @@ Notes:
   peel, the `CONSOLIDATED` marker, the `CEI` → `IEC` spelling, the
   `PACKAGE` split, the dash-year detection and the ISO / IEC hand-off
   for the international adoptions — stays in the flavor module.
+- `cie` is the flavor-parity port that followed (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/cie.json` at the same
+  `grammar_ref` snapshot (grammar main 1c8dc6ca — the envelope predates
+  the pin move and is unchanged by it). Its single `identifier` entry
+  binds the raw attribute wire of the `lib/pubid/cie/parser.rb` PEG port
+  — `number` / `part` / `iteration` flat, the nested date captures
+  (`current_date`, `legacy_date`, `date_then_lang`, `lang_before`,
+  `slash_year`) that drive the `style` era, the nested `language_*`
+  groups, the `s_prefix` / `d_prefix` markers, and the `_type`-selecting
+  captures (`conf_number`, `paper_code`, `copublisher`, `iso_reference`,
+  `iec_identifier`, `supplement_number`, `cor_number`, `bundle_number`,
+  `bundle_items`) — over which the flavor layer runs the reference's
+  builder (one attribute hash narrowed per class).
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

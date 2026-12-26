@@ -45,7 +45,7 @@ doi_pfs, cen_pfs, calconnect_pfs, bsi_pfs, etsi_pfs, isbn, iana, oasis,
 xsf, un, ogc, ietf, w3c, api, amca, nesc, ire, ansi, ecma, gb, gost,
 cen_cenelec, evs, ccsds, plateau, jis, etsi, eu, arxiv, wmo, iho, iala,
 iec, nema, iso, itu, ieee, nist, bsi, asme, jcgm, omg, sae, astm, tgpp,
-idf, csa.
+idf, csa, cie.
 
 ## Command line
 

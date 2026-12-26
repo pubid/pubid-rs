@@ -1,0 +1,424 @@
+---
+- id: cie.conference.0316
+  identifier:
+    _type: pubid:cie:conference
+    number: '005'
+    style: legacy
+    year: '1992'
+  representations:
+    human: CIE x005-1992
+    urn: urn:cie:cie:1992:sep.legacy
+  style: v3
+- id: cie.conference.0317
+  identifier:
+    _type: pubid:cie:conference
+    number: '006'
+    style: legacy
+    year: '1991'
+  representations:
+    human: CIE x006-1991
+    urn: urn:cie:cie:1991:sep.legacy
+  style: v3
+- id: cie.conference.0318
+  identifier:
+    _type: pubid:cie:conference
+    number: '007'
+    style: legacy
+    year: '1993'
+  representations:
+    human: CIE x007-1993
+    urn: urn:cie:cie:1993:sep.legacy
+  style: v3
+- id: cie.conference.0319
+  identifier:
+    _type: pubid:cie:conference
+    number: '008'
+    style: legacy
+    year: '1994'
+  representations:
+    human: CIE x008-1994
+    urn: urn:cie:cie:1994:sep.legacy
+  style: v3
+- id: cie.conference.0320
+  identifier:
+    _type: pubid:cie:conference
+    number: '009'
+    style: legacy
+    year: '1995'
+  representations:
+    human: CIE x009-1995
+    urn: urn:cie:cie:1995:sep.legacy
+  style: v3
+- id: cie.conference.0321
+  identifier:
+    _type: pubid:cie:conference
+    number: '010'
+    style: legacy
+    year: '1996'
+  representations:
+    human: CIE x010-1996
+    urn: urn:cie:cie:1996:sep.legacy
+  style: v3
+- id: cie.conference.0322
+  identifier:
+    _type: pubid:cie:conference
+    number: '011'
+    style: legacy
+    year: '1996'
+  representations:
+    human: CIE x011-1996
+    urn: urn:cie:cie:1996:sep.legacy
+  style: v3
+- id: cie.conference.0323
+  identifier:
+    _type: pubid:cie:conference
+    number: '012'
+    style: legacy
+    year: '1997'
+  representations:
+    human: CIE x012-1997
+    urn: urn:cie:cie:1997:sep.legacy
+  style: v3
+- id: cie.conference.0324
+  identifier:
+    _type: pubid:cie:conference
+    number: '013'
+    style: legacy
+    year: '1997'
+  representations:
+    human: CIE x013-1997
+    urn: urn:cie:cie:1997:sep.legacy
+  style: v3
+- id: cie.conference.0325
+  identifier:
+    _type: pubid:cie:conference
+    number: '014'
+    style: legacy
+    year: '1998'
+  representations:
+    human: CIE x014-1998
+    urn: urn:cie:cie:1998:sep.legacy
+  style: v3
+- id: cie.conference.0326
+  identifier:
+    _type: pubid:cie:conference
+    number: '015'
+    style: legacy
+    year: '1998'
+  representations:
+    human: CIE x015-1998
+    urn: urn:cie:cie:1998:sep.legacy
+  style: v3
+- id: cie.conference.0327
+  identifier:
+    _type: pubid:cie:conference
+    number: '016'
+    style: legacy
+    year: '1998'
+  representations:
+    human: CIE x016-1998
+    urn: urn:cie:cie:1998:sep.legacy
+  style: v3
+- id: cie.conference.0328
+  identifier:
+    _type: pubid:cie:conference
+    number: '017'
+    style: legacy
+    year: '2000'
+  representations:
+    human: CIE x017-2000
+    urn: urn:cie:cie:2000:sep.legacy
+  style: v3
+- id: cie.conference.0329
+  identifier:
+    _type: pubid:cie:conference
+    number: '018'
+    style: legacy
+    year: '1999'
+  representations:
+    human: CIE x018-1999
+    urn: urn:cie:cie:1999:sep.legacy
+  style: v3
+- id: cie.conference.0330
+  identifier:
+    _type: pubid:cie:conference
+    number: '019'
+    year: '2001'
+  representations:
+    human: CIE x019:2001
+    urn: urn:cie:cie:2001:sep.current
+  style: v3
+- id: cie.conference.0331
+  identifier:
+    _type: pubid:cie:conference
+    number: '020'
+    style: legacy
+    year: '2001'
+  representations:
+    human: CIE x020-2001
+    urn: urn:cie:cie:2001:sep.legacy
+  style: v3
+- id: cie.conference.0332
+  identifier:
+    _type: pubid:cie:conference
+    number: '021'
+    year: '2001'
+  representations:
+    human: CIE x021:2001
+    urn: urn:cie:cie:2001:sep.current
+  style: v3
+- id: cie.conference.0333
+  identifier:
+    _type: pubid:cie:conference
+    number: '022'
+    year: '2001'
+  representations:
+    human: CIE x022:2001
+    urn: urn:cie:cie:2001:sep.current
+  style: v3
+- id: cie.conference.0334
+  identifier:
+    _type: pubid:cie:conference
+    number: '023'
+    year: '2002'
+  representations:
+    human: CIE x023:2002
+    urn: urn:cie:cie:2002:sep.current
+  style: v3
+- id: cie.conference.0335
+  identifier:
+    _type: pubid:cie:conference
+    number: '024'
+    year: '2002'
+  representations:
+    human: CIE x024:2002
+    urn: urn:cie:cie:2002:sep.current
+  style: v3
+- id: cie.conference.0336
+  identifier:
+    _type: pubid:cie:conference
+    number: '025'
+    year: '2003'
+  representations:
+    human: CIE x025:2003
+    urn: urn:cie:cie:2003:sep.current
+  style: v3
+- id: cie.conference.0337
+  identifier:
+    _type: pubid:cie:conference
+    number: '026'
+    year: '2005'
+  representations:
+    human: CIE x026:2005
+    urn: urn:cie:cie:2005:sep.current
+  style: v3
+- id: cie.conference.0338
+  identifier:
+    _type: pubid:cie:conference
+    number: '027'
+    year: '2004'
+  representations:
+    human: CIE x027:2004
+    urn: urn:cie:cie:2004:sep.current
+  style: v3
+- id: cie.conference.0339
+  identifier:
+    _type: pubid:cie:conference
+    number: '028'
+    year: '2005'
+  representations:
+    human: CIE x028:2005
+    urn: urn:cie:cie:2005:sep.current
+  style: v3
+- id: cie.conference.0340
+  identifier:
+    _type: pubid:cie:conference
+    number: '029'
+    year: '2006'
+  representations:
+    human: CIE x029:2006
+    urn: urn:cie:cie:2006:sep.current
+  style: v3
+- id: cie.conference.0341
+  identifier:
+    _type: pubid:cie:conference
+    number: '030'
+    year: '2006'
+  representations:
+    human: CIE x030:2006
+    urn: urn:cie:cie:2006:sep.current
+  style: v3
+- id: cie.conference.0342
+  identifier:
+    _type: pubid:cie:conference
+    number: '031'
+    year: '2006'
+  representations:
+    human: CIE x031:2006
+    urn: urn:cie:cie:2006:sep.current
+  style: v3
+- id: cie.conference.0343
+  identifier:
+    _type: pubid:cie:conference
+    number: '032'
+    year: '2007'
+  representations:
+    human: CIE x032:2007
+    urn: urn:cie:cie:2007:sep.current
+  style: v3
+- id: cie.conference.0344
+  identifier:
+    _type: pubid:cie:conference
+    number: '033'
+    year: '2008'
+  representations:
+    human: CIE x033:2008
+    urn: urn:cie:cie:2008:sep.current
+  style: v3
+- id: cie.conference.0345
+  identifier:
+    _type: pubid:cie:conference
+    number: '034'
+    year: '2010'
+  representations:
+    human: CIE x034:2010
+    urn: urn:cie:cie:2010:sep.current
+  style: v3
+- id: cie.conference.0346
+  identifier:
+    _type: pubid:cie:conference
+    number: '035'
+    year: '2010'
+  representations:
+    human: CIE x035:2010
+    urn: urn:cie:cie:2010:sep.current
+  style: v3
+- id: cie.conference.0347
+  identifier:
+    _type: pubid:cie:conference
+    number: '036'
+    year: '2010'
+  representations:
+    human: CIE x036:2010
+    urn: urn:cie:cie:2010:sep.current
+  style: v3
+- id: cie.conference.0348
+  identifier:
+    _type: pubid:cie:conference
+    number: '037'
+    year: '2012'
+  representations:
+    human: CIE x037:2012
+    urn: urn:cie:cie:2012:sep.current
+  style: v3
+- id: cie.conference.0349
+  identifier:
+    _type: pubid:cie:conference
+    number: '038'
+    year: '2013'
+  representations:
+    human: CIE x038:2013
+    urn: urn:cie:cie:2013:sep.current
+  style: v3
+- id: cie.conference.0350
+  identifier:
+    _type: pubid:cie:conference
+    number: '038'
+    year: '2013'
+    amendment_number: '1'
+  representations:
+    human: CIE x038:2013 Amendment 1
+    urn: urn:cie:cie:2013:sep.current
+  style: v3
+- id: cie.conference.0351
+  identifier:
+    _type: pubid:cie:conference
+    number: '039'
+    year: '2014'
+  representations:
+    human: CIE x039:2014
+    urn: urn:cie:cie:2014:sep.current
+  style: v3
+- id: cie.conference.0352
+  identifier:
+    _type: pubid:cie:conference
+    number: '040'
+    year: '2014'
+  representations:
+    human: CIE x040:2014
+    urn: urn:cie:cie:2014:sep.current
+  style: v3
+- id: cie.conference.0353
+  identifier:
+    _type: pubid:cie:conference
+    number: '041'
+    year: '2016'
+  representations:
+    human: CIE x041:2016
+    urn: urn:cie:cie:2016:sep.current
+  style: v3
+- id: cie.conference.0354
+  identifier:
+    _type: pubid:cie:conference
+    number: '042'
+    year: '2016'
+  representations:
+    human: CIE x042:2016
+    urn: urn:cie:cie:2016:sep.current
+  style: v3
+- id: cie.conference.0360
+  identifier:
+    _type: pubid:cie:conference
+    number: '043'
+    year: '2016'
+  representations:
+    human: CIE x043:2016
+    urn: urn:cie:cie:2016:sep.current
+  style: v3
+- id: cie.conference.0361
+  identifier:
+    _type: pubid:cie:conference
+    number: '044'
+    year: '2017'
+  representations:
+    human: CIE x044:2017
+    urn: urn:cie:cie:2017:sep.current
+  style: v3
+- id: cie.conference.0362
+  identifier:
+    _type: pubid:cie:conference
+    number: '045'
+    year: '2018'
+  representations:
+    human: CIE x045:2018
+    urn: urn:cie:cie:2018:sep.current
+  style: v3
+- id: cie.conference.0363
+  identifier:
+    _type: pubid:cie:conference
+    number: '046'
+    year: '2019'
+  representations:
+    human: CIE x046:2019
+    urn: urn:cie:cie:2019:sep.current
+  style: v3
+- id: cie.conference.0365
+  identifier:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 2aue4q
+  representations:
+    human: CIE x051:2025/2aue4q
+    urn: urn:cie:cie:2025:sep.current
+  style: v3
+- id: cie.conference.0366
+  identifier:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 33bx34
+  representations:
+    human: CIE x051:2025/33bx34
+    urn: urn:cie:cie:2025:sep.current
+  style: v3

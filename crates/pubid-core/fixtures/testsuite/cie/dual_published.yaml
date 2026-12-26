@@ -1,0 +1,12 @@
+---
+- id: cie.dual_published.0291
+  identifier:
+    _type: pubid:cie:dual-published
+    number: '009'
+    year: '2002'
+    s_prefix: true
+    iec_identifier: 62471:2006
+  representations:
+    human: CIE S 009:2002/IEC 62471:2006
+    urn: urn:cie:dual-pub:s:cie:009:2002:sep.current:iec.62471:2006
+  style: v3
