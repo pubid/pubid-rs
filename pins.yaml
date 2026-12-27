@@ -17,6 +17,18 @@
 # passes for every ported flavor but iec, whose port is the scoped
 # surface (no corpus gate; its module tests carry the gate).
 testsuite_ref: c7124a71ff5e8b8ec999adec946b6f565e8092d8
+# pubid-testsuite main (1dbf5515, pubid-testsuite — the asd_stan corpus
+# freeze, `round:freeze asd_stan at pubid cddcb8242aae`, the commit
+# before it the aia freeze): the asd_stan slice postdates the
+# testsuite_ref pin and rides with other flavors' own corpus rounds
+# (tests/astm, tests/bsi, tests/bsi_pfs, tests/sae all moved since
+# c7124a71), so the flavor carries its own flavor-only pin — the shape
+# the wmo, iho and iala slices had before their bytes collapsed into
+# testsuite_ref. tests/asd_stan/ (7 files, 142 gated cases) is a byte
+# copy at THIS ref; the slice the generic gate reads at testsuite_ref
+# does not exist there, so ci.yml gates this slice against its own
+# checkout and runs its conformance from there.
+testsuite_ref_asd_stan: 1dbf551575529a18d3b7622aa160c4a99b69d2f3
 # pubid-testsuite main (c7124a71): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
@@ -36,3 +48,13 @@ testsuite_ref_relations: c7124a71ff5e8b8ec999adec946b6f565e8092d8
 # previous pin (ef9ae519, #198) — the bsi envelope is new (the bsi
 # port, pubid-rs#50); every other envelope is byte-identical.
 grammar_ref: 1c8dc6ca350a454a087df959d31105c299e381ea
+# pubid-grammar main (1c2c4ac, pubid-grammar — the amca year fix, after
+# the ul, aami and asd_stan aia round; the asd_stan and aia envelopes
+# landed together at d1f126c): artifacts/asd_stan.json postdates the
+# grammar_ref pin and rides with other flavors' own rebakes (aami, aia,
+# amca, api, asme, astm, csa, iec, sae, ul all differ from 1c8dc6ca), so
+# the flavor carries its own flavor-only pin — the shape the eu/arxiv,
+# ansi, wmo, iho, iala and iec pins had before their blobs collapsed
+# into grammar_ref. artifacts/asd_stan.json is a byte copy at THIS ref;
+# ci.yml gates it against its own checkout.
+grammar_ref_asd_stan: 1c2c4ac31699c468eb661e762526a23e8ea94ea4

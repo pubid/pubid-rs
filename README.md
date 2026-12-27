@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Fifty-two flavors are ported: `doi` (bootstrap), the
+Fifty-three flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -448,6 +448,19 @@ byte-identical between the two lanes: `CC 11001:2024`, the `/series` faces
 `CC/DIR 10006:2019` / `CC/A 0812-1:2008` / `CC/WD 51017:2024-07-23`, the
 flat `year`/`month`/`day` date columns and the `urn:calconnect:` URNs; the
 `CC` leading token stays with the twin, which claimed it first).
+and the flavor-parity port `asd_stan` (pubid#50: the six ASD-STAN leaf
+types over one flat attribute table — the European family (`ASD-STAN prEN
+4650 P3`, `ASD-STAN EN 9100:2018`, `ASD-STAN TR 9255 P2`, the `P<n>`
+provisional editions, the spaced and glued corrigendum spellings, and the
+designator number keeping its dash part, so `ASD-STAN EN 9100-2018` is one
+number with no year), the S-Series IPS specifications (`S1000D`,
+`S1000D Issue 6.0`, `S2000M 3.1`, `SX000i`, the `ASD-STAN S 1000D`
+prefixed spelling), the Simplified Technical English specification
+(`ASD-STE100 Issue 8`, the glued `ASD-STE100-Issue 8`) and the SMS series
+(`SM-0001 Issue C`, the dotted `SM-0001.01` supplement); the URN is
+`urn:asd-stan:<pren|en|tr|ips|ste|sms>:<number>` plus the identity atoms in
+order, and the printed separators / markers / prefixes are spelling facets
+the canonical hash drops when they carry their default).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -504,7 +517,8 @@ passes except the one api ledger row (below), nothing hidden:
 | bipm  | 107         | 112    | 5                    | 112      | 107    | 71     | 107         |
 | easc  | 167         | 167    | 0                    | 167      | 167    | 167    | 167         |
 | calconnect | 189     | 189    | 8                    | 189      | 189    | 189    | 189         |
-| **all**| **111,559** | 121,822 | 375                 | 121,819  | 111,559 | 110,758 | 111,559    |
+| asd_stan | 142     | 142    | 0                    | 142      | 142    | 142    | 142         |
+| **all**| **111,701** | 121,964 | 375                 | 121,961  | 111,701 | 110,900 | 111,701    |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -539,6 +553,10 @@ The `cie` slice is clean with 366 gated cases (no `_negative.yaml`).
 The `bipm` slice is clean with 107 gated cases plus 5 `_negative.yaml` rows.
 The `easc` slice is clean with 167 gated cases (no `_negative.yaml`).
 The `calconnect` slice is clean with 189 gated cases plus 8 `_negative.yaml` rows.
+The `asd_stan` slice is clean with 142 gated cases (no `_negative.yaml`);
+it is the one slice vendored at its own flavor-only pin
+(`testsuite_ref_asd_stan`, the asd_stan corpus freeze), because its corpus
+postdates `testsuite_ref`.
 The `doi_pfs` slice is the first PFS-compiled twin (pubid#50): clean (0
 known mismatches), 3 gated cases plus 4 `_negative.yaml` rows, and every
 row's hash / human / URN byte-identical with the coded `doi` slice's — the
@@ -588,7 +606,7 @@ and the `ed.N` edition folds onto `version` + `is_edition`.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 51 corpus slices measure 111,559 gated cases; `iec` is ported
+The 52 corpus slices measure 111,701 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe`
 carries no conformance ground truth yet, so its artifact is vendored
 without a ported flavor (the runner reports it as vendored-not-ported

@@ -1,0 +1,1012 @@
+---
+- id: asd_stan.proposed_european_standard.0012
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 2002-001
+    provisional_edition: '6'
+  representations:
+    human: ASD-STAN prEN 2002-001 P6
+    urn: urn:asd-stan:pren:2002-001:p.6
+  style: v3
+- id: asd_stan.proposed_european_standard.0013
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 2002-002
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 2002-002 P4
+    urn: urn:asd-stan:pren:2002-002:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0014
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '2133'
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 2133 P4
+    urn: urn:asd-stan:pren:2133:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0015
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '2283'
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 2283 P3
+    urn: urn:asd-stan:pren:2283:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0016
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '2480'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 2480 P2
+    urn: urn:asd-stan:pren:2480:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0017
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '2942'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 2942 P2
+    urn: urn:asd-stan:pren:2942:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0018
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 2997-014
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 2997-014 P3
+    urn: urn:asd-stan:pren:2997-014:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0019
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3004'
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 3004 P3
+    urn: urn:asd-stan:pren:3004:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0020
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3014'
+    provisional_edition: '4'
+    corrigendum: Corrigendum
+    corrigendum_number: '1'
+    corrigendum_separator: "-"
+  representations:
+    human: ASD-STAN prEN 3014 P4-Corrigendum 1
+    urn: urn:asd-stan:pren:3014:p.4:cor.1
+  style: v3
+- id: asd_stan.proposed_european_standard.0021
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3049'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3049 P2
+    urn: urn:asd-stan:pren:3049:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0022
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3050'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3050 P2
+    urn: urn:asd-stan:pren:3050:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0023
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3078'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3078 P2
+    urn: urn:asd-stan:pren:3078:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0024
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3078'
+    provisional_edition: '2'
+    corrigendum: Corrigendum
+  representations:
+    human: ASD-STAN prEN 3078 P2 - Corrigendum
+    urn: urn:asd-stan:pren:3078:p.2:cor
+  style: v3
+- id: asd_stan.proposed_european_standard.0025
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3155-003
+    provisional_edition: '5'
+    corrigendum: Corrigendum
+  representations:
+    human: ASD-STAN prEN 3155-003 P5 - Corrigendum
+    urn: urn:asd-stan:pren:3155-003:p.5:cor
+  style: v3
+- id: asd_stan.proposed_european_standard.0026
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3155-008
+    provisional_edition: '6'
+    corrigendum: Corrigendum
+  representations:
+    human: ASD-STAN prEN 3155-008 P6 - Corrigendum
+    urn: urn:asd-stan:pren:3155-008:p.6:cor
+  style: v3
+- id: asd_stan.proposed_european_standard.0027
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3155-015
+    provisional_edition: '6'
+  representations:
+    human: ASD-STAN prEN 3155-015 P6
+    urn: urn:asd-stan:pren:3155-015:p.6
+  style: v3
+- id: asd_stan.proposed_european_standard.0028
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3155-017
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 3155-017 P3
+    urn: urn:asd-stan:pren:3155-017:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0029
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3155-044
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 3155-044 P3
+    urn: urn:asd-stan:pren:3155-044:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0030
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3155-045
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 3155-045 P4
+    urn: urn:asd-stan:pren:3155-045:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0031
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3155-070
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 3155-070 P4
+    urn: urn:asd-stan:pren:3155-070:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0032
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3155-071
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 3155-071 P4
+    urn: urn:asd-stan:pren:3155-071:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0033
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3155-074
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 3155-074 P4
+    urn: urn:asd-stan:pren:3155-074:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0034
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3155-075
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 3155-075 P4
+    urn: urn:asd-stan:pren:3155-075:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0035
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3160'
+    provisional_edition: '2'
+    corrigendum: Corrigendum
+  representations:
+    human: ASD-STAN prEN 3160 P2 - Corrigendum
+    urn: urn:asd-stan:pren:3160:p.2:cor
+  style: v3
+- id: asd_stan.proposed_european_standard.0036
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3161'
+    provisional_edition: '2'
+    corrigendum: Corrigendum
+  representations:
+    human: ASD-STAN prEN 3161 P2 - Corrigendum
+    urn: urn:asd-stan:pren:3161:p.2:cor
+  style: v3
+- id: asd_stan.proposed_european_standard.0037
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3278'
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 3278 P3
+    urn: urn:asd-stan:pren:3278:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0038
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3293'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3293 P2
+    urn: urn:asd-stan:pren:3293:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0039
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3327'
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 3327 P3
+    urn: urn:asd-stan:pren:3327:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0040
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3475-408
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 3475-408 P3
+    urn: urn:asd-stan:pren:3475-408:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0041
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3475-701
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 3475-701 P3
+    urn: urn:asd-stan:pren:3475-701:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0042
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3475-804
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3475-804 P2
+    urn: urn:asd-stan:pren:3475-804:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0043
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3475-805
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3475-805 P2
+    urn: urn:asd-stan:pren:3475-805:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0044
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3475-807
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3475-807 P2
+    urn: urn:asd-stan:pren:3475-807:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0045
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3475-810
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3475-810 P2
+    urn: urn:asd-stan:pren:3475-810:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0046
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3475-812
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3475-812 P2
+    urn: urn:asd-stan:pren:3475-812:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0047
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3545-001
+    provisional_edition: '5'
+  representations:
+    human: ASD-STAN prEN 3545-001 P5
+    urn: urn:asd-stan:pren:3545-001:p.5
+  style: v3
+- id: asd_stan.proposed_european_standard.0048
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3545-003
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 3545-003 P4
+    urn: urn:asd-stan:pren:3545-003:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0049
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3545-004
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 3545-004 P4
+    urn: urn:asd-stan:pren:3545-004:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0050
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3545-005
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 3545-005 P3
+    urn: urn:asd-stan:pren:3545-005:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0051
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3545-006
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 3545-006 P3
+    urn: urn:asd-stan:pren:3545-006:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0052
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3613'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3613 P2
+    urn: urn:asd-stan:pren:3613:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0053
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3636'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3636 P2
+    urn: urn:asd-stan:pren:3636:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0054
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3639'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3639 P2
+    urn: urn:asd-stan:pren:3639:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0055
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3646-001
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 3646-001 P3
+    urn: urn:asd-stan:pren:3646-001:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0056
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3646-002
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 3646-002 P4
+    urn: urn:asd-stan:pren:3646-002:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0057
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3646-004
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 3646-004 P4
+    urn: urn:asd-stan:pren:3646-004:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0058
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3646-006
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 3646-006 P3
+    urn: urn:asd-stan:pren:3646-006:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0059
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3677'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3677 P2
+    urn: urn:asd-stan:pren:3677:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0060
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3678'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3678 P2
+    urn: urn:asd-stan:pren:3678:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0061
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3740'
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 3740 P4
+    urn: urn:asd-stan:pren:3740:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0062
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3745'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3745 P2
+    urn: urn:asd-stan:pren:3745:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0063
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 3745-510
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 3745-510 P4
+    urn: urn:asd-stan:pren:3745-510:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0064
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '3750'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 3750 P2
+    urn: urn:asd-stan:pren:3750:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0065
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4048'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 4048 P2
+    urn: urn:asd-stan:pren:4048:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0066
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4098'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 4098 P2
+    urn: urn:asd-stan:pren:4098:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0067
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4131'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 4131 P2
+    urn: urn:asd-stan:pren:4131:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0068
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4162'
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 4162 P3
+    urn: urn:asd-stan:pren:4162:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0069
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4163'
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 4163 P3
+    urn: urn:asd-stan:pren:4163:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0070
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4165-018
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 4165-018 P3
+    urn: urn:asd-stan:pren:4165-018:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0071
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4179'
+    provisional_edition: '7'
+  representations:
+    human: ASD-STAN prEN 4179 P7
+    urn: urn:asd-stan:pren:4179:p.7
+  style: v3
+- id: asd_stan.proposed_european_standard.0072
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4216'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 4216 P2
+    urn: urn:asd-stan:pren:4216:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0073
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4265'
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 4265 P3
+    urn: urn:asd-stan:pren:4265:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0074
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4266'
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 4266 P3
+    urn: urn:asd-stan:pren:4266:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0075
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4287'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 4287 P2
+    urn: urn:asd-stan:pren:4287:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0076
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4314'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 4314 P2
+    urn: urn:asd-stan:pren:4314:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0077
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4315'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 4315 P2
+    urn: urn:asd-stan:pren:4315:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0078
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4317'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 4317 P2
+    urn: urn:asd-stan:pren:4317:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0079
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4318'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 4318 P2
+    urn: urn:asd-stan:pren:4318:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0080
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4500-001
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 4500-001 P4
+    urn: urn:asd-stan:pren:4500-001:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0081
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4500-002
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 4500-002 P3
+    urn: urn:asd-stan:pren:4500-002:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0082
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4500-003
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 4500-003 P4
+    urn: urn:asd-stan:pren:4500-003:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0083
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4500-004
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 4500-004 P4
+    urn: urn:asd-stan:pren:4500-004:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0084
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4500-005
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 4500-005 P4
+    urn: urn:asd-stan:pren:4500-005:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0085
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4500-006
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 4500-006 P3
+    urn: urn:asd-stan:pren:4500-006:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0086
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4509'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 4509 P2
+    urn: urn:asd-stan:pren:4509:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0087
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4529-003
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 4529-003 P3
+    urn: urn:asd-stan:pren:4529-003:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0088
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4533-001
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 4533-001 P3
+    urn: urn:asd-stan:pren:4533-001:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0089
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4533-002
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 4533-002 P3
+    urn: urn:asd-stan:pren:4533-002:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0090
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4533-003
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 4533-003 P3
+    urn: urn:asd-stan:pren:4533-003:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0091
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4604-009
+    provisional_edition: '5'
+  representations:
+    human: ASD-STAN prEN 4604-009 P5
+    urn: urn:asd-stan:pren:4604-009:p.5
+  style: v3
+- id: asd_stan.proposed_european_standard.0092
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4604-010
+    provisional_edition: '5'
+  representations:
+    human: ASD-STAN prEN 4604-010 P5
+    urn: urn:asd-stan:pren:4604-010:p.5
+  style: v3
+- id: asd_stan.proposed_european_standard.0093
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4641-001
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 4641-001 P3
+    urn: urn:asd-stan:pren:4641-001:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0094
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4650'
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 4650 P3
+    urn: urn:asd-stan:pren:4650:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0095
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 4855-02
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 4855-02 P2
+    urn: urn:asd-stan:pren:4855-02:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0096
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4880'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 4880 P2
+    urn: urn:asd-stan:pren:4880:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0097
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '4913'
+    provisional_edition: '1'
+  representations:
+    human: ASD-STAN prEN 4913 P1
+    urn: urn:asd-stan:pren:4913:p.1
+  style: v3
+- id: asd_stan.proposed_european_standard.0098
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '6046'
+    provisional_edition: '8'
+  representations:
+    human: ASD-STAN prEN 6046 P8
+    urn: urn:asd-stan:pren:6046:p.8
+  style: v3
+- id: asd_stan.proposed_european_standard.0099
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 6049-004
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 6049-004 P2
+    urn: urn:asd-stan:pren:6049-004:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0100
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 6049-007
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 6049-007 P3
+    urn: urn:asd-stan:pren:6049-007:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0101
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '6050'
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 6050 P4
+    urn: urn:asd-stan:pren:6050:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0102
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '6051'
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 6051 P4
+    urn: urn:asd-stan:pren:6051:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0103
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '6054'
+    provisional_edition: '5'
+  representations:
+    human: ASD-STAN prEN 6054 P5
+    urn: urn:asd-stan:pren:6054:p.5
+  style: v3
+- id: asd_stan.proposed_european_standard.0104
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 6059-302
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 6059-302 P2
+    urn: urn:asd-stan:pren:6059-302:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0105
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 6059-502
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 6059-502 P3
+    urn: urn:asd-stan:pren:6059-502:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0106
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 6059-502
+    provisional_edition: '3'
+    corrigendum: Corrigendum
+  representations:
+    human: ASD-STAN prEN 6059-502 P3 - Corrigendum
+    urn: urn:asd-stan:pren:6059-502:p.3:cor
+  style: v3
+- id: asd_stan.proposed_european_standard.0107
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '6067'
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 6067 P3
+    urn: urn:asd-stan:pren:6067:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0108
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '6104'
+    provisional_edition: '4'
+  representations:
+    human: ASD-STAN prEN 6104 P4
+    urn: urn:asd-stan:pren:6104:p.4
+  style: v3
+- id: asd_stan.proposed_european_standard.0109
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '6122'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 6122 P2
+    urn: urn:asd-stan:pren:6122:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0110
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '6122'
+    provisional_edition: '2'
+    corrigendum: Corrigendum
+  representations:
+    human: ASD-STAN prEN 6122 P2 - Corrigendum
+    urn: urn:asd-stan:pren:6122:p.2:cor
+  style: v3
+- id: asd_stan.proposed_european_standard.0111
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '6127'
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 6127 P3
+    urn: urn:asd-stan:pren:6127:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0112
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '6127'
+    provisional_edition: '3'
+    corrigendum: Corrigendum
+  representations:
+    human: ASD-STAN prEN 6127 P3 - Corrigendum
+    urn: urn:asd-stan:pren:6127:p.3:cor
+  style: v3
+- id: asd_stan.proposed_european_standard.0113
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '6128'
+    provisional_edition: '3'
+  representations:
+    human: ASD-STAN prEN 6128 P3
+    urn: urn:asd-stan:pren:6128:p.3
+  style: v3
+- id: asd_stan.proposed_european_standard.0114
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '6128'
+    provisional_edition: '3'
+    corrigendum: Corrigendum
+  representations:
+    human: ASD-STAN prEN 6128 P3 - Corrigendum
+    urn: urn:asd-stan:pren:6128:p.3:cor
+  style: v3
+- id: asd_stan.proposed_european_standard.0115
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '6129'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 6129 P2
+    urn: urn:asd-stan:pren:6129:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0116
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '9100'
+    year: '2018'
+  representations:
+    human: ASD-STAN prEN 9100:2018
+    urn: urn:asd-stan:pren:9100:2018
+  style: v3
+- id: asd_stan.proposed_european_standard.0117
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '9241'
+    provisional_edition: '1'
+  representations:
+    human: ASD-STAN prEN 9241 P1
+    urn: urn:asd-stan:pren:9241:p.1
+  style: v3
+- id: asd_stan.proposed_european_standard.0118
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: '9276'
+    provisional_edition: '1'
+  representations:
+    human: ASD-STAN prEN 9276 P1
+    urn: urn:asd-stan:pren:9276:p.1
+  style: v3
+- id: asd_stan.proposed_european_standard.0119
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 9300-003
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 9300-003 P2
+    urn: urn:asd-stan:pren:9300-003:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0120
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 9300-010
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 9300-010 P2
+    urn: urn:asd-stan:pren:9300-010:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0121
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 9300-100
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN prEN 9300-100 P2
+    urn: urn:asd-stan:pren:9300-100:p.2
+  style: v3
+- id: asd_stan.proposed_european_standard.0122
+  identifier:
+    _type: pubid:asdstan:proposed-european-standard
+    number: 9300-210
+    provisional_edition: '1'
+  representations:
+    human: ASD-STAN prEN 9300-210 P1
+    urn: urn:asd-stan:pren:9300-210:p.1
+  style: v3

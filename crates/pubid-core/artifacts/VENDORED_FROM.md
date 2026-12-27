@@ -20,6 +20,13 @@ byte-identical. The `asme`, `jcgm`, `omg`, `sae` and `astm` envelopes
 were already on that snapshot: those ports (pubid-rs#50) vendor them at
 the unchanged pin.
 
+One envelope is NOT from that snapshot: `asd_stan.json` is a byte copy
+of `artifacts/asd_stan.json` at its own flavor-only pin
+`grammar_ref_asd_stan` (`pubid/pubid-grammar@1c2c4ac31699c468eb661e762526a23e8ea94ea4`),
+because the envelope postdates the `grammar_ref` pin (it landed with the
+AIA grammar at d1f126c and rides with other flavors' own rebakes). CI
+gates it against a checkout of that ref.
+
 | flavor | sha256 (file) |
 | ------ | ------------- |
 | adobe | `bbe16cb1ac23cc17c743c7fe6c2b84e85e663cd5f84a33355b7cd3126784d142` |
@@ -29,6 +36,7 @@ the unchanged pin.
 | asme | `1e81dea03755c1090093fd4a57a8d965aaacd5c44d0f9615151aa0735ccc3fcd` |
 | astm | `cfd60fea03d606f98df6be40847a09ca4c5f7d193d2421cec27c563442545311` |
 | arxiv | `4141a4489eff22ed82e64c46ab3d7b444fa694c75e53b622c6ee7b428ca20c31` |
+| asd_stan | `bdeb6aa2cc260e92298d74397f5211386b12957918660b4f42c1476f227e127e` |
 | bsi | `1e8e1377dfe8bea4cfe234e2ae5b523ab3889cad84ea3889834e92f5e7f55cd3` |
 | bipm | `1d05fe3efc55d796ccb929a0cadafa77679469a3152ab4cd0074d42b99e82f0c` |
 | bsi_pfs | `7663b22e3f164e290596d2dcc554c271121e537e46721b8be9806f233b2525d0` |
@@ -280,9 +288,31 @@ Notes:
   / `colon` separator tokens) into the SAME identity the twin
   (`calconnect_pfs`) carries, so every row's hash / human / URN is
   byte-identical between the two lanes.
+- `asd_stan` is the flavor-parity port that followed (pubid/pubid-rs#50):
+  its envelope is a byte copy of `artifacts/asd_stan.json` at its OWN
+  flavor-only pin `grammar_ref_asd_stan` (grammar main 1c2c4ac — the
+  envelope landed with the AIA grammar at d1f126c and is unchanged since;
+  the amca year fix is the head commit), not at `grammar_ref`, which
+  predates it. Its single `identifier` entry binds one FLAT capture wire
+  — every binding path is the capture's own name — over the four
+  ordered-choice faces: the European family (`european_type` dispatching
+  `prEN` / `EN` / `TR`, the designator `number` with its dash part, the
+  `year` behind its `date_separator`, the `provisional_edition` digits
+  and the `corrigendum` marker with its separator and number), the
+  S-Series IPS code (`publisher_prefix`, `code_separator`, the
+  four-character `number` block, the `spec_letter`), the STE face
+  (`ste_marker`, `number`) and the SMS series (`sms_marker`, `number`,
+  the dotted `supplement`), plus the shared `issue` face
+  (`issue_separator`, `issue_marker`, `issue`). The three type markers
+  are parse-only; the flavor layer dispatches the class on which one
+  arrived and reads the attributes straight off the bound map. A dash
+  before a four-digit run is the number's dash part (the grammar claims
+  it before the date face), so the catalogue's `ASD-STAN EN 9100-2018`
+  spelling is one number with no year.
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.
 
 Refresh by re-copying the files from the new grammar ref and updating
-the `grammar_ref` entry in `/pins.yaml` together with this note.
+the `grammar_ref` entry in `/pins.yaml` together with this note (the
+`asd_stan` envelope moves with `grammar_ref_asd_stan`, its own pin).

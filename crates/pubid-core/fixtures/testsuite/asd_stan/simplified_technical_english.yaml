@@ -1,0 +1,30 @@
+---
+- id: asd_stan.simplified_technical_english.0123
+  identifier:
+    _type: pubid:asdstan:simplified-technical-english
+    number: '100'
+  representations:
+    human: ASD-STE100
+    urn: urn:asd-stan:ste:100
+  style: v3
+- id: asd_stan.simplified_technical_english.0124
+  identifier:
+    _type: pubid:asdstan:simplified-technical-english
+    number: '100'
+    issue: '8'
+    issue_marker: Issue
+  representations:
+    human: ASD-STE100 Issue 8
+    urn: urn:asd-stan:ste:100:issue.8
+  style: v3
+- id: asd_stan.simplified_technical_english.0125
+  identifier:
+    _type: pubid:asdstan:simplified-technical-english
+    number: '100'
+    issue: '8'
+    issue_marker: Issue
+    issue_separator: "-"
+  representations:
+    human: ASD-STE100-Issue 8
+    urn: urn:asd-stan:ste:100:issue.8
+  style: v3

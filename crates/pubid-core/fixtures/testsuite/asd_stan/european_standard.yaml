@@ -1,0 +1,56 @@
+---
+- id: asd_stan.european_standard.0001
+  identifier:
+    _type: pubid:asdstan:european-standard
+    number: 9100-2018
+  representations:
+    human: ASD-STAN EN 9100-2018
+    urn: urn:asd-stan:en:9100-2018
+  style: v3
+- id: asd_stan.european_standard.0002
+  identifier:
+    _type: pubid:asdstan:european-standard
+    number: '9100'
+    year: '2018'
+  representations:
+    human: ASD-STAN EN 9100:2018
+    urn: urn:asd-stan:en:9100:2018
+  style: v3
+- id: asd_stan.european_standard.0003
+  identifier:
+    _type: pubid:asdstan:european-standard
+    number: '9100'
+    year: '2018'
+    corrigendum: Corrigendum
+    corrigendum_number: '1'
+  representations:
+    human: ASD-STAN EN 9100:2018 - Corrigendum 1
+    urn: urn:asd-stan:en:9100:2018:cor.1
+  style: v3
+- id: asd_stan.european_standard.0004
+  identifier:
+    _type: pubid:asdstan:european-standard
+    number: '9101'
+    year: '2020'
+  representations:
+    human: ASD-STAN EN 9101:2020
+    urn: urn:asd-stan:en:9101:2020
+  style: v3
+- id: asd_stan.european_standard.0005
+  identifier:
+    _type: pubid:asdstan:european-standard
+    number: '9110'
+    year: '2017'
+  representations:
+    human: ASD-STAN EN 9110:2017
+    urn: urn:asd-stan:en:9110:2017
+  style: v3
+- id: asd_stan.european_standard.0006
+  identifier:
+    _type: pubid:asdstan:european-standard
+    number: '9120'
+    year: '2016'
+  representations:
+    human: ASD-STAN EN 9120:2016
+    urn: urn:asd-stan:en:9120:2016
+  style: v3

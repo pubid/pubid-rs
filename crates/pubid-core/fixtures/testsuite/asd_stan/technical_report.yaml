@@ -1,0 +1,37 @@
+---
+- id: asd_stan.technical_report.0008
+  identifier:
+    _type: pubid:asdstan:technical-report
+    number: '3198'
+    provisional_edition: '19'
+  representations:
+    human: ASD-STAN TR 3198 P19
+    urn: urn:asd-stan:tr:3198:p.19
+  style: v3
+- id: asd_stan.technical_report.0009
+  identifier:
+    _type: pubid:asdstan:technical-report
+    number: '4831'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN TR 4831 P2
+    urn: urn:asd-stan:tr:4831:p.2
+  style: v3
+- id: asd_stan.technical_report.0010
+  identifier:
+    _type: pubid:asdstan:technical-report
+    number: '6058'
+    provisional_edition: '15'
+  representations:
+    human: ASD-STAN TR 6058 P15
+    urn: urn:asd-stan:tr:6058:p.15
+  style: v3
+- id: asd_stan.technical_report.0011
+  identifier:
+    _type: pubid:asdstan:technical-report
+    number: '9255'
+    provisional_edition: '2'
+  representations:
+    human: ASD-STAN TR 9255 P2
+    urn: urn:asd-stan:tr:9255:p.2
+  style: v3

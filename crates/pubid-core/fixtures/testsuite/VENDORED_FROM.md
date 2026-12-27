@@ -11,6 +11,10 @@ changed only for `bsi` (28 files), `bsi_pfs` (11 files) and the
 `reference-docs/bsi*` files: every other slice here is byte-identical
 across the refresh (the bsi slice is the new vendored slice for the
 bsi port, pubid-rs#50; `bsi_pfs` stays out — it is vendored-only).
+ONE slice is not at `testsuite_ref`: `asd_stan` carries its own
+flavor-only pin `testsuite_ref_asd_stan`
+(`pubid/pubid-testsuite@1dbf551575529a18d3b7622aa160c4a99b69d2f3`), because
+its corpus postdates the pin (see the slice note below).
 `nesc` and `ire` are vendored-only (no `tests/<flavor>/` corpus in the
 testsuite). The `iso` slice is the flavor-parity port (pubid/pubid-rs#50):
 a byte copy of `tests/iso/` at the previous pin. The `ieee` slice is
@@ -201,6 +205,21 @@ same ref. The compiled twin (`calconnect_pfs`) already carried this
 scheme's identity, so the coded lane reuses it and every row's hash /
 human / URN is byte-identical with the twin's.
 
+The `asd_stan` slice is the port that followed, and the ONE slice that is
+not at `testsuite_ref`: a byte copy of `tests/asd_stan/` (7 files — the
+six class fixtures `proposed_european_standard` (111 rows),
+`ips_specification` (14), `european_standard` (6), `technical_report` (4),
+`safety_management_standard` (4), `simplified_technical_english` (3), plus
+a clean `_status.yaml`) at its own
+flavor-only pin `testsuite_ref_asd_stan`
+(`pubid/pubid-testsuite@1dbf551575529a18d3b7622aa160c4a99b69d2f3` — the
+asd_stan corpus freeze, `round:freeze asd_stan at pubid cddcb8242aae`,
+the commit before the aia freeze). The slice postdates the `testsuite_ref`
+pin and rides with other flavors' own corpus rounds, so it carries its
+own pin (the shape the wmo, iho and iala slices had before their bytes
+collapsed into `testsuite_ref`); CI gates it against a checkout of that
+ref. 142 gated rows and no `_negative.yaml`, so every row gates.
+
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
 clone of the testsuite at the pinned ref, and fails the build when any
@@ -232,6 +251,14 @@ File sha256s at the pinned ref:
   - `_negative.yaml` sha256 33259bc818f41ea3650bdf26565ae8694a34c096ec30c7fadc32f44042b209fd
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `eprint.yaml` sha256 65041d54df527948f3d9b1853ecefaffb96893de2a13113c830ebb37cb5609b1
+- asd_stan (at `testsuite_ref_asd_stan`, not `testsuite_ref`):
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `european_standard.yaml` sha256 cc4323b566004d37df772ff6d96ab7ee1f2f65b35697bfe46dd8ef135a5f9ae7
+  - `ips_specification.yaml` sha256 1cdfe293fee0787db617325fe7278891401737deabf6a3c8498c95e1fccaac39
+  - `proposed_european_standard.yaml` sha256 38e2cd192153cf18bde7e39c7be30751b7d1d88a47fbdeedb541c88480857ae2
+  - `safety_management_standard.yaml` sha256 d41bcc87543d20b9f1ce5f9283d6712ee69076ed89deeb1d126d6ab6a574084d
+  - `simplified_technical_english.yaml` sha256 063e19f4c9a5e4120d25ee46dbc8d37d54198d08debf0fbe4d47def4e39092b2
+  - `technical_report.yaml` sha256 b2bf5206d034bff3766d8809a3e9cf01f6630dd58e9483cd3cc4afabf482685e
 - asme:
   - `_normalization.yaml` sha256 32c6a39d0625c74550004ea8d726527c85c4288d6078db6b1705a4f766389854
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f

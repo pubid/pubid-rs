@@ -19,7 +19,9 @@ jobs:
         id: pins
         run: |
           echo "grammar_ref=$(sed -n 's/^grammar_ref: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
+          echo "grammar_ref_asd_stan=$(sed -n 's/^grammar_ref_asd_stan: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
           echo "testsuite_ref=$(sed -n 's/^testsuite_ref: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
+          echo "testsuite_ref_asd_stan=$(sed -n 's/^testsuite_ref_asd_stan: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
 
       - name: Checkout pinned pubid-grammar
         uses: actions/checkout@v4
@@ -28,12 +30,26 @@ jobs:
           ref: ${{ steps.pins.outputs.grammar_ref }}
           path: pubid-grammar
 
+      - name: Checkout pinned pubid-grammar (the asd_stan flavor ref)
+        uses: actions/checkout@v4
+        with:
+          repository: pubid/pubid-grammar
+          ref: ${{ steps.pins.outputs.grammar_ref_asd_stan }}
+          path: pubid-grammar-asd-stan
+
       - name: Checkout pinned pubid-testsuite
         uses: actions/checkout@v4
         with:
           repository: pubid/pubid-testsuite
           ref: ${{ steps.pins.outputs.testsuite_ref }}
           path: pubid-testsuite
+
+      - name: Checkout pinned pubid-testsuite (the asd_stan flavor ref)
+        uses: actions/checkout@v4
+        with:
+          repository: pubid/pubid-testsuite
+          ref: ${{ steps.pins.outputs.testsuite_ref_asd_stan }}
+          path: pubid-testsuite-asd-stan
 
       - name: Read the relations-round testsuite ref (the graph dataset source)
         id: pins_relations
@@ -52,7 +68,9 @@ jobs:
         run: |
           # Every vendored envelope is a byte copy of artifacts/<flavor>.json
           # at the single grammar_ref pin (the flavor-only grammar pins
-          # collapsed here: their blobs are identical to main).
+          # collapsed here: their blobs are identical to main). The
+          # asd_stan envelope carries its own flavor-only pin — see the
+          # dedicated gate below.
           for flavor in doi isbn iana oasis xsf un ogc ietf w3c api amca \
             nesc ire ecma gb gost adobe plateau evs ccsds cen_cenelec nema \
             jis etsi doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs \
@@ -62,20 +80,44 @@ jobs:
                 "crates/pubid-core/artifacts/$flavor.json"
           done
 
+      - name: Vendored asd_stan artifact matches its pinned grammar ref (drift gate)
+        run: |
+          # The asd_stan flavor (grammar_ref_asd_stan) carries its own
+          # flavor-only pin, like the eu/arxiv, ansi, wmo, iho, iala and
+          # iec ones did before their blobs collapsed into grammar_ref: the
+          # envelope postdates the grammar_ref pin and rides with other
+          # flavors' own rebakes — the pin moves in the same change that
+          # re-vendors the envelope.
+          cmp "pubid-grammar-asd-stan/artifacts/asd_stan.json" \
+              "crates/pubid-core/artifacts/asd_stan.json"
+
       - name: Vendored slices match the pinned testsuite ref (drift gate)
         run: |
           # Every vendored slice is a byte copy of tests/<flavor>/ at the
           # single testsuite_ref pin (the flavor-only testsuite pins
           # collapsed here: the ansi, wmo, iho and iala slices are
-          # byte-identical to main).
+          # byte-identical to main). The asd_stan slice carries its own
+          # flavor-only pin — see the dedicated gate below.
           for dir in crates/pubid-core/fixtures/testsuite/*/; do
             flavor=$(basename "$dir")
+            if [ "$flavor" = asd_stan ]; then continue; fi
             for file in "$dir"*.yaml; do
               # Vendored-only flavors (e.g. ire, nesc) carry no tests/<flavor>/
               # corpus in the testsuite checkout — nothing to drift against.
               [ -f "pubid-testsuite/tests/$flavor/$(basename "$file")" ] || continue
               cmp "$file" "pubid-testsuite/tests/$flavor/$(basename "$file")"
             done
+          done
+
+      - name: Vendored asd_stan slice matches its pinned testsuite ref (drift gate)
+        run: |
+          # The asd_stan slice (testsuite_ref_asd_stan) carries its own
+          # flavor-only pin, like the wmo, iho and iala slices did before
+          # they collapsed into testsuite_ref: the slice postdates the
+          # testsuite_ref pin, which carries no tests/asd_stan/ corpus.
+          for file in crates/pubid-core/fixtures/testsuite/asd_stan/*.yaml; do
+            cmp "$file" \
+                "pubid-testsuite-asd-stan/tests/asd_stan/$(basename "$file")"
           done
 
       - name: Graph dataset matches its pinned testsuite relations ref (drift gate)
@@ -123,6 +165,15 @@ jobs:
           # the gate, the relations rows gate through the graph.json
           # drift check above.
           cargo run -q -p conformance -- --testsuite pubid-testsuite/tests --all --skip-flavor iec
+
+      - name: Conformance (the asd_stan checkout at its pinned ref)
+        run: |
+          # The asd_stan slice postdates the testsuite_ref pin (see
+          # /pins.yaml, testsuite_ref_asd_stan), so the generic checkout run
+          # above falls back to the vendored slice for it (byte-identical
+          # to this checkout by the drift gate). This run gates the
+          # checkout itself.
+          cargo run -q -p conformance -- --testsuite pubid-testsuite-asd-stan/tests --flavor asd_stan
 
       - name: CLI smoke
         run: |
@@ -209,6 +260,10 @@ jobs:
           cargo run -q -p pubid -- parse "ПМГ В 31-2001" --flavor easc
           cargo run -q -p pubid -- parse "CC 11001:2024" --flavor calconnect
           cargo run -q -p pubid -- parse "CC/WD 51017:2024-07-23" --flavor calconnect --json
+          cargo run -q -p pubid -- parse "ASD-STAN prEN 4650 P3" --flavor asd_stan
+          cargo run -q -p pubid -- parse "ASD-STAN EN 9100:2018" --flavor asd_stan --json
+          cargo run -q -p pubid -- parse "S1000D Issue 6.0" --flavor asd_stan
+          cargo run -q -p pubid -- parse "SM-0001 Issue C" --flavor asd_stan
           # The URN surface, both namespace classes.
           cargo run -q -p pubid -- urn "XEP 0004"
           cargo run -q -p pubid -- urn "IHO B-12 2.0.3"
