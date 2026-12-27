@@ -1325,6 +1325,11 @@ mod tests {
                 "pubid:iec:",
                 "IEC 60335-1:2001+AMD1:2004",
             ),
+            // pubid#934: the catalogue adopts an AAMI standard with the
+            // slash joiner; the bare string is the AAMI flavour's own
+            // designation.
+            ("AAMI RT3:2020", "pubid:aami:", "AAMI RT3:2020"),
+            ("BS/AAMI ST79:2017", "pubid:bsi:", "BS AAMI ST79:2017"),
         ] {
             let parsed = parse_entry(input).unwrap_or_else(|err| panic!("{input} raised {err}"));
             let hash = parsed.to_hash();
