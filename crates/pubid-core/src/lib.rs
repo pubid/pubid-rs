@@ -37,6 +37,7 @@
 //!   materialization boundary kept from the first bootstrap (RS1)
 
 pub mod aami;
+pub mod adobe;
 pub mod aia;
 pub mod amca;
 pub mod ansi;

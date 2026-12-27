@@ -17,9 +17,11 @@
 # the ansi, wmo, iho and iala slices took when their bytes collapsed.
 # tests/aami (69 gated cases, 10 negatives) and tests/ul (12 gated
 # cases, 4 negatives) join the vendored slices: both ports were already
-# in place and both corpora pass. The testsuite-checkout conformance run
-# passes for every ported flavor but iec, whose port is the scoped
-# surface (no corpus gate; its module tests carry the gate).
+# in place and both corpora pass. tests/adobe (2 files: the tech notes
+# and the clean status gate) joins them for the adobe port of the
+# benchmark-parity round. The testsuite-checkout conformance run passes
+# for every ported flavor but iec, whose port is the scoped surface (no
+# corpus gate; its module tests carry the gate).
 testsuite_ref: 75414e6a523129c0575d52148a5089172e85df25
 # pubid-testsuite main (75414e6): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested

@@ -1057,4 +1057,31 @@ mod tests {
             );
         }
     }
+
+    #[test]
+    fn the_reaffirmation_and_supersession_marks_are_identity() {
+        // The catalogue's affirmation marks: the reaffirmation prints
+        // spaced (`(R07)`, `(R2022)`), the supersession glued onto the
+        // date (`(S2024)`); neither reaches the URN.
+        for (input, reaffirmation) in [
+            ("SAE AIR1569A:1993 (R07)", "07"),
+            ("SAE AMS-C-9084:1999 (R2022)", "2022"),
+        ] {
+            let id = parse(input);
+            assert_eq!(id.reaffirmation.as_deref(), Some(reaffirmation), "{input}");
+            assert_eq!(id.supersession, None, "{input}");
+            assert_eq!(id.to_human(), input, "{input}");
+            assert_eq!(
+                id.to_hash()["reaffirmation"],
+                serde_json::Value::String(reaffirmation.to_string()),
+                "{input}"
+            );
+        }
+        let superseded = parse("SAE AS7222B:1998(S2024)");
+        assert_eq!(superseded.supersession.as_deref(), Some("2024"));
+        assert_eq!(superseded.to_human(), "SAE AS7222B:1998(S2024)");
+        assert_eq!(superseded.to_urn(), "urn:sae:as:7222B:1998");
+        let rebuilt = SaeIdentifier::from_hash(&superseded.to_hash()).expect("from_hash");
+        assert_eq!(rebuilt, superseded);
+    }
 }

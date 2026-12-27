@@ -96,6 +96,14 @@ fn strip_bsi_prefix(input: &str) -> String {
 /// - `NA TO BS EN 1990-2:2026`: the upper-case `TO` of the national annex
 /// - `BS EN 13445‐3:2021`: a typographic hyphen (U+2010–U+2013, U+2212)
 /// - `BS 236 1929`: the year separated by a space, no colon
+///
+/// plus the adopted-body chains the catalogue prints with spaces
+/// (pubid#934: `BS ISO IEC 80079-34:2020`, `BS EN IEC IEEE 60534-1:2016`),
+/// which the ISO and CEN/CENELEC grammars read with the slash. The Ruby
+/// builder folds those on the captured `adopted_string`; the baked
+/// grammar only accepts the slashed chain, so the fold runs here, before
+/// the artifact sees the string (the builder's own copies are then
+/// no-ops).
 pub(super) fn preparse(input: &str) -> String {
     let mut string = strip_bsi_prefix(input);
     string = replace_series_prefix(&string, "Bs", "BS ", |c| c.is_ascii_digit());
@@ -108,7 +116,48 @@ pub(super) fn preparse(input: &str) -> String {
     static SPACE_SEPARATED_YEAR: OnceLock<Regex> = OnceLock::new();
     let space_year = SPACE_SEPARATED_YEAR
         .get_or_init(|| Regex::new(r"\A(BS\s+[0-9]+)\s+([0-9]{4})\z").expect("pattern"));
-    space_year.replace(&string, "${1}:${2}").into_owned()
+    string = space_year.replace(&string, "${1}:${2}").into_owned();
+    fold_adopted_chain(&string)
+}
+
+/// The space-separated copublisher chains of the adopted body
+/// (`Pubid::Bsi::Builder#build_adopted_identifier`, pubid#934): the
+/// `ISO IEC IEEE` and `EN IEC IEEE` families fold to the slashed chain.
+/// Anchored at the adopted body — after the `BS ` / `BS/` publisher
+/// token — exactly like the builder's own folds on `adopted_string`.
+fn fold_adopted_chain(input: &str) -> String {
+    let Some(rest) = input
+        .strip_prefix("BS ")
+        .or_else(|| input.strip_prefix("BS/"))
+    else {
+        return input.to_string();
+    };
+    static FOLDS: OnceLock<[Regex; 5]> = OnceLock::new();
+    let folds = FOLDS.get_or_init(|| {
+        [
+            Regex::new(r"\AISO\s+IEC\s+IEEE\b").expect("pattern"),
+            Regex::new(r"\AISO/IEC\s+IEEE\b").expect("pattern"),
+            Regex::new(r"\AISO\s+IEC\b").expect("pattern"),
+            Regex::new(r"\AEN\s+IEC\s+IEEE\b").expect("pattern"),
+            Regex::new(r"\AEN\s+ISP\b").expect("pattern"),
+        ]
+    });
+    let replacements = [
+        "ISO/IEC/IEEE",
+        "ISO/IEC/IEEE",
+        "ISO/IEC",
+        "EN IEC/IEEE",
+        "EN ISO/IEC ISP",
+    ];
+    let mut adopted = rest.to_string();
+    for (fold, replacement) in folds.iter().zip(replacements) {
+        let folded = fold.replace(&adopted, replacement).into_owned();
+        if folded != adopted {
+            adopted = folded;
+            break;
+        }
+    }
+    format!("{}{}", &input[..input.len() - rest.len()], adopted)
 }
 
 /// `\A<prefix>\s+(?=<digit>)` → replace the prefix and its whitespace

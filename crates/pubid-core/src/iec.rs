@@ -28,12 +28,28 @@
 //! Societal and Technology Trend Report, the Technology Report and the
 //! Technology and Market Outlook Paper (`tmop`, IEC's own URN token).
 //!
+//! The working documents joined the surface with the benchmark-parity
+//! round: the TC-scoped ballot documents (`1/2457/FDIS`,
+//! `100/3601(F)/FDIS`, `CIS/A/1358/INF` — technical committee, number,
+//! language and stage) and the work-programme registrations
+//! (`PNW 1-1597 ED1`, `PWI TR 100-36 ED1` — stage-first, type,
+//! number-part and edition), the gem's `WorkingDocument`
+//! (`pubid:iec:working-document`). A work programme's official URN
+//! carries its harmonized stage (`stage-10.20` for PNW, `stage-00.00`
+//! for PWI) and its edition; a ballot document's URN carries the number
+//! alone. The IECEE / IECEx test report forms joined with them — the
+//! gem's `TestReportForm` (`pubid:iec:test-report-form`): the form's own
+//! designation (`IECEE TRF 10079-1A:2020`) or the embedded CISPR
+//! document it reports on (`IECEE TRF CISPR 11A:2008`, which the URN
+//! names).
+//!
 //! Every other IEC surface (drafts, the on-base fragment notation
-//! (`fragment_number`/`fragment_type`), working documents, TRFs,
-//! all-parts, language faces, dotted designations) is out of scope: the
-//! builder rejects those shapes with [`Error::InvalidHash`] naming the
-//! capture, so an unsupported face is a loud rejection, never a silent
-//! identity loss. The trailing-edition reject (gem #788, the #727
+//! (`fragment_number`/`fragment_type`), the draft supplement stages
+//! (`/FDAM 1`, `/PDAM 2`, `/DCOR 1`), the technical groups, all-parts,
+//! language faces, dotted designations) is out of scope: the builder
+//! rejects those shapes with [`Error::InvalidHash`] naming the capture,
+//! so an unsupported face is a loud rejection, never a silent identity
+//! loss. The trailing-edition reject (gem #788, the #727
 //! ruling) is parse-only: a bare chain carrying an edition facet is
 //! rejected at build (no IEC source prints one and the canonical render
 //! cannot re-parse), while [`IecIdentifier::from_hash`] stays open — a
@@ -134,6 +150,16 @@ pub enum IecKind {
     /// the fragment number is the supplement's number and the face's
     /// own edition rides the supplement's edition.
     Fragment,
+    /// The working document / work-programme class (`WorkingDocument`,
+    /// `pubid:iec:working-document`): the TC-scoped ballot documents
+    /// (`1/2457/FDIS`, `CIS/A/1362(F)/FDIS`) and the work-programme
+    /// registrations (`PNW 1-1597 ED1`, `PWI TR 100-36 ED1`).
+    WorkingDocument,
+    /// The IECEE / IECEx test report form (`TestReportForm`,
+    /// `pubid:iec:test-report-form`): the number/part/date designation
+    /// (`IECEE TRF 10079-1A:2020`) or the embedded CISPR document it
+    /// reports on (`IECEE TRF CISPR 11A:2008`).
+    TestReportForm,
 }
 
 use IecKind::*;
@@ -156,6 +182,8 @@ impl IecKind {
             Corrigendum => "pubid:iec:corrigendum",
             InterpretationSheet => "pubid:iec:interpretation-sheet",
             Fragment => "pubid:iec:fragment-identifier",
+            WorkingDocument => "pubid:iec:working-document",
+            TestReportForm => "pubid:iec:test-report-form",
         }
     }
 
@@ -175,6 +203,8 @@ impl IecKind {
             Corrigendum,
             InterpretationSheet,
             Fragment,
+            WorkingDocument,
+            TestReportForm,
         ]
         .into_iter()
         .find(|kind| kind.type_tag() == tag)
@@ -197,6 +227,8 @@ impl IecKind {
             "TECHNOLOGY REPORT" => Some(TechnologyReport),
             "TREND REPORT" => Some(SocietalTechnologyTrendReport),
             "TECHNOLOGY AND MARKET OUTLOOK PAPER" => Some(TechnologyAndMarketOutlookPaper),
+            // The test report form's own head token (IECEE TRF).
+            "TRF" => Some(TestReportForm),
             _ => None,
         }
     }
@@ -296,6 +328,7 @@ impl IecKind {
             Corrigendum => "cor",
             InterpretationSheet => "ish",
             Fragment => "frag",
+            TestReportForm => "trf",
             _ => "",
         }
     }
@@ -431,6 +464,51 @@ pub enum IecIdentifier {
         /// equality-ignored — a stored row without the key stays the
         /// same document to a search.
         relations: crate::relation::EqualityIgnored<Vec<crate::relation::Relation>>,
+    },
+    /// The working document / work-programme class (`WorkingDocument`):
+    /// the TC-scoped ballot form (`1/2457/FDIS` — technical committee,
+    /// number, optional language and stage) and the work-programme form
+    /// (`PNW 1-1597 ED1` — stage-first, optional type, number-part and
+    /// edition).
+    WorkingDocument {
+        /// The technical committee (`1`, `JTC1-SC41`, `CIS/A`) — the
+        /// ballot form only.
+        technical_committee: Option<String>,
+        /// The document number (`2457`, `1` of `PNW 1-1597`).
+        number: String,
+        /// The dash part (`1597` of `PNW 1-1597`).
+        part: Option<String>,
+        /// The dash subpart (`2` of `PNW 1-394-2`).
+        subpart: Option<String>,
+        /// The ballot language mark (`F` of `100/3601(F)/FDIS`).
+        wd_language: Option<String>,
+        /// The ballot stage token (`FDIS`, `INF`, `CD`).
+        wd_stage: Option<String>,
+        /// The work-programme stage token (`PNW`, `PWI`).
+        wp_stage: Option<String>,
+        /// The work-programme document type (`TR`, `TS`, `SRD`).
+        wp_type: Option<String>,
+        /// The edition facet (`1` of `PNW 1-1597 ED1`).
+        edition: Option<String>,
+    },
+    /// The test report form (`TestReportForm`): the IECEE / IECEx form
+    /// designation — its own number/part/date, or the embedded CISPR
+    /// document it reports on (`IECEE TRF CISPR 11A:2008`).
+    TestReportForm {
+        /// The issuing body (`IECEE`, `IECEx`).
+        publisher: String,
+        /// The form number (`10079`), absent when a CISPR document is
+        /// embedded.
+        number: Option<String>,
+        /// The dash part (`1A` of `10079-1A`).
+        part: Option<String>,
+        /// The dash subpart (`1A` of `60034-2-1A`).
+        subpart: Option<String>,
+        /// The form date (`2020`).
+        date: Option<String>,
+        /// The embedded CISPR document (`CISPR 11A`), when the form
+        /// reports on one.
+        cispr: Option<Box<IecDocument>>,
     },
 }
 
@@ -629,13 +707,19 @@ impl IecIdentifier {
     pub fn parse(input: &str) -> Result<Self> {
         // The reject fast-path: every scoped face prints one of the
         // three head publishers (the chains, wrappers and supplements
-        // all compose onto such a head), so an input naming none of
-        // them cannot parse — and the artifact parse is the costliest
-        // reject in the fleet (the detection loop pays it per input).
+        // all compose onto such a head), or is a working document /
+        // work programme (`1/2457/FDIS`, `PNW 1-1597 ED1` — no head
+        // publisher token), so an input naming none of them cannot
+        // parse — and the artifact parse is the costliest reject in the
+        // fleet (the detection loop pays it per input).
         let uppercased = input.to_uppercase();
+        let working_document = uppercased.contains('/')
+            || uppercased.starts_with("PWI")
+            || uppercased.starts_with("PNW");
         if !(uppercased.contains("IEC")
             || uppercased.contains("ISO")
-            || uppercased.contains("CISPR"))
+            || uppercased.contains("CISPR")
+            || working_document)
         {
             return Err(Error::MissingAttribute {
                 capture: "publisher",
@@ -648,6 +732,23 @@ impl IecIdentifier {
 
     /// The builder cast over a bound hash.
     pub fn build(bound: &Value) -> Result<Self> {
+        // The working-document class (`Builder#locate_identifier_klass`:
+        // a work-programme stage, or a technical committee with a
+        // `wd_number`, selects WorkingDocument).
+        if optional_at(bound, "wp_stage").is_some()
+            || optional_at(bound, "wd_number").is_some()
+            || optional_at(bound, "wd_stage").is_some()
+        {
+            return build_working_document(bound);
+        }
+        // The test report form: the `TRF` head token (or an embedded
+        // reporting-body token, `trf_org`).
+        if optional_at(bound, "trf_org").is_some()
+            || optional_at(bound, "type_with_stage")
+                .is_some_and(|token| token.eq_ignore_ascii_case("TRF"))
+        {
+            return build_test_report_form(bound);
+        }
         reject_out_of_scope(bound)?;
         // The standalone supplement face (`IEC/PAS 62717:2011`,
         // `CISPR/TR 16-3:2003`): the artifact binds the type token and
@@ -767,8 +868,55 @@ impl IecIdentifier {
             Some("pubid:iec:consolidated-identifier") => Self::consolidated_from_hash(hash),
             Some("pubid:iec:vap-identifier") => Self::vap_from_hash(hash),
             Some("pubid:iec:sheet-identifier") => Self::sheet_from_hash(hash),
+            Some("pubid:iec:working-document") => Self::working_document_from_hash(hash),
+            Some("pubid:iec:test-report-form") => Self::test_report_from_hash(hash),
             _ => Self::leaf_from_hash(hash),
         }
+    }
+
+    /// The working-document class off its canonical hash.
+    fn working_document_from_hash(hash: &Value) -> Result<Self> {
+        let read = |field: &'static str| optional_hash_str(hash, field).map(str::to_string);
+        Ok(IecIdentifier::WorkingDocument {
+            technical_committee: read("technical_committee"),
+            number: read("number").ok_or(Error::MissingAttribute { capture: "number" })?,
+            part: read("part"),
+            subpart: read("subpart"),
+            wd_language: read("wd_language"),
+            wd_stage: read("wd_stage"),
+            wp_stage: read("wp_stage"),
+            wp_type: read("wp_type"),
+            edition: read("edition"),
+        })
+    }
+
+    /// The test report form off its canonical hash: the embedded CISPR
+    /// document rides `cispr_identifier` (a nested InternationalStandard
+    /// hash, the gem's polymorphic key_value).
+    fn test_report_from_hash(hash: &Value) -> Result<Self> {
+        let read = |field: &'static str| optional_hash_str(hash, field).map(str::to_string);
+        let cispr = match hash.get("cispr_identifier").filter(|v| !v.is_null()) {
+            Some(value) => match IecIdentifier::from_hash(value)? {
+                IecIdentifier::Document(document) => Some(Box::new(document)),
+                other => {
+                    return Err(Error::InvalidHash {
+                        detail: format!(
+                            "iec test-report-form cispr_identifier is not a document: {:?}",
+                            other.to_hash()
+                        ),
+                    })
+                }
+            },
+            None => None,
+        };
+        Ok(IecIdentifier::TestReportForm {
+            publisher: read("publisher").unwrap_or_else(|| "IEC".to_string()),
+            number: read("number"),
+            part: read("part"),
+            subpart: read("subpart"),
+            date: read_date(hash),
+            cispr,
+        })
     }
 
     /// The document / attached-supplement shapes off a canonical hash
@@ -836,6 +984,11 @@ impl IecIdentifier {
                     base: Box::new(base),
                 })
             }
+            // The working-document and test-report-form classes are
+            // dispatched by `from_hash` ahead of this leaf router.
+            WorkingDocument | TestReportForm => Err(Error::InvalidHash {
+                detail: format!("unexpected leaf _type {kind:?}"),
+            }),
             // The fragment supplement (the flywheel gap faces): the
             // fragment number is its own wire key, the edition the
             // fragment's own facet (the gem's FragmentIdentifier key_value).
@@ -951,44 +1104,34 @@ impl IecIdentifier {
     pub fn to_hash(&self) -> Value {
         let mut object = serde_json::Map::new();
         match self {
-            IecIdentifier::Document(document) => {
-                object.insert("_type".into(), document.kind.type_tag().into());
-                if document.publisher != "IEC" {
-                    object.insert("publisher".into(), document.publisher.clone().into());
-                }
-                if !document.copublishers.is_empty() {
-                    object.insert(
-                        "copublishers".into(),
-                        Value::Array(
-                            document
-                                .copublishers
-                                .iter()
-                                .map(|body| body.clone().into())
-                                .collect(),
-                        ),
-                    );
-                }
-                object.insert("number".into(), document.number.clone().into());
-                for (field, value) in [
-                    ("part", &document.part),
-                    ("subpart", &document.subpart),
-                    ("edition", &document.edition),
-                ] {
-                    if let Some(value) = value {
-                        object.insert(field.into(), value.clone().into());
-                    }
-                }
-                if let Some(date) = &document.date {
-                    insert_date(&mut object, date);
-                }
-                // The Webstore's database marker: a boolean facet (the
-                // gem's `database` attribute).
-                if document.database {
-                    object.insert("database".into(), Value::Bool(true));
-                }
-            }
+            IecIdentifier::Document(document) => insert_document(&mut object, document),
             IecIdentifier::Supplement { supplement, base } => {
                 object.insert("_type".into(), supplement.kind.type_tag().into());
+                // The supplement carries the base's publisher group
+                // (the gem's `assign_attributes` feeds the same
+                // publisher/copublishers captures to the wrapper): an
+                // `ISO/IEC …/AMD1:1999` amendment hashes publisher `ISO`
+                // and copublishers `["IEC"]` at its own level, and the
+                // default IEC publisher stays off the wire. The fragment
+                // wrapper does not serialize the group (its own key_value
+                // leaves publisher/copublishers off the wire).
+                let root = base.root_document();
+                if supplement.kind != IecKind::Fragment {
+                    if root.publisher != "IEC" {
+                        object.insert("publisher".into(), root.publisher.clone().into());
+                    }
+                    if !root.copublishers.is_empty() {
+                        object.insert(
+                            "copublishers".into(),
+                            Value::Array(
+                                root.copublishers
+                                    .iter()
+                                    .map(|body| body.clone().into())
+                                    .collect(),
+                            ),
+                        );
+                    }
+                }
                 // The fragment's designation is not a number (the gem's
                 // FragmentIdentifier key_value): its own wire key.
                 let number_key = if supplement.kind == IecKind::Fragment {
@@ -1059,6 +1202,60 @@ impl IecIdentifier {
                 let mut members = vec![head.to_hash()];
                 members.extend(supplements.iter().map(IecSupplement::member_hash));
                 object.insert("identifiers".into(), Value::Array(members));
+            }
+            IecIdentifier::WorkingDocument {
+                technical_committee,
+                number,
+                part,
+                subpart,
+                wd_language,
+                wd_stage,
+                wp_stage,
+                wp_type,
+                edition,
+            } => {
+                object.insert("_type".into(), "pubid:iec:working-document".into());
+                for (field, value) in [
+                    ("technical_committee", technical_committee),
+                    ("number", &Some(number.clone())),
+                    ("part", part),
+                    ("subpart", subpart),
+                    ("wd_language", wd_language),
+                    ("wd_stage", wd_stage),
+                    ("wp_stage", wp_stage),
+                    ("wp_type", wp_type),
+                    ("edition", edition),
+                ] {
+                    if let Some(value) = value {
+                        object.insert(field.into(), value.clone().into());
+                    }
+                }
+            }
+            IecIdentifier::TestReportForm {
+                publisher,
+                number,
+                part,
+                subpart,
+                date,
+                cispr,
+            } => {
+                object.insert("_type".into(), "pubid:iec:test-report-form".into());
+                if publisher != "IEC" {
+                    object.insert("publisher".into(), publisher.clone().into());
+                }
+                for (field, value) in [("number", number), ("part", part), ("subpart", subpart)] {
+                    if let Some(value) = value {
+                        object.insert(field.into(), value.clone().into());
+                    }
+                }
+                if let Some(date) = date {
+                    insert_date(&mut object, date);
+                }
+                if let Some(cispr) = cispr {
+                    let mut nested = serde_json::Map::new();
+                    insert_document(&mut nested, cispr);
+                    object.insert("cispr_identifier".into(), Value::Object(nested));
+                }
             }
         }
         Value::Object(object)
@@ -1149,6 +1346,100 @@ impl IecIdentifier {
                 }
                 result
             }
+            IecIdentifier::WorkingDocument {
+                technical_committee,
+                number,
+                part,
+                subpart,
+                wd_language,
+                wd_stage,
+                wp_stage,
+                wp_type,
+                edition,
+            } => {
+                if let Some(wp_stage) = wp_stage {
+                    // The work-programme registration renders bare
+                    // (`PNW 65-915 ED1`): stage, type, number-part and
+                    // edition joined with spaces.
+                    let mut result = wp_stage.clone();
+                    if let Some(wp_type) = wp_type {
+                        result.push(' ');
+                        result.push_str(wp_type);
+                    }
+                    let mut num = number.clone();
+                    if let Some(part) = part {
+                        num.push('-');
+                        num.push_str(part);
+                    }
+                    if let Some(subpart) = subpart {
+                        num.push('-');
+                        num.push_str(subpart);
+                    }
+                    result.push(' ');
+                    result.push_str(&num);
+                    if let Some(edition) = edition {
+                        result.push_str(" ED");
+                        result.push_str(edition);
+                    }
+                    return result;
+                }
+                // The ballot form: committee/number(language)/stage.
+                let mut parts: Vec<String> = Vec::new();
+                if let Some(committee) = technical_committee {
+                    parts.push(committee.clone());
+                }
+                let mut num = number.clone();
+                if let Some(language) = wd_language {
+                    num.push('(');
+                    num.push_str(language);
+                    num.push(')');
+                }
+                parts.push(num);
+                if let Some(stage) = wd_stage {
+                    parts.push(stage.clone());
+                }
+                parts.join("/")
+            }
+            IecIdentifier::TestReportForm {
+                publisher,
+                number,
+                part,
+                subpart,
+                date,
+                cispr,
+            } => {
+                let mut result = format!("{publisher} TRF");
+                match cispr {
+                    Some(cispr) => {
+                        result.push(' ');
+                        result.push_str(&cispr.publisher);
+                        result.push(' ');
+                        result.push_str(&cispr.designation());
+                        if let Some(date) = date {
+                            result.push(':');
+                            result.push_str(date);
+                        }
+                    }
+                    None => {
+                        let mut num = number.clone().unwrap_or_default();
+                        if let Some(part) = part {
+                            num.push('-');
+                            num.push_str(part);
+                        }
+                        if let Some(subpart) = subpart {
+                            num.push('-');
+                            num.push_str(subpart);
+                        }
+                        result.push(' ');
+                        result.push_str(&num);
+                        if let Some(date) = date {
+                            result.push(':');
+                            result.push_str(date);
+                        }
+                    }
+                }
+                result
+            }
         }
     }
 
@@ -1159,6 +1450,101 @@ impl IecIdentifier {
     /// (the type slot) keep the printed case, every other slot of such a
     /// URN lower-cases as before.
     pub fn to_urn(&self) -> String {
+        match self {
+            IecIdentifier::WorkingDocument {
+                number,
+                part,
+                subpart,
+                wp_stage,
+                edition,
+                ..
+            } => {
+                // The positional scheme with the working document's own
+                // fields: authority `iec` (the class's default
+                // publisher), the designation joined `-`, no date, the
+                // work-programme stage's harmonized slot
+                // (`stage-10.20` for PNW, `stage-00.00` for PWI), the
+                // edition as `ed-{n}`, an empty language slot.
+                let mut designation = vec![number.clone()];
+                if let Some(part) = part {
+                    designation.push(part.clone());
+                }
+                if let Some(subpart) = subpart {
+                    designation.push(subpart.clone());
+                }
+                let number_slot = designation.join("-").replace([' ', '\t'], "-");
+                let stage_slot = wp_stage
+                    .as_deref()
+                    .and_then(working_programme_harmonized)
+                    .map(|harmonized| format!("stage-{harmonized}"))
+                    .unwrap_or_default();
+                let deliverable = edition
+                    .as_ref()
+                    .map(|edition| format!("ed-{edition}"))
+                    .unwrap_or_default();
+                let slots = [
+                    "urn".to_string(),
+                    "iec".to_string(),
+                    "std".to_string(),
+                    "iec".to_string(),
+                    number_slot,
+                    String::new(),
+                    stage_slot,
+                    deliverable,
+                    String::new(),
+                ];
+                return Self::join_urn(&slots, false);
+            }
+            IecIdentifier::TestReportForm {
+                publisher,
+                number,
+                part,
+                subpart,
+                date,
+                cispr,
+            } => {
+                // A CISPR test report form names the document it reports
+                // on (the embedded document's own authority and number);
+                // a plain form names its own designation under the
+                // issuing body's authority.
+                let (authority, number_slot, date_slot) = match cispr {
+                    Some(cispr) => (
+                        cispr.authority(),
+                        cispr.number_segment(),
+                        cispr.date.clone().unwrap_or_default(),
+                    ),
+                    None => {
+                        let authority = publisher
+                            .split_whitespace()
+                            .last()
+                            .unwrap_or_default()
+                            .to_string();
+                        let mut designation = vec![number.clone().unwrap_or_default()];
+                        if let Some(part) = part {
+                            designation.push(part.clone());
+                        }
+                        if let Some(subpart) = subpart {
+                            designation.push(subpart.clone());
+                        }
+                        let number_slot = designation.join("-").replace([' ', '\t'], "-");
+                        (authority, number_slot, date.clone().unwrap_or_default())
+                    }
+                };
+                let slots = [
+                    "urn".to_string(),
+                    "iec".to_string(),
+                    "std".to_string(),
+                    authority,
+                    number_slot,
+                    date_slot,
+                    String::new(),
+                    String::new(),
+                    String::new(),
+                ];
+                return Self::join_urn(&slots, false);
+            }
+            _ => {}
+        }
         let document = self.root_document();
         // The type slot: a title-bearing document prints its own token
         // ahead of the generic type-code lookup (the gem's `type_token`).
@@ -1282,6 +1668,59 @@ impl IecIdentifier {
                     format!("{head}_{suffix}")
                 }
             }
+            IecIdentifier::WorkingDocument {
+                number,
+                part,
+                subpart,
+                edition,
+                ..
+            } => {
+                // The default MR template (publisher, number-part, edition).
+                let mut segments = vec!["iec".to_string()];
+                let mut num = number.to_lowercase();
+                if let Some(part) = part {
+                    num.push('-');
+                    num.push_str(&part.to_lowercase());
+                }
+                if let Some(subpart) = subpart {
+                    num.push('-');
+                    num.push_str(&subpart.to_lowercase());
+                }
+                segments.push(num);
+                if let Some(edition) = edition {
+                    segments.push(format!("ed{}", edition.to_lowercase()));
+                }
+                segments.join(".")
+            }
+            IecIdentifier::TestReportForm {
+                publisher,
+                number,
+                part,
+                subpart,
+                date,
+                ..
+            } => {
+                let mut segments = vec![
+                    publisher.to_lowercase().replace('/', "-"),
+                    "trf".to_string(),
+                ];
+                if let Some(number) = number {
+                    let mut num = number.to_lowercase();
+                    if let Some(part) = part {
+                        num.push('-');
+                        num.push_str(&part.to_lowercase());
+                    }
+                    if let Some(subpart) = subpart {
+                        num.push('-');
+                        num.push_str(&subpart.to_lowercase());
+                    }
+                    segments.push(num);
+                }
+                if let Some(date) = date {
+                    segments.push(date.to_lowercase());
+                }
+                segments.join(".")
+            }
         }
     }
 
@@ -1293,7 +1732,9 @@ impl IecIdentifier {
         match self {
             IecIdentifier::Document(_)
             | IecIdentifier::Vap { .. }
-            | IecIdentifier::Sheet { .. } => self.clone(),
+            | IecIdentifier::Sheet { .. }
+            | IecIdentifier::WorkingDocument { .. }
+            | IecIdentifier::TestReportForm { .. } => self.clone(),
             IecIdentifier::Supplement { base, .. } => (**base).clone(),
             IecIdentifier::Consolidated { head, .. } => (**head).clone(),
         }
@@ -1388,6 +1829,24 @@ impl IecIdentifier {
                     relations,
                 }
             }
+            IecIdentifier::WorkingDocument { .. } => {
+                let mut id = self.clone();
+                if let IecIdentifier::WorkingDocument { edition, .. } = &mut id {
+                    if drop_edition {
+                        *edition = None;
+                    }
+                }
+                id
+            }
+            IecIdentifier::TestReportForm { .. } => {
+                let mut id = self.clone();
+                if let IecIdentifier::TestReportForm { date, .. } = &mut id {
+                    if drop_date {
+                        *date = None;
+                    }
+                }
+                id
+            }
         }
     }
 
@@ -1411,6 +1870,27 @@ impl IecIdentifier {
             | IecIdentifier::Vap { base, .. }
             | IecIdentifier::Sheet { base, .. } => base.document_identity(),
             IecIdentifier::Consolidated { head, .. } => head.document_identity(),
+            IecIdentifier::WorkingDocument { number, part, .. } => {
+                ("IEC".to_string(), number.clone(), part.clone())
+            }
+            IecIdentifier::TestReportForm {
+                publisher,
+                number,
+                part,
+                cispr,
+                ..
+            } => match cispr {
+                Some(cispr) => (
+                    cispr.publisher.clone(),
+                    cispr.number.clone(),
+                    cispr.part.clone(),
+                ),
+                None => (
+                    publisher.clone(),
+                    number.clone().unwrap_or_default(),
+                    part.clone(),
+                ),
+            },
         }
     }
 
@@ -1435,7 +1915,9 @@ impl IecIdentifier {
             IecIdentifier::Vap { base, .. } => base.base_document(),
             IecIdentifier::Sheet { base, .. } => base.base_document(),
             IecIdentifier::Consolidated { head, .. } => head.base_document(),
-            IecIdentifier::Document(_) => self.clone(),
+            IecIdentifier::Document(_)
+            | IecIdentifier::WorkingDocument { .. }
+            | IecIdentifier::TestReportForm { .. } => self.clone(),
         }
     }
 
@@ -1449,6 +1931,46 @@ impl IecIdentifier {
             }
             IecIdentifier::Sheet { base, .. } => base.root_document(),
             IecIdentifier::Consolidated { head, .. } => head.root_document(),
+            // The working document and the test report form run their
+            // own URN paths ([`IecIdentifier::to_urn`]); this shape only
+            // keeps the document view total.
+            IecIdentifier::WorkingDocument {
+                number,
+                part,
+                subpart,
+                ..
+            } => IecDocument {
+                kind: InternationalStandard,
+                publisher: "IEC".to_string(),
+                copublishers: Vec::new(),
+                number: number.clone(),
+                part: part.clone(),
+                subpart: subpart.clone(),
+                date: None,
+                edition: None,
+                database: false,
+            },
+            IecIdentifier::TestReportForm {
+                publisher,
+                number,
+                part,
+                subpart,
+                date,
+                cispr,
+            } => match cispr {
+                Some(cispr) => (**cispr).clone(),
+                None => IecDocument {
+                    kind: InternationalStandard,
+                    publisher: publisher.clone(),
+                    copublishers: Vec::new(),
+                    number: number.clone().unwrap_or_default(),
+                    part: part.clone(),
+                    subpart: subpart.clone(),
+                    date: date.clone(),
+                    edition: None,
+                    database: false,
+                },
+            },
         }
     }
 
@@ -1485,7 +2007,9 @@ impl IecIdentifier {
             IecIdentifier::Supplement { base, .. } => base.vap_codes(),
             IecIdentifier::Sheet { base, .. } => base.vap_codes(),
             IecIdentifier::Consolidated { head, .. } => head.vap_codes(),
-            IecIdentifier::Document(_) => String::new(),
+            IecIdentifier::Document(_)
+            | IecIdentifier::WorkingDocument { .. }
+            | IecIdentifier::TestReportForm { .. } => String::new(),
         }
     }
 
@@ -1497,6 +2021,8 @@ impl IecIdentifier {
             IecIdentifier::Vap { edition, .. } => edition.clone(),
             IecIdentifier::Sheet { edition, .. } => edition.clone(),
             IecIdentifier::Supplement { supplement, .. } => supplement.edition.clone(),
+            IecIdentifier::WorkingDocument { edition, .. } => edition.clone(),
+            IecIdentifier::TestReportForm { .. } => None,
             IecIdentifier::Consolidated { .. } => None,
         }
     }
@@ -1507,7 +2033,9 @@ impl IecIdentifier {
     /// fields with the bare token form.
     fn adjunct_fields(&self) -> Vec<String> {
         match self {
-            IecIdentifier::Document(_) => Vec::new(),
+            IecIdentifier::Document(_)
+            | IecIdentifier::WorkingDocument { .. }
+            | IecIdentifier::TestReportForm { .. } => Vec::new(),
             IecIdentifier::Consolidated {
                 head, supplements, ..
             } => {
@@ -1583,6 +2111,47 @@ fn supplement_from_member_hash(hash: &Value) -> Result<IecSupplement> {
 /// Serialize a date under its wire keys: a `YYYY-MM` date rides `year`
 /// plus `month` (the gem's `Components::Date`), anything else rides
 /// `year` alone.
+/// The document leaf's canonical hash into `object` (the Document arm,
+/// shared with the nested `cispr_identifier` of a test report form):
+/// `_type` first, the non-default publisher, the copublishers, the
+/// designation segments, the date, the edition and the database marker.
+fn insert_document(object: &mut serde_json::Map<String, Value>, document: &IecDocument) {
+    object.insert("_type".into(), document.kind.type_tag().into());
+    if document.publisher != "IEC" {
+        object.insert("publisher".into(), document.publisher.clone().into());
+    }
+    if !document.copublishers.is_empty() {
+        object.insert(
+            "copublishers".into(),
+            Value::Array(
+                document
+                    .copublishers
+                    .iter()
+                    .map(|body| body.clone().into())
+                    .collect(),
+            ),
+        );
+    }
+    object.insert("number".into(), document.number.clone().into());
+    for (field, value) in [
+        ("part", &document.part),
+        ("subpart", &document.subpart),
+        ("edition", &document.edition),
+    ] {
+        if let Some(value) = value {
+            object.insert(field.into(), value.clone().into());
+        }
+    }
+    if let Some(date) = &document.date {
+        insert_date(object, date);
+    }
+    // The Webstore's database marker: a boolean facet (the gem's
+    // `database` attribute).
+    if document.database {
+        object.insert("database".into(), Value::Bool(true));
+    }
+}
+
 fn insert_date(object: &mut serde_json::Map<String, Value>, date: &str) {
     if let Some((year, month)) = date.split_once('-') {
         if year.len() == 4
@@ -1612,20 +2181,16 @@ fn read_date(hash: &Value) -> Option<String> {
 /// are rejected by name, never silently dropped.
 fn reject_out_of_scope(bound: &Value) -> Result<()> {
     // The database, sheet and supplement-edition facets joined the model
-    // with the flywheel gap faces (grammar #188); the rest stay outside.
-    const OUT_OF_SCOPE: [&str; 12] = [
+    // with the flywheel gap faces (grammar #188); the working-document
+    // and test-report-form classes carry their own captures
+    // (`wd_*`, `wp_*`, `trf_org`); the rest stay outside.
+    const OUT_OF_SCOPE: [&str; 6] = [
         "languages",
         "all_parts",
         "stage_iteration",
         "supp_stage_iteration",
         "fragment_number",
         "fragment_type",
-        "wd_number",
-        "wd_stage",
-        "wd_language",
-        "wp_stage",
-        "wp_type",
-        "trf_org",
     ];
     for capture in OUT_OF_SCOPE {
         if bound.get(capture).is_some_and(|value| !value.is_null()) {
@@ -1683,6 +2248,120 @@ fn build_document(bound: &Value) -> Result<IecDocument> {
         edition: None,
         database: optional_at(bound, "database").is_some(),
     })
+}
+
+/// The working-document class off the bound captures
+/// (`Builder#locate_identifier_klass`): the work-programme form when
+/// `wp_stage` is bound (`PNW 1-1597 ED1`), else the TC-scoped ballot
+/// form (`1/2457/FDIS`, `100/3601(F)/FDIS`).
+fn build_working_document(bound: &Value) -> Result<IecIdentifier> {
+    if let Some(wp_stage) = optional_at(bound, "wp_stage") {
+        let number_with_part =
+            optional_at(bound, "number_with_part").ok_or(Error::MissingAttribute {
+                capture: "number_with_part",
+            })?;
+        let (number, part, subpart) = IecDocument::segments(number_with_part);
+        // `Builder#cast(:wp_type)` strips the grammar's trailing space
+        // ("PWI TR 100-36" → "TR "); an all-space value drops out.
+        let wp_type = optional_at(bound, "wp_type")
+            .map(|token| token.trim().to_string())
+            .filter(|token| !token.is_empty());
+        return Ok(IecIdentifier::WorkingDocument {
+            technical_committee: None,
+            number,
+            part,
+            subpart,
+            wd_language: None,
+            wd_stage: None,
+            wp_stage: Some(wp_stage.to_string()),
+            wp_type,
+            edition: optional_at(bound, "edition").map(str::to_string),
+        });
+    }
+    // The ballot form: the working document's own number IS the
+    // inherited `number` (the gem's `cast(:wd_number)` → `{number: ...}`).
+    let number =
+        optional_at(bound, "wd_number")
+            .map(str::to_string)
+            .ok_or(Error::MissingAttribute {
+                capture: "wd_number",
+            })?;
+    Ok(IecIdentifier::WorkingDocument {
+        technical_committee: optional_at(bound, "technical_committee").map(str::to_string),
+        number,
+        part: None,
+        subpart: None,
+        wd_language: optional_at(bound, "wd_language").map(str::to_string),
+        wd_stage: optional_at(bound, "wd_stage").map(str::to_string),
+        wp_stage: None,
+        wp_type: None,
+        edition: None,
+    })
+}
+
+/// The test report form off the bound captures: the form designation
+/// (`IECEE TRF 10079-1A:2020`) or the embedded CISPR document it
+/// reports on (`IECEE TRF CISPR 11A:2008` — the CISPR side is an
+/// `InternationalStandard` with the fixed `CISPR` publisher, the way the
+/// gem's builder constructs it).
+fn build_test_report_form(bound: &Value) -> Result<IecIdentifier> {
+    let publisher = optional_at(bound, "publisher").unwrap_or("IEC").to_string();
+    let date = optional_at(bound, "date").map(str::to_string);
+    let number_with_part =
+        optional_at(bound, "number_with_part").ok_or(Error::MissingAttribute {
+            capture: "number_with_part",
+        })?;
+    let (number, part, subpart) = IecDocument::segments(number_with_part);
+    if let Some(org) = optional_at(bound, "trf_org") {
+        // The embedded report body is always built as a `CISPR`
+        // InternationalStandard (the gem's builder pins the body).
+        let body = {
+            let trimmed = org.trim();
+            if trimmed.is_empty() {
+                "CISPR".to_string()
+            } else {
+                trimmed.to_string()
+            }
+        };
+        let cispr = IecDocument {
+            kind: InternationalStandard,
+            publisher: body,
+            copublishers: Vec::new(),
+            number,
+            part,
+            subpart,
+            date: None,
+            edition: None,
+            database: false,
+        };
+        return Ok(IecIdentifier::TestReportForm {
+            publisher,
+            number: None,
+            part: None,
+            subpart: None,
+            date,
+            cispr: Some(Box::new(cispr)),
+        });
+    }
+    Ok(IecIdentifier::TestReportForm {
+        publisher,
+        number: Some(number),
+        part,
+        subpart,
+        date,
+        cispr: None,
+    })
+}
+
+/// The work-programme stage token's harmonized stage code (the gem's
+/// `locate_stage(wp_stage)&.to_stage`: PWI carries 00.00, PNW 10.20 —
+/// read by the official URN's stage slot).
+fn working_programme_harmonized(stage: &str) -> Option<&'static str> {
+    match stage.to_ascii_uppercase().as_str() {
+        "PWI" => Some("00.00"),
+        "PNW" => Some("10.20"),
+        _ => None,
+    }
 }
 
 /// `standalone_supplement_hash`: a standalone supplement's captures
@@ -2139,6 +2818,183 @@ mod tests {
     }
 
     // -- the scoped surface: out-of-scope faces are loud rejections -----
+
+    /// The working-document rows (the relaton-data-iec ballot documents
+    /// and work programmes): the input, its canonical hash, its
+    /// published URN and its MR slug, all as the gem pins them.
+    #[test]
+    fn the_working_document_faces_match_the_gem() {
+        for (input, hash, urn, mr) in [
+            (
+                "1/2457/FDIS",
+                serde_json::json!({
+                    "_type": "pubid:iec:working-document",
+                    "number": "2457",
+                    "technical_committee": "1",
+                    "wd_stage": "FDIS",
+                }),
+                "urn:iec:std:iec:2457::::",
+                "iec.2457",
+            ),
+            (
+                "100/3601(F)/FDIS",
+                serde_json::json!({
+                    "_type": "pubid:iec:working-document",
+                    "number": "3601",
+                    "technical_committee": "100",
+                    "wd_language": "F",
+                    "wd_stage": "FDIS",
+                }),
+                "urn:iec:std:iec:3601::::",
+                "iec.3601",
+            ),
+            (
+                "CIS/A/1358/INF",
+                serde_json::json!({
+                    "_type": "pubid:iec:working-document",
+                    "number": "1358",
+                    "technical_committee": "CIS/A",
+                    "wd_stage": "INF",
+                }),
+                "urn:iec:std:iec:1358::::",
+                "iec.1358",
+            ),
+            (
+                "100/3644",
+                serde_json::json!({
+                    "_type": "pubid:iec:working-document",
+                    "number": "3644",
+                    "technical_committee": "100",
+                }),
+                "urn:iec:std:iec:3644::::",
+                "iec.3644",
+            ),
+            (
+                "PNW 1-1597 ED1",
+                serde_json::json!({
+                    "_type": "pubid:iec:working-document",
+                    "edition": "1",
+                    "number": "1",
+                    "part": "1597",
+                    "wp_stage": "PNW",
+                }),
+                "urn:iec:std:iec:1-1597::stage-10.20:ed-1:",
+                "iec.1-1597.ed1",
+            ),
+            (
+                "PWI TR 100-36 ED1",
+                serde_json::json!({
+                    "_type": "pubid:iec:working-document",
+                    "edition": "1",
+                    "number": "100",
+                    "part": "36",
+                    "wp_stage": "PWI",
+                    "wp_type": "TR",
+                }),
+                "urn:iec:std:iec:100-36::stage-00.00:ed-1:",
+                "iec.100-36.ed1",
+            ),
+            (
+                "PWI 60895 ED2",
+                serde_json::json!({
+                    "_type": "pubid:iec:working-document",
+                    "edition": "2",
+                    "number": "60895",
+                    "wp_stage": "PWI",
+                }),
+                "urn:iec:std:iec:60895::stage-00.00:ed-2:",
+                "iec.60895.ed2",
+            ),
+        ] {
+            let id = IecIdentifier::parse(input).unwrap_or_else(|err| panic!("{input}: {err}"));
+            assert_eq!(id.to_human(), input, "{input} human");
+            assert_eq!(id.to_hash(), hash, "{input} hash");
+            assert_eq!(id.to_urn(), urn, "{input} urn");
+            assert_eq!(id.to_mr_string(), mr, "{input} mr");
+            let rebuilt =
+                IecIdentifier::from_hash(&hash).unwrap_or_else(|err| panic!("{input}: {err}"));
+            assert_eq!(rebuilt, id, "{input} deserialize");
+        }
+    }
+
+    /// The test-report-form rows: the IECEE form designation and the
+    /// embedded CISPR document the form reports on.
+    #[test]
+    fn the_test_report_form_faces_match_the_gem() {
+        for (input, hash, urn, mr) in [
+            (
+                "IECEE TRF 10079-1A:2020",
+                serde_json::json!({
+                    "_type": "pubid:iec:test-report-form",
+                    "publisher": "IECEE",
+                    "number": "10079",
+                    "part": "1A",
+                    "year": "2020",
+                }),
+                "urn:iec:std:iecee:10079-1a:2020:::",
+                "iecee.trf.10079-1a.2020",
+            ),
+            (
+                "IECEE TRF 60034-2-1A:2016",
+                serde_json::json!({
+                    "_type": "pubid:iec:test-report-form",
+                    "publisher": "IECEE",
+                    "number": "60034",
+                    "part": "2",
+                    "subpart": "1A",
+                    "year": "2016",
+                }),
+                "urn:iec:std:iecee:60034-2-1a:2016:::",
+                "iecee.trf.60034-2-1a.2016",
+            ),
+            (
+                "IECEE TRF CISPR 11A:2008",
+                serde_json::json!({
+                    "_type": "pubid:iec:test-report-form",
+                    "publisher": "IECEE",
+                    "year": "2008",
+                    "cispr_identifier": {
+                        "_type": "pubid:iec:international-standard",
+                        "publisher": "CISPR",
+                        "number": "11A",
+                    },
+                }),
+                "urn:iec:std:cispr:11a::::",
+                "iecee.trf.2008",
+            ),
+        ] {
+            let id = IecIdentifier::parse(input).unwrap_or_else(|err| panic!("{input}: {err}"));
+            assert_eq!(id.to_human(), input, "{input} human");
+            assert_eq!(id.to_hash(), hash, "{input} hash");
+            assert_eq!(id.to_urn(), urn, "{input} urn");
+            assert_eq!(id.to_mr_string(), mr, "{input} mr");
+            let rebuilt =
+                IecIdentifier::from_hash(&hash).unwrap_or_else(|err| panic!("{input}: {err}"));
+            assert_eq!(rebuilt, id, "{input} deserialize");
+        }
+    }
+
+    /// An attached supplement hashes the base's publisher group at its
+    /// own level (the gem's `assign_attributes` feeds the wrapper the
+    /// same publisher/copublishers captures); the fragment wrapper does
+    /// not.
+    #[test]
+    fn an_attached_supplement_carries_the_publisher_group() {
+        let amendment = IecIdentifier::parse("ISO/IEC 10918-3:1997/AMD1:1999").expect("parse");
+        assert_eq!(amendment.to_hash()["publisher"], serde_json::json!("ISO"));
+        assert_eq!(
+            amendment.to_hash()["copublishers"],
+            serde_json::json!(["IEC"])
+        );
+        assert_eq!(
+            amendment.to_urn(),
+            "urn:iec:std:iso-iec:10918-3:1997:::::amd:1:1999"
+        );
+        let fragment = IecIdentifier::parse("CISPR 10/AMD2/FRAG1 ED4").expect("parse");
+        let hash = fragment.to_hash();
+        assert!(hash.get("publisher").is_none(), "{hash}");
+        assert_eq!(hash["base"]["publisher"], serde_json::json!("CISPR"));
+    }
 
     #[test]
     fn out_of_scope_faces_are_rejected_by_name() {
