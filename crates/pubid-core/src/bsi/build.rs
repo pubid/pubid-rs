@@ -1557,6 +1557,10 @@ fn try_foreign(flavor: &str, raw: &str) -> Result<crate::conformance::Identifier
         "cen_cenelec" => Ok(crate::conformance::Identifier::CenCenelec(
             crate::cen_cenelec::CenIdentifier::parse(raw)?,
         )),
+        // pubid#934 — the AAMI adoption ("BS/AAMI ST79:2017").
+        "aami" => Ok(crate::conformance::Identifier::Aami(
+            crate::aami::AamiIdentifier::parse(raw)?,
+        )),
         other => Err(Error::InvalidHash {
             detail: format!("unknown foreign flavor {other:?}"),
         }),
@@ -1903,6 +1907,11 @@ fn build_adopted_identifier(data: &mut Tree, original: &mut Tree) -> Result<Opti
         adopted_id = Some(try_foreign("iso", &adopted_str_val)?);
     } else if adopted_str_val.starts_with("IEC") {
         adopted_id = Some(try_foreign("iec", &adopted_str_val)?);
+    // pubid#934 — the catalogue adopts an AAMI standard with the slash
+    // joiner ("BS/AAMI ST79:2017"); the adopted string is the AAMI
+    // flavour's own designation.
+    } else if adopted_str_val.starts_with("AAMI") {
+        adopted_id = Some(try_foreign("aami", &adopted_str_val)?);
     } else if re_cen_prefix.is_match(&adopted_str_val) {
         adopted_id = Some(try_foreign("cen_cenelec", &adopted_str_val)?);
     } else if adopted_str_val.starts_with("CISPR") {
