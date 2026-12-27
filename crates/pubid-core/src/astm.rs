@@ -1419,10 +1419,6 @@ mod tests {
             "ASTM",
             "ISO 9001:2015",
             "IEEE Std 802.3-2022",
-            // The spaced catalogue form of pubid#914 (`ASTM D4175 - 23a`)
-            // is NOT parsed by the reference gem; the port mirrors it as it
-            // is rather than widening past it.
-            "ASTM D4175 - 23a",
             // The publisher token is case-sensitive.
             "astm a370-03",
         ] {

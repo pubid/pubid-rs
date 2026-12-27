@@ -57,8 +57,8 @@ testsuite_ref_relations: c7124a71ff5e8b8ec999adec946b6f565e8092d8
 # artifacts/<flavor>.json at this ref. Only bsi.json differs from the
 # previous pin (ef9ae519, #198) — the bsi envelope is new (the bsi
 # port, pubid-rs#50); every other envelope is byte-identical.
-grammar_ref: 1c8dc6ca350a454a087df959d31105c299e381ea
-# pubid-grammar main (1c2c4ac, pubid-grammar — the amca year fix, after
+grammar_ref: cefb24136c4dae589cf01750ba34bfb9fc7e9978
+# pubid-grammar main (cefb2413, pubid-grammar — the amca year fix, after
 # the ul, aami and asd_stan aia round; the asd_stan and aia envelopes
 # landed together at d1f126c): artifacts/asd_stan.json postdates the
 # grammar_ref pin and rides with other flavors' own rebakes (aami, aia,
@@ -67,12 +67,12 @@ grammar_ref: 1c8dc6ca350a454a087df959d31105c299e381ea
 # ansi, wmo, iho, iala and iec pins had before their blobs collapsed
 # into grammar_ref. artifacts/asd_stan.json is a byte copy at THIS ref;
 # ci.yml gates it against its own checkout.
-grammar_ref_asd_stan: 1c2c4ac31699c468eb661e762526a23e8ea94ea4
-# pubid-grammar main (1c2c4ac — the amca year fix, the head commit after
+grammar_ref_asd_stan: cefb24136c4dae589cf01750ba34bfb9fc7e9978
+# pubid-grammar main (cefb2413 — the amca year fix, the head commit after
 # the round that landed the aia and asd_stan envelopes together at
 # d1f126c): artifacts/aia.json postdates the grammar_ref pin and rides
 # with the same rebakes the asd_stan envelope does, so the flavor carries
 # its own flavor-only pin (its value is the asd_stan pin's today; the two
 # move independently from here). artifacts/aia.json is a byte copy at THIS
 # ref; ci.yml gates it against its own checkout.
-grammar_ref_aia: 1c2c4ac31699c468eb661e762526a23e8ea94ea4
+grammar_ref_aia: cefb24136c4dae589cf01750ba34bfb9fc7e9978

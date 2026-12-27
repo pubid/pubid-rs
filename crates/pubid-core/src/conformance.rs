@@ -121,6 +121,10 @@ pub enum Identifier {
     Iso(crate::iso::IsoIdentifier),
     /// A NEMA identifier (the single `pubid:nema:standard` leaf).
     Nema(crate::nema::NemaIdentifier),
+    /// An AAMI identifier (the single `pubid:aami:standard` leaf).
+    Aami(crate::aami::AamiIdentifier),
+    /// A UL identifier (the single `pubid:ul:standard` leaf).
+    Ul(crate::ul::UlIdentifier),
     /// An IEEE identifier (the 23-class surface: the standards, the
     /// project drafts, the supplements, the multi-designation wrappers,
     /// the joint developments and the AIEE/IRE/NESC historical series).
@@ -234,6 +238,8 @@ impl Identifier {
             Identifier::Iec(id) => id.to_hash(),
             Identifier::Iso(id) => id.to_hash(),
             Identifier::Nema(id) => id.to_hash(),
+            Identifier::Aami(id) => id.to_hash(),
+            Identifier::Ul(id) => id.to_hash(),
             Identifier::Ieee(id) => id.to_hash(),
             Identifier::Itu(id) => id.to_hash(),
             Identifier::Nist(id) => id.to_hash(),
@@ -289,6 +295,8 @@ impl Identifier {
             Identifier::Iec(id) => id.to_human(),
             Identifier::Iso(id) => id.to_human(),
             Identifier::Nema(id) => id.to_human(),
+            Identifier::Aami(id) => id.to_human(),
+            Identifier::Ul(id) => id.to_human(),
             Identifier::Ieee(id) => id.to_human(),
             Identifier::Itu(id) => id.to_human(),
             Identifier::Nist(id) => id.to_human(),
@@ -344,6 +352,8 @@ impl Identifier {
             Identifier::Iec(id) => Some(id.to_urn()),
             Identifier::Iso(id) => Some(id.to_urn()),
             Identifier::Nema(id) => Some(id.to_urn()),
+            Identifier::Aami(id) => Some(id.to_urn()),
+            Identifier::Ul(id) => Some(id.to_urn()),
             Identifier::Ieee(id) => Some(id.to_urn()),
             Identifier::Itu(id) => Some(id.to_urn()),
             Identifier::Nist(id) => Some(id.to_urn()),
@@ -437,6 +447,10 @@ impl Identifier {
             "pubid:nema:standard" => Ok(Identifier::Nema(crate::nema::NemaIdentifier::from_hash(
                 hash,
             )?)),
+            "pubid:aami:standard" => Ok(Identifier::Aami(crate::aami::AamiIdentifier::from_hash(
+                hash,
+            )?)),
+            "pubid:ul:standard" => Ok(Identifier::Ul(crate::ul::UlIdentifier::from_hash(hash)?)),
             IreIdentifier::TYPE => Ok(Identifier::Ire(IreIdentifier::from_hash(hash)?)),
             _ if kind.starts_with(ApiKind::KIND_PREFIX) => {
                 Ok(Identifier::Api(ApiIdentifier::from_hash(hash)?))
@@ -607,6 +621,8 @@ flavor_impls!(
     "iec" => IecImpl, Iec, crate::iec::IecIdentifier,
     "iso" => IsoImpl, Iso, crate::iso::IsoIdentifier,
     "nema" => NemaImpl, Nema, crate::nema::NemaIdentifier,
+    "aami" => AamiImpl, Aami, crate::aami::AamiIdentifier,
+    "ul" => UlImpl, Ul, crate::ul::UlIdentifier,
     "ieee" => IeeeImpl, Ieee, crate::ieee::IeeeIdentifier,
     "itu" => ItuImpl, Itu, crate::itu::ItuIdentifier,
     "nist" => NistImpl, Nist, crate::nist::NistIdentifier,
