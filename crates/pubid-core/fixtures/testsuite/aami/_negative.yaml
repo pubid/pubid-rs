@@ -1,0 +1,51 @@
+---
+- id: aami.neg.unknown.0001
+  input: AAMI
+  expect:
+    error:
+      code: unclassified
+- id: aami.neg.unknown.0002
+  input: AAMI TIR
+  expect:
+    error:
+      code: unclassified
+- id: aami.neg.unknown.0003
+  input: 'AAMI TIR30:'
+  expect:
+    error:
+      code: unclassified
+- id: aami.neg.unknown.0004
+  input: AAMI TIR30:2011 (R
+  expect:
+    error:
+      code: unclassified
+- id: aami.neg.unknown.0005
+  input: AAMI TIR:2011
+  expect:
+    error:
+      code: unclassified
+- id: aami.neg.unknown.0006
+  input: ANSI/AAMI
+  expect:
+    error:
+      code: unclassified
+- id: aami.neg.unknown.0007
+  input: AAMI ST79:2017 &
+  expect:
+    error:
+      code: unclassified
+- id: aami.neg.unknown.0008
+  input: AAMI ST79:2017 & A
+  expect:
+    error:
+      code: unclassified
+- id: aami.neg.unknown.0009
+  input: Logo Flat Fee for Bulk PDF Purchases
+  expect:
+    error:
+      code: unclassified
+- id: aami.neg.unknown.0010
+  input: 'AAMI/ISO 13485:2016; Medical Devices: A Practical Guide'
+  expect:
+    error:
+      code: unclassified

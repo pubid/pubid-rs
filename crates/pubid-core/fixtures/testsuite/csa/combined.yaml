@@ -20,7 +20,7 @@
   representations:
     human: CAN/CSA-B138.1-17/CAN/CSA-B138.2-17 (R2022)
   style: v3
-- id: csa.combined.0501
+- id: csa.combined.0502
   identifier:
     _type: pubid:csa:combined
     identifiers:
@@ -41,7 +41,7 @@
   representations:
     human: CSA A123.1-05/A123.5-05 (R2015)
   style: v3
-- id: csa.combined.0513
+- id: csa.combined.0514
   identifier:
     _type: pubid:csa:combined
     identifiers:
@@ -60,7 +60,7 @@
   representations:
     human: CSA A23.1:19/CSA A23.2:19
   style: v3
-- id: csa.combined.0514
+- id: csa.combined.0515
   identifier:
     _type: pubid:csa:combined
     identifiers:
@@ -79,7 +79,7 @@
   representations:
     human: CSA A23.1:24/CSA A23.2:24
   style: v3
-- id: csa.combined.0517
+- id: csa.combined.0518
   identifier:
     _type: pubid:csa:combined
     identifiers:
@@ -100,7 +100,7 @@
   representations:
     human: CSA A231.1:19/CSA A231.2:19 (R2024)
   style: v3
-- id: csa.combined.0524
+- id: csa.combined.0525
   identifier:
     _type: pubid:csa:combined
     identifiers:
@@ -119,7 +119,7 @@
   representations:
     human: CSA A440.2:22/CSA A440.3:22
   style: v3
-- id: csa.combined.0540
+- id: csa.combined.0541
   identifier:
     _type: pubid:csa:combined
     identifiers:
@@ -140,7 +140,7 @@
   representations:
     human: CSA B128.1:06/CSA B128.2:06 (R2021)
   style: v3
-- id: csa.combined.0728
+- id: csa.combined.0730
   identifier:
     _type: pubid:csa:combined
     identifiers:

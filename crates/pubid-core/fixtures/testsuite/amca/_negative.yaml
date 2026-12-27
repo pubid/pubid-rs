@@ -19,3 +19,8 @@
   expect:
     error:
       code: unclassified
+- id: amca.neg.unknown.0005
+  input: AMCA 99-0401-01-
+  expect:
+    error:
+      code: unclassified

@@ -1,4 +1,368 @@
 ---
+- from: ASME B29.21M:1996 (R03)
+  to: ASME B29.21M-1996 (R03)
+- from: ASME Y14.38:2007
+  to: ASME Y14.38-2007
+- from: ASME PTC 30-1991 (R2021)
+  to: ASME PTC30-1991 (R2021)
+- from: ASME B1.25-2019(R2024)
+  to: ASME B1.25-2019 (R2024)
+- from: ASME Y14.8 - 2022
+  to: ASME Y14.8-2022
+- from: ASME B16.42 - 2021
+  to: ASME B16.42-2021
+- from: ASME A112.1.3:2000
+  to: ASME A112.1.3-2000
+- from: ASME B30.22:2005
+  to: ASME B30.22-2005
+- from: ASME B31.1:2014
+  to: ASME B31.1-2014
+- from: ASME 2A VOL. 1:2017
+  to: ASME 2A VOL. 1-2017
+- from: ASME BPVC.CC.BPV.S1:2025 (Digital)
+  to: ASME BPVC.CC.BPV.S1-2025 (Digital)
+- from: 'ASME BPV CODE CASES : 2021 SUPP3'
+  to: ASME BPV CODE CASES-2021 SUPP3
+- from: ASME A112.1002:2015/CSA B125.12:2015
+  to: ASME A112.1002/CSA B125.12-2015
+- from: ASME STP-PT-096-1 - 2024
+  to: ASME STP-PT-096-1-2024
+- from: ASME B18.29.1:1993 (+ Errata) (R07)
+  to: ASME B18.29.1-1993 (+ Errata) (R07)
+- from: ASME Y14.38 Addenda:2002
+  to: ASME Y14.38-2002 Addenda
+- from: ASME PTC4.3:68(R91)
+  to: ASME PTC4.3-68 (R91)
+- from: ASME PTC 6a-2000 (R2026)
+  to: ASME PTC6a-2000 (R2026)
+- from: ASME 3A Appendices:2023
+  to: ASME 3A Appendices-2023
+- from: ASME B5.48:1977 (R02) (+ Errata)
+  to: ASME B5.48-1977 (+ Errata) (R02)
+- from: ASME AG-1B Addenda:2007
+  to: ASME AG-1B-2007 Addenda
+- from: ASME BPE Addenda A:2004
+  to: ASME BPE-2004 Addenda A
+- from: ASME OMA-S/G:2004 Addenda (11/04)
+  to: ASME OMA-S/G-2004 Addenda (11/04)
+- from: ASME B1.3M:1992 Errata (07/94)
+  to: ASME B1.3M-1992 Errata (07/94)
+- from: ASME A18.1A Addenda:2001
+  to: ASME A18.1A-2001 Addenda
+- from: ASME A112.36.2-2022/CSA B79.2:22
+  to: ASME A112.36.2/CSA B79.2-2022
+- from: ASME BPVC.CC.BPV.S2:2023 (Digital)
+  to: ASME BPVC.CC.BPV.S2-2023 (Digital)
+- from: ASME BPV CODE CASES:2025 (TEXT)
+  to: ASME BPV CODE CASES-2025 (TEXT)
+- from: ASME BPV CODE CASES:2025 (Header)
+  to: ASME BPV CODE CASES-2025 (Header)
+- from: 'ASME BPV CODE CASES : 2021 SUPP4'
+  to: ASME BPV CODE CASES-2021 SUPP4
+- from: ASME BPV CODE CASES:2023 (Header)
+  to: ASME BPV CODE CASES-2023 (Header)
+- from: ASME BPV CODE CASES:2023 (TEXT)
+  to: ASME BPV CODE CASES-2023 (TEXT)
+- from: ASME BPVC.CC.NC.S6:2025 (Digital)
+  to: ASME BPVC.CC.NC.S6-2025 (Digital)
+- from: ASME NUC CODE CASES:2023 (Header)
+  to: ASME NUC CODE CASES-2023 (Header)
+- from: ASME NUC CODE CASES:2023 (TEXT)
+  to: ASME NUC CODE CASES-2023 (TEXT)
+- from: ASME NUC CODE CASES:2025 (Hardcopy)
+  to: ASME NUC CODE CASES-2025 (Hardcopy)
+- from: ASME NUC CODE CASES:2025 (Digital)
+  to: ASME NUC CODE CASES-2025 (Digital)
+- from: ASME BPVC.CC.NC.S2:2025 (Digital)
+  to: ASME BPVC.CC.NC.S2-2025 (Digital)
+- from: ASME NUC Code Cases:2019
+  to: ASME NUC Code Cases-2019
+- from: ASME AG-1A Addenda:2004
+  to: ASME AG-1A-2004 Addenda
+- from: ASME STP-NU-062:2013
+  to: ASME STP-NU-062-2013
+- from: ASME STP-NU-061:2013
+  to: ASME STP-NU-061-2013
+- from: ASME B30.3B Addenda:1998
+  to: ASME B30.3B-1998 Addenda
+- from: ASME B30.3C Addenda:1999
+  to: ASME B30.3C-1999 Addenda
+- from: ASME B30.3A Addenda:1997
+  to: ASME B30.3A-1997 Addenda
+- from: ASME BTH -1:2014 w/Errata1
+  to: ASME BTH-1-2014 w/Errata1
+- from: ASME B40.100A:2001 Addenda
+  to: ASME B40.100A-2001 Addenda
+- from: ASME A112.19.1M Supp 1:1998
+  to: ASME A112.19.1M-1998 Supp 1
+- from: ASME A112.19.1:2013/CSA B45.2-13
+  to: ASME A112.19.1/CSA B45.2-2013
+- from: ASME B16.47 Addenda:1998
+  to: ASME B16.47-1998 Addenda
+- from: ASME A112.6.3-2022/CSA B79.3:22
+  to: ASME A112.6.3/CSA B79.3-2022
+- from: ASME A112.19.5/CSA B45.15-11:2011
+  to: ASME A112.19.5/CSA B45.15-11-2011
+- from: ASME B30.5A:2002 Addenda
+  to: ASME B30.5A-2002 Addenda
+- from: ASME OMA-S/G:2002 Addenda (03/03)
+  to: ASME OMA-S/G-2002 Addenda (03/03)
+- from: ASME 3977-1:2000
+  to: ASME 3977-1-2000
+- from: ASME 3977-2:2000
+  to: ASME 3977-2-2000
+- from: ASME Y14.7.2:78(R99)
+  to: ASME Y14.7.2-78 (R99)
+- from: ASME B30.25A Addenda:2001
+  to: ASME B30.25A-2001 Addenda
+- from: ASME TR A17.1-8.4:2013 Supp1
+  to: ASME TRA17.1-8.4-2013 Supp1
+- from: ASME A17.1A:2002 Addenda + Inter.24
+  to: ASME A17.1A-2002 Addenda + Inter.24
+- from: ASME A17.1-2016/CSA B44-16
+  to: ASME A17.1/CSA B44-2016
+- from: ASME A112.19.7/CSA B45.10-12:2012(R2017)
+  to: ASME A112.19.7/CSA B45.10-12-2017 (R2017)
+- from: ASME B18.18.2M Supp:1994
+  to: ASME B18.18.2M-1994 Supp
+- from: ASME A17.2.1 ADD B:1998
+  to: ASME A17.2.1-1998 ADD B
+- from: ASME A17.2.1 ADD A:1997
+  to: ASME A17.2.1-1997 ADD A
+- from: ASME A17.2.2 ADD A:1998
+  to: ASME A17.2.2-1998 ADD A
+- from: ASME PTC31:72(R91)
+  to: ASME PTC31-72 (R91)
+- from: ASME A18.1:2005 Errata
+  to: ASME A18.1-2005 Errata
+- from: ASME B5.35:1983 (R02) (+ Errata)
+  to: ASME B5.35-1983 (+ Errata) (R02)
+- from: ASME B29.100:2002 Erratum
+  to: ASME B29.100-2002 Erratum
+- from: ASME B89-1-13:2001
+  to: ASME B89-1-13-2001
+- from: ASME OMB-S/G:2004 Addenda (08/05)
+  to: ASME OMB-S/G-2004 Addenda (08/05)
+- from: ASME A17.7-2025/CSA B44.7:25
+  to: ASME A17.7/CSA B44.7-2025
+- from: ASME A112.19.4M:1994 Supp2
+  to: ASME A112.19.4M-1994 Supp2
+- from: ASME A112.19.9M:1991 Supp1 (08/02)
+  to: ASME A112.19.9M-1991 Supp1 (08/02)
+- from: ASME PTC22:1997 (+ Errata)
+  to: ASME PTC22-1997 (+ Errata)
+- from: ASME B89.4.1B:2001 Addenda
+  to: ASME B89.4.1B-2001 Addenda
+- from: ASME A112.3.4:2013/CSA B45.9:2013
+  to: ASME A112.3.4/CSA B45.9-2013
+- from: ASME A112.18.1:2012/CSA B125.1:2012
+  to: ASME A112.18.1/CSA B125.1-2012
+- from: ASME A112.18.2 :2011
+  to: ASME A112.18.2-2011
+- from: ASME PTC 6S-1988
+  to: ASME PTC6S-1988
+- from: ASME B18-6-3:2003
+  to: ASME B18-6-3-2003
+- from: ASME B5.25M:1980 (1992)
+  to: ASME B5.25M-1980 (1992)
+- from: ASME NQA-1A:2002 Addenda
+  to: ASME NQA-1A-2002 Addenda
+- from: ASME NQA-1b:2011 (Addenda)
+  to: ASME NQA-1b-2011 (Addenda)
+- from: ASME NQA-1:2008 Addenda 2009
+  to: ASME NQA-1-2008 Addenda 2009
+- from: ASME RTP-1b:2002 (03/03)
+  to: ASME RTP-1b-2002 (03/03)
+- from: ASME RTP-1C:2002 (12/03)
+  to: ASME RTP-1C-2002 (12/03)
+- from: ASME RTP-1D:2004 (04/05)
+  to: ASME RTP-1D-2004 (04/05)
+- from: ASME A17.1A Addenda:2005
+  to: ASME A17.1A-2005 Addenda
+- from: ASME A17.1A:2008/CSA B44A :2008
+  to: ASME A17.1A/CSA B44A-2008
+- from: ASME A17.1/CSA B44 HANDBOOK-2022
+  to: ASME A17.1/CSA B44 Handbook-2022
+- from: ASME A17.1-2025/CSA B44:25
+  to: ASME A17.1/CSA B44-2025
+- from: 'ASME A17.1 : 2016/CSA B44 : 2016'
+  to: ASME A17.1/CSA B44-2016
+- from: ASME A17.1-2019 Handbook
+  to: ASME A17.1 Handbook-2019
+- from: ASME A17.1B:2003 Addenda + Inter 25
+  to: ASME A17.1B-2003 Addenda + Inter 25
+- from: ASME B56.1B Addenda:2003
+  to: ASME B56.1B-2003 Addenda
+- from: ASME A18.1B:2001 Addenda
+  to: ASME A18.1B-2001 Addenda
+- from: ASME PvHO-1:2007
+  to: ASME PvHO-1-2007
+- from: ASME PvHO-2:2003
+  to: ASME PvHO-2-2003
+- from: ASME 1:2023
+  to: ASME 1-2023
+- from: ASME 1:2023 (Digital)
+  to: ASME 1-2023 (Digital)
+- from: ASME 1:2025 (Hardcopy)
+  to: ASME 1-2025 (Hardcopy)
+- from: ASME 1:2025 (Digital)
+  to: ASME 1-2025 (Digital)
+- from: ASME 2A:2023 (Digital)
+  to: ASME 2A-2023 (Digital)
+- from: ASME 2A:2025 (Digital)
+  to: ASME 2A-2025 (Digital)
+- from: ASME 2A VOL. 1:2017 (Digital)
+  to: ASME 2A VOL. 1-2017 (Digital)
+- from: ASME 2A:2025 (Hardcopy)
+  to: ASME 2A-2025 (Hardcopy)
+- from: ASME 2A VOL. 2:2017 (Digital)
+  to: ASME 2A VOL. 2-2017 (Digital)
+- from: ASME 2B:2023
+  to: ASME 2B-2023
+- from: ASME 2B:2023 (Digital)
+  to: ASME 2B-2023 (Digital)
+- from: ASME 2B:2025 (Digital)
+  to: ASME 2B-2025 (Digital)
+- from: ASME 2B:2025 (Hardcopy)
+  to: ASME 2B-2025 (Hardcopy)
+- from: ASME 2C:2023
+  to: ASME 2C-2023
+- from: ASME 2C:2023 (Digital)
+  to: ASME 2C-2023 (Digital)
+- from: ASME 2C:2025 (Digital)
+  to: ASME 2C-2025 (Digital)
+- from: ASME 2C:2025 (Hardcopy)
+  to: ASME 2C-2025 (Hardcopy)
+- from: ASME 2D (Customary)-2019
+  to: ASME 2D-2019 (Customary)
+- from: ASME 2D (Customary):2023 (Digital)
+  to: ASME 2D-2023 (Digital)
+- from: ASME 2D (Customary):2023
+  to: ASME 2D-2023 (Customary)
+- from: ASME 2D (Customary):2025 (Digital)
+  to: ASME 2D-2025 (Digital)
+- from: ASME 2D (Customary):2025 (Hardcopy)
+  to: ASME 2D-2025 (Hardcopy)
+- from: ASME 2D (Customary)-2021
+  to: ASME 2D-2021 (Customary)
+- from: ASME 2D (Metric)-2019
+  to: ASME 2D-2019 (Metric)
+- from: ASME 2D (Metric):2023 (Digital)
+  to: ASME 2D-2023 (Digital)
+- from: ASME 2D (Metric):2023
+  to: ASME 2D-2023 (Metric)
+- from: ASME 2D (Metric):2025 (Digital)
+  to: ASME 2D-2025 (Digital)
+- from: ASME 2D (Metric):2025 (Hardcopy)
+  to: ASME 2D-2025 (Hardcopy)
+- from: ASME 2D (Metric)-2021
+  to: ASME 2D-2021 (Metric)
+- from: ASME 2:2025 (KIT)
+  to: ASME 2-2025 (KIT)
+- from: ASME 3A Appendices:2025 (Digital)
+  to: ASME 3A Appendices-2025 (Digital)
+- from: ASME 3A Appendices:2025 (Hardcopy)
+  to: ASME 3A Appendices-2025 (Hardcopy)
+- from: ASME 3A Appendices:2023 (Digital)
+  to: ASME 3A Appendices-2023 (Digital)
+- from: ASME 3NB DIV1:2025 (Digital)
+  to: ASME 3NB DIV1-2025 (Digital)
+- from: ASME 3NB DIV1:2025 (Hardcopy)
+  to: ASME 3NB DIV1-2025 (Hardcopy)
+- from: ASME 3NB DIV1:2017 (Digital)
+  to: ASME 3NB DIV1-2017 (Digital)
+- from: ASME 3NC DIV1:2017 (Digital)
+  to: ASME 3NC DIV1-2017 (Digital)
+- from: ASME 3NCD Div1:2025 (Digital)
+  to: ASME 3NCD Div1-2025 (Digital)
+- from: ASME 3NCD Div1:2025 (Hardcopy)
+  to: ASME 3NCD Div1-2025 (Hardcopy)
+- from: ASME 3NCD Div1:2023 (Digital)
+  to: ASME 3NCD Div1-2023 (Digital)
+- from: ASME 3NE DIV1:2025 (Digital)
+  to: ASME 3NE DIV1-2025 (Digital)
+- from: ASME 3NE DIV1:2025 (Hardcopy)
+  to: ASME 3NE DIV1-2025 (Hardcopy)
+- from: ASME 3NE DIV1:2023 (Digital)
+  to: ASME 3NE DIV1-2023 (Digital)
+- from: ASME 3NF DIV1:2025 (Hardcopy)
+  to: ASME 3NF DIV1-2025 (Hardcopy)
+- from: ASME 3NF DIV1:2025 (Digital)
+  to: ASME 3NF DIV1-2025 (Digital)
+- from: ASME 3NF DIV1:2023 (Digital)
+  to: ASME 3NF DIV1-2023 (Digital)
+- from: ASME 3NG DIV1:2025 (Hardcopy)
+  to: ASME 3NG DIV1-2025 (Hardcopy)
+- from: ASME 3NG DIV1:2025 (Digital)
+  to: ASME 3NG DIV1-2025 (Digital)
+- from: ASME 3NG DIV1:2023 (Digital)
+  to: ASME 3NG DIV1-2023 (Digital)
+- from: ASME 3 DIV2:2023 (Digital)
+  to: ASME 3 DIV2-2023 (Digital)
+- from: ASME 3 DIV2:2025 (Hardcopy)
+  to: ASME 3 DIV2-2025 (Hardcopy)
+- from: ASME 3 DIV2:2025 (Digital)
+  to: ASME 3 DIV2-2025 (Digital)
+- from: ASME 3 DIV3:2025 (Hardcopy)
+  to: ASME 3 DIV3-2025 (Hardcopy)
+- from: ASME 3 DIV3:2023
+  to: ASME 3 DIV3-2023
+- from: ASME 3 DIV4:2023
+  to: ASME 3 DIV4-2023
+- from: ASME 3NB DIV1:2023
+  to: ASME 3NB DIV1-2023
+- from: ASME 3NCD Div1:2023
+  to: ASME 3NCD Div1-2023
+- from: ASME 3NCA, Div 1 and Div 2:2023 (Digital)
+  to: ASME 3NCA, Div 1 and Div 2-2023 (Digital)
+- from: ASME 3NCA, Div 1 and Div 2:2023
+  to: ASME 3NCA, Div 1 and Div 2-2023
+- from: ASME 3NCA, Div 1 and Div 2:2025 (Digital)
+  to: ASME 3NCA, Div 1 and Div 2-2025 (Digital)
+- from: ASME 3NCA, Div 1 and Div 2:2025 (Hardcopy)
+  to: ASME 3NCA, Div 1 and Div 2-2025 (Hardcopy)
+- from: ASME 3NE DIV1:2023
+  to: ASME 3NE DIV1-2023
+- from: ASME 3NF DIV1:2023
+  to: ASME 3NF DIV1-2023
+- from: ASME 3NG DIV1:2023
+  to: ASME 3NG DIV1-2023
+- from: ASME 4:2023
+  to: ASME 4-2023
+- from: ASME 4:2025 (Hardcopy)
+  to: ASME 4-2025 (Hardcopy)
+- from: ASME 8:2025 (KIT)
+  to: ASME 8-2025 (KIT)
+- from: ASME B30.9C Addenda:2000
+  to: ASME B30.9C-2000 Addenda
+- from: ASME B18.2.1:2012 (Including Errata)
+  to: ASME B18.2.1-2012 (Including Errata)
+- from: ASME A17.8:2021/CSA B44.8:2021
+  to: ASME A17.8/CSA B44.8-2021
+- from: ASME OM-S/G:2007
+  to: ASME OM-S/G-2007
+- from: 'ASME B16.48: 1997'
+  to: ASME B16.48-1997
+- from: ASME STS-1A:2000 (10/03)
+  to: ASME STS-1A-2000 (10/03)
+- from: ASME Y32.18:72(R08)
+  to: ASME Y32.18-72 (R08)
+- from: ASME B94.9:1999 (+ Errata)
+  to: ASME B94.9-1999 (+ Errata)
+- from: ASME B89.1.9:2002 Errata
+  to: ASME B89.1.9-2002 Errata
+- from: ASME B18.10:96(R00)
+  to: ASME B18.10-96 (R00)
+- from: ASME B56.1B:2003 Erratum
+  to: ASME B56.1B-2003 Erratum
+- from: ASME OMA-S/G:2001 Addenda
+  to: ASME OMA-S/G-2001 Addenda
+- from: ASME B16.34:2009 (Supplement)
+  to: ASME B16.34-2009 (Supplement)
+- from: ASME B5.50:1994 Errata
+  to: ASME B5.50-1994 Errata
+- from: ASME B5.60 Addenda:2005
+  to: ASME B5.60-2005 Addenda
 - from: ASME B30.3-20XX (Proposed revision of ASME B30.1-2020)
   to: ASME B30.3-20XX (Revision of ASME B30.1-2020)
 - from: ASME PCC-1–20XX (Revision of ASME PCC-1–2022)

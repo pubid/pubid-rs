@@ -152,6 +152,27 @@ impl AsmeIdentifier {
             None => (None, None),
         };
 
+        // The storefront's product qualifier and its supplemental / errata
+        // tails (pubid#916): the qualifier and each tail name a different
+        // product of the standard, so they are identity, not spelling.
+        let qualifier = text("qualifier");
+        let addendum = text("addendum");
+        // "NC (CODE CASES)" -> number "NC", qualifier "CODE CASES". The
+        // storefront qualifier printed BEFORE the year ("ASME NC (Code
+        // Cases)-2021 Supp1") is swallowed by the grammar's number; the
+        // canonical identity carries it as `qualifier` ("ASME NC-2021
+        // (CODE CASES) Supp1"), which the renderer prints after the year
+        // (Builder#split_number_qualifier, pubid#955). No attested ASME
+        // number carries a parenthesis.
+        let (number, qualifier) = match qualifier {
+            Some(qualifier) => (number, Some(qualifier)),
+            None => match split_number_qualifier(&number) {
+                Some((head, tail)) => (head, Some(tail)),
+                None => (number, None),
+            },
+        };
+        let errata = text("errata");
+
         Ok(Self {
             publisher,
             number,
@@ -164,9 +185,9 @@ impl AsmeIdentifier {
             parenthetical_revision,
             handbook: tree.contains_key("handbook"),
             ptc_suffix: text("ptc_suffix"),
-            qualifier: text("qualifier"),
-            addendum: text("addendum"),
-            errata: text("errata"),
+            qualifier,
+            addendum,
+            errata,
             joint_publisher,
             first_publisher,
             first_code,
@@ -449,8 +470,42 @@ fn build_code(tree: &Tree) -> String {
     } else {
         designator
     };
+    // The code-case binders and the PVHO programme print their designator
+    // in either case ("ASME NUC CODE CASES:2019" / "ASME NUC Code
+    // Cases:2019", "ASME PVHO-1:2007" / "ASME PvHO-1:2007"): one canonical
+    // spelling keeps the two faces of one document one record — and one
+    // filename (Builder#build_code).
+    let designator = if designator.eq_ignore_ascii_case("PvHO")
+        || designator.to_lowercase().contains("code cases")
+    {
+        designator.to_uppercase()
+    } else {
+        designator.to_string()
+    };
     let number = tree.get("number").and_then(capture_str).unwrap_or_default();
     format!("{designator}{number}")
+}
+
+/// `Builder#split_number_qualifier`: "NC (CODE CASES)" -> number "NC",
+/// qualifier "CODE CASES". The storefront qualifier printed BEFORE the year
+/// ("ASME NC (Code Cases)-2021 Supp1") is swallowed by the grammar's
+/// number; the canonical identity carries it as `qualifier` ("ASME NC-2021
+/// (CODE CASES) Supp1"), which the renderer prints after the year
+/// (pubid#955). No attested ASME number carries a parenthesis.
+fn split_number_qualifier(number: &str) -> Option<(String, String)> {
+    let open = number.rfind('(')?;
+    let rest = &number[open + 1..];
+    let close = rest.find(')')?;
+    // The group must close the string and carry no nested parenthesis;
+    // the head must be non-empty and non-empty up to the space before "(".
+    if close + 1 != rest.len() || rest[..close].contains(['(', ')']) {
+        return None;
+    }
+    let head = number[..open].trim_end();
+    if head.is_empty() {
+        return None;
+    }
+    Some((head.to_string(), rest[..close].to_string()))
 }
 
 /// The `bpvc_code` subtree → the printed BPVC code.
@@ -825,6 +880,33 @@ mod tests {
                 "{input} unexpectedly parsed"
             );
         }
+    }
+
+    #[test]
+    fn the_storefront_qualifier_splits_out_of_the_number() {
+        // "ASME NC (Code Cases)-2021 Supp1" prints the qualifier BEFORE the
+        // year; the canonical identity carries it as `qualifier` and prints
+        // it after the year (Builder#split_number_qualifier, pubid#955).
+        let code_cases =
+            AsmeIdentifier::parse("ASME NC (Code Cases)-2021 Supp1").expect("code cases alias");
+        assert_eq!(code_cases.number, "NC");
+        assert_eq!(code_cases.qualifier.as_deref(), Some("CODE CASES"));
+        assert_eq!(code_cases.addendum.as_deref(), Some("Supp1"));
+        assert_eq!(code_cases.to_human(), "ASME NC-2021 (CODE CASES) Supp1");
+
+        // The qualifier the grammar bound directly stays as printed.
+        let canonical =
+            AsmeIdentifier::parse("ASME NC-2021 (CODE CASES) Supp1").expect("canonical");
+        assert_eq!(canonical.to_hash(), code_cases.to_hash());
+
+        // The code-case binders and PVHO print their designator in either
+        // case; one canonical spelling (Builder#build_code, pubid#947).
+        let nuc = AsmeIdentifier::parse("ASME NUC Code Cases-2019").expect("nuc code cases");
+        assert_eq!(nuc.number, "NUC CODE CASES");
+        assert_eq!(nuc.to_human(), "ASME NUC CODE CASES-2019");
+        let pvho = AsmeIdentifier::parse("ASME PvHO-1:2007").expect("pvho");
+        assert_eq!(pvho.number, "PVHO-1");
+        assert_eq!(pvho.to_human(), "ASME PVHO-1-2007");
     }
 
     #[test]

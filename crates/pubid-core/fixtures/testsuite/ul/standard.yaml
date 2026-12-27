@@ -1,0 +1,110 @@
+---
+- id: ul.standard.0001
+  identifier:
+    _type: pubid:ul:standard
+    number: '1449'
+  representations:
+    human: UL 1449
+    urn: urn:ul:1449:standard
+  style: v3
+- id: ul.standard.0002
+  identifier:
+    _type: pubid:ul:standard
+    number: 486A-486B
+  representations:
+    human: UL 486A-486B
+    urn: urn:ul:486A-486B:standard
+  style: v3
+- id: ul.standard.0003
+  identifier:
+    _type: pubid:ul:standard
+    number: 508A
+  representations:
+    human: UL 508A
+    urn: urn:ul:508A:standard
+  style: v3
+- id: ul.standard.0004
+  identifier:
+    _type: pubid:ul:standard
+    number: 508A
+    year: '2020'
+  representations:
+    human: UL 508A:2020
+    urn: urn:ul:508A:2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: UL 508A-2020
+    style: v3
+- id: ul.standard.0005
+  identifier:
+    _type: pubid:ul:standard
+    number: 60335-2-40
+  representations:
+    human: UL 60335-2-40
+    urn: urn:ul:60335-2-40:standard
+  style: v3
+- id: ul.standard.0006
+  identifier:
+    _type: pubid:ul:standard
+    number: 62368-1
+  representations:
+    human: UL 62368-1
+    urn: urn:ul:62368-1:standard
+  style: v3
+- id: ul.standard.0007
+  identifier:
+    _type: pubid:ul:standard
+    number: 62368-1
+    year: '2020'
+  representations:
+    human: UL 62368-1:2020
+    urn: urn:ul:62368-1:2020:standard
+  style: v3
+- id: ul.standard.0008
+  identifier:
+    _type: pubid:ul:standard
+    number: 746C
+  representations:
+    human: UL 746C
+    urn: urn:ul:746C:standard
+  style: v3
+- id: ul.standard.0009
+  identifier:
+    _type: pubid:ul:standard
+    number: '8802'
+  representations:
+    human: UL 8802
+    urn: urn:ul:8802:standard
+  style: v3
+- id: ul.standard.0010
+  identifier:
+    _type: pubid:ul:standard
+    number: '94'
+  representations:
+    human: UL 94
+    urn: urn:ul:94:standard
+  style: v3
+- id: ul.standard.0011
+  identifier:
+    _type: pubid:ul:standard
+    number: '125'
+    publisher:
+      body: ULC
+  representations:
+    human: ULC 125
+    urn: urn:ul:125:standard
+  style: v3
+- id: ul.standard.0012
+  identifier:
+    _type: pubid:ul:standard
+    number: 613A
+    publisher:
+      body: ULC
+    year: '2013'
+  representations:
+    human: ULC 613A:2013
+    urn: urn:ul:613A:2013:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ULC 613A-2013
+    style: v3

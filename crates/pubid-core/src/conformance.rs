@@ -1227,6 +1227,16 @@ vendored_corpora!(
         ("report.yaml", AIA_REPORT),
         ("specification.yaml", AIA_SPECIFICATION),
     ],
+    "aami" => [
+        ("_status.yaml", AAMI_STATUS),
+        ("_negative.yaml", AAMI_NEGATIVE),
+        ("standard.yaml", AAMI_STANDARD),
+    ],
+    "ul" => [
+        ("_status.yaml", UL_STATUS),
+        ("_negative.yaml", UL_NEGATIVE),
+        ("standard.yaml", UL_STANDARD),
+    ],
 );
 
 /// The doi vendored slice (the bootstrap flavor's accessor, kept for

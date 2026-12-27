@@ -5,74 +5,37 @@
 # on any drift. Update both pins together when refreshing the vendored
 # copies, and record what changed in the pin comment.
 #
-# pubid-testsuite main (c7124a71, pubid-testsuite#180 — the BSI Tranche A
-# corpus round), after the v2.0.88 corpus freeze (#178), the cen_pfs
-# tail-facets freeze (#177) and the IEC flywheel corpus rounds (#172
-# 2026-12-19, #174 2026-12-20). Only tests/bsi (28 files), tests/bsi_pfs
-# (11 files) and the reference-docs/bsi* files changed since the
-# previous pin (12ae8809, #178) — every other slice is byte-identical
-# across the refresh (cmp-verified). The tests/bsi slice is vendored
-# for the bsi port (pubid-rs#50, 31 files); tests/bsi_pfs stays out
-# (bsi_pfs is vendored-only). The testsuite-checkout conformance run
+# pubid-testsuite main (75414e6, the corpus freeze at pubid v2.0.102 —
+# the 2.0.102 re-sync of api and asme over the eleven-flavour sync at
+# 301049e). The rounds since the previous pin (c7124a71, #180) moved
+# tests/amca, tests/api, tests/asme, tests/astm, tests/bsi, tests/bsi_pfs,
+# tests/csa, tests/iec and tests/sae, and added the aami and ul corpora
+# (66 vendored files changed; every other slice is byte-identical across
+# the refresh, cmp-verified). The asd_stan and aia flavor-only pins
+# COLLAPSE here: both slices are byte-identical between 1dbf5515 and this
+# ref, so the generic gate reads them at testsuite_ref again — the shape
+# the ansi, wmo, iho and iala slices took when their bytes collapsed.
+# tests/aami (69 gated cases, 10 negatives) and tests/ul (12 gated
+# cases, 4 negatives) join the vendored slices: both ports were already
+# in place and both corpora pass. The testsuite-checkout conformance run
 # passes for every ported flavor but iec, whose port is the scoped
 # surface (no corpus gate; its module tests carry the gate).
-testsuite_ref: c7124a71ff5e8b8ec999adec946b6f565e8092d8
-# pubid-testsuite main (1dbf5515, pubid-testsuite — the asd_stan corpus
-# freeze, `round:freeze asd_stan at pubid cddcb8242aae`, the commit
-# before it the aia freeze): the asd_stan slice postdates the
-# testsuite_ref pin and rides with other flavors' own corpus rounds
-# (tests/astm, tests/bsi, tests/bsi_pfs, tests/sae all moved since
-# c7124a71), so the flavor carries its own flavor-only pin — the shape
-# the wmo, iho and iala slices had before their bytes collapsed into
-# testsuite_ref. tests/asd_stan/ (7 files, 142 gated cases) is a byte
-# copy at THIS ref; the slice the generic gate reads at testsuite_ref
-# does not exist there, so ci.yml gates this slice against its own
-# checkout and runs its conformance from there.
-testsuite_ref_asd_stan: 1dbf551575529a18d3b7622aa160c4a99b69d2f3
-# pubid-testsuite main (1dbf5515 — the aia corpus freeze,
-# `round:freeze aia at pubid cddcb8242aae`, the commit after the asd_stan
-# freeze): the aia slice rides in the same round as the asd_stan one and
-# at the same ref, but the flavor carries its OWN flavor-only pin so the
-# two slices' pins move independently (the shape the wmo, iho and iala
-# slices had before their bytes collapsed into testsuite_ref).
-# tests/aia/ (5 files, 274 gated cases) is a byte copy at THIS ref; the
-# corpus does not exist at testsuite_ref, so ci.yml gates this slice
-# against its own checkout and runs its conformance from there.
-testsuite_ref_aia: 1dbf551575529a18d3b7622aa160c4a99b69d2f3
-# pubid-testsuite main (c7124a71): the relations-round source of the
+testsuite_ref: 75414e6a523129c0575d52148a5089172e85df25
+# pubid-testsuite main (75414e6): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
 # bytes (the CI drift gate runs `extract-graph` and compares). Moved
-# together with testsuite_ref: the bsi port joins the extractor scope
-# (its consolidated bundles attest `consolidates` toward their first
-# member), so the rows are read at the new bsi corpus. Rows read
-# 23983 -> 25603, entries 1487 -> 1608 (121 bsi consolidated bundles;
-# the 1487 existing entries are byte-identical); the skip ledger stays
-# none.
-testsuite_ref_relations: c7124a71ff5e8b8ec999adec946b6f565e8092d8
-# pubid-grammar main (1c8dc6ca, pubid-grammar#201 — the BSI Tranche A
-# round: artifacts/bsi.json re-baked with the catalogue faces, plus
-# grammars/bsi.parg, codegen/{rs,ts}/bsi/*, corpora/bsi/corpus.json and
-# schemas/bsi.schema.json): every vendored artifact is a byte copy of
-# artifacts/<flavor>.json at this ref. Only bsi.json differs from the
-# previous pin (ef9ae519, #198) — the bsi envelope is new (the bsi
-# port, pubid-rs#50); every other envelope is byte-identical.
+# together with testsuite_ref: the rows are read at the new bsi, iec and
+# iso corpora. Rows read 25603 -> 26463, entries 1608 -> 1627 (the
+# existing entries are byte-identical); the skip ledger stays none.
+testsuite_ref_relations: 75414e6a523129c0575d52148a5089172e85df25
+# pubid-grammar main (cefb2413, the amca year fix — the head commit after
+# the residual-faces wave of pubid-grammar#218/#219 and the ieee adopted-
+# member re-bake of #220): every vendored artifact is a byte copy of
+# artifacts/<flavor>.json at this ref, and no envelope moved since the
+# previous pin, so the artifacts re-vendor unchanged. The asd_stan and aia
+# flavor-only grammar pins COLLAPSE here: both envelopes are byte-identical
+# to the ones at grammar_ref, so the single drift gate reads them — the
+# shape the eu/arxiv, ansi, wmo, iho, iala and iec envelopes took when
+# their blobs collapsed into grammar_ref.
 grammar_ref: cefb24136c4dae589cf01750ba34bfb9fc7e9978
-# pubid-grammar main (cefb2413, pubid-grammar — the amca year fix, after
-# the ul, aami and asd_stan aia round; the asd_stan and aia envelopes
-# landed together at d1f126c): artifacts/asd_stan.json postdates the
-# grammar_ref pin and rides with other flavors' own rebakes (aami, aia,
-# amca, api, asme, astm, csa, iec, sae, ul all differ from 1c8dc6ca), so
-# the flavor carries its own flavor-only pin — the shape the eu/arxiv,
-# ansi, wmo, iho, iala and iec pins had before their blobs collapsed
-# into grammar_ref. artifacts/asd_stan.json is a byte copy at THIS ref;
-# ci.yml gates it against its own checkout.
-grammar_ref_asd_stan: cefb24136c4dae589cf01750ba34bfb9fc7e9978
-# pubid-grammar main (cefb2413 — the amca year fix, the head commit after
-# the round that landed the aia and asd_stan envelopes together at
-# d1f126c): artifacts/aia.json postdates the grammar_ref pin and rides
-# with the same rebakes the asd_stan envelope does, so the flavor carries
-# its own flavor-only pin (its value is the asd_stan pin's today; the two
-# move independently from here). artifacts/aia.json is a byte copy at THIS
-# ref; ci.yml gates it against its own checkout.
-grammar_ref_aia: cefb24136c4dae589cf01750ba34bfb9fc7e9978

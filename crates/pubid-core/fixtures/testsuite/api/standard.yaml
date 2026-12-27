@@ -1,5 +1,5 @@
 ---
-- id: api.standard.0135
+- id: api.standard.0184
   identifier:
     _type: pubid:api:standard
     number: '1104'
@@ -7,7 +7,7 @@
     human: API STD 1104
     urn: urn:api:std:1104
   style: v3
-- id: api.standard.0136
+- id: api.standard.0185
   identifier:
     _type: pubid:api:standard
     number: 12R1
@@ -15,7 +15,7 @@
     human: API STD 12R1
     urn: urn:api:std:12R1
   style: v3
-- id: api.standard.0137
+- id: api.standard.0186
   identifier:
     _type: pubid:api:standard
     number: 16AR
@@ -23,7 +23,7 @@
     human: API STD 16AR
     urn: urn:api:std:16AR
   style: v3
-- id: api.standard.0138
+- id: api.standard.0187
   identifier:
     _type: pubid:api:standard
     number: 17F
@@ -31,7 +31,7 @@
     human: API STD 17F
     urn: urn:api:std:17F
   style: v3
-- id: api.standard.0139
+- id: api.standard.0188
   identifier:
     _type: pubid:api:standard
     number: 1PTC
@@ -39,7 +39,7 @@
     human: API STD 1PTC
     urn: urn:api:std:1PTC
   style: v3
-- id: api.standard.0140
+- id: api.standard.0189
   identifier:
     _type: pubid:api:standard
     number: '2015'
@@ -47,7 +47,7 @@
     human: API STD 2015
     urn: urn:api:std:2015
   style: v3
-- id: api.standard.0141
+- id: api.standard.0190
   identifier:
     _type: pubid:api:standard
     number: 20D
@@ -55,7 +55,7 @@
     human: API STD 20D
     urn: urn:api:std:20D
   style: v3
-- id: api.standard.0142
+- id: api.standard.0191
   identifier:
     _type: pubid:api:standard
     number: 20H
@@ -63,7 +63,7 @@
     human: API STD 20H
     urn: urn:api:std:20H
   style: v3
-- id: api.standard.0143
+- id: api.standard.0192
   identifier:
     _type: pubid:api:standard
     number: 20L
@@ -71,7 +71,7 @@
     human: API STD 20L
     urn: urn:api:std:20L
   style: v3
-- id: api.standard.0144
+- id: api.standard.0193
   identifier:
     _type: pubid:api:standard
     number: 20P
@@ -79,7 +79,7 @@
     human: API STD 20P
     urn: urn:api:std:20P
   style: v3
-- id: api.standard.0145
+- id: api.standard.0194
   identifier:
     _type: pubid:api:standard
     number: 20S
@@ -87,7 +87,7 @@
     human: API STD 20S
     urn: urn:api:std:20S
   style: v3
-- id: api.standard.0146
+- id: api.standard.0195
   identifier:
     _type: pubid:api:standard
     number: '2350'
@@ -95,7 +95,7 @@
     human: API STD 2350
     urn: urn:api:std:2350
   style: v3
-- id: api.standard.0147
+- id: api.standard.0196
   identifier:
     _type: pubid:api:standard
     number: '2552'
@@ -103,7 +103,7 @@
     human: API STD 2552
     urn: urn:api:std:2552
   style: v3
-- id: api.standard.0148
+- id: api.standard.0197
   identifier:
     _type: pubid:api:standard
     number: '2554'
@@ -111,7 +111,7 @@
     human: API STD 2554
     urn: urn:api:std:2554
   style: v3
-- id: api.standard.0149
+- id: api.standard.0198
   identifier:
     _type: pubid:api:standard
     number: '2555'
@@ -119,7 +119,7 @@
     human: API STD 2555
     urn: urn:api:std:2555
   style: v3
-- id: api.standard.0150
+- id: api.standard.0199
   identifier:
     _type: pubid:api:standard
     number: 2CCU
@@ -127,7 +127,7 @@
     human: API STD 2CCU
     urn: urn:api:std:2CCU
   style: v3
-- id: api.standard.0151
+- id: api.standard.0200
   identifier:
     _type: pubid:api:standard
     number: 2RD
@@ -135,7 +135,37 @@
     human: API STD 2RD
     urn: urn:api:std:2RD
   style: v3
-- id: api.standard.0152
+- id: api.standard.0201
+  identifier:
+    _type: pubid:api:standard
+    number: '520'
+    part: '2015'
+  representations:
+    human: API STD 520-2015
+    urn: urn:api:std:520:-2015
+  style: v3
+  non_normalized_aliases:
+  - spelling: API STD 520, PART II:2015
+    style: v3
+- id: api.standard.0202
+  identifier:
+    _type: pubid:api:standard
+    number: '520'
+    part: '2020'
+  representations:
+    human: API STD 520-2020
+    urn: urn:api:std:520:-2020
+  style: v3
+  non_normalized_aliases:
+  - spelling: API STD 520, PART I:2020
+    style: v3
+  - spelling: API STD 520, PART II:2020
+    style: v3
+  - spelling: API Std 520, Part I:2020
+    style: v3
+  - spelling: API Std 520, Part II:2020
+    style: v3
+- id: api.standard.0203
   identifier:
     _type: pubid:api:standard
     number: '526'
@@ -143,7 +173,7 @@
     human: API STD 526
     urn: urn:api:std:526
   style: v3
-- id: api.standard.0153
+- id: api.standard.0204
   identifier:
     _type: pubid:api:standard
     number: '534'
@@ -151,7 +181,7 @@
     human: API STD 534
     urn: urn:api:std:534
   style: v3
-- id: api.standard.0154
+- id: api.standard.0205
   identifier:
     _type: pubid:api:standard
     number: '535'
@@ -159,7 +189,7 @@
     human: API STD 535
     urn: urn:api:std:535
   style: v3
-- id: api.standard.0155
+- id: api.standard.0206
   identifier:
     _type: pubid:api:standard
     number: '537'
@@ -167,7 +197,7 @@
     human: API STD 537
     urn: urn:api:std:537
   style: v3
-- id: api.standard.0156
+- id: api.standard.0207
   identifier:
     _type: pubid:api:standard
     number: '589'
@@ -175,7 +205,31 @@
     human: API STD 589
     urn: urn:api:std:589
   style: v3
-- id: api.standard.0157
+- id: api.standard.0208
+  identifier:
+    _type: pubid:api:standard
+    number: '594'
+    errata: Errata 1 (10/2026)
+  representations:
+    human: API STD 594 Errata 1 (10/2026)
+    urn: urn:api:std:594
+  style: v3
+  non_normalized_aliases:
+  - spelling: API Std 594 Errata 1 (10/2026)
+    style: v3
+- id: api.standard.0209
+  identifier:
+    _type: pubid:api:standard
+    number: '594'
+    part: '2026'
+  representations:
+    human: API STD 594-2026
+    urn: urn:api:std:594:-2026
+  style: v3
+  non_normalized_aliases:
+  - spelling: API Std 594:2026
+    style: v3
+- id: api.standard.0210
   identifier:
     _type: pubid:api:standard
     number: '599'
@@ -183,7 +237,7 @@
     human: API STD 599
     urn: urn:api:std:599
   style: v3
-- id: api.standard.0158
+- id: api.standard.0211
   identifier:
     _type: pubid:api:standard
     number: 5L8
@@ -191,7 +245,7 @@
     human: API STD 5L8
     urn: urn:api:std:5L8
   style: v3
-- id: api.standard.0159
+- id: api.standard.0212
   identifier:
     _type: pubid:api:standard
     number: 5MIF
@@ -199,7 +253,7 @@
     human: API STD 5MIF
     urn: urn:api:std:5MIF
   style: v3
-- id: api.standard.0160
+- id: api.standard.0213
   identifier:
     _type: pubid:api:standard
     number: '603'
@@ -207,7 +261,7 @@
     human: API STD 603
     urn: urn:api:std:603
   style: v3
-- id: api.standard.0161
+- id: api.standard.0214
   identifier:
     _type: pubid:api:standard
     number: '608'
@@ -215,7 +269,7 @@
     human: API STD 608
     urn: urn:api:std:608
   style: v3
-- id: api.standard.0162
+- id: api.standard.0215
   identifier:
     _type: pubid:api:standard
     number: '618'
@@ -223,7 +277,7 @@
     human: API STD 618
     urn: urn:api:std:618
   style: v3
-- id: api.standard.0163
+- id: api.standard.0216
   identifier:
     _type: pubid:api:standard
     number: '630'
@@ -231,7 +285,7 @@
     human: API STD 630
     urn: urn:api:std:630
   style: v3
-- id: api.standard.0164
+- id: api.standard.0217
   identifier:
     _type: pubid:api:standard
     number: '641'
@@ -239,7 +293,7 @@
     human: API STD 641
     urn: urn:api:std:641
   style: v3
-- id: api.standard.0165
+- id: api.standard.0218
   identifier:
     _type: pubid:api:standard
     number: '650'
@@ -247,7 +301,31 @@
     human: API STD 650
     urn: urn:api:std:650
   style: v3
-- id: api.standard.0166
+- id: api.standard.0219
+  identifier:
+    _type: pubid:api:standard
+    number: '650'
+    part: '2025'
+  representations:
+    human: API STD 650-2025
+    urn: urn:api:std:650:-2025
+  style: v3
+  non_normalized_aliases:
+  - spelling: API STD 650:2025 ED14
+    style: v3
+- id: api.standard.0220
+  identifier:
+    _type: pubid:api:standard
+    number: '662'
+    part: '2006'
+  representations:
+    human: API STD 662-2006
+    urn: urn:api:std:662:-2006
+  style: v3
+  non_normalized_aliases:
+  - spelling: API STD 662, PART 1:2006
+    style: v3
+- id: api.standard.0221
   identifier:
     _type: pubid:api:standard
     number: '668'
@@ -255,7 +333,7 @@
     human: API STD 668
     urn: urn:api:std:668
   style: v3
-- id: api.standard.0167
+- id: api.standard.0222
   identifier:
     _type: pubid:api:standard
     number: '670'
@@ -263,7 +341,31 @@
     human: API STD 670
     urn: urn:api:std:670
   style: v3
-- id: api.standard.0168
+- id: api.standard.0223
+  identifier:
+    _type: pubid:api:standard
+    number: '671'
+    errata: ERRATA 2 (02/2026)
+  representations:
+    human: API STD 671 ERRATA 2 (02/2026)
+    urn: urn:api:std:671
+  style: v3
+  non_normalized_aliases:
+  - spelling: API STD 671 ED5 ERRATA 2 (02/2026)
+    style: v3
+- id: api.standard.0224
+  identifier:
+    _type: pubid:api:standard
+    number: '673'
+    part: '2014'
+  representations:
+    human: API STD 673-2014
+    urn: urn:api:std:673:-2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: API Std 673:2014
+    style: v3
+- id: api.standard.0225
   identifier:
     _type: pubid:api:standard
     number: 6ACRA
@@ -271,7 +373,7 @@
     human: API STD 6ACRA
     urn: urn:api:std:6ACRA
   style: v3
-- id: api.standard.0169
+- id: api.standard.0226
   identifier:
     _type: pubid:api:standard
     number: 6AV1
@@ -279,7 +381,7 @@
     human: API STD 6AV1
     urn: urn:api:std:6AV1
   style: v3
-- id: api.standard.0170
+- id: api.standard.0227
   identifier:
     _type: pubid:api:standard
     number: 6DX
@@ -287,7 +389,7 @@
     human: API STD 6DX
     urn: urn:api:std:6DX
   style: v3
-- id: api.standard.0171
+- id: api.standard.0228
   identifier:
     _type: pubid:api:standard
     number: '810'
@@ -295,7 +397,7 @@
     human: API STD 810
     urn: urn:api:std:810
   style: v3
-- id: api.standard.0172
+- id: api.standard.0229
   identifier:
     _type: pubid:api:standard
     number: '936'
@@ -303,7 +405,16 @@
     human: API STD 936
     urn: urn:api:std:936
   style: v3
-- id: api.standard.0173
+- id: api.standard.0230
+  identifier:
+    _type: pubid:api:standard
+    number: '936'
+    errata: ERRATA 1 (09/2026)
+  representations:
+    human: API STD 936 ERRATA 1 (09/2026)
+    urn: urn:api:std:936
+  style: v3
+- id: api.standard.0231
   identifier:
     _type: pubid:api:standard
     number: '975'
@@ -311,7 +422,7 @@
     human: API STD 975
     urn: urn:api:std:975
   style: v3
-- id: api.standard.0174
+- id: api.standard.0232
   identifier:
     _type: pubid:api:standard
     number: '976'

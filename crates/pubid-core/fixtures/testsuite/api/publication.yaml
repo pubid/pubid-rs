@@ -1,5 +1,5 @@
 ---
-- id: api.publication.0047
+- id: api.publication.0081
   identifier:
     _type: pubid:api:publication
     number: 1628B
@@ -7,7 +7,7 @@
     human: API PUBL 1628B
     urn: urn:api:std:1628B
   style: v3
-- id: api.publication.0048
+- id: api.publication.0082
   identifier:
     _type: pubid:api:publication
     number: '4527'
@@ -15,7 +15,7 @@
     human: API PUBL 4527
     urn: urn:api:std:4527
   style: v3
-- id: api.publication.0049
+- id: api.publication.0083
   identifier:
     _type: pubid:api:publication
     number: '4615'
@@ -23,7 +23,19 @@
     human: API PUBL 4615
     urn: urn:api:std:4615
   style: v3
-- id: api.publication.0050
+- id: api.publication.0084
+  identifier:
+    _type: pubid:api:publication
+    number: '4683'
+    part: '1998'
+  representations:
+    human: API PUBL 4683-1998
+    urn: urn:api:std:4683:-1998
+  style: v3
+  non_normalized_aliases:
+  - spelling: API Publ 4683:1998
+    style: v3
+- id: api.publication.0085
   identifier:
     _type: pubid:api:publication
     number: '4703'
@@ -31,7 +43,7 @@
     human: API PUBL 4703
     urn: urn:api:std:4703
   style: v3
-- id: api.publication.0051
+- id: api.publication.0086
   identifier:
     _type: pubid:api:publication
     number: '4704'
@@ -39,7 +51,7 @@
     human: API PUBL 4704
     urn: urn:api:std:4704
   style: v3
-- id: api.publication.0052
+- id: api.publication.0087
   identifier:
     _type: pubid:api:publication
     number: '4706'
@@ -47,7 +59,7 @@
     human: API PUBL 4706
     urn: urn:api:std:4706
   style: v3
-- id: api.publication.0053
+- id: api.publication.0088
   identifier:
     _type: pubid:api:publication
     number: '4712'
@@ -55,7 +67,7 @@
     human: API PUBL 4712
     urn: urn:api:std:4712
   style: v3
-- id: api.publication.0054
+- id: api.publication.0089
   identifier:
     _type: pubid:api:publication
     number: '4720'
@@ -63,7 +75,7 @@
     human: API PUBL 4720
     urn: urn:api:std:4720
   style: v3
-- id: api.publication.0055
+- id: api.publication.0090
   identifier:
     _type: pubid:api:publication
     number: '4772'
@@ -71,7 +83,19 @@
     human: API PUBL 4772
     urn: urn:api:std:4772
   style: v3
-- id: api.publication.0056
+- id: api.publication.0091
+  identifier:
+    _type: pubid:api:publication
+    number: '4776'
+    part: '2011'
+  representations:
+    human: API PUBL 4776-2011
+    urn: urn:api:std:4776:-2011
+  style: v3
+  non_normalized_aliases:
+  - spelling: API Publ 4776:2011
+    style: v3
+- id: api.publication.0092
   identifier:
     _type: pubid:api:publication
     number: '800'
@@ -79,3 +103,27 @@
     human: API PUBL 800
     urn: urn:api:std:800
   style: v3
+- id: api.publication.0093
+  identifier:
+    _type: pubid:api:publication
+    number: '937'
+    part: A-2005
+  representations:
+    human: API PUBL 937-A-2005
+    urn: urn:api:std:937:-A-2005
+  style: v3
+  non_normalized_aliases:
+  - spelling: API Publ 937-A:2005
+    style: v3
+- id: api.publication.0094
+  identifier:
+    _type: pubid:api:publication
+    number: '939'
+    part: B-2002
+  representations:
+    human: API PUBL 939-B-2002
+    urn: urn:api:std:939:-B-2002
+  style: v3
+  non_normalized_aliases:
+  - spelling: API Publ 939-B:2002
+    style: v3

@@ -479,64 +479,66 @@ the series separator / revision marker are spelling facets the canonical
 hash drops at their default. The S-Series IPS codes the AIA site also
 lists stay on `asd_stan` — one designation, one flavor).
 Measured against the testsuite at the pinned ref — every gated case
-passes except the one api ledger row (below), nothing hidden:
+passes, nothing hidden:
 
-| flavor | gated cases | parsed | rejected (negatives) | rendered | hashes | urns | deserializes |
-| ------ | ----------: | -----: | -------------------: | -------: | -----: | ---: | -----------: |
-| doi    | 3           | 6      | 4                    | 6        | 3      | 3    | 3            |
-| doi_pfs| 3           | 6      | 4                    | 6        | 3      | 3    | 3            |
-| cen_pfs| 200         | 200    | 9                    | 200      | 200    | 200  | 200          |
-| calconnect_pfs| 189    | 189    | 8                    | 189      | 189    | 189  | 189          |
-| bsi_pfs| 864         | 881    | 48                   | 881      | 864    | 864  | 864          |
-| etsi_pfs| 24,718     | 24,718 | 0                    | 24,718   | 24,718 | 24,718| 24,718      |
-| isbn   | 3           | 5      | 4                    | 5        | 3      | 3    | 3            |
-| iana   | 30          | 30     | 5                    | 30       | 30     | 30   | 30           |
-| oasis  | 45          | 45     | 0                    | 45       | 45     | 45   | 45           |
-| xsf    | 51          | 51     | 0                    | 51       | 51     | 51   | 51           |
-| un     | 4           | 5      | 5                    | 5        | 4      | 4    | 4            |
-| ogc    | 88          | 88     | 6                    | 88       | 88     | 88   | 88           |
-| ietf   | 2,526       | 2,526  | 0                    | 2,526    | 2,526  | 2,526| 2,526        |
-| w3c    | 29          | 29     | 0                    | 29       | 29     | 29   | 29           |
-| api    | 193         | 196    | 0                    | 196      | 193    | 193  | 193          |
-| amca   | 39          | 49     | 4                    | 49       | 39     | 39   | 39           |
-| nesc   | 11          | 19     | 0                    | 19       | 11     | 11   | 11           |
-| ire    | 1           | 1      | 0                    | 1        | 1      | 1    | 1            |
-| ansi   | 196         | 196    | 0                    | 196      | 196    | 196  | 196          |
-| ecma   | 833         | 839    | 0                    | 839      | 833    | 833  | 833          |
-| gb     | 10          | 10     | 5                    | 10       | 10     | 10   | 10           |
-| gost   | 199         | 399    | 0                    | 399      | 199    | 199  | 199          |
-| plateau| 118         | 119    | 0                    | 119      | 118    | 118  | 118          |
-| evs    | 53          | 53     | 0                    | 53       | 53     | 53   | 53           |
-| ccsds  | 491         | 492    | 0                    | 492      | 491    | 488  | 491          |
-| cen_cenelec | 200    | 209    | 9                    | 209      | 200    | 200  | 200          |
-| jis    | 10,575      | 10,576 | 0                    | 10,576   | 10,575 | 10,575 | 10,575     |
-| etsi   | 24,718      | 24,718 | 0                    | 24,718   | 24,718 | 24,718 | 24,718     |
-| eu     | 15          | 35     | 7                    | 35       | 15     | 15   | 15           |
-| arxiv  | 14          | 21     | 15                   | 21       | 14     | 14   | 14           |
-| wmo    | 40          | 58     | 12                   | 58       | 40     | 40   | 40           |
-| iho    | 184         | 214    | 4                    | 214      | 184    | 184  | 184          |
-| iala   | 880         | 900    | 6                    | 900      | 880    | 718  | 880          |
-| nema   | 7           | 8      | 0                    | 8        | 7      | 7    | 7            |
-| iso    | 7,652       | 7,858  | 3                    | 7,858    | 7,652  | 7,652| 7,652        |
-| ieee   | 9,358       | 16,366 | 59                   | 16,363   | 9,358  | 9,358| 9,358        |
-| itu    | 2,756       | 2,756  | 0                    | 2,756    | 2,756  | 2,756| 2,756        |
-| nist   | 19,833      | 22,259 | 0                    | 22,259   | 19,833 | 19,833 | 19,833      |
-| bsi    | 1,620       | 1,702  | 48                   | 1,702    | 1,620  | 1,620  | 1,620       |
-| asme   | 727         | 775    | 0                    | 775      | 727    | 727    | 727         |
-| jcgm   | 31          | 33     | 0                    | 33       | 31     | 31     | 31          |
-| omg   | 21          | 21     | 5                    | 21       | 21     | 21     | 21          |
-| sae   | 15          | 15     | 3                    | 15       | 15     | 15     | 15          |
-| astm   | 248         | 260    | 0                    | 260      | 248    | 248    | 248         |
-| tgpp  | 32          | 32     | 0                    | 32       | 32     | 32     | 32          |
-| idf   | 77          | 127    | 9                    | 127      | 77     | 77     | 77          |
-| csa   | 830         | 898    | 80                   | 898      | 830    | 230    | 830         |
-| cie   | 366         | 366    | 0                    | 366      | 366    | 366    | 366         |
-| bipm  | 107         | 112    | 5                    | 112      | 107    | 71     | 107         |
-| easc  | 167         | 167    | 0                    | 167      | 167    | 167    | 167         |
-| calconnect | 189     | 189    | 8                    | 189      | 189    | 189    | 189         |
-| asd_stan | 142     | 142    | 0                    | 142      | 142    | 142    | 142         |
-| aia   | 274         | 274    | 0                    | 274      | 274    | 274    | 274         |
-| **all**| **111,975** | 122,243 | 375                 | 122,240  | 111,975 | 111,174 | 111,975    |
+| flavor         | gated cases |  parsed | rejected (negatives) | rendered |  hashes |    urns | deserializes |
+| -------------- | ----------: | ------: | -------------------: | -------: | ------: | ------: | -----------: |
+| doi            |           3 |       6 |                    4 |        6 |       3 |       3 |            3 |
+| doi_pfs        |           3 |       6 |                    4 |        6 |       3 |       3 |            3 |
+| cen_pfs        |         200 |     200 |                    9 |      200 |     200 |     200 |          200 |
+| calconnect_pfs |         189 |     189 |                    8 |      189 |     189 |     189 |          189 |
+| bsi_pfs        |         871 |     888 |                   49 |      888 |     871 |     871 |          871 |
+| etsi_pfs       |      24,718 |  24,718 |                    0 |   24,718 |  24,718 |  24,718 |       24,718 |
+| isbn           |           3 |       5 |                    4 |        5 |       3 |       3 |            3 |
+| iana           |          30 |      30 |                    5 |       30 |      30 |      30 |           30 |
+| oasis          |          45 |      45 |                    0 |       45 |      45 |      45 |           45 |
+| xsf            |          51 |      51 |                    0 |       51 |      51 |      51 |           51 |
+| un             |           4 |       5 |                    5 |        5 |       4 |       4 |            4 |
+| ogc            |          88 |      88 |                    6 |       88 |      88 |      88 |           88 |
+| ietf           |       2,526 |   2,526 |                    0 |    2,526 |   2,526 |   2,526 |        2,526 |
+| w3c            |          29 |      29 |                    0 |       29 |      29 |      29 |           29 |
+| api            |         252 |     318 |                    4 |      318 |     252 |     252 |          252 |
+| amca           |          42 |      55 |                    5 |       55 |      42 |      42 |           42 |
+| nesc           |          11 |      19 |                    0 |       19 |      11 |      11 |           11 |
+| ire            |           1 |       1 |                    0 |        1 |       1 |       1 |            1 |
+| ansi           |         196 |     196 |                    0 |      196 |     196 |     196 |          196 |
+| ecma           |         833 |     839 |                    0 |      839 |     833 |     833 |          833 |
+| gb             |          10 |      10 |                    5 |       10 |      10 |      10 |           10 |
+| gost           |         199 |     399 |                    0 |      399 |     199 |     199 |          199 |
+| plateau        |         118 |     119 |                    0 |      119 |     118 |     118 |          118 |
+| evs            |          53 |      53 |                    0 |       53 |      53 |      53 |           53 |
+| ccsds          |         491 |     492 |                    0 |      492 |     491 |     488 |          491 |
+| cen_cenelec    |         200 |     209 |                    9 |      209 |     200 |     200 |          200 |
+| jis            |      10,575 |  10,576 |                    0 |   10,576 |  10,575 |  10,575 |       10,575 |
+| etsi           |      24,718 |  24,718 |                    0 |   24,718 |  24,718 |  24,718 |       24,718 |
+| eu             |          15 |      35 |                    7 |       35 |      15 |      15 |           15 |
+| arxiv          |          14 |      21 |                   15 |       21 |      14 |      14 |           14 |
+| wmo            |          40 |      58 |                   12 |       58 |      40 |      40 |           40 |
+| iho            |         184 |     214 |                    4 |      214 |     184 |     184 |          184 |
+| iala           |         880 |     900 |                    6 |      900 |     880 |     718 |          880 |
+| nema           |           7 |       8 |                    0 |        8 |       7 |       7 |            7 |
+| iso            |       7,652 |   7,858 |                    3 |    7,858 |   7,652 |   7,652 |        7,652 |
+| ieee           |       9,358 |  16,366 |                   59 |   16,363 |   9,358 |   9,358 |        9,358 |
+| itu            |       2,756 |   2,756 |                    0 |    2,756 |   2,756 |   2,756 |        2,756 |
+| nist           |      19,833 |  22,259 |                    0 |   22,259 |  19,833 |  19,833 |       19,833 |
+| bsi            |       1,644 |   1,746 |                   49 |    1,746 |   1,644 |   1,644 |        1,644 |
+| asme           |         961 |   1,201 |                    3 |    1,201 |     961 |     961 |          961 |
+| jcgm           |          31 |      33 |                    0 |       33 |      31 |      31 |           31 |
+| omg            |          21 |      21 |                    5 |       21 |      21 |      21 |           21 |
+| sae            |          42 |      42 |                    3 |       42 |      42 |      42 |           42 |
+| astm           |         320 |     398 |                    4 |      398 |     320 |     320 |          320 |
+| tgpp           |          32 |      32 |                    0 |       32 |      32 |      32 |           32 |
+| idf            |          77 |     127 |                    9 |      127 |      77 |      77 |           77 |
+| csa            |         832 |     902 |                   80 |      902 |     832 |     231 |          832 |
+| cie            |         366 |     366 |                    0 |      366 |     366 |     366 |          366 |
+| bipm           |         107 |     112 |                    5 |      112 |     107 |      71 |          107 |
+| easc           |         167 |     167 |                    0 |      167 |     167 |     167 |          167 |
+| calconnect     |         189 |     189 |                    8 |      189 |     189 |     189 |          189 |
+| asd_stan       |         142 |     142 |                    0 |      142 |     142 |     142 |          142 |
+| aia            |         274 |     274 |                    0 |      274 |     274 |     274 |          274 |
+| aami           |          69 |      96 |                   10 |       96 |      69 |      69 |           69 |
+| ul             |          12 |      14 |                    4 |       14 |      12 |      12 |           12 |
+| **all**        | **112,484** | 123,127 |                  403 |  123,124 | 112,484 | 111,682 |      112,484 |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -547,9 +549,9 @@ reference emits none — the ccsds language rows the reference's own
 `to_urn` raises on, and the iala slug publications with `to_urn = nil`);
 `deserializes` the `from_hash(to_hash())` round-trips. All ledgers
 except `api` and `ieee` are `clean: true`, so every flavor gates; the
-api ledger documents one known alias mismatch (the slash-combined
-`API COS 1-07/RP 75` chain), under its ceiling, so the run exits
-green. The `ieee` ledger is dirty at the pinned testsuite ref
+api ledger is `clean: false` with a documented ceiling of 162 known
+mismatches (`tests/api/_status.yaml`), and the port measures zero at the
+pinned ref, so the run exits green. The `ieee` ledger is dirty at the pinned testsuite ref
 (`clean: false`, 6 documented known mismatches); the port measures
 zero mismatches against the pinned slice (the testsuite's own
 `_status.yaml` documents residual reference divergences the frozen
@@ -557,28 +559,33 @@ corpus no longer shares), under its ceiling, so the run exits green.
 The `itu` slice carries no `_negative.yaml` and a clean ledger, so all
 2,756 of its rows gate. The `nist` slice is clean too (19,833 gated
 cases, no `_negative.yaml`) so every one of its rows gates. The `bsi`
-slice is clean too — 1,620 gated cases plus 48 `_negative.yaml` rows
+slice is clean too — 1,644 gated cases plus 49 `_negative.yaml` rows
 rejected — so every one of its rows gates. The `asme`, `jcgm` and
-`astm` slices are clean and carry no `_negative.yaml` (727, 31 and 248
+`astm` slices are clean and carry no `_negative.yaml` (961, 31 and 320
 gated cases), so all of their rows gate; the `omg` slice is clean with 21
-gated cases plus 5 `_negative.yaml` rows; the `sae` slice is clean with 15
+gated cases plus 5 `_negative.yaml` rows; the `sae` slice is clean with 42
 gated cases plus 3 negatives; the `tgpp` slice is clean with 32 gated
 cases and no negatives; the `idf` slice is clean with 77 gated cases (127
 parses incl. its 50 aliases) plus 9 `_negative.yaml` rows; the `csa`
-slice is clean with 830 gated cases (898 parses incl. its aliases) plus
+slice is clean with 832 gated cases (902 parses incl. its aliases) plus
 80 `_negative.yaml` rows.
 The `cie` slice is clean with 366 gated cases (no `_negative.yaml`).
 The `bipm` slice is clean with 107 gated cases plus 5 `_negative.yaml` rows.
 The `easc` slice is clean with 167 gated cases (no `_negative.yaml`).
 The `calconnect` slice is clean with 189 gated cases plus 8 `_negative.yaml` rows.
-The `asd_stan` slice is clean with 142 gated cases (no `_negative.yaml`);
-it is the first slice vendored at its own flavor-only pin
-(`testsuite_ref_asd_stan`, the asd_stan corpus freeze), because its corpus
-postdates `testsuite_ref`.
-The `aia` slice is clean with 274 gated cases (no `_negative.yaml`); it is
-the second slice at its own flavor-only pin (`testsuite_ref_aia`, the aia
-corpus freeze — the same commit the asd_stan pin names, read separately),
-because `tests/aia/` does not exist at `testsuite_ref` either.
+The `asd_stan` slice is clean with 142 gated cases (no
+`_negative.yaml`). It was the first slice vendored at its own flavor-only
+pin, the shape the `wmo`, `iho` and `iala` slices had before their bytes
+collapsed into `testsuite_ref`; the pin collapsed the same way at the
+v2.0.102 corpus freeze — the slice is byte-identical there, so the
+generic gate reads it at `testsuite_ref` again.
+The `aia` slice is clean with 274 gated cases (no `_negative.yaml`); its
+flavor-only pin collapsed with the asd_stan one, for the same reason.
+The `aami` slice is clean with 69 gated cases (96 parses incl. its 27
+aliases) plus 10 `_negative.yaml` rows; the corpus landed with the
+v2.0.102 freeze (pubid#921/#946), after the port did.
+The `ul` slice is clean with 12 gated cases plus 4 `_negative.yaml` rows;
+its corpus landed in the same round (pubid#930).
 The `doi_pfs` slice is the first PFS-compiled twin (pubid#50): clean (0
 known mismatches), 3 gated cases plus 4 `_negative.yaml` rows, and every
 row's hash / human / URN byte-identical with the coded `doi` slice's — the
@@ -601,8 +608,8 @@ human prints the calendar tail only when both month and day are present,
 the URN joins the date group with `-`) lives in
 `crates/pubid-core/src/calconnect_pfs.rs`.
 The `bsi_pfs` slice is the fourth PFS-compiled twin (pubid#50): clean (0
-known mismatches); the 10 class fixtures (864 gated cases / 881 parses
-incl. its 17 aliases) plus 48 `_negative.yaml` rows. 863 of the 864 rows
+known mismatches); the class fixtures (871 gated cases / 888 parses
+incl. its 17 aliases) plus 49 `_negative.yaml` rows. 870 of the 871 rows
 are byte-identical with a coded `bsi` row; the one exception is the
 standalone `BS ISO 5593:1997/A1:2007` amendment (the coded flavor models
 that input as a consolidated edition, the compiled twin as a bare
@@ -628,7 +635,7 @@ and the `ed.N` edition folds onto `version` + `is_edition`.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 53 corpus slices measure 111,975 gated cases; `iec` is ported
+The 55 corpus slices measure 112,484 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe`
 carries no conformance ground truth yet, so its artifact is vendored
 without a ported flavor (the runner reports it as vendored-not-ported

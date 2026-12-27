@@ -1,5 +1,5 @@
 ---
-- id: api.mpms.0016
+- id: api.mpms.0019
   identifier:
     _type: pubid:api:mpms
     number: '10'
@@ -11,7 +11,7 @@
   non_normalized_aliases:
   - spelling: API MPMP CH 10.10
     style: v3
-- id: api.mpms.0017
+- id: api.mpms.0020
   identifier:
     _type: pubid:api:mpms
     number: '10'
@@ -20,7 +20,34 @@
     human: API MPMS CH 10.9
     urn: urn:api:std:10
   style: v3
-- id: api.mpms.0018
+- id: api.mpms.0021
+  identifier:
+    _type: pubid:api:mpms
+    number: '11'
+    year: '2013'
+    section: '1'
+  representations:
+    human: API MPMS CH 11.1-2013
+    urn: urn:api:std:11:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS Ch. 11.1:2013
+    style: v3
+- id: api.mpms.0022
+  identifier:
+    _type: pubid:api:mpms
+    number: '11'
+    year: '1986'
+    section: '2'
+    subsection: 2M
+  representations:
+    human: API MPMS CH 11.2.2M-1986
+    urn: urn:api:std:11:1986
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.11.2.2M:1986
+    style: v3
+- id: api.mpms.0023
   identifier:
     _type: pubid:api:mpms
     number: '11'
@@ -30,7 +57,63 @@
     human: API MPMS CH 11.2.5
     urn: urn:api:std:11
   style: v3
-- id: api.mpms.0019
+- id: api.mpms.0024
+  identifier:
+    _type: pubid:api:mpms
+    number: '11'
+    year: '2007'
+    section: '2'
+    subsection: '5'
+  representations:
+    human: API MPMS CH 11.2.5-2007
+    urn: urn:api:std:11:2007
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.11.2.5:2007
+    style: v3
+- id: api.mpms.0025
+  identifier:
+    _type: pubid:api:mpms
+    number: '11'
+    year: '2020'
+    section: '2'
+    subsection: '5'
+  representations:
+    human: API MPMS CH 11.2.5-2020
+    urn: urn:api:std:11:2020
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.11.2.5:2020
+    style: v3
+- id: api.mpms.0026
+  identifier:
+    _type: pubid:api:mpms
+    number: '11'
+    year: '2013'
+    section: '3'
+    subsection: '2.1'
+  representations:
+    human: API MPMS CH 11.3.2.1-2013
+    urn: urn:api:std:11:2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.11.3.2.1:2013
+    style: v3
+- id: api.mpms.0027
+  identifier:
+    _type: pubid:api:mpms
+    number: '11'
+    year: '1974'
+    section: '3'
+    subsection: '3.2'
+  representations:
+    human: API MPMS CH 11.3.3.2-1974
+    urn: urn:api:std:11:1974
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.11.3.3.2:1974
+    style: v3
+- id: api.mpms.0028
   identifier:
     _type: pubid:api:mpms
     number: '12'
@@ -39,7 +122,7 @@
     human: API MPMS CH 12.2
     urn: urn:api:std:12
   style: v3
-- id: api.mpms.0020
+- id: api.mpms.0029
   identifier:
     _type: pubid:api:mpms
     number: '12'
@@ -49,7 +132,7 @@
     human: API MPMS CH 12.4.1
     urn: urn:api:std:12
   style: v3
-- id: api.mpms.0021
+- id: api.mpms.0030
   identifier:
     _type: pubid:api:mpms
     number: '14'
@@ -58,7 +141,7 @@
     human: API MPMS CH 14.14
     urn: urn:api:std:14
   style: v3
-- id: api.mpms.0022
+- id: api.mpms.0031
   identifier:
     _type: pubid:api:mpms
     number: '14'
@@ -68,7 +151,21 @@
     human: API MPMS CH 14.3.2
     urn: urn:api:std:14
   style: v3
-- id: api.mpms.0023
+- id: api.mpms.0032
+  identifier:
+    _type: pubid:api:mpms
+    number: '14'
+    year: '2019'
+    section: '3'
+    subsection: '4'
+  representations:
+    human: API MPMS CH 14.3.4-2019
+    urn: urn:api:std:14:2019
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS Ch.14.3.4:2019
+    style: v3
+- id: api.mpms.0033
   identifier:
     _type: pubid:api:mpms
     number: '14'
@@ -77,7 +174,58 @@
     human: API MPMS CH 14.4
     urn: urn:api:std:14
   style: v3
-- id: api.mpms.0024
+- id: api.mpms.0034
+  identifier:
+    _type: pubid:api:mpms
+    number: '14'
+    year: '2025'
+    section: '4'
+  representations:
+    human: API MPMS CH 14.4-2025
+    urn: urn:api:std:14:2025
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS Ch.14.4:2025
+    style: v3
+- id: api.mpms.0035
+  identifier:
+    _type: pubid:api:mpms
+    number: '15'
+    year: '2001'
+  representations:
+    human: API MPMS CH 15-2001
+    urn: urn:api:std:15:2001
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.15:2001
+    style: v3
+- id: api.mpms.0036
+  identifier:
+    _type: pubid:api:mpms
+    number: '15'
+    year: '2019'
+  representations:
+    human: API MPMS CH 15-2019
+    urn: urn:api:std:15:2019
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.15:2019
+    style: v3
+- id: api.mpms.0037
+  identifier:
+    _type: pubid:api:mpms
+    number: '17'
+    year: '2026'
+    section: '10'
+    subsection: '1'
+  representations:
+    human: API MPMS CH 17.10.1-2026
+    urn: urn:api:std:17:2026
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS Ch.17.10.1:2026
+    style: v3
+- id: api.mpms.0038
   identifier:
     _type: pubid:api:mpms
     number: '17'
@@ -87,7 +235,7 @@
     human: API MPMS CH 17.10.2
     urn: urn:api:std:17
   style: v3
-- id: api.mpms.0025
+- id: api.mpms.0039
   identifier:
     _type: pubid:api:mpms
     number: '17'
@@ -96,7 +244,7 @@
     human: API MPMS CH 17.11
     urn: urn:api:std:17
   style: v3
-- id: api.mpms.0026
+- id: api.mpms.0040
   identifier:
     _type: pubid:api:mpms
     number: '17'
@@ -105,7 +253,7 @@
     human: API MPMS CH 17.12
     urn: urn:api:std:17
   style: v3
-- id: api.mpms.0027
+- id: api.mpms.0041
   identifier:
     _type: pubid:api:mpms
     number: '17'
@@ -114,7 +262,20 @@
     human: API MPMS CH 17.5
     urn: urn:api:std:17
   style: v3
-- id: api.mpms.0028
+- id: api.mpms.0042
+  identifier:
+    _type: pubid:api:mpms
+    number: '17'
+    year: '2022'
+    section: '6'
+  representations:
+    human: API MPMS CH 17.6-2022
+    urn: urn:api:std:17:2022
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS Ch.17.6:2022
+    style: v3
+- id: api.mpms.0043
   identifier:
     _type: pubid:api:mpms
     number: '17'
@@ -123,7 +284,76 @@
     human: API MPMS CH 17.8
     urn: urn:api:std:17
   style: v3
-- id: api.mpms.0029
+- id: api.mpms.0044
+  identifier:
+    _type: pubid:api:mpms
+    number: '19'
+    year: '1993'
+    section: 1D
+  representations:
+    human: API MPMS CH 19.1D-1993
+    urn: urn:api:std:19:1993
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS Ch.19.1D:1993
+    style: v3
+- id: api.mpms.0045
+  identifier:
+    _type: pubid:api:mpms
+    number: '19'
+    year: '1997'
+    section: '3'
+  representations:
+    human: API MPMS CH 19.3-1997
+    urn: urn:api:std:19:1997
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.19.3, PART A:1997
+    style: v3
+  - spelling: API MPMS CH.19.3, PART B:1997
+    style: v3
+  - spelling: API MPMS CH.19.3, PART E:1997
+    style: v3
+- id: api.mpms.0046
+  identifier:
+    _type: pubid:api:mpms
+    number: '19'
+    year: '1998'
+    section: '3'
+  representations:
+    human: API MPMS CH 19.3-1998
+    urn: urn:api:std:19:1998
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.19.3, PART C:1998
+    style: v3
+- id: api.mpms.0047
+  identifier:
+    _type: pubid:api:mpms
+    number: '19'
+    year: '2001'
+    section: '3'
+  representations:
+    human: API MPMS CH 19.3-2001
+    urn: urn:api:std:19:2001
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.19.3, PART D:2001
+    style: v3
+- id: api.mpms.0048
+  identifier:
+    _type: pubid:api:mpms
+    number: '19'
+    year: '2022'
+    section: '3'
+  representations:
+    human: API MPMS CH 19.3-2022
+    urn: urn:api:std:19:2022
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.19.3, PART H:2022
+    style: v3
+- id: api.mpms.0049
   identifier:
     _type: pubid:api:mpms
     number: '19'
@@ -132,7 +362,7 @@
     human: API MPMS CH 19.4
     urn: urn:api:std:19
   style: v3
-- id: api.mpms.0030
+- id: api.mpms.0050
   identifier:
     _type: pubid:api:mpms
     number: '19'
@@ -141,7 +371,98 @@
     human: API MPMS CH 19.5
     urn: urn:api:std:19
   style: v3
-- id: api.mpms.0031
+- id: api.mpms.0051
+  identifier:
+    _type: pubid:api:mpms
+    number: '2'
+    year: '2019'
+    section: 2A
+  representations:
+    human: API MPMS CH 2.2A-2019
+    urn: urn:api:std:2:2019
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.2.2A:2019
+    style: v3
+- id: api.mpms.0052
+  identifier:
+    _type: pubid:api:mpms
+    number: '2'
+    year: '1989'
+    section: 2B
+  representations:
+    human: API MPMS CH 2.2B-1989
+    urn: urn:api:std:2:1989
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.2.2B:1989
+    style: v3
+- id: api.mpms.0053
+  identifier:
+    _type: pubid:api:mpms
+    number: '2'
+    year: '2002'
+    section: 2C
+  representations:
+    human: API MPMS CH 2.2C-2002
+    urn: urn:api:std:2:2002
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.2.2C:2002
+    style: v3
+- id: api.mpms.0054
+  identifier:
+    _type: pubid:api:mpms
+    number: '2'
+    year: '2003'
+    section: 2D
+  representations:
+    human: API MPMS CH 2.2D-2003
+    urn: urn:api:std:2:2003
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.2.2D:2003
+    style: v3
+- id: api.mpms.0055
+  identifier:
+    _type: pubid:api:mpms
+    number: '2'
+    year: '2004'
+    section: 2E
+  representations:
+    human: API MPMS CH 2.2E-2004
+    urn: urn:api:std:2:2004
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.2.2E:2004
+    style: v3
+- id: api.mpms.0056
+  identifier:
+    _type: pubid:api:mpms
+    number: '2'
+    year: '2004'
+    section: 2F
+  representations:
+    human: API MPMS CH 2.2F-2004
+    urn: urn:api:std:2:2004
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.2.2F:2004
+    style: v3
+- id: api.mpms.0057
+  identifier:
+    _type: pubid:api:mpms
+    number: '2'
+    year: '2014'
+    section: 2G
+  representations:
+    human: API MPMS CH 2.2G-2014
+    urn: urn:api:std:2:2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.2.2G:2014
+    style: v3
+- id: api.mpms.0058
   identifier:
     _type: pubid:api:mpms
     number: '2'
@@ -150,7 +471,46 @@
     human: API MPMS CH 2.4
     urn: urn:api:std:2
   style: v3
-- id: api.mpms.0032
+- id: api.mpms.0059
+  identifier:
+    _type: pubid:api:mpms
+    number: '2'
+    year: '1991'
+    section: 8A
+  representations:
+    human: API MPMS CH 2.8A-1991
+    urn: urn:api:std:2:1991
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.2.8A:1991
+    style: v3
+- id: api.mpms.0060
+  identifier:
+    _type: pubid:api:mpms
+    number: '2'
+    year: '1995'
+    section: 8B
+  representations:
+    human: API MPMS CH 2.8B-1995
+    urn: urn:api:std:2:1995
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.2.8B:1995
+    style: v3
+- id: api.mpms.0061
+  identifier:
+    _type: pubid:api:mpms
+    number: '20'
+    year: '1993'
+    section: '1'
+  representations:
+    human: API MPMS CH 20.1-1993
+    urn: urn:api:std:20:1993
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.20.1:1993
+    style: v3
+- id: api.mpms.0062
   identifier:
     _type: pubid:api:mpms
     number: '20'
@@ -159,7 +519,20 @@
     human: API MPMS CH 20.3
     urn: urn:api:std:20
   style: v3
-- id: api.mpms.0033
+- id: api.mpms.0063
+  identifier:
+    _type: pubid:api:mpms
+    number: '21'
+    year: '2000'
+    section: 2-A1
+  representations:
+    human: API MPMS CH 21.2-A1-2000
+    urn: urn:api:std:21:2000
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.21.2-A1:2000
+    style: v3
+- id: api.mpms.0064
   identifier:
     _type: pubid:api:mpms
     number: '22'
@@ -168,7 +541,7 @@
     human: API MPMS CH 22.3
     urn: urn:api:std:22
   style: v3
-- id: api.mpms.0034
+- id: api.mpms.0065
   identifier:
     _type: pubid:api:mpms
     number: '22'
@@ -177,7 +550,7 @@
     human: API MPMS CH 22.4
     urn: urn:api:std:22
   style: v3
-- id: api.mpms.0035
+- id: api.mpms.0066
   identifier:
     _type: pubid:api:mpms
     number: '22'
@@ -186,7 +559,7 @@
     human: API MPMS CH 22.5
     urn: urn:api:std:22
   style: v3
-- id: api.mpms.0036
+- id: api.mpms.0067
   identifier:
     _type: pubid:api:mpms
     number: '3'
@@ -195,7 +568,7 @@
     human: API MPMS CH 3.1A
     urn: urn:api:std:3
   style: v3
-- id: api.mpms.0037
+- id: api.mpms.0068
   identifier:
     _type: pubid:api:mpms
     number: '3'
@@ -204,7 +577,7 @@
     human: API MPMS CH 3.2
     urn: urn:api:std:3
   style: v3
-- id: api.mpms.0038
+- id: api.mpms.0069
   identifier:
     _type: pubid:api:mpms
     number: '4'
@@ -214,7 +587,33 @@
     human: API MPMS CH 4.9.3
     urn: urn:api:std:4
   style: v3
-- id: api.mpms.0039
+- id: api.mpms.0070
+  identifier:
+    _type: pubid:api:mpms
+    number: '5'
+    year: '2026'
+    section: '3'
+  representations:
+    human: API MPMS CH 5.3-2026
+    urn: urn:api:std:5:2026
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS Chapter 5.3:2026
+    style: v3
+- id: api.mpms.0071
+  identifier:
+    _type: pubid:api:mpms
+    number: '5'
+    year: '2005'
+    section: '4'
+  representations:
+    human: API MPMS CH 5.4-2005
+    urn: urn:api:std:5:2005
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS CH.5.4:2005
+    style: v3
+- id: api.mpms.0072
   identifier:
     _type: pubid:api:mpms
     number: '5'
@@ -223,7 +622,7 @@
     human: API MPMS CH 5.8
     urn: urn:api:std:5
   style: v3
-- id: api.mpms.0040
+- id: api.mpms.0073
   identifier:
     _type: pubid:api:mpms
     number: '6'
@@ -232,7 +631,7 @@
     human: API MPMS CH 6.4A
     urn: urn:api:std:6
   style: v3
-- id: api.mpms.0041
+- id: api.mpms.0074
   identifier:
     _type: pubid:api:mpms
     number: '7'
@@ -241,7 +640,7 @@
     human: API MPMS CH 7.1
     urn: urn:api:std:7
   style: v3
-- id: api.mpms.0042
+- id: api.mpms.0075
   identifier:
     _type: pubid:api:mpms
     number: '7'
@@ -250,7 +649,7 @@
     human: API MPMS CH 7.2
     urn: urn:api:std:7
   style: v3
-- id: api.mpms.0043
+- id: api.mpms.0076
   identifier:
     _type: pubid:api:mpms
     number: '8'
@@ -259,7 +658,7 @@
     human: API MPMS CH 8.3
     urn: urn:api:std:8
   style: v3
-- id: api.mpms.0044
+- id: api.mpms.0077
   identifier:
     _type: pubid:api:mpms
     number: '8'
@@ -268,7 +667,7 @@
     human: API MPMS CH 8.4
     urn: urn:api:std:8
   style: v3
-- id: api.mpms.0045
+- id: api.mpms.0078
   identifier:
     _type: pubid:api:mpms
     number: '9'
@@ -277,3 +676,16 @@
     human: API MPMS CH 9.1
     urn: urn:api:std:9
   style: v3
+- id: api.mpms.0079
+  identifier:
+    _type: pubid:api:mpms
+    number: '9'
+    year: '2023'
+    section: '2'
+  representations:
+    human: API MPMS CH 9.2-2023
+    urn: urn:api:std:9:2023
+  style: v3
+  non_normalized_aliases:
+  - spelling: API MPMS 9.2:2023
+    style: v3
