@@ -105,8 +105,10 @@ fn detect_lists_the_accepting_flavors() {
     assert_eq!(code, 0, "stderr: {stderr}");
     let flavors: Vec<&str> = stdout.lines().map(str::trim).collect();
     assert!(flavors.contains(&"ietf"), "stdout: {stdout}");
-    // The permissive gb parse is listed honestly too.
-    assert!(flavors.contains(&"gb"), "stdout: {stdout}");
+    // The gb grammar reads only its own publisher codes since pubid#938 (the
+    // open "1-3 uppercase letters" alternation claimed any three-letter
+    // designation it met), so the permissive parse is gone from the list.
+    assert!(!flavors.contains(&"gb"), "stdout: {stdout}");
 
     let (stdout, stderr, code) = pubid(&["detect", "RFC 9110", "--json"]);
     assert_eq!(code, 0, "stderr: {stderr}");

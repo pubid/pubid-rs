@@ -1,5 +1,12 @@
 # Vendored artifact provenance
 
+> **Latest re-vendor:** the envelopes are byte-copied from
+> `pubid/pubid-grammar@3a6c9c26c6234338b62faaa45b9cbd2c2e840a0c`,
+> `artifacts/<flavor>.json` (the `grammar_ref` pin), after the residual-faces
+> wave (pubid-grammar#218/#219): ten artifacts moved — api, asme, iso, iec,
+> bsi, aami, ieee, nist, gb and sae — and the rest are byte-identical to the
+> previous pin.
+
 
 The `*.json` envelopes in this directory are byte-copied from
 `pubid/pubid-grammar@1c8dc6ca350a454a087df959d31105c299e381ea`,

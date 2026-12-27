@@ -86,12 +86,15 @@ impl ApiKind {
     }
 
     /// The parse-tree `type` token -> class (`Pubid::Api::Builder::
-    /// TYPE_CLASS_MAP`).
+    /// TYPE_CLASS_MAP`). The token selects the class in either face the
+    /// catalogue prints it ("API STD 650", "API Std 650"): the Ruby builder
+    /// upcases the token before the lookup, so the two spellings of one type
+    /// stay one document.
     fn from_type_token(token: &str) -> Option<Self> {
-        match token {
+        match token.to_ascii_uppercase().as_str() {
             "BULL" => Some(Bulletin),
             "MPMS" => Some(Mpms),
-            "RP" => Some(RecommendedPractice),
+            "RP" | "RECOMMENDED PRACTICE" => Some(RecommendedPractice),
             "SPEC" => Some(Specification),
             "STD" => Some(Standard),
             "TR" => Some(TechnicalReport),
