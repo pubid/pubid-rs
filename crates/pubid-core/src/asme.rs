@@ -64,6 +64,13 @@ pub struct AsmeIdentifier {
     pub handbook: bool,
     /// The PTC suffix (`TW`, `PM`).
     pub ptc_suffix: Option<String>,
+    /// The storefront's product qualifier (`Digital`, `Hardcopy`, `KIT`).
+    pub qualifier: Option<String>,
+    /// A supplemental edition tail (`Addenda (06/08)`, `Supp2`, `INTERPS`,
+    /// `REPORT`).
+    pub addendum: Option<String>,
+    /// An errata tail (`Errata (07/94)`, `w/Errata1`, `Notice (93)`).
+    pub errata: Option<String>,
     /// The joint publisher of an `ISO/ASME` / `ASME/ANS` document.
     pub joint_publisher: Option<String>,
     /// The first publisher of a `CSA …/ASME …` / `API …/ASME …` document.
@@ -157,6 +164,9 @@ impl AsmeIdentifier {
             parenthetical_revision,
             handbook: tree.contains_key("handbook"),
             ptc_suffix: text("ptc_suffix"),
+            qualifier: text("qualifier"),
+            addendum: text("addendum"),
+            errata: text("errata"),
             joint_publisher,
             first_publisher,
             first_code,
@@ -183,6 +193,9 @@ impl AsmeIdentifier {
                 .and_then(Value::as_bool)
                 .unwrap_or(false),
             ptc_suffix: optional_hash_str(hash, "ptc_suffix").map(str::to_string),
+            qualifier: optional_hash_str(hash, "qualifier").map(str::to_string),
+            addendum: optional_hash_str(hash, "addendum").map(str::to_string),
+            errata: optional_hash_str(hash, "errata").map(str::to_string),
             joint_publisher: optional_hash_str(hash, "joint_publisher").map(str::to_string),
             first_publisher: optional_hash_str(hash, "first_publisher").map(str::to_string),
             first_code: optional_hash_str(hash, "first_code").map(str::to_string),
@@ -209,6 +222,9 @@ impl AsmeIdentifier {
                 self.parenthetical_revision.as_ref(),
             ),
             ("ptc_suffix", self.ptc_suffix.as_ref()),
+            ("qualifier", self.qualifier.as_ref()),
+            ("addendum", self.addendum.as_ref()),
+            ("errata", self.errata.as_ref()),
             ("joint_publisher", self.joint_publisher.as_ref()),
             ("first_publisher", self.first_publisher.as_ref()),
             ("first_code", self.first_code.as_ref()),
@@ -263,7 +279,20 @@ impl AsmeIdentifier {
         if let Some(draft_year) = &self.draft_year {
             result.push_str(&format!("-{draft_year}"));
         } else if let Some(year) = &self.year {
-            result.push_str(&format!("-{year}"));
+            // A two-digit year is only reachable through the colon face
+            // ("ASME B18.10:96(R00)"); printed after a dash it reads back as
+            // a dash-joined number segment.
+            let sep = if year.len() == 2 { ':' } else { '-' };
+            result.push_str(&format!("{sep}{year}"));
+        }
+        if let Some(qualifier) = &self.qualifier {
+            result.push_str(&format!(" ({qualifier})"));
+        }
+        if let Some(addendum) = &self.addendum {
+            result.push_str(&format!(" {addendum}"));
+        }
+        if let Some(errata) = &self.errata {
+            result.push_str(&format!(" {errata}"));
         }
         if let Some(revision) = &self.parenthetical_revision {
             result.push_str(&format!(" {revision}"));
@@ -426,8 +455,10 @@ fn build_code(tree: &Tree) -> String {
 
 /// The `bpvc_code` subtree → the printed BPVC code.
 fn bpvc_code_string(bpvc_code: &Value) -> String {
-    if bpvc_code.get("special").is_some() {
-        return "BPVC COMPLETE CODE BIND".to_string();
+    if let Some(special) = bpvc_code.get("special") {
+        // The captured face carries its own leading space (" COMPLETE CODE" /
+        // " COMPLETE CODE BIND") and IS the designation.
+        return format!("BPVC{}", capture_str(special).unwrap_or_default());
     }
     let subdivision = bpvc_code.get("subdivision");
 
