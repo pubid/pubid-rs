@@ -137,13 +137,21 @@ impl AsmeIdentifier {
                 None => format!("(Revision of {reference})"),
             });
 
+        // The CSA portion may carry its own year ("B125.1-2012", "B44-16"):
+        // the gem splits it off into the edition year (builder.rb
+        // split_csa_year), so the capture lands on `csa_number` alone.
+        let (csa_number, csa_year) = match text("csa_number") {
+            Some(number) => split_csa_year(&number),
+            None => (None, None),
+        };
+
         Ok(Self {
             publisher,
             number,
-            year: text("year"),
+            year: text("year").or(csa_year),
             reaffirmation,
             language: text("language").or_else(|| text("lang_suffix")),
-            csa_number: text("csa_number"),
+            csa_number,
             draft_year: text("draft_year"),
             revision_note: text("revision_note").map(|note| format!("[{note}]")),
             parenthetical_revision,
@@ -363,6 +371,32 @@ fn parse_revision_reference(reference: &str) -> Option<(&'static str, &str)> {
         }
     }
     None
+}
+
+/// "B45.2-2018" -> ("B45.2", "2018"); "B44-16" -> ("B44", "16");
+/// "B45.15-11:2011" -> ("B45.15-11", "2011"); a designation with no year at
+/// all comes back unchanged (the gem's `Builder#split_csa_year`).
+fn split_csa_year(number: &str) -> (Option<String>, Option<String>) {
+    let trimmed = number.trim_end();
+    let digits = trimmed
+        .chars()
+        .rev()
+        .take_while(|c| c.is_ascii_digit())
+        .count();
+    if digits != 2 && digits != 4 {
+        return (Some(trimmed.to_string()), None);
+    }
+    let head = trimmed[..trimmed.len() - digits].trim_end();
+    if let Some(stripped) = head.strip_suffix(['-', ':']) {
+        let stripped = stripped.trim_end();
+        if !stripped.is_empty() {
+            return (
+                Some(stripped.to_string()),
+                Some(trimmed[trimmed.len() - digits..].to_string()),
+            );
+        }
+    }
+    (Some(trimmed.to_string()), None)
 }
 
 /// The BPVC composite code (`Pubid::Asme::Builder#build_code`): the whole
