@@ -36,6 +36,7 @@
 //! - `Pubid` / `materialize_from_schema`: the schema-driven
 //!   materialization boundary kept from the first bootstrap (RS1)
 
+pub mod aia;
 pub mod amca;
 pub mod ansi;
 pub mod api;
@@ -104,6 +105,7 @@ pub mod xsf;
 
 use serde_json::Value;
 
+pub use aia::{AiaIdentifier, AiaKind};
 pub use amca::{AmcaIdentifier, AmcaKind};
 pub use ansi::AnsiIdentifier;
 pub use api::ApiIdentifier;

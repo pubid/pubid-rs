@@ -1,4 +1,31 @@
 {
+  "aia": [
+    {
+      "id": "aia.military_standard.0004",
+      "input": "MS 24665",
+      "urn": "urn:aia:ms:24665:series.MS"
+    },
+    {
+      "id": "aia.military_standard.0005",
+      "input": "MS 24665 Rev A",
+      "urn": "urn:aia:ms:24665:series.MS:rev.A"
+    },
+    {
+      "id": "aia.military_standard.0006",
+      "input": "MS 24665RevA",
+      "urn": "urn:aia:ms:24665:series.MS:rev.A"
+    },
+    {
+      "id": "aia.part_standard.0003",
+      "input": "AIA/NAS 979",
+      "urn": "urn:aia:part:979:series.NAS:copub.AIA"
+    },
+    {
+      "id": "aia.part_standard.0007",
+      "input": "NA 0132",
+      "urn": "urn:aia:part:0132:series.NA"
+    }
+  ],
   "amca": [
     {
       "id": "amca.interpretation.0001",

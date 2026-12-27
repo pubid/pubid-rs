@@ -1,0 +1,10 @@
+---
+- id: aia.report.0001
+  identifier:
+    _type: pubid:aia:report
+    number: '017'
+    report_series: R
+  representations:
+    human: AIA R-017
+    urn: urn:aia:report:017:rseries.R
+  style: v3

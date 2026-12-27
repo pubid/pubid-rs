@@ -14,7 +14,12 @@ bsi port, pubid-rs#50; `bsi_pfs` stays out — it is vendored-only).
 ONE slice is not at `testsuite_ref`: `asd_stan` carries its own
 flavor-only pin `testsuite_ref_asd_stan`
 (`pubid/pubid-testsuite@1dbf551575529a18d3b7622aa160c4a99b69d2f3`), because
-its corpus postdates the pin (see the slice note below).
+its corpus postdates the pin (see the slice note below). A SECOND slice
+is not at `testsuite_ref` either, and for the same reason: `aia` carries
+its own flavor-only pin `testsuite_ref_aia`
+(`pubid/pubid-testsuite@1dbf551575529a18d3b7622aa160c4a99b69d2f3` — the
+same commit the asd_stan pin names, read separately so either pin can
+move on its own).
 `nesc` and `ire` are vendored-only (no `tests/<flavor>/` corpus in the
 testsuite). The `iso` slice is the flavor-parity port (pubid/pubid-rs#50):
 a byte copy of `tests/iso/` at the previous pin. The `ieee` slice is
@@ -205,8 +210,8 @@ same ref. The compiled twin (`calconnect_pfs`) already carried this
 scheme's identity, so the coded lane reuses it and every row's hash /
 human / URN is byte-identical with the twin's.
 
-The `asd_stan` slice is the port that followed, and the ONE slice that is
-not at `testsuite_ref`: a byte copy of `tests/asd_stan/` (7 files — the
+The `asd_stan` slice is the port that followed, and the FIRST slice that
+is not at `testsuite_ref`: a byte copy of `tests/asd_stan/` (7 files — the
 six class fixtures `proposed_european_standard` (111 rows),
 `ips_specification` (14), `european_standard` (6), `technical_report` (4),
 `safety_management_standard` (4), `simplified_technical_english` (3), plus
@@ -219,6 +224,18 @@ pin and rides with other flavors' own corpus rounds, so it carries its
 own pin (the shape the wmo, iho and iala slices had before their bytes
 collapsed into `testsuite_ref`); CI gates it against a checkout of that
 ref. 142 gated rows and no `_negative.yaml`, so every row gates.
+
+The `aia` slice is the port that followed, and the SECOND slice that is
+not at `testsuite_ref`: a byte copy of `tests/aia/` (5 files — the four
+class fixtures `part_standard` (268 rows), `military_standard` (3),
+`specification` (2), `report` (1), plus a clean `_status.yaml`) at its
+own flavor-only pin `testsuite_ref_aia`
+(`pubid/pubid-testsuite@1dbf551575529a18d3b7622aa160c4a99b69d2f3` — the
+aia corpus freeze, `round:freeze aia at pubid cddcb8242aae`, the head
+commit, the one after the asd_stan freeze). The corpus does not exist at
+`testsuite_ref`, so the flavor carries its own pin and CI gates the slice
+against a checkout of that ref. 274 gated rows and no `_negative.yaml`,
+so every row gates.
 
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
@@ -251,6 +268,12 @@ File sha256s at the pinned ref:
   - `_negative.yaml` sha256 33259bc818f41ea3650bdf26565ae8694a34c096ec30c7fadc32f44042b209fd
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `eprint.yaml` sha256 65041d54df527948f3d9b1853ecefaffb96893de2a13113c830ebb37cb5609b1
+- aia (at `testsuite_ref_aia`, not `testsuite_ref`):
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `military_standard.yaml` sha256 5d90dca017304b19a69bcb2ac3c65f3fe39a380032561c16f99101079bf62d84
+  - `part_standard.yaml` sha256 16b0e987784c76e3cde5f29dced4799837d63fe5a736a2f65278800ca5dd676e
+  - `report.yaml` sha256 e2b632e16075d7282a32256a2701bf4b67a28dc4818c5ae7b784719af46e5905
+  - `specification.yaml` sha256 55c4ce9a4e03788fb245bef851f4bc90bf675b70e6edd289467c0ad17478b3cf
 - asd_stan (at `testsuite_ref_asd_stan`, not `testsuite_ref`):
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `european_standard.yaml` sha256 cc4323b566004d37df772ff6d96ab7ee1f2f65b35697bfe46dd8ef135a5f9ae7

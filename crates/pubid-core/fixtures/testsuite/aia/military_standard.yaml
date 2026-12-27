@@ -1,0 +1,34 @@
+---
+- id: aia.military_standard.0004
+  identifier:
+    _type: pubid:aia:military-standard
+    number: '24665'
+    series: MS
+    series_separator: " "
+  representations:
+    human: MS 24665
+    urn: urn:aia:ms:24665:series.MS
+  style: v3
+- id: aia.military_standard.0005
+  identifier:
+    _type: pubid:aia:military-standard
+    number: '24665'
+    series: MS
+    series_separator: " "
+    revision: A
+  representations:
+    human: MS 24665 Rev A
+    urn: urn:aia:ms:24665:series.MS:rev.A
+  style: v3
+- id: aia.military_standard.0006
+  identifier:
+    _type: pubid:aia:military-standard
+    number: '24665'
+    series: MS
+    series_separator: " "
+    revision: A
+    revision_marker: Rev
+  representations:
+    human: MS 24665RevA
+    urn: urn:aia:ms:24665:series.MS:rev.A
+  style: v3
