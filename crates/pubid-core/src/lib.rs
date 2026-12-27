@@ -36,6 +36,7 @@
 //! - `Pubid` / `materialize_from_schema`: the schema-driven
 //!   materialization boundary kept from the first bootstrap (RS1)
 
+pub mod aami;
 pub mod aia;
 pub mod amca;
 pub mod ansi;
@@ -88,8 +89,6 @@ pub mod jis;
 #[cfg(feature = "mcp")]
 pub mod mcp;
 pub mod nema;
-pub mod aami;
-pub mod ul;
 pub mod nesc;
 pub mod nist;
 pub mod oasis;
@@ -100,6 +99,7 @@ pub mod relation;
 pub mod resolver;
 pub mod sae;
 pub mod tgpp;
+pub mod ul;
 pub mod un;
 pub mod w3c;
 pub mod wmo;
@@ -107,6 +107,7 @@ pub mod xsf;
 
 use serde_json::Value;
 
+pub use aami::{AamiAmendment, AamiIdentifier};
 pub use aia::{AiaIdentifier, AiaKind};
 pub use amca::{AmcaIdentifier, AmcaKind};
 pub use ansi::AnsiIdentifier;
@@ -157,8 +158,6 @@ pub use itu::{ItuCode, ItuDate, ItuDesignation, ItuIdentifier, ItuKind, ItuTwin}
 pub use jcgm::{JcgmDate, JcgmIdentifier, JcgmKind, JcgmLanguage};
 pub use jis::JisIdentifier;
 pub use nema::NemaIdentifier;
-pub use aami::{AamiAmendment, AamiIdentifier};
-pub use ul::UlIdentifier;
 pub use nesc::{NescIdentifier, NescKind};
 pub use nist::{
     NistCode, NistEdition, NistIdentifier, NistKind, NistPart, NistStage, NistSupplement,
@@ -178,6 +177,7 @@ pub use resolver::{
 };
 pub use sae::{SaeDate, SaeIdentifier, SaeType};
 pub use tgpp::{TgppIdentifier, TgppKind};
+pub use ul::UlIdentifier;
 pub use un::UnIdentifier;
 pub use w3c::{W3cIdentifier, W3cKind};
 pub use wmo::{WmoIdentifier, WmoKind};
