@@ -3,7 +3,7 @@
   "notes": [
     "Extracted from pubid/pubid-testsuite (see /pins.yaml, testsuite_ref_relations): the rows that attest the relations wire key (the document-graph round, pubid#806).",
     "Extraction: every identifier subtree node carrying a relations key becomes one entry; the holder materializes through the flavor's from_hash (the canonical human and URN are the chain lookup keys); entries dedup on the equality form of (holder, relations), first attested occurrence wins.",
-    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec, iso, bsi, csa); rows read: 26433; entries emitted: 1624",
+    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec, iso, bsi, csa); rows read: 26463; entries emitted: 1627",
     "Skips (documented, never faked): none"
   ],
   "entries": [
@@ -1167,6 +1167,153 @@
               "_type": "pubid:cencenelec:european-norm",
               "number": "14988",
               "year": "2017"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "10",
+            "publisher": "CISPR",
+            "year": "2009"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2010"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "10",
+                "publisher": "CISPR",
+                "year": "2009"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 10:2009+AMD1:2010",
+      "urn": "urn:iec:std:cispr:10:2009::::plus:amd:1:2010",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "10",
+              "publisher": "CISPR",
+              "year": "2009"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "14",
+            "part": "1",
+            "publisher": "CISPR",
+            "year": "2020"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2021"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "14",
+                "part": "1",
+                "publisher": "CISPR",
+                "year": "2020"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "CISPR 14-1:2020+AMD1:2021",
+      "urn": "urn:iec:std:cispr:14-1:2020::::plus:amd:1:2021",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "14",
+              "part": "1",
+              "publisher": "CISPR",
+              "year": "2020"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "61000",
+            "part": "4",
+            "subpart": "2",
+            "year": "2004"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2009"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "61000",
+                "part": "4",
+                "subpart": "2",
+                "year": "2004"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "IEC 61000-4-2:2004+AMD1:2009",
+      "urn": "urn:iec:std:iec:61000-4-2:2004::::plus:amd:1:2009",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "61000",
+              "part": "4",
+              "subpart": "2",
+              "year": "2004"
             }
           ],
           "type": "consolidates"

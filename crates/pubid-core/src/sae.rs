@@ -238,6 +238,11 @@ pub struct SaeIdentifier {
     pub amendment: Option<String>,
     /// The edition date.
     pub date: Option<SaeDate>,
+    /// The reaffirmation year (`07` of `AIR1569A:1993 (R07)`, `2022` of
+    /// `AMS5354G:2018 (R2023)`): another edition's date, so identity.
+    pub reaffirmation: Option<String>,
+    /// The supersession year (`2024` of `AS7222B:1998(S2024)`).
+    pub supersession: Option<String>,
 }
 
 /// A normalized bound map: the span-wrapped capture leaves scalarized,
@@ -275,6 +280,8 @@ impl SaeIdentifier {
             revision: None,
             amendment: None,
             date: None,
+            reaffirmation: None,
+            supersession: None,
         };
 
         if tree.contains_key("mark") || tree.contains_key("dot_mark") {
@@ -307,6 +314,10 @@ impl SaeIdentifier {
             })?;
             id.date = Some(SaeDate { year, month });
         }
+        // A reaffirmation (`(R07)`) and a supersession (`(S2024)`) each name
+        // another edition, so each is its own attribute.
+        id.reaffirmation = text("reaffirmation").map(str::to_string);
+        id.supersession = text("supersession").map(str::to_string);
         Ok(id)
     }
 
@@ -449,6 +460,8 @@ impl SaeIdentifier {
             revision: optional_hash_str(hash, "revision").map(str::to_string),
             amendment: optional_hash_str(hash, "amendment").map(str::to_string),
             date,
+            reaffirmation: optional_hash_str(hash, "reaffirmation").map(str::to_string),
+            supersession: optional_hash_str(hash, "supersession").map(str::to_string),
         })
     }
 
@@ -486,6 +499,12 @@ impl SaeIdentifier {
                     );
                 }
             }
+        }
+        if let Some(reaffirmation) = &self.reaffirmation {
+            object.insert("reaffirmation".into(), reaffirmation.clone().into());
+        }
+        if let Some(supersession) = &self.supersession {
+            object.insert("supersession".into(), supersession.clone().into());
         }
         Value::Object(object)
     }
@@ -525,7 +544,8 @@ impl SaeIdentifier {
 
     /// The canonical human representation (`Pubid::Sae::Renderer`): no
     /// space after the type, a hyphen after a family that kept its series
-    /// hyphen, `_YYYYMM` when the month is known and `:YYYY` otherwise.
+    /// hyphen, `_YYYYMM` when the month is known and `:YYYY` otherwise,
+    /// then the affirmation marks.
     pub fn to_human(&self) -> String {
         let code = match &self.type_ {
             Some(type_) => format!("{}{}", type_.abbr, type_.separator()),
@@ -535,6 +555,15 @@ impl SaeIdentifier {
         if let Some(date) = &self.date {
             let separator = if date.month.is_some() { "_" } else { ":" };
             result.push_str(&format!("{separator}{}", date.render()));
+        }
+        // `Renderer#affirmation_suffix`: a reaffirmation and a supersession
+        // each name another edition, so they print in the marks SAE itself
+        // uses — " (R07)" with its space, "(S2024)" without one.
+        if let Some(reaffirmation) = &self.reaffirmation {
+            result.push_str(&format!(" (R{reaffirmation})"));
+        }
+        if let Some(supersession) = &self.supersession {
+            result.push_str(&format!("(S{supersession})"));
         }
         result
     }
@@ -975,6 +1004,40 @@ mod tests {
                 SaeIdentifier::parse(input).is_err(),
                 "{input} unexpectedly parsed"
             );
+        }
+    }
+
+    #[test]
+    fn a_reaffirmation_and_a_supersession_name_another_edition() {
+        // The sae corpus round (pubid#915): " (R07)" and "(S2024)" each
+        // name another edition, so each is identity; the renders keep
+        // SAE's own marks.
+        let reaffirmed = parse("SAE AIR1569A:1993 (R07)");
+        assert_eq!(reaffirmed.reaffirmation.as_deref(), Some("07"));
+        assert_eq!(reaffirmed.to_human(), "SAE AIR1569A:1993 (R07)");
+        assert_eq!(
+            reaffirmed.to_hash(),
+            json!({"_type": "pubid:sae:identifier", "number": "1569",
+                    "type": {"abbr": "AIR"}, "revision": "A", "year": "1993",
+                    "reaffirmation": "07"})
+        );
+
+        let superseded = parse("SAE AS7222B:1998(S2024)");
+        assert_eq!(superseded.supersession.as_deref(), Some("2024"));
+        assert_eq!(superseded.to_human(), "SAE AS7222B:1998(S2024)");
+        assert_eq!(superseded.to_hash()["supersession"], "2024");
+
+        // A four-digit reaffirmation ("AMS5354G:2018 (R2023)") is the
+        // same attribute.
+        let full = parse("SAE AMS5354G:2018 (R2023)");
+        assert_eq!(full.reaffirmation.as_deref(), Some("2023"));
+        assert_eq!(full.to_human(), "SAE AMS5354G:2018 (R2023)");
+
+        // from_hash round-trips both attributes.
+        for id in [&reaffirmed, &superseded] {
+            let rebuilt = SaeIdentifier::from_hash(&id.to_hash()).expect("from_hash");
+            assert_eq!(rebuilt.to_hash(), id.to_hash());
+            assert_eq!(rebuilt.to_human(), id.to_human());
         }
     }
 

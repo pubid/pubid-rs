@@ -121,6 +121,12 @@ pub struct ApiIdentifier {
     pub subsection: Option<String>,
     /// The `-YYYY` / `:YYYY` date year.
     pub year: Option<String>,
+    /// A supplemental edition tail ("+ADDENDUM 1:2026", "ADDENDUM 1
+    /// (11/26)"): another document of the same standard, so identity
+    /// (pubid#947).
+    pub addendum: Option<String>,
+    /// An errata tail ("ERRATA 1 (08/2026)", "Errata 4 (10/2026)").
+    pub errata: Option<String>,
 }
 
 impl ApiIdentifier {
@@ -141,15 +147,21 @@ impl ApiIdentifier {
         // The combined form: drop the type dispatch and overwrite the
         // first side's number/part/year with the second side's (the
         // builder's unflatten_combined; a combined form always builds
-        // the typeless class).
+        // the typeless class). A slot the second side does not carry
+        // keeps the FIRST side's value — `API COS 1-07/RP 75, 4th edition`
+        // has no second part, so its `part` stays "07" ("API 75-07").
         let (kind, number, part, year) = if optional_bound_str(&bound, "second_number").is_some()
             || optional_bound_str(&bound, "second_type").is_some()
         {
             (
                 TypelessStandard,
                 bound_str(&bound, "second_number")?.to_string(),
-                optional_bound_str(&bound, "second_part").map(str::to_string),
-                optional_bound_str(&bound, "second_year").map(str::to_string),
+                optional_bound_str(&bound, "second_part")
+                    .or_else(|| optional_bound_str(&bound, "part"))
+                    .map(str::to_string),
+                optional_bound_str(&bound, "second_year")
+                    .or_else(|| optional_bound_str(&bound, "year"))
+                    .map(str::to_string),
             )
         } else if let Some(chapter) = optional_bound_str(&bound, "chapter") {
             // MPMS: the chapter IS the document number.
@@ -178,6 +190,8 @@ impl ApiIdentifier {
             section: optional_bound_str(&bound, "section").map(str::to_string),
             subsection: optional_bound_str(&bound, "subsection").map(str::to_string),
             year,
+            addendum: optional_bound_str(&bound, "addendum").map(str::to_string),
+            errata: optional_bound_str(&bound, "errata").map(str::to_string),
         })
     }
 
@@ -197,6 +211,8 @@ impl ApiIdentifier {
             section: optional_hash_str(hash, "section").map(str::to_string),
             subsection: optional_hash_str(hash, "subsection").map(str::to_string),
             year: optional_hash_str(hash, "year").map(str::to_string),
+            addendum: optional_hash_str(hash, "addendum").map(str::to_string),
+            errata: optional_hash_str(hash, "errata").map(str::to_string),
         })
     }
 
@@ -211,6 +227,8 @@ impl ApiIdentifier {
             ("section", &self.section),
             ("subsection", &self.subsection),
             ("year", &self.year),
+            ("addendum", &self.addendum),
+            ("errata", &self.errata),
         ] {
             if let Some(value) = value {
                 object.insert(name.into(), value.clone().into());
@@ -239,19 +257,28 @@ impl ApiIdentifier {
                         parts.push(format!(".{subsection}"));
                     }
                 }
-                if let Some(year) = &self.year {
-                    parts.push(format!("-{year}"));
-                }
                 // The Ruby renderer joins with a space then closes
                 // " ." -> "." so the section hangs off the chapter.
-                parts.join(" ").replace(" .", ".")
+                let mut result = parts.join(" ").replace(" .", ".");
+                // The year joins the designation with no space ("API MPMS
+                // CH 11.3.3.2-1974"): riding the " "-joined array printed
+                // "… 11.3.3.2 -1974", a string the grammar cannot read
+                // back (pubid#937's stray space).
+                if let Some(year) = &self.year {
+                    result.push_str(&format!("-{year}"));
+                }
+                result.push_str(&self.product_tail());
+                result
             }
             TypelessStandard => {
-                let mut parts = vec!["API".to_string(), code];
+                // Same no-space year join as the MPMS shape ("API
+                // 510-2014").
+                let mut result = ["API".to_string(), code].join(" ");
                 if let Some(year) = &self.year {
-                    parts.push(format!("-{year}"));
+                    result.push_str(&format!("-{year}"));
                 }
-                parts.join(" ")
+                result.push_str(&self.product_tail());
+                result
             }
             kind => {
                 let mut parts = vec!["API".to_string()];
@@ -259,12 +286,29 @@ impl ApiIdentifier {
                     parts.push(token.to_string());
                 }
                 parts.push(code);
+                // Same no-space year join as the MPMS shape ("API STD
+                // 650-2020").
+                let mut result = parts.join(" ");
                 if let Some(year) = &self.year {
-                    parts.push(format!("-{year}"));
+                    result.push_str(&format!("-{year}"));
                 }
-                parts.join(" ")
+                result.push_str(&self.product_tail());
+                result
             }
         }
+    }
+
+    /// `Renderer#product_tail`: the addendum and the errata print after the
+    /// date, in that order, each as its own space-joined word.
+    fn product_tail(&self) -> String {
+        let mut tail = String::new();
+        if let Some(addendum) = &self.addendum {
+            tail.push_str(&format!(" {addendum}"));
+        }
+        if let Some(errata) = &self.errata {
+            tail.push_str(&format!(" {errata}"));
+        }
+        tail
     }
 
     /// The URN: `urn:api:std:<number>[:-<part>][:<year>]` (the base
@@ -328,6 +372,57 @@ mod tests {
         let id = ApiIdentifier::parse("API MPMP CH 10.10").expect("parse");
         assert_eq!(id.to_human(), "API MPMS CH 10.10");
         assert_eq!(id.to_urn(), "urn:api:std:10");
+    }
+
+    #[test]
+    fn the_year_joins_the_designation_with_no_space() {
+        // pubid#937's stray space: the year used to ride the " "-joined
+        // array, printing "API MPMS CH 11.1 -2013" — a string the grammar
+        // cannot read back.
+        let mpms = ApiIdentifier::parse("API MPMS Ch. 11.1:2013").expect("parse");
+        assert_eq!(mpms.to_human(), "API MPMS CH 11.1-2013");
+        let bulletin = ApiIdentifier::parse("API Bull 75L:2007").expect("parse");
+        assert_eq!(bulletin.to_human(), "API BULL 75L-2007");
+        let typeless = ApiIdentifier::parse("API 510:2014").expect("parse");
+        assert_eq!(typeless.to_human(), "API 510-2014");
+    }
+
+    #[test]
+    fn the_addendum_and_errata_tails_are_identity() {
+        // The two tails API's catalogue prints after a date (pubid#947):
+        // each names a different document, so each serializes and renders.
+        let errata = ApiIdentifier::parse("API Spec 17J ERRATA 1 (08/2026)").expect("parse");
+        assert_eq!(errata.errata.as_deref(), Some("ERRATA 1 (08/2026)"));
+        assert_eq!(
+            errata.to_hash(),
+            json!({"_type": "pubid:api:specification", "number": "17J",
+                   "errata": "ERRATA 1 (08/2026)"})
+        );
+        assert_eq!(errata.to_human(), "API SPEC 17J ERRATA 1 (08/2026)");
+
+        let addendum = ApiIdentifier::parse("API SPEC 17J-2024 +ADDENDUM 1:2026").expect("parse");
+        assert_eq!(addendum.addendum.as_deref(), Some("+ADDENDUM 1:2026"));
+        assert_eq!(addendum.part.as_deref(), Some("2024"));
+        assert_eq!(addendum.to_human(), "API SPEC 17J-2024 +ADDENDUM 1:2026");
+        assert_eq!(addendum.to_urn(), "urn:api:std:17J:-2024");
+        // The storefront's colon spelling of the same document renders onto
+        // the canonical human (the alias lane of the corpus row).
+        let alias = ApiIdentifier::parse("API SPEC 17J:2024+ADDENDUM 1:2026").expect("parse alias");
+        assert_eq!(alias.to_human(), "API SPEC 17J-2024 +ADDENDUM 1:2026");
+    }
+
+    #[test]
+    fn a_combined_form_keeps_the_first_side_part() {
+        // The second side of a slash-combined reference carries no part
+        // here, so the first side's "07" survives the overwrite
+        // (Builder#unflatten_combined).
+        let combined = ApiIdentifier::parse("API COS 1-07/RP 75, 4th edition").expect("parse");
+        assert_eq!(combined.kind, super::ApiKind::TypelessStandard);
+        assert_eq!(
+            combined.to_hash(),
+            json!({"_type": "pubid:api:typeless-standard", "number": "75", "part": "07"})
+        );
+        assert_eq!(combined.to_human(), "API 75-07");
     }
 
     #[test]

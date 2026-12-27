@@ -1,5 +1,5 @@
 ---
-- id: api.recommended_practice.0057
+- id: api.recommended_practice.0095
   identifier:
     _type: pubid:api:recommended-practice
     number: '100'
@@ -8,7 +8,7 @@
     human: API RP 100-3
     urn: urn:api:std:100:-3
   style: v3
-- id: api.recommended_practice.0058
+- id: api.recommended_practice.0096
   identifier:
     _type: pubid:api:recommended-practice
     number: 10B
@@ -17,7 +17,7 @@
     human: API RP 10B-2
     urn: urn:api:std:10B:-2
   style: v3
-- id: api.recommended_practice.0059
+- id: api.recommended_practice.0097
   identifier:
     _type: pubid:api:recommended-practice
     number: 10D
@@ -26,7 +26,7 @@
     human: API RP 10D-2
     urn: urn:api:std:10D:-2
   style: v3
-- id: api.recommended_practice.0060
+- id: api.recommended_practice.0098
   identifier:
     _type: pubid:api:recommended-practice
     number: '1161'
@@ -34,7 +34,7 @@
     human: API RP 1161
     urn: urn:api:std:1161
   style: v3
-- id: api.recommended_practice.0061
+- id: api.recommended_practice.0099
   identifier:
     _type: pubid:api:recommended-practice
     number: '1185'
@@ -42,7 +42,7 @@
     human: API RP 1185
     urn: urn:api:std:1185
   style: v3
-- id: api.recommended_practice.0062
+- id: api.recommended_practice.0100
   identifier:
     _type: pubid:api:recommended-practice
     number: '1187'
@@ -50,7 +50,7 @@
     human: API RP 1187
     urn: urn:api:std:1187
   style: v3
-- id: api.recommended_practice.0063
+- id: api.recommended_practice.0101
   identifier:
     _type: pubid:api:recommended-practice
     number: 11S2
@@ -58,7 +58,7 @@
     human: API RP 11S2
     urn: urn:api:std:11S2
   style: v3
-- id: api.recommended_practice.0064
+- id: api.recommended_practice.0102
   identifier:
     _type: pubid:api:recommended-practice
     number: 11S9
@@ -66,7 +66,7 @@
     human: API RP 11S9
     urn: urn:api:std:11S9
   style: v3
-- id: api.recommended_practice.0065
+- id: api.recommended_practice.0103
   identifier:
     _type: pubid:api:recommended-practice
     number: 12J
@@ -74,7 +74,7 @@
     human: API RP 12J
     urn: urn:api:std:12J
   style: v3
-- id: api.recommended_practice.0066
+- id: api.recommended_practice.0104
   identifier:
     _type: pubid:api:recommended-practice
     number: 13B
@@ -83,7 +83,7 @@
     human: API RP 13B-2
     urn: urn:api:std:13B:-2
   style: v3
-- id: api.recommended_practice.0067
+- id: api.recommended_practice.0105
   identifier:
     _type: pubid:api:recommended-practice
     number: 13C
@@ -91,7 +91,7 @@
     human: API RP 13C
     urn: urn:api:std:13C
   style: v3
-- id: api.recommended_practice.0068
+- id: api.recommended_practice.0106
   identifier:
     _type: pubid:api:recommended-practice
     number: 13L
@@ -99,7 +99,18 @@
     human: API RP 13L
     urn: urn:api:std:13L
   style: v3
-- id: api.recommended_practice.0069
+- id: api.recommended_practice.0107
+  identifier:
+    _type: pubid:api:recommended-practice
+    number: 14E
+  representations:
+    human: API RP 14E
+    urn: urn:api:std:14E
+  style: v3
+  non_normalized_aliases:
+  - spelling: API Recommended Practice 14E
+    style: v3
+- id: api.recommended_practice.0108
   identifier:
     _type: pubid:api:recommended-practice
     number: '1637'
@@ -107,7 +118,7 @@
     human: API RP 1637
     urn: urn:api:std:1637
   style: v3
-- id: api.recommended_practice.0070
+- id: api.recommended_practice.0109
   identifier:
     _type: pubid:api:recommended-practice
     number: '1646'
@@ -115,7 +126,7 @@
     human: API RP 1646
     urn: urn:api:std:1646
   style: v3
-- id: api.recommended_practice.0071
+- id: api.recommended_practice.0110
   identifier:
     _type: pubid:api:recommended-practice
     number: 17B
@@ -123,7 +134,7 @@
     human: API RP 17B
     urn: urn:api:std:17B
   style: v3
-- id: api.recommended_practice.0072
+- id: api.recommended_practice.0111
   identifier:
     _type: pubid:api:recommended-practice
     number: 17G2
@@ -131,7 +142,7 @@
     human: API RP 17G2
     urn: urn:api:std:17G2
   style: v3
-- id: api.recommended_practice.0073
+- id: api.recommended_practice.0112
   identifier:
     _type: pubid:api:recommended-practice
     number: 17G6
@@ -139,7 +150,7 @@
     human: API RP 17G6
     urn: urn:api:std:17G6
   style: v3
-- id: api.recommended_practice.0074
+- id: api.recommended_practice.0113
   identifier:
     _type: pubid:api:recommended-practice
     number: 17Z
@@ -147,7 +158,7 @@
     human: API RP 17Z
     urn: urn:api:std:17Z
   style: v3
-- id: api.recommended_practice.0075
+- id: api.recommended_practice.0114
   identifier:
     _type: pubid:api:recommended-practice
     number: 19B
@@ -155,7 +166,7 @@
     human: API RP 19B
     urn: urn:api:std:19B
   style: v3
-- id: api.recommended_practice.0076
+- id: api.recommended_practice.0115
   identifier:
     _type: pubid:api:recommended-practice
     number: 19GLHB
@@ -163,7 +174,7 @@
     human: API RP 19GLHB
     urn: urn:api:std:19GLHB
   style: v3
-- id: api.recommended_practice.0077
+- id: api.recommended_practice.0116
   identifier:
     _type: pubid:api:recommended-practice
     number: '2027'
@@ -171,7 +182,7 @@
     human: API RP 2027
     urn: urn:api:std:2027
   style: v3
-- id: api.recommended_practice.0078
+- id: api.recommended_practice.0117
   identifier:
     _type: pubid:api:recommended-practice
     number: 2510A
@@ -179,7 +190,7 @@
     human: API RP 2510A
     urn: urn:api:std:2510A
   style: v3
-- id: api.recommended_practice.0079
+- id: api.recommended_practice.0118
   identifier:
     _type: pubid:api:recommended-practice
     number: 2SK
@@ -187,7 +198,7 @@
     human: API RP 2SK
     urn: urn:api:std:2SK
   style: v3
-- id: api.recommended_practice.0080
+- id: api.recommended_practice.0119
   identifier:
     _type: pubid:api:recommended-practice
     number: '30'
@@ -195,7 +206,7 @@
     human: API RP 30
     urn: urn:api:std:30
   style: v3
-- id: api.recommended_practice.0081
+- id: api.recommended_practice.0120
   identifier:
     _type: pubid:api:recommended-practice
     number: '3000'
@@ -203,7 +214,7 @@
     human: API RP 3000
     urn: urn:api:std:3000
   style: v3
-- id: api.recommended_practice.0082
+- id: api.recommended_practice.0121
   identifier:
     _type: pubid:api:recommended-practice
     number: '500'
@@ -211,7 +222,7 @@
     human: API RP 500
     urn: urn:api:std:500
   style: v3
-- id: api.recommended_practice.0083
+- id: api.recommended_practice.0122
   identifier:
     _type: pubid:api:recommended-practice
     number: '505'
@@ -219,7 +230,7 @@
     human: API RP 505
     urn: urn:api:std:505
   style: v3
-- id: api.recommended_practice.0084
+- id: api.recommended_practice.0123
   identifier:
     _type: pubid:api:recommended-practice
     number: '552'
@@ -227,7 +238,7 @@
     human: API RP 552
     urn: urn:api:std:552
   style: v3
-- id: api.recommended_practice.0085
+- id: api.recommended_practice.0124
   identifier:
     _type: pubid:api:recommended-practice
     number: '554'
@@ -238,7 +249,31 @@
   non_normalized_aliases:
   - spelling: API RP 554, Part 2
     style: v3
-- id: api.recommended_practice.0086
+- id: api.recommended_practice.0125
+  identifier:
+    _type: pubid:api:recommended-practice
+    number: '554'
+    part: '2007'
+  representations:
+    human: API RP 554-2007
+    urn: urn:api:std:554:-2007
+  style: v3
+  non_normalized_aliases:
+  - spelling: API RP 554, PART 1:2007
+    style: v3
+- id: api.recommended_practice.0126
+  identifier:
+    _type: pubid:api:recommended-practice
+    number: '554'
+    part: '2021'
+  representations:
+    human: API RP 554-2021
+    urn: urn:api:std:554:-2021
+  style: v3
+  non_normalized_aliases:
+  - spelling: API RP 554, PART 1:2021
+    style: v3
+- id: api.recommended_practice.0127
   identifier:
     _type: pubid:api:recommended-practice
     number: '572'
@@ -246,7 +281,7 @@
     human: API RP 572
     urn: urn:api:std:572
   style: v3
-- id: api.recommended_practice.0087
+- id: api.recommended_practice.0128
   identifier:
     _type: pubid:api:recommended-practice
     number: '574'
@@ -254,7 +289,7 @@
     human: API RP 574
     urn: urn:api:std:574
   style: v3
-- id: api.recommended_practice.0088
+- id: api.recommended_practice.0129
   identifier:
     _type: pubid:api:recommended-practice
     number: '575'
@@ -262,7 +297,7 @@
     human: API RP 575
     urn: urn:api:std:575
   style: v3
-- id: api.recommended_practice.0089
+- id: api.recommended_practice.0130
   identifier:
     _type: pubid:api:recommended-practice
     number: '576'
@@ -270,7 +305,16 @@
     human: API RP 576
     urn: urn:api:std:576
   style: v3
-- id: api.recommended_practice.0090
+- id: api.recommended_practice.0131
+  identifier:
+    _type: pubid:api:recommended-practice
+    number: '576'
+    addendum: Addendum 1 (02/2026)
+  representations:
+    human: API RP 576 Addendum 1 (02/2026)
+    urn: urn:api:std:576
+  style: v3
+- id: api.recommended_practice.0132
   identifier:
     _type: pubid:api:recommended-practice
     number: '580'
@@ -278,7 +322,7 @@
     human: API RP 580
     urn: urn:api:std:580
   style: v3
-- id: api.recommended_practice.0091
+- id: api.recommended_practice.0133
   identifier:
     _type: pubid:api:recommended-practice
     number: '581'
@@ -286,7 +330,7 @@
     human: API RP 581
     urn: urn:api:std:581
   style: v3
-- id: api.recommended_practice.0092
+- id: api.recommended_practice.0134
   identifier:
     _type: pubid:api:recommended-practice
     number: '582'
@@ -294,7 +338,31 @@
     human: API RP 582
     urn: urn:api:std:582
   style: v3
-- id: api.recommended_practice.0093
+- id: api.recommended_practice.0135
+  identifier:
+    _type: pubid:api:recommended-practice
+    number: '591'
+    part: '2026'
+  representations:
+    human: API RP 591-2026
+    urn: urn:api:std:591:-2026
+  style: v3
+  non_normalized_aliases:
+  - spelling: API RP 591:2026 ED7
+    style: v3
+- id: api.recommended_practice.0136
+  identifier:
+    _type: pubid:api:recommended-practice
+    number: 5C3
+    part: '2026'
+  representations:
+    human: API RP 5C3-2026
+    urn: urn:api:std:5C3:-2026
+  style: v3
+  non_normalized_aliases:
+  - spelling: API RP 5C3:2026 ED8
+    style: v3
+- id: api.recommended_practice.0137
   identifier:
     _type: pubid:api:recommended-practice
     number: 5SF
@@ -302,7 +370,7 @@
     human: API RP 5SF
     urn: urn:api:std:5SF
   style: v3
-- id: api.recommended_practice.0094
+- id: api.recommended_practice.0138
   identifier:
     _type: pubid:api:recommended-practice
     number: '651'
@@ -310,7 +378,7 @@
     human: API RP 651
     urn: urn:api:std:651
   style: v3
-- id: api.recommended_practice.0095
+- id: api.recommended_practice.0139
   identifier:
     _type: pubid:api:recommended-practice
     number: '652'
@@ -318,7 +386,7 @@
     human: API RP 652
     urn: urn:api:std:652
   style: v3
-- id: api.recommended_practice.0096
+- id: api.recommended_practice.0140
   identifier:
     _type: pubid:api:recommended-practice
     number: '687'
@@ -326,7 +394,7 @@
     human: API RP 687
     urn: urn:api:std:687
   style: v3
-- id: api.recommended_practice.0097
+- id: api.recommended_practice.0141
   identifier:
     _type: pubid:api:recommended-practice
     number: '688'
@@ -334,7 +402,7 @@
     human: API RP 688
     urn: urn:api:std:688
   style: v3
-- id: api.recommended_practice.0098
+- id: api.recommended_practice.0142
   identifier:
     _type: pubid:api:recommended-practice
     number: '697'
@@ -342,7 +410,7 @@
     human: API RP 697
     urn: urn:api:std:697
   style: v3
-- id: api.recommended_practice.0099
+- id: api.recommended_practice.0143
   identifier:
     _type: pubid:api:recommended-practice
     number: 6AF3
@@ -350,7 +418,7 @@
     human: API RP 6AF3
     urn: urn:api:std:6AF3
   style: v3
-- id: api.recommended_practice.0100
+- id: api.recommended_practice.0144
   identifier:
     _type: pubid:api:recommended-practice
     number: 6HT
@@ -358,7 +426,7 @@
     human: API RP 6HT
     urn: urn:api:std:6HT
   style: v3
-- id: api.recommended_practice.0101
+- id: api.recommended_practice.0145
   identifier:
     _type: pubid:api:recommended-practice
     number: '752'
@@ -366,7 +434,7 @@
     human: API RP 752
     urn: urn:api:std:752
   style: v3
-- id: api.recommended_practice.0102
+- id: api.recommended_practice.0146
   identifier:
     _type: pubid:api:recommended-practice
     number: '753'
@@ -374,7 +442,7 @@
     human: API RP 753
     urn: urn:api:std:753
   style: v3
-- id: api.recommended_practice.0103
+- id: api.recommended_practice.0147
   identifier:
     _type: pubid:api:recommended-practice
     number: '756'
@@ -382,7 +450,7 @@
     human: API RP 756
     urn: urn:api:std:756
   style: v3
-- id: api.recommended_practice.0104
+- id: api.recommended_practice.0148
   identifier:
     _type: pubid:api:recommended-practice
     number: 75W
@@ -390,7 +458,7 @@
     human: API RP 75W
     urn: urn:api:std:75W
   style: v3
-- id: api.recommended_practice.0105
+- id: api.recommended_practice.0149
   identifier:
     _type: pubid:api:recommended-practice
     number: '79'
@@ -399,7 +467,7 @@
     human: API RP 79-2
     urn: urn:api:std:79:-2
   style: v3
-- id: api.recommended_practice.0106
+- id: api.recommended_practice.0150
   identifier:
     _type: pubid:api:recommended-practice
     number: '79'
@@ -408,7 +476,7 @@
     human: API RP 79-3
     urn: urn:api:std:79:-3
   style: v3
-- id: api.recommended_practice.0107
+- id: api.recommended_practice.0151
   identifier:
     _type: pubid:api:recommended-practice
     number: 7G
@@ -417,7 +485,7 @@
     human: API RP 7G-1
     urn: urn:api:std:7G:-1
   style: v3
-- id: api.recommended_practice.0108
+- id: api.recommended_practice.0152
   identifier:
     _type: pubid:api:recommended-practice
     number: 8FV1
@@ -425,7 +493,7 @@
     human: API RP 8FV1
     urn: urn:api:std:8FV1
   style: v3
-- id: api.recommended_practice.0109
+- id: api.recommended_practice.0153
   identifier:
     _type: pubid:api:recommended-practice
     number: 92C
@@ -433,7 +501,7 @@
     human: API RP 92C
     urn: urn:api:std:92C
   style: v3
-- id: api.recommended_practice.0110
+- id: api.recommended_practice.0154
   identifier:
     _type: pubid:api:recommended-practice
     number: '934'
@@ -442,7 +510,7 @@
     human: API RP 934-A
     urn: urn:api:std:934:-A
   style: v3
-- id: api.recommended_practice.0111
+- id: api.recommended_practice.0155
   identifier:
     _type: pubid:api:recommended-practice
     number: '970'
@@ -450,7 +518,7 @@
     human: API RP 970
     urn: urn:api:std:970
   style: v3
-- id: api.recommended_practice.0112
+- id: api.recommended_practice.0156
   identifier:
     _type: pubid:api:recommended-practice
     number: '982'

@@ -39,3 +39,39 @@
     human: API BULL 592
     urn: urn:api:std:592
   style: v3
+- id: api.bulletin.0013
+  identifier:
+    _type: pubid:api:bulletin
+    number: 75L
+    part: '2007'
+  representations:
+    human: API BULL 75L-2007
+    urn: urn:api:std:75L:-2007
+  style: v3
+  non_normalized_aliases:
+  - spelling: API Bull 75L:2007
+    style: v3
+- id: api.bulletin.0014
+  identifier:
+    _type: pubid:api:bulletin
+    number: '97'
+    part: '2013'
+  representations:
+    human: API BULL 97-2013
+    urn: urn:api:std:97:-2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: API Bull 97:2013
+    style: v3
+- id: api.bulletin.0015
+  identifier:
+    _type: pubid:api:bulletin
+    number: E1
+    part: '1990'
+  representations:
+    human: API BULL E1-1990
+    urn: urn:api:std:E1:-1990
+  style: v3
+  non_normalized_aliases:
+  - spelling: API Bull E1:1990
+    style: v3

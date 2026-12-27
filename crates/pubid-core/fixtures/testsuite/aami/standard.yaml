@@ -1,0 +1,998 @@
+---
+- id: aami.standard.0001
+  identifier:
+    _type: pubid:aami:standard
+    number: '34971'
+    series: CR
+    year: '2022'
+  representations:
+    human: AAMI CR34971:2022
+    urn: urn:aami:34971:2022:series.CR:standard
+  style: v3
+- id: aami.standard.0002
+  identifier:
+    _type: pubid:aami:standard
+    number: '500'
+    series: CR
+    year: '2019'
+  representations:
+    human: AAMI CR500:2019
+    urn: urn:aami:500:2019:series.CR:standard
+  style: v3
+- id: aami.standard.0003
+  identifier:
+    _type: pubid:aami:standard
+    number: '510'
+    series: CR
+    year: '2021'
+  representations:
+    human: AAMI CR510:2021
+    urn: urn:aami:510:2021:series.CR:standard
+  style: v3
+- id: aami.standard.0004
+  identifier:
+    _type: pubid:aami:standard
+    number: 1000-3
+    series: HIT
+    year: '2019'
+    ps_marker: PS
+  representations:
+    human: AAMI HIT1000-3(PS):2019
+    urn: urn:aami:1000-3:2019:series.HIT:ps.PS:standard
+  style: v3
+- id: aami.standard.0005
+  identifier:
+    _type: pubid:aami:standard
+    number: 1000-4
+    series: HIT
+    year: '2020'
+    ps_marker: PS
+  representations:
+    human: AAMI HIT1000-4(PS):2020
+    urn: urn:aami:1000-4:2020:series.HIT:ps.PS:standard
+  style: v3
+- id: aami.standard.0006
+  identifier:
+    _type: pubid:aami:standard
+    number: '4'
+    series: NS
+    year: '2013'
+    reaffirmation: '2017'
+  representations:
+    human: AAMI NS4:2013 (2017)
+    urn: urn:aami:4:2013:series.NS:reaff.2017:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: AAMI NS4:2013/(R)2017
+    style: v3
+- id: aami.standard.0007
+  identifier:
+    _type: pubid:aami:standard
+    number: '2'
+    series: RT
+    year: '2017'
+  representations:
+    human: AAMI RT2:2017
+    urn: urn:aami:2:2017:series.RT:standard
+  style: v3
+- id: aami.standard.0008
+  identifier:
+    _type: pubid:aami:standard
+    number: '3'
+    series: RT
+    year: '2020'
+  representations:
+    human: AAMI RT3:2020
+    urn: urn:aami:3:2020:series.RT:standard
+  style: v3
+- id: aami.standard.0009
+  identifier:
+    _type: pubid:aami:standard
+    number: '58'
+    series: ST
+    year: '2024'
+  representations:
+    human: AAMI ST58:2024
+    urn: urn:aami:58:2024:series.ST:standard
+  style: v3
+- id: aami.standard.0010
+  identifier:
+    _type: pubid:aami:standard
+    number: '107'
+    series: TIR
+    year: '2026'
+  representations:
+    human: AAMI TIR107:2026
+    urn: urn:aami:107:2026:series.TIR:standard
+  style: v3
+- id: aami.standard.0011
+  identifier:
+    _type: pubid:aami:standard
+    number: 124-2
+    series: TIR
+    year: '2026'
+  representations:
+    human: AAMI TIR124-2:2026
+    urn: urn:aami:124-2:2026:series.TIR:standard
+  style: v3
+- id: aami.standard.0012
+  identifier:
+    _type: pubid:aami:standard
+    number: '17'
+    series: TIR
+    year: '2017'
+    reaffirmation: '2023'
+  representations:
+    human: AAMI TIR17:2017 (2023)
+    urn: urn:aami:17:2017:series.TIR:reaff.2023:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: AAMI TIR17:2017/(R)2023
+    style: v3
+- id: aami.standard.0013
+  identifier:
+    _type: pubid:aami:standard
+    number: '23'
+    series: TIR
+    year: '1999'
+    reaffirmation: '2019'
+  representations:
+    human: AAMI TIR23:1999 (2019)
+    urn: urn:aami:23:1999:series.TIR:reaff.2019:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: AAMI TIR23:1999 (R)2019
+    style: v3
+- id: aami.standard.0014
+  identifier:
+    _type: pubid:aami:standard
+    number: '24'
+    series: TIR
+    year: '1999'
+    reaffirmation: '2025'
+  representations:
+    human: AAMI TIR24:1999 (2025)
+    urn: urn:aami:24:1999:series.TIR:reaff.2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: AAMI TIR24:1999(R)2025
+    style: v3
+- id: aami.standard.0015
+  identifier:
+    _type: pubid:aami:standard
+    number: '30'
+    series: TIR
+    year: '2011'
+    reaffirmation: '2016'
+  representations:
+    human: AAMI TIR30:2011 (2016)
+    urn: urn:aami:30:2011:series.TIR:reaff.2016:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: AAMI TIR30:2011 (R2016)
+    style: v3
+- id: aami.standard.0016
+  identifier:
+    _type: pubid:aami:standard
+    number: '30'
+    series: TIR
+    year: '2011'
+    reaffirmation: '2016'
+    historical: HISTORICAL
+  representations:
+    human: AAMI TIR30:2011 (2016) [HISTORICAL]
+    urn: urn:aami:30:2011:series.TIR:reaff.2016:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: AAMI TIR30:2011/(R)2016 [HISTORICAL]
+    style: v3
+- id: aami.standard.0017
+  identifier:
+    _type: pubid:aami:standard
+    number: '34971'
+    series: TIR
+    year: '2023'
+  representations:
+    human: AAMI TIR34971:2023
+    urn: urn:aami:34971:2023:series.TIR:standard
+  style: v3
+- id: aami.standard.0018
+  identifier:
+    _type: pubid:aami:standard
+    number: '41'
+    series: TIR
+    year: '2011'
+    reaffirmation: '2020'
+  representations:
+    human: AAMI TIR41:2011 (2020)
+    urn: urn:aami:41:2011:series.TIR:reaff.2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: AAMI TIR41:2011/(R)2020
+    style: v3
+- id: aami.standard.0019
+  identifier:
+    _type: pubid:aami:standard
+    number: '52'
+    series: TIR
+    year: '2014'
+    reaffirmation: '2022'
+  representations:
+    human: AAMI TIR52:2014 (2022)
+    urn: urn:aami:52:2014:series.TIR:reaff.2022:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: AAMI TIR52:2014/(R)2022
+    style: v3
+- id: aami.standard.0020
+  identifier:
+    _type: pubid:aami:standard
+    number: '74'
+    series: TIR
+    year: '2016'
+    reaffirmation: '2021'
+  representations:
+    human: AAMI TIR74:2016 (2021)
+    urn: urn:aami:74:2016:series.TIR:reaff.2021:standard
+  style: v3
+- id: aami.standard.0021
+  identifier:
+    _type: pubid:aami:standard
+    number: '97'
+    series: TIR
+    year: '2019'
+    reaffirmation: '2023'
+  representations:
+    human: AAMI TIR97:2019 (2023)
+    urn: urn:aami:97:2019:series.TIR:reaff.2023:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: AAMI TIR97:2019 R(2023)
+    style: v3
+- id: aami.standard.0022
+  identifier:
+    _type: pubid:aami:standard
+    number: 62366-2
+    copublishers:
+    - body: IEC
+    series: TIR
+    year: '2016'
+  representations:
+    human: AAMI/IEC TIR62366-2:2016
+    urn: urn:aami:62366-2:2016:series.TIR:copub.iec:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: 'AAMI/IEC TIR62366-2: 2016'
+    style: v3
+- id: aami.standard.0023
+  identifier:
+    _type: pubid:aami:standard
+    number: 80001-2-4
+    copublishers:
+    - body: IEC
+    series: TIR
+    year: '2012'
+  representations:
+    human: AAMI/IEC TIR80001-2-4:2012
+    urn: urn:aami:80001-2-4:2012:series.TIR:copub.iec:standard
+  style: v3
+- id: aami.standard.0024
+  identifier:
+    _type: pubid:aami:standard
+    number: 80001-2-7
+    copublishers:
+    - body: IEC
+    series: TIR
+    year: '2014'
+  representations:
+    human: AAMI/IEC TIR80001-2-7:2014
+    urn: urn:aami:80001-2-7:2014:series.TIR:copub.iec:standard
+  style: v3
+- id: aami.standard.0025
+  identifier:
+    _type: pubid:aami:standard
+    number: 80002-1
+    copublishers:
+    - body: IEC
+    series: TIR
+    year: '2009'
+  representations:
+    human: AAMI/IEC TIR80002-1:2009
+    urn: urn:aami:80002-1:2009:series.TIR:copub.iec:standard
+  style: v3
+- id: aami.standard.0026
+  identifier:
+    _type: pubid:aami:standard
+    number: '10974'
+    copublishers:
+    - body: ISO
+    series: TIR
+    year: '2018'
+  representations:
+    human: AAMI/ISO TIR10974:2018
+    urn: urn:aami:10974:2018:series.TIR:copub.iso:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: AAMI/ISO TIR 10974:2018
+    style: v3
+- id: aami.standard.0027
+  identifier:
+    _type: pubid:aami:standard
+    number: 10993-19
+    copublishers:
+    - body: ISO
+    series: TIR
+    year: '2006'
+  representations:
+    human: AAMI/ISO TIR10993-19:2006
+    urn: urn:aami:10993-19:2006:series.TIR:copub.iso:standard
+  style: v3
+- id: aami.standard.0028
+  identifier:
+    _type: pubid:aami:standard
+    number: 10993-20
+    copublishers:
+    - body: ISO
+    series: TIR
+    year: '2006'
+    reaffirmation: '2021'
+  representations:
+    human: AAMI/ISO TIR10993-20:2006 (2021)
+    urn: urn:aami:10993-20:2006:series.TIR:reaff.2021:copub.iso:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: AAMI/ISO TIR10993-20:2006/(R)2021
+    style: v3
+- id: aami.standard.0029
+  identifier:
+    _type: pubid:aami:standard
+    number: 17665-2
+    copublishers:
+    - body: ISO
+    series: TIR
+    year: '2009'
+    reaffirmation: '2016'
+  representations:
+    human: AAMI/ISO TIR17665-2:2009 (2016)
+    urn: urn:aami:17665-2:2009:series.TIR:reaff.2016:copub.iso:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: AAMI/ISO TIR17665-2:2009/(R)2016
+    style: v3
+- id: aami.standard.0030
+  identifier:
+    _type: pubid:aami:standard
+    number: '23810'
+    copublishers:
+    - body: ISO
+    series: TIR
+    year: '2012'
+    reaffirmation: '2015'
+  representations:
+    human: AAMI/ISO TIR23810:2012 (2015)
+    urn: urn:aami:23810:2012:series.TIR:reaff.2015:copub.iso:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: 'AAMI/ISO TIR23810: 2012/(R)2015'
+    style: v3
+- id: aami.standard.0031
+  identifier:
+    _type: pubid:aami:standard
+    number: 80001-2-6
+    copublishers:
+    - body: ISO
+    series: TIR
+    year: '2014'
+  representations:
+    human: AAMI/ISO TIR80001-2-6:2014
+    urn: urn:aami:80001-2-6:2014:series.TIR:copub.iso:standard
+  style: v3
+- id: aami.standard.0032
+  identifier:
+    _type: pubid:aami:standard
+    number: 80002-2
+    copublishers:
+    - body: ISO
+    series: TIR
+    year: '2017'
+  representations:
+    human: AAMI/ISO TIR80002-2:2017
+    urn: urn:aami:80002-2:2017:series.TIR:copub.iso:standard
+  style: v3
+- id: aami.standard.0033
+  identifier:
+    _type: pubid:aami:standard
+    number: '63'
+    copublishers:
+    - body: ISO
+    - body: IEC
+    series: Guide
+    year: '2019'
+  representations:
+    human: AAMI/ISO/IEC Guide63:2019
+    urn: urn:aami:63:2019:series.Guide:copub.iso-iec:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: AAMI/ISO/IEC Guide 63:2019
+    style: v3
+- id: aami.standard.0034
+  identifier:
+    _type: pubid:aami:standard
+    number: '83'
+    series: BE
+    year: '2006'
+    reaffirmation: '2011'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI BE83:2006 (2011)
+    urn: urn:aami:83:2006:series.BE:reaff.2011:standard
+  style: v3
+- id: aami.standard.0035
+  identifier:
+    _type: pubid:aami:standard
+    number: '22'
+    series: BP
+    year: '1994'
+    reaffirmation: '2016'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI BP22:1994 (2016)
+    urn: urn:aami:22:1994:series.BP:reaff.2016:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/AAMI BP22:1994/(R)2016
+    style: v3
+- id: aami.standard.0036
+  identifier:
+    _type: pubid:aami:standard
+    number: '86'
+    series: CI
+    year: '2017'
+    reaffirmation: '2025'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI CI86:2017 (2025)
+    urn: urn:aami:86:2017:series.CI:reaff.2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/AAMI CI86:2017/(R)2025
+    style: v3
+- id: aami.standard.0037
+  identifier:
+    _type: pubid:aami:standard
+    number: '27'
+    series: CN
+    year: '2021'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI CN27:2021
+    urn: urn:aami:27:2021:series.CN:standard
+  style: v3
+- id: aami.standard.0038
+  identifier:
+    _type: pubid:aami:standard
+    number: '57'
+    series: EC
+    year: '2012'
+    reaffirmation: '2020'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI EC57:2012 (2020)
+    urn: urn:aami:57:2012:series.EC:reaff.2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/AAMI EC57:2012/(R)2020
+    style: v3
+- id: aami.standard.0039
+  identifier:
+    _type: pubid:aami:standard
+    number: '110'
+    series: EQ
+    year: '2024'
+    accreditors:
+    - body: ANSI
+    corrigendum: Corrigendum 1
+  representations:
+    human: ANSI/AAMI EQ110:2024 Corrigendum 1
+    urn: urn:aami:110:2024:series.EQ:corrig.corrigendum-1:standard
+  style: v3
+- id: aami.standard.0040
+  identifier:
+    _type: pubid:aami:standard
+    number: 60601-1
+    series: ES
+    year: '2005'
+    reaffirmation: '2012'
+    accreditors:
+    - body: ANSI
+    amendments:
+    - separator: "/"
+      kind: A
+      number: '2'
+      year: '2021'
+  representations:
+    human: ANSI/AAMI ES60601-1:2005 (2012)/A2:2021
+    urn: urn:aami:60601-1:2005:series.ES:reaff.2012:amd.A2:amdyear.2021:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/AAMI ES60601-1:2005/(R)2012/A2:2021
+    style: v3
+- id: aami.standard.0041
+  identifier:
+    _type: pubid:aami:standard
+    number: '75'
+    series: HE
+    year: '2025'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI HE75:2025
+    urn: urn:aami:75:2025:series.HE:standard
+  style: v3
+- id: aami.standard.0042
+  identifier:
+    _type: pubid:aami:standard
+    number: 80601-2-49
+    series: MP
+    year: '2020'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI MP80601-2-49:2020
+    urn: urn:aami:80601-2-49:2020:series.MP:standard
+  style: v3
+- id: aami.standard.0043
+  identifier:
+    _type: pubid:aami:standard
+    number: 80601-2-49
+    series: MP
+    year: '2020'
+    accreditors:
+    - body: ANSI
+    adoption: IEC 80601-2-49:2020, MOD
+  representations:
+    human: ANSI/AAMI MP80601-2-49:2020 (IEC 80601-2-49:2020, MOD)
+    urn: urn:aami:80601-2-49:2020:series.MP:standard
+  style: v3
+- id: aami.standard.0044
+  identifier:
+    _type: pubid:aami:standard
+    number: '70'
+    series: PB
+    year: '2022'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI PB70:2022
+    urn: urn:aami:70:2022:series.PB:standard
+  style: v3
+- id: aami.standard.0045
+  identifier:
+    _type: pubid:aami:standard
+    number: '47'
+    series: RD
+    year: '2020'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI RD47:2020
+    urn: urn:aami:47:2020:series.RD:standard
+  style: v3
+- id: aami.standard.0046
+  identifier:
+    _type: pubid:aami:standard
+    number: 15883-2
+    series: ST
+    year: '2013'
+    reaffirmation: '2023'
+    accreditors:
+    - body: ANSI
+    adoption: ISO 15883-2:2006 MOD
+  representations:
+    human: ANSI/AAMI ST15883-2:2013 (2023) (ISO 15883-2:2006 MOD)
+    urn: urn:aami:15883-2:2013:series.ST:reaff.2023:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/AAMI ST15883-2:2013/(R)2023 (ISO 15883-2:2006 MOD)
+    style: v3
+- id: aami.standard.0047
+  identifier:
+    _type: pubid:aami:standard
+    number: '41'
+    series: ST
+    year: '2008'
+    reaffirmation: '2018'
+    accreditors:
+    - body: ANSI
+    historical: HISTORICAL
+  representations:
+    human: ANSI/AAMI ST41:2008 (2018) [HISTORICAL]
+    urn: urn:aami:41:2008:series.ST:reaff.2018:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/AAMI ST41:2008/(R)2018 [HISTORICAL]
+    style: v3
+- id: aami.standard.0048
+  identifier:
+    _type: pubid:aami:standard
+    number: '72'
+    series: ST
+    year: '2019'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI ST72:2019
+    urn: urn:aami:72:2019:series.ST:standard
+  style: v3
+- id: aami.standard.0049
+  identifier:
+    _type: pubid:aami:standard
+    number: '79'
+    series: ST
+    year: '2017'
+    reaffirmation: '2022'
+    accreditors:
+    - body: ANSI
+    amendments_note: w/ AMDs A1:2020, A2:2020, A3:2020, A4:2020
+  representations:
+    human: ANSI/AAMI ST79:2017 (2022) w/ AMDs A1:2020, A2:2020, A3:2020, A4:2020
+    urn: urn:aami:79:2017:series.ST:reaff.2022:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/AAMI ST79:2017/(R)2022 w/ AMDs A1:2020, A2:2020, A3:2020, A4:2020
+    style: v3
+- id: aami.standard.0050
+  identifier:
+    _type: pubid:aami:standard
+    number: '91'
+    series: ST
+    year: '2021'
+    accreditors:
+    - body: ANSI
+    variant: PRINT
+  representations:
+    human: ANSI/AAMI ST91:2021 (PRINT)
+    urn: urn:aami:91:2021:series.ST:variant.print:standard
+  style: v3
+- id: aami.standard.0051
+  identifier:
+    _type: pubid:aami:standard
+    number: '91'
+    series: SW
+    year: '2018'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI SW91:2018
+    urn: urn:aami:91:2018:series.SW:standard
+  style: v3
+- id: aami.standard.0052
+  identifier:
+    _type: pubid:aami:standard
+    number: 60601-1-8
+    copublishers:
+    - body: IEC
+    year: '2006'
+    accreditors:
+    - body: ANSI
+    amendments:
+    - separator: " & "
+      kind: A
+      number: '1'
+      year: '2013'
+    - separator: " & "
+      kind: A
+      number: '2'
+      year: '2021'
+  representations:
+    human: ANSI/AAMI/IEC 60601-1-8:2006 & A1:2013 & A2:2021
+    urn: urn:aami:60601-1-8:2006:copub.iec:amd.A1,A2:amdyear.2013,2021:standard
+  style: v3
+- id: aami.standard.0053
+  identifier:
+    _type: pubid:aami:standard
+    number: 60601-2-4
+    copublishers:
+    - body: IEC
+    year: '2010'
+    accreditors:
+    - body: ANSI
+    amendments:
+    - separator: "/"
+      kind: A
+      number: '1'
+      year: '2018'
+    variant: Redline Version
+  representations:
+    human: ANSI/AAMI/IEC 60601-2-4:2010/A1:2018 (Redline Version)
+    urn: urn:aami:60601-2-4:2010:copub.iec:amd.A1:amdyear.2018:variant.redline-version:standard
+  style: v3
+- id: aami.standard.0054
+  identifier:
+    _type: pubid:aami:standard
+    number: 60601-2-50
+    copublishers:
+    - body: IEC
+    year: '2009'
+    reaffirmation: '2014'
+    accreditors:
+    - body: ANSI
+    amendments:
+    - separator: " & "
+      kind: A
+      number: '1'
+      year: '2016'
+  representations:
+    human: ANSI/AAMI/IEC 60601-2-50:2009 (2014) & A1:2016
+    urn: urn:aami:60601-2-50:2009:reaff.2014:copub.iec:amd.A1:amdyear.2016:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/AAMI/IEC 60601-2-50:2009/(R)2014 & A1:2016
+    style: v3
+- id: aami.standard.0055
+  identifier:
+    _type: pubid:aami:standard
+    number: '62304'
+    copublishers:
+    - body: IEC
+    year: '2006'
+    accreditors:
+    - body: ANSI
+    amendments:
+    - separator: " & "
+      kind: A
+      number: '1'
+      year: '2016'
+    variant: Consolidated Text
+  representations:
+    human: ANSI/AAMI/IEC 62304:2006 & A1:2016 (Consolidated Text)
+    urn: urn:aami:62304:2006:copub.iec:amd.A1:amdyear.2016:variant.consolidated-text:standard
+  style: v3
+- id: aami.standard.0056
+  identifier:
+    _type: pubid:aami:standard
+    number: 62366-1
+    copublishers:
+    - body: IEC
+    year: '2015'
+    reaffirmation: '2021'
+    accreditors:
+    - body: ANSI
+    amendments:
+    - separator: "+"
+      kind: AMD
+      number: '1'
+      year: '2020'
+  representations:
+    human: ANSI/AAMI/IEC 62366-1:2015 (2021)+AMD1:2020
+    urn: urn:aami:62366-1:2015:reaff.2021:copub.iec:amd.AMD1:amdyear.2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/AAMI/IEC 62366-1:2015/(R)2021+AMD1:2020
+    style: v3
+- id: aami.standard.0057
+  identifier:
+    _type: pubid:aami:standard
+    number: 80601-2-58
+    copublishers:
+    - body: IEC
+    year: '2014'
+    accreditors:
+    - body: ANSI
+    amendments:
+    - separator: "/"
+      kind: A
+      number: '1'
+      year: '2016'
+    historical: HISTORICAL
+  representations:
+    human: ANSI/AAMI/IEC 80601-2-58:2014/A1:2016 [HISTORICAL]
+    urn: urn:aami:80601-2-58:2014:copub.iec:amd.A1:amdyear.2016:standard
+  style: v3
+- id: aami.standard.0058
+  identifier:
+    _type: pubid:aami:standard
+    number: 60601-1-11
+    copublishers:
+    - body: IEC
+    series: HA
+    year: '2015'
+    accreditors:
+    - body: ANSI
+    amendments:
+    - separator: "/"
+      kind: A
+      number: '1'
+      year: '2021'
+  representations:
+    human: ANSI/AAMI/IEC HA60601-1-11:2015/A1:2021
+    urn: urn:aami:60601-1-11:2015:series.HA:copub.iec:amd.A1:amdyear.2021:standard
+  style: v3
+- id: aami.standard.0059
+  identifier:
+    _type: pubid:aami:standard
+    number: 80001-2-2
+    copublishers:
+    - body: IEC
+    series: TIR
+    year: '2012'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI/IEC TIR80001-2-2:2012
+    urn: urn:aami:80001-2-2:2012:series.TIR:copub.iec:standard
+  style: v3
+- id: aami.standard.0060
+  identifier:
+    _type: pubid:aami:standard
+    number: 80001-2-5
+    copublishers:
+    - body: IEC
+    series: TIR
+    year: '2014'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI/IEC TIR80001-2-5:2014
+    urn: urn:aami:80001-2-5:2014:series.TIR:copub.iec:standard
+  style: v3
+- id: aami.standard.0061
+  identifier:
+    _type: pubid:aami:standard
+    number: 11137-1
+    copublishers:
+    - body: ISO
+    year: '2006'
+    reaffirmation: '2015'
+    accreditors:
+    - body: ANSI
+    amendments:
+    - separator: " & "
+      kind: A
+      number: '1'
+      year: '2013'
+    - separator: " & "
+      kind: A
+      number: '2'
+      year: '2019'
+  representations:
+    human: ANSI/AAMI/ISO 11137-1:2006 (2015) & A1:2013 & A2:2019
+    urn: urn:aami:11137-1:2006:reaff.2015:copub.iso:amd.A1,A2:amdyear.2013,2019:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/AAMI/ISO 11137-1:2006/(R)2015 & A1:2013 & A2:2019
+    style: v3
+- id: aami.standard.0062
+  identifier:
+    _type: pubid:aami:standard
+    number: 11607-1
+    copublishers:
+    - body: ISO
+    year: '2019'
+    accreditors:
+    - body: ANSI
+    amendments:
+    - separator: "/"
+      kind: A
+      number: '1'
+      year: '2023'
+  representations:
+    human: ANSI/AAMI/ISO 11607-1:2019/A1:2023
+    urn: urn:aami:11607-1:2019:copub.iso:amd.A1:amdyear.2023:standard
+  style: v3
+- id: aami.standard.0063
+  identifier:
+    _type: pubid:aami:standard
+    number: 13408-1
+    copublishers:
+    - body: ISO
+    year: '2008'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI/ISO 13408-1:2008
+    urn: urn:aami:13408-1:2008:copub.iso:standard
+  style: v3
+- id: aami.standard.0064
+  identifier:
+    _type: pubid:aami:standard
+    number: 13408-1
+    copublishers:
+    - body: ISO
+    year: '2008'
+    reaffirmation: '2017'
+    accreditors:
+    - body: ANSI
+    amendments:
+    - separator: " & "
+      kind: A
+      number: '1'
+      year: '2013'
+      reaffirmation: '2017'
+  representations:
+    human: ANSI/AAMI/ISO 13408-1:2008 (2017) & A1:2013/(R)2017
+    urn: urn:aami:13408-1:2008:reaff.2017:copub.iso:amd.A1:amdyear.2013:amdreaff.2017:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/AAMI/ISO 13408-1:2008/(R)2017 & A1:2013/(R)2017
+    style: v3
+- id: aami.standard.0065
+  identifier:
+    _type: pubid:aami:standard
+    number: '14117'
+    copublishers:
+    - body: ISO
+    year: '2019'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI/ISO 14117:2019
+    urn: urn:aami:14117:2019:copub.iso:standard
+  style: v3
+- id: aami.standard.0066
+  identifier:
+    _type: pubid:aami:standard
+    number: '27185'
+    copublishers:
+    - body: ISO
+    year: '2012'
+    reaffirmation: '2017'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI/ISO 27185:2012 (2017)
+    urn: urn:aami:27185:2012:reaff.2017:copub.iso:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/AAMI/ISO 27185:2012/(R)2017
+    style: v3
+- id: aami.standard.0067
+  identifier:
+    _type: pubid:aami:standard
+    number: 5840-1
+    copublishers:
+    - body: ISO
+    year: '2015'
+    accreditors:
+    - body: ANSI
+    historical: HISTORICAL
+  representations:
+    human: ANSI/AAMI/ISO 5840-1:2015 [HISTORICAL]
+    urn: urn:aami:5840-1:2015:copub.iso:standard
+  style: v3
+- id: aami.standard.0068
+  identifier:
+    _type: pubid:aami:standard
+    number: 80369-3
+    copublishers:
+    - body: ISO
+    year: '2016'
+    accreditors:
+    - body: ANSI
+    amendments:
+    - separator: "/"
+      kind: A
+      number: '1'
+      year: '2019'
+  representations:
+    human: ANSI/AAMI/ISO 80369-3:2016/A1:2019
+    urn: urn:aami:80369-3:2016:copub.iso:amd.A1:amdyear.2019:standard
+  style: v3
+- id: aami.standard.0069
+  identifier:
+    _type: pubid:aami:standard
+    number: '2800-1-3'
+    copublishers:
+    - body: UL
+    year: '2022'
+    accreditors:
+    - body: ANSI
+  representations:
+    human: ANSI/AAMI/UL 2800-1-3:2022
+    urn: urn:aami:2800-1-3:2022:copub.ul:standard
+  style: v3

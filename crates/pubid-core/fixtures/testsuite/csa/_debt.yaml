@@ -554,37 +554,37 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''ISO/IEC'', ''ISO'', ''IEC'', ''CEI/IEC'', ''CISPR'', '' '']
-    at line 1 char 4.'
+    expected one of [''ISO/IEC'', ''ISO'', ''IEC'', ''CEI/IEC'', ''CISPR'', '' '',
+    ''-''] at line 1 char 4.'
 - id: csa.debt.ae90ab763360
   input: CSA/ANSI LNG 3.10:22
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''ISO/IEC'', ''ISO'', ''IEC'', ''CEI/IEC'', ''CISPR'', '' '']
-    at line 1 char 4.'
+    expected one of [''ISO/IEC'', ''ISO'', ''IEC'', ''CEI/IEC'', ''CISPR'', '' '',
+    ''-''] at line 1 char 4.'
 - id: csa.debt.478a432c4cdb
   input: CSA/ANSI PRD 1:20
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''ISO/IEC'', ''ISO'', ''IEC'', ''CEI/IEC'', ''CISPR'', '' '']
-    at line 1 char 4.'
+    expected one of [''ISO/IEC'', ''ISO'', ''IEC'', ''CEI/IEC'', ''CISPR'', '' '',
+    ''-''] at line 1 char 4.'
 - id: csa.debt.ab8abdf52446
   input: CSA/ANSI Z83.11:25/CSA 1.8:25
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''ISO/IEC'', ''ISO'', ''IEC'', ''CEI/IEC'', ''CISPR'', '' '']
-    at line 1 char 4.'
+    expected one of [''ISO/IEC'', ''ISO'', ''IEC'', ''CEI/IEC'', ''CISPR'', '' '',
+    ''-''] at line 1 char 4.'
 - id: csa.debt.c92d706e6e68
   input: CSA/ANSI 3.21:19 (R2024)
   expect:
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''ISO/IEC'', ''ISO'', ''IEC'', ''CEI/IEC'', ''CISPR'', '' '']
-    at line 1 char 4.'
+    expected one of [''ISO/IEC'', ''ISO'', ''IEC'', ''CEI/IEC'', ''CISPR'', '' '',
+    ''-''] at line 1 char 4.'

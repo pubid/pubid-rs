@@ -1,5 +1,5 @@
 ---
-- id: astm.technical_report.0237
+- id: astm.technical_report.0306
   identifier:
     _type: pubid:astm:technical-report
     number: '52905'
@@ -9,7 +9,7 @@
     human: ISO/ASTMTR52905-EB
     urn: urn:iso/astm:std:52905
   style: v3
-- id: astm.technical_report.0238
+- id: astm.technical_report.0307
   identifier:
     _type: pubid:astm:technical-report
     number: '52906'
@@ -19,7 +19,7 @@
     human: ISO/ASTMTR52906-EB
     urn: urn:iso/astm:std:52906
   style: v3
-- id: astm.technical_report.0239
+- id: astm.technical_report.0308
   identifier:
     _type: pubid:astm:technical-report
     number: '52912'
@@ -29,7 +29,7 @@
     human: ISO/ASTMTR52912-EB
     urn: urn:iso/astm:std:52912
   style: v3
-- id: astm.technical_report.0240
+- id: astm.technical_report.0309
   identifier:
     _type: pubid:astm:technical-report
     number: '52913'
@@ -39,7 +39,7 @@
     human: ISO/ASTMTR52913-EB
     urn: urn:iso/astm:std:52913
   style: v3
-- id: astm.technical_report.0241
+- id: astm.technical_report.0310
   identifier:
     _type: pubid:astm:technical-report
     number: '52916'
@@ -52,7 +52,7 @@
   non_normalized_aliases:
   - spelling: 'ISO/ASTMTR52916-EB # or parse using ISO: ISO/ASTM TR 52916'
     style: v3
-- id: astm.technical_report.0242
+- id: astm.technical_report.0311
   identifier:
     _type: pubid:astm:technical-report
     number: '52917'
@@ -62,7 +62,7 @@
     human: ISO/ASTMTR52917-EB
     urn: urn:iso/astm:std:52917
   style: v3
-- id: astm.technical_report.0243
+- id: astm.technical_report.0312
   identifier:
     _type: pubid:astm:technical-report
     number: '52952'
@@ -72,7 +72,7 @@
     human: ISO/ASTMTR52952-EB
     urn: urn:iso/astm:std:52952
   style: v3
-- id: astm.technical_report.0244
+- id: astm.technical_report.0316
   identifier:
     _type: pubid:astm:technical-report
     number: '1'
@@ -84,7 +84,7 @@
   non_normalized_aliases:
   - spelling: ASTM TR1-EB
     style: v3
-- id: astm.technical_report.0245
+- id: astm.technical_report.0317
   identifier:
     _type: pubid:astm:technical-report
     number: '2'
@@ -96,7 +96,7 @@
   non_normalized_aliases:
   - spelling: ASTM TR2-EB
     style: v3
-- id: astm.technical_report.0246
+- id: astm.technical_report.0318
   identifier:
     _type: pubid:astm:technical-report
     number: '3'
@@ -108,7 +108,7 @@
   non_normalized_aliases:
   - spelling: ASTM TR3-EB
     style: v3
-- id: astm.technical_report.0247
+- id: astm.technical_report.0319
   identifier:
     _type: pubid:astm:technical-report
     number: '4'
@@ -120,7 +120,7 @@
   non_normalized_aliases:
   - spelling: ASTM TR4-EB
     style: v3
-- id: astm.technical_report.0248
+- id: astm.technical_report.0320
   identifier:
     _type: pubid:astm:technical-report
     number: '5'

@@ -1,5 +1,5 @@
 ---
-- id: csa.csa_adopted.0628
+- id: csa.csa_adopted.0630
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -12,7 +12,7 @@
   representations:
     human: CSA ISO/IEC 8824-1:22
   style: v3
-- id: csa.csa_adopted.0629
+- id: csa.csa_adopted.0631
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -25,7 +25,7 @@
   representations:
     human: CSA ISO/IEC 8824-2:22
   style: v3
-- id: csa.csa_adopted.0630
+- id: csa.csa_adopted.0632
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -38,7 +38,7 @@
   representations:
     human: CSA ISO/IEC 8824-3:22
   style: v3
-- id: csa.csa_adopted.0631
+- id: csa.csa_adopted.0633
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -51,7 +51,7 @@
   representations:
     human: CSA ISO/IEC 8824-4:22
   style: v3
-- id: csa.csa_adopted.0632
+- id: csa.csa_adopted.0634
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -64,7 +64,7 @@
   representations:
     human: CSA ISO/IEC 8825-1:22
   style: v3
-- id: csa.csa_adopted.0633
+- id: csa.csa_adopted.0635
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -77,7 +77,7 @@
   representations:
     human: CSA ISO/IEC 8825-2:22
   style: v3
-- id: csa.csa_adopted.0634
+- id: csa.csa_adopted.0636
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -90,7 +90,7 @@
   representations:
     human: CSA ISO/IEC 8825-3:22
   style: v3
-- id: csa.csa_adopted.0635
+- id: csa.csa_adopted.0637
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -103,7 +103,7 @@
   representations:
     human: CSA ISO/IEC 8825-4:22
   style: v3
-- id: csa.csa_adopted.0636
+- id: csa.csa_adopted.0638
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -116,7 +116,7 @@
   representations:
     human: CSA ISO/IEC 8825-5:22
   style: v3
-- id: csa.csa_adopted.0637
+- id: csa.csa_adopted.0639
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -129,7 +129,7 @@
   representations:
     human: CSA ISO/IEC 8825-6:22
   style: v3
-- id: csa.csa_adopted.0638
+- id: csa.csa_adopted.0640
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -142,7 +142,7 @@
   representations:
     human: CSA ISO/IEC 8825-7:22
   style: v3
-- id: csa.csa_adopted.0639
+- id: csa.csa_adopted.0641
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -155,7 +155,7 @@
   representations:
     human: CSA ISO/IEC 8825-8:22
   style: v3
-- id: csa.csa_adopted.0640
+- id: csa.csa_adopted.0642
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -169,7 +169,7 @@
   representations:
     human: CSA ISO/IEC 8859-16:02 (R2021)
   style: v3
-- id: csa.csa_adopted.0641
+- id: csa.csa_adopted.0643
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -182,7 +182,7 @@
   representations:
     human: CSA ISO/IEC 9075-15:20
   style: v3
-- id: csa.csa_adopted.0642
+- id: csa.csa_adopted.0644
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -196,7 +196,7 @@
   representations:
     human: CSA ISO/IEC 9314-20:04 (R2024)
   style: v3
-- id: csa.csa_adopted.0643
+- id: csa.csa_adopted.0645
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -210,7 +210,7 @@
   representations:
     human: CSA ISO/IEC 9314-21:04 (R2024)
   style: v3
-- id: csa.csa_adopted.0644
+- id: csa.csa_adopted.0646
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -224,7 +224,7 @@
   representations:
     human: CSA ISO/IEC 9314-26:04 (R2024)
   style: v3
-- id: csa.csa_adopted.0645
+- id: csa.csa_adopted.0647
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -238,7 +238,7 @@
   representations:
     human: CSA ISO/IEC 9314-4:02 (R2020)
   style: v3
-- id: csa.csa_adopted.0646
+- id: csa.csa_adopted.0648
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -252,7 +252,7 @@
   representations:
     human: CSA ISO/IEC 9314-5:96 (R2024)
   style: v3
-- id: csa.csa_adopted.0647
+- id: csa.csa_adopted.0649
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -265,7 +265,7 @@
   representations:
     human: CSA ISO/IEC 9316:97 (R2020)
   style: v3
-- id: csa.csa_adopted.0648
+- id: csa.csa_adopted.0650
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -278,7 +278,7 @@
   representations:
     human: CSA ISO/IEC 9496:04 (R2024)
   style: v3
-- id: csa.csa_adopted.0649
+- id: csa.csa_adopted.0651
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -291,7 +291,7 @@
   representations:
     human: CSA ISO/IEC 9594-11:21
   style: v3
-- id: csa.csa_adopted.0650
+- id: csa.csa_adopted.0652
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -304,7 +304,7 @@
   representations:
     human: CSA ISO/IEC 9594-1:21
   style: v3
-- id: csa.csa_adopted.0651
+- id: csa.csa_adopted.0653
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -317,7 +317,7 @@
   representations:
     human: CSA ISO/IEC 9594-2:21
   style: v3
-- id: csa.csa_adopted.0652
+- id: csa.csa_adopted.0654
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -345,7 +345,7 @@
   representations:
     human: CSA ISO/IEC 9594-2:21/A1:22
   style: v3
-- id: csa.csa_adopted.0653
+- id: csa.csa_adopted.0655
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -358,7 +358,7 @@
   representations:
     human: CSA ISO/IEC 9594-3:21
   style: v3
-- id: csa.csa_adopted.0654
+- id: csa.csa_adopted.0656
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -371,7 +371,7 @@
   representations:
     human: CSA ISO/IEC 9594-4:21
   style: v3
-- id: csa.csa_adopted.0655
+- id: csa.csa_adopted.0657
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -384,7 +384,7 @@
   representations:
     human: CSA ISO/IEC 9594-5:21
   style: v3
-- id: csa.csa_adopted.0656
+- id: csa.csa_adopted.0658
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -397,7 +397,7 @@
   representations:
     human: CSA ISO/IEC 9594-6:21
   style: v3
-- id: csa.csa_adopted.0657
+- id: csa.csa_adopted.0659
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -410,7 +410,7 @@
   representations:
     human: CSA ISO/IEC 9594-7:21
   style: v3
-- id: csa.csa_adopted.0658
+- id: csa.csa_adopted.0660
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -423,7 +423,7 @@
   representations:
     human: CSA ISO/IEC 9594-8:21
   style: v3
-- id: csa.csa_adopted.0659
+- id: csa.csa_adopted.0661
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -436,7 +436,7 @@
   representations:
     human: CSA ISO/IEC 9594-9:21
   style: v3
-- id: csa.csa_adopted.0660
+- id: csa.csa_adopted.0662
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -450,7 +450,7 @@
   representations:
     human: CSA ISO/IEC 9797-1:12 (R2021)
   style: v3
-- id: csa.csa_adopted.0661
+- id: csa.csa_adopted.0663
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -482,7 +482,7 @@
   non_normalized_aliases:
   - spelling: CSA ISO/IEC 9797-1:12 (R2021)/A1:25
     style: v3
-- id: csa.csa_adopted.0662
+- id: csa.csa_adopted.0664
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -495,7 +495,7 @@
   representations:
     human: CSA ISO/IEC 9797-2:22
   style: v3
-- id: csa.csa_adopted.0663
+- id: csa.csa_adopted.0665
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -508,7 +508,7 @@
   representations:
     human: CSA ISO/IEC 9797-3:21
   style: v3
-- id: csa.csa_adopted.0664
+- id: csa.csa_adopted.0666
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -522,7 +522,7 @@
   representations:
     human: CSA ISO/IEC 9798-1:12 (R2021)
   style: v3
-- id: csa.csa_adopted.0665
+- id: csa.csa_adopted.0667
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -535,7 +535,7 @@
   representations:
     human: CSA ISO/IEC 9798-2:20
   style: v3
-- id: csa.csa_adopted.0666
+- id: csa.csa_adopted.0668
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -548,7 +548,7 @@
   representations:
     human: CSA ISO/IEC 9798-3:20
   style: v3
-- id: csa.csa_adopted.0667
+- id: csa.csa_adopted.0669
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -562,7 +562,7 @@
   representations:
     human: CSA ISO/IEC 9798-5:10 (R2020)
   style: v3
-- id: csa.csa_adopted.0668
+- id: csa.csa_adopted.0670
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -576,7 +576,7 @@
   representations:
     human: CSA ISO/IEC 9798-6:12 (R2021)
   style: v3
-- id: csa.csa_adopted.0669
+- id: csa.csa_adopted.0671
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -588,7 +588,7 @@
   representations:
     human: CSA ISO/IEC 9899:19
   style: v3
-- id: csa.csa_adopted.0670
+- id: csa.csa_adopted.0672
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -601,7 +601,7 @@
   representations:
     human: CSA ISO/IEC 9973:15 (R2019)
   style: v3
-- id: csa.csa_adopted.0671
+- id: csa.csa_adopted.0673
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -615,7 +615,7 @@
   representations:
     human: CSA ISO/IEC 9995-1:10 (R2020)
   style: v3
-- id: csa.csa_adopted.0672
+- id: csa.csa_adopted.0674
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -629,7 +629,7 @@
   representations:
     human: CSA ISO/IEC 9995-2:10 (R2020)
   style: v3
-- id: csa.csa_adopted.0673
+- id: csa.csa_adopted.0675
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -643,7 +643,7 @@
   representations:
     human: CSA ISO/IEC 9995-2A:10 (R2020)
   style: v3
-- id: csa.csa_adopted.0674
+- id: csa.csa_adopted.0676
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -657,7 +657,7 @@
   representations:
     human: CSA ISO/IEC 9995-4:10 (R2020)
   style: v3
-- id: csa.csa_adopted.0675
+- id: csa.csa_adopted.0677
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -671,7 +671,7 @@
   representations:
     human: CSA ISO/IEC 9995-5:10 (R2020)
   style: v3
-- id: csa.csa_adopted.0676
+- id: csa.csa_adopted.0678
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -685,7 +685,7 @@
   representations:
     human: CSA ISO/IEC 9995-7:10 (R2020)
   style: v3
-- id: csa.csa_adopted.0677
+- id: csa.csa_adopted.0679
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -699,7 +699,7 @@
   representations:
     human: CSA ISO/IEC 9995-7A:10 (R2020)
   style: v3
-- id: csa.csa_adopted.0678
+- id: csa.csa_adopted.0680
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -713,7 +713,7 @@
   representations:
     human: CSA ISO/IEC 9995-8:10 (R2020)
   style: v3
-- id: csa.csa_adopted.0679
+- id: csa.csa_adopted.0681
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -726,7 +726,7 @@
   representations:
     human: CSA ISO/IEC TR 10032:04 (R2024)
   style: v3
-- id: csa.csa_adopted.0680
+- id: csa.csa_adopted.0682
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -739,7 +739,7 @@
   representations:
     human: CSA ISO/IEC TR 11179-2:20
   style: v3
-- id: csa.csa_adopted.0681
+- id: csa.csa_adopted.0683
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -753,7 +753,7 @@
   representations:
     human: CSA ISO/IEC TR 11801-9905:19 (R2024)
   style: v3
-- id: csa.csa_adopted.0682
+- id: csa.csa_adopted.0684
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -766,7 +766,7 @@
   representations:
     human: CSA ISO/IEC TR 11801-9906:20
   style: v3
-- id: csa.csa_adopted.0683
+- id: csa.csa_adopted.0685
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -779,7 +779,7 @@
   representations:
     human: CSA ISO/IEC TR 11801-9907:20
   style: v3
-- id: csa.csa_adopted.0684
+- id: csa.csa_adopted.0686
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -793,7 +793,7 @@
   representations:
     human: CSA ISO/IEC TR 12785-3:15 (R2019)
   style: v3
-- id: csa.csa_adopted.0685
+- id: csa.csa_adopted.0687
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -807,7 +807,7 @@
   representations:
     human: CSA ISO/IEC TR 14143-5:05 (R2020)
   style: v3
-- id: csa.csa_adopted.0686
+- id: csa.csa_adopted.0688
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -821,7 +821,7 @@
   representations:
     human: CSA ISO/IEC TR 14496-7:05 (R2020)
   style: v3
-- id: csa.csa_adopted.0687
+- id: csa.csa_adopted.0689
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -835,7 +835,7 @@
   representations:
     human: CSA ISO/IEC TR 14496-9:09 (R2024)
   style: v3
-- id: csa.csa_adopted.0688
+- id: csa.csa_adopted.0690
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -849,7 +849,7 @@
   representations:
     human: CSA ISO/IEC TR 15067-3:12 (R2021)
   style: v3
-- id: csa.csa_adopted.0689
+- id: csa.csa_adopted.0691
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -863,7 +863,7 @@
   representations:
     human: CSA ISO/IEC TR 15443-1:15 (R2024)
   style: v3
-- id: csa.csa_adopted.0690
+- id: csa.csa_adopted.0692
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -877,7 +877,7 @@
   representations:
     human: CSA ISO/IEC TR 15443-2:15 (R2024)
   style: v3
-- id: csa.csa_adopted.0691
+- id: csa.csa_adopted.0693
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -889,7 +889,7 @@
   representations:
     human: CSA ISO/IEC TR 15446:20
   style: v3
-- id: csa.csa_adopted.0692
+- id: csa.csa_adopted.0694
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -902,7 +902,7 @@
   representations:
     human: CSA ISO/IEC TR 15942:04 (R2024)
   style: v3
-- id: csa.csa_adopted.0693
+- id: csa.csa_adopted.0695
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -915,7 +915,7 @@
   representations:
     human: CSA ISO/IEC TR 15944-14:21
   style: v3
-- id: csa.csa_adopted.0694
+- id: csa.csa_adopted.0696
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -929,7 +929,7 @@
   representations:
     human: CSA ISO/IEC TR 15944-6:16 (R2021)
   style: v3
-- id: csa.csa_adopted.0695
+- id: csa.csa_adopted.0697
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -942,7 +942,7 @@
   representations:
     human: CSA ISO/IEC TR 18001:05 (R2020)
   style: v3
-- id: csa.csa_adopted.0696
+- id: csa.csa_adopted.0698
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -955,7 +955,7 @@
   representations:
     human: CSA ISO/IEC TR 18015:12 (R2021)
   style: v3
-- id: csa.csa_adopted.0697
+- id: csa.csa_adopted.0699
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -968,7 +968,7 @@
   representations:
     human: CSA ISO/IEC TR 18016:04 (R2024)
   style: v3
-- id: csa.csa_adopted.0698
+- id: csa.csa_adopted.0700
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -981,7 +981,7 @@
   representations:
     human: CSA ISO/IEC TR 18037:09 (R2024)
   style: v3
-- id: csa.csa_adopted.0699
+- id: csa.csa_adopted.0701
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -995,7 +995,7 @@
   representations:
     human: CSA ISO/IEC TR 18047-4:05 (R2020)
   style: v3
-- id: csa.csa_adopted.0700
+- id: csa.csa_adopted.0702
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1009,7 +1009,7 @@
   representations:
     human: CSA ISO/IEC TR 18047-7:12 (R2021)
   style: v3
-- id: csa.csa_adopted.0701
+- id: csa.csa_adopted.0703
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1022,7 +1022,7 @@
   representations:
     human: CSA ISO/IEC TR 18053:04 (R2024)
   style: v3
-- id: csa.csa_adopted.0702
+- id: csa.csa_adopted.0704
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1035,7 +1035,7 @@
   representations:
     human: CSA ISO/IEC TR 18057:04 (R2024)
   style: v3
-- id: csa.csa_adopted.0703
+- id: csa.csa_adopted.0705
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1048,7 +1048,7 @@
   representations:
     human: CSA ISO/IEC TR 19583-1:20
   style: v3
-- id: csa.csa_adopted.0704
+- id: csa.csa_adopted.0706
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1061,7 +1061,7 @@
   representations:
     human: CSA ISO/IEC TR 19583-22:20
   style: v3
-- id: csa.csa_adopted.0705
+- id: csa.csa_adopted.0707
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1074,7 +1074,7 @@
   representations:
     human: CSA ISO/IEC TR 19755:12 (R2021)
   style: v3
-- id: csa.csa_adopted.0706
+- id: csa.csa_adopted.0708
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1087,7 +1087,7 @@
   representations:
     human: CSA ISO/IEC TR 19758:04 (R2024)
   style: v3
-- id: csa.csa_adopted.0707
+- id: csa.csa_adopted.0709
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1114,7 +1114,7 @@
   representations:
     human: CSA ISO/IEC TR 19758:04/A1:06 (R2024)
   style: v3
-- id: csa.csa_adopted.0708
+- id: csa.csa_adopted.0710
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1141,7 +1141,7 @@
   representations:
     human: CSA ISO/IEC TR 19758:04/A2:06 (R2024)
   style: v3
-- id: csa.csa_adopted.0709
+- id: csa.csa_adopted.0711
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1168,7 +1168,7 @@
   representations:
     human: CSA ISO/IEC TR 19758:04/A3:06 (R2024)
   style: v3
-- id: csa.csa_adopted.0710
+- id: csa.csa_adopted.0712
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1181,7 +1181,7 @@
   representations:
     human: CSA ISO/IEC TR 19764:14 (R2024)
   style: v3
-- id: csa.csa_adopted.0711
+- id: csa.csa_adopted.0713
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1194,7 +1194,7 @@
   representations:
     human: CSA ISO/IEC TR 19782:14 (R2024)
   style: v3
-- id: csa.csa_adopted.0712
+- id: csa.csa_adopted.0714
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1208,7 +1208,7 @@
   representations:
     human: CSA ISO/IEC TR 20000-5:15 (R2019)
   style: v3
-- id: csa.csa_adopted.0713
+- id: csa.csa_adopted.0715
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1221,7 +1221,7 @@
   representations:
     human: CSA ISO/IEC TR 20000-7:20
   style: v3
-- id: csa.csa_adopted.0714
+- id: csa.csa_adopted.0716
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1234,7 +1234,7 @@
   representations:
     human: CSA ISO/IEC TR 20017:14 (R2024)
   style: v3
-- id: csa.csa_adopted.0715
+- id: csa.csa_adopted.0717
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1246,7 +1246,7 @@
   representations:
     human: CSA ISO/IEC TR 20821:20
   style: v3
-- id: csa.csa_adopted.0716
+- id: csa.csa_adopted.0718
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1260,7 +1260,7 @@
   representations:
     human: CSA ISO/IEC TR 20943-1:04 (R2024)
   style: v3
-- id: csa.csa_adopted.0717
+- id: csa.csa_adopted.0719
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1274,7 +1274,7 @@
   representations:
     human: CSA ISO/IEC TR 20943-3:06 (R2021)
   style: v3
-- id: csa.csa_adopted.0718
+- id: csa.csa_adopted.0720
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1288,7 +1288,7 @@
   representations:
     human: CSA ISO/IEC TR 21000-1:05 (R2020)
   style: v3
-- id: csa.csa_adopted.0719
+- id: csa.csa_adopted.0721
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1300,7 +1300,7 @@
   representations:
     human: CSA ISO/IEC TR 22678:20
   style: v3
-- id: csa.csa_adopted.0720
+- id: csa.csa_adopted.0722
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1312,7 +1312,7 @@
   representations:
     human: CSA ISO/IEC TR 23050:20
   style: v3
-- id: csa.csa_adopted.0721
+- id: csa.csa_adopted.0723
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1324,7 +1324,7 @@
   representations:
     human: CSA ISO/IEC TR 23186:20
   style: v3
-- id: csa.csa_adopted.0722
+- id: csa.csa_adopted.0724
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1336,7 +1336,7 @@
   representations:
     human: CSA ISO/IEC TR 23188:20
   style: v3
-- id: csa.csa_adopted.0723
+- id: csa.csa_adopted.0725
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1348,7 +1348,7 @@
   representations:
     human: CSA ISO/IEC TR 23843:21
   style: v3
-- id: csa.csa_adopted.0724
+- id: csa.csa_adopted.0726
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1361,7 +1361,7 @@
   representations:
     human: CSA ISO/IEC TR 24704:06 (R2021)
   style: v3
-- id: csa.csa_adopted.0725
+- id: csa.csa_adopted.0727
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1374,7 +1374,7 @@
   representations:
     human: CSA ISO/IEC TR 24710:14 (R2019)
   style: v3
-- id: csa.csa_adopted.0726
+- id: csa.csa_adopted.0728
   identifier:
     _type: pubid:csa:csa-adopted
     base:
@@ -1387,7 +1387,7 @@
   representations:
     human: CSA ISO/IEC TR 24716:12 (R2021)
   style: v3
-- id: csa.csa_adopted.0727
+- id: csa.csa_adopted.0729
   identifier:
     _type: pubid:csa:csa-adopted
     base:

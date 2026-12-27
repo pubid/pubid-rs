@@ -1,5 +1,5 @@
 ---
-- id: bsi_pfs.published_document.0711
+- id: bsi_pfs.published_document.0718
   identifier:
     _type: pubid:bsi:published-document
     number: '0017'
@@ -29,7 +29,7 @@
     human: PD 0017:2001
     urn: urn:bsi:bs:0017:2001:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0712
+- id: bsi_pfs.published_document.0719
   identifier:
     _type: pubid:bsi:published-document
     number: '2777'
@@ -59,7 +59,7 @@
     human: PD 2777:1977
     urn: urn:bsi:bs:2777:1977:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0713
+- id: bsi_pfs.published_document.0720
   identifier:
     _type: pubid:bsi:published-document
     number: '4845'
@@ -89,7 +89,7 @@
     human: PD 4845:1977
     urn: urn:bsi:bs:4845:1977:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0715
+- id: bsi_pfs.published_document.0722
   identifier:
     _type: pubid:bsi:published-document
     number: '5686'
@@ -119,7 +119,7 @@
     human: PD 5686:1978
     urn: urn:bsi:bs:5686:1978:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0716
+- id: bsi_pfs.published_document.0723
   identifier:
     _type: pubid:bsi:published-document
     number: '572'
@@ -149,7 +149,7 @@
     human: PD 572:1946
     urn: urn:bsi:bs:572:1946:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0717
+- id: bsi_pfs.published_document.0724
   identifier:
     _type: pubid:bsi:published-document
     number: '5730'
@@ -178,7 +178,7 @@
     human: PD 5730
     urn: urn:bsi:bs:5730:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0718
+- id: bsi_pfs.published_document.0725
   identifier:
     _type: pubid:bsi:published-document
     number: '5952'
@@ -208,7 +208,7 @@
     human: PD 5952:1966
     urn: urn:bsi:bs:5952:1966:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0719
+- id: bsi_pfs.published_document.0726
   identifier:
     _type: pubid:bsi:published-document
     number: '6007'
@@ -238,7 +238,7 @@
     human: PD 6007:1967
     urn: urn:bsi:bs:6007:1967:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0720
+- id: bsi_pfs.published_document.0727
   identifier:
     _type: pubid:bsi:published-document
     number: '6112'
@@ -268,7 +268,7 @@
     human: PD 6112:1967
     urn: urn:bsi:bs:6112:1967:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0721
+- id: bsi_pfs.published_document.0728
   identifier:
     _type: pubid:bsi:published-document
     number: '6166'
@@ -297,7 +297,7 @@
     human: PD 6166
     urn: urn:bsi:bs:6166:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0722
+- id: bsi_pfs.published_document.0729
   identifier:
     _type: pubid:bsi:published-document
     number: '6290'
@@ -327,7 +327,7 @@
     human: PD 6290:1967
     urn: urn:bsi:bs:6290:1967:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0723
+- id: bsi_pfs.published_document.0730
   identifier:
     _type: pubid:bsi:published-document
     number: '6423'
@@ -357,7 +357,7 @@
     human: PD 6423:1968
     urn: urn:bsi:bs:6423:1968:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0724
+- id: bsi_pfs.published_document.0731
   identifier:
     _type: pubid:bsi:published-document
     number: '6430'
@@ -387,7 +387,7 @@
     human: PD 6430:1969
     urn: urn:bsi:bs:6430:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0725
+- id: bsi_pfs.published_document.0732
   identifier:
     _type: pubid:bsi:published-document
     number: '6431'
@@ -417,7 +417,7 @@
     human: PD 6431:1969
     urn: urn:bsi:bs:6431:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0726
+- id: bsi_pfs.published_document.0733
   identifier:
     _type: pubid:bsi:published-document
     number: '6432'
@@ -448,7 +448,7 @@
     human: PD 6432-2:1969
     urn: urn:bsi:bs:6432:-2:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0727
+- id: bsi_pfs.published_document.0734
   identifier:
     _type: pubid:bsi:published-document
     number: '6433'
@@ -478,7 +478,7 @@
     human: PD 6433:1969
     urn: urn:bsi:bs:6433:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0728
+- id: bsi_pfs.published_document.0735
   identifier:
     _type: pubid:bsi:published-document
     number: '6434'
@@ -508,7 +508,7 @@
     human: PD 6434:1969
     urn: urn:bsi:bs:6434:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0729
+- id: bsi_pfs.published_document.0736
   identifier:
     _type: pubid:bsi:published-document
     number: '6437'
@@ -538,7 +538,7 @@
     human: PD 6437:1969
     urn: urn:bsi:bs:6437:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0730
+- id: bsi_pfs.published_document.0737
   identifier:
     _type: pubid:bsi:published-document
     number: '6438'
@@ -568,7 +568,7 @@
     human: PD 6438:1969
     urn: urn:bsi:bs:6438:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0731
+- id: bsi_pfs.published_document.0738
   identifier:
     _type: pubid:bsi:published-document
     number: '6439'
@@ -598,7 +598,7 @@
     human: PD 6439:1969
     urn: urn:bsi:bs:6439:1969:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0732
+- id: bsi_pfs.published_document.0739
   identifier:
     _type: pubid:bsi:published-document
     number: '6446'
@@ -628,7 +628,7 @@
     human: PD 6446:1970
     urn: urn:bsi:bs:6446:1970:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0733
+- id: bsi_pfs.published_document.0740
   identifier:
     _type: pubid:bsi:published-document
     number: '6451'
@@ -658,7 +658,7 @@
     human: PD 6451:1970
     urn: urn:bsi:bs:6451:1970:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0734
+- id: bsi_pfs.published_document.0741
   identifier:
     _type: pubid:bsi:published-document
     number: '6453'
@@ -688,7 +688,7 @@
     human: PD 6453:1970
     urn: urn:bsi:bs:6453:1970:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0735
+- id: bsi_pfs.published_document.0742
   identifier:
     _type: pubid:bsi:published-document
     number: '6455'
@@ -718,7 +718,7 @@
     human: PD 6455:1970
     urn: urn:bsi:bs:6455:1970:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0736
+- id: bsi_pfs.published_document.0743
   identifier:
     _type: pubid:bsi:published-document
     number: '6457'
@@ -748,7 +748,7 @@
     human: PD 6457:1970
     urn: urn:bsi:bs:6457:1970:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0737
+- id: bsi_pfs.published_document.0744
   identifier:
     _type: pubid:bsi:published-document
     number: '6459'
@@ -778,7 +778,7 @@
     human: PD 6459:1971
     urn: urn:bsi:bs:6459:1971:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0738
+- id: bsi_pfs.published_document.0745
   identifier:
     _type: pubid:bsi:published-document
     number: '6461'
@@ -809,7 +809,7 @@
     human: PD 6461-2:1980
     urn: urn:bsi:bs:6461:-2:1980:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0739
+- id: bsi_pfs.published_document.0746
   identifier:
     _type: pubid:bsi:published-document
     number: '6462'
@@ -839,7 +839,7 @@
     human: PD 6462:1972
     urn: urn:bsi:bs:6462:1972:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0740
+- id: bsi_pfs.published_document.0747
   identifier:
     _type: pubid:bsi:published-document
     number: '6467'
@@ -869,7 +869,7 @@
     human: PD 6467:1972
     urn: urn:bsi:bs:6467:1972:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0741
+- id: bsi_pfs.published_document.0748
   identifier:
     _type: pubid:bsi:published-document
     number: '6470'
@@ -899,7 +899,7 @@
     human: PD 6470:1981
     urn: urn:bsi:bs:6470:1981:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0742
+- id: bsi_pfs.published_document.0749
   identifier:
     _type: pubid:bsi:published-document
     number: '6472'
@@ -929,7 +929,7 @@
     human: PD 6472:1974
     urn: urn:bsi:bs:6472:1974:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0743
+- id: bsi_pfs.published_document.0750
   identifier:
     _type: pubid:bsi:published-document
     number: '6474'
@@ -959,7 +959,7 @@
     human: PD 6474:1976
     urn: urn:bsi:bs:6474:1976:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0744
+- id: bsi_pfs.published_document.0751
   identifier:
     _type: pubid:bsi:published-document
     number: '6476'
@@ -989,7 +989,7 @@
     human: PD 6476:1976
     urn: urn:bsi:bs:6476:1976:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0745
+- id: bsi_pfs.published_document.0752
   identifier:
     _type: pubid:bsi:published-document
     number: '6481'
@@ -1019,7 +1019,7 @@
     human: PD 6481:1977
     urn: urn:bsi:bs:6481:1977:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0746
+- id: bsi_pfs.published_document.0753
   identifier:
     _type: pubid:bsi:published-document
     number: 6481C
@@ -1049,7 +1049,7 @@
     human: PD 6481C:1977
     urn: urn:bsi:bs:6481C:1977:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0747
+- id: bsi_pfs.published_document.0754
   identifier:
     _type: pubid:bsi:published-document
     number: '6482'
@@ -1079,7 +1079,7 @@
     human: PD 6482:1983
     urn: urn:bsi:bs:6482:1983:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0748
+- id: bsi_pfs.published_document.0755
   identifier:
     _type: pubid:bsi:published-document
     number: '6483'
@@ -1109,7 +1109,7 @@
     human: PD 6483:1978
     urn: urn:bsi:bs:6483:1978:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0749
+- id: bsi_pfs.published_document.0756
   identifier:
     _type: pubid:bsi:published-document
     number: '6484'
@@ -1139,7 +1139,7 @@
     human: PD 6484:1979
     urn: urn:bsi:bs:6484:1979:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0750
+- id: bsi_pfs.published_document.0757
   identifier:
     _type: pubid:bsi:published-document
     number: '6487'
@@ -1169,7 +1169,7 @@
     human: PD 6487:1979
     urn: urn:bsi:bs:6487:1979:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0751
+- id: bsi_pfs.published_document.0758
   identifier:
     _type: pubid:bsi:published-document
     number: '6488'
@@ -1199,7 +1199,7 @@
     human: PD 6488:1979
     urn: urn:bsi:bs:6488:1979:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0752
+- id: bsi_pfs.published_document.0759
   identifier:
     _type: pubid:bsi:published-document
     number: '6489'
@@ -1229,7 +1229,7 @@
     human: PD 6489:1980
     urn: urn:bsi:bs:6489:1980:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0753
+- id: bsi_pfs.published_document.0760
   identifier:
     _type: pubid:bsi:published-document
     number: '6490'
@@ -1259,7 +1259,7 @@
     human: PD 6490:1980
     urn: urn:bsi:bs:6490:1980:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0754
+- id: bsi_pfs.published_document.0761
   identifier:
     _type: pubid:bsi:published-document
     number: '6494'
@@ -1289,7 +1289,7 @@
     human: PD 6494:1980
     urn: urn:bsi:bs:6494:1980:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0755
+- id: bsi_pfs.published_document.0762
   identifier:
     _type: pubid:bsi:published-document
     number: '6495'
@@ -1319,7 +1319,7 @@
     human: PD 6495:1983
     urn: urn:bsi:bs:6495:1983:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0756
+- id: bsi_pfs.published_document.0763
   identifier:
     _type: pubid:bsi:published-document
     number: '6496'
@@ -1349,7 +1349,7 @@
     human: PD 6496:1981
     urn: urn:bsi:bs:6496:1981:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0757
+- id: bsi_pfs.published_document.0764
   identifier:
     _type: pubid:bsi:published-document
     number: '6497'
@@ -1379,7 +1379,7 @@
     human: PD 6497:1982
     urn: urn:bsi:bs:6497:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0758
+- id: bsi_pfs.published_document.0765
   identifier:
     _type: pubid:bsi:published-document
     number: '6498'
@@ -1409,7 +1409,7 @@
     human: PD 6498:1981
     urn: urn:bsi:bs:6498:1981:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0759
+- id: bsi_pfs.published_document.0766
   identifier:
     _type: pubid:bsi:published-document
     number: '6499'
@@ -1439,7 +1439,7 @@
     human: PD 6499:1981
     urn: urn:bsi:bs:6499:1981:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0760
+- id: bsi_pfs.published_document.0767
   identifier:
     _type: pubid:bsi:published-document
     number: '6500'
@@ -1469,7 +1469,7 @@
     human: PD 6500:1984
     urn: urn:bsi:bs:6500:1984:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0761
+- id: bsi_pfs.published_document.0768
   identifier:
     _type: pubid:bsi:published-document
     number: '6500'
@@ -1499,7 +1499,7 @@
     human: PD 6500:1986
     urn: urn:bsi:bs:6500:1986:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0762
+- id: bsi_pfs.published_document.0769
   identifier:
     _type: pubid:bsi:published-document
     number: '6501'
@@ -1530,7 +1530,7 @@
     human: PD 6501-1:1982
     urn: urn:bsi:bs:6501:-1:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0763
+- id: bsi_pfs.published_document.0770
   identifier:
     _type: pubid:bsi:published-document
     number: '6501'
@@ -1561,7 +1561,7 @@
     human: PD 6501-2:1984
     urn: urn:bsi:bs:6501:-2:1984:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0764
+- id: bsi_pfs.published_document.0771
   identifier:
     _type: pubid:bsi:published-document
     number: '6502'
@@ -1591,7 +1591,7 @@
     human: PD 6502:1982
     urn: urn:bsi:bs:6502:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0765
+- id: bsi_pfs.published_document.0772
   identifier:
     _type: pubid:bsi:published-document
     number: '6503'
@@ -1621,7 +1621,7 @@
     human: PD 6503:1982
     urn: urn:bsi:bs:6503:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0766
+- id: bsi_pfs.published_document.0773
   identifier:
     _type: pubid:bsi:published-document
     number: '6504'
@@ -1651,7 +1651,7 @@
     human: PD 6504:1983
     urn: urn:bsi:bs:6504:1983:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0767
+- id: bsi_pfs.published_document.0774
   identifier:
     _type: pubid:bsi:published-document
     number: '6505'
@@ -1681,7 +1681,7 @@
     human: PD 6505:1982
     urn: urn:bsi:bs:6505:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0768
+- id: bsi_pfs.published_document.0775
   identifier:
     _type: pubid:bsi:published-document
     number: '6506'
@@ -1711,7 +1711,7 @@
     human: PD 6506:1982
     urn: urn:bsi:bs:6506:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0769
+- id: bsi_pfs.published_document.0776
   identifier:
     _type: pubid:bsi:published-document
     number: '6507'
@@ -1741,7 +1741,7 @@
     human: PD 6507:1982
     urn: urn:bsi:bs:6507:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0770
+- id: bsi_pfs.published_document.0777
   identifier:
     _type: pubid:bsi:published-document
     number: '6510'
@@ -1771,7 +1771,7 @@
     human: PD 6510:1983
     urn: urn:bsi:bs:6510:1983:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0771
+- id: bsi_pfs.published_document.0778
   identifier:
     _type: pubid:bsi:published-document
     number: '6534'
@@ -1801,7 +1801,7 @@
     human: PD 6534:1993
     urn: urn:bsi:bs:6534:1993:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0772
+- id: bsi_pfs.published_document.0779
   identifier:
     _type: pubid:bsi:published-document
     number: '6539'
@@ -1831,7 +1831,7 @@
     human: PD 6539:1994
     urn: urn:bsi:bs:6539:1994:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0773
+- id: bsi_pfs.published_document.0780
   identifier:
     _type: pubid:bsi:published-document
     number: '6560'
@@ -1861,7 +1861,7 @@
     human: PD 6560:1992
     urn: urn:bsi:bs:6560:1992:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0774
+- id: bsi_pfs.published_document.0781
   identifier:
     _type: pubid:bsi:published-document
     number: '6561'
@@ -1891,7 +1891,7 @@
     human: PD 6561:1992
     urn: urn:bsi:bs:6561:1992:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0775
+- id: bsi_pfs.published_document.0782
   identifier:
     _type: pubid:bsi:published-document
     number: '6566'
@@ -1921,7 +1921,7 @@
     human: PD 6566:1992
     urn: urn:bsi:bs:6566:1992:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0776
+- id: bsi_pfs.published_document.0783
   identifier:
     _type: pubid:bsi:published-document
     number: '6567'
@@ -1951,7 +1951,7 @@
     human: PD 6567:1992
     urn: urn:bsi:bs:6567:1992:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0777
+- id: bsi_pfs.published_document.0784
   identifier:
     _type: pubid:bsi:published-document
     number: '6610'
@@ -1981,7 +1981,7 @@
     human: PD 6610:1997
     urn: urn:bsi:bs:6610:1997:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0778
+- id: bsi_pfs.published_document.0785
   identifier:
     _type: pubid:bsi:published-document
     number: '6634'
@@ -2012,7 +2012,7 @@
     human: PD 6634-6:1999
     urn: urn:bsi:bs:6634:-6:1999:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0779
+- id: bsi_pfs.published_document.0786
   identifier:
     _type: pubid:bsi:published-document
     number: '6662'
@@ -2042,7 +2042,7 @@
     human: PD 6662:2000
     urn: urn:bsi:bs:6662:2000:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0780
+- id: bsi_pfs.published_document.0787
   identifier:
     _type: pubid:bsi:published-document
     number: '7300'
@@ -2072,7 +2072,7 @@
     human: PD 7300:1979
     urn: urn:bsi:bs:7300:1979:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0781
+- id: bsi_pfs.published_document.0788
   identifier:
     _type: pubid:bsi:published-document
     number: '7304'
@@ -2102,7 +2102,7 @@
     human: PD 7304:1982
     urn: urn:bsi:bs:7304:1982:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0782
+- id: bsi_pfs.published_document.0789
   identifier:
     _type: pubid:bsi:published-document
     number: '7305'
@@ -2132,7 +2132,7 @@
     human: PD 7305:1983
     urn: urn:bsi:bs:7305:1983:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0783
+- id: bsi_pfs.published_document.0790
   identifier:
     _type: pubid:bsi:published-document
     number: '7777'
@@ -2162,7 +2162,7 @@
     human: PD 7777:2000
     urn: urn:bsi:bs:7777:2000:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0784
+- id: bsi_pfs.published_document.0791
   identifier:
     _type: pubid:bsi:published-document
     number: '7974'
@@ -2193,7 +2193,7 @@
     human: PD 7974-4:2003
     urn: urn:bsi:bs:7974:-4:2003:pd:stage.published
   style: v3
-- id: bsi_pfs.published_document.0787
+- id: bsi_pfs.published_document.0794
   identifier:
     _type: pubid:bsi:published-document
     number: '970'

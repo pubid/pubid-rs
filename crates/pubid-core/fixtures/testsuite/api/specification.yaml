@@ -1,5 +1,5 @@
 ---
-- id: api.specification.0113
+- id: api.specification.0157
   identifier:
     _type: pubid:api:specification
     number: 11AX
@@ -7,7 +7,7 @@
     human: API SPEC 11AX
     urn: urn:api:std:11AX
   style: v3
-- id: api.specification.0114
+- id: api.specification.0158
   identifier:
     _type: pubid:api:specification
     number: 11B
@@ -15,7 +15,7 @@
     human: API SPEC 11B
     urn: urn:api:std:11B
   style: v3
-- id: api.specification.0115
+- id: api.specification.0159
   identifier:
     _type: pubid:api:specification
     number: 11P
@@ -23,7 +23,7 @@
     human: API SPEC 11P
     urn: urn:api:std:11P
   style: v3
-- id: api.specification.0116
+- id: api.specification.0160
   identifier:
     _type: pubid:api:specification
     number: 12C
@@ -31,7 +31,7 @@
     human: API SPEC 12C
     urn: urn:api:std:12C
   style: v3
-- id: api.specification.0117
+- id: api.specification.0161
   identifier:
     _type: pubid:api:specification
     number: 12D
@@ -39,7 +39,7 @@
     human: API SPEC 12D
     urn: urn:api:std:12D
   style: v3
-- id: api.specification.0118
+- id: api.specification.0162
   identifier:
     _type: pubid:api:specification
     number: 12F
@@ -47,7 +47,7 @@
     human: API SPEC 12F
     urn: urn:api:std:12F
   style: v3
-- id: api.specification.0119
+- id: api.specification.0163
   identifier:
     _type: pubid:api:specification
     number: 14A
@@ -55,7 +55,7 @@
     human: API SPEC 14A
     urn: urn:api:std:14A
   style: v3
-- id: api.specification.0120
+- id: api.specification.0164
   identifier:
     _type: pubid:api:specification
     number: 16B
@@ -63,7 +63,7 @@
     human: API SPEC 16B
     urn: urn:api:std:16B
   style: v3
-- id: api.specification.0121
+- id: api.specification.0165
   identifier:
     _type: pubid:api:specification
     number: 16C
@@ -71,7 +71,7 @@
     human: API SPEC 16C
     urn: urn:api:std:16C
   style: v3
-- id: api.specification.0122
+- id: api.specification.0166
   identifier:
     _type: pubid:api:specification
     number: 16RCD
@@ -79,7 +79,7 @@
     human: API SPEC 16RCD
     urn: urn:api:std:16RCD
   style: v3
-- id: api.specification.0123
+- id: api.specification.0167
   identifier:
     _type: pubid:api:specification
     number: 17J
@@ -87,7 +87,32 @@
     human: API SPEC 17J
     urn: urn:api:std:17J
   style: v3
-- id: api.specification.0124
+- id: api.specification.0168
+  identifier:
+    _type: pubid:api:specification
+    number: 17J
+    errata: ERRATA 1 (08/2026)
+  representations:
+    human: API SPEC 17J ERRATA 1 (08/2026)
+    urn: urn:api:std:17J
+  style: v3
+  non_normalized_aliases:
+  - spelling: API Spec 17J ERRATA 1 (08/2026)
+    style: v3
+- id: api.specification.0169
+  identifier:
+    _type: pubid:api:specification
+    number: 17J
+    part: '2024'
+    addendum: "+ADDENDUM 1:2026"
+  representations:
+    human: API SPEC 17J-2024 +ADDENDUM 1:2026
+    urn: urn:api:std:17J:-2024
+  style: v3
+  non_normalized_aliases:
+  - spelling: API SPEC 17J:2024+ADDENDUM 1:2026
+    style: v3
+- id: api.specification.0170
   identifier:
     _type: pubid:api:specification
     number: 19E
@@ -95,7 +120,7 @@
     human: API SPEC 19E
     urn: urn:api:std:19E
   style: v3
-- id: api.specification.0125
+- id: api.specification.0171
   identifier:
     _type: pubid:api:specification
     number: 19ICV
@@ -103,7 +128,7 @@
     human: API SPEC 19ICV
     urn: urn:api:std:19ICV
   style: v3
-- id: api.specification.0126
+- id: api.specification.0172
   identifier:
     _type: pubid:api:specification
     number: 20A
@@ -111,7 +136,7 @@
     human: API SPEC 20A
     urn: urn:api:std:20A
   style: v3
-- id: api.specification.0127
+- id: api.specification.0173
   identifier:
     _type: pubid:api:specification
     number: 20E
@@ -119,7 +144,20 @@
     human: API SPEC 20E
     urn: urn:api:std:20E
   style: v3
-- id: api.specification.0128
+- id: api.specification.0174
+  identifier:
+    _type: pubid:api:specification
+    number: 20E
+    part: '2024'
+    addendum: ADDENDUM 1 (11/26)
+  representations:
+    human: API SPEC 20E-2024 ADDENDUM 1 (11/26)
+    urn: urn:api:std:20E:-2024
+  style: v3
+  non_normalized_aliases:
+  - spelling: API SPEC 20E:2024 ADDENDUM 1 (11/26)
+    style: v3
+- id: api.specification.0175
   identifier:
     _type: pubid:api:specification
     number: 5CRA
@@ -127,7 +165,7 @@
     human: API SPEC 5CRA
     urn: urn:api:std:5CRA
   style: v3
-- id: api.specification.0129
+- id: api.specification.0176
   identifier:
     _type: pubid:api:specification
     number: 5CT
@@ -135,7 +173,19 @@
     human: API SPEC 5CT
     urn: urn:api:std:5CT
   style: v3
-- id: api.specification.0130
+- id: api.specification.0177
+  identifier:
+    _type: pubid:api:specification
+    number: 5CT
+    errata: ERRATA 3 (06/2026)
+  representations:
+    human: API SPEC 5CT ERRATA 3 (06/2026)
+    urn: urn:api:std:5CT
+  style: v3
+  non_normalized_aliases:
+  - spelling: API Spec 5CT ERRATA 3 (06/2026)
+    style: v3
+- id: api.specification.0178
   identifier:
     _type: pubid:api:specification
     number: 5L
@@ -143,7 +193,10 @@
     human: API SPEC 5L
     urn: urn:api:std:5L
   style: v3
-- id: api.specification.0131
+  non_normalized_aliases:
+  - spelling: API Spec 5L 46th Edition
+    style: v3
+- id: api.specification.0179
   identifier:
     _type: pubid:api:specification
     number: 6A
@@ -151,7 +204,16 @@
     human: API SPEC 6A
     urn: urn:api:std:6A
   style: v3
-- id: api.specification.0132
+- id: api.specification.0180
+  identifier:
+    _type: pubid:api:specification
+    number: 6D
+    errata: Errata 4 (10/2026)
+  representations:
+    human: API SPEC 6D Errata 4 (10/2026)
+    urn: urn:api:std:6D
+  style: v3
+- id: api.specification.0181
   identifier:
     _type: pubid:api:specification
     number: 7V
@@ -159,7 +221,7 @@
     human: API SPEC 7V
     urn: urn:api:std:7V
   style: v3
-- id: api.specification.0133
+- id: api.specification.0182
   identifier:
     _type: pubid:api:specification
     number: 8C
@@ -167,7 +229,7 @@
     human: API SPEC 8C
     urn: urn:api:std:8C
   style: v3
-- id: api.specification.0134
+- id: api.specification.0183
   identifier:
     _type: pubid:api:specification
     number: Q1

@@ -1,4 +1,31 @@
 {
+  "aami": [
+    {
+      "id": "aami.standard.0001",
+      "input": "AAMI CR34971:2022",
+      "urn": "urn:aami:34971:2022:series.CR:standard"
+    },
+    {
+      "id": "aami.standard.0002",
+      "input": "AAMI CR500:2019",
+      "urn": "urn:aami:500:2019:series.CR:standard"
+    },
+    {
+      "id": "aami.standard.0003",
+      "input": "AAMI CR510:2021",
+      "urn": "urn:aami:510:2021:series.CR:standard"
+    },
+    {
+      "id": "aami.standard.0004",
+      "input": "AAMI HIT1000-3(PS):2019",
+      "urn": "urn:aami:1000-3:2019:series.HIT:ps.PS:standard"
+    },
+    {
+      "id": "aami.standard.0005",
+      "input": "AAMI HIT1000-4(PS):2020",
+      "urn": "urn:aami:1000-4:2020:series.HIT:ps.PS:standard"
+    }
+  ],
   "aia": [
     {
       "id": "aia.military_standard.0004",
@@ -174,18 +201,18 @@
     },
     {
       "id": "asme.standard.0003",
-      "input": "ASME A112.18.1/CSA B125.1-2012",
-      "urn": "urn:asme:csa:asme:A112.18.1:2012"
+      "input": "ASME 1-2019",
+      "urn": "urn:asme:asme:1:2019"
     },
     {
       "id": "asme.standard.0004",
-      "input": "ASME A112.18.1/CSA B125.1-2018",
-      "urn": "urn:asme:csa:asme:A112.18.1:2018"
+      "input": "ASME 1-2021",
+      "urn": "urn:asme:asme:1:2021"
     },
     {
       "id": "asme.standard.0005",
-      "input": "ASME A112.18.1/CSA B125.1-2024",
-      "urn": "urn:asme:csa:asme:A112.18.1:2024"
+      "input": "ASME 1-2023",
+      "urn": "urn:asme:asme:1:2023"
     }
   ],
   "astm": [
@@ -200,17 +227,17 @@
       "urn": "urn:astm:std:G0088"
     },
     {
-      "id": "astm.adjunct.0014",
+      "id": "astm.adjunct.0024",
       "input": "ASTM ADJC062702",
       "urn": "urn:astm:std:C062702"
     },
     {
-      "id": "astm.adjunct.0015",
+      "id": "astm.adjunct.0025",
       "input": "ASTM ADJD2148",
       "urn": "urn:astm:std:D2148"
     },
     {
-      "id": "astm.data_series.0036",
+      "id": "astm.data_series.0071",
       "input": "ASTM DS11-S1-EB",
       "urn": "urn:astm:std:11-S1"
     }
@@ -460,27 +487,27 @@
   ],
   "csa": [
     {
-      "id": "csa.bundled.0149",
+      "id": "csa.bundled.0150",
       "input": "CAN/CSA-C22.2-60601-1-6:11 + A1:15 + A2:21 (R2021)",
       "urn": null
     },
     {
-      "id": "csa.bundled.0150",
+      "id": "csa.bundled.0151",
       "input": "CAN/CSA-C22.2-60601-1-8:08 + A1:14 + A2:21 (R2023)",
       "urn": null
     },
     {
-      "id": "csa.bundled.0151",
+      "id": "csa.bundled.0152",
       "input": "CAN/CSA-C22.2-60601-1-9:15 + A1:15 + A2:21 (R2024)",
       "urn": null
     },
     {
-      "id": "csa.bundled.0152",
+      "id": "csa.bundled.0153",
       "input": "CAN/CSA-C22.2-60601-1:14 + A2:22 (R2022)",
       "urn": null
     },
     {
-      "id": "csa.bundled.0153",
+      "id": "csa.bundled.0154",
       "input": "CAN/CSA-C22.2-60601-2-4:12 + A1:19 (R2021)",
       "urn": null
     }
@@ -1221,28 +1248,28 @@
   "sae": [
     {
       "id": "sae.identifier.0001",
-      "input": "SAE AMS-QQ-A-250/4B",
-      "urn": "urn:sae:ams-qq-a:250/4B"
+      "input": "SAE AE4L-78:1978",
+      "urn": "urn:sae:ae4l:78:1978"
     },
     {
       "id": "sae.identifier.0002",
-      "input": "SAE AMS-STD-595",
-      "urn": "urn:sae:ams-std:595"
+      "input": "SAE AIR1569A:1993 (R07)",
+      "urn": "urn:sae:air:1569A:1993"
     },
     {
       "id": "sae.identifier.0003",
-      "input": "SAE AMS2430",
-      "urn": "urn:sae:ams:2430"
+      "input": "SAE AIR4918:1994 (R04)",
+      "urn": "urn:sae:air:4918:1994"
     },
     {
       "id": "sae.identifier.0004",
-      "input": "SAE AMS4121J",
-      "urn": "urn:sae:ams:4121J"
+      "input": "SAE AMS-A-21180C:2017",
+      "urn": "urn:sae:ams-a:21180C:2017"
     },
     {
       "id": "sae.identifier.0005",
-      "input": "SAE AMS5622/H1025",
-      "urn": "urn:sae:ams:5622/H1025"
+      "input": "SAE AMS-C-7438A:2014 (R22)",
+      "urn": "urn:sae:ams-c:7438A:2014"
     }
   ],
   "tgpp": [
@@ -1270,6 +1297,33 @@
       "id": "tgpp.technical_report.0005",
       "input": "TR 01.00:REL-96/5.0.0",
       "urn": "urn:3gpp:tr:01.00:REL-96:5.0.0"
+    }
+  ],
+  "ul": [
+    {
+      "id": "ul.standard.0001",
+      "input": "UL 1449",
+      "urn": "urn:ul:1449:standard"
+    },
+    {
+      "id": "ul.standard.0002",
+      "input": "UL 486A-486B",
+      "urn": "urn:ul:486A-486B:standard"
+    },
+    {
+      "id": "ul.standard.0003",
+      "input": "UL 508A",
+      "urn": "urn:ul:508A:standard"
+    },
+    {
+      "id": "ul.standard.0004",
+      "input": "UL 508A:2020",
+      "urn": "urn:ul:508A:2020:standard"
+    },
+    {
+      "id": "ul.standard.0005",
+      "input": "UL 60335-2-40",
+      "urn": "urn:ul:60335-2-40:standard"
     }
   ],
   "un": [

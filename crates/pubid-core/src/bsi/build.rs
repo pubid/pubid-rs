@@ -1777,6 +1777,15 @@ fn build_adopted_identifier(data: &mut Tree, original: &mut Tree) -> Result<Opti
     adopted_str_val = re_iso_iec_ieee2
         .replace(&adopted_str_val, "ISO/IEC/IEEE")
         .into_owned();
+    // pubid#934 — the two-publisher chains the catalogue prints with
+    // spaces ("BS ISO IEC 80079-34:2020", "BS EN IEC IEEE 60534-1:2016"),
+    // which the ISO and CEN/CENELEC grammars read with the slash.
+    let re_iso_iec = Regex::new(r"^ISO\s+IEC\b").expect("pattern");
+    adopted_str_val = re_iso_iec.replace(&adopted_str_val, "ISO/IEC").into_owned();
+    let re_en_iec_ieee = Regex::new(r"^EN\s+IEC\s+IEEE\b").expect("pattern");
+    adopted_str_val = re_en_iec_ieee
+        .replace(&adopted_str_val, "EN IEC/IEEE")
+        .into_owned();
     let re_paren_part = Regex::new(r"(\d)\((\d{1,3})\)").expect("pattern");
     adopted_str_val = re_paren_part
         .replace(&adopted_str_val, "$1-$2")

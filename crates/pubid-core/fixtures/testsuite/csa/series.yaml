@@ -1,5 +1,5 @@
 ---
-- id: csa.series.0512
+- id: csa.series.0513
   identifier:
     _type: pubid:csa:series
     number: A165
@@ -13,7 +13,7 @@
     human: CSA A165 SERIES:14 (R2024)
     urn: urn:csa:csa:A165:series.true:14:reaff.2024
   style: v3
-- id: csa.series.0518
+- id: csa.series.0519
   identifier:
     _type: pubid:csa:series
     number: A257
@@ -25,7 +25,7 @@
     human: CSA A257 SERIES:24
     urn: urn:csa:csa:A257:series.true:24
   style: v3
-- id: csa.series.0538
+- id: csa.series.0539
   identifier:
     _type: pubid:csa:series
     number: B126
@@ -39,7 +39,7 @@
     human: CSA B126 SERIES:13 (R2023)
     urn: urn:csa:csa:B126:series.true:13:reaff.2023
   style: v3
-- id: csa.series.0547
+- id: csa.series.0548
   identifier:
     _type: pubid:csa:series
     number: B139
@@ -51,7 +51,7 @@
     human: CSA B139 SERIES:19
     urn: urn:csa:csa:B139:series.true:19
   style: v3
-- id: csa.series.0548
+- id: csa.series.0549
   identifier:
     _type: pubid:csa:series
     number: B139
@@ -63,7 +63,7 @@
     human: CSA B139 SERIES:24
     urn: urn:csa:csa:B139:series.true:24
   style: v3
-- id: csa.series.0550
+- id: csa.series.0551
   identifier:
     _type: pubid:csa:series
     number: B140.1
@@ -75,7 +75,7 @@
     human: CSA B140.1 SERIES:22
     urn: urn:csa:csa:B140.1:series.true:22
   style: v3
-- id: csa.series.0730
+- id: csa.series.0732
   identifier:
     _type: pubid:csa:series
     number: Z240
@@ -90,7 +90,7 @@
     human: CSA Z240 MH SERIES:16 (R2025)
     urn: urn:csa:csa:Z240:series.true:series.MH:16:reaff.2025
   style: v3
-- id: csa.series.0731
+- id: csa.series.0733
   identifier:
     _type: pubid:csa:series
     number: Z240
@@ -103,7 +103,7 @@
     human: CSA Z240 RV SERIES:23
     urn: urn:csa:csa:Z240:series.true:series.RV:23
   style: v3
-- id: csa.series.0745
+- id: csa.series.0747
   identifier:
     _type: pubid:csa:series
     number: Z245.20
@@ -115,7 +115,7 @@
     human: CSA Z245.20 SERIES:22
     urn: urn:csa:csa:Z245.20:series.true:22
   style: v3
-- id: csa.series.0790
+- id: csa.series.0792
   identifier:
     _type: pubid:csa:series
     number: Z341

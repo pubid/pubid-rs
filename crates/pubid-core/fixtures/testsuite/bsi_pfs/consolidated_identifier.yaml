@@ -1001,7 +1001,7 @@
     human: BS EN 836:1997+A4:2011
     urn: urn:bsi:bs:836:1997:amd:4:2011
   style: v3
-- id: bsi_pfs.consolidated_identifier.0463
+- id: bsi_pfs.consolidated_identifier.0464
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1043,7 +1043,7 @@
     human: BS EN IEC 62841-4-5:2021+A11:2021
     urn: urn:bsi:bs:62841:-4:-5:2021:amd:11:2021
   style: v3
-- id: bsi_pfs.consolidated_identifier.0464
+- id: bsi_pfs.consolidated_identifier.0465
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1085,7 +1085,7 @@
     human: BS EN IEC 62841-4-7:2022+A11:2022
     urn: urn:bsi:bs:62841:-4:-7:2022:amd:11:2022
   style: v3
-- id: bsi_pfs.consolidated_identifier.0466
+- id: bsi_pfs.consolidated_identifier.0467
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1133,7 +1133,7 @@
     human: BS EN IEC/IEEE 60076-57-1202:2025+A11:2025
     urn: urn:bsi:bs:60076:-57:-1202:2025:amd:11:2025
   style: v3
-- id: bsi_pfs.consolidated_identifier.0475
+- id: bsi_pfs.consolidated_identifier.0477
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1169,7 +1169,7 @@
     human: BS EN ISO 13297:2021+A11:2023
     urn: urn:bsi:bs:13297:2021:amd:11:2023
   style: v3
-- id: bsi_pfs.consolidated_identifier.0482
+- id: bsi_pfs.consolidated_identifier.0484
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1205,7 +1205,7 @@
     human: BS EN ISO 23251:2007+A1:2008
     urn: urn:bsi:bs:23251:2007:amd:1:2008
   style: v3
-- id: bsi_pfs.consolidated_identifier.0487
+- id: bsi_pfs.consolidated_identifier.0489
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1244,7 +1244,7 @@
     human: BS EN ISO 5395-3:2013+A2:2018
     urn: urn:bsi:bs:5395:-3:2013:amd:2:2018
   style: v3
-- id: bsi_pfs.consolidated_identifier.0493
+- id: bsi_pfs.consolidated_identifier.0496
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1277,7 +1277,7 @@
     human: BS HD 60269-2:2013+A1:2022
     urn: urn:bsi:bs:60269:-2:2013:amd:1:2022
   style: v3
-- id: bsi_pfs.consolidated_identifier.0494
+- id: bsi_pfs.consolidated_identifier.0497
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1310,7 +1310,7 @@
     human: BS HD 60269-2:2013+A2:2024
     urn: urn:bsi:bs:60269:-2:2013:amd:2:2024
   style: v3
-- id: bsi_pfs.consolidated_identifier.0496
+- id: bsi_pfs.consolidated_identifier.0499
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1343,7 +1343,7 @@
     human: BS HD 60269-3:2010+A2:2022
     urn: urn:bsi:bs:60269:-3:2010:amd:2:2022
   style: v3
-- id: bsi_pfs.consolidated_identifier.0498
+- id: bsi_pfs.consolidated_identifier.0501
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1376,7 +1376,7 @@
     human: BS HD 60364-8-2:2011+A11:2019
     urn: urn:bsi:bs:60364:-8-2:2011:amd:11:2019
   style: v3
-- id: bsi_pfs.consolidated_identifier.0533
+- id: bsi_pfs.consolidated_identifier.0536
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1406,7 +1406,7 @@
     human: BS ISO 8727:1997+A1:2015
     urn: urn:bsi:bs:8727:1997:amd:1:2015
   style: v3
-- id: bsi_pfs.consolidated_identifier.0538
+- id: bsi_pfs.consolidated_identifier.0542
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1445,7 +1445,7 @@
     human: BS ISO/IEC 19794-2:2011+A2:2015
     urn: urn:bsi:bs:19794:-2:2011:amd:2:2015
   style: v3
-- id: bsi_pfs.consolidated_identifier.0540
+- id: bsi_pfs.consolidated_identifier.0544
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1484,7 +1484,7 @@
     human: BS ISO/IEC 19794-4:2011+A2:2015
     urn: urn:bsi:bs:19794:-4:2011:amd:2:2015
   style: v3
-- id: bsi_pfs.consolidated_identifier.0542
+- id: bsi_pfs.consolidated_identifier.0546
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1523,7 +1523,7 @@
     human: BS ISO/IEC 19794-9:2011+A2:2015
     urn: urn:bsi:bs:19794:-9:2011:amd:2:2015
   style: v3
-- id: bsi_pfs.consolidated_identifier.0563
+- id: bsi_pfs.consolidated_identifier.0570
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:
@@ -1571,7 +1571,7 @@
     human: DD CEN ISO/TS 11133-2:2003+A1:2011
     urn: urn:bsi:dd:11133:-2:2003:amd:1:2011
   style: v3
-- id: bsi_pfs.consolidated_identifier.0680
+- id: bsi_pfs.consolidated_identifier.0687
   identifier:
     _type: pubid:bsi:consolidated-identifier
     type:
@@ -1662,7 +1662,7 @@
     human: PAS 24:2022+A1:2024
     urn: urn:bsi:bs:24:2022:pas:stage.published:amd:1:2024
   style: v3
-- id: bsi_pfs.consolidated_identifier.0714
+- id: bsi_pfs.consolidated_identifier.0721
   identifier:
     _type: pubid:bsi:consolidated-identifier
     type:
@@ -1753,7 +1753,7 @@
     human: PD 5500:2006+A3:2008
     urn: urn:bsi:bs:5500:2006:pd:stage.published:amd:3:2008
   style: v3
-- id: bsi_pfs.consolidated_identifier.0785
+- id: bsi_pfs.consolidated_identifier.0792
   identifier:
     _type: pubid:bsi:consolidated-identifier
     type:
@@ -1847,7 +1847,7 @@
     human: PD 8010-1:2015+A1:2016
     urn: urn:bsi:bs:8010:-1:2015:pd:stage.published:amd:1:2016
   style: v3
-- id: bsi_pfs.consolidated_identifier.0786
+- id: bsi_pfs.consolidated_identifier.0793
   identifier:
     _type: pubid:bsi:consolidated-identifier
     type:
@@ -1941,7 +1941,7 @@
     human: PD 8010-2:2015+A1:2016
     urn: urn:bsi:bs:8010:-2:2015:pd:stage.published:amd:1:2016
   style: v3
-- id: bsi_pfs.consolidated_identifier.0843
+- id: bsi_pfs.consolidated_identifier.0850
   identifier:
     _type: pubid:bsi:consolidated-identifier
     relations:

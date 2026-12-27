@@ -1,4 +1,13 @@
 ---
+- id: bsi.debt.36c8fb451850
+  input: BS ISO IEC IEEE CISPR 1:2020
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''JTC 1'', ''Directives, Part'', ''Directives Part'', ''Directives,'',
+    ''Directives'', ''DIR'', ''/'', ''Supplement'', ''AWI GUIDE'', ''AWI Guide'',
+    ''PRF GUIDE'', ''PRF Guide'', ''PWI Guide'''
 - id: bsi.debt.477576dbf9d6
   input: BS 2F 52:1959 January 2021
   expect:

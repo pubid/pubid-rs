@@ -2775,6 +2775,142 @@
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
     ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.7617d541a948
+  input: BS E 9006:1976
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.125aef4ac8b3
+  input: BS E 9007:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.ac8308fa0576
+  input: BS E 9063:1976
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.d8dfd266827a
+  input: BS E 9065:1976
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.3ad90f3fb4e1
+  input: BS E 9070:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.0741ea3279b6
+  input: BS E 9073
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.9990cd39359d
+  input: BS E 9073:1976
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.4c712aff7024
+  input: BS E 9076
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.9a0104353dff
+  input: BS E 9110:1974
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.4c54a06dca69
+  input: BS E 9111:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.149a2e783770
+  input: BS E 9113:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.b0457bd04dd6
+  input: BS E 9114
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.820c99d1a62e
+  input: BS E 9114:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.be9e33a854e7
+  input: BS E 9300:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.fc22bdd5adfd
+  input: BS E 9371:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.fe2a3dbab3cd
+  input: BS E 9372:1976
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.658775de34ba
+  input: BS E 9375:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
 - id: bsi_pfs.debt.8ac9a754a697
   input: BS QC 960101:1992
   expect:
@@ -5941,6 +6077,42 @@
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
     ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.771b37bf5b90
+  input: BS ISO IEC 80079-34:2020
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''SAG_CRMI_CG'', ''ISOlutions'', ''SAG_ESG_CG'', ''MENA_STAR'',
+    ''SAG_SF_CG'', ''JSCTF-TF'', ''SAG_CRMI'', ''CCCC-TG'', ''COPOLCO'', ''COUNCIL'',
+    ''JTCG-TF'', ''SAG_Acc'', ''SAG_ESG'', ''SAG_MR'
+- id: bsi_pfs.debt.8db3dc7b22c3
+  input: BS EN IEC IEEE 60534-1:2016
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['':'', ''-'', ''‑'', ''‐'', ''CSV'', ''CMV'', ''RLV'', ''SER'',
+    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '',
+    ''/'', ''('', ''(all parts)''] at line 1 char 10.'
+- id: bsi_pfs.debt.25f36712a9ce
+  input: BS ISO IEC IEEE 70098-1:2016
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''SAG_CRMI_CG'', ''ISOlutions'', ''SAG_ESG_CG'', ''MENA_STAR'',
+    ''SAG_SF_CG'', ''JSCTF-TF'', ''SAG_CRMI'', ''CCCC-TG'', ''COPOLCO'', ''COUNCIL'',
+    ''JTCG-TF'', ''SAG_Acc'', ''SAG_ESG'', ''SAG_MR'
+- id: bsi_pfs.debt.36c8fb451850
+  input: BS ISO IEC IEEE CISPR 1:2020
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''SAG_CRMI_CG'', ''ISOlutions'', ''SAG_ESG_CG'', ''MENA_STAR'',
+    ''SAG_SF_CG'', ''JSCTF-TF'', ''SAG_CRMI'', ''CCCC-TG'', ''COPOLCO'', ''COUNCIL'',
+    ''JTCG-TF'', ''SAG_Acc'', ''SAG_ESG'', ''SAG_MR'
 - id: bsi_pfs.debt.ba8168a1406c
   input: BS A 109:2024
   expect:
@@ -9346,6 +9518,142 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/'', ''+''] at line 1 char 15.'
+- id: bsi_pfs.debt.9d2381ce83e5
+  input: BS E9006:1976
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.294cf9afb1ef
+  input: BS E9007:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.c19f7254f021
+  input: BS E9063:1976
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.6df700569c94
+  input: BS E9065:1976
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.a6b47c8e0def
+  input: BS E9070:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.50e4de08b124
+  input: BS E9073
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.d27996c3c4ff
+  input: BS E9073:1976
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.c474be2fff3c
+  input: BS E9076
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.5ea391396a28
+  input: BS E9110:1974
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.29fb0432e39c
+  input: BS E9111:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.335a886b162d
+  input: BS E9113:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.3bb06a3bc785
+  input: BS E9114
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.dac738429606
+  input: BS E9114:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.fe63160c7581
+  input: BS E9300:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.d3b22bdf4472
+  input: BS E9371:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.da36adbdcefe
+  input: BS E9372:1976
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
+- id: bsi_pfs.debt.4c89de95e5ca
+  input: BS E9375:1975
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
+    ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
 - id: bsi_pfs.debt.b0e1197109e2
   input: 14/30300822 DC
   expect:
