@@ -13,6 +13,26 @@ use libfuzzer_sys::fuzz_target;
 use pubid::conformance::Identifier;
 use pubid::flavor_impl;
 
+// Whether the parsed document is the BSI abbreviated national annex — the
+// ONE documented exception to the render closure.
+//
+// The reference parses the abbreviated annex (`NA0008`, `NA 0008`, the
+// dash-joined `NA0001-NA0006`, and the written-out `NAS 1149` / `NAM 1113`,
+// which the bsi grammar reads as an annex carrying a stage-letter number)
+// into a stage-bearing NationalAnnex whose render is the wrapper face
+// `NA to BS <n>`. That re-parses as a DIFFERENT document — the annex
+// carrying `base: british-standard <n>` — so `parse(render(x)).to_hash !=
+// x.to_hash` holds on gem main 5d291d7c too, and the bsi port mirrors the
+// reference here. The AIA NAS family prints the same `NA` token (pubid#936),
+// so that flavor's seed corpus reaches it.
+//
+// The condition is the parsed shape, not an input spelling: a
+// `pubid:bsi:national-annex` hash with no `base` is exactly the abbreviated
+// face (its wrapper face carries `base`), and every such seed in the corpus
+// drifts while every other bsi seed is stable.
+//
+// DELETE THIS ARM when pubid/pubid#951 is fixed and the mirror follows: the
+// deserialize closure still binds on these inputs.
 fuzz_target!(|data: &[u8]| {
     let input = String::from_utf8_lossy(data);
     for name in pubid::implemented_flavors() {
@@ -30,7 +50,15 @@ fuzz_target!(|data: &[u8]| {
             rebuilt.to_hash() == hash,
             "{name}: deserialize drift on {input:?}"
         );
-        // The render closure: parse(render(x)) keeps the hash.
+        // The render closure: parse(render(x)) keeps the hash — for every
+        // flavor but the one documented reference defect above.
+        let abbreviated_bsi_national_annex = name == "bsi"
+            && hash.get("_type").and_then(|value| value.as_str())
+                == Some("pubid:bsi:national-annex")
+            && hash.get("base").is_none();
+        if abbreviated_bsi_national_annex {
+            continue;
+        }
         let rendered = identifier.to_human();
         let reparsed = impl_
             .parse(&rendered)
