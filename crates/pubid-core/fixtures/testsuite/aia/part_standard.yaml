@@ -1,0 +1,2470 @@
+---
+- id: aia.part_standard.0003
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '979'
+    copublishers:
+    - body: AIA
+    series: NAS
+    series_separator: " "
+  representations:
+    human: AIA/NAS 979
+    urn: urn:aia:part:979:series.NAS:copub.AIA
+  style: v3
+- id: aia.part_standard.0007
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0132'
+    series: NA
+    series_separator: " "
+  representations:
+    human: NA 0132
+    urn: urn:aia:part:0132:series.NA
+  style: v3
+- id: aia.part_standard.0008
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0001'
+    series: NA
+    range_end: NA0006
+  representations:
+    human: NA0001-NA0006
+    urn: urn:aia:part:0001:series.NA:range.NA0006
+  style: v3
+- id: aia.part_standard.0009
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0008'
+    series: NA
+  representations:
+    human: NA0008
+    urn: urn:aia:part:0008:series.NA
+  style: v3
+- id: aia.part_standard.0010
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0033'
+    series: NA
+    range_end: NA0034
+  representations:
+    human: NA0033-NA0034
+    urn: urn:aia:part:0033:series.NA:range.NA0034
+  style: v3
+- id: aia.part_standard.0011
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0051'
+    series: NA
+  representations:
+    human: NA0051
+    urn: urn:aia:part:0051:series.NA
+  style: v3
+- id: aia.part_standard.0012
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0068'
+    series: NA
+  representations:
+    human: NA0068
+    urn: urn:aia:part:0068:series.NA
+  style: v3
+- id: aia.part_standard.0013
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0070'
+    series: NA
+  representations:
+    human: NA0070
+    urn: urn:aia:part:0070:series.NA
+  style: v3
+- id: aia.part_standard.0014
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0075'
+    series: NA
+    range_end: NA0076
+  representations:
+    human: NA0075-NA0076
+    urn: urn:aia:part:0075:series.NA:range.NA0076
+  style: v3
+- id: aia.part_standard.0015
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0080'
+    series: NA
+  representations:
+    human: NA0080
+    urn: urn:aia:part:0080:series.NA
+  style: v3
+- id: aia.part_standard.0016
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0084'
+    series: NA
+  representations:
+    human: NA0084
+    urn: urn:aia:part:0084:series.NA
+  style: v3
+- id: aia.part_standard.0017
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0132'
+    series: NA
+  representations:
+    human: NA0132
+    urn: urn:aia:part:0132:series.NA
+  style: v3
+- id: aia.part_standard.0018
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0140'
+    series: NA
+    range_end: NA0144
+  representations:
+    human: NA0140-NA0144
+    urn: urn:aia:part:0140:series.NA:range.NA0144
+  style: v3
+- id: aia.part_standard.0019
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0146'
+    series: NA
+  representations:
+    human: NA0146
+    urn: urn:aia:part:0146:series.NA
+  style: v3
+- id: aia.part_standard.0020
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0153'
+    series: NA
+  representations:
+    human: NA0153
+    urn: urn:aia:part:0153:series.NA
+  style: v3
+- id: aia.part_standard.0021
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0184'
+    series: NA
+  representations:
+    human: NA0184
+    urn: urn:aia:part:0184:series.NA
+  style: v3
+- id: aia.part_standard.0022
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0242'
+    series: NA
+  representations:
+    human: NA0242
+    urn: urn:aia:part:0242:series.NA
+  style: v3
+- id: aia.part_standard.0023
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0252'
+    series: NA
+  representations:
+    human: NA0252
+    urn: urn:aia:part:0252:series.NA
+  style: v3
+- id: aia.part_standard.0024
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '0274'
+    series: NA
+  representations:
+    human: NA0274
+    urn: urn:aia:part:0274:series.NA
+  style: v3
+- id: aia.part_standard.0025
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1113'
+    series: NAM
+    series_separator: " "
+  representations:
+    human: NAM 1113
+    urn: urn:aia:part:1113:series.NAM
+  style: v3
+- id: aia.part_standard.0026
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1149'
+    series: NAS
+    series_separator: " "
+  representations:
+    human: NAS 1149
+    urn: urn:aia:part:1149:series.NAS
+  style: v3
+- id: aia.part_standard.0027
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1149'
+    series: NAS
+    series_separator: " "
+    revision: '3'
+  representations:
+    human: NAS 1149 Rev 3
+    urn: urn:aia:part:1149:series.NAS:rev.3
+  style: v3
+- id: aia.part_standard.0028
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1003'
+    series: NAS
+    range_end: NAS1020
+  representations:
+    human: NAS1003-NAS1020
+    urn: urn:aia:part:1003:series.NAS:range.NAS1020
+  style: v3
+- id: aia.part_standard.0029
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1027'
+    series: NAS
+  representations:
+    human: NAS1027
+    urn: urn:aia:part:1027:series.NAS
+  style: v3
+- id: aia.part_standard.0030
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1030'
+    series: NAS
+  representations:
+    human: NAS1030
+    urn: urn:aia:part:1030:series.NAS
+  style: v3
+- id: aia.part_standard.0031
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1031'
+    series: NAS
+  representations:
+    human: NAS1031
+    urn: urn:aia:part:1031:series.NAS
+  style: v3
+- id: aia.part_standard.0032
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1032'
+    series: NAS
+  representations:
+    human: NAS1032
+    urn: urn:aia:part:1032:series.NAS
+  style: v3
+- id: aia.part_standard.0033
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1033'
+    series: NAS
+  representations:
+    human: NAS1033
+    urn: urn:aia:part:1033:series.NAS
+  style: v3
+- id: aia.part_standard.0034
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1042'
+    series: NAS
+  representations:
+    human: NAS1042
+    urn: urn:aia:part:1042:series.NAS
+  style: v3
+- id: aia.part_standard.0035
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1044'
+    series: NAS
+  representations:
+    human: NAS1044
+    urn: urn:aia:part:1044:series.NAS
+  style: v3
+- id: aia.part_standard.0036
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1045'
+    series: NAS
+  representations:
+    human: NAS1045
+    urn: urn:aia:part:1045:series.NAS
+  style: v3
+- id: aia.part_standard.0037
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1054'
+    series: NAS
+  representations:
+    human: NAS1054
+    urn: urn:aia:part:1054:series.NAS
+  style: v3
+- id: aia.part_standard.0038
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1056'
+    series: NAS
+  representations:
+    human: NAS1056
+    urn: urn:aia:part:1056:series.NAS
+  style: v3
+- id: aia.part_standard.0039
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1057'
+    series: NAS
+  representations:
+    human: NAS1057
+    urn: urn:aia:part:1057:series.NAS
+  style: v3
+- id: aia.part_standard.0040
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1081'
+    series: NAS
+  representations:
+    human: NAS1081
+    urn: urn:aia:part:1081:series.NAS
+  style: v3
+- id: aia.part_standard.0041
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1121'
+    series: NAS
+    range_end: NAS1128
+  representations:
+    human: NAS1121-NAS1128
+    urn: urn:aia:part:1121:series.NAS:range.NAS1128
+  style: v3
+- id: aia.part_standard.0042
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1160'
+    series: NAS
+  representations:
+    human: NAS1160
+    urn: urn:aia:part:1160:series.NAS
+  style: v3
+- id: aia.part_standard.0043
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1189'
+    series: NAS
+  representations:
+    human: NAS1189
+    urn: urn:aia:part:1189:series.NAS
+  style: v3
+- id: aia.part_standard.0044
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1190'
+    series: NAS
+  representations:
+    human: NAS1190
+    urn: urn:aia:part:1190:series.NAS
+  style: v3
+- id: aia.part_standard.0045
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1195'
+    series: NAS
+  representations:
+    human: NAS1195
+    urn: urn:aia:part:1195:series.NAS
+  style: v3
+- id: aia.part_standard.0046
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1198'
+    series: NAS
+  representations:
+    human: NAS1198
+    urn: urn:aia:part:1198:series.NAS
+  style: v3
+- id: aia.part_standard.0047
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1199'
+    series: NAS
+  representations:
+    human: NAS1199
+    urn: urn:aia:part:1199:series.NAS
+  style: v3
+- id: aia.part_standard.0048
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1200'
+    series: NAS
+  representations:
+    human: NAS1200
+    urn: urn:aia:part:1200:series.NAS
+  style: v3
+- id: aia.part_standard.0049
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1216'
+    series: NAS
+  representations:
+    human: NAS1216
+    urn: urn:aia:part:1216:series.NAS
+  style: v3
+- id: aia.part_standard.0050
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1271'
+    series: NAS
+    range_end: NAS1280
+  representations:
+    human: NAS1271-NAS1280
+    urn: urn:aia:part:1271:series.NAS:range.NAS1280
+  style: v3
+- id: aia.part_standard.0051
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1292'
+    series: NAS
+    range_end: NAS1296
+  representations:
+    human: NAS1292-NAS1296
+    urn: urn:aia:part:1292:series.NAS:range.NAS1296
+  style: v3
+- id: aia.part_standard.0052
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1297'
+    series: NAS
+  representations:
+    human: NAS1297
+    urn: urn:aia:part:1297:series.NAS
+  style: v3
+- id: aia.part_standard.0053
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1298'
+    series: NAS
+  representations:
+    human: NAS1298
+    urn: urn:aia:part:1298:series.NAS
+  style: v3
+- id: aia.part_standard.0054
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1301'
+    series: NAS
+  representations:
+    human: NAS1301
+    urn: urn:aia:part:1301:series.NAS
+  style: v3
+- id: aia.part_standard.0055
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1322'
+    series: NAS
+    range_end: NAS1326
+  representations:
+    human: NAS1322-NAS1326
+    urn: urn:aia:part:1322:series.NAS:range.NAS1326
+  style: v3
+- id: aia.part_standard.0056
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1329'
+    series: NAS
+  representations:
+    human: NAS1329
+    urn: urn:aia:part:1329:series.NAS
+  style: v3
+- id: aia.part_standard.0057
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1330'
+    series: NAS
+  representations:
+    human: NAS1330
+    urn: urn:aia:part:1330:series.NAS
+  style: v3
+- id: aia.part_standard.0058
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1332'
+    series: NAS
+  representations:
+    human: NAS1332
+    urn: urn:aia:part:1332:series.NAS
+  style: v3
+- id: aia.part_standard.0059
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1382'
+    series: NAS
+  representations:
+    human: NAS1382
+    urn: urn:aia:part:1382:series.NAS
+  style: v3
+- id: aia.part_standard.0060
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1395'
+    series: NAS
+  representations:
+    human: NAS1395
+    urn: urn:aia:part:1395:series.NAS
+  style: v3
+- id: aia.part_standard.0061
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1397'
+    series: NAS
+  representations:
+    human: NAS1397
+    urn: urn:aia:part:1397:series.NAS
+  style: v3
+- id: aia.part_standard.0062
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1401'
+    series: NAS
+  representations:
+    human: NAS1401
+    urn: urn:aia:part:1401:series.NAS
+  style: v3
+- id: aia.part_standard.0063
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1414'
+    series: NAS
+    range_end: NAS1422
+  representations:
+    human: NAS1414-NAS1422
+    urn: urn:aia:part:1414:series.NAS:range.NAS1422
+  style: v3
+- id: aia.part_standard.0064
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1423'
+    series: NAS
+  representations:
+    human: NAS1423
+    urn: urn:aia:part:1423:series.NAS
+  style: v3
+- id: aia.part_standard.0065
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1455'
+    series: NAS
+  representations:
+    human: NAS1455
+    urn: urn:aia:part:1455:series.NAS
+  style: v3
+- id: aia.part_standard.0066
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1464'
+    series: NAS
+  representations:
+    human: NAS1464
+    urn: urn:aia:part:1464:series.NAS
+  style: v3
+- id: aia.part_standard.0067
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1494'
+    series: NAS
+  representations:
+    human: NAS1494
+    urn: urn:aia:part:1494:series.NAS
+  style: v3
+- id: aia.part_standard.0068
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1514'
+    series: NAS
+  representations:
+    human: NAS1514
+    urn: urn:aia:part:1514:series.NAS
+  style: v3
+- id: aia.part_standard.0069
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1523'
+    series: NAS
+  representations:
+    human: NAS1523
+    urn: urn:aia:part:1523:series.NAS
+  style: v3
+- id: aia.part_standard.0070
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1564'
+    series: NAS
+  representations:
+    human: NAS1564
+    urn: urn:aia:part:1564:series.NAS
+  style: v3
+- id: aia.part_standard.0071
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1565'
+    series: NAS
+  representations:
+    human: NAS1565
+    urn: urn:aia:part:1565:series.NAS
+  style: v3
+- id: aia.part_standard.0072
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1581'
+    series: NAS
+  representations:
+    human: NAS1581
+    urn: urn:aia:part:1581:series.NAS
+  style: v3
+- id: aia.part_standard.0073
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1587'
+    series: NAS
+  representations:
+    human: NAS1587
+    urn: urn:aia:part:1587:series.NAS
+  style: v3
+- id: aia.part_standard.0074
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1611'
+    series: NAS
+  representations:
+    human: NAS1611
+    urn: urn:aia:part:1611:series.NAS
+  style: v3
+- id: aia.part_standard.0075
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1612'
+    series: NAS
+  representations:
+    human: NAS1612
+    urn: urn:aia:part:1612:series.NAS
+  style: v3
+- id: aia.part_standard.0076
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1613'
+    series: NAS
+  representations:
+    human: NAS1613
+    urn: urn:aia:part:1613:series.NAS
+  style: v3
+- id: aia.part_standard.0077
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1620'
+    series: NAS
+    range_end: NAS1628
+  representations:
+    human: NAS1620-NAS1628
+    urn: urn:aia:part:1620:series.NAS:range.NAS1628
+  style: v3
+- id: aia.part_standard.0078
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1635'
+    series: NAS
+  representations:
+    human: NAS1635
+    urn: urn:aia:part:1635:series.NAS
+  style: v3
+- id: aia.part_standard.0079
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1669'
+    series: NAS
+  representations:
+    human: NAS1669
+    urn: urn:aia:part:1669:series.NAS
+  style: v3
+- id: aia.part_standard.0080
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1670'
+    series: NAS
+  representations:
+    human: NAS1670
+    urn: urn:aia:part:1670:series.NAS
+  style: v3
+- id: aia.part_standard.0081
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1671'
+    series: NAS
+  representations:
+    human: NAS1671
+    urn: urn:aia:part:1671:series.NAS
+  style: v3
+- id: aia.part_standard.0082
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1672'
+    series: NAS
+  representations:
+    human: NAS1672
+    urn: urn:aia:part:1672:series.NAS
+  style: v3
+- id: aia.part_standard.0083
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1673'
+    series: NAS
+  representations:
+    human: NAS1673
+    urn: urn:aia:part:1673:series.NAS
+  style: v3
+- id: aia.part_standard.0084
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1676'
+    series: NAS
+  representations:
+    human: NAS1676
+    urn: urn:aia:part:1676:series.NAS
+  style: v3
+- id: aia.part_standard.0085
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1686'
+    series: NAS
+  representations:
+    human: NAS1686
+    urn: urn:aia:part:1686:series.NAS
+  style: v3
+- id: aia.part_standard.0086
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1687'
+    series: NAS
+  representations:
+    human: NAS1687
+    urn: urn:aia:part:1687:series.NAS
+  style: v3
+- id: aia.part_standard.0087
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '170'
+    series: NAS
+  representations:
+    human: NAS170
+    urn: urn:aia:part:170:series.NAS
+  style: v3
+- id: aia.part_standard.0088
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1716'
+    series: NAS
+  representations:
+    human: NAS1716
+    urn: urn:aia:part:1716:series.NAS
+  style: v3
+- id: aia.part_standard.0089
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1720'
+    series: NAS
+  representations:
+    human: NAS1720
+    urn: urn:aia:part:1720:series.NAS
+  style: v3
+- id: aia.part_standard.0090
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1721'
+    series: NAS
+  representations:
+    human: NAS1721
+    urn: urn:aia:part:1721:series.NAS
+  style: v3
+- id: aia.part_standard.0091
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1722'
+    series: NAS
+  representations:
+    human: NAS1722
+    urn: urn:aia:part:1722:series.NAS
+  style: v3
+- id: aia.part_standard.0092
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1724'
+    series: NAS
+  representations:
+    human: NAS1724
+    urn: urn:aia:part:1724:series.NAS
+  style: v3
+- id: aia.part_standard.0093
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1729'
+    series: NAS
+  representations:
+    human: NAS1729
+    urn: urn:aia:part:1729:series.NAS
+  style: v3
+- id: aia.part_standard.0094
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1734'
+    series: NAS
+  representations:
+    human: NAS1734
+    urn: urn:aia:part:1734:series.NAS
+  style: v3
+- id: aia.part_standard.0095
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1740'
+    series: NAS
+  representations:
+    human: NAS1740
+    urn: urn:aia:part:1740:series.NAS
+  style: v3
+- id: aia.part_standard.0096
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1750'
+    series: NAS
+  representations:
+    human: NAS1750
+    urn: urn:aia:part:1750:series.NAS
+  style: v3
+- id: aia.part_standard.0097
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1751'
+    series: NAS
+  representations:
+    human: NAS1751
+    urn: urn:aia:part:1751:series.NAS
+  style: v3
+- id: aia.part_standard.0098
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1752'
+    series: NAS
+  representations:
+    human: NAS1752
+    urn: urn:aia:part:1752:series.NAS
+  style: v3
+- id: aia.part_standard.0099
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1753'
+    series: NAS
+  representations:
+    human: NAS1753
+    urn: urn:aia:part:1753:series.NAS
+  style: v3
+- id: aia.part_standard.0100
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1763'
+    series: NAS
+  representations:
+    human: NAS1763
+    urn: urn:aia:part:1763:series.NAS
+  style: v3
+- id: aia.part_standard.0101
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1764'
+    series: NAS
+  representations:
+    human: NAS1764
+    urn: urn:aia:part:1764:series.NAS
+  style: v3
+- id: aia.part_standard.0102
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1770'
+    series: NAS
+  representations:
+    human: NAS1770
+    urn: urn:aia:part:1770:series.NAS
+  style: v3
+- id: aia.part_standard.0103
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1771'
+    series: NAS
+  representations:
+    human: NAS1771
+    urn: urn:aia:part:1771:series.NAS
+  style: v3
+- id: aia.part_standard.0104
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1772'
+    series: NAS
+  representations:
+    human: NAS1772
+    urn: urn:aia:part:1772:series.NAS
+  style: v3
+- id: aia.part_standard.0105
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1773'
+    series: NAS
+  representations:
+    human: NAS1773
+    urn: urn:aia:part:1773:series.NAS
+  style: v3
+- id: aia.part_standard.0106
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1774'
+    series: NAS
+  representations:
+    human: NAS1774
+    urn: urn:aia:part:1774:series.NAS
+  style: v3
+- id: aia.part_standard.0107
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1775'
+    series: NAS
+  representations:
+    human: NAS1775
+    urn: urn:aia:part:1775:series.NAS
+  style: v3
+- id: aia.part_standard.0108
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1776'
+    series: NAS
+  representations:
+    human: NAS1776
+    urn: urn:aia:part:1776:series.NAS
+  style: v3
+- id: aia.part_standard.0109
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1777'
+    series: NAS
+  representations:
+    human: NAS1777
+    urn: urn:aia:part:1777:series.NAS
+  style: v3
+- id: aia.part_standard.0110
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1778'
+    series: NAS
+  representations:
+    human: NAS1778
+    urn: urn:aia:part:1778:series.NAS
+  style: v3
+- id: aia.part_standard.0111
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1779'
+    series: NAS
+  representations:
+    human: NAS1779
+    urn: urn:aia:part:1779:series.NAS
+  style: v3
+- id: aia.part_standard.0112
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1780'
+    series: NAS
+  representations:
+    human: NAS1780
+    urn: urn:aia:part:1780:series.NAS
+  style: v3
+- id: aia.part_standard.0113
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1781'
+    series: NAS
+  representations:
+    human: NAS1781
+    urn: urn:aia:part:1781:series.NAS
+  style: v3
+- id: aia.part_standard.0114
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1782'
+    series: NAS
+  representations:
+    human: NAS1782
+    urn: urn:aia:part:1782:series.NAS
+  style: v3
+- id: aia.part_standard.0115
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1790'
+    series: NAS
+  representations:
+    human: NAS1790
+    urn: urn:aia:part:1790:series.NAS
+  style: v3
+- id: aia.part_standard.0116
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1801'
+    series: NAS
+  representations:
+    human: NAS1801
+    urn: urn:aia:part:1801:series.NAS
+  style: v3
+- id: aia.part_standard.0117
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1838'
+    series: NAS
+  representations:
+    human: NAS1838
+    urn: urn:aia:part:1838:series.NAS
+  style: v3
+- id: aia.part_standard.0118
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1919'
+    series: NAS
+  representations:
+    human: NAS1919
+    urn: urn:aia:part:1919:series.NAS
+  style: v3
+- id: aia.part_standard.0119
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1921'
+    series: NAS
+  representations:
+    human: NAS1921
+    urn: urn:aia:part:1921:series.NAS
+  style: v3
+- id: aia.part_standard.0120
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1972'
+    series: NAS
+    range_end: NAS1980
+  representations:
+    human: NAS1972-NAS1980
+    urn: urn:aia:part:1972:series.NAS:range.NAS1980
+  style: v3
+- id: aia.part_standard.0121
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '2842'
+    series: NAS
+    range_end: NAS2850
+  representations:
+    human: NAS2842-NAS2850
+    urn: urn:aia:part:2842:series.NAS:range.NAS2850
+  style: v3
+- id: aia.part_standard.0122
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '302'
+    series: NAS
+    range_end: NAS310
+  representations:
+    human: NAS302-NAS310
+    urn: urn:aia:part:302:series.NAS:range.NAS310
+  style: v3
+- id: aia.part_standard.0123
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '312'
+    series: NAS
+    range_end: NAS320
+  representations:
+    human: NAS312-NAS320
+    urn: urn:aia:part:312:series.NAS:range.NAS320
+  style: v3
+- id: aia.part_standard.0124
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '322'
+    series: NAS
+    range_end: NAS330
+  representations:
+    human: NAS322-NAS330
+    urn: urn:aia:part:322:series.NAS:range.NAS330
+  style: v3
+- id: aia.part_standard.0125
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '3306'
+    series: NAS
+  representations:
+    human: NAS3306
+    urn: urn:aia:part:3306:series.NAS
+  style: v3
+- id: aia.part_standard.0126
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '380'
+    series: NAS
+  representations:
+    human: NAS380
+    urn: urn:aia:part:380:series.NAS
+  style: v3
+- id: aia.part_standard.0127
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '4003'
+    series: NAS
+  representations:
+    human: NAS4003
+    urn: urn:aia:part:4003:series.NAS
+  style: v3
+- id: aia.part_standard.0128
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '4004'
+    series: NAS
+  representations:
+    human: NAS4004
+    urn: urn:aia:part:4004:series.NAS
+  style: v3
+- id: aia.part_standard.0129
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '4006'
+    series: NAS
+  representations:
+    human: NAS4006
+    urn: urn:aia:part:4006:series.NAS
+  style: v3
+- id: aia.part_standard.0130
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '410'
+    series: NAS
+  representations:
+    human: NAS410
+    urn: urn:aia:part:410:series.NAS
+  style: v3
+- id: aia.part_standard.0131
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '411'
+    series: NAS
+  representations:
+    human: NAS411
+    urn: urn:aia:part:411:series.NAS
+  style: v3
+- id: aia.part_standard.0132
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '4118'
+    series: NAS
+  representations:
+    human: NAS4118
+    urn: urn:aia:part:4118:series.NAS
+  style: v3
+- id: aia.part_standard.0133
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '412'
+    series: NAS
+  representations:
+    human: NAS412
+    urn: urn:aia:part:412:series.NAS
+  style: v3
+- id: aia.part_standard.0134
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '413'
+    series: NAS
+  representations:
+    human: NAS413
+    urn: urn:aia:part:413:series.NAS
+  style: v3
+- id: aia.part_standard.0135
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '488'
+    series: NAS
+  representations:
+    human: NAS488
+    urn: urn:aia:part:488:series.NAS
+  style: v3
+- id: aia.part_standard.0136
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '509'
+    series: NAS
+  representations:
+    human: NAS509
+    urn: urn:aia:part:509:series.NAS
+  style: v3
+- id: aia.part_standard.0137
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '513'
+    series: NAS
+  representations:
+    human: NAS513
+    urn: urn:aia:part:513:series.NAS
+  style: v3
+- id: aia.part_standard.0138
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '514'
+    series: NAS
+  representations:
+    human: NAS514
+    urn: urn:aia:part:514:series.NAS
+  style: v3
+- id: aia.part_standard.0139
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '5170'
+    series: NAS
+  representations:
+    human: NAS5170
+    urn: urn:aia:part:5170:series.NAS
+  style: v3
+- id: aia.part_standard.0140
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '5311'
+    series: NAS
+  representations:
+    human: NAS5311
+    urn: urn:aia:part:5311:series.NAS
+  style: v3
+- id: aia.part_standard.0141
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '5312'
+    series: NAS
+  representations:
+    human: NAS5312
+    urn: urn:aia:part:5312:series.NAS
+  style: v3
+- id: aia.part_standard.0142
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '5313'
+    series: NAS
+  representations:
+    human: NAS5313
+    urn: urn:aia:part:5313:series.NAS
+  style: v3
+- id: aia.part_standard.0143
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '5316'
+    series: NAS
+  representations:
+    human: NAS5316
+    urn: urn:aia:part:5316:series.NAS
+  style: v3
+- id: aia.part_standard.0144
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '5319'
+    series: NAS
+  representations:
+    human: NAS5319
+    urn: urn:aia:part:5319:series.NAS
+  style: v3
+- id: aia.part_standard.0145
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '537'
+    series: NAS
+  representations:
+    human: NAS537
+    urn: urn:aia:part:537:series.NAS
+  style: v3
+- id: aia.part_standard.0146
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '538'
+    series: NAS
+  representations:
+    human: NAS538
+    urn: urn:aia:part:538:series.NAS
+  style: v3
+- id: aia.part_standard.0147
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '592'
+    series: NAS
+  representations:
+    human: NAS592
+    urn: urn:aia:part:592:series.NAS
+  style: v3
+- id: aia.part_standard.0148
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '6303'
+    series: NAS
+    range_end: NAS6320
+  representations:
+    human: NAS6303-NAS6320
+    urn: urn:aia:part:6303:series.NAS:range.NAS6320
+  style: v3
+- id: aia.part_standard.0149
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '662'
+    series: NAS
+  representations:
+    human: NAS662
+    urn: urn:aia:part:662:series.NAS
+  style: v3
+- id: aia.part_standard.0150
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '6703'
+    series: NAS
+    range_end: NAS6720
+  representations:
+    human: NAS6703-NAS6720
+    urn: urn:aia:part:6703:series.NAS:range.NAS6720
+  style: v3
+- id: aia.part_standard.0151
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '673'
+    series: NAS
+    range_end: NAS678
+  representations:
+    human: NAS673-NAS678
+    urn: urn:aia:part:673:series.NAS:range.NAS678
+  style: v3
+- id: aia.part_standard.0152
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '679'
+    series: NAS
+  representations:
+    human: NAS679
+    urn: urn:aia:part:679:series.NAS
+  style: v3
+- id: aia.part_standard.0153
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '6803'
+    series: NAS
+    range_end: NAS6820
+  representations:
+    human: NAS6803-NAS6820
+    urn: urn:aia:part:6803:series.NAS:range.NAS6820
+  style: v3
+- id: aia.part_standard.0154
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '6913'
+    series: NAS
+  representations:
+    human: NAS6913
+    urn: urn:aia:part:6913:series.NAS
+  style: v3
+- id: aia.part_standard.0155
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '7203'
+    series: NAS
+    range_end: NAS7216
+  representations:
+    human: NAS7203-NAS7216
+    urn: urn:aia:part:7203:series.NAS:range.NAS7216
+  style: v3
+- id: aia.part_standard.0156
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '73'
+    series: NAS
+  representations:
+    human: NAS73
+    urn: urn:aia:part:73:series.NAS
+  style: v3
+- id: aia.part_standard.0157
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '74'
+    series: NAS
+  representations:
+    human: NAS74
+    urn: urn:aia:part:74:series.NAS
+  style: v3
+- id: aia.part_standard.0158
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '76'
+    series: NAS
+  representations:
+    human: NAS76
+    urn: urn:aia:part:76:series.NAS
+  style: v3
+- id: aia.part_standard.0159
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '77'
+    series: NAS
+  representations:
+    human: NAS77
+    urn: urn:aia:part:77:series.NAS
+  style: v3
+- id: aia.part_standard.0160
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '8100'
+    series: NAS
+    range_end: NAS8106
+  representations:
+    human: NAS8100-NAS8106
+    urn: urn:aia:part:8100:series.NAS:range.NAS8106
+  style: v3
+- id: aia.part_standard.0161
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '821'
+    series: NAS
+  representations:
+    human: NAS821
+    urn: urn:aia:part:821:series.NAS
+  style: v3
+- id: aia.part_standard.0162
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '835'
+    series: NAS
+  representations:
+    human: NAS835
+    urn: urn:aia:part:835:series.NAS
+  style: v3
+- id: aia.part_standard.0163
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '842'
+    series: NAS
+  representations:
+    human: NAS842
+    urn: urn:aia:part:842:series.NAS
+  style: v3
+- id: aia.part_standard.0164
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '8702'
+    series: NAS
+    range_end: NAS8716
+  representations:
+    human: NAS8702-NAS8716
+    urn: urn:aia:part:8702:series.NAS:range.NAS8716
+  style: v3
+- id: aia.part_standard.0165
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9300'
+    series: NAS
+  representations:
+    human: NAS9300
+    urn: urn:aia:part:9300:series.NAS
+  style: v3
+- id: aia.part_standard.0166
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9300'
+    series: NAS
+    dash_number: '002'
+  representations:
+    human: NAS9300-002
+    urn: urn:aia:part:9300:series.NAS:dash.002
+  style: v3
+- id: aia.part_standard.0167
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9300'
+    series: NAS
+    dash_number: '003'
+  representations:
+    human: NAS9300-003
+    urn: urn:aia:part:9300:series.NAS:dash.003
+  style: v3
+- id: aia.part_standard.0168
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9300'
+    series: NAS
+    dash_number: '010'
+  representations:
+    human: NAS9300-010
+    urn: urn:aia:part:9300:series.NAS:dash.010
+  style: v3
+- id: aia.part_standard.0169
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9300'
+    series: NAS
+    dash_number: '110'
+  representations:
+    human: NAS9300-110
+    urn: urn:aia:part:9300:series.NAS:dash.110
+  style: v3
+- id: aia.part_standard.0170
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9300'
+    series: NAS
+    dash_number: '205'
+  representations:
+    human: NAS9300-205
+    urn: urn:aia:part:9300:series.NAS:dash.205
+  style: v3
+- id: aia.part_standard.0171
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9300'
+    series: NAS
+    dash_number: '500'
+  representations:
+    human: NAS9300-500
+    urn: urn:aia:part:9300:series.NAS:dash.500
+  style: v3
+- id: aia.part_standard.0172
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9301'
+    series: NAS
+  representations:
+    human: NAS9301
+    urn: urn:aia:part:9301:series.NAS
+  style: v3
+- id: aia.part_standard.0173
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9302'
+    series: NAS
+  representations:
+    human: NAS9302
+    urn: urn:aia:part:9302:series.NAS
+  style: v3
+- id: aia.part_standard.0174
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9303'
+    series: NAS
+  representations:
+    human: NAS9303
+    urn: urn:aia:part:9303:series.NAS
+  style: v3
+- id: aia.part_standard.0175
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9304'
+    series: NAS
+  representations:
+    human: NAS9304
+    urn: urn:aia:part:9304:series.NAS
+  style: v3
+- id: aia.part_standard.0176
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9305'
+    series: NAS
+  representations:
+    human: NAS9305
+    urn: urn:aia:part:9305:series.NAS
+  style: v3
+- id: aia.part_standard.0177
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9307'
+    series: NAS
+  representations:
+    human: NAS9307
+    urn: urn:aia:part:9307:series.NAS
+  style: v3
+- id: aia.part_standard.0178
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9308'
+    series: NAS
+  representations:
+    human: NAS9308
+    urn: urn:aia:part:9308:series.NAS
+  style: v3
+- id: aia.part_standard.0179
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9309'
+    series: NAS
+  representations:
+    human: NAS9309
+    urn: urn:aia:part:9309:series.NAS
+  style: v3
+- id: aia.part_standard.0180
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9310'
+    series: NAS
+  representations:
+    human: NAS9310
+    urn: urn:aia:part:9310:series.NAS
+  style: v3
+- id: aia.part_standard.0181
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9311'
+    series: NAS
+  representations:
+    human: NAS9311
+    urn: urn:aia:part:9311:series.NAS
+  style: v3
+- id: aia.part_standard.0182
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9400'
+    series: NAS
+  representations:
+    human: NAS9400
+    urn: urn:aia:part:9400:series.NAS
+  style: v3
+- id: aia.part_standard.0183
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9400'
+    series: NAS
+    dash_number: '1'
+  representations:
+    human: NAS9400-1
+    urn: urn:aia:part:9400:series.NAS:dash.1
+  style: v3
+- id: aia.part_standard.0184
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9400'
+    series: NAS
+    dash_number: '2'
+  representations:
+    human: NAS9400-2
+    urn: urn:aia:part:9400:series.NAS:dash.2
+  style: v3
+- id: aia.part_standard.0185
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9400'
+    series: NAS
+    dash_number: '3'
+  representations:
+    human: NAS9400-3
+    urn: urn:aia:part:9400:series.NAS:dash.3
+  style: v3
+- id: aia.part_standard.0186
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9924'
+    series: NAS
+  representations:
+    human: NAS9924
+    urn: urn:aia:part:9924:series.NAS
+  style: v3
+- id: aia.part_standard.0187
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9927'
+    series: NAS
+  representations:
+    human: NAS9927
+    urn: urn:aia:part:9927:series.NAS
+  style: v3
+- id: aia.part_standard.0188
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9930'
+    series: NAS
+  representations:
+    human: NAS9930
+    urn: urn:aia:part:9930:series.NAS
+  style: v3
+- id: aia.part_standard.0189
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9932'
+    series: NAS
+  representations:
+    human: NAS9932
+    urn: urn:aia:part:9932:series.NAS
+  style: v3
+- id: aia.part_standard.0190
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9932'
+    series: NAS
+    dash_number: '1'
+  representations:
+    human: NAS9932-1
+    urn: urn:aia:part:9932:series.NAS:dash.1
+  style: v3
+- id: aia.part_standard.0191
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9932'
+    series: NAS
+    dash_number: '2'
+  representations:
+    human: NAS9932-2
+    urn: urn:aia:part:9932:series.NAS:dash.2
+  style: v3
+- id: aia.part_standard.0192
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9932'
+    series: NAS
+    dash_number: '3'
+  representations:
+    human: NAS9932-3
+    urn: urn:aia:part:9932:series.NAS:dash.3
+  style: v3
+- id: aia.part_standard.0193
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9932'
+    series: NAS
+    dash_number: '4'
+  representations:
+    human: NAS9932-4
+    urn: urn:aia:part:9932:series.NAS:dash.4
+  style: v3
+- id: aia.part_standard.0194
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9932'
+    series: NAS
+    dash_number: '5'
+  representations:
+    human: NAS9932-5
+    urn: urn:aia:part:9932:series.NAS:dash.5
+  style: v3
+- id: aia.part_standard.0195
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9933'
+    series: NAS
+  representations:
+    human: NAS9933
+    urn: urn:aia:part:9933:series.NAS
+  style: v3
+- id: aia.part_standard.0196
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9934'
+    series: NAS
+  representations:
+    human: NAS9934
+    urn: urn:aia:part:9934:series.NAS
+  style: v3
+- id: aia.part_standard.0197
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9945'
+    series: NAS
+  representations:
+    human: NAS9945
+    urn: urn:aia:part:9945:series.NAS
+  style: v3
+- id: aia.part_standard.0198
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9945'
+    series: NAS
+    dash_number: '1'
+  representations:
+    human: NAS9945-1
+    urn: urn:aia:part:9945:series.NAS:dash.1
+  style: v3
+- id: aia.part_standard.0199
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9945'
+    series: NAS
+    dash_number: '2'
+  representations:
+    human: NAS9945-2
+    urn: urn:aia:part:9945:series.NAS:dash.2
+  style: v3
+- id: aia.part_standard.0200
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9945'
+    series: NAS
+    dash_number: '3'
+  representations:
+    human: NAS9945-3
+    urn: urn:aia:part:9945:series.NAS:dash.3
+  style: v3
+- id: aia.part_standard.0201
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9945'
+    series: NAS
+    dash_number: '4'
+  representations:
+    human: NAS9945-4
+    urn: urn:aia:part:9945:series.NAS:dash.4
+  style: v3
+- id: aia.part_standard.0202
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9947'
+    series: NAS
+  representations:
+    human: NAS9947
+    urn: urn:aia:part:9947:series.NAS
+  style: v3
+- id: aia.part_standard.0203
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '999'
+    series: NAS
+  representations:
+    human: NAS999
+    urn: urn:aia:part:999:series.NAS
+  style: v3
+- id: aia.part_standard.0204
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '24665'
+    series: NASM
+    series_separator: " "
+  representations:
+    human: NASM 24665
+    urn: urn:aia:part:24665:series.NASM
+  style: v3
+- id: aia.part_standard.0205
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '10971'
+    series: NASM
+  representations:
+    human: NASM10971
+    urn: urn:aia:part:10971:series.NASM
+  style: v3
+- id: aia.part_standard.0206
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1312'
+    series: NASM
+    dash_number: '1'
+  representations:
+    human: NASM1312-1
+    urn: urn:aia:part:1312:series.NASM:dash.1
+  style: v3
+- id: aia.part_standard.0207
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '1312'
+    series: NASM
+    dash_number: '17'
+  representations:
+    human: NASM1312-17
+    urn: urn:aia:part:1312:series.NASM:dash.17
+  style: v3
+- id: aia.part_standard.0208
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '14218'
+    series: NASM
+  representations:
+    human: NASM14218
+    urn: urn:aia:part:14218:series.NASM
+  style: v3
+- id: aia.part_standard.0209
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '14219'
+    series: NASM
+  representations:
+    human: NASM14219
+    urn: urn:aia:part:14219:series.NASM
+  style: v3
+- id: aia.part_standard.0210
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '14493'
+    series: NASM
+  representations:
+    human: NASM14493
+    urn: urn:aia:part:14493:series.NASM
+  style: v3
+- id: aia.part_standard.0211
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '15981'
+    series: NASM
+  representations:
+    human: NASM15981
+    urn: urn:aia:part:15981:series.NASM
+  style: v3
+- id: aia.part_standard.0212
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '16208'
+    series: NASM
+  representations:
+    human: NASM16208
+    urn: urn:aia:part:16208:series.NASM
+  style: v3
+- id: aia.part_standard.0213
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '16535'
+    series: NASM
+  representations:
+    human: NASM16535
+    urn: urn:aia:part:16535:series.NASM
+  style: v3
+- id: aia.part_standard.0214
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '16996'
+    series: NASM
+  representations:
+    human: NASM16996
+    urn: urn:aia:part:16996:series.NASM
+  style: v3
+- id: aia.part_standard.0215
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '17984'
+    series: NASM
+  representations:
+    human: NASM17984
+    urn: urn:aia:part:17984:series.NASM
+  style: v3
+- id: aia.part_standard.0216
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '17985'
+    series: NASM
+  representations:
+    human: NASM17985
+    urn: urn:aia:part:17985:series.NASM
+  style: v3
+- id: aia.part_standard.0217
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '20073'
+    series: NASM
+  representations:
+    human: NASM20073
+    urn: urn:aia:part:20073:series.NASM
+  style: v3
+- id: aia.part_standard.0218
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '20600'
+    series: NASM
+  representations:
+    human: NASM20600
+    urn: urn:aia:part:20600:series.NASM
+  style: v3
+- id: aia.part_standard.0219
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '20604'
+    series: NASM
+  representations:
+    human: NASM20604
+    urn: urn:aia:part:20604:series.NASM
+  style: v3
+- id: aia.part_standard.0220
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '20700'
+    series: NASM
+  representations:
+    human: NASM20700
+    urn: urn:aia:part:20700:series.NASM
+  style: v3
+- id: aia.part_standard.0221
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21042'
+    series: NASM
+  representations:
+    human: NASM21042
+    urn: urn:aia:part:21042:series.NASM
+  style: v3
+- id: aia.part_standard.0222
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21056'
+    series: NASM
+  representations:
+    human: NASM21056
+    urn: urn:aia:part:21056:series.NASM
+  style: v3
+- id: aia.part_standard.0223
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21059'
+    series: NASM
+  representations:
+    human: NASM21059
+    urn: urn:aia:part:21059:series.NASM
+  style: v3
+- id: aia.part_standard.0224
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21060'
+    series: NASM
+  representations:
+    human: NASM21060
+    urn: urn:aia:part:21060:series.NASM
+  style: v3
+- id: aia.part_standard.0225
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21061'
+    series: NASM
+  representations:
+    human: NASM21061
+    urn: urn:aia:part:21061:series.NASM
+  style: v3
+- id: aia.part_standard.0226
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21062'
+    series: NASM
+  representations:
+    human: NASM21062
+    urn: urn:aia:part:21062:series.NASM
+  style: v3
+- id: aia.part_standard.0227
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21063'
+    series: NASM
+  representations:
+    human: NASM21063
+    urn: urn:aia:part:21063:series.NASM
+  style: v3
+- id: aia.part_standard.0228
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21070'
+    series: NASM
+  representations:
+    human: NASM21070
+    urn: urn:aia:part:21070:series.NASM
+  style: v3
+- id: aia.part_standard.0229
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21071'
+    series: NASM
+  representations:
+    human: NASM21071
+    urn: urn:aia:part:21071:series.NASM
+  style: v3
+- id: aia.part_standard.0230
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21074'
+    series: NASM
+  representations:
+    human: NASM21074
+    urn: urn:aia:part:21074:series.NASM
+  style: v3
+- id: aia.part_standard.0231
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21075'
+    series: NASM
+  representations:
+    human: NASM21075
+    urn: urn:aia:part:21075:series.NASM
+  style: v3
+- id: aia.part_standard.0232
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21076'
+    series: NASM
+  representations:
+    human: NASM21076
+    urn: urn:aia:part:21076:series.NASM
+  style: v3
+- id: aia.part_standard.0233
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21086'
+    series: NASM
+  representations:
+    human: NASM21086
+    urn: urn:aia:part:21086:series.NASM
+  style: v3
+- id: aia.part_standard.0234
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21097'
+    series: NASM
+  representations:
+    human: NASM21097
+    urn: urn:aia:part:21097:series.NASM
+  style: v3
+- id: aia.part_standard.0235
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21098'
+    series: NASM
+  representations:
+    human: NASM21098
+    urn: urn:aia:part:21098:series.NASM
+  style: v3
+- id: aia.part_standard.0236
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21134'
+    series: NASM
+  representations:
+    human: NASM21134
+    urn: urn:aia:part:21134:series.NASM
+  style: v3
+- id: aia.part_standard.0237
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21143'
+    series: NASM
+    style: '2'
+  representations:
+    human: NASM21143/2
+    urn: urn:aia:part:21143:series.NASM:style.2
+  style: v3
+- id: aia.part_standard.0238
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21299'
+    series: NASM
+  representations:
+    human: NASM21299
+    urn: urn:aia:part:21299:series.NASM
+  style: v3
+- id: aia.part_standard.0239
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21322'
+    series: NASM
+  representations:
+    human: NASM21322
+    urn: urn:aia:part:21322:series.NASM
+  style: v3
+- id: aia.part_standard.0240
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '21326'
+    series: NASM
+  representations:
+    human: NASM21326
+    urn: urn:aia:part:21326:series.NASM
+  style: v3
+- id: aia.part_standard.0241
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '24665'
+    series: NASM
+  representations:
+    human: NASM24665
+    urn: urn:aia:part:24665:series.NASM
+  style: v3
+- id: aia.part_standard.0242
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '24667'
+    series: NASM
+  representations:
+    human: NASM24667
+    urn: urn:aia:part:24667:series.NASM
+  style: v3
+- id: aia.part_standard.0243
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '27039'
+    series: NASM
+  representations:
+    human: NASM27039
+    urn: urn:aia:part:27039:series.NASM
+  style: v3
+- id: aia.part_standard.0244
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '27384'
+    series: NASM
+  representations:
+    human: NASM27384
+    urn: urn:aia:part:27384:series.NASM
+  style: v3
+- id: aia.part_standard.0245
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '27980'
+    series: NASM
+  representations:
+    human: NASM27980
+    urn: urn:aia:part:27980:series.NASM
+  style: v3
+- id: aia.part_standard.0246
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '28042'
+    series: NASM
+  representations:
+    human: NASM28042
+    urn: urn:aia:part:28042:series.NASM
+  style: v3
+- id: aia.part_standard.0247
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '315'
+    series: NASM
+  representations:
+    human: NASM315
+    urn: urn:aia:part:315:series.NASM
+  style: v3
+- id: aia.part_standard.0248
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '316'
+    series: NASM
+  representations:
+    human: NASM316
+    urn: urn:aia:part:316:series.NASM
+  style: v3
+- id: aia.part_standard.0249
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '320'
+    series: NASM
+  representations:
+    human: NASM320
+    urn: urn:aia:part:320:series.NASM
+  style: v3
+- id: aia.part_standard.0250
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '33540'
+    series: NASM
+  representations:
+    human: NASM33540
+    urn: urn:aia:part:33540:series.NASM
+  style: v3
+- id: aia.part_standard.0251
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '35275'
+    series: NASM
+  representations:
+    human: NASM35275
+    urn: urn:aia:part:35275:series.NASM
+  style: v3
+- id: aia.part_standard.0252
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '35276'
+    series: NASM
+  representations:
+    human: NASM35276
+    urn: urn:aia:part:35276:series.NASM
+  style: v3
+- id: aia.part_standard.0253
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '35649'
+    series: NASM
+  representations:
+    human: NASM35649
+    urn: urn:aia:part:35649:series.NASM
+  style: v3
+- id: aia.part_standard.0254
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '35650'
+    series: NASM
+  representations:
+    human: NASM35650
+    urn: urn:aia:part:35650:series.NASM
+  style: v3
+- id: aia.part_standard.0255
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '35674'
+    series: NASM
+  representations:
+    human: NASM35674
+    urn: urn:aia:part:35674:series.NASM
+  style: v3
+- id: aia.part_standard.0256
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '35756'
+    series: NASM
+  representations:
+    human: NASM35756
+    urn: urn:aia:part:35756:series.NASM
+  style: v3
+- id: aia.part_standard.0257
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '386'
+    series: NASM
+  representations:
+    human: NASM386
+    urn: urn:aia:part:386:series.NASM
+  style: v3
+- id: aia.part_standard.0258
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '3926'
+    series: NASM
+  representations:
+    human: NASM3926
+    urn: urn:aia:part:3926:series.NASM
+  style: v3
+- id: aia.part_standard.0259
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '45938'
+    series: NASM
+    style: '3'
+  representations:
+    human: NASM45938/3
+    urn: urn:aia:part:45938:series.NASM:style.3
+  style: v3
+- id: aia.part_standard.0260
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '47195'
+    series: NASM
+  representations:
+    human: NASM47195
+    urn: urn:aia:part:47195:series.NASM
+  style: v3
+- id: aia.part_standard.0261
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '47196'
+    series: NASM
+  representations:
+    human: NASM47196
+    urn: urn:aia:part:47196:series.NASM
+  style: v3
+- id: aia.part_standard.0262
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '51045'
+    series: NASM
+  representations:
+    human: NASM51045
+    urn: urn:aia:part:51045:series.NASM
+  style: v3
+- id: aia.part_standard.0263
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '51047'
+    series: NASM
+  representations:
+    human: NASM51047
+    urn: urn:aia:part:51047:series.NASM
+  style: v3
+- id: aia.part_standard.0264
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '51833'
+    series: NASM
+  representations:
+    human: NASM51833
+    urn: urn:aia:part:51833:series.NASM
+  style: v3
+- id: aia.part_standard.0265
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '51862'
+    series: NASM
+  representations:
+    human: NASM51862
+    urn: urn:aia:part:51862:series.NASM
+  style: v3
+- id: aia.part_standard.0266
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '525'
+    series: NASM
+  representations:
+    human: NASM525
+    urn: urn:aia:part:525:series.NASM
+  style: v3
+- id: aia.part_standard.0267
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '63540'
+    series: NASM
+    style: '4'
+  representations:
+    human: NASM63540/4
+    urn: urn:aia:part:63540:series.NASM:style.4
+  style: v3
+- id: aia.part_standard.0268
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '63540'
+    series: NASM
+    style: '6'
+  representations:
+    human: NASM63540/6
+    urn: urn:aia:part:63540:series.NASM:style.6
+  style: v3
+- id: aia.part_standard.0269
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '7839'
+    series: NASM
+  representations:
+    human: NASM7839
+    urn: urn:aia:part:7839:series.NASM
+  style: v3
+- id: aia.part_standard.0270
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '81177'
+    series: NASM
+    style: '3'
+  representations:
+    human: NASM81177/3
+    urn: urn:aia:part:81177:series.NASM:style.3
+  style: v3
+- id: aia.part_standard.0271
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '9006'
+    series: NASM
+  representations:
+    human: NASM9006
+    urn: urn:aia:part:9006:series.NASM
+  style: v3
+- id: aia.part_standard.0272
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '90726'
+    series: NASM
+  representations:
+    human: NASM90726
+    urn: urn:aia:part:90726:series.NASM
+  style: v3
+- id: aia.part_standard.0273
+  identifier:
+    _type: pubid:aia:part-standard
+    number: '91524'
+    series: NASM
+  representations:
+    human: NASM91524
+    urn: urn:aia:part:91524:series.NASM
+  style: v3

@@ -264,7 +264,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Fifty-three flavors are ported: `doi` (bootstrap), the
+Fifty-four flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -461,6 +461,23 @@ prefixed spelling), the Simplified Technical English specification
 `urn:asd-stan:<pren|en|tr|ips|ste|sms>:<number>` plus the identity atoms in
 order, and the printed separators / markers / prefixes are spelling facets
 the canonical hash drops when they carry their default).
+The `aia` port followed it (pubid#50: the four AIA leaf types — the
+National Aerospace Standards program and the association's own
+publications — over one flat attribute table, dispatched on the series
+token alone: `MS` is a military standard, `AIA`/`SGC` a specification, a
+report series letter a report, and every other series a part standard).
+The part-standard faces are `NAS 1149`, `NAS488`, `NAS 1149 Rev 3`,
+`NAS9300-003`, `NAS1121-NAS1128`, `NASM 24665`, `NASM21143/2`, `NAM 1113`
+and `NA0132` / `NA 0132`; the military standards `MS 24665`,
+`MS 24665RevA` and `MS 24665 Rev A`; the report `AIA R-017`; the
+specifications `AIA-07500-001` and `SGC-1`; and the joint face
+`AIA/NAS 979`, whose `AIA` token lands in `copublishers`. The URN is
+`urn:aia:<part|ms|report|spec>:<number>` plus the identity atoms in
+order (`urn:aia:part:1149:series.NAS:rev.3`,
+`urn:aia:ms:24665:series.MS:rev.A`, `urn:aia:report:017:rseries.R`), and
+the series separator / revision marker are spelling facets the canonical
+hash drops at their default. The S-Series IPS codes the AIA site also
+lists stay on `asd_stan` — one designation, one flavor).
 Measured against the testsuite at the pinned ref — every gated case
 passes except the one api ledger row (below), nothing hidden:
 
@@ -518,7 +535,8 @@ passes except the one api ledger row (below), nothing hidden:
 | easc  | 167         | 167    | 0                    | 167      | 167    | 167    | 167         |
 | calconnect | 189     | 189    | 8                    | 189      | 189    | 189    | 189         |
 | asd_stan | 142     | 142    | 0                    | 142      | 142    | 142    | 142         |
-| **all**| **111,701** | 121,964 | 375                 | 121,961  | 111,701 | 110,900 | 111,701    |
+| aia   | 274         | 274    | 0                    | 274      | 274    | 274    | 274         |
+| **all**| **111,975** | 122,243 | 375                 | 122,240  | 111,975 | 111,174 | 111,975    |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -554,9 +572,13 @@ The `bipm` slice is clean with 107 gated cases plus 5 `_negative.yaml` rows.
 The `easc` slice is clean with 167 gated cases (no `_negative.yaml`).
 The `calconnect` slice is clean with 189 gated cases plus 8 `_negative.yaml` rows.
 The `asd_stan` slice is clean with 142 gated cases (no `_negative.yaml`);
-it is the one slice vendored at its own flavor-only pin
+it is the first slice vendored at its own flavor-only pin
 (`testsuite_ref_asd_stan`, the asd_stan corpus freeze), because its corpus
 postdates `testsuite_ref`.
+The `aia` slice is clean with 274 gated cases (no `_negative.yaml`); it is
+the second slice at its own flavor-only pin (`testsuite_ref_aia`, the aia
+corpus freeze — the same commit the asd_stan pin names, read separately),
+because `tests/aia/` does not exist at `testsuite_ref` either.
 The `doi_pfs` slice is the first PFS-compiled twin (pubid#50): clean (0
 known mismatches), 3 gated cases plus 4 `_negative.yaml` rows, and every
 row's hash / human / URN byte-identical with the coded `doi` slice's — the
@@ -606,7 +628,7 @@ and the `ed.N` edition folds onto `version` + `is_edition`.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 52 corpus slices measure 111,701 gated cases; `iec` is ported
+The 53 corpus slices measure 111,975 gated cases; `iec` is ported
 without a corpus slice (the scoped port). `adobe`
 carries no conformance ground truth yet, so its artifact is vendored
 without a ported flavor (the runner reports it as vendored-not-ported

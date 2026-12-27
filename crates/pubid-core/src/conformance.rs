@@ -193,6 +193,10 @@ pub enum Identifier {
     /// `prEN` / `EN` / `TR`, the S-Series IPS specifications, the
     /// Simplified Technical English specification and the SMS series).
     AsdStan(crate::asd_stan::AsdStanIdentifier),
+    /// An AIA identifier (the four leaf types: the NAS part standards, the
+    /// `MS` military standards, the association's reports and its
+    /// specifications).
+    Aia(crate::aia::AiaIdentifier),
 }
 
 impl Identifier {
@@ -247,6 +251,7 @@ impl Identifier {
             Identifier::Bipm(id) => id.to_hash(),
             Identifier::Easc(id) => id.to_hash(),
             Identifier::AsdStan(id) => id.to_hash(),
+            Identifier::Aia(id) => id.to_hash(),
         }
     }
 
@@ -301,6 +306,7 @@ impl Identifier {
             Identifier::Bipm(id) => id.to_human(),
             Identifier::Easc(id) => id.to_human(),
             Identifier::AsdStan(id) => id.to_human(),
+            Identifier::Aia(id) => id.to_human(),
         }
     }
 
@@ -355,6 +361,7 @@ impl Identifier {
             Identifier::Bipm(id) => id.to_urn(),
             Identifier::Easc(id) => Some(id.to_urn()),
             Identifier::AsdStan(id) => Some(id.to_urn()),
+            Identifier::Aia(id) => Some(id.to_urn()),
         }
     }
 
@@ -491,6 +498,9 @@ impl Identifier {
             _ if kind.starts_with(crate::asd_stan::KIND_PREFIX) => Ok(Identifier::AsdStan(
                 crate::asd_stan::AsdStanIdentifier::from_hash(hash)?,
             )),
+            _ if kind.starts_with(crate::aia::KIND_PREFIX) => {
+                Ok(Identifier::Aia(crate::aia::AiaIdentifier::from_hash(hash)?))
+            }
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -614,6 +624,7 @@ flavor_impls!(
     "easc" => EascImpl, Easc, crate::easc::EascIdentifier,
     "calconnect" => CalconnectImpl, Calconnect, CalconnectIdentifier, entry = crate::calconnect::parse_entry,
     "asd_stan" => AsdStanImpl, AsdStan, crate::asd_stan::AsdStanIdentifier,
+    "aia" => AiaImpl, Aia, crate::aia::AiaIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -1192,6 +1203,13 @@ vendored_corpora!(
         ("safety_management_standard.yaml", ASD_STAN_SAFETY_MANAGEMENT_STANDARD),
         ("simplified_technical_english.yaml", ASD_STAN_SIMPLIFIED_TECHNICAL_ENGLISH),
         ("technical_report.yaml", ASD_STAN_TECHNICAL_REPORT),
+    ],
+    "aia" => [
+        ("_status.yaml", AIA_STATUS),
+        ("military_standard.yaml", AIA_MILITARY_STANDARD),
+        ("part_standard.yaml", AIA_PART_STANDARD),
+        ("report.yaml", AIA_REPORT),
+        ("specification.yaml", AIA_SPECIFICATION),
     ],
 );
 

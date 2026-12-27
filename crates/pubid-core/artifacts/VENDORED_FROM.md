@@ -27,9 +27,18 @@ because the envelope postdates the `grammar_ref` pin (it landed with the
 AIA grammar at d1f126c and rides with other flavors' own rebakes). CI
 gates it against a checkout of that ref.
 
+A second envelope is not from that snapshot either, for the same reason:
+`aia.json` is a byte copy of `artifacts/aia.json` at its own flavor-only
+pin `grammar_ref_aia` (`pubid/pubid-grammar@1c2c4ac31699c468eb661e762526a23e8ea94ea4`
+today — the same commit the asd_stan pin names, read separately so
+either pin can move on its own). The envelope landed at d1f126c with the
+asd_stan one and is unchanged since; CI gates it against its own
+checkout.
+
 | flavor | sha256 (file) |
 | ------ | ------------- |
 | adobe | `bbe16cb1ac23cc17c743c7fe6c2b84e85e663cd5f84a33355b7cd3126784d142` |
+| aia | `55669a7aef4599f1476d4acaf607efc6c0ccc708ce4dbd49314e2fd9549c3fc6` |
 | amca | `51ec2c39eae0e18e03bafbb4e34084053cfb64edab0a48fc959734b3e0200364` |
 | ansi | `90feedfaada002fc0c70ebab2790c74da4767e13f6216d764e455f6fe5848d5a` |
 | api | `870fb6cfd0d3b567dda4f453864cb57f5fb9ab4a8db85992e80c8ac2720a3acb` |
@@ -309,10 +318,32 @@ Notes:
   before a four-digit run is the number's dash part (the grammar claims
   it before the date face), so the catalogue's `ASD-STAN EN 9100-2018`
   spelling is one number with no year.
+- `aia` is the port that followed asd_stan (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/aia.json` at its OWN flavor-only
+  pin `grammar_ref_aia` (grammar main 1c2c4ac — the envelope landed at
+  d1f126c, the commit the asd_stan envelope landed in, and is unchanged
+  since), not at `grammar_ref`, which predates it. Its single
+  `identifier` entry binds one FLAT capture wire — every binding path is
+  the capture's own name — over the four ordered-choice faces: the NAS
+  family (`copublisher`, `series`, `series_separator`, `number`, then the
+  `range_end` / `style` / `dash_number` choice and the `revision_marker` +
+  `revision` pair), the `MS` military-standard face (the same captures
+  behind the `MS` token), the report face (`report_series`, `number`) and
+  the specification face (`series`, `number`, `dash_number`). There is NO
+  type marker in the wire: the series token is the dispatch (`MS` →
+  military standard, `AIA`/`SGC` → specification, a `report_series` →
+  report, everything else → part standard), exactly as the reference's
+  `Builder#select_class`. `NASM`/`NAM` are tried before `NAS`/`NA` (the
+  ordered choice), so the metric `M` never falls to the number, and the
+  range face requires leading letters — which is what separates
+  `NAS1121-NAS1128` from the dash number of `NAS9300-003`. The
+  S-Series IPS codes the AIA site also lists (`S1000D` … `SX000i`) are
+  the asd_stan flavor's and are rejected here.
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.
 
 Refresh by re-copying the files from the new grammar ref and updating
 the `grammar_ref` entry in `/pins.yaml` together with this note (the
-`asd_stan` envelope moves with `grammar_ref_asd_stan`, its own pin).
+`asd_stan` envelope moves with `grammar_ref_asd_stan` and the `aia`
+envelope with `grammar_ref_aia`, their own pins).

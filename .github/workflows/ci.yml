@@ -20,8 +20,10 @@ jobs:
         run: |
           echo "grammar_ref=$(sed -n 's/^grammar_ref: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
           echo "grammar_ref_asd_stan=$(sed -n 's/^grammar_ref_asd_stan: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
+          echo "grammar_ref_aia=$(sed -n 's/^grammar_ref_aia: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
           echo "testsuite_ref=$(sed -n 's/^testsuite_ref: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
           echo "testsuite_ref_asd_stan=$(sed -n 's/^testsuite_ref_asd_stan: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
+          echo "testsuite_ref_aia=$(sed -n 's/^testsuite_ref_aia: *//p' pins.yaml)" >> "$GITHUB_OUTPUT"
 
       - name: Checkout pinned pubid-grammar
         uses: actions/checkout@v4
@@ -37,6 +39,13 @@ jobs:
           ref: ${{ steps.pins.outputs.grammar_ref_asd_stan }}
           path: pubid-grammar-asd-stan
 
+      - name: Checkout pinned pubid-grammar (the aia flavor ref)
+        uses: actions/checkout@v4
+        with:
+          repository: pubid/pubid-grammar
+          ref: ${{ steps.pins.outputs.grammar_ref_aia }}
+          path: pubid-grammar-aia
+
       - name: Checkout pinned pubid-testsuite
         uses: actions/checkout@v4
         with:
@@ -50,6 +59,13 @@ jobs:
           repository: pubid/pubid-testsuite
           ref: ${{ steps.pins.outputs.testsuite_ref_asd_stan }}
           path: pubid-testsuite-asd-stan
+
+      - name: Checkout pinned pubid-testsuite (the aia flavor ref)
+        uses: actions/checkout@v4
+        with:
+          repository: pubid/pubid-testsuite
+          ref: ${{ steps.pins.outputs.testsuite_ref_aia }}
+          path: pubid-testsuite-aia
 
       - name: Read the relations-round testsuite ref (the graph dataset source)
         id: pins_relations
@@ -69,8 +85,8 @@ jobs:
           # Every vendored envelope is a byte copy of artifacts/<flavor>.json
           # at the single grammar_ref pin (the flavor-only grammar pins
           # collapsed here: their blobs are identical to main). The
-          # asd_stan envelope carries its own flavor-only pin — see the
-          # dedicated gate below.
+          # asd_stan and aia envelopes carry their own flavor-only pins —
+          # see the dedicated gates below.
           for flavor in doi isbn iana oasis xsf un ogc ietf w3c api amca \
             nesc ire ecma gb gost adobe plateau evs ccsds cen_cenelec nema \
             jis etsi doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs \
@@ -91,16 +107,26 @@ jobs:
           cmp "pubid-grammar-asd-stan/artifacts/asd_stan.json" \
               "crates/pubid-core/artifacts/asd_stan.json"
 
+      - name: Vendored aia artifact matches its pinned grammar ref (drift gate)
+        run: |
+          # The aia flavor (grammar_ref_aia) carries its own flavor-only
+          # pin, for the reason the asd_stan envelope does: it landed with
+          # the asd_stan envelope at d1f126c and postdates the grammar_ref
+          # pin. Its value is the asd_stan pin's today; the two are read
+          # separately so either can move on its own.
+          cmp "pubid-grammar-aia/artifacts/aia.json" \
+              "crates/pubid-core/artifacts/aia.json"
+
       - name: Vendored slices match the pinned testsuite ref (drift gate)
         run: |
           # Every vendored slice is a byte copy of tests/<flavor>/ at the
           # single testsuite_ref pin (the flavor-only testsuite pins
           # collapsed here: the ansi, wmo, iho and iala slices are
-          # byte-identical to main). The asd_stan slice carries its own
-          # flavor-only pin — see the dedicated gate below.
+          # byte-identical to main). The asd_stan and aia slices carry
+          # their own flavor-only pins — see the dedicated gates below.
           for dir in crates/pubid-core/fixtures/testsuite/*/; do
             flavor=$(basename "$dir")
-            if [ "$flavor" = asd_stan ]; then continue; fi
+            if [ "$flavor" = asd_stan ] || [ "$flavor" = aia ]; then continue; fi
             for file in "$dir"*.yaml; do
               # Vendored-only flavors (e.g. ire, nesc) carry no tests/<flavor>/
               # corpus in the testsuite checkout — nothing to drift against.
@@ -118,6 +144,17 @@ jobs:
           for file in crates/pubid-core/fixtures/testsuite/asd_stan/*.yaml; do
             cmp "$file" \
                 "pubid-testsuite-asd-stan/tests/asd_stan/$(basename "$file")"
+          done
+
+      - name: Vendored aia slice matches its pinned testsuite ref (drift gate)
+        run: |
+          # The aia slice (testsuite_ref_aia) carries its own flavor-only
+          # pin, for the reason the asd_stan slice does: it landed in the
+          # same corpus round and postdates testsuite_ref, which carries no
+          # tests/aia/ corpus.
+          for file in crates/pubid-core/fixtures/testsuite/aia/*.yaml; do
+            cmp "$file" \
+                "pubid-testsuite-aia/tests/aia/$(basename "$file")"
           done
 
       - name: Graph dataset matches its pinned testsuite relations ref (drift gate)
@@ -174,6 +211,15 @@ jobs:
           # to this checkout by the drift gate). This run gates the
           # checkout itself.
           cargo run -q -p conformance -- --testsuite pubid-testsuite-asd-stan/tests --flavor asd_stan
+
+      - name: Conformance (the aia checkout at its pinned ref)
+        run: |
+          # The aia slice postdates the testsuite_ref pin (see /pins.yaml,
+          # testsuite_ref_aia), so the generic checkout run above falls
+          # back to the vendored slice for it (byte-identical to this
+          # checkout by the drift gate). This run gates the checkout
+          # itself.
+          cargo run -q -p conformance -- --testsuite pubid-testsuite-aia/tests --flavor aia
 
       - name: CLI smoke
         run: |
@@ -264,12 +310,23 @@ jobs:
           cargo run -q -p pubid -- parse "ASD-STAN EN 9100:2018" --flavor asd_stan --json
           cargo run -q -p pubid -- parse "S1000D Issue 6.0" --flavor asd_stan
           cargo run -q -p pubid -- parse "SM-0001 Issue C" --flavor asd_stan
+          cargo run -q -p pubid -- parse "NAS 1149" --flavor aia
+          cargo run -q -p pubid -- parse "MS 24665RevA" --flavor aia --json
+          cargo run -q -p pubid -- parse "AIA R-017" --flavor aia
+          cargo run -q -p pubid -- parse "AIA/NAS 979" --flavor aia
           # The URN surface, both namespace classes.
           cargo run -q -p pubid -- urn "XEP 0004"
           cargo run -q -p pubid -- urn "IHO B-12 2.0.3"
           cargo run -q -p pubid -- urn "WMO-No. 8" --json
           # Detection and the exit-code contract.
           cargo run -q -p pubid -- detect "RFC 9110" --json
+          # The aia leading tokens are shared with other flavors' generic
+          # parses (the gb artifact accepts `MS 24665`, bsi+gb accept
+          # `NAS 1234`, bsi/iana/ieee accept `NA0001`), so detection is the
+          # gate for the prefix vote naming exactly one owner.
+          cargo run -q -p pubid -- detect "MS 24665"
+          cargo run -q -p pubid -- detect "NAS 1234" --json
+          cargo run -q -p pubid -- detect "NA0001"
           ! cargo run -q -p pubid -- parse "nothing accepts this" 2>/dev/null
           ! cargo run -q -p pubid -- parse "X" --flavor nosuchflavor 2>/dev/null
           # The resolver layer (the #23 mapping): the canonical URL,

@@ -1,0 +1,20 @@
+---
+- id: aia.specification.0002
+  identifier:
+    _type: pubid:aia:specification
+    number: '07500'
+    series: AIA
+    dash_number: '001'
+  representations:
+    human: AIA-07500-001
+    urn: urn:aia:spec:07500:series.AIA:dash.001
+  style: v3
+- id: aia.specification.0274
+  identifier:
+    _type: pubid:aia:specification
+    number: '1'
+    series: SGC
+  representations:
+    human: SGC-1
+    urn: urn:aia:spec:1:series.SGC
+  style: v3

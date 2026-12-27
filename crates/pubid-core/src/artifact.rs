@@ -104,6 +104,7 @@ vendored_artifacts!(
     "easc" => EASC_ARTIFACT, easc_artifact,
     "calconnect" => CALCONNECT_ARTIFACT, calconnect_artifact,
     "asd_stan" => ASD_STAN_ARTIFACT, asd_stan_artifact,
+    "aia" => AIA_ARTIFACT, aia_artifact,
 );
 
 /// A flavor's artifact by name; `None` when the crate carries no
@@ -164,6 +165,7 @@ pub fn flavor_artifact(flavor: &str) -> Option<Result<&'static PargArtifact>> {
         "easc" => Some(easc_artifact()),
         "calconnect" => Some(calconnect_artifact()),
         "asd_stan" => Some(asd_stan_artifact()),
+        "aia" => Some(aia_artifact()),
         _ => None,
     }
 }

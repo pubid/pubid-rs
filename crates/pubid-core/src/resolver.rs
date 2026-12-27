@@ -311,6 +311,10 @@ pub fn detect_identifier(input: &str) -> Result<(String, Identifier), ResolveErr
     Ok((flavor.to_string(), identifier))
 }
 
+/// The AIA leading tokens (the gem's `Pubid::Aia::PREFIXES`): the
+/// association mark and the NAS program's series tokens.
+const AIA_PREFIXES: [&str; 7] = ["AIA", "NAS", "NASM", "NAM", "NA", "MS", "SGC"];
+
 /// Whether `flavor` owns the input's leading designator. The table
 /// carries the flavors with a clean anchor token; it exists to order
 /// detection hits, never to define membership (the grammars decide
@@ -454,10 +458,15 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
         }
         // The BSI heads (the gem's `Pubid::Bsi::PREFIXES`): the publisher
         // tokens, the native series/type tokens that begin a reference
-        // and the national-annex (`NA`, `NA+A1:2015 to …`), standalone
-        // amendment (`AMD 11015`) and `DISC PD …` heads. The aerospace
-        // single-letter prefixes stay out (ambiguous); the bare adopted
-        // forms (`ISO…`, `EN…`) route to their own SDOs.
+        // and the national-annex (`NA to BS EN …`, `NA+A1:2015 to …`),
+        // standalone amendment (`AMD 11015`) and `DISC PD …` heads. The
+        // aerospace single-letter prefixes stay out (ambiguous); the bare
+        // adopted forms (`ISO…`, `EN…`) route to their own SDOs. The
+        // national-annex vote is the annex FACE, not the bare `NA` token:
+        // that token is also the AIA metric series (`NA 0132`, `NA0001`,
+        // `NA0001-NA0006`), which prints a number where the annex prints
+        // `to`, so a bare-token vote here would leave every `NA <number>`
+        // designation with two owners.
         "bsi" => {
             matches!(
                 word,
@@ -465,7 +474,6 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
                     | "DD"
                     | "PD"
                     | "PAS"
-                    | "NA"
                     | "TS"
                     | "HB"
                     | "PP"
@@ -474,6 +482,7 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
                     | "AMD"
                     | "DISC"
             ) || word.starts_with("NA+")
+                || upper.starts_with("NA TO ")
         }
         // The ASME head (the gem's `Pubid::Asme::PREFIXES`, the sole
         // publisher token) plus its `ASME/ANS` joint face. The other
@@ -582,6 +591,24 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
                 | "SX001G"
                 | "SX005G"
         ),
+        // The AIA heads (the gem's `Pubid::Aia::PREFIXES`): the
+        // association mark and the NAS program's series tokens. The glued
+        // catalogue faces (`NAS488`, `NA0132`, `NA0001-NA0006`) and the
+        // dash-joined specification faces (`AIA-07500-001`, `SGC-1`) print
+        // no space after the token, so a digit / dash / slash continuation
+        // counts as the same head — without it `NAS488` and `MS 24665`
+        // would stay unowned against the gb artifact's generic
+        // `<publisher> <number>` parse. The head token carries the
+        // `AIA/NAS` joint face (`AIA/NAS 979`). BSI's national annex
+        // (`NA to BS EN …`) prints the shared `NA` token with no number
+        // behind it; the AIA grammar rejects that string, so it never
+        // reaches this vote and stays with bsi.
+        "aia" => AIA_PREFIXES.iter().any(|prefix| {
+            head == *prefix
+                || head.strip_prefix(prefix).is_some_and(|rest| {
+                    rest.starts_with(|c: char| c.is_ascii_digit() || c == '-' || c == '/')
+                })
+        }),
         _ => false,
     }
 }

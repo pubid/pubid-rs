@@ -29,6 +29,16 @@ testsuite_ref: c7124a71ff5e8b8ec999adec946b6f565e8092d8
 # does not exist there, so ci.yml gates this slice against its own
 # checkout and runs its conformance from there.
 testsuite_ref_asd_stan: 1dbf551575529a18d3b7622aa160c4a99b69d2f3
+# pubid-testsuite main (1dbf5515 — the aia corpus freeze,
+# `round:freeze aia at pubid cddcb8242aae`, the commit after the asd_stan
+# freeze): the aia slice rides in the same round as the asd_stan one and
+# at the same ref, but the flavor carries its OWN flavor-only pin so the
+# two slices' pins move independently (the shape the wmo, iho and iala
+# slices had before their bytes collapsed into testsuite_ref).
+# tests/aia/ (5 files, 274 gated cases) is a byte copy at THIS ref; the
+# corpus does not exist at testsuite_ref, so ci.yml gates this slice
+# against its own checkout and runs its conformance from there.
+testsuite_ref_aia: 1dbf551575529a18d3b7622aa160c4a99b69d2f3
 # pubid-testsuite main (c7124a71): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
@@ -58,3 +68,11 @@ grammar_ref: 1c8dc6ca350a454a087df959d31105c299e381ea
 # into grammar_ref. artifacts/asd_stan.json is a byte copy at THIS ref;
 # ci.yml gates it against its own checkout.
 grammar_ref_asd_stan: 1c2c4ac31699c468eb661e762526a23e8ea94ea4
+# pubid-grammar main (1c2c4ac — the amca year fix, the head commit after
+# the round that landed the aia and asd_stan envelopes together at
+# d1f126c): artifacts/aia.json postdates the grammar_ref pin and rides
+# with the same rebakes the asd_stan envelope does, so the flavor carries
+# its own flavor-only pin (its value is the asd_stan pin's today; the two
+# move independently from here). artifacts/aia.json is a byte copy at THIS
+# ref; ci.yml gates it against its own checkout.
+grammar_ref_aia: 1c2c4ac31699c468eb661e762526a23e8ea94ea4
