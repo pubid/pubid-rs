@@ -201,6 +201,9 @@ pub enum Identifier {
     /// `MS` military standards, the association's reports and its
     /// specifications).
     Aia(crate::aia::AiaIdentifier),
+    /// An Adobe identifier (the technical notes and the slug-keyed
+    /// named publications).
+    Adobe(crate::adobe::AdobeIdentifier),
 }
 
 impl Identifier {
@@ -258,6 +261,7 @@ impl Identifier {
             Identifier::Easc(id) => id.to_hash(),
             Identifier::AsdStan(id) => id.to_hash(),
             Identifier::Aia(id) => id.to_hash(),
+            Identifier::Adobe(id) => id.to_hash(),
         }
     }
 
@@ -315,6 +319,7 @@ impl Identifier {
             Identifier::Easc(id) => id.to_human(),
             Identifier::AsdStan(id) => id.to_human(),
             Identifier::Aia(id) => id.to_human(),
+            Identifier::Adobe(id) => id.to_human(),
         }
     }
 
@@ -372,6 +377,7 @@ impl Identifier {
             Identifier::Easc(id) => Some(id.to_urn()),
             Identifier::AsdStan(id) => Some(id.to_urn()),
             Identifier::Aia(id) => Some(id.to_urn()),
+            Identifier::Adobe(id) => Some(id.to_urn()),
         }
     }
 
@@ -515,6 +521,9 @@ impl Identifier {
             _ if kind.starts_with(crate::aia::KIND_PREFIX) => {
                 Ok(Identifier::Aia(crate::aia::AiaIdentifier::from_hash(hash)?))
             }
+            _ if kind.starts_with(crate::adobe::KIND_PREFIX) => Ok(Identifier::Adobe(
+                crate::adobe::AdobeIdentifier::from_hash(hash)?,
+            )),
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -528,7 +537,39 @@ pub trait FlavorImpl: Sync {
     fn name(&self) -> &'static str;
 
     /// Parse an input spelling; `Err` when the input must be rejected.
+    ///
+    /// The returned identifier is the resolved identity: a non-canonical
+    /// spelling (`API Bull 97:2013`, whose raw parse carries a `year`
+    /// facet) resolves to the identity its canonical render re-parses to
+    /// (`API BULL 97-2013`, `part`), so every spelling of one document
+    /// yields one typed record and one URN. See [`canonical_identity`].
     fn parse(&self, input: &str) -> Result<Identifier>;
+}
+
+/// Resolve a raw parse to its canonical identity: render the parsed
+/// identifier and re-parse that render through the same flavor.
+///
+/// The corpus evaluates an identifier by its identity — the typed
+/// components and URN of the canonical render, not the input spelling's
+/// parse facets (the reference engines' probes re-parse the render the
+/// same way). A spelling whose raw parse carries alias-only facets
+/// (`API Bull 97:2013` binds `year`, its canonical render `API BULL
+/// 97-2013` binds `part`) therefore resolves to the canonical identity.
+/// The re-parse is skipped when the input already is the canonical
+/// render, and when the render does not re-parse the raw parse stands.
+pub fn canonical_identity(
+    input: &str,
+    raw: impl Fn(&str) -> Result<Identifier>,
+) -> Result<Identifier> {
+    let parsed = raw(input)?;
+    let human = parsed.to_human();
+    if human == input {
+        return Ok(parsed);
+    }
+    match raw(&human) {
+        Ok(resolved) => Ok(resolved),
+        Err(_) => Ok(parsed),
+    }
 }
 
 /// The generated `parse` body: the row's own `entry` (a flavor that
@@ -564,7 +605,10 @@ macro_rules! flavor_impls {
                 }
 
                 fn parse(&self, input: &str) -> Result<Identifier> {
-                    flavor_parse!($( entry = $entry, )? $variant, $identifier, input)
+                    let raw = |input: &str| {
+                        flavor_parse!($( entry = $entry, )? $variant, $identifier, input)
+                    };
+                    canonical_identity(input, raw)
                 }
             }
         )*
@@ -641,6 +685,7 @@ flavor_impls!(
     "calconnect" => CalconnectImpl, Calconnect, CalconnectIdentifier, entry = crate::calconnect::parse_entry,
     "asd_stan" => AsdStanImpl, AsdStan, crate::asd_stan::AsdStanIdentifier,
     "aia" => AiaImpl, Aia, crate::aia::AiaIdentifier,
+    "adobe" => AdobeImpl, Adobe, crate::adobe::AdobeIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -1236,6 +1281,10 @@ vendored_corpora!(
         ("_status.yaml", UL_STATUS),
         ("_negative.yaml", UL_NEGATIVE),
         ("standard.yaml", UL_STANDARD),
+    ],
+    "adobe" => [
+        ("_status.yaml", ADOBE_STATUS),
+        ("tech_note.yaml", ADOBE_TECH_NOTE),
     ],
 );
 
@@ -1871,5 +1920,56 @@ mod pending_tests {
         let registry = PendingRegistry::from_yaml("---\n").expect("loads");
         assert!(registry.is_empty());
         assert!(registry.for_case("ansi.standard.0001").is_none());
+    }
+}
+
+#[cfg(test)]
+mod identity_tests {
+    use super::{canonical_identity, Identifier};
+    use crate::error::Result;
+
+    /// The api flavor's raw parse: the alias spelling binds `year`, its
+    /// canonical render binds `part` — the shape the resolution mirrors.
+    fn raw_api(input: &str) -> Result<Identifier> {
+        Ok(Identifier::Api(crate::api::ApiIdentifier::parse(input)?))
+    }
+
+    #[test]
+    fn an_alias_spelling_resolves_to_the_canonical_identity() {
+        let direct = raw_api("API Bull 97:2013").expect("parse");
+        assert_eq!(
+            direct.to_hash().get("year").and_then(|v| v.as_str()),
+            Some("2013")
+        );
+        let resolved = canonical_identity("API Bull 97:2013", raw_api).expect("parse");
+        assert_eq!(resolved.to_human(), "API BULL 97-2013");
+        assert_eq!(
+            resolved.to_hash().get("part").and_then(|v| v.as_str()),
+            Some("2013")
+        );
+        assert!(resolved.to_hash().get("year").is_none());
+        assert_eq!(resolved.to_urn().as_deref(), Some("urn:api:std:97:-2013"));
+    }
+
+    #[test]
+    fn a_canonical_spelling_is_its_own_identity() {
+        let resolved = canonical_identity("API BULL 97-2013", raw_api).expect("parse");
+        assert_eq!(resolved, raw_api("API BULL 97-2013").expect("parse"));
+    }
+
+    #[test]
+    fn a_render_that_does_not_re_parse_keeps_the_raw_parse() {
+        // The resolution is a mirror, never a new rejection: when the
+        // render does not read back, the raw parse stands.
+        let parsed = raw_api("API MPMS CH 11.2.5").expect("parse");
+        let raw = |input: &str| {
+            if input == "API MPMS CH 11.2.5" {
+                Ok(parsed.clone())
+            } else {
+                Err(crate::error::Error::MissingAttribute { capture: "number" })
+            }
+        };
+        let resolved = canonical_identity("API MPMS CH 11.2.5", raw).expect("resolve");
+        assert_eq!(resolved, parsed);
     }
 }

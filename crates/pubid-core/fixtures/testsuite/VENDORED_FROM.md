@@ -236,6 +236,10 @@ The `ul` slice joined in the same round (pubid#930): a byte copy of
 `tests/ul/` (3 files — the single `standard.yaml` class fixture (12 rows),
 `_negative.yaml` (4 rows) and a clean `_status.yaml`).
 
+The `adobe` slice joined with the benchmark-parity round: a byte copy of
+`tests/adobe/` at `testsuite_ref` (the tech notes and the clean status
+gate; `_normalization.yaml` is exporter metadata).
+
 The slices make the conformance runs self-contained (`cargo test` needs
 no network). CI additionally runs the conformance binary against a full
 clone of the testsuite at the pinned ref, and fails the build when any
@@ -243,6 +247,9 @@ file drifts from that ref.
 
 File sha256s at the pinned ref:
 
+- adobe:
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `tech_note.yaml` sha256 80659809090d146de6b3032ec17197fad9674265b4ebc1e2cff0806ae94e6574
 - amca:
   - `_negative.yaml` sha256 efd708c9aacbc63ac248d88ae71330605b9b4c691778d5eba32f30672b1961aa
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f

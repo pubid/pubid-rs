@@ -66,6 +66,15 @@ grammar anchors on the input's designator — `RFC` → ietf,
 input several flavors genuinely own (the IHO/WMO shared S-numbers,
 say) needs `--flavor`.
 
+A parse resolves the input to its **canonical identity**: the typed
+hash and the URN are those of the canonical render re-parsed through
+the same flavor, so every spelling of one document yields one typed
+record and one URN. The re-parse is skipped when the input already is
+the canonical render, and when the render does not re-parse the raw
+parse stands. (`API Bull 97:2013` — whose raw parse binds a `year`
+facet — resolves to `API BULL 97-2013`, whose identity carries
+`part 2013`: the same document, the same record.)
+
 Exit codes mirror the wasm verdict classes:
 
 | code | class | meaning |
@@ -157,8 +166,11 @@ own. The JS surface mirrors the Rust API:
 The parse report carries the typed tree (the canonical `_type`-tagged
 attribute hash), the canonical human, and the URN with its namespace
 class (`urn` for the RFC 8141 forms, `mrn` for the
-`urn:mrn:` guidance forms — IHO/IALA/WMO). The verdict `code` classes
-are `unknown_flavor`, `parse`, `invalid`, `artifact`.
+`urn:mrn:` guidance forms — IHO/IALA/WMO) — all three of the resolved
+identity (parse → render → re-parse through the same flavor, the
+corpus's own canonicalization rule, so an alias spelling reports the
+canonical record, never its input-only facets). The verdict `code`
+classes are `unknown_flavor`, `parse`, `invalid`, `artifact`.
 
 The grammar artifacts are **bundled**, not fetched: the ported
 flavors' envelopes total a few hundred kilobytes of JSON, so the
@@ -264,7 +276,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Fifty-four flavors are ported: `doi` (bootstrap), the
+Fifty-seven flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -478,6 +490,19 @@ order (`urn:aia:part:1149:series.NAS:rev.3`,
 the series separator / revision marker are spelling facets the canonical
 hash drops at their default. The S-Series IPS codes the AIA site also
 lists stay on `asd_stan` — one designation, one flavor).
+The `adobe` port (the benchmark-parity round) is the two Adobe leaf
+types: the numbered technical notes (`Adobe TN 5014`, the legacy
+`Adobe Technical Note #5014`, the `ATN5014` alias, the bare number and
+the filename slug) and the slug-keyed named publications with their
+dotted version split (`adobe-japan1-7`, `pdf-reference-1.7`); the URNs
+are `urn:adobe:tech-note:<number>` and
+`urn:adobe:publication:<slug>[:v<version>]`. The same round grew the
+`iec` port: the working-document class (the TC-scoped ballot documents
+`1/2457/FDIS`, `100/3601(F)/FDIS`, `CIS/A/1358/INF` and the
+work-programme registrations `PNW 1-1597 ED1`, `PWI TR 100-36 ED1`) and
+the IECEE / IECEx test report forms (`IECEE TRF 10079-1A:2020`, the
+embedded CISPR form `IECEE TRF CISPR 11A:2008`) joined the
+consolidated-chain surface.
 Measured against the testsuite at the pinned ref — every gated case
 passes, nothing hidden:
 
@@ -538,7 +563,8 @@ passes, nothing hidden:
 | aia            |         274 |     274 |                    0 |      274 |     274 |     274 |          274 |
 | aami           |          69 |      96 |                   10 |       96 |      69 |      69 |           69 |
 | ul             |          12 |      14 |                    4 |       14 |      12 |      12 |           12 |
-| **all**        | **112,484** | 123,127 |                  403 |  123,124 | 112,484 | 111,682 |      112,484 |
+| adobe          |           3 |       5 |                    0 |        5 |       3 |       3 |            3 |
+| **all**        | **112,487** | 123,132 |                  403 |  123,129 | 112,487 | 111,685 |      112,487 |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -635,11 +661,10 @@ and the `ed.N` edition folds onto `version` + `is_edition`.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 55 corpus slices measure 112,484 gated cases; `iec` is ported
-without a corpus slice (the scoped port). `adobe`
-carries no conformance ground truth yet, so its artifact is vendored
-without a ported flavor (the runner reports it as vendored-not-ported
-rather than gating on invented ground truth).
+The 56 corpus slices measure the gated cases tabulated above; `iec` is
+ported without a corpus slice (the scoped port — the full `tests/iec`
+corpus exercises faces the port deliberately rejects, so its module
+tests carry the gate).
 
 CI additionally runs the conformance binary against a full clone of
 pubid-testsuite at the pinned ref, not just the vendored slices.

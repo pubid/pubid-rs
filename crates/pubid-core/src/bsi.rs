@@ -1284,6 +1284,32 @@ mod tests {
         assert_eq!(build::preparse("BS 100\u{2013}1:2000"), "BS 100-1:2000");
         assert_eq!(build::preparse("BS 100\u{2212}1:2000"), "BS 100-1:2000");
         assert_eq!(build::preparse("BS 236 1929"), "BS 236:1929");
+        // The adopted-body chains the catalogue prints with spaces
+        // (pubid#934): the builder folds them on the captured adopted
+        // string, and the baked grammar only reads the slashed chain, so
+        // the fold runs before the artifact sees the input.
+        assert_eq!(
+            build::preparse("BS ISO IEC 80079-34:2020"),
+            "BS ISO/IEC 80079-34:2020"
+        );
+        assert_eq!(
+            build::preparse("BS EN IEC IEEE 60534-1:2016"),
+            "BS EN IEC/IEEE 60534-1:2016"
+        );
+        assert_eq!(
+            build::preparse("BS ISO IEC IEEE 8802-22:2022"),
+            "BS ISO/IEC/IEEE 8802-22:2022"
+        );
+        assert_eq!(
+            build::preparse("BS ISO/IEC IEEE 24765:2010"),
+            "BS ISO/IEC/IEEE 24765:2010"
+        );
+        assert_eq!(
+            build::preparse("BS EN ISP 10611-4:1996"),
+            "BS EN ISO/IEC ISP 10611-4:1996"
+        );
+        // Only the adopted body folds; the `BS` number forms stay put.
+        assert_eq!(build::preparse("BS 5950-1:2000"), "BS 5950-1:2000");
     }
 
     #[test]
@@ -1296,6 +1322,8 @@ mod tests {
             ("NA TO BS EN 1990-2:2026", "NA to BS EN 1990-2:2026"),
             ("BSI PAS 2031:2019", "PAS 2031:2019"),
             ("BS ENISO 14951-10:1999", "BS EN ISO 14951-10:1999"),
+            ("BS ISO IEC 80079-34:2020", "BS ISO/IEC 80079-34:2020"),
+            ("BS EN IEC IEEE 60534-1:2016", "BS EN IEC/IEEE 60534-1:2016"),
         ] {
             let identifier = parse_bsi(input);
             assert_eq!(identifier.to_human(), human, "{input} human");

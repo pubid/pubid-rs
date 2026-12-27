@@ -26,6 +26,23 @@
       "urn": "urn:aami:1000-4:2020:series.HIT:ps.PS:standard"
     }
   ],
+  "adobe": [
+    {
+      "id": "adobe.tech_note.0001",
+      "input": "Adobe TN 12",
+      "urn": "urn:adobe:tech-note:12"
+    },
+    {
+      "id": "adobe.tech_note.0002",
+      "input": "Adobe TN 15",
+      "urn": "urn:adobe:tech-note:15"
+    },
+    {
+      "id": "adobe.tech_note.0003",
+      "input": "Adobe TN 30",
+      "urn": "urn:adobe:tech-note:30"
+    }
+  ],
   "aia": [
     {
       "id": "aia.military_standard.0004",
