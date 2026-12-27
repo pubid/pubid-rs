@@ -373,8 +373,9 @@ async fn urn_scheme_demands_the_namespace_class() {
 // ---------------------------------------------------------------------------
 
 /// `pubid_detect` lists the accepting flavors honestly (the anchored
-/// owner and the permissive gb parse); an input nothing accepts is an
-/// empty array, not a failure.
+/// owner); an input nothing accepts is an empty array, not a failure. The
+/// gb grammar reads only its own publisher codes since pubid#938, so the
+/// permissive parse that used to be listed here is gone.
 #[tokio::test(flavor = "multi_thread", worker_threads = 2)]
 async fn detect_lists_the_accepting_flavors() {
     let client = connected().await;
@@ -382,7 +383,10 @@ async fn detect_lists_the_accepting_flavors() {
     let hits = payload(&call(&client, "pubid_detect", json!({ "input": "RFC 9110" })).await);
     let hits = hits.as_array().expect("an array");
     assert!(hits.contains(&json!("ietf")), "ietf accepts: {hits:?}");
-    assert!(hits.contains(&json!("gb")), "gb listed honestly: {hits:?}");
+    assert!(
+        !hits.contains(&json!("gb")),
+        "gb reads only its own publisher codes: {hits:?}"
+    );
 
     let hits = payload(
         &call(
