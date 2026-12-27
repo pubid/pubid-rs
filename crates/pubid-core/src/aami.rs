@@ -229,8 +229,10 @@ impl AamiIdentifier {
                 object.insert(key.into(), value.clone().into());
             }
         }
-        for (key, bodies) in [("accreditors", &self.accreditors), ("copublishers", &self.copublishers)]
-        {
+        for (key, bodies) in [
+            ("accreditors", &self.accreditors),
+            ("copublishers", &self.copublishers),
+        ] {
             if !bodies.is_empty() {
                 object.insert(
                     key.into(),
@@ -269,7 +271,11 @@ impl AamiIdentifier {
         let mut group: Vec<&str> = self.accreditors.iter().map(String::as_str).collect();
         group.push("AAMI");
         group.extend(self.copublishers.iter().map(String::as_str));
-        let mut result = format!("{} {}", group.join("/"), self.series.as_deref().unwrap_or(""));
+        let mut result = format!(
+            "{} {}",
+            group.join("/"),
+            self.series.as_deref().unwrap_or("")
+        );
         result.push_str(&self.number);
         if let Some(marker) = &self.ps_marker {
             result.push_str(&format!("({marker})"));
@@ -337,12 +343,19 @@ impl AamiIdentifier {
                 "amd.{}",
                 self.amendments
                     .iter()
-                    .map(|a| format!("{}{}", a.kind.as_deref().unwrap_or(""), a.number.as_deref().unwrap_or("")))
+                    .map(|a| format!(
+                        "{}{}",
+                        a.kind.as_deref().unwrap_or(""),
+                        a.number.as_deref().unwrap_or("")
+                    ))
                     .collect::<Vec<_>>()
                     .join(",")
             ));
-            let years: Vec<String> =
-                self.amendments.iter().filter_map(|a| a.year.clone()).collect();
+            let years: Vec<String> = self
+                .amendments
+                .iter()
+                .filter_map(|a| a.year.clone())
+                .collect();
             if !years.is_empty() {
                 parts.push(format!("amdyear.{}", years.join(",")));
             }
@@ -356,10 +369,16 @@ impl AamiIdentifier {
             }
         }
         if let Some(variant) = &self.variant {
-            parts.push(format!("variant.{}", variant.to_lowercase().replace(' ', "-")));
+            parts.push(format!(
+                "variant.{}",
+                variant.to_lowercase().replace(' ', "-")
+            ));
         }
         if let Some(corrigendum) = &self.corrigendum {
-            parts.push(format!("corrig.{}", corrigendum.to_lowercase().replace(' ', "-")));
+            parts.push(format!(
+                "corrig.{}",
+                corrigendum.to_lowercase().replace(' ', "-")
+            ));
         }
         parts.push("standard".to_string());
         parts.join(":")
@@ -378,7 +397,10 @@ mod tests {
         assert_eq!(id.year.as_deref(), Some("2011"));
         assert_eq!(id.reaffirmation.as_deref(), Some("2016"));
         assert_eq!(id.to_human(), "AAMI TIR30:2011 (2016)");
-        assert_eq!(id.to_urn(), "urn:aami:30:2011:series.TIR:reaff.2016:standard");
+        assert_eq!(
+            id.to_urn(),
+            "urn:aami:30:2011:series.TIR:reaff.2016:standard"
+        );
     }
 
     #[test]
@@ -392,8 +414,7 @@ mod tests {
 
     #[test]
     fn amendment_chain_and_its_urn() {
-        let id =
-            AamiIdentifier::parse("ANSI/AAMI/ISO 80369-3:2016/A1:2019").expect("parse");
+        let id = AamiIdentifier::parse("ANSI/AAMI/ISO 80369-3:2016/A1:2019").expect("parse");
         assert_eq!(id.amendments.len(), 1);
         assert_eq!(id.amendments[0].number.as_deref(), Some("1"));
         assert_eq!(id.amendments[0].year.as_deref(), Some("2019"));
