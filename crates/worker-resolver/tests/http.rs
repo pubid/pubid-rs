@@ -237,7 +237,9 @@ fn detect_endpoint_lists_the_accepting_flavors() {
     assert!(reply.log_events.is_empty(), "detect never misses");
     let hits = hits.as_array().expect("an array");
     assert!(hits.contains(&Value::String("ietf".into())), "{hits:?}");
-    assert!(hits.contains(&Value::String("gb".into())), "{hits:?}");
+    // gb reads only its own publisher codes since pubid#938, so it no longer
+    // accepts an arbitrary three-letter token.
+    assert!(!hits.contains(&Value::String("gb".into())), "{hits:?}");
 
     let (reply, hits) = get("/detect/nothing%20accepts%20this%20%3F%3F");
     assert_eq!(reply.status, 200);
