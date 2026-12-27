@@ -107,6 +107,33 @@
       "urn": "urn:pubid:arxiv:eprint:2023:1:00001"
     }
   ],
+  "asd_stan": [
+    {
+      "id": "asd_stan.european_standard.0001",
+      "input": "ASD-STAN EN 9100-2018",
+      "urn": "urn:asd-stan:en:9100-2018"
+    },
+    {
+      "id": "asd_stan.european_standard.0002",
+      "input": "ASD-STAN EN 9100:2018",
+      "urn": "urn:asd-stan:en:9100:2018"
+    },
+    {
+      "id": "asd_stan.european_standard.0003",
+      "input": "ASD-STAN EN 9100:2018 - Corrigendum 1",
+      "urn": "urn:asd-stan:en:9100:2018:cor.1"
+    },
+    {
+      "id": "asd_stan.european_standard.0004",
+      "input": "ASD-STAN EN 9101:2020",
+      "urn": "urn:asd-stan:en:9101:2020"
+    },
+    {
+      "id": "asd_stan.european_standard.0005",
+      "input": "ASD-STAN EN 9110:2017",
+      "urn": "urn:asd-stan:en:9110:2017"
+    }
+  ],
   "asme": [
     {
       "id": "asme.standard.0001",

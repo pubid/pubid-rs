@@ -1,0 +1,38 @@
+---
+- id: asd_stan.safety_management_standard.0136
+  identifier:
+    _type: pubid:asdstan:safety-management-standard
+    number: '0001'
+  representations:
+    human: SM-0001
+    urn: urn:asd-stan:sms:0001
+  style: v3
+- id: asd_stan.safety_management_standard.0137
+  identifier:
+    _type: pubid:asdstan:safety-management-standard
+    number: '0001'
+    issue: B
+    issue_marker: Issue
+  representations:
+    human: SM-0001 Issue B
+    urn: urn:asd-stan:sms:0001:issue.B
+  style: v3
+- id: asd_stan.safety_management_standard.0138
+  identifier:
+    _type: pubid:asdstan:safety-management-standard
+    number: '0001'
+    issue: C
+    issue_marker: Issue
+  representations:
+    human: SM-0001 Issue C
+    urn: urn:asd-stan:sms:0001:issue.C
+  style: v3
+- id: asd_stan.safety_management_standard.0139
+  identifier:
+    _type: pubid:asdstan:safety-management-standard
+    number: '0001'
+    supplement: '01'
+  representations:
+    human: SM-0001.01
+    urn: urn:asd-stan:sms:0001:supp.01
+  style: v3

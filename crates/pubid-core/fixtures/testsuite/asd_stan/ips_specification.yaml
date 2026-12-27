@@ -1,0 +1,136 @@
+---
+- id: asd_stan.ips_specification.0007
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: '1000'
+    spec_letter: D
+    publisher_prefix: ASD-STAN
+    code_separator: " "
+  representations:
+    human: ASD-STAN S 1000D
+    urn: urn:asd-stan:ips:1000:letter.D
+  style: v3
+- id: asd_stan.ips_specification.0126
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: '1000'
+    spec_letter: D
+  representations:
+    human: S1000D
+    urn: urn:asd-stan:ips:1000:letter.D
+  style: v3
+- id: asd_stan.ips_specification.0127
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: '1000'
+    spec_letter: D
+    issue: '6'
+    issue_marker: Issue
+  representations:
+    human: S1000D Issue 6
+    urn: urn:asd-stan:ips:1000:letter.D:issue.6
+  style: v3
+- id: asd_stan.ips_specification.0128
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: '1000'
+    spec_letter: D
+    issue: '7'
+    issue_marker: Issue
+  representations:
+    human: S1000D Issue 7
+    urn: urn:asd-stan:ips:1000:letter.D:issue.7
+  style: v3
+- id: asd_stan.ips_specification.0129
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: '2000'
+    spec_letter: M
+  representations:
+    human: S2000M
+    urn: urn:asd-stan:ips:2000:letter.M
+  style: v3
+- id: asd_stan.ips_specification.0130
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: '2000'
+    spec_letter: M
+    issue: '3.1'
+  representations:
+    human: S2000M 3.1
+    urn: urn:asd-stan:ips:2000:letter.M:issue.3.1
+  style: v3
+- id: asd_stan.ips_specification.0131
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: '3000'
+    spec_letter: L
+  representations:
+    human: S3000L
+    urn: urn:asd-stan:ips:3000:letter.L
+  style: v3
+- id: asd_stan.ips_specification.0132
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: '4000'
+    spec_letter: P
+  representations:
+    human: S4000P
+    urn: urn:asd-stan:ips:4000:letter.P
+  style: v3
+- id: asd_stan.ips_specification.0133
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: '4000'
+    spec_letter: P
+    issue: '1'
+    issue_marker: Issue
+  representations:
+    human: S4000P Issue 1
+    urn: urn:asd-stan:ips:4000:letter.P:issue.1
+  style: v3
+- id: asd_stan.ips_specification.0134
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: '5000'
+    spec_letter: F
+  representations:
+    human: S5000F
+    urn: urn:asd-stan:ips:5000:letter.F
+  style: v3
+- id: asd_stan.ips_specification.0135
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: '6000'
+    spec_letter: T
+  representations:
+    human: S6000T
+    urn: urn:asd-stan:ips:6000:letter.T
+  style: v3
+- id: asd_stan.ips_specification.0140
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: X000
+    spec_letter: i
+  representations:
+    human: SX000i
+    urn: urn:asd-stan:ips:X000:letter.i
+  style: v3
+- id: asd_stan.ips_specification.0141
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: X001
+    spec_letter: G
+  representations:
+    human: SX001G
+    urn: urn:asd-stan:ips:X001:letter.G
+  style: v3
+- id: asd_stan.ips_specification.0142
+  identifier:
+    _type: pubid:asdstan:ips-specification
+    number: X005
+    spec_letter: G
+  representations:
+    human: SX005G
+    urn: urn:asd-stan:ips:X005:letter.G
+  style: v3

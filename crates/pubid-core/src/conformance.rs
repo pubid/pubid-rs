@@ -189,6 +189,10 @@ pub enum Identifier {
     /// An EASC identifier (the two interstate classes: the ПМГ rules and the
     /// РМГ recommendations).
     Easc(crate::easc::EascIdentifier),
+    /// An ASD-STAN identifier (the six leaf types: the European family
+    /// `prEN` / `EN` / `TR`, the S-Series IPS specifications, the
+    /// Simplified Technical English specification and the SMS series).
+    AsdStan(crate::asd_stan::AsdStanIdentifier),
 }
 
 impl Identifier {
@@ -242,6 +246,7 @@ impl Identifier {
             Identifier::Cie(id) => id.to_hash(),
             Identifier::Bipm(id) => id.to_hash(),
             Identifier::Easc(id) => id.to_hash(),
+            Identifier::AsdStan(id) => id.to_hash(),
         }
     }
 
@@ -295,6 +300,7 @@ impl Identifier {
             Identifier::Cie(id) => id.to_human(),
             Identifier::Bipm(id) => id.to_human(),
             Identifier::Easc(id) => id.to_human(),
+            Identifier::AsdStan(id) => id.to_human(),
         }
     }
 
@@ -348,6 +354,7 @@ impl Identifier {
             Identifier::Cie(id) => Some(id.to_urn()),
             Identifier::Bipm(id) => id.to_urn(),
             Identifier::Easc(id) => Some(id.to_urn()),
+            Identifier::AsdStan(id) => Some(id.to_urn()),
         }
     }
 
@@ -481,6 +488,9 @@ impl Identifier {
             _ if kind.starts_with(crate::easc::KIND_PREFIX) => Ok(Identifier::Easc(
                 crate::easc::EascIdentifier::from_hash(hash)?,
             )),
+            _ if kind.starts_with(crate::asd_stan::KIND_PREFIX) => Ok(Identifier::AsdStan(
+                crate::asd_stan::AsdStanIdentifier::from_hash(hash)?,
+            )),
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
             }),
@@ -603,6 +613,7 @@ flavor_impls!(
     "bipm" => BipmImpl, Bipm, crate::bipm::BipmIdentifier,
     "easc" => EascImpl, Easc, crate::easc::EascIdentifier,
     "calconnect" => CalconnectImpl, Calconnect, CalconnectIdentifier, entry = crate::calconnect::parse_entry,
+    "asd_stan" => AsdStanImpl, AsdStan, crate::asd_stan::AsdStanIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -1172,6 +1183,15 @@ vendored_corpora!(
         ("_status.yaml", CALCONNECT_STATUS),
         ("_negative.yaml", CALCONNECT_NEGATIVE),
         ("standard.yaml", CALCONNECT_STANDARD),
+    ],
+    "asd_stan" => [
+        ("_status.yaml", ASD_STAN_STATUS),
+        ("european_standard.yaml", ASD_STAN_EUROPEAN_STANDARD),
+        ("ips_specification.yaml", ASD_STAN_IPS_SPECIFICATION),
+        ("proposed_european_standard.yaml", ASD_STAN_PROPOSED_EUROPEAN_STANDARD),
+        ("safety_management_standard.yaml", ASD_STAN_SAFETY_MANAGEMENT_STANDARD),
+        ("simplified_technical_english.yaml", ASD_STAN_SIMPLIFIED_TECHNICAL_ENGLISH),
+        ("technical_report.yaml", ASD_STAN_TECHNICAL_REPORT),
     ],
 );
 

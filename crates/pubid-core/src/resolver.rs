@@ -563,6 +563,25 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
             word,
             "\u{41f}\u{41c}\u{413}" | "\u{420}\u{41c}\u{413}" | "PMG" | "RMG"
         ),
+        // The ASD-STAN heads (the gem's `Pubid::AsdStan::PREFIXES`): the
+        // organization prefix, the STE token, the SMS series and the
+        // attested S-Series member codes — never a bare `S` (a one-letter
+        // head would claim the `S-…` designations other flavors own).
+        "asd_stan" => matches!(
+            word,
+            "ASD-STAN"
+                | "ASD-STE100"
+                | "SM-0001"
+                | "S1000D"
+                | "S2000M"
+                | "S3000L"
+                | "S4000P"
+                | "S5000F"
+                | "S6000T"
+                | "SX000I"
+                | "SX001G"
+                | "SX005G"
+        ),
         _ => false,
     }
 }
