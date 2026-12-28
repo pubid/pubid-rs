@@ -124,6 +124,12 @@ enum Command {
     Flavors,
     /// Run the vendored artifacts + slices smoke (exit 1 on red).
     Smoke,
+    /// Parse a JSONL stream of `{id, input, flavor}` rows from stdin and
+    /// print one JSON line per row: `{id, ok: true, report}` or
+    /// `{id, ok: false}`. One process for many rows — the benchmark
+    /// throughput probe's lane (the per-row `parse` pays a process spawn
+    /// and artifact load per row).
+    Batch,
 }
 
 /// The failure a command surfaces: the exit class plus the human
@@ -200,6 +206,7 @@ fn main() -> ExitCode {
             ExitCode::SUCCESS
         }
         Command::Smoke => smoke(),
+        Command::Batch => batch(),
     }
 }
 
@@ -607,4 +614,45 @@ fn smoke() -> ExitCode {
     } else {
         ExitCode::from(1)
     }
+}
+
+/// `pubid batch`: one process for a whole JSONL stream of rows (the
+/// identifier-parsing benchmark throughput lane — the per-row `parse`
+/// command pays a process spawn + artifact load per row). Reads
+/// `{"id", "input", "flavor"}` lines from stdin; writes one JSON line
+/// per row: `{"id", "ok": true, "report": <ParseReport>}` or
+/// `{"id", "ok": false}`. A malformed line is skipped (the probe never
+/// sends one).
+fn batch() -> ExitCode {
+    use std::io::{BufRead, Write};
+
+    let stdin = std::io::stdin();
+    let mut out = std::io::BufWriter::new(std::io::stdout().lock());
+    for line in stdin.lock().lines() {
+        let Ok(line) = line else { break };
+        let line = line.trim();
+        if line.is_empty() {
+            continue;
+        }
+        let Ok(row) = serde_json::from_str::<serde_json::Value>(line) else {
+            continue;
+        };
+        let id = row.get("id").cloned().unwrap_or(serde_json::Value::Null);
+        let input = row
+            .get("input")
+            .and_then(serde_json::Value::as_str)
+            .unwrap_or_default();
+        let flavor = row.get("flavor").and_then(serde_json::Value::as_str);
+        let value = match parse_input(input, flavor) {
+            Ok(parsed) => serde_json::json!({
+                "id": id,
+                "ok": true,
+                "report": report(input, parsed),
+            }),
+            Err(_) => serde_json::json!({ "id": id, "ok": false }),
+        };
+        let _ = writeln!(out, "{value}");
+        let _ = out.flush();
+    }
+    ExitCode::SUCCESS
 }
