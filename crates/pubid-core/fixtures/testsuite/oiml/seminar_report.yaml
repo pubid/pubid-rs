@@ -1,0 +1,22 @@
+---
+- id: oiml.seminar_report.0077
+  identifier:
+    _type: pubid:oiml:seminar-report
+    publisher: OIML
+    year: '2011'
+    number: '6'
+  representations:
+    human: OIML S 6:2011
+    urn: urn:oiml:s:6:2011
+  style: v3
+- id: oiml.seminar_report.0078
+  identifier:
+    _type: pubid:oiml:seminar-report
+    language: en
+    publisher: OIML
+    year: '2011'
+    number: '6'
+  representations:
+    human: OIML S 6:2011(en)
+    urn: urn:oiml:s:6:2011:en
+  style: v3

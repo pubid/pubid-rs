@@ -205,6 +205,33 @@
       "urn": "urn:asd-stan:en:9110:2017"
     }
   ],
+  "ashrae": [
+    {
+      "id": "ashrae.addenda_package.1604",
+      "input": "ASHRAE Standard 140-2007: Addenda Supplement",
+      "urn": "urn:ashrae:140:2007:standard:pkg.supplement"
+    },
+    {
+      "id": "ashrae.addenda_package.1632",
+      "input": "ASHRAE Standard 15-2007: Addenda Supplement Package",
+      "urn": "urn:ashrae:15:2007:standard:pkg.supplement-package"
+    },
+    {
+      "id": "ashrae.addenda_package.1634",
+      "input": "ASHRAE Standard 15-2010: Addenda Supplement",
+      "urn": "urn:ashrae:15:2010:standard:pkg.supplement"
+    },
+    {
+      "id": "ashrae.addenda_package.1869",
+      "input": "ASHRAE Standard 34-2004: Addenda Supplement Package",
+      "urn": "urn:ashrae:34:2004:standard:pkg.supplement-package"
+    },
+    {
+      "id": "ashrae.addenda_package.1879",
+      "input": "ASHRAE Standard 34-2013: Addenda Supplement Package",
+      "urn": "urn:ashrae:34:2013:standard:pkg.supplement-package"
+    }
+  ],
   "asme": [
     {
       "id": "asme.standard.0001",
@@ -1206,6 +1233,33 @@
       "id": "ogc.document.0005",
       "input": "02-039r1",
       "urn": "urn:ogc:02:039:r1"
+    }
+  ],
+  "oiml": [
+    {
+      "id": "oiml.amendment.0001",
+      "input": "Amendment (2004) to OIML D 2 (E)",
+      "urn": "urn:oiml:r:2:2004:e"
+    },
+    {
+      "id": "oiml.amendment.0002",
+      "input": "Amendment (2004) to OIML D 2 Edition 1999 (E)",
+      "urn": "urn:oiml:r:2:2004:e"
+    },
+    {
+      "id": "oiml.amendment.0003",
+      "input": "Amendment (2004) to OIML D 2:1999 (E)",
+      "urn": "urn:oiml:r:2:2004:e"
+    },
+    {
+      "id": "oiml.amendment.0004",
+      "input": "Amendment (2009) to OIML R 138 Edition 2007 (E)",
+      "urn": "urn:oiml:r:138:2009:e"
+    },
+    {
+      "id": "oiml.amendment.0005",
+      "input": "Amendment (2009) to OIML R 138:2007 (E)",
+      "urn": "urn:oiml:r:138:2009:e"
     }
   ],
   "omg": [

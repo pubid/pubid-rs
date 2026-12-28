@@ -1,0 +1,86 @@
+---
+- id: oiml.amendment.0001
+  identifier:
+    _type: pubid:oiml:amendment
+    language: E
+    base:
+      _type: pubid:oiml:document
+      publisher: OIML
+      number: '2'
+    year: '2004'
+  representations:
+    human: Amendment (2004) to OIML D 2 (E)
+    urn: urn:oiml:r:2:2004:e
+  style: v3
+- id: oiml.amendment.0002
+  identifier:
+    _type: pubid:oiml:amendment
+    language: E
+    base:
+      _type: pubid:oiml:document
+      parsed_format: long
+      publisher: OIML
+      year: '1999'
+      number: '2'
+    year: '2004'
+  representations:
+    human: Amendment (2004) to OIML D 2 Edition 1999 (E)
+    urn: urn:oiml:r:2:2004:e
+  style: v3
+- id: oiml.amendment.0003
+  identifier:
+    _type: pubid:oiml:amendment
+    language: E
+    base:
+      _type: pubid:oiml:document
+      publisher: OIML
+      year: '1999'
+      number: '2'
+    year: '2004'
+  representations:
+    human: Amendment (2004) to OIML D 2:1999 (E)
+    urn: urn:oiml:r:2:2004:e
+  style: v3
+- id: oiml.amendment.0004
+  identifier:
+    _type: pubid:oiml:amendment
+    language: E
+    base:
+      _type: pubid:oiml:recommendation
+      parsed_format: long
+      publisher: OIML
+      year: '2007'
+      number: '138'
+    year: '2009'
+  representations:
+    human: Amendment (2009) to OIML R 138 Edition 2007 (E)
+    urn: urn:oiml:r:138:2009:e
+  style: v3
+- id: oiml.amendment.0005
+  identifier:
+    _type: pubid:oiml:amendment
+    language: E
+    base:
+      _type: pubid:oiml:recommendation
+      publisher: OIML
+      year: '2007'
+      number: '138'
+    year: '2009'
+  representations:
+    human: Amendment (2009) to OIML R 138:2007 (E)
+    urn: urn:oiml:r:138:2009:e
+  style: v3
+- id: oiml.amendment.0042
+  identifier:
+    _type: pubid:oiml:amendment
+    base:
+      _type: pubid:oiml:recommendation
+      publisher: OIML
+      year: '2009'
+      number: '138'
+    number: '1'
+    trailing: true
+  representations:
+    human: OIML R 138:2009 Amendment 1
+    urn: urn:oiml:r:138:2009:1
+  style: v3

@@ -1,0 +1,63 @@
+---
+- id: oiml.vocabulary.0079
+  identifier:
+    _type: pubid:oiml:vocabulary
+    publisher: OIML
+    year: '2012'
+    number: '1'
+  representations:
+    human: OIML V 1:2012
+    urn: urn:oiml:v:1:2012
+  style: v3
+- id: oiml.vocabulary.0080
+  identifier:
+    _type: pubid:oiml:vocabulary
+    publisher: OIML
+    year: '2013'
+    number: '1'
+  representations:
+    human: OIML V 1:2013
+    urn: urn:oiml:v:1:2013
+  style: v3
+- id: oiml.vocabulary.0081
+  identifier:
+    _type: pubid:oiml:vocabulary
+    publisher: OIML
+    year: '2012'
+    number: '2'
+    part: '200'
+  representations:
+    human: OIML V 2-200:2012
+    urn: urn:oiml:v:2-200:2012
+  style: v3
+- id: oiml.vocabulary.0082
+  identifier:
+    _type: pubid:oiml:vocabulary
+    publisher: OIML
+    year: '2012'
+    number: '2'
+  representations:
+    human: OIML V 2:2012
+    urn: urn:oiml:v:2:2012
+  style: v3
+- id: oiml.vocabulary.0083
+  identifier:
+    _type: pubid:oiml:vocabulary
+    publisher: OIML
+    year: '2013'
+    number: '2'
+  representations:
+    human: OIML V 2:2013
+    urn: urn:oiml:v:2:2013
+  style: v3
+- id: oiml.vocabulary.0084
+  identifier:
+    _type: pubid:oiml:vocabulary
+    language: E/F
+    publisher: OIML
+    year: '2013'
+    number: '2'
+  representations:
+    human: OIML V 2:2013(E/F)
+    urn: urn:oiml:v:2:2013:e/f
+  style: v3
