@@ -52,6 +52,7 @@ checkout.
 | asme | `1e81dea03755c1090093fd4a57a8d965aaacd5c44d0f9615151aa0735ccc3fcd` |
 | astm | `cfd60fea03d606f98df6be40847a09ca4c5f7d193d2421cec27c563442545311` |
 | arxiv | `4141a4489eff22ed82e64c46ab3d7b444fa694c75e53b622c6ee7b428ca20c31` |
+| ashrae | `ffda04cd27bba412948c03017335fd88a8484fbce73ab91a051e7756372c2aa8` |
 | asd_stan | `bdeb6aa2cc260e92298d74397f5211386b12957918660b4f42c1476f227e127e` |
 | bsi | `1e8e1377dfe8bea4cfe234e2ae5b523ab3889cad84ea3889834e92f5e7f55cd3` |
 | bipm | `1d05fe3efc55d796ccb929a0cadafa77679469a3152ab4cd0074d42b99e82f0c` |
@@ -92,6 +93,7 @@ checkout.
 | oasis | `717fcfd6a61fc56c5f0dd33c181536e07e9bc16a511b415160af859bdea84cc5` |
 | ogc | `dc64972f391f51a537af35315c1954142e81c9b2810734745a92415576f3e3e9` |
 | omg | `8d439ce0f77d98a408a6a8e824d5752f9715575a4fbe74a2269f18507f3e773d` |
+| oiml | `991ca14132143fe795514d7ca089bac6461fd12883f31503b2225b1a089d3f38` |
 | sae | `fe6cb574076c070174aff5cf0707803e55711b78442183ed3ec07c2857e0023b` |
 | tgpp | `8853d07131d9efddbcf93fec04461c36fb6dcb6ca7bc012f2b873771ac9b5e52` |
 | plateau | `1ab98d21716e79a656fa055e920439285b78ed76076ce52ebbf2d3de2c7f9cd6` |
@@ -346,6 +348,33 @@ Notes:
   `NAS1121-NAS1128` from the dash number of `NAS9300-003`. The
   S-Series IPS codes the AIA site also lists (`S1000D` … `SX000i`) are
   the asd_stan flavor's and are rejected here.
+- `ashrae` is the benchmark-parity port (pubid/pubid-rs#50): its
+  envelope is a byte copy of `artifacts/ashrae.json` at the
+  `grammar_ref` pin. Its single `identifier` entry binds the wrapper-key
+  dispatch `Pubid::Ashrae::Builder#build` reads — the seven leaf
+  classes' wrapper hashes (`errata_identifier`'s top-level
+  `errata_keyword` plus `errata_date`, `interpretation_identifier`,
+  `combined_addenda`, `addenda_package`, and the seven addendum
+  wrappers) kept raw (the inner-capture hash), over the leaf captures
+  (`publisher`, `type`, `code`, `year`, `suffix`, `reaffirmed`,
+  `copublisher`, `additional_copublisher`, `addendum_code`,
+  `package_description`, the errata date's `month`/`day`/`errata_year`/
+  `numeric_date`, `optional_suffixes`). The gem's pre-parse ingestion
+  normalization (`Parser.normalize_input`) is Tier-3 preprocessing the
+  artifact does not carry, so the flavor mirrors it.
+- `oiml` is the benchmark-parity port's second flavor (pubid/pubid-rs#50):
+  its envelope is a byte copy of `artifacts/oiml.json` at the
+  `grammar_ref` pin. Its single `identifier` entry binds the flat capture
+  wire `Pubid::Oiml::Builder#build` dispatches on — the `cs_series` /
+  `cs_family` / `cs_separator` / `cs_amendment` certification-system
+  captures, the supplement layers (`base` raw plus the `supp_*` /
+  `supp2_*` position-scoped names), the `amd_marker` short amendment, and
+  the document leaf captures (`publisher`, `type`, `number`, `part`,
+  `subpart`, `code_suffix` / `space_suffix`, `year`, `edition`,
+  `stage`, `iteration`, `language`, `space_before_lang`,
+  `edition_format`, the Bulletin `issue`/`sequence`/`article_id`/
+  `volume_roman`/`issue_arabic`). The `A|B` dual-published split runs
+  before the grammar, as in the reference.
 - Every envelope is artifact edition 2, shape `parsanol-tree/v2`, baked
   at parsanol compiler 1.5.1.0; every envelope here loads and
   self-tests green under the locked `parsanol = "0.20"` runtime.

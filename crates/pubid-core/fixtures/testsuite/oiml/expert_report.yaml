@@ -1,0 +1,35 @@
+---
+- id: oiml.expert_report.0024
+  identifier:
+    _type: pubid:oiml:expert-report
+    language: E
+    parsed_format: long
+    publisher: OIML
+    year: '2015'
+    edition: 6th
+    number: '5'
+  representations:
+    human: OIML E 5 6th Edition 2015 (E)
+    urn: urn:oiml:e:5:2015:e
+  style: v3
+- id: oiml.expert_report.0025
+  identifier:
+    _type: pubid:oiml:expert-report
+    language: en
+    publisher: OIML
+    year: '2015'
+    number: '5'
+  representations:
+    human: OIML E 5:2015(en)
+    urn: urn:oiml:e:5:2015:en
+  style: v3
+- id: oiml.expert_report.0026
+  identifier:
+    _type: pubid:oiml:expert-report
+    publisher: OIML
+    year: '2011'
+    number: '6'
+  representations:
+    human: OIML E 6:2011
+    urn: urn:oiml:e:6:2011
+  style: v3

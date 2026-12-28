@@ -59,7 +59,7 @@ jobs:
             jis etsi doi_pfs calconnect_pfs cen_pfs etsi_pfs bsi_pfs \
             eu arxiv ansi wmo iho iala iec iso itu ieee nist bsi asme jcgm omg \
             sae astm tgpp idf csa cie bipm easc calconnect aami ul \
-            asd_stan aia; do
+            asd_stan aia ashrae oiml; do
             cmp "pubid-grammar/artifacts/$flavor.json" \
                 "crates/pubid-core/artifacts/$flavor.json"
           done
@@ -219,6 +219,14 @@ jobs:
           cargo run -q -p pubid -- parse "MS 24665RevA" --flavor aia --json
           cargo run -q -p pubid -- parse "AIA R-017" --flavor aia
           cargo run -q -p pubid -- parse "AIA/NAS 979" --flavor aia
+          cargo run -q -p pubid -- parse "ASHRAE Standard 55-2020" --flavor ashrae
+          cargo run -q -p pubid -- parse "ANSI/ASHRAE Addendum a to ANSI/ASHRAE Standard 15-2019" --flavor ashrae --json
+          cargo run -q -p pubid -- parse "ASHRAE Guideline 0-2005 Errata (September 28, 2011)" --flavor ashrae
+          cargo run -q -p pubid -- parse "Interpretations for Standard 15.2-2022" --flavor ashrae
+          cargo run -q -p pubid -- parse "OIML R 111:2004" --flavor oiml
+          cargo run -q -p pubid -- parse "OIML-CS PD-05 Edition 6 (Amendment 1)" --flavor oiml --json
+          cargo run -q -p pubid -- parse "ISO 4064-1:2024|OIML R 49-1:2024" --flavor oiml
+          cargo run -q -p pubid -- parse "OIML R 134-2 Edition 2004 (E)" --flavor oiml
           # The URN surface, both namespace classes.
           cargo run -q -p pubid -- urn "XEP 0004"
           cargo run -q -p pubid -- urn "IHO B-12 2.0.3"

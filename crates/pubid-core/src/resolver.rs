@@ -609,6 +609,16 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
                     rest.starts_with(|c: char| c.is_ascii_digit() || c == '-' || c == '/')
                 })
         }),
+        // The ASHRAE head (the gem's `Pubid::Ashrae::PREFIXES`): the
+        // association token alone. The grammar also accepts the
+        // `Ashrae`-free `N`-less faces (`Interpretations for Standard
+        // 15.2-2022` names no publisher token), which carry no leading
+        // designator to vote with.
+        "ashrae" => word == "ASHRAE",
+        // The OIML head (the gem's `Pubid::Oiml::PREFIXES`): the
+        // organization token, including the `OIML-CS` certification
+        // series and the glued `OIML-CS` face.
+        "oiml" => head == "OIML" || head.starts_with("OIML-"),
         _ => false,
     }
 }

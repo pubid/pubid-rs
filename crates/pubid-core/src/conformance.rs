@@ -204,6 +204,13 @@ pub enum Identifier {
     /// An Adobe identifier (the technical notes and the slug-keyed
     /// named publications).
     Adobe(crate::adobe::AdobeIdentifier),
+    /// An ASHRAE identifier (the standards and guidelines and their five
+    /// supplement leaves).
+    Ashrae(crate::ashrae::AshraeIdentifier),
+    /// An OIML identifier (the document leaves, the Bulletin, the
+    /// certification-system face, the dual-published wrapper and the
+    /// supplements).
+    Oiml(crate::oiml::OimlIdentifier),
 }
 
 impl Identifier {
@@ -262,6 +269,8 @@ impl Identifier {
             Identifier::AsdStan(id) => id.to_hash(),
             Identifier::Aia(id) => id.to_hash(),
             Identifier::Adobe(id) => id.to_hash(),
+            Identifier::Ashrae(id) => id.to_hash(),
+            Identifier::Oiml(id) => id.to_hash(),
         }
     }
 
@@ -320,6 +329,8 @@ impl Identifier {
             Identifier::AsdStan(id) => id.to_human(),
             Identifier::Aia(id) => id.to_human(),
             Identifier::Adobe(id) => id.to_human(),
+            Identifier::Ashrae(id) => id.to_human(),
+            Identifier::Oiml(id) => id.to_human(),
         }
     }
 
@@ -378,6 +389,8 @@ impl Identifier {
             Identifier::AsdStan(id) => Some(id.to_urn()),
             Identifier::Aia(id) => Some(id.to_urn()),
             Identifier::Adobe(id) => Some(id.to_urn()),
+            Identifier::Ashrae(id) => Some(id.to_urn()),
+            Identifier::Oiml(id) => Some(id.to_urn()),
         }
     }
 
@@ -523,6 +536,12 @@ impl Identifier {
             }
             _ if kind.starts_with(crate::adobe::KIND_PREFIX) => Ok(Identifier::Adobe(
                 crate::adobe::AdobeIdentifier::from_hash(hash)?,
+            )),
+            _ if kind.starts_with(crate::ashrae::KIND_PREFIX) => Ok(Identifier::Ashrae(
+                crate::ashrae::AshraeIdentifier::from_hash(hash)?,
+            )),
+            _ if kind.starts_with(crate::oiml::KIND_PREFIX) => Ok(Identifier::Oiml(
+                crate::oiml::OimlIdentifier::from_hash(hash)?,
             )),
             other => Err(Error::InvalidHash {
                 detail: format!("unknown _type {other:?}"),
@@ -686,6 +705,8 @@ flavor_impls!(
     "asd_stan" => AsdStanImpl, AsdStan, crate::asd_stan::AsdStanIdentifier,
     "aia" => AiaImpl, Aia, crate::aia::AiaIdentifier,
     "adobe" => AdobeImpl, Adobe, crate::adobe::AdobeIdentifier,
+    "ashrae" => AshraeImpl, Ashrae, crate::ashrae::AshraeIdentifier,
+    "oiml" => OimlImpl, Oiml, crate::oiml::OimlIdentifier,
 );
 
 // ---------------------------------------------------------------------------
@@ -1285,6 +1306,31 @@ vendored_corpora!(
     "adobe" => [
         ("_status.yaml", ADOBE_STATUS),
         ("tech_note.yaml", ADOBE_TECH_NOTE),
+    ],
+    "ashrae" => [
+        ("_status.yaml", ASHRAE_STATUS),
+        ("addenda_package.yaml", ASHRAE_ADDENDA_PACKAGE),
+        ("addendum.yaml", ASHRAE_ADDENDUM),
+        ("combined_addenda.yaml", ASHRAE_COMBINED_ADDENDA),
+        ("errata.yaml", ASHRAE_ERRATA),
+        ("guideline.yaml", ASHRAE_GUIDELINE),
+        ("interpretation.yaml", ASHRAE_INTERPRETATION),
+        ("standard.yaml", ASHRAE_STANDARD),
+    ],
+    "oiml" => [
+        ("_status.yaml", OIML_STATUS),
+        ("_negative.yaml", OIML_NEGATIVE),
+        ("amendment.yaml", OIML_AMENDMENT),
+        ("annex.yaml", OIML_ANNEX),
+        ("basic_publication.yaml", OIML_BASIC_PUBLICATION),
+        ("certification_system.yaml", OIML_CERTIFICATION_SYSTEM),
+        ("document.yaml", OIML_DOCUMENT),
+        ("dual_published.yaml", OIML_DUAL_PUBLISHED),
+        ("expert_report.yaml", OIML_EXPERT_REPORT),
+        ("guide.yaml", OIML_GUIDE),
+        ("recommendation.yaml", OIML_RECOMMENDATION),
+        ("seminar_report.yaml", OIML_SEMINAR_REPORT),
+        ("vocabulary.yaml", OIML_VOCABULARY),
     ],
 );
 

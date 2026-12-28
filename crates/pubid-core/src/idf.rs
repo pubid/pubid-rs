@@ -557,6 +557,17 @@ impl IdfIdentifier {
             id.base = Some(Box::new(Self::build_tree(base.clone())?));
         }
 
+        // A supplement-class token with no base (`IDF/COR 146` — the
+        // plain-publisher path accepts the `COR`/`AMD` stage tokens) has
+        // no identity the reference can render: its renderer prefixes the
+        // base's spelling (`base.to_s`) and raises on the nil base, so
+        // the reference rejects the input. Reject it here too (pubid-rs#86).
+        if id.kind.is_supplement() && id.base.is_none() {
+            return Err(Error::InvalidHash {
+                detail: "a supplement-class identifier needs a base document".to_string(),
+            });
+        }
+
         // "(all parts)" names every part of the document: the wrapper
         // holds the document (its identity drops the parts and the edition).
         if all_parts {
@@ -1400,5 +1411,26 @@ mod tests {
                 "{input} unexpectedly parsed"
             );
         }
+    }
+
+    #[test]
+    fn a_supplement_with_no_base_is_rejected() {
+        // The corrigendum shorthand names no base document, so the
+        // reference cannot render it (`Pubid::Idf.parse` rejects it,
+        // pubid-rs#86) — and the accepted identity would drop the
+        // publisher and fail to re-parse.
+        for input in ["IDF/COR 146", "IDF/COR 146 (all parts)"] {
+            assert!(
+                IdfIdentifier::parse(input).is_err(),
+                "{input} unexpectedly parsed"
+            );
+        }
+        // The same wrapper over a real document still parses.
+        assert_eq!(
+            IdfIdentifier::parse("IDF 146 (all parts)")
+                .expect("parse")
+                .to_human(),
+            "IDF 146 (all parts)"
+        );
     }
 }

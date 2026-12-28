@@ -276,7 +276,7 @@ local receipt round.
 
 ## Conformance status (measured)
 
-Fifty-seven flavors are ported: `doi` (bootstrap), the
+Fifty-nine flavors are ported: `doi` (bootstrap), the
 wave-2 render-layer flavors `isbn`, `iana`, `oasis`, `xsf`, `un`,
 `ogc`, `ietf`, `w3c`, the wave-3 mid-fleet flavors `api`, `amca`,
 `nesc`, `ire`, `ansi`, `ecma`, `gb`, `gost`, the wave-3 tier
@@ -503,6 +503,42 @@ work-programme registrations `PNW 1-1597 ED1`, `PWI TR 100-36 ED1`) and
 the IECEE / IECEx test report forms (`IECEE TRF 10079-1A:2020`, the
 embedded CISPR form `IECEE TRF CISPR 11A:2008`) joined the
 consolidated-chain surface.
+The same round closed the iec residual: the draft-stage supplement
+faces (`IEC 60038-1/DAM 1`, `…/FDAM 1`, `…/FPDAM 1`, `…/PDAM 2`,
+`…/DCOR 1.3`, `…/CDCOR 1`, `…/FDCOR 1`, `…/DISH 1`, `…/CDISH 1`, the
+legacy prefix ballot spelling `IEC/FDAM 60038-1` and the standalone
+`IEC/DCOR 60038-1`), the `+A1` consolidated shorthand, the FRAGC
+corrigendum fragment, the `languages` / `stage_iteration` / `undated`
+document facets, the `OperationalDocument` head (`IECEE OD 2010`) and
+the `Parser.normalize_input` tab / `, Ed.` / IEV normalizations.
+The `ashrae` port (the benchmark-parity round, pubid#50) is the two
+single-document leaves — `Standard` and `Guideline`, whose `number` is
+the relaton index key (`90.1`, `90A,B,C`, `0.3P`) — and the five
+supplement leaves: `Addendum` (`ASHRAE Addendum a to Standard 15-2001`,
+the `ANSI/ASHRAE Addendum a to ANSI/ASHRAE Standard 15-2019` joint face),
+`CombinedAddenda` (`ASHRAE Addenda c and d to Standard 15-1994`),
+`Errata` (`ASHRAE Guideline 0-2005 Errata (September 28, 2011)` — the
+date, padded to two digits, is the erratum's identity),
+`Interpretation` (`Interpretations for Standard 15.2-2022`) and
+`AddendaPackage` (`ASHRAE Standard 52.2-1999: Addenda Supplement
+Package`). The builder mirrors the reference's wrapper-key dispatch, and
+the flavor carries the gem's pre-parse ingestion normalization
+(`Parser.normalize_input`). The URN of a document is
+`urn:ashrae:<number>[:<year>]:<type>` plus `[:<suffix>]
+[:reaff.<year>][:copub.<copublisher>]`; a supplement's is its base's URN
+plus one marker segment (`add.a`, `adds.a-b`, `errata.2008-10-10`,
+`interp`, `pkg.supplement-package`).
+The `oiml` port followed (pubid#50): the seven code-column leaves
+(`OIML R 111:2004`, `OIML B 18:2018`, `OIML D 11`, `OIML V 2:2012`,
+`OIML G 1-100:2008`, `OIML E 5 6th Edition 2015 (E)`, `OIML S 6:2011`),
+the `OIML-CS` certification-system family (`OIML-CS PD-05 Edition 6
+(Amendment 1)`), the `A|B` dual-published wrapper (`ISO 4064-1:2024|OIML
+R 49-1:2024`), the draft (`OIML D 31 1CD`), the amendment / errata /
+annex supplements (`Amendment (2004) to OIML D 2 (E)`, `OIML R 138:2009
+Amendment 1`, `OIML R 60 Annex A Edition 2013 (E)`) and the Bulletin
+article locator. The URN is `urn:oiml:<type>:<code>[:<year>][:<stage>]
+[:<iteration>][:<language>]` (`urn:oiml:r:134-2:2004:e`), with the
+`OIML-CS` and Bulletin faces on their own locators.
 Measured against the testsuite at the pinned ref — every gated case
 passes, nothing hidden:
 
@@ -564,7 +600,9 @@ passes, nothing hidden:
 | aami           |          69 |      96 |                   10 |       96 |      69 |      69 |           69 |
 | ul             |          12 |      14 |                    4 |       14 |      12 |      12 |           12 |
 | adobe          |           3 |       5 |                    0 |        5 |       3 |       3 |            3 |
-| **all**        | **112,487** | 123,132 |                  403 |  123,129 | 112,487 | 111,685 |      112,487 |
+| ashrae         |       2,178 |   3,657 |                    0 |    3,657 |   2,178 |   2,178 |        2,178 |
+| oiml           |          90 |      94 |                    5 |       94 |      90 |      90 |           90 |
+| **all**        | **114,755** | 126,883 |                  408 |  126,880 | 114,755 | 113,953 |      114,755 |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -607,6 +645,10 @@ v2.0.102 corpus freeze — the slice is byte-identical there, so the
 generic gate reads it at `testsuite_ref` again.
 The `aia` slice is clean with 274 gated cases (no `_negative.yaml`); its
 flavor-only pin collapsed with the asd_stan one, for the same reason.
+The `ashrae` slice is clean with 2,178 gated cases (3,657 parses incl.
+its aliases) and no `_negative.yaml`, so every row gates.
+The `oiml` slice is clean with 90 gated cases (94 parses incl. its
+aliases) plus 5 `_negative.yaml` rows.
 The `aami` slice is clean with 69 gated cases (96 parses incl. its 27
 aliases) plus 10 `_negative.yaml` rows; the corpus landed with the
 v2.0.102 freeze (pubid#921/#946), after the port did.
@@ -661,7 +703,7 @@ and the `ed.N` edition folds onto `version` + `is_edition`.
 The embedded artifact suites (the envelopes' own accept/reject tests)
 are green for every vendored envelope.
 
-The 56 corpus slices measure the gated cases tabulated above; `iec` is
+The 58 corpus slices measure the gated cases tabulated above; `iec` is
 ported without a corpus slice (the scoped port — the full `tests/iec`
 corpus exercises faces the port deliberately rejects, so its module
 tests carry the gate).

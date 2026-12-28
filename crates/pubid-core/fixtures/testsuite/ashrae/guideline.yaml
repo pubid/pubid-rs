@@ -1,0 +1,459 @@
+---
+- id: ashrae.guideline.1407
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '0'
+    year: '2019'
+  representations:
+    human: ASHRAE Guideline 0-2019
+    urn: urn:ashrae:0:2019:guideline
+  style: v3
+- id: ashrae.guideline.1408
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '0.2'
+    year: '2015'
+  representations:
+    human: ASHRAE Guideline 0.2-2015
+    urn: urn:ashrae:0.2:2015:guideline
+  style: v3
+- id: ashrae.guideline.1409
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: 0.3P
+  representations:
+    human: ASHRAE Guideline 0.3P
+    urn: urn:ashrae:0.3P:guideline
+  style: v3
+- id: ashrae.guideline.1414
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '1.1'
+    year: '2025'
+  representations:
+    human: ASHRAE Guideline 1.1-2025
+    urn: urn:ashrae:1.1:2025:guideline
+  style: v3
+- id: ashrae.guideline.1415
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '1.2'
+    year: '2019'
+  representations:
+    human: ASHRAE Guideline 1.2-2019
+    urn: urn:ashrae:1.2:2019:guideline
+  style: v3
+- id: ashrae.guideline.1418
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '1.3'
+    year: '2018'
+  representations:
+    human: ASHRAE Guideline 1.3-2018
+    urn: urn:ashrae:1.3:2018:guideline
+  style: v3
+- id: ashrae.guideline.1421
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '1.4'
+    year: '2019'
+  representations:
+    human: ASHRAE Guideline 1.4-2019
+    urn: urn:ashrae:1.4:2019:guideline
+  style: v3
+- id: ashrae.guideline.1422
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '1.5'
+  representations:
+    human: ASHRAE Guideline 1.5
+    urn: urn:ashrae:1.5:guideline
+  style: v3
+- id: ashrae.guideline.1423
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '1.5'
+    year: '2025'
+  representations:
+    human: ASHRAE Guideline 1.5-2025
+    urn: urn:ashrae:1.5:2025:guideline
+  style: v3
+- id: ashrae.guideline.1424
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: 1.6P
+  representations:
+    human: ASHRAE Guideline 1.6P
+    urn: urn:ashrae:1.6P:guideline
+  style: v3
+- id: ashrae.guideline.1425
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '10'
+    year: '2023'
+  representations:
+    human: ASHRAE Guideline 10-2023
+    urn: urn:ashrae:10:2023:guideline
+  style: v3
+- id: ashrae.guideline.1426
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '11'
+    year: '2018'
+  representations:
+    human: ASHRAE Guideline 11-2018
+    urn: urn:ashrae:11:2018:guideline
+  style: v3
+- id: ashrae.guideline.1427
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '11'
+    year: '2021'
+  representations:
+    human: ASHRAE Guideline 11-2021
+    urn: urn:ashrae:11:2021:guideline
+  style: v3
+- id: ashrae.guideline.1430
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '12'
+    year: '2020'
+  representations:
+    human: ASHRAE Guideline 12-2020
+    urn: urn:ashrae:12:2020:guideline
+  style: v3
+- id: ashrae.guideline.1433
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '12'
+    year: '2023'
+  representations:
+    human: ASHRAE Guideline 12-2023
+    urn: urn:ashrae:12:2023:guideline
+  style: v3
+- id: ashrae.guideline.1434
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '13'
+    year: '2024'
+  representations:
+    human: ASHRAE Guideline 13-2024
+    urn: urn:ashrae:13:2024:guideline
+  style: v3
+- id: ashrae.guideline.1440
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '14'
+    year: '2023'
+  representations:
+    human: ASHRAE Guideline 14-2023
+    urn: urn:ashrae:14:2023:guideline
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Guideline 14-2023 (May 10, 2024)
+    style: v3
+- id: ashrae.guideline.1443
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '16'
+    year: '2022'
+  representations:
+    human: ASHRAE Guideline 16-2022
+    urn: urn:ashrae:16:2022:guideline
+  style: v3
+- id: ashrae.guideline.1444
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '2'
+    year: '2010'
+    reaffirmed: '2014'
+  representations:
+    human: ASHRAE Guideline 2-2010 (RA2014)
+    urn: urn:ashrae:2:2010:guideline:reaff.2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Guideline 2-2010(RA2014)
+    style: v3
+- id: ashrae.guideline.1445
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '20'
+    year: '2010'
+    reaffirmed: '2016'
+  representations:
+    human: ASHRAE Guideline 20-2010 (RA2016)
+    urn: urn:ashrae:20:2010:guideline:reaff.2016
+  style: v3
+- id: ashrae.guideline.1446
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '21'
+    year: '2022'
+  representations:
+    human: ASHRAE Guideline 21-2022
+    urn: urn:ashrae:21:2022:guideline
+  style: v3
+- id: ashrae.guideline.1447
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '22'
+    year: '2025'
+  representations:
+    human: ASHRAE Guideline 22-2025
+    urn: urn:ashrae:22:2025:guideline
+  style: v3
+- id: ashrae.guideline.1448
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '23'
+    year: '2016'
+  representations:
+    human: ASHRAE Guideline 23-2016
+    urn: urn:ashrae:23:2016:guideline
+  style: v3
+- id: ashrae.guideline.1449
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '24'
+    year: '2015'
+  representations:
+    human: ASHRAE Guideline 24-2015
+    urn: urn:ashrae:24:2015:guideline
+  style: v3
+- id: ashrae.guideline.1452
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '26'
+    year: '2012'
+  representations:
+    human: ASHRAE Guideline 26-2012
+    urn: urn:ashrae:26:2012:guideline
+  style: v3
+- id: ashrae.guideline.1453
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '27'
+    year: '2019'
+  representations:
+    human: ASHRAE Guideline 27-2019
+    urn: urn:ashrae:27:2019:guideline
+  style: v3
+- id: ashrae.guideline.1456
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '27'
+    year: '2019'
+    suffix: R
+  representations:
+    human: ASHRAE Guideline 27-2019R
+    urn: urn:ashrae:27:2019:guideline:r
+  style: v3
+- id: ashrae.guideline.1457
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '28'
+    year: '2016'
+  representations:
+    human: ASHRAE Guideline 28-2016
+    urn: urn:ashrae:28:2016:guideline
+  style: v3
+- id: ashrae.guideline.1460
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '28'
+    year: '2021'
+  representations:
+    human: ASHRAE Guideline 28-2021
+    urn: urn:ashrae:28:2021:guideline
+  style: v3
+- id: ashrae.guideline.1463
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '29'
+    year: '2019'
+  representations:
+    human: ASHRAE Guideline 29-2019
+    urn: urn:ashrae:29:2019:guideline
+  style: v3
+- id: ashrae.guideline.1464
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '3'
+    year: '1996'
+  representations:
+    human: ASHRAE Guideline 3-1996
+    urn: urn:ashrae:3:1996:guideline
+  style: v3
+- id: ashrae.guideline.1465
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '32'
+    year: '2018'
+  representations:
+    human: ASHRAE Guideline 32-2018
+    urn: urn:ashrae:32:2018:guideline
+  style: v3
+- id: ashrae.guideline.1466
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '33'
+    year: '2021'
+  representations:
+    human: ASHRAE Guideline 33-2021
+    urn: urn:ashrae:33:2021:guideline
+  style: v3
+- id: ashrae.guideline.1467
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '33'
+    year: '2021'
+    reaffirmed: '2016'
+  representations:
+    human: ASHRAE Guideline 33-2021 (RA2016)
+    urn: urn:ashrae:33:2021:guideline:reaff.2016
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Guideline 33-2021 (RA 2016)
+    style: v3
+- id: ashrae.guideline.1468
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '34'
+    year: '2017'
+  representations:
+    human: ASHRAE Guideline 34-2017
+    urn: urn:ashrae:34:2017:guideline
+  style: v3
+- id: ashrae.guideline.1469
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '36'
+    year: '2018'
+  representations:
+    human: ASHRAE Guideline 36-2018
+    urn: urn:ashrae:36:2018:guideline
+  style: v3
+- id: ashrae.guideline.1470
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '36'
+    year: '2021'
+  representations:
+    human: ASHRAE Guideline 36-2021
+    urn: urn:ashrae:36:2021:guideline
+  style: v3
+- id: ashrae.guideline.1473
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '36'
+    year: '2024'
+  representations:
+    human: ASHRAE Guideline 36-2024
+    urn: urn:ashrae:36:2024:guideline
+  style: v3
+- id: ashrae.guideline.1474
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '38'
+    year: '2023'
+  representations:
+    human: ASHRAE Guideline 38-2023
+    urn: urn:ashrae:38:2023:guideline
+  style: v3
+- id: ashrae.guideline.1475
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '39'
+    year: '2017'
+  representations:
+    human: ASHRAE Guideline 39-2017
+    urn: urn:ashrae:39:2017:guideline
+  style: v3
+- id: ashrae.guideline.1476
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '4'
+    year: '2019'
+  representations:
+    human: ASHRAE Guideline 4-2019
+    urn: urn:ashrae:4:2019:guideline
+  style: v3
+- id: ashrae.guideline.1477
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '40'
+    year: '2017'
+  representations:
+    human: ASHRAE Guideline 40-2017
+    urn: urn:ashrae:40:2017:guideline
+  style: v3
+- id: ashrae.guideline.1478
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '41'
+    year: '2020'
+  representations:
+    human: ASHRAE Guideline 41-2020
+    urn: urn:ashrae:41:2020:guideline
+  style: v3
+- id: ashrae.guideline.1481
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '42'
+    year: '2023'
+  representations:
+    human: ASHRAE Guideline 42-2023
+    urn: urn:ashrae:42:2023:guideline
+  style: v3
+- id: ashrae.guideline.1482
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '43'
+    year: '2025'
+  representations:
+    human: ASHRAE Guideline 43-2025
+    urn: urn:ashrae:43:2025:guideline
+  style: v3
+- id: ashrae.guideline.1483
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '44'
+    year: '2024'
+  representations:
+    human: ASHRAE Guideline 44-2024
+    urn: urn:ashrae:44:2024:guideline
+  style: v3
+- id: ashrae.guideline.1486
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: 45P
+  representations:
+    human: ASHRAE Guideline 45P
+    urn: urn:ashrae:45P:guideline
+  style: v3
+- id: ashrae.guideline.1487
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: 48P
+  representations:
+    human: ASHRAE Guideline 48P
+    urn: urn:ashrae:48P:guideline
+  style: v3
+- id: ashrae.guideline.1488
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '6'
+    year: '2015'
+  representations:
+    human: ASHRAE Guideline 6-2015
+    urn: urn:ashrae:6:2015:guideline
+  style: v3
+- id: ashrae.guideline.1489
+  identifier:
+    _type: pubid:ashrae:guideline
+    number: '8'
+    year: '1994'
+  representations:
+    human: ASHRAE Guideline 8-1994
+    urn: urn:ashrae:8:1994:guideline
+  style: v3

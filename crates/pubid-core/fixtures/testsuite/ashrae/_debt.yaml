@@ -1,0 +1,8 @@
+---
+- id: ashrae.debt.82f26abf56b2
+  input: ASHRAE Addenda m, addendum_codev to Standard 34-2007
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['','', '' ''] at line 1 char 22.'

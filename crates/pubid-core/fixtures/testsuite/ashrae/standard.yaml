@@ -1,0 +1,3519 @@
+---
+- id: ashrae.standard.1490
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '100'
+    year: '2015'
+  representations:
+    human: ASHRAE Standard 100-2015
+    urn: urn:ashrae:100:2015:standard
+  style: v3
+- id: ashrae.standard.1493
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '100'
+    year: '2018'
+  representations:
+    human: ASHRAE Standard 100-2018
+    urn: urn:ashrae:100:2018:standard
+  style: v3
+- id: ashrae.standard.1496
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '100'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 100-2024
+    urn: urn:ashrae:100:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE/IES 100-2024
+    style: v3
+- id: ashrae.standard.1499
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '101'
+    year: '1981'
+  representations:
+    human: ASHRAE Standard 101-1981
+    urn: urn:ashrae:101:1981:standard
+  style: v3
+- id: ashrae.standard.1500
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '102'
+    year: '1983'
+    reaffirmed: '89'
+  representations:
+    human: ASHRAE Standard 102-1983 (RA89)
+    urn: urn:ashrae:102:1983:standard:reaff.89
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 102-1983(RA 89)
+    style: v3
+- id: ashrae.standard.1501
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '103'
+    year: '1993'
+  representations:
+    human: ASHRAE Standard 103-1993
+    urn: urn:ashrae:103:1993:standard
+  style: v3
+- id: ashrae.standard.1504
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '103'
+    year: '2007'
+  representations:
+    human: ASHRAE Standard 103-2007
+    urn: urn:ashrae:103:2007:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 103-2007 (May 10, 2022) (PDF)
+    style: v3
+- id: ashrae.standard.1505
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '103'
+    year: '2017'
+  representations:
+    human: ASHRAE Standard 103-2017
+    urn: urn:ashrae:103:2017:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 103-2017 (August 26, 2025) (PDF)
+    style: v3
+- id: ashrae.standard.1506
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '103'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 103-2022
+    urn: urn:ashrae:103:2022:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 103-2022
+    style: v3
+  - spelling: ANSI/ASHRAE Standard 103-2022 (August 26, 2025) (PDF)
+    style: v3
+- id: ashrae.standard.1509
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '105'
+    year: '2021'
+  representations:
+    human: ASHRAE Standard 105-2021
+    urn: urn:ashrae:105:2021:standard
+  style: v3
+- id: ashrae.standard.1510
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '106'
+    year: '1984'
+  representations:
+    human: ASHRAE Standard 106-1984
+    urn: urn:ashrae:106:1984:standard
+  style: v3
+- id: ashrae.standard.1511
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '109'
+    year: '1986'
+    reaffirmed: '2003'
+  representations:
+    human: ASHRAE Standard 109-1986 (RA2003)
+    urn: urn:ashrae:109:1986:standard:reaff.2003
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 109-1986 (RA 2003)
+    style: v3
+- id: ashrae.standard.1512
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '110'
+    year: '1995'
+  representations:
+    human: ASHRAE Standard 110-1995
+    urn: urn:ashrae:110:1995:standard
+  style: v3
+- id: ashrae.standard.1513
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '110'
+    year: '2016'
+    reaffirmed: '2025'
+  representations:
+    human: ASHRAE Standard 110-2016 (RA2025)
+    urn: urn:ashrae:110:2016:standard:reaff.2025
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 110-2016 (RA 2025)
+    style: v3
+  - spelling: ASHRAE Standard 110-2016 RA 2025
+    style: v3
+- id: ashrae.standard.1518
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '111'
+    year: '2008'
+    reaffirmed: '2017'
+  representations:
+    human: ASHRAE Standard 111-2008 (RA2017)
+    urn: urn:ashrae:111:2008:standard:reaff.2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 111-2008 (RA 2017) (March 12, 2019) (PDF)
+    style: v3
+  - spelling: ASHRAE Standard 111-2008 (RA 2017)
+    style: v3
+- id: ashrae.standard.1521
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '111'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 111-2024
+    urn: urn:ashrae:111:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 111-2024
+    style: v3
+  - spelling: ANSI/ASHRAE Standard 111-2024 (September 5, 2025) (PDF)
+    style: v3
+- id: ashrae.standard.1522
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '113'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 113-2022
+    urn: urn:ashrae:113:2022:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 113-2022
+    style: v3
+- id: ashrae.standard.1523
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '114'
+    year: '1986'
+  representations:
+    human: ASHRAE Standard 114-1986
+    urn: urn:ashrae:114:1986:standard
+  style: v3
+- id: ashrae.standard.1524
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '116'
+    year: '1995'
+    reaffirmed: '2005'
+  representations:
+    human: ASHRAE Standard 116-1995 (RA2005)
+    urn: urn:ashrae:116:1995:standard:reaff.2005
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 116-1995 (RA 2005)
+    style: v3
+- id: ashrae.standard.1527
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '116'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 116-2010
+    urn: urn:ashrae:116:2010:standard
+  style: v3
+- id: ashrae.standard.1530
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '117'
+    year: '2002'
+  representations:
+    human: ASHRAE Standard 117-2002
+    urn: urn:ashrae:117:2002:standard
+  style: v3
+- id: ashrae.standard.1531
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '118.1'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 118.1-2022
+    urn: urn:ashrae:118.1:2022:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 118.1-2022
+    style: v3
+- id: ashrae.standard.1534
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '118.2'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 118.2-2022
+    urn: urn:ashrae:118.2:2022:standard
+  style: v3
+- id: ashrae.standard.1535
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '119'
+    year: '1988'
+    reaffirmed: '2004'
+  representations:
+    human: ASHRAE Standard 119-1988 (RA2004)
+    urn: urn:ashrae:119:1988:standard:reaff.2004
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 119-1988 (RA 2004)
+    style: v3
+- id: ashrae.standard.1538
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '12'
+    year: '1975'
+  representations:
+    human: ASHRAE Standard 12-1975
+    urn: urn:ashrae:12:1975:standard
+  style: v3
+- id: ashrae.standard.1539
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '120'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 120-2022
+    urn: urn:ashrae:120:2022:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 120-2022
+    style: v3
+- id: ashrae.standard.1540
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '124'
+    year: '2007'
+  representations:
+    human: ASHRAE Standard 124-2007
+    urn: urn:ashrae:124:2007:standard
+  style: v3
+- id: ashrae.standard.1541
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '124'
+    year: '2007'
+    reaffirmed: '2016'
+  representations:
+    human: ASHRAE Standard 124-2007 (RA2016)
+    urn: urn:ashrae:124:2007:standard:reaff.2016
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 124-2007 (RA 2016)
+    style: v3
+- id: ashrae.standard.1546
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '125'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 125-2020
+    urn: urn:ashrae:125:2020:standard
+  style: v3
+- id: ashrae.standard.1547
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '126'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 126-2020
+    urn: urn:ashrae:126:2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE/SMACNA 126-2020
+    style: v3
+- id: ashrae.standard.1548
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '127'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 127-2020
+    urn: urn:ashrae:127:2020:standard
+  style: v3
+- id: ashrae.standard.1551
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '128'
+    year: '2018'
+  representations:
+    human: ASHRAE Standard 128-2018
+    urn: urn:ashrae:128:2018:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 128-2018
+    style: v3
+- id: ashrae.standard.1552
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '129'
+    year: '1997'
+    reaffirmed: '2002'
+  representations:
+    human: ASHRAE Standard 129-1997 (RA2002)
+    urn: urn:ashrae:129:1997:standard:reaff.2002
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 129-1997 (RA 2002)
+    style: v3
+- id: ashrae.standard.1553
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '13'
+    year: '1969'
+  representations:
+    human: ASHRAE Standard 13-1969
+    urn: urn:ashrae:13:1969:standard
+  style: v3
+- id: ashrae.standard.1554
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '130'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 130-2025
+    urn: urn:ashrae:130:2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 130-2025
+    style: v3
+- id: ashrae.standard.1555
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '133'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 133-2024
+    urn: urn:ashrae:133:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 133-2024
+    style: v3
+- id: ashrae.standard.1556
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '134'
+    year: '2005'
+    reaffirmed: '2014'
+  representations:
+    human: ASHRAE Standard 134-2005 (RA2014)
+    urn: urn:ashrae:134:2005:standard:reaff.2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 134-2005 (RA 2014)
+    style: v3
+- id: ashrae.standard.1559
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '135'
+    year: '2001'
+  representations:
+    human: ASHRAE Standard 135-2001
+    urn: urn:ashrae:135:2001:standard
+  style: v3
+- id: ashrae.standard.1562
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '135'
+    year: '2004'
+  representations:
+    human: ASHRAE Standard 135-2004
+    urn: urn:ashrae:135:2004:standard
+  style: v3
+- id: ashrae.standard.1565
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '135'
+    year: '2008'
+  representations:
+    human: ASHRAE Standard 135-2008
+    urn: urn:ashrae:135:2008:standard
+  style: v3
+- id: ashrae.standard.1568
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '135'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 135-2010
+    urn: urn:ashrae:135:2010:standard
+  style: v3
+- id: ashrae.standard.1571
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '135'
+    year: '2012'
+  representations:
+    human: ASHRAE Standard 135-2012
+    urn: urn:ashrae:135:2012:standard
+  style: v3
+- id: ashrae.standard.1574
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '135'
+    year: '2016'
+  representations:
+    human: ASHRAE Standard 135-2016
+    urn: urn:ashrae:135:2016:standard
+  style: v3
+- id: ashrae.standard.1577
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '135'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 135-2020
+    urn: urn:ashrae:135:2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 135-2020
+    style: v3
+- id: ashrae.standard.1580
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '135'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 135-2024
+    urn: urn:ashrae:135:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 135-2024
+    style: v3
+- id: ashrae.standard.1587
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '135.1'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 135.1-2019
+    urn: urn:ashrae:135.1:2019:standard
+  style: v3
+- id: ashrae.standard.1590
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '135.1'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 135.1-2023
+    urn: urn:ashrae:135.1:2023:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 135.1-2023
+    style: v3
+- id: ashrae.standard.1591
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '136'
+    year: '1993'
+  representations:
+    human: ASHRAE Standard 136-1993
+    urn: urn:ashrae:136:1993:standard
+  style: v3
+- id: ashrae.standard.1594
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '137'
+    year: '2013'
+    reaffirmed: '2017'
+  representations:
+    human: ASHRAE Standard 137-2013 (RA2017)
+    urn: urn:ashrae:137:2013:standard:reaff.2017
+  style: v3
+- id: ashrae.standard.1595
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '138'
+    year: '2021'
+  representations:
+    human: ASHRAE Standard 138-2021
+    urn: urn:ashrae:138:2021:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 138-2021
+    style: v3
+- id: ashrae.standard.1600
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '139'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 139-2022
+    urn: urn:ashrae:139:2022:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 139-2022
+    style: v3
+- id: ashrae.standard.1601
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '14'
+    year: '1980'
+  representations:
+    human: ASHRAE Standard 14-1980
+    urn: urn:ashrae:14:1980:standard
+  style: v3
+- id: ashrae.standard.1605
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '140'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 140-2023
+    urn: urn:ashrae:140:2023:standard
+  style: v3
+- id: ashrae.standard.1608
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '143'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 143-2024
+    urn: urn:ashrae:143:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 143-2024
+    style: v3
+- id: ashrae.standard.1609
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '145.1'
+    year: '2015'
+  representations:
+    human: ASHRAE Standard 145.1-2015
+    urn: urn:ashrae:145.1:2015:standard
+  style: v3
+- id: ashrae.standard.1610
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '145.1'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 145.1-2024
+    urn: urn:ashrae:145.1:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 145.1-2024
+    style: v3
+- id: ashrae.standard.1613
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '145.2'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 145.2-2025
+    urn: urn:ashrae:145.2:2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 145.2-2025
+    style: v3
+- id: ashrae.standard.1614
+  identifier:
+    _type: pubid:ashrae:standard
+    number: 145.4P
+  representations:
+    human: ASHRAE Standard 145.4P
+    urn: urn:ashrae:145.4P:standard
+  style: v3
+- id: ashrae.standard.1615
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '146'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 146-2020
+    urn: urn:ashrae:146:2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 146-2020
+    style: v3
+- id: ashrae.standard.1618
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '147'
+    year: '2013'
+  representations:
+    human: ASHRAE Standard 147-2013
+    urn: urn:ashrae:147:2013:standard
+  style: v3
+- id: ashrae.standard.1619
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '147'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 147-2019
+    urn: urn:ashrae:147:2019:standard
+  style: v3
+- id: ashrae.standard.1620
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '149'
+    year: '2013'
+  representations:
+    human: ASHRAE Standard 149-2013
+    urn: urn:ashrae:149:2013:standard
+  style: v3
+- id: ashrae.standard.1621
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '15'
+  representations:
+    human: ASHRAE Standard 15
+    urn: urn:ashrae:15:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE 15
+    style: v3
+- id: ashrae.standard.1622
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '15'
+    year: '1994'
+  representations:
+    human: ASHRAE Standard 15-1994
+    urn: urn:ashrae:15:1994:standard
+  style: v3
+- id: ashrae.standard.1623
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '15'
+    year: '2001'
+  representations:
+    human: ASHRAE Standard 15-2001
+    urn: urn:ashrae:15:2001:standard
+  style: v3
+- id: ashrae.standard.1626
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '15'
+    year: '2004'
+  representations:
+    human: ASHRAE Standard 15-2004
+    urn: urn:ashrae:15:2004:standard
+  style: v3
+- id: ashrae.standard.1629
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '15'
+    year: '2007'
+  representations:
+    human: ASHRAE Standard 15-2007
+    urn: urn:ashrae:15:2007:standard
+  style: v3
+- id: ashrae.standard.1633
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '15'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 15-2010
+    urn: urn:ashrae:15:2010:standard
+  style: v3
+- id: ashrae.standard.1635
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '15'
+    year: '2013'
+  representations:
+    human: ASHRAE Standard 15-2013
+    urn: urn:ashrae:15:2013:standard
+  style: v3
+- id: ashrae.standard.1638
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '15'
+    year: '2016'
+  representations:
+    human: ASHRAE Standard 15-2016
+    urn: urn:ashrae:15:2016:standard
+  style: v3
+- id: ashrae.standard.1639
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '15'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 15-2019
+    urn: urn:ashrae:15:2019:standard
+  style: v3
+- id: ashrae.standard.1642
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '15'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 15-2022
+    urn: urn:ashrae:15:2022:standard
+  style: v3
+- id: ashrae.standard.1645
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '15'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 15-2024
+    urn: urn:ashrae:15:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 15-2024
+    style: v3
+- id: ashrae.standard.1648
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '15.2'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 15.2-2022
+    urn: urn:ashrae:15.2:2022:standard
+  style: v3
+- id: ashrae.standard.1651
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '15.2'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 15.2-2024
+    urn: urn:ashrae:15.2:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 15.2-2024
+    style: v3
+- id: ashrae.standard.1654
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '150'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 150-2019
+    urn: urn:ashrae:150:2019:standard
+  style: v3
+- id: ashrae.standard.1655
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '151'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 151-2010
+    urn: urn:ashrae:151:2010:standard
+  style: v3
+- id: ashrae.standard.1658
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '152'
+    year: '2014'
+  representations:
+    human: ASHRAE Standard 152-2014
+    urn: urn:ashrae:152:2014:standard
+  style: v3
+- id: ashrae.standard.1659
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '153'
+    year: '2021'
+  representations:
+    human: ASHRAE Standard 153-2021
+    urn: urn:ashrae:153:2021:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 153-2021
+    style: v3
+- id: ashrae.standard.1660
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '154'
+    year: '2016'
+  representations:
+    human: ASHRAE Standard 154-2016
+    urn: urn:ashrae:154:2016:standard
+  style: v3
+- id: ashrae.standard.1661
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '154'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 154-2022
+    urn: urn:ashrae:154:2022:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 154-2022
+    style: v3
+- id: ashrae.standard.1662
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '155'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 155-2024
+    urn: urn:ashrae:155:2024:standard
+  style: v3
+- id: ashrae.standard.1665
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '158.1'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 158.1-2024
+    urn: urn:ashrae:158.1:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 158.1-2024
+    style: v3
+- id: ashrae.standard.1666
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '158.2'
+    year: '2018'
+  representations:
+    human: ASHRAE Standard 158.2-2018
+    urn: urn:ashrae:158.2:2018:standard
+  style: v3
+- id: ashrae.standard.1667
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '158.2'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 158.2-2024
+    urn: urn:ashrae:158.2:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 158.2-2024
+    style: v3
+- id: ashrae.standard.1668
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '16'
+    year: '1983'
+    reaffirmed: '2009'
+  representations:
+    human: ASHRAE Standard 16-1983 (RA2009)
+    urn: urn:ashrae:16:1983:standard:reaff.2009
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 16-1983 (RA 2009)
+    style: v3
+- id: ashrae.standard.1675
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '16'
+    year: '2016'
+  representations:
+    human: ASHRAE Standard 16-2016
+    urn: urn:ashrae:16:2016:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 16-2016
+    style: v3
+- id: ashrae.standard.1678
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '160'
+    year: '2021'
+  representations:
+    human: ASHRAE Standard 160-2021
+    urn: urn:ashrae:160:2021:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 160-2021
+    style: v3
+- id: ashrae.standard.1683
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '161'
+    year: '2013'
+  representations:
+    human: ASHRAE Standard 161-2013
+    urn: urn:ashrae:161:2013:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 161-2013 (May 10, 2016) (PDF)
+    style: v3
+- id: ashrae.standard.1684
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '161'
+    year: '2018'
+  representations:
+    human: ASHRAE Standard 161-2018
+    urn: urn:ashrae:161:2018:standard
+  style: v3
+- id: ashrae.standard.1685
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '161'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 161-2023
+    urn: urn:ashrae:161:2023:standard
+  style: v3
+- id: ashrae.standard.1686
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '161'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 161-2024
+    urn: urn:ashrae:161:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 161-2024
+    style: v3
+- id: ashrae.standard.1687
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '164.1'
+    year: '2012'
+  representations:
+    human: ASHRAE Standard 164.1-2012
+    urn: urn:ashrae:164.1:2012:standard
+  style: v3
+- id: ashrae.standard.1688
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '164.1'
+    year: '2012'
+    reaffirmed: '16'
+  representations:
+    human: ASHRAE Standard 164.1-2012 (RA16)
+    urn: urn:ashrae:164.1:2012:standard:reaff.16
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 164.1-2012 (RA16)
+    style: v3
+- id: ashrae.standard.1689
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '164.2'
+    year: '2012'
+  representations:
+    human: ASHRAE Standard 164.2-2012
+    urn: urn:ashrae:164.2:2012:standard
+  style: v3
+- id: ashrae.standard.1690
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '164.2'
+    year: '2012'
+    reaffirmed: '16'
+  representations:
+    human: ASHRAE Standard 164.2-2012 (RA16)
+    urn: urn:ashrae:164.2:2012:standard:reaff.16
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 164.2-2012 (RA16)
+    style: v3
+- id: ashrae.standard.1691
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '164.3'
+    year: '2015'
+  representations:
+    human: ASHRAE Standard 164.3-2015
+    urn: urn:ashrae:164.3:2015:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 164.3-2015
+    style: v3
+- id: ashrae.standard.1692
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '164.3'
+    year: '2015'
+    suffix: R
+  representations:
+    human: ASHRAE Standard 164.3-2015R
+    urn: urn:ashrae:164.3:2015:standard:r
+  style: v3
+- id: ashrae.standard.1693
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '164.4'
+    year: '2021'
+  representations:
+    human: ASHRAE Standard 164.4-2021
+    urn: urn:ashrae:164.4:2021:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 164.4-2021
+    style: v3
+- id: ashrae.standard.1698
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '169'
+    year: '2021'
+  representations:
+    human: ASHRAE Standard 169-2021
+    urn: urn:ashrae:169:2021:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 169-2021
+    style: v3
+- id: ashrae.standard.1699
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '17'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 17-2022
+    urn: urn:ashrae:17:2022:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 17-2022
+    style: v3
+- id: ashrae.standard.1700
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '170'
+    year: '2008'
+  representations:
+    human: ASHRAE Standard 170-2008
+    urn: urn:ashrae:170:2008:standard
+  style: v3
+- id: ashrae.standard.1703
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '170'
+    year: '2013'
+  representations:
+    human: ASHRAE Standard 170-2013
+    urn: urn:ashrae:170:2013:standard
+  style: v3
+- id: ashrae.standard.1706
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '170'
+    year: '2017'
+  representations:
+    human: ASHRAE Standard 170-2017
+    urn: urn:ashrae:170:2017:standard
+  style: v3
+- id: ashrae.standard.1709
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '170'
+    year: '2021'
+  representations:
+    human: ASHRAE Standard 170-2021
+    urn: urn:ashrae:170:2021:standard
+  style: v3
+- id: ashrae.standard.1712
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '170'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 170-2025
+    urn: urn:ashrae:170:2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE/ASHE 170-2025
+    style: v3
+- id: ashrae.standard.1713
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '171'
+    year: '2017'
+  representations:
+    human: ASHRAE Standard 171-2017
+    urn: urn:ashrae:171:2017:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 171-2017
+    style: v3
+- id: ashrae.standard.1714
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '172'
+    year: '2017'
+  representations:
+    human: ASHRAE Standard 172-2017
+    urn: urn:ashrae:172:2017:standard
+  style: v3
+- id: ashrae.standard.1715
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '172'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 172-2024
+    urn: urn:ashrae:172:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 172-2024
+    style: v3
+- id: ashrae.standard.1716
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '173'
+    year: '2012'
+    reaffirmed: '2016'
+  representations:
+    human: ASHRAE Standard 173-2012 (RA2016)
+    urn: urn:ashrae:173:2012:standard:reaff.2016
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 173-2012 (RA 2016)
+    style: v3
+  - spelling: ASHRAE Standard 173-2012 (RA 2016)
+    style: v3
+- id: ashrae.standard.1717
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '174'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 174-2022
+    urn: urn:ashrae:174:2022:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 174-2022
+    style: v3
+- id: ashrae.standard.1718
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '18'
+    year: '2008'
+    reaffirmed: '2013'
+  representations:
+    human: ASHRAE Standard 18-2008 (RA2013)
+    urn: urn:ashrae:18:2008:standard:reaff.2013
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 18-2008 (RA 2013)
+    style: v3
+- id: ashrae.standard.1719
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '180'
+    year: '2008'
+  representations:
+    human: ASHRAE Standard 180-2008
+    urn: urn:ashrae:180:2008:standard
+  style: v3
+- id: ashrae.standard.1720
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '180'
+    year: '2018'
+  representations:
+    human: ASHRAE Standard 180-2018
+    urn: urn:ashrae:180:2018:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE/ACCA 180-2018
+    style: v3
+- id: ashrae.standard.1723
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '181'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 181-2023
+    urn: urn:ashrae:181:2023:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 181-2023
+    style: v3
+- id: ashrae.standard.1724
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '182'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 182-2020
+    urn: urn:ashrae:182:2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 182-2020
+    style: v3
+- id: ashrae.standard.1725
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '183'
+    year: '2007'
+    reaffirmed: '2017'
+  representations:
+    human: ASHRAE Standard 183-2007 (RA2017)
+    urn: urn:ashrae:183:2007:standard:reaff.2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 183-2007 (RA 2017)
+    style: v3
+- id: ashrae.standard.1726
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '183'
+    year: '2007'
+    reaffirmed: '2020'
+  representations:
+    human: ASHRAE Standard 183-2007 (RA2020)
+    urn: urn:ashrae:183:2007:standard:reaff.2020
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 183-2007 (RA 2020)
+    style: v3
+- id: ashrae.standard.1727
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '183'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 183-2024
+    urn: urn:ashrae:183:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE/ACCA Standard 183-2024
+    style: v3
+- id: ashrae.standard.1730
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '184'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 184-2020
+    urn: urn:ashrae:184:2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 184-2020
+    style: v3
+- id: ashrae.standard.1731
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '185.1'
+    year: '2015'
+  representations:
+    human: ASHRAE Standard 185.1-2015
+    urn: urn:ashrae:185.1:2015:standard
+  style: v3
+- id: ashrae.standard.1734
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '185.1'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 185.1-2020
+    urn: urn:ashrae:185.1:2020:standard
+  style: v3
+- id: ashrae.standard.1735
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '185.2'
+    year: '2014'
+  representations:
+    human: ASHRAE Standard 185.2-2014
+    urn: urn:ashrae:185.2:2014:standard
+  style: v3
+- id: ashrae.standard.1736
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '185.2'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 185.2-2020
+    urn: urn:ashrae:185.2:2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 185.2-2020
+    style: v3
+- id: ashrae.standard.1737
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '185.4'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 185.4-2024
+    urn: urn:ashrae:185.4:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 185.4-2024
+    style: v3
+- id: ashrae.standard.1738
+  identifier:
+    _type: pubid:ashrae:standard
+    number: 185.5P
+  representations:
+    human: ASHRAE Standard 185.5P
+    urn: urn:ashrae:185.5P:standard
+  style: v3
+- id: ashrae.standard.1739
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '188'
+    year: '2015'
+  representations:
+    human: ASHRAE Standard 188-2015
+    urn: urn:ashrae:188:2015:standard
+  style: v3
+- id: ashrae.standard.1740
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '188'
+    year: '2018'
+  representations:
+    human: ASHRAE Standard 188-2018
+    urn: urn:ashrae:188:2018:standard
+  style: v3
+- id: ashrae.standard.1741
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '188'
+    year: '2021'
+  representations:
+    human: ASHRAE Standard 188-2021
+    urn: urn:ashrae:188:2021:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 188-2021
+    style: v3
+- id: ashrae.standard.1742
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '189.1'
+    year: '2009'
+  representations:
+    human: ASHRAE Standard 189.1-2009
+    urn: urn:ashrae:189.1:2009:standard
+  style: v3
+- id: ashrae.standard.1745
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '189.1'
+    year: '2011'
+  representations:
+    human: ASHRAE Standard 189.1-2011
+    urn: urn:ashrae:189.1:2011:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: 2013 Supplement to ANSI/ASHRAE/USGBC/IES Standard 189.1-2011 Errata
+      (March 23, 2015) (PDF)
+    style: v3
+- id: ashrae.standard.1748
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '189.1'
+    year: '2014'
+  representations:
+    human: ASHRAE Standard 189.1-2014
+    urn: urn:ashrae:189.1:2014:standard
+  style: v3
+- id: ashrae.standard.1751
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '189.1'
+    year: '2017'
+  representations:
+    human: ASHRAE Standard 189.1-2017
+    urn: urn:ashrae:189.1:2017:standard
+  style: v3
+- id: ashrae.standard.1754
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '189.1'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 189.1-2020
+    urn: urn:ashrae:189.1:2020:standard
+  style: v3
+- id: ashrae.standard.1757
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '189.1'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 189.1-2023
+    urn: urn:ashrae:189.1:2023:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE/ICC/USGBC/IES Standard 189.1-2023
+    style: v3
+- id: ashrae.standard.1760
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '189.3'
+    year: '2021'
+  representations:
+    human: ASHRAE Standard 189.3-2021
+    urn: urn:ashrae:189.3:2021:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE/ASHE Standard 189.3-2021
+    style: v3
+- id: ashrae.standard.1761
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '189.3'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 189.3-2025
+    urn: urn:ashrae:189.3:2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE/ASHE Standard 189.3-2025
+    style: v3
+- id: ashrae.standard.1762
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '190'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 190-2020
+    urn: urn:ashrae:190:2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 190-2020
+    style: v3
+- id: ashrae.standard.1763
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '193'
+    year: '2010'
+    reaffirmed: '2014'
+  representations:
+    human: ASHRAE Standard 193-2010 (RA2014)
+    urn: urn:ashrae:193:2010:standard:reaff.2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 193-2010 (RA 2014) (October 20, 2014) (PDF)
+    style: v3
+- id: ashrae.standard.1764
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '193'
+    year: '2010'
+    reaffirmed: '2024'
+  representations:
+    human: ASHRAE Standard 193-2010 (RA2024)
+    urn: urn:ashrae:193:2010:standard:reaff.2024
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 193-2010 (RA 2024)
+    style: v3
+- id: ashrae.standard.1767
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '194'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 194-2025
+    urn: urn:ashrae:194:2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 194-2025
+    style: v3
+- id: ashrae.standard.1768
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '195'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 195-2024
+    urn: urn:ashrae:195:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 195-2024
+    style: v3
+- id: ashrae.standard.1769
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '198'
+    year: '2013'
+  representations:
+    human: ASHRAE Standard 198-2013
+    urn: urn:ashrae:198:2013:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 198-2013
+    style: v3
+- id: ashrae.standard.1770
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '198'
+    year: '2013'
+    suffix: R
+  representations:
+    human: ASHRAE Standard 198-2013R
+    urn: urn:ashrae:198:2013:standard:r
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 198-2013R
+    style: v3
+- id: ashrae.standard.1771
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '199'
+    year: '2016'
+  representations:
+    human: ASHRAE Standard 199-2016
+    urn: urn:ashrae:199:2016:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 199-2016 (February 2, 2017) (PDF)
+    style: v3
+- id: ashrae.standard.1772
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '20'
+    year: '1997'
+    reaffirmed: '2006'
+  representations:
+    human: ASHRAE Standard 20-1997 (RA2006)
+    urn: urn:ashrae:20:1997:standard:reaff.2006
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 20-1997 (RA 2006) (February 27, 2016) (PDF)
+    style: v3
+- id: ashrae.standard.1775
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '20'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 20-2019
+    urn: urn:ashrae:20:2019:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 20-2019
+    style: v3
+- id: ashrae.standard.1776
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '200'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 200-2024
+    urn: urn:ashrae:200:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 200-2024
+    style: v3
+- id: ashrae.standard.1777
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '201'
+    year: '2016'
+    reaffirmed: '2020'
+  representations:
+    human: ASHRAE Standard 201-2016 (RA2020)
+    urn: urn:ashrae:201:2016:standard:reaff.2020
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE/NEMA Standard 201-2016 (RA2020)
+    style: v3
+- id: ashrae.standard.1780
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '202'
+    year: '2018'
+  representations:
+    human: ASHRAE Standard 202-2018
+    urn: urn:ashrae:202:2018:standard
+  style: v3
+- id: ashrae.standard.1781
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '202'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 202-2024
+    urn: urn:ashrae:202:2024:standard
+  style: v3
+- id: ashrae.standard.1782
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '203'
+    year: '2018'
+  representations:
+    human: ASHRAE Standard 203-2018
+    urn: urn:ashrae:203:2018:standard
+  style: v3
+- id: ashrae.standard.1783
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '203'
+    year: '2018'
+    reaffirmed: '2021'
+  representations:
+    human: ASHRAE Standard 203-2018 (RA2021)
+    urn: urn:ashrae:203:2018:standard:reaff.2021
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 203-2018 (RA 2021)
+    style: v3
+- id: ashrae.standard.1784
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '204'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 204-2020
+    urn: urn:ashrae:204:2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 204-2020
+    style: v3
+- id: ashrae.standard.1785
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '205'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 205-2023
+    urn: urn:ashrae:205:2023:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE/IBPSA 205-2023
+    style: v3
+- id: ashrae.standard.1790
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '206'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 206-2024
+    urn: urn:ashrae:206:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 206-2024
+    style: v3
+- id: ashrae.standard.1791
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '207'
+    year: '2021'
+  representations:
+    human: ASHRAE Standard 207-2021
+    urn: urn:ashrae:207:2021:standard
+  style: v3
+- id: ashrae.standard.1792
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '207'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 207-2025
+    urn: urn:ashrae:207:2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 207-2025
+    style: v3
+- id: ashrae.standard.1793
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '209'
+    year: '2018'
+  representations:
+    human: ASHRAE Standard 209-2018
+    urn: urn:ashrae:209:2018:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 209-2018
+    style: v3
+- id: ashrae.standard.1794
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '211'
+    year: '2018'
+  representations:
+    human: ASHRAE Standard 211-2018
+    urn: urn:ashrae:211:2018:standard
+  style: v3
+- id: ashrae.standard.1795
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '211'
+    year: '2018'
+    reaffirmed: '2023'
+  representations:
+    human: ASHRAE Standard 211-2018 (RA2023)
+    urn: urn:ashrae:211:2018:standard:reaff.2023
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 211-2018 (RA 2023)
+    style: v3
+- id: ashrae.standard.1796
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '212'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 212-2019
+    urn: urn:ashrae:212:2019:standard
+  style: v3
+- id: ashrae.standard.1797
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '214'
+    year: '2017'
+  representations:
+    human: ASHRAE Standard 214-2017
+    urn: urn:ashrae:214:2017:standard
+  style: v3
+- id: ashrae.standard.1798
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '214'
+    year: '2017'
+    reaffirmed: '2023'
+  representations:
+    human: ASHRAE Standard 214-2017 (RA2023)
+    urn: urn:ashrae:214:2017:standard:reaff.2023
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 214-2017 (RA 2023)
+    style: v3
+- id: ashrae.standard.1799
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '215'
+    year: '2018'
+    reaffirmed: '2021'
+  representations:
+    human: ASHRAE Standard 215-2018 (RA2021)
+    urn: urn:ashrae:215:2018:standard:reaff.2021
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 215-2018 (RA2021)
+    style: v3
+  - spelling: ASHRAE Standard 215-2018 (RA 2021)
+    style: v3
+- id: ashrae.standard.1802
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '217'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 217-2020
+    urn: urn:ashrae:217:2020:standard
+  style: v3
+- id: ashrae.standard.1803
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '218'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 218-2019
+    urn: urn:ashrae:218:2019:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 218-2019
+    style: v3
+- id: ashrae.standard.1804
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '219'
+    year: '2021'
+  representations:
+    human: ASHRAE Standard 219-2021
+    urn: urn:ashrae:219:2021:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 219-2021
+    style: v3
+- id: ashrae.standard.1805
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '22'
+  representations:
+    human: ASHRAE Standard 22
+    urn: urn:ashrae:22:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 22
+    style: v3
+- id: ashrae.standard.1806
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '22'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 22-2023
+    urn: urn:ashrae:22:2023:standard
+  style: v3
+- id: ashrae.standard.1807
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '221'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 221-2020
+    urn: urn:ashrae:221:2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 221-2020
+    style: v3
+- id: ashrae.standard.1810
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '222'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 222-2025
+    urn: urn:ashrae:222:2025:standard
+  style: v3
+- id: ashrae.standard.1811
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '224'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 224-2023
+    urn: urn:ashrae:224:2023:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE/NIBS 224-2023
+    style: v3
+- id: ashrae.standard.1812
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '225'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 225-2020
+    urn: urn:ashrae:225:2020:standard
+  style: v3
+- id: ashrae.standard.1813
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '225'
+    year: '2020'
+    reaffirmed: '2025'
+  representations:
+    human: ASHRAE Standard 225-2020 (RA2025)
+    urn: urn:ashrae:225:2020:standard:reaff.2025
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 225-2020 (RA 2025)
+    style: v3
+- id: ashrae.standard.1816
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '228'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 228-2023
+    urn: urn:ashrae:228:2023:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 228-2023
+    style: v3
+- id: ashrae.standard.1817
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '23'
+    year: '2005'
+  representations:
+    human: ASHRAE Standard 23-2005
+    urn: urn:ashrae:23:2005:standard
+  style: v3
+- id: ashrae.standard.1818
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '23'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 23-2022
+    urn: urn:ashrae:23:2022:standard
+  style: v3
+- id: ashrae.standard.1819
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '23.1'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 23.1-2010
+    urn: urn:ashrae:23.1:2010:standard
+  style: v3
+- id: ashrae.standard.1820
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '23.1'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 23.1-2019
+    urn: urn:ashrae:23.1:2019:standard
+  style: v3
+- id: ashrae.standard.1821
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '23.2'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 23.2-2019
+    urn: urn:ashrae:23.2:2019:standard
+  style: v3
+- id: ashrae.standard.1822
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '230'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 230-2022
+    urn: urn:ashrae:230:2022:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 230-2022
+    style: v3
+- id: ashrae.standard.1823
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '232'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 232-2024
+    urn: urn:ashrae:232:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE/IBPSA Standard 232-2024
+    style: v3
+- id: ashrae.standard.1826
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '24'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 24-2025
+    urn: urn:ashrae:24:2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 24-2025
+    style: v3
+- id: ashrae.standard.1827
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '241'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 241-2023
+    urn: urn:ashrae:241:2023:standard
+  style: v3
+- id: ashrae.standard.1830
+  identifier:
+    _type: pubid:ashrae:standard
+    number: 244P
+  representations:
+    human: ASHRAE Standard 244P
+    urn: urn:ashrae:244P:standard
+  style: v3
+- id: ashrae.standard.1831
+  identifier:
+    _type: pubid:ashrae:standard
+    number: 245P
+  representations:
+    human: ASHRAE Standard 245P
+    urn: urn:ashrae:245P:standard
+  style: v3
+- id: ashrae.standard.1834
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '25'
+    year: '2001'
+    reaffirmed: '2006'
+  representations:
+    human: ASHRAE Standard 25-2001 (RA2006)
+    urn: urn:ashrae:25:2001:standard:reaff.2006
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 25-2001 (RA 2006)
+    style: v3
+- id: ashrae.standard.1837
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '25'
+    year: '2018'
+  representations:
+    human: ASHRAE Standard 25-2018
+    urn: urn:ashrae:25:2018:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 25-2018
+    style: v3
+- id: ashrae.standard.1838
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '26'
+    year: '2010'
+    reaffirmed: '2020'
+  representations:
+    human: ASHRAE Standard 26-2010 (RA2020)
+    urn: urn:ashrae:26:2010:standard:reaff.2020
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 26-2010 (RA2020)
+    style: v3
+- id: ashrae.standard.1841
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '28'
+    year: '1996'
+    reaffirmed: '2020'
+  representations:
+    human: ASHRAE Standard 28-1996 (RA2020)
+    urn: urn:ashrae:28:1996:standard:reaff.2020
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 28-1996 (RA 2020)
+    style: v3
+  - spelling: ASHRAE Standard 28-1996 (RA 2020)
+    style: v3
+- id: ashrae.standard.1842
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '29'
+    year: '1988'
+    reaffirmed: '2005'
+  representations:
+    human: ASHRAE Standard 29-1988 (RA2005)
+    urn: urn:ashrae:29:1988:standard:reaff.2005
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 29-1988 (RA 2005)
+    style: v3
+- id: ashrae.standard.1847
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '29'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 29-2024
+    urn: urn:ashrae:29:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 29-2024
+    style: v3
+- id: ashrae.standard.1852
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '30'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 30-2025
+    urn: urn:ashrae:30:2025:standard
+  style: v3
+- id: ashrae.standard.1853
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '32'
+    year: '1986'
+    reaffirmed: '90'
+  representations:
+    human: ASHRAE Standard 32-1986 (RA90)
+    urn: urn:ashrae:32:1986:standard:reaff.90
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 32-1986 (RA 90)
+    style: v3
+- id: ashrae.standard.1854
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '32.1'
+    year: '2004'
+  representations:
+    human: ASHRAE Standard 32.1-2004
+    urn: urn:ashrae:32.1:2004:standard
+  style: v3
+- id: ashrae.standard.1855
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '32.1'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 32.1-2022
+    urn: urn:ashrae:32.1:2022:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 32.1-2022
+    style: v3
+- id: ashrae.standard.1856
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '32.2'
+    year: '2018'
+  representations:
+    human: ASHRAE Standard 32.2-2018
+    urn: urn:ashrae:32.2:2018:standard
+  style: v3
+- id: ashrae.standard.1857
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '32.2'
+    year: '2018'
+    reaffirmed: '2022'
+  representations:
+    human: ASHRAE Standard 32.2-2018 (RA2022)
+    urn: urn:ashrae:32.2:2018:standard:reaff.2022
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 32.2-2018 (RA 2022)
+    style: v3
+- id: ashrae.standard.1860
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '33'
+    year: '2016'
+  representations:
+    human: ASHRAE Standard 33-2016
+    urn: urn:ashrae:33:2016:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 33-2016 (May 4, 2020) (PDF)
+    style: v3
+- id: ashrae.standard.1861
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '34'
+    year: '1978'
+  representations:
+    human: ASHRAE Standard 34-1978
+    urn: urn:ashrae:34:1978:standard
+  style: v3
+- id: ashrae.standard.1862
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '34'
+    year: '1989'
+  representations:
+    human: ASHRAE Standard 34-1989
+    urn: urn:ashrae:34:1989:standard
+  style: v3
+- id: ashrae.standard.1863
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '34'
+    year: '1992'
+  representations:
+    human: ASHRAE Standard 34-1992
+    urn: urn:ashrae:34:1992:standard
+  style: v3
+- id: ashrae.standard.1864
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '34'
+    year: '1997'
+  representations:
+    human: ASHRAE Standard 34-1997
+    urn: urn:ashrae:34:1997:standard
+  style: v3
+- id: ashrae.standard.1865
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '34'
+    year: '2001'
+  representations:
+    human: ASHRAE Standard 34-2001
+    urn: urn:ashrae:34:2001:standard
+  style: v3
+- id: ashrae.standard.1868
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '34'
+    year: '2004'
+  representations:
+    human: ASHRAE Standard 34-2004
+    urn: urn:ashrae:34:2004:standard
+  style: v3
+- id: ashrae.standard.1870
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '34'
+    year: '2007'
+  representations:
+    human: ASHRAE Standard 34-2007
+    urn: urn:ashrae:34:2007:standard
+  style: v3
+- id: ashrae.standard.1873
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '34'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 34-2010
+    urn: urn:ashrae:34:2010:standard
+  style: v3
+- id: ashrae.standard.1876
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '34'
+    year: '2013'
+  representations:
+    human: ASHRAE Standard 34-2013
+    urn: urn:ashrae:34:2013:standard
+  style: v3
+- id: ashrae.standard.1880
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '34'
+    year: '2016'
+  representations:
+    human: ASHRAE Standard 34-2016
+    urn: urn:ashrae:34:2016:standard
+  style: v3
+- id: ashrae.standard.1883
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '34'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 34-2019
+    urn: urn:ashrae:34:2019:standard
+  style: v3
+- id: ashrae.standard.1886
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '34'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 34-2022
+    urn: urn:ashrae:34:2022:standard
+  style: v3
+- id: ashrae.standard.1889
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '34'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 34-2024
+    urn: urn:ashrae:34:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 34-2024
+    style: v3
+- id: ashrae.standard.1890
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '35'
+    year: '2014'
+    reaffirmed: '2024'
+  representations:
+    human: ASHRAE Standard 35-2014 (RA2024)
+    urn: urn:ashrae:35:2014:standard:reaff.2024
+  style: v3
+- id: ashrae.standard.1891
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '36'
+    year: '1972'
+  representations:
+    human: ASHRAE Standard 36-1972
+    urn: urn:ashrae:36:1972:standard
+  style: v3
+- id: ashrae.standard.1892
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '37'
+    year: '1978'
+  representations:
+    human: ASHRAE Standard 37-1978
+    urn: urn:ashrae:37:1978:standard
+  style: v3
+- id: ashrae.standard.1893
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '37'
+    year: '2005'
+  representations:
+    human: ASHRAE Standard 37-2005
+    urn: urn:ashrae:37:2005:standard
+  style: v3
+- id: ashrae.standard.1898
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '37'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 37-2024
+    urn: urn:ashrae:37:2024:standard
+  style: v3
+- id: ashrae.standard.1899
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '40'
+    year: '2014'
+    suffix: R
+  representations:
+    human: ASHRAE Standard 40-2014R
+    urn: urn:ashrae:40:2014:standard:r
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 40-2014R
+    style: v3
+- id: ashrae.standard.1900
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '40'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 40-2025
+    urn: urn:ashrae:40:2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 40-2025
+    style: v3
+- id: ashrae.standard.1903
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.1'
+    year: '1986'
+    reaffirmed: '2001'
+  representations:
+    human: ASHRAE Standard 41.1-1986 (RA2001)
+    urn: urn:ashrae:41.1:1986:standard:reaff.2001
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 41.1-1986 (RA 2001)
+    style: v3
+- id: ashrae.standard.1908
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.1'
+    year: '2020'
+    suffix: R
+  representations:
+    human: ASHRAE Standard 41.1-2020R
+    urn: urn:ashrae:41.1:2020:standard:r
+  style: v3
+- id: ashrae.standard.1909
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.1'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 41.1-2024
+    urn: urn:ashrae:41.1:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 41.1-2024
+    style: v3
+- id: ashrae.standard.1912
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.10'
+    year: '2020'
+    suffix: R
+  representations:
+    human: ASHRAE Standard 41.10-2020R
+    urn: urn:ashrae:41.10:2020:standard:r
+  style: v3
+- id: ashrae.standard.1913
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.10'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 41.10-2024
+    urn: urn:ashrae:41.10:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 41.10-2024.
+    style: v3
+- id: ashrae.standard.1918
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.11'
+    year: '2020'
+    suffix: R
+  representations:
+    human: ASHRAE Standard 41.11-2020R
+    urn: urn:ashrae:41.11:2020:standard:r
+  style: v3
+- id: ashrae.standard.1919
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.11'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 41.11-2023
+    urn: urn:ashrae:41.11:2023:standard
+  style: v3
+- id: ashrae.standard.1920
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.13'
+  representations:
+    human: ASHRAE Standard 41.13
+    urn: urn:ashrae:41.13:standard
+  style: v3
+- id: ashrae.standard.1921
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.13'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 41.13-2023
+    urn: urn:ashrae:41.13:2023:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 41.13-2023
+    style: v3
+- id: ashrae.standard.1922
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.2'
+    year: '1987'
+    reaffirmed: '1992'
+  representations:
+    human: ASHRAE Standard 41.2-1987 (RA1992)
+    urn: urn:ashrae:41.2:1987:standard:reaff.1992
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 41.2-1987 (RA 1992)
+    style: v3
+- id: ashrae.standard.1923
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.2'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 41.2-2022
+    urn: urn:ashrae:41.2:2022:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 41.2-2022
+    style: v3
+- id: ashrae.standard.1928
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.3'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 41.3-2022
+    urn: urn:ashrae:41.3:2022:standard
+  style: v3
+- id: ashrae.standard.1929
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.4'
+    year: '2015'
+  representations:
+    human: ASHRAE Standard 41.4-2015
+    urn: urn:ashrae:41.4:2015:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 41.4-2015
+    style: v3
+- id: ashrae.standard.1930
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.4'
+    year: '2015'
+    suffix: R
+  representations:
+    human: ASHRAE Standard 41.4-2015R
+    urn: urn:ashrae:41.4:2015:standard:r
+  style: v3
+- id: ashrae.standard.1931
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.5'
+    year: '1975'
+  representations:
+    human: ASHRAE Standard 41.5-1975
+    urn: urn:ashrae:41.5:1975:standard
+  style: v3
+- id: ashrae.standard.1932
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.6'
+    year: '1994'
+    reaffirmed: '2001'
+  representations:
+    human: ASHRAE Standard 41.6-1994 (RA2001)
+    urn: urn:ashrae:41.6:1994:standard:reaff.2001
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 41.6-1994 (RA 2001)
+    style: v3
+- id: ashrae.standard.1935
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.6'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 41.6-2025
+    urn: urn:ashrae:41.6:2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 41.6-2025
+    style: v3
+- id: ashrae.standard.1936
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.7'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 41.7-2025
+    urn: urn:ashrae:41.7:2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 41.7-2025
+    style: v3
+- id: ashrae.standard.1937
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.8'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 41.8-2023
+    urn: urn:ashrae:41.8:2023:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 41.8-2023
+    style: v3
+- id: ashrae.standard.1938
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.8'
+    year: '2023'
+    reaffirmed: '2019'
+  representations:
+    human: ASHRAE Standard 41.8-2023 (RA2019)
+    urn: urn:ashrae:41.8:2023:standard:reaff.2019
+  style: v3
+- id: ashrae.standard.1939
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.9'
+    year: '2000'
+  representations:
+    human: ASHRAE Standard 41.9-2000
+    urn: urn:ashrae:41.9:2000:standard
+  style: v3
+- id: ashrae.standard.1942
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '41.9'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 41.9-2025
+    urn: urn:ashrae:41.9:2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 41.9-2025
+    style: v3
+- id: ashrae.standard.1943
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '45'
+    year: '1986'
+  representations:
+    human: ASHRAE Standard 45-1986
+    urn: urn:ashrae:45:1986:standard
+  style: v3
+- id: ashrae.standard.1944
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '47'
+    year: '1969'
+  representations:
+    human: ASHRAE Standard 47-1969
+    urn: urn:ashrae:47:1969:standard
+  style: v3
+- id: ashrae.standard.1945
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '51'
+    year: '1999'
+  representations:
+    human: ASHRAE Standard 51-1999
+    urn: urn:ashrae:51:1999:standard
+  style: v3
+- id: ashrae.standard.1948
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '51'
+    year: '2016'
+  representations:
+    human: ASHRAE Standard 51-2016
+    urn: urn:ashrae:51:2016:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 51-2016 (AMCA 210-16)
+    style: v3
+  - spelling: ASHRAE Standard 51-2016 (AMCA 210-16)
+    style: v3
+- id: ashrae.standard.1949
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '514'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 514-2023
+    urn: urn:ashrae:514:2023:standard
+  style: v3
+- id: ashrae.standard.1952
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '52.1'
+    year: '1992'
+  representations:
+    human: ASHRAE Standard 52.1-1992
+    urn: urn:ashrae:52.1:1992:standard
+  style: v3
+- id: ashrae.standard.1953
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '52.2'
+    year: '1999'
+  representations:
+    human: ASHRAE Standard 52.2-1999
+    urn: urn:ashrae:52.2:1999:standard
+  style: v3
+- id: ashrae.standard.1957
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '52.2'
+    year: '2007'
+  representations:
+    human: ASHRAE Standard 52.2-2007
+    urn: urn:ashrae:52.2:2007:standard
+  style: v3
+- id: ashrae.standard.1961
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '52.2'
+    year: '2012'
+  representations:
+    human: ASHRAE Standard 52.2-2012
+    urn: urn:ashrae:52.2:2012:standard
+  style: v3
+- id: ashrae.standard.1965
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '52.2'
+    year: '2017'
+  representations:
+    human: ASHRAE Standard 52.2-2017
+    urn: urn:ashrae:52.2:2017:standard
+  style: v3
+- id: ashrae.standard.1968
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '52.2'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 52.2-2025
+    urn: urn:ashrae:52.2:2025:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 52.2-2025
+    style: v3
+- id: ashrae.standard.1969
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '53.1'
+    year: '1946'
+  representations:
+    human: ASHRAE Standard 53.1-1946
+    urn: urn:ashrae:53.1:1946:standard
+  style: v3
+- id: ashrae.standard.1970
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '55'
+    year: '1992'
+  representations:
+    human: ASHRAE Standard 55-1992
+    urn: urn:ashrae:55:1992:standard
+  style: v3
+- id: ashrae.standard.1971
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '55'
+    year: '2004'
+  representations:
+    human: ASHRAE Standard 55-2004
+    urn: urn:ashrae:55:2004:standard
+  style: v3
+- id: ashrae.standard.1974
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '55'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 55-2010
+    urn: urn:ashrae:55:2010:standard
+  style: v3
+- id: ashrae.standard.1977
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '55'
+    year: '2013'
+  representations:
+    human: ASHRAE Standard 55-2013
+    urn: urn:ashrae:55:2013:standard
+  style: v3
+- id: ashrae.standard.1980
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '55'
+    year: '2017'
+  representations:
+    human: ASHRAE Standard 55-2017
+    urn: urn:ashrae:55:2017:standard
+  style: v3
+- id: ashrae.standard.1983
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '55'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 55-2020
+    urn: urn:ashrae:55:2020:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 55-2020
+    style: v3
+- id: ashrae.standard.1986
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '55'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 55-2023
+    urn: urn:ashrae:55:2023:standard
+  style: v3
+- id: ashrae.standard.1989
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '58'
+    year: '1986'
+    reaffirmed: '2014'
+  representations:
+    human: ASHRAE Standard 58-1986 (RA2014)
+    urn: urn:ashrae:58:1986:standard:reaff.2014
+  style: v3
+- id: ashrae.standard.1992
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62'
+    year: '1981'
+  representations:
+    human: ASHRAE Standard 62-1981
+    urn: urn:ashrae:62:1981:standard
+  style: v3
+- id: ashrae.standard.1993
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62'
+    year: '1989'
+  representations:
+    human: ASHRAE Standard 62-1989
+    urn: urn:ashrae:62:1989:standard
+  style: v3
+- id: ashrae.standard.1994
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62'
+    year: '1999'
+  representations:
+    human: ASHRAE Standard 62-1999
+    urn: urn:ashrae:62:1999:standard
+  style: v3
+- id: ashrae.standard.1995
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62'
+    year: '2001'
+  representations:
+    human: ASHRAE Standard 62-2001
+    urn: urn:ashrae:62:2001:standard
+  style: v3
+- id: ashrae.standard.1998
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.1'
+    year: '2004'
+  representations:
+    human: ASHRAE Standard 62.1-2004
+    urn: urn:ashrae:62.1:2004:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: 2006 Addenda Supplement to ANSI/ASHRAE Standard 62.1-2004 (April 23,
+      2007) (PDF)
+    style: v3
+- id: ashrae.standard.2005
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.1'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 62.1-2010
+    urn: urn:ashrae:62.1:2010:standard
+  style: v3
+- id: ashrae.standard.2009
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.1'
+    year: '2013'
+  representations:
+    human: ASHRAE Standard 62.1-2013
+    urn: urn:ashrae:62.1:2013:standard
+  style: v3
+- id: ashrae.standard.2013
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.1'
+    year: '2016'
+  representations:
+    human: ASHRAE Standard 62.1-2016
+    urn: urn:ashrae:62.1:2016:standard
+  style: v3
+- id: ashrae.standard.2016
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.1'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 62.1-2019
+    urn: urn:ashrae:62.1:2019:standard
+  style: v3
+- id: ashrae.standard.2019
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.1'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 62.1-2022
+    urn: urn:ashrae:62.1:2022:standard
+  style: v3
+- id: ashrae.standard.2022
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.2'
+    year: '2003'
+  representations:
+    human: ASHRAE Standard 62.2-2003
+    urn: urn:ashrae:62.2:2003:standard
+  style: v3
+- id: ashrae.standard.2023
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.2'
+    year: '2004'
+  representations:
+    human: ASHRAE Standard 62.2-2004
+    urn: urn:ashrae:62.2:2004:standard
+  style: v3
+- id: ashrae.standard.2025
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.2'
+    year: '2007'
+  representations:
+    human: ASHRAE Standard 62.2-2007
+    urn: urn:ashrae:62.2:2007:standard
+  style: v3
+- id: ashrae.standard.2027
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.2'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 62.2-2010
+    urn: urn:ashrae:62.2:2010:standard
+  style: v3
+- id: ashrae.standard.2031
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.2'
+    year: '2013'
+  representations:
+    human: ASHRAE Standard 62.2-2013
+    urn: urn:ashrae:62.2:2013:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: 2015 Addenda Supplement Package to Standard 62.2-2013 (includes Addenda
+      a, b, d, e, f, g, and t) (February 26, 2015)
+    style: v3
+- id: ashrae.standard.2034
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.2'
+    year: '2016'
+  representations:
+    human: ASHRAE Standard 62.2-2016
+    urn: urn:ashrae:62.2:2016:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: 2017 Supplement Addenda b, d, k, l, q, and s to Standard 62.2-2016
+    style: v3
+- id: ashrae.standard.2037
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.2'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 62.2-2019
+    urn: urn:ashrae:62.2:2019:standard
+  style: v3
+- id: ashrae.standard.2040
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.2'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 62.2-2022
+    urn: urn:ashrae:62.2:2022:standard
+  style: v3
+- id: ashrae.standard.2041
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '62.2'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 62.2-2025
+    urn: urn:ashrae:62.2:2025:standard
+  style: v3
+- id: ashrae.standard.2042
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '63.1'
+    year: '1995'
+    reaffirmed: '2001'
+  representations:
+    human: ASHRAE Standard 63.1-1995 (RA2001)
+    urn: urn:ashrae:63.1:1995:standard:reaff.2001
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 63.1-1995 (RA 2001)
+    style: v3
+- id: ashrae.standard.2043
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '63.2'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 63.2-2024
+    urn: urn:ashrae:63.2:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 63.2-2024
+    style: v3
+- id: ashrae.standard.2044
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '64'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 64-2020
+    urn: urn:ashrae:64:2020:standard
+  style: v3
+- id: ashrae.standard.2045
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '68'
+    year: '1997'
+  representations:
+    human: ASHRAE Standard 68-1997
+    urn: urn:ashrae:68:1997:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 68-1997 (ANSI/AMCA 330-97)
+    style: v3
+- id: ashrae.standard.2046
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '69'
+    year: '1990'
+  representations:
+    human: ASHRAE Standard 69-1990
+    urn: urn:ashrae:69:1990:standard
+  style: v3
+- id: ashrae.standard.2047
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '70'
+    year: '2023'
+  representations:
+    human: ASHRAE Standard 70-2023
+    urn: urn:ashrae:70:2023:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 70-2023
+    style: v3
+- id: ashrae.standard.2048
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '71'
+    year: '1973'
+  representations:
+    human: ASHRAE Standard 71-1973
+    urn: urn:ashrae:71:1973:standard
+  style: v3
+- id: ashrae.standard.2049
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '72'
+    year: '2005'
+  representations:
+    human: ASHRAE Standard 72-2005
+    urn: urn:ashrae:72:2005:standard
+  style: v3
+- id: ashrae.standard.2054
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '72'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 72-2024
+    urn: urn:ashrae:72:2024:standard
+  style: v3
+- id: ashrae.standard.2055
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '74'
+    year: '1988'
+  representations:
+    human: ASHRAE Standard 74-1988
+    urn: urn:ashrae:74:1988:standard
+  style: v3
+- id: ashrae.standard.2056
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '78'
+    year: '1985'
+    reaffirmed: '2017'
+  representations:
+    human: ASHRAE Standard 78-1985 (RA2017)
+    urn: urn:ashrae:78:1985:standard:reaff.2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 78-1985 (RA 2017)
+    style: v3
+  - spelling: ASHRAE Standard 78-1985 (RA 2017)
+    style: v3
+- id: ashrae.standard.2061
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '79'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 79-2024
+    urn: urn:ashrae:79:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 79-2024
+    style: v3
+- id: ashrae.standard.2062
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '83'
+    year: '1985'
+  representations:
+    human: ASHRAE Standard 83-1985
+    urn: urn:ashrae:83:1985:standard
+  style: v3
+- id: ashrae.standard.2063
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '84'
+    year: '2020'
+  representations:
+    human: ASHRAE Standard 84-2020
+    urn: urn:ashrae:84:2020:standard
+  style: v3
+- id: ashrae.standard.2066
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '84'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 84-2024
+    urn: urn:ashrae:84:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 84-2024
+    style: v3
+- id: ashrae.standard.2067
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '85'
+    year: '1978'
+  representations:
+    human: ASHRAE Standard 85-1978
+    urn: urn:ashrae:85:1978:standard
+  style: v3
+- id: ashrae.standard.2070
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '86'
+    year: '2013'
+    reaffirmed: '2016'
+  representations:
+    human: ASHRAE Standard 86-2013 (RA2016)
+    urn: urn:ashrae:86:2013:standard:reaff.2016
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 86-2013 (RA 2016)
+    style: v3
+  - spelling: ASHRAE Standard 86-2013 (RA 2016)
+    style: v3
+- id: ashrae.standard.2071
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '87.1'
+    year: '1992'
+  representations:
+    human: ASHRAE Standard 87.1-1992
+    urn: urn:ashrae:87.1:1992:standard
+  style: v3
+- id: ashrae.standard.2072
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '87.2'
+    year: '2009'
+  representations:
+    human: ASHRAE Standard 87.2-2009
+    urn: urn:ashrae:87.2:2009:standard
+  style: v3
+- id: ashrae.standard.2073
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '87.3'
+    year: '2001'
+    reaffirmed: '2010'
+  representations:
+    human: ASHRAE Standard 87.3-2001 (RA2010)
+    urn: urn:ashrae:87.3:2001:standard:reaff.2010
+  style: v3
+- id: ashrae.standard.2074
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90'
+    year: '1975'
+  representations:
+    human: ASHRAE Standard 90-1975
+    urn: urn:ashrae:90:1975:standard
+  style: v3
+- id: ashrae.standard.2075
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.1'
+  representations:
+    human: ASHRAE Standard 90.1
+    urn: urn:ashrae:90.1:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE 90.1
+    style: v3
+- id: ashrae.standard.2076
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.1'
+    year: '1989'
+  representations:
+    human: ASHRAE Standard 90.1-1989
+    urn: urn:ashrae:90.1:1989:standard
+  style: v3
+- id: ashrae.standard.2077
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.1'
+    year: '1999'
+  representations:
+    human: ASHRAE Standard 90.1-1999
+    urn: urn:ashrae:90.1:1999:standard
+  style: v3
+- id: ashrae.standard.2078
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.1'
+    year: '2001'
+  representations:
+    human: ASHRAE Standard 90.1-2001
+    urn: urn:ashrae:90.1:2001:standard
+  style: v3
+- id: ashrae.standard.2079
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.1'
+    year: '2004'
+  representations:
+    human: ASHRAE Standard 90.1-2004
+    urn: urn:ashrae:90.1:2004:standard
+  style: v3
+- id: ashrae.standard.2081
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.1'
+    year: '2007'
+  representations:
+    human: ASHRAE Standard 90.1-2007
+    urn: urn:ashrae:90.1:2007:standard
+  style: v3
+- id: ashrae.standard.2083
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.1'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 90.1-2010
+    urn: urn:ashrae:90.1:2010:standard
+  style: v3
+- id: ashrae.standard.2085
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.1'
+    year: '2013'
+  representations:
+    human: ASHRAE Standard 90.1-2013
+    urn: urn:ashrae:90.1:2013:standard
+  style: v3
+- id: ashrae.standard.2087
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.1'
+    year: '2016'
+  representations:
+    human: ASHRAE Standard 90.1-2016
+    urn: urn:ashrae:90.1:2016:standard
+  style: v3
+- id: ashrae.standard.2088
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.1'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 90.1-2019
+    urn: urn:ashrae:90.1:2019:standard
+  style: v3
+- id: ashrae.standard.2089
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.1'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 90.1-2022
+    urn: urn:ashrae:90.1:2022:standard
+  style: v3
+- id: ashrae.standard.2093
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.2'
+    year: '2007'
+  representations:
+    human: ASHRAE Standard 90.2-2007
+    urn: urn:ashrae:90.2:2007:standard
+  style: v3
+- id: ashrae.standard.2096
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.2'
+    year: '2018'
+  representations:
+    human: ASHRAE Standard 90.2-2018
+    urn: urn:ashrae:90.2:2018:standard
+  style: v3
+- id: ashrae.standard.2099
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.2'
+    year: '2024'
+  representations:
+    human: ASHRAE Standard 90.2-2024
+    urn: urn:ashrae:90.2:2024:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE/IES Standard 90.2-2024
+    style: v3
+- id: ashrae.standard.2102
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.4'
+    year: '2016'
+  representations:
+    human: ASHRAE Standard 90.4-2016
+    urn: urn:ashrae:90.4:2016:standard
+  style: v3
+- id: ashrae.standard.2105
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.4'
+    year: '2019'
+  representations:
+    human: ASHRAE Standard 90.4-2019
+    urn: urn:ashrae:90.4:2019:standard
+  style: v3
+- id: ashrae.standard.2108
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.4'
+    year: '2022'
+  representations:
+    human: ASHRAE Standard 90.4-2022
+    urn: urn:ashrae:90.4:2022:standard
+  style: v3
+- id: ashrae.standard.2111
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '90.4'
+    year: '2025'
+  representations:
+    human: ASHRAE Standard 90.4-2025
+    urn: urn:ashrae:90.4:2025:standard
+  style: v3
+- id: ashrae.standard.2112
+  identifier:
+    _type: pubid:ashrae:standard
+    number: 90A,B,C
+  representations:
+    human: ASHRAE Standard 90A,B,C
+    urn: urn:ashrae:90A,B,C:standard
+  style: v3
+- id: ashrae.standard.2113
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '91'
+    year: '1976'
+    reaffirmed: '89'
+  representations:
+    human: ASHRAE Standard 91-1976 (RA89)
+    urn: urn:ashrae:91:1976:standard:reaff.89
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 91-1976 (RA 89)
+    style: v3
+- id: ashrae.standard.2114
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '93'
+    year: '1977'
+  representations:
+    human: ASHRAE Standard 93-1977
+    urn: urn:ashrae:93:1977:standard
+  style: v3
+- id: ashrae.standard.2115
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '93'
+    year: '2003'
+  representations:
+    human: ASHRAE Standard 93-2003
+    urn: urn:ashrae:93:2003:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 93-2003 (June 2, 2003) (PDF)
+    style: v3
+- id: ashrae.standard.2116
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '93'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 93-2010
+    urn: urn:ashrae:93:2010:standard
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 93-2010 (October 9, 2013) (PDF)
+    style: v3
+- id: ashrae.standard.2117
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '93'
+    year: '2010'
+    reaffirmed: '2014'
+  representations:
+    human: ASHRAE Standard 93-2010 (RA2014)
+    urn: urn:ashrae:93:2010:standard:reaff.2014
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 93-2010 (RA 2014) (March 18, 2014) (PDF)
+    style: v3
+  - spelling: ASHRAE Standard 93-2010 (RA 2014)
+    style: v3
+- id: ashrae.standard.2118
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '94.1'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 94.1-2010
+    urn: urn:ashrae:94.1:2010:standard
+  style: v3
+- id: ashrae.standard.2119
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '94.2'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 94.2-2010
+    urn: urn:ashrae:94.2:2010:standard
+  style: v3
+- id: ashrae.standard.2120
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '94.3'
+    year: '2010'
+  representations:
+    human: ASHRAE Standard 94.3-2010
+    urn: urn:ashrae:94.3:2010:standard
+  style: v3
+- id: ashrae.standard.2123
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '95'
+    year: '1981'
+    reaffirmed: '87'
+  representations:
+    human: ASHRAE Standard 95-1981 (RA87)
+    urn: urn:ashrae:95:1981:standard:reaff.87
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE 95-1981 (RA 87)
+    style: v3
+- id: ashrae.standard.2124
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '96'
+    year: '1980'
+    reaffirmed: '89'
+  representations:
+    human: ASHRAE Standard 96-1980 (RA89)
+    urn: urn:ashrae:96:1980:standard:reaff.89
+  style: v3
+  non_normalized_aliases:
+  - spelling: ASHRAE Standard 96-1980 (RA 89)
+    style: v3
+- id: ashrae.standard.2125
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '97'
+    year: '2007'
+    reaffirmed: '2017'
+  representations:
+    human: ASHRAE Standard 97-2007 (RA2017)
+    urn: urn:ashrae:97:2007:standard:reaff.2017
+  style: v3
+- id: ashrae.standard.2126
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '97'
+    year: '2017'
+    reaffirmed: '2017'
+  representations:
+    human: ASHRAE Standard 97-2017 (RA2017)
+    urn: urn:ashrae:97:2017:standard:reaff.2017
+  style: v3
+  non_normalized_aliases:
+  - spelling: ANSI/ASHRAE Standard 97-2017(RA2017)
+    style: v3
+- id: ashrae.standard.2127
+  identifier:
+    _type: pubid:ashrae:standard
+    number: '99'
+    year: '2006'
+  representations:
+    human: ASHRAE Standard 99-2006
+    urn: urn:ashrae:99:2006:standard
+  style: v3

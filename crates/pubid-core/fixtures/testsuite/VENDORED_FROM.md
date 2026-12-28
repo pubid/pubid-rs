@@ -227,6 +227,22 @@ the aia corpus freeze) for the reason the asd_stan slice did; that pin
 collapsed with it, at the same ref. 274 gated rows and no
 `_negative.yaml`, so every row gates.
 
+The `ashrae` slice joined with the benchmark-parity round: a byte copy of
+`tests/ashrae/` at `testsuite_ref` (10 files — the seven class fixtures
+`standard`, `guideline`, `addendum`, `combined_addenda`, `errata`,
+`interpretation`, `addenda_package`, a clean `_status.yaml`, plus the
+exporter's `_debt.yaml` / `_normalization.yaml` metadata). 2,178 gated
+rows (3,657 parses incl. the aliases) and no `_negative.yaml`, so every
+row gates.
+
+The `oiml` slice joined in the same round: a byte copy of `tests/oiml/`
+at the same ref (14 files — the eleven class fixtures `recommendation`
+(41), `document` (11), `basic_publication` (6), `certification_system`
+(6), `vocabulary` (6), `amendment` (6), `guide` (4), `annex` (3),
+`expert_report` (3), `dual_published` (2), `seminar_report` (2),
+`_negative.yaml` (5), `_status.yaml`, plus the exporter's
+`_normalization.yaml` metadata). 90 gated rows plus 5 negatives gate.
+
 The `aami` slice joined at this ref, when its corpus landed (pubid#921,
 the v2.0.102 freeze): a byte copy of `tests/aami/` (3 files — the single
 `standard.yaml` class fixture (69 rows), `_negative.yaml` (10 rows) and a
@@ -288,6 +304,17 @@ File sha256s at the pinned ref:
   - `safety_management_standard.yaml` sha256 d41bcc87543d20b9f1ce5f9283d6712ee69076ed89deeb1d126d6ab6a574084d
   - `simplified_technical_english.yaml` sha256 063e19f4c9a5e4120d25ee46dbc8d37d54198d08debf0fbe4d47def4e39092b2
   - `technical_report.yaml` sha256 b2bf5206d034bff3766d8809a3e9cf01f6630dd58e9483cd3cc4afabf482685e
+- ashrae:
+  - `_debt.yaml` sha256 3d06514d0dce726c69e591878e3b0af3c28c631daa464ecd77724a0169a12ece
+  - `_normalization.yaml` sha256 81f982b827610563e3471a0e5770244491105af49091dda454f5b17ea60cc72b
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `addenda_package.yaml` sha256 c0371dae870620a7d198cf733c95f435ad674124fc5e6a1390880d8fdd05ff4e
+  - `addendum.yaml` sha256 5a8d899542238932639520b6ae4782e23449fa972a6542208b2346947bdad342
+  - `combined_addenda.yaml` sha256 2a6375edd82c6ad713313e14f6e2aec962b130f6b1d4aa7987fce89f79123c92
+  - `errata.yaml` sha256 a55be4cd8bbdc874016b640ecdd1e1f4cce323b3438c2d3623bb6ff4657924c7
+  - `guideline.yaml` sha256 415eeef1d5f6a30026462d1eda2e294e4c14c90e1f70a68f6661b04fa7322050
+  - `interpretation.yaml` sha256 88b1baf42b7513b293e8785d6f51190c65e81863d48fec3da73653558725138c
+  - `standard.yaml` sha256 e03c5fcc65deeacf570454ec96820c9524a87c824f4ec2ce18504c89fccbbc2e
 - asme:
   - `_normalization.yaml` sha256 4f6b125d396169683f6908b7cc037cbcad2183b022db6e193716b5e5d47727fd
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
@@ -653,6 +680,21 @@ File sha256s at the pinned ref:
   - `_negative.yaml` sha256 d00c8f683b0ddb83f4eb8888fc8fb5af4cb733bb80afa52677e9ef97a832a53f
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `specification.yaml` sha256 737519fbe621d61799f1a4334fb5320f80b627a7ad10c02a5f0e9bd64ecfed4a
+- oiml:
+  - `_negative.yaml` sha256 47e32a642420f1e450fdd274cb3deec976a2b1f1e92324cda95505bf916702b9
+  - `_normalization.yaml` sha256 a377f9a4ff56d03c0d78ffb2f128359ec82cc03004a1399cbb134cccafaaaed7
+  - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
+  - `amendment.yaml` sha256 96d91b77cdb47616040a80a6804d9c7b0836d8aded330a36fcb5052c7a042551
+  - `annex.yaml` sha256 af2bf657db13a727359b6aa976cee9189ed919e43cc34ebfe7f1e629a25e8006
+  - `basic_publication.yaml` sha256 b3e9fe9456f5e81b3779ef97a567fa68d89b3a5ac8b17cb6689e7aefe1462855
+  - `certification_system.yaml` sha256 177e3d4e9769cc6c5b274c21ecf9945696a8cb0b4b6ab79ca3e7ce038d47e282
+  - `document.yaml` sha256 5f8447a0b96640e1e7c93c1011f2a0b31cef561181c05307a562b1f06c767a9c
+  - `dual_published.yaml` sha256 70e6dc87f78bb2d4e0b6ebbcfd49a0bca5a31257211fd847c9025d23a0e61124
+  - `expert_report.yaml` sha256 112b810e855dcc138247d63d386f1276b729e6e741ffacd32cf0fea90d45fb34
+  - `guide.yaml` sha256 3b06291fdddacc6a3fcfa0f362647d4d14aa91b4e1870aa4acd6c228d9bb4daa
+  - `recommendation.yaml` sha256 d1205a7b1b67a3b536fe255c1a2975c9225285dfea729c610bd88eee7cf44091
+  - `seminar_report.yaml` sha256 35781ce9779d1aa7e28b40f62d799d7e8dfe50c344fd9d01c768d5a71556275d
+  - `vocabulary.yaml` sha256 1961e5ed665eb2c6a05337e462bf887a74b9d4c6e5ecc48291c4b0bb532ae63e
 - plateau:
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `handbook.yaml` sha256 f66c0dc26a14b56ef0bdff6313bf9d8121ad69527b8986935aef5d5d4ddc4d75
