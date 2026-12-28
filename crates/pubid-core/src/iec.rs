@@ -4094,11 +4094,23 @@ mod tests {
             let id = IecIdentifier::parse(input).unwrap_or_else(|e| panic!("{input}: {e}"));
             assert_eq!(id.to_human(), human, "render of {input}");
             assert_eq!(id.to_urn(), urn, "urn of {input}");
-            // The render is a fixed point and round-trips through the
-            // canonical hash.
+            // The render is a fixed point; a row whose input already is
+            // the render re-parses to the same identifier.
             let reparsed = IecIdentifier::parse(human)
                 .unwrap_or_else(|e| panic!("{input}: the render {human:?} does not re-parse: {e}"));
-            assert_eq!(reparsed, id, "{input}: the render does not re-parse");
+            assert_eq!(
+                reparsed.to_human(),
+                human,
+                "{input}: the render is not a fixed point"
+            );
+            assert_eq!(
+                reparsed.to_urn(),
+                urn,
+                "{input}: the re-parse moved the urn"
+            );
+            if input == human {
+                assert_eq!(reparsed, id, "{input}: the render does not re-parse");
+            }
             let rebuilt = IecIdentifier::from_hash(&id.to_hash())
                 .unwrap_or_else(|e| panic!("{input}: from_hash: {e}"));
             assert_eq!(rebuilt, id, "{input}: from_hash(to_hash) != parse");
@@ -4146,11 +4158,18 @@ mod tests {
             })
         );
         // The language facet renders the code (the parenthesized
-        // spelling normalizes to it) and hashes both spellings.
+        // spelling normalizes to it) and hashes both spellings: the raw
+        // parse keeps the input's `E` in `original_code`, the canonical
+        // re-parse (the identity the flavor resolves to) carries `en`.
         let language = IecIdentifier::parse("ISO/IEC 19772:2009/DAM 1:2019(E)").expect("parse");
         assert_eq!(language.to_human(), "ISO/IEC 19772:2009(en)/DAM 1:2019");
         assert_eq!(
             language.to_hash()["base"]["languages"],
+            serde_json::json!([{ "code": "en", "original_code": "E" }])
+        );
+        let canonical = IecIdentifier::parse(&language.to_human()).expect("parse");
+        assert_eq!(
+            canonical.to_hash()["base"]["languages"],
             serde_json::json!([{ "code": "en", "original_code": "en" }])
         );
         // The comma-separated edition and the tabbed separator normalize
