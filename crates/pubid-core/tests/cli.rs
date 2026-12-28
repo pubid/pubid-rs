@@ -297,3 +297,40 @@ fn usage_and_help() {
     assert_eq!(code, 0);
     assert!(stdout.contains("--flavor"), "stdout: {stdout}");
 }
+
+/// `pubid batch` parses a JSONL stream in one process and answers one
+/// line per row — `ok: true` with the parse report, or `ok: false` for
+/// an input the flavor rejects.
+#[test]
+fn batch_parses_a_jsonl_stream() {
+    use std::io::Write;
+    use std::process::Stdio;
+
+    let mut child = Command::new(env!("CARGO_BIN_EXE_pubid"))
+        .arg("batch")
+        .stdin(Stdio::piped())
+        .stdout(Stdio::piped())
+        .stderr(Stdio::piped())
+        .spawn()
+        .expect("the pubid binary runs");
+    {
+        let stdin = child.stdin.as_mut().expect("stdin is piped");
+        let row_a = r#"{"id":"a","input":"doi:10.1000/182","flavor":"doi"}"#;
+        let row_b = r#"{"id":"b","input":"not an identifier","flavor":"doi"}"#;
+        writeln!(stdin, "{row_a}").unwrap();
+        writeln!(stdin, "{row_b}").unwrap();
+    }
+    let output = child.wait_with_output().expect("batch exits");
+    assert_eq!(output.status.code(), Some(0));
+    let stdout = String::from_utf8_lossy(&output.stdout);
+    let lines: Vec<&str> = stdout.lines().collect();
+    assert_eq!(lines.len(), 2, "one line per row, stdout: {stdout}");
+    let first: serde_json::Value = serde_json::from_str(lines[0]).expect("json line");
+    assert_eq!(first["id"], "a");
+    assert_eq!(first["ok"], true);
+    assert_eq!(first["report"]["flavor"], "doi");
+    assert_eq!(first["report"]["human"], "doi:10.1000/182");
+    let second: serde_json::Value = serde_json::from_str(lines[1]).expect("json line");
+    assert_eq!(second["id"], "b");
+    assert_eq!(second["ok"], false);
+}
