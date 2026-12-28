@@ -721,7 +721,7 @@ impl IeeeIdentifier {
                     .map(|code| code.render())
                     .unwrap_or_default();
                 static C_PREFIX: std::sync::LazyLock<regex::Regex> =
-                    std::sync::LazyLock::new(|| regex::Regex::new(r"^C\d+\.").expect("C prefix"));
+                    std::sync::LazyLock::new(|| crate::regex_cache::cached_regex(r"^C\d+\."));
                 if secondary_code.starts_with('C') && C_PREFIX.is_match(&secondary_code) {
                     return format!("{primary}/{secondary_code}");
                 }
@@ -774,9 +774,7 @@ impl IeeeIdentifier {
                     vec!["Draft National Electrical Safety Code".to_string()];
                 if let (Some(month), Some(year)) = (&self.month, &self.year) {
                     static NUMERIC_MONTH: std::sync::LazyLock<regex::Regex> =
-                        std::sync::LazyLock::new(|| {
-                            regex::Regex::new(r"^\d{1,2}$").expect("numeric month")
-                        });
+                        std::sync::LazyLock::new(|| crate::regex_cache::cached_regex(r"^\d{1,2}$"));
                     if NUMERIC_MONTH.is_match(month) {
                         parts.push(format!(
                             " {}-{year}-{month}",
@@ -836,8 +834,9 @@ impl IeeeIdentifier {
                 if let Some(draft) = ieee_draft {
                     static DECOMPOSED: std::sync::LazyLock<regex::Regex> =
                         std::sync::LazyLock::new(|| {
-                            regex::Regex::new(r"^D=([A-Z]+)(?:\.(\d+[a-z]?))?(?:[-:](\d{4}))?$")
-                                .expect("decomposed designator")
+                            crate::regex_cache::cached_regex(
+                                r"^D=([A-Z]+)(?:\.(\d+[a-z]?))?(?:[-:](\d{4}))?$",
+                            )
                         });
                     if let Some(caps) = DECOMPOSED.captures(draft) {
                         stage_word = caps
@@ -927,9 +926,8 @@ impl IeeeIdentifier {
             code_str.push('/');
             code_str.push_str(draft);
         } else if let Some(stage) = iso_stage {
-            static GLUED: std::sync::LazyLock<regex::Regex> = std::sync::LazyLock::new(|| {
-                regex::Regex::new(r"([A-Z]+?)(\d+)").expect("glued stage")
-            });
+            static GLUED: std::sync::LazyLock<regex::Regex> =
+                std::sync::LazyLock::new(|| crate::regex_cache::cached_regex(r"([A-Z]+?)(\d+)"));
             match GLUED.captures(stage) {
                 Some(caps) => {
                     let word = caps.get(1).map(|m| m.as_str()).unwrap_or_default();
@@ -1037,9 +1035,7 @@ impl IeeeIdentifier {
         }
         if let (Some(month), Some(year)) = (&self.month, &self.year) {
             static NUMERIC_MONTH: std::sync::LazyLock<regex::Regex> =
-                std::sync::LazyLock::new(|| {
-                    regex::Regex::new(r"^\d{1,2}$").expect("numeric month")
-                });
+                std::sync::LazyLock::new(|| crate::regex_cache::cached_regex(r"^\d{1,2}$"));
             if NUMERIC_MONTH.is_match(month) {
                 result.push_str(&format!("-{year}-{month}"));
             } else {
@@ -1783,18 +1779,17 @@ fn render_ieee_base(id: &IeeeIdentifier) -> String {
     let draft = id.draft_object();
     let iec_ieee_only = id.publisher == "IEC" && id.copublisher == vec!["IEEE".to_string()];
     static GLUED_MONTH: std::sync::LazyLock<regex::Regex> =
-        std::sync::LazyLock::new(|| regex::Regex::new(r"^\d{1,2}$").expect("glued month"));
+        std::sync::LazyLock::new(|| crate::regex_cache::cached_regex(r"^\d{1,2}$"));
     let glued_month = id
         .month
         .as_deref()
         .is_some_and(|month| GLUED_MONTH.is_match(month));
     static DASH_DATE: std::sync::LazyLock<regex::Regex> =
-        std::sync::LazyLock::new(|| regex::Regex::new(r"-\d{4}-\d{2}$").expect("dash date"));
-    static COMMA_DATE: std::sync::LazyLock<regex::Regex> = std::sync::LazyLock::new(|| {
-        regex::Regex::new(r", ([A-Z][a-z]+) (\d{4})$").expect("comma date")
-    });
+        std::sync::LazyLock::new(|| crate::regex_cache::cached_regex(r"-\d{4}-\d{2}$"));
+    static COMMA_DATE: std::sync::LazyLock<regex::Regex> =
+        std::sync::LazyLock::new(|| crate::regex_cache::cached_regex(r", ([A-Z][a-z]+) (\d{4})$"));
     static SPACE_YEAR: std::sync::LazyLock<regex::Regex> =
-        std::sync::LazyLock::new(|| regex::Regex::new(r"^(D\d+) (\d{4})$").expect("space year"));
+        std::sync::LazyLock::new(|| crate::regex_cache::cached_regex(r"^(D\d+) (\d{4})$"));
     if let Some(code) = &code {
         let mut result = code.render();
         let project_prints = (stage_obj.is_some_and(IeeeTypedStage::is_project)

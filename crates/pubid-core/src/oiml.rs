@@ -1199,7 +1199,7 @@ fn urn_year(id: &OimlIdentifier) -> Option<String> {
 /// `Renderer#strip_language`: drop a trailing parenthesised language group.
 fn strip_language(text: &str) -> String {
     static RUN: OnceLock<Regex> = OnceLock::new();
-    RUN.get_or_init(|| Regex::new(r"\s*\([^)]+\)\s*$").expect("a valid pattern"))
+    RUN.get_or_init(|| crate::regex_cache::cached_regex(r"\s*\([^)]+\)\s*$"))
         .replace(text, "")
         .trim()
         .to_string()
@@ -1212,15 +1212,15 @@ fn strip_annex_decoration(text: &str) -> String {
     static EDITION: OnceLock<Regex> = OnceLock::new();
     static PARENS: OnceLock<Regex> = OnceLock::new();
     let after_colon = COLON
-        .get_or_init(|| Regex::new(r":.*").expect("a valid pattern"))
+        .get_or_init(|| crate::regex_cache::cached_regex(r":.*"))
         .replace(text, "")
         .to_string();
     let after_edition = EDITION
-        .get_or_init(|| Regex::new(r"\s+Edition\s+\d{4}").expect("a valid pattern"))
+        .get_or_init(|| crate::regex_cache::cached_regex(r"\s+Edition\s+\d{4}"))
         .replace(&after_colon, "")
         .to_string();
     PARENS
-        .get_or_init(|| Regex::new(r"\(.*\)").expect("a valid pattern"))
+        .get_or_init(|| crate::regex_cache::cached_regex(r"\(.*\)"))
         .replace(&after_edition, "")
         .trim()
         .to_string()

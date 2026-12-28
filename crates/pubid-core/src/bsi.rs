@@ -45,7 +45,6 @@
 //! adopted string (`EN 50581:2012`, `ISO 9001:2015`), which the builder
 //! returns as-is (`builder.rb#build_adopted_identifier`).
 
-use regex::Regex;
 use serde_json::{Map, Value};
 
 use crate::artifact::bsi_artifact;
@@ -68,10 +67,10 @@ pub const KIND_PREFIX: &str = "pubid:bsi:";
 /// identifier itself.
 pub fn parse_entry(input: &str) -> Result<Identifier> {
     // `/\bIEC\b/ && (/\s+(CSV|CMV|RLV|SER|EXV|PAC|PRV)\b/ || /\+AMD\d+:/ || /\+COR\d+:/)`
-    let iec_word = Regex::new(r"\bIEC\b").expect("pattern");
-    let iec_only_suffix =
-        Regex::new(r"\s+(?:CSV|CMV|RLV|SER|EXV|PAC|PRV)\b|\+AMD[0-9]+:|\+COR[0-9]+:")
-            .expect("pattern");
+    let iec_word = crate::regex_cache::cached_regex(r"\bIEC\b");
+    let iec_only_suffix = crate::regex_cache::cached_regex(
+        r"\s+(?:CSV|CMV|RLV|SER|EXV|PAC|PRV)\b|\+AMD[0-9]+:|\+COR[0-9]+:",
+    );
     if iec_word.is_match(input) && iec_only_suffix.is_match(input) {
         return crate::conformance::flavor_impl("iec")
             .expect("the iec flavor is implemented")

@@ -98,6 +98,7 @@ pub mod ogc;
 pub mod oiml;
 pub mod omg;
 pub mod plateau;
+pub mod regex_cache;
 pub mod relation;
 pub mod resolver;
 pub mod sae;

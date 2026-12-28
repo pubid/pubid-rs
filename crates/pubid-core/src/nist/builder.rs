@@ -1395,10 +1395,10 @@ fn cast_number(
     // The revision patterns, in the reference's order.
     static REVISION_PATTERNS: LazyLock<Vec<Regex>> = LazyLock::new(|| {
         vec![
-            Regex::new(r"(?i)^(.+?)(r\d+/\d{4})$").unwrap(),
-            Regex::new(r"(?i)^(.*\d)(r\d{4})$").unwrap(),
-            Regex::new(r"(?i)^(.+?)(r[A-Za-z]{3,9}\d{4})$").unwrap(),
-            Regex::new(r"(?i)^(.*\d)(r\d+[a-z]?)$").unwrap(),
+            crate::regex_cache::cached_regex(r"(?i)^(.+?)(r\d+/\d{4})$"),
+            crate::regex_cache::cached_regex(r"(?i)^(.*\d)(r\d{4})$"),
+            crate::regex_cache::cached_regex(r"(?i)^(.+?)(r[A-Za-z]{3,9}\d{4})$"),
+            crate::regex_cache::cached_regex(r"(?i)^(.*\d)(r\d+[a-z]?)$"),
         ]
     });
     let slash_year = re(r"^r(\d+)/(\d{4})$");

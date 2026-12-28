@@ -2048,105 +2048,109 @@ fn drop_nulls(node: &Value) -> Value {
 
 fn non_standard_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"^CSA (Communities|Group|Learning|OnDemand|Update)").unwrap())
+    RE.get_or_init(|| {
+        crate::regex_cache::cached_regex(r"^CSA (Communities|Group|Learning|OnDemand|Update)")
+    })
 }
 fn cei_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"\bCEI\b").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"\bCEI\b"))
 }
 fn spaced_csa_dash_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"\s+CSA-").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"\s+CSA-"))
 }
 fn dash_year_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"-\d{2}\b").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"-\d{2}\b"))
 }
 fn international_adoption_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"^CSA (ISO/IEC|CEI/IEC|CISPR|IEC|CEI|ISO|IWA)\s(.*)$").unwrap())
+    RE.get_or_init(|| {
+        crate::regex_cache::cached_regex(r"^CSA (ISO/IEC|CEI/IEC|CISPR|IEC|CEI|ISO|IWA)\s(.*)$")
+    })
 }
 fn short_year_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r":(\d{2})\b").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r":(\d{2})\b"))
 }
 fn amendment_slash_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"/A(\d+)([:/-])(\d{2,4})\b").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"/A(\d+)([:/-])(\d{2,4})\b"))
 }
 fn package_keyword_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"(?i)\sPACKAGE\b").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"(?i)\sPACKAGE\b"))
 }
 fn package_after_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"(?i)\s+PACKAGE\s+").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"(?i)\s+PACKAGE\s+"))
 }
 fn package_year_then_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"(?i):(\d{2,4})(\s+[^P]+)\s+PACKAGE").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"(?i):(\d{2,4})(\s+[^P]+)\s+PACKAGE"))
 }
 fn year_token_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r":\d{2,4}").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r":\d{2,4}"))
 }
 fn combined_comma_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r",\s+CSA").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r",\s+CSA"))
 }
 fn package_combined_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"(?i)^(.+?)(\s+&[^P]+)\s+PACKAGE$").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"(?i)^(.+?)(\s+&[^P]+)\s+PACKAGE$"))
 }
 fn package_trailing_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"(?i)^(.*?)\s+PACKAGE\s*$").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"(?i)^(.*?)\s+PACKAGE\s*$"))
 }
 fn trailing_package() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"(?i)\sPACKAGE\s*$").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"(?i)\sPACKAGE\s*$"))
 }
 fn consolidated_paren_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"\s*\(\s*CONSOLIDATED\s*\)\s*").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"\s*\(\s*CONSOLIDATED\s*\)\s*"))
 }
 fn consolidated_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"\s*\bCONSOLIDATED\b\s*").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"\s*\bCONSOLIDATED\b\s*"))
 }
 fn tight_reaffirmation_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"(\S)\(R(\d{2,4})\)").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"(\S)\(R(\d{2,4})\)"))
 }
 fn reaffirmation_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"\(R(\d{2,4})\)").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"\(R(\d{2,4})\)"))
 }
 fn reaffirmation_4digit_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"\(R(\d{4})\)").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"\(R(\d{4})\)"))
 }
 /// The `(Rnnnn)` peel, the space before it included (the reference's
 /// `sub(/\s*\(R\d{2,4}\)/, "")`).
 fn reaffirmation_strip_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"\s*\(R\d{2,4}\)").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"\s*\(R\d{2,4}\)"))
 }
 fn iso_head_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"^(ISO/IEC|ISO|IEC|CEI|CEI/IEC)\s").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"^(ISO/IEC|ISO|IEC|CEI|CEI/IEC)\s"))
 }
 fn amendment_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"/Amd\s+(\d+)([:/-])(\d{2,4})\b").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"/Amd\s+(\d+)([:/-])(\d{2,4})\b"))
 }
 fn dash_year_code_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"^(.+)-(\d{2})$").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"^(.+)-(\d{2})$"))
 }
 fn spaces_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
-    RE.get_or_init(|| Regex::new(r"\s+").unwrap())
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"\s+"))
 }
 
 #[cfg(test)]

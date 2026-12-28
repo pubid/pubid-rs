@@ -452,7 +452,7 @@ impl IeeeBuilder {
         if parsed.get("rev_sep").is_some() {
             let revision = node_str(parsed, "revision").unwrap_or_default();
             static DIGITS: LazyLock<Regex> =
-                LazyLock::new(|| Regex::new(r"^[0-9]+$").expect("digits"));
+                LazyLock::new(|| crate::regex_cache::cached_regex(r"^[0-9]+$"));
             if DIGITS.is_match(&revision) {
                 parsed.remove("rev_sep");
             }
@@ -579,7 +579,7 @@ impl IeeeBuilder {
             let month = node_str(parsed, "month").or_else(|| node_str(parsed, "trailing_month"));
             let year = node_str(parsed, "year").or_else(|| node_str(parsed, "trailing_year"));
             static NUMERIC_MONTH: LazyLock<Regex> =
-                LazyLock::new(|| Regex::new(r"^\d{1,2}$").expect("numeric month"));
+                LazyLock::new(|| crate::regex_cache::cached_regex(r"^\d{1,2}$"));
             if let (Some(month), Some(year)) = (month, year) {
                 if NUMERIC_MONTH.is_match(&month) {
                     if let Some(host) = drafts
@@ -873,8 +873,10 @@ impl IeeeBuilder {
         let mut type_value = node_str(parsed, "type");
         let draft_status_value = node_str(parsed, "draft_status");
 
-        static IEEE_P: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"IEEE\s+P").expect("IEEE P"));
-        static ANSI_P: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"ANSI\s+P").expect("ANSI P"));
+        static IEEE_P: LazyLock<Regex> =
+            LazyLock::new(|| crate::regex_cache::cached_regex(r"IEEE\s+P"));
+        static ANSI_P: LazyLock<Regex> =
+            LazyLock::new(|| crate::regex_cache::cached_regex(r"ANSI\s+P"));
         if type_value.is_none()
             && !self.original_input.is_empty()
             && IEEE_P.is_match(&self.original_input)
@@ -918,7 +920,7 @@ impl IeeeBuilder {
         if let Some(code) = code_str.clone() {
             if parsed.get("year").is_none() && code_parts.is_empty() {
                 static TRAILING_YEAR: LazyLock<Regex> =
-                    LazyLock::new(|| Regex::new(r"^(.+)-(\d{4})$").expect("trailing year"));
+                    LazyLock::new(|| crate::regex_cache::cached_regex(r"^(.+)-(\d{4})$"));
                 if let Some(caps) = TRAILING_YEAR.captures(&code) {
                     let potential_year = caps
                         .get(2)
@@ -970,9 +972,10 @@ impl IeeeBuilder {
 
         // The historical "No"-prefixed spellings are plain standards; AIEE
         // keeps its No.
-        static NO_TYPE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^No\.?$").expect("No"));
+        static NO_TYPE: LazyLock<Regex> =
+            LazyLock::new(|| crate::regex_cache::cached_regex(r"^No\.?$"));
         static IEEE_HEAD: LazyLock<Regex> =
-            LazyLock::new(|| Regex::new(r"^IEEE\s").expect("IEEE head"));
+            LazyLock::new(|| crate::regex_cache::cached_regex(r"^IEEE\s"));
         if let Some(type_text) = &type_value {
             if NO_TYPE.is_match(type_text) && IEEE_HEAD.is_match(&self.original_input) {
                 type_value = Some("Std".to_string());
@@ -1093,7 +1096,7 @@ impl IeeeBuilder {
         // Glued identity year-month provenance: the input tail is the glued
         // "-YYYY-MM" on a draft-free, revision-free identity.
         static GLUED_TAIL: LazyLock<Regex> =
-            LazyLock::new(|| Regex::new(r"-\d{4}-\d{2}$").expect("glued tail"));
+            LazyLock::new(|| crate::regex_cache::cached_regex(r"-\d{4}-\d{2}$"));
         if attributes.month.is_some()
             && attributes.year.is_some()
             && attributes.draft.is_none()
@@ -1141,7 +1144,7 @@ impl IeeeBuilder {
                         false
                     };
                     static STAGE_TOKEN: LazyLock<Regex> = LazyLock::new(|| {
-                        Regex::new(r"^(FDIS|FCD|CDV|DIS|CD|WD|PWI|NP)\d*$").expect("stage token")
+                        crate::regex_cache::cached_regex(r"^(FDIS|FCD|CDV|DIS|CD|WD|PWI|NP)\d*$")
                     });
                     if !joint {
                         if let Some(caps) = STAGE_TOKEN.captures(&version) {
@@ -1151,9 +1154,9 @@ impl IeeeBuilder {
                     // The hyphenated "/D-2" spelling captures the dash inside
                     // draft_version; the stage registry keys on "D2".
                     static LEADING_DASH: LazyLock<Regex> =
-                        LazyLock::new(|| Regex::new(r"^-").expect("leading dash"));
+                        LazyLock::new(|| crate::regex_cache::cached_regex(r"^-"));
                     static TRAILING_DATE: LazyLock<Regex> =
-                        LazyLock::new(|| Regex::new(r"-\d{4}(-\d{2})?$").expect("trailing date"));
+                        LazyLock::new(|| crate::regex_cache::cached_regex(r"-\d{4}(-\d{2})?$"));
                     let draft_abbr = format!(
                         "D{}",
                         TRAILING_DATE.replace(&LEADING_DASH.replace(&version, ""), "")
@@ -1180,7 +1183,8 @@ impl IeeeBuilder {
             {
                 return Some("D1".to_string());
             }
-            static NO_TYPE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^No\.?$").expect("No"));
+            static NO_TYPE: LazyLock<Regex> =
+                LazyLock::new(|| crate::regex_cache::cached_regex(r"^No\.?$"));
             if NO_TYPE.is_match(type_value) {
                 return Some(type_value.to_string());
             }
@@ -1232,9 +1236,9 @@ impl IeeeBuilder {
                 // three-digit-plus zero-padded designator sheds its zero.
                 if let Some(text) = &version {
                     static LEADING_DASH: LazyLock<Regex> =
-                        LazyLock::new(|| Regex::new(r"^-").expect("leading dash"));
+                        LazyLock::new(|| crate::regex_cache::cached_regex(r"^-"));
                     static ZERO_PADDED: LazyLock<Regex> =
-                        LazyLock::new(|| Regex::new(r"^0(\d+\.\d)").expect("zero padded"));
+                        LazyLock::new(|| crate::regex_cache::cached_regex(r"^0(\d+\.\d)"));
                     let stripped = LEADING_DASH.replace(text, "").into_owned();
                     version = Some(ZERO_PADDED.replace(&stripped, "$1").into_owned());
                 }
@@ -1264,8 +1268,9 @@ impl IeeeBuilder {
             if let Some(text) = version.clone() {
                 // The stage iteration rides glued onto the word.
                 static STAGE_DATE: LazyLock<Regex> = LazyLock::new(|| {
-                    Regex::new(r"^(FDIS|FCD|CDV|DIS|CD|WD|PWI|NP)(\d+)?(?:-([A-Za-z]+)(\d{4}))?$")
-                        .expect("stage date")
+                    crate::regex_cache::cached_regex(
+                        r"^(FDIS|FCD|CDV|DIS|CD|WD|PWI|NP)(\d+)?(?:-([A-Za-z]+)(\d{4}))?$",
+                    )
                 });
                 if let Some(caps) = STAGE_DATE.captures(&text) {
                     let stage = caps
@@ -1287,7 +1292,7 @@ impl IeeeBuilder {
             // with the <30 pivot.
             if let Some(year_text) = &year {
                 static TWO_DIGITS: LazyLock<Regex> =
-                    LazyLock::new(|| Regex::new(r"^\d{2}$").expect("two digits"));
+                    LazyLock::new(|| crate::regex_cache::cached_regex(r"^\d{2}$"));
                 if TWO_DIGITS.is_match(year_text) {
                     let value: i64 = year_text.parse().unwrap_or_default();
                     year = Some(format!("{}{year_text}", if value < 30 { 20 } else { 19 }));
@@ -1356,7 +1361,7 @@ impl IeeeBuilder {
     /// designator.
     fn fold_draft_date_tail(&self, attributes: &mut Attrs) {
         static DRAFT_HEAD: LazyLock<Regex> =
-            LazyLock::new(|| Regex::new(r"^/D[^ =,]+$").expect("draft head"));
+            LazyLock::new(|| crate::regex_cache::cached_regex(r"^/D[^ =,]+$"));
         let (Some(month), Some(year), Some(draft)) = (
             attributes.month.clone(),
             attributes.year.clone(),
@@ -1435,7 +1440,7 @@ impl IeeeBuilder {
         let mut number_str = node_str(&base, "number").unwrap_or_default();
         let base_sep = node_str(&base, "part_sep").unwrap_or_else(|| ".".to_string());
         static LEADING_SEP: LazyLock<Regex> =
-            LazyLock::new(|| Regex::new(r"^[._-]").expect("leading separator"));
+            LazyLock::new(|| crate::regex_cache::cached_regex(r"^[._-]"));
         if let Some(part) = node_str(&base, "part") {
             number_str.push_str(&if LEADING_SEP.is_match(&part) {
                 part
@@ -1585,7 +1590,7 @@ impl IeeeBuilder {
                 "."
             };
             static LEADING_SEP: LazyLock<Regex> =
-                LazyLock::new(|| Regex::new(r"^[._-]").expect("leading separator"));
+                LazyLock::new(|| crate::regex_cache::cached_regex(r"^[._-]"));
             code_str = Some(format!(
                 "{}{}",
                 code_str.unwrap_or_default(),
@@ -1647,9 +1652,9 @@ impl IeeeBuilder {
         // empty.
         if attributes.year.is_none() && node_has(&parsed, "dash_year") {
             static LEADING_PUNCT: LazyLock<Regex> =
-                LazyLock::new(|| Regex::new(r"^[-:]").expect("leading punct"));
+                LazyLock::new(|| crate::regex_cache::cached_regex(r"^[-:]"));
             static FOUR_DIGITS: LazyLock<Regex> =
-                LazyLock::new(|| Regex::new(r"^\d{4}$").expect("four digits"));
+                LazyLock::new(|| crate::regex_cache::cached_regex(r"^\d{4}$"));
             let dash_year = LEADING_PUNCT
                 .replace(&node_str(&parsed, "dash_year").unwrap_or_default(), "")
                 .into_owned();
@@ -1706,13 +1711,14 @@ impl IeeeBuilder {
                 .trim_start_matches('D')
                 .to_string();
             static STAGE_DATE: LazyLock<Regex> = LazyLock::new(|| {
-                Regex::new(r"^(FDIS|FCD|CDV|DIS|CD|WD|PWI|NP)(\d+)?(?:-([A-Za-z]+)(\d{4}))?$")
-                    .expect("stage date")
+                crate::regex_cache::cached_regex(
+                    r"^(FDIS|FCD|CDV|DIS|CD|WD|PWI|NP)(\d+)?(?:-([A-Za-z]+)(\d{4}))?$",
+                )
             });
             static FOUR_DIGIT_YEAR: LazyLock<Regex> =
-                LazyLock::new(|| Regex::new(r"^(19|20)\d\d$").expect("four digit year"));
+                LazyLock::new(|| crate::regex_cache::cached_regex(r"^(19|20)\d\d$"));
             static NUMERIC_MONTH: LazyLock<Regex> =
-                LazyLock::new(|| Regex::new(r"^\d{1,2}$").expect("numeric month"));
+                LazyLock::new(|| crate::regex_cache::cached_regex(r"^\d{1,2}$"));
             if let Some(caps) = STAGE_DATE.captures(&draft_ver) {
                 let month_num = caps.get(3).and_then(|m| draft_month_number(m.as_str()));
                 let stage_word = format!(
@@ -1762,7 +1768,7 @@ impl IeeeBuilder {
                     }
                 } else if node_has(&parsed, "draft_year") && parsed.get("iso_stage").is_none() {
                     static LEADING_COMMA: LazyLock<Regex> =
-                        LazyLock::new(|| Regex::new(r"^[, ]+").expect("leading comma"));
+                        LazyLock::new(|| crate::regex_cache::cached_regex(r"^[, ]+"));
                     let draft_year = LEADING_COMMA
                         .replace(&node_str(&parsed, "draft_year").unwrap_or_default(), "")
                         .into_owned();
@@ -1846,7 +1852,7 @@ impl IeeeBuilder {
 
         // P + a /D designator is a DRAFT, never a printed Std.
         static LEADING_DIGIT: LazyLock<Regex> =
-            LazyLock::new(|| Regex::new(r"^\d").expect("leading digit"));
+            LazyLock::new(|| crate::regex_cache::cached_regex(r"^\d"));
         let numeric_draft = node_has(&parsed, "draft_version")
             && LEADING_DIGIT.is_match(&node_str(&parsed, "draft_version").unwrap_or_default());
         let p_with_draft = (node_has(&parsed, "project_marker") || numeric_draft)
@@ -1877,7 +1883,7 @@ impl IeeeBuilder {
                 "."
             };
             static LEADING_SEP: LazyLock<Regex> =
-                LazyLock::new(|| Regex::new(r"^[._-]").expect("leading separator"));
+                LazyLock::new(|| crate::regex_cache::cached_regex(r"^[._-]"));
             let part_value = node_str(&parsed, "part");
             let mut printed_code = node_str(&parsed, "number").unwrap_or_default();
             if let Some(part) = &part_value {
@@ -1960,7 +1966,7 @@ impl IeeeBuilder {
         let d_eq_input = self.original_input.contains("/D=");
         let stage_word_for_gate = node_str(&parsed, "iso_stage").unwrap_or_default();
         static ENDING_DIGIT: LazyLock<Regex> =
-            LazyLock::new(|| Regex::new(r"\d$").expect("ending digit"));
+            LazyLock::new(|| crate::regex_cache::cached_regex(r"\d$"));
         if node_has(&parsed, "iso_stage")
             && (node_has(&parsed, "draft_stage_year")
                 || (d_eq_input && ENDING_DIGIT.is_match(&stage_word_for_gate)))
@@ -1997,7 +2003,7 @@ impl IeeeBuilder {
                     let month = attributes.month.clone().unwrap_or_default();
                     if !month.is_empty() {
                         static NUMERIC: LazyLock<Regex> =
-                            LazyLock::new(|| Regex::new(r"^\d+$").expect("numeric"));
+                            LazyLock::new(|| crate::regex_cache::cached_regex(r"^\d+$"));
                         let month_num = if NUMERIC.is_match(&month) {
                             month.parse::<i64>().ok().map(|value| value.to_string())
                         } else {
@@ -2213,7 +2219,8 @@ impl IeeeBuilder {
     fn build_csa_dual_published(&self, parsed: &Tree) -> IeeeResult<IeeeIdentifier> {
         let ieee = self.build_single_identifier(as_hash(&parsed["ieee_portion"]), false)?;
         // The CSA portion normalizes "No." to the catalogue's "NO.".
-        static NO_DOT: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\bNo\.").expect("No."));
+        static NO_DOT: LazyLock<Regex> =
+            LazyLock::new(|| crate::regex_cache::cached_regex(r"\bNo\."));
         let csa_string = NO_DOT
             .replace_all(&node_str(parsed, "csa_portion").unwrap_or_default(), "NO.")
             .into_owned();
@@ -2267,8 +2274,7 @@ impl IeeeBuilder {
             // parenthetical form.
             let mut content = content_raw;
             static BARE_REVISION: LazyLock<Regex> = LazyLock::new(|| {
-                Regex::new(r"^(.+?) (Revis(?:ion|on) (?:of|to) IEEE Std .+)$")
-                    .expect("bare revision")
+                crate::regex_cache::cached_regex(r"^(.+?) (Revis(?:ion|on) (?:of|to) IEEE Std .+)$")
             });
             if let Some(caps) = BARE_REVISION.captures(&content) {
                 content = format!(
@@ -2303,11 +2309,12 @@ impl IeeeBuilder {
                 if date_part.contains(')') {
                     let tail = date_part.split(')').next().unwrap_or("");
                     static REVISION_OF: LazyLock<Regex> = LazyLock::new(|| {
-                        Regex::new(r"^Revis(?:ion|on) (?:of|to) IEEE Std (.+)$")
-                            .expect("revision of")
+                        crate::regex_cache::cached_regex(
+                            r"^Revis(?:ion|on) (?:of|to) IEEE Std (.+)$",
+                        )
                     });
                     static PRINT_DATE: LazyLock<Regex> =
-                        LazyLock::new(|| Regex::new(r"^\d{2}/\d{2}$").expect("print date"));
+                        LazyLock::new(|| crate::regex_cache::cached_regex(r"^\d{2}/\d{2}$"));
                     if let Some(caps) = REVISION_OF.captures(tail) {
                         let related = caps
                             .get(1)
@@ -2768,9 +2775,9 @@ fn copublished_structured(identifier: &mut IeeeIdentifier, copublished_number: O
         return;
     };
     static TRAILING_YEAR: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"([-:])((?:19|20)\d\d)$").expect("trailing year"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"([-:])((?:19|20)\d\d)$"));
     static TOKENS: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^[^.\-]+|[.\-][^.\-]+").expect("code tokens"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^[^.\-]+|[.\-][^.\-]+"));
 
     let mut remainder = copublished_number.to_string();
     let mut year: Option<String> = None;

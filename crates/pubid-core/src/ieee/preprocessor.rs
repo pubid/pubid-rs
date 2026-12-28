@@ -125,8 +125,10 @@ fn publisher_regexes() -> &'static [Regex] {
         PUBLISHERS
             .iter()
             .map(|publisher| {
-                Regex::new(&format!(r"(?:^|\s)({})(?:\s|/)", regex::escape(publisher)))
-                    .expect("publisher position regex")
+                crate::regex_cache::cached_regex(&format!(
+                    r"(?:^|\s)({})(?:\s|/)",
+                    regex::escape(publisher)
+                ))
             })
             .collect()
     });
@@ -157,7 +159,7 @@ fn non_adoption_keyword_re() -> &'static Regex {
             .map(|keyword| regex::escape(keyword))
             .collect::<Vec<_>>()
             .join("|");
-        Regex::new(&format!(r"(?i)^\s*({alternation})")).expect("non-adoption keyword regex")
+        crate::regex_cache::cached_regex(&format!(r"(?i)^\s*({alternation})"))
     });
     &RE
 }
@@ -170,9 +172,9 @@ fn adoption_prefix_res() -> &'static [Regex; 3] {
     static RES: LazyLock<[Regex; 3]> = LazyLock::new(|| {
         let prefixes = ADOPTION_PREFIXES.join("|");
         [
-            Regex::new(&format!(r"\b({prefixes})\s")).expect("adoption prefix regex"),
-            Regex::new(&format!(r"^\s*({prefixes})\b")).expect("adoption prefix regex"),
-            Regex::new(r"\bStd\s+\d+").expect("adoption std regex"),
+            crate::regex_cache::cached_regex(&format!(r"\b({prefixes})\s")),
+            crate::regex_cache::cached_regex(&format!(r"^\s*({prefixes})\b")),
+            crate::regex_cache::cached_regex(r"\bStd\s+\d+"),
         ]
     });
     &RES
@@ -204,7 +206,7 @@ fn adoption_pattern(input: &str) -> bool {
 
 /// The content of the first `(...)` group.
 fn first_paren_group(input: &str) -> Option<&str> {
-    static RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\(([^)]+)\)").expect("paren group"));
+    static RE: LazyLock<Regex> = LazyLock::new(|| crate::regex_cache::cached_regex(r"\(([^)]+)\)"));
     RE.captures(input)
         .and_then(|captures| captures.get(1))
         .map(|m| m.as_str())
@@ -213,9 +215,8 @@ fn first_paren_group(input: &str) -> Option<&str> {
 fn dual_reaffirmed_res() -> &'static [Regex; 2] {
     static RES: LazyLock<[Regex; 2]> = LazyLock::new(|| {
         [
-            Regex::new(r"\(R(\d{4})\)\s*\(Revision of ([^)]+)\)").expect("reaffirmed regex"),
-            Regex::new(r"\(Reaffirmed\s+(\d{4})\)\s*\(Revision of ([^)]+)\)")
-                .expect("reaffirmed regex"),
+            crate::regex_cache::cached_regex(r"\(R(\d{4})\)\s*\(Revision of ([^)]+)\)"),
+            crate::regex_cache::cached_regex(r"\(Reaffirmed\s+(\d{4})\)\s*\(Revision of ([^)]+)\)"),
         ]
     });
     &RES
@@ -235,7 +236,7 @@ fn detect_dispatch(input: &str) -> Option<Dispatch> {
         return Some(Dispatch::DualReaffirmed);
     }
     static DUAL_IRE: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"\(R\d{4}\)\s*\((\d+\s+IRE[^)]+)\)").expect("dual ire"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\(R\d{4}\)\s*\((\d+\s+IRE[^)]+)\)"));
     if DUAL_IRE.is_match(input) {
         return Some(Dispatch::DualIre);
     }
@@ -253,7 +254,7 @@ fn detect_dispatch(input: &str) -> Option<Dispatch> {
         return Some(Dispatch::DualAmpersand);
     }
     static AIEE_HEAD: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^AIEE\s+").expect("aiee head"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^AIEE\s+"));
     if AIEE_HEAD.is_match(input) && input.contains('(') && input.contains("ASA") {
         return Some(Dispatch::AieeAsaAdoption);
     }
@@ -267,7 +268,7 @@ fn detect_dispatch(input: &str) -> Option<Dispatch> {
 /// routes read.
 fn comma_dual(input: &str) -> String {
     static RE: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(\d{4}),\s+Std\s").expect("comma dual regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(\d{4}),\s+Std\s"));
     RE.replace(input, "$1 and IEEE Std ").into_owned()
 }
 
@@ -295,8 +296,9 @@ fn build_dual_semicolon(input: &str) -> PreParseResult {
 
 fn build_dual_reaffirmed(input: &str) -> PreParseResult {
     static RE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"\((?:R|Reaffirmed\s+)(\d{4})\)\s*\(Revision of ([^)]+)\)")
-            .expect("reaffirmed build regex")
+        crate::regex_cache::cached_regex(
+            r"\((?:R|Reaffirmed\s+)(\d{4})\)\s*\(Revision of ([^)]+)\)",
+        )
     });
     let Some(captures) = RE.captures(input) else {
         return standard_result(input);
@@ -317,9 +319,9 @@ fn build_dual_reaffirmed(input: &str) -> PreParseResult {
 fn build_dual_ire(input: &str) -> PreParseResult {
     let main_part = input.split(" (R").next().unwrap_or("").trim().to_string();
     static REAFFIRMED: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"\(R(\d{4})\)").expect("reaffirmed regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\(R(\d{4})\)"));
     static IRE: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"\((\d+\s+IRE[^)]+)\)").expect("ire regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\((\d+\s+IRE[^)]+)\)"));
     let Some(reaffirmed) = REAFFIRMED
         .captures(input)
         .and_then(|captures| captures.get(1))
@@ -399,7 +401,7 @@ fn build_dual_ampersand(input: &str) -> PreParseResult {
 
 fn build_aiee_asa_adoption(input: &str) -> PreParseResult {
     static ASA: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"\((ASA[^)]+)\)").expect("asa regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\((ASA[^)]+)\)"));
     let main_part = input.split('(').next().unwrap_or("").trim().to_string();
     let Some(adoption) = ASA
         .captures(input)
@@ -505,15 +507,17 @@ fn replace_not_followed(input: &str, needle: &str, replacement: &str, forbidden:
 
 fn normalize_relaton_suffixes(input: &str) -> String {
     static COMBINED: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(.*?)/D-([0-9A-Za-z.+]*)/R-([0-9A-Za-z]+)(?:-((?:19|20)\d\d)(?:-(0[1-9]|1[0-2]))?)?$")
-            .expect("combined draft+revision regex")
+        crate::regex_cache::cached_regex(
+            r"^(.*?)/D-([0-9A-Za-z.+]*)/R-([0-9A-Za-z]+)(?:-((?:19|20)\d\d)(?:-(0[1-9]|1[0-2]))?)?$",
+        )
     });
     static EDITION: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(.*?)/E-(\d+)(?:-((?:19|20)\d\d)(?:-(0[1-9]|1[0-2]))?)?$")
-            .expect("edition suffix regex")
+        crate::regex_cache::cached_regex(
+            r"^(.*?)/E-(\d+)(?:-((?:19|20)\d\d)(?:-(0[1-9]|1[0-2]))?)?$",
+        )
     });
     static REVISION: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(.*?)/R-([0-9A-Za-z]+)(?:-((?:19|20)\d\d))?$").expect("revision suffix regex")
+        crate::regex_cache::cached_regex(r"^(.*?)/R-([0-9A-Za-z]+)(?:-((?:19|20)\d\d))?$")
     });
 
     let mut cleaned = input.to_string();
@@ -605,28 +609,28 @@ fn cor_month(mon: &str) -> Option<&'static str> {
 }
 
 fn normalize_revision_notation(input: &str) -> String {
-    static REV_BEFORE_SEP: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"(REV|Rev|rev)[.\-]([A-Za-z])").expect("rev before separator regex")
-    });
+    static REV_BEFORE_SEP: LazyLock<Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(REV|Rev|rev)[.\-]([A-Za-z])"));
     static DIGIT_REV: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(\d)(REV|Rev|rev)").expect("digit-glued rev regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(\d)(REV|Rev|rev)"));
     static CSA_DRAFT: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"IEEE/CSA Draft (P[A-Z0-9])").expect("csa draft regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"IEEE/CSA Draft (P[A-Z0-9])"));
     static JOINT_DRAFT: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(
+        crate::regex_cache::cached_regex(
             r"((?:IEEE|ISO|IEC)(?:/(?:IEEE|ISO|IEC|CSA))+)\s+Draft\s+(P[A-Z0-9][A-Z0-9.-]*/D=[A-Z])",
         )
-        .expect("joint draft regex")
     });
     static DOUBLE_SLASH: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(IEEE|ISO|IEC)//").expect("double slash regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(IEEE|ISO|IEC)//"));
     static COR_DRAFT_SLASH: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"/Cor(?:rigendum)? (\d+(?:-[0-9xX]{4})?)/(D[A-Z0-9][^,]*), ([A-Za-z]+) (\d{4})")
-            .expect("cor draft slash regex")
+        crate::regex_cache::cached_regex(
+            r"/Cor(?:rigendum)? (\d+(?:-[0-9xX]{4})?)/(D[A-Z0-9][^,]*), ([A-Za-z]+) (\d{4})",
+        )
     });
     static COR_DRAFT_COMMA: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"/Cor(?:rigendum)? (\d+), (D[A-Z0-9][^,]*), ([A-Za-z]+) (\d{4})")
-            .expect("cor draft comma regex")
+        crate::regex_cache::cached_regex(
+            r"/Cor(?:rigendum)? (\d+), (D[A-Z0-9][^,]*), ([A-Za-z]+) (\d{4})",
+        )
     });
 
     let mut cleaned = input.to_string();
@@ -676,71 +680,65 @@ fn stage_month(mon: &str) -> Option<&'static str> {
 
 fn normalize_joint_stage_spellings(input: &str) -> String {
     static THREE_WAY_E: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO)\s+[^()]+?[^()\s])\(E\)$")
-            .expect("three-way (E) regex")
+        crate::regex_cache::cached_regex(
+            r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO)\s+[^()]+?[^()\s])\(E\)$",
+        )
     });
     static STAGE_FIRST_COMMA: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^((?:IEC/IEEE|IEEE/IEC)\s+(?:FDIS|FCD|CDV|DIS|CD|WD|PWI|NP)\s+P\d+(?:-\d+)+),\s+\d{4}$")
-            .expect("stage-first comma regex")
+        crate::regex_cache::cached_regex(
+            r"^((?:IEC/IEEE|IEEE/IEC)\s+(?:FDIS|FCD|CDV|DIS|CD|WD|PWI|NP)\s+P\d+(?:-\d+)+),\s+\d{4}$",
+        )
     });
     static IEEE_LED_DASH_STAGE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(
+        crate::regex_cache::cached_regex(
             r"^(IEEE(?:/(?:IEEE|ISO|IEC)){2,})\s+(P[A-Z0-9][A-Z0-9.-]*?)[-_](FDIS|FCD|CDV|DIS|CD|WD|PWI|NP)(\d*),\s+([A-Za-z]+)\s+(\d{4})$",
         )
-        .expect("ieee-led dash stage regex")
     });
     static GLUED_MONTH_STAGE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(
+        crate::regex_cache::cached_regex(
             r"^((?:IEEE|ISO|IEC)(?:/(?:IEEE|ISO|IEC))*\s+(?:Draft\s+)?P?[A-Z0-9][A-Z0-9.-]*/)(FDIS|FCD|CDV|DIS|CD|WD|PWI|NP)_([A-Za-z]+),?\s+(\d{4})$",
         )
-        .expect("glued month stage regex")
     });
     static DASH_STAGE_WITH_PART: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))P?(\d+)-(FDIS|DIS|CDV|CD|WD)(\d*)-(\d+(?:\.\d+)*)((?:, [A-Za-z]+ \d{4})?)$")
-            .expect("dash stage with part regex")
+        crate::regex_cache::cached_regex(
+            r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))P?(\d+)-(FDIS|DIS|CDV|CD|WD)(\d*)-(\d+(?:\.\d+)*)((?:, [A-Za-z]+ \d{4})?)$",
+        )
     });
 
     static DRAFT_SLASH_STAGE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(
+        crate::regex_cache::cached_regex(
             r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(P?\d+(?:[.-]\d+)?)/(D[\d.]+)/ ?(FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP)\b",
         )
-        .expect("draft slash stage regex")
     });
     static SLASH_STAGE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(
+        crate::regex_cache::cached_regex(
             r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(P?\d+(?:[.-]\d+)?)/ (FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP)(,? (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]* \d{4}|$|-\d{4}(?:-\d\d)?)",
         )
-        .expect("slash stage regex")
     });
     static SLASH_STAGE_YEAR: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(
+        crate::regex_cache::cached_regex(
             r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(P?\d+(?:[.-]\d+)?)/(FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP) (\d{4})\b",
         )
-        .expect("slash stage year regex")
     });
     static SPACE_STAGE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(
+        crate::regex_cache::cached_regex(
             r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(P?\d+(?:[.-]\d+)?) (FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP)(,? (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]* \d{4}|$|-\d{4}(?:-\d\d)?)",
         )
-        .expect("space stage regex")
     });
     static SPACE_STAGE_DRAFT: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(
+        crate::regex_cache::cached_regex(
             r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(P?\d+(?:[.-]\d+)?) (FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP) (D\d+)\b",
         )
-        .expect("space stage draft regex")
     });
     static SLASH_STAGE_DASH_DATE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(
+        crate::regex_cache::cached_regex(
             r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(P?\d+(?:[.-]\d+)?)/ ?(FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP)(-(?:19|20)\d\d(?:-\d\d)?)",
         )
-        .expect("slash stage dash date regex")
     });
     static STAGE_FIRST_DRAFT: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(
+        crate::regex_cache::cached_regex(
             r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)(?:/ ?| ))(FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP) (P?\d+(?:[.-]\d+))?/? ?(D\d+)\b",
         )
-        .expect("stage first draft regex")
     });
 
     let mut cleaned = input.to_string();
@@ -799,186 +797,174 @@ fn replace_first_with(
 
 /// The Parser.parse cleaning pipeline, in Ruby order.
 pub fn preprocess_ieee(input: &str) -> String {
-    static PDF: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)\.pdf$").expect("pdf regex"));
-    static WS: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").expect("ws regex"));
+    static PDF: LazyLock<Regex> = LazyLock::new(|| crate::regex_cache::cached_regex(r"(?i)\.pdf$"));
+    static WS: LazyLock<Regex> = LazyLock::new(|| crate::regex_cache::cached_regex(r"\s+"));
     static JOINT_HEAD: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(
+        crate::regex_cache::cached_regex(
             r"\b(ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO|ISO/IEEE|IEC/IEEE|IEEE/IEC|ISO/IEC)/ ?(FDIS|FCD|CDV|DIS\d?|CD\d?|WD|PWI|NP)\b",
         )
-        .expect("joint head regex")
     });
     static SPACE_DASH_YEAR: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(\d)\s+-(\d{4})\b").expect("space dash year regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(\d)\s+-(\d{4})\b"));
     static DASH_SPACE_YEAR: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(\d)-\s+(\d{4})\b").expect("dash space year regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(\d)-\s+(\d{4})\b"));
     static BANG_IEEE: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^!IEEE ").expect("bang ieee regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^!IEEE "));
     static DOT_SPACE_DOT: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(\d+\.\d+)\s+(\d+\.)").expect("dot space dot regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(\d+\.\d+)\s+(\d+\.)"));
     static ONE_TWO_THREE_DIGITS: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"\b(1|2)\s+(\d{3})\b").expect("one two three regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\b(1|2)\s+(\d{3})\b"));
     static EIGHT_O_TWO: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^IEEE/ISO/IEC\s+(8802[\w.-]+)").expect("8802 regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^IEEE/ISO/IEC\s+(8802[\w.-]+)"));
     static IEC_IEEE_SEMI: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(
+        crate::regex_cache::cached_regex(
             r"(IEC\s+\d+(?:-\d+)?(?::\d{4})?(?:\s+(?:First\s+)?[Ee]dition\s+\d+(?:\.\d+)?\s+\d{4}-\d{2})?)\s+(IEEE\s+Std\s+\S+|IEEE\s+\S+)",
         )
-        .expect("iec ieee semicolon regex")
     });
     static IEC_EDITION_HEAD: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(IEC\s+\d+(?:-\d+)?):\d{4}(\s+(?:First\s+)?[Ee]dition\s+\d+(?:\.\d+)?\s+\d{4}-\d{2})")
-            .expect("iec edition head regex")
+        crate::regex_cache::cached_regex(
+            r"^(IEC\s+\d+(?:-\d+)?):\d{4}(\s+(?:First\s+)?[Ee]dition\s+\d+(?:\.\d+)?\s+\d{4}-\d{2})",
+        )
     });
     static NINETEEN_SIXTY_NINE: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"\b19969\b").expect("1969 regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\b19969\b"));
     static YEAR_COMMA_THREE: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(\d{4}),(\d{3})").expect("year comma three regex"));
-    static I99O: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\bI99O\b").expect("I99O regex"));
-    static EEE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^EEE ").expect("EEE regex"));
-    static I_EEE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^I EEE ").expect("I EEE regex"));
-    static LEEE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^lEEE ").expect("lEEE regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(\d{4}),(\d{3})"));
+    static I99O: LazyLock<Regex> = LazyLock::new(|| crate::regex_cache::cached_regex(r"\bI99O\b"));
+    static EEE: LazyLock<Regex> = LazyLock::new(|| crate::regex_cache::cached_regex(r"^EEE "));
+    static I_EEE: LazyLock<Regex> = LazyLock::new(|| crate::regex_cache::cached_regex(r"^I EEE "));
+    static LEEE: LazyLock<Regex> = LazyLock::new(|| crate::regex_cache::cached_regex(r"^lEEE "));
     static COMMA_STANDARD: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r",\s*Standard\s*$").expect("comma standard regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r",\s*Standard\s*$"));
     static TRAILING_PUNCT: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"[,:]\s*$").expect("trailing punct regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"[,:]\s*$"));
     static AND_IEEE_STD: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r",\s+and\s+IEEE\s+Std\s").expect("and ieee std regex"));
-    static DIGIT_SPACE_YEAR_PAREN: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"(\d)\s+(\d{4})(\s*\(|\s*$)").expect("digit space year regex")
-    });
+        LazyLock::new(|| crate::regex_cache::cached_regex(r",\s+and\s+IEEE\s+Std\s"));
+    static DIGIT_SPACE_YEAR_PAREN: LazyLock<Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(\d)\s+(\d{4})(\s*\(|\s*$)"));
     static SPACE_MINUS_YEAR: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"\s+-\s+(\d{4})\b").expect("space minus year regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\s+-\s+(\d{4})\b"));
     static IEEE_NO_DOT: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^IEEE\s+No\.\s*").expect("ieee no dot regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^IEEE\s+No\.\s*"));
     static IEEE_NO: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^IEEE\s+No\s").expect("ieee no regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^IEEE\s+No\s"));
     static SPACE_SLASH: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"\s+/").expect("space slash regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\s+/"));
     static COMMA_YEAR_EDITION: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r",\s+(\d{4})\s+Edition").expect("comma year edition regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r",\s+(\d{4})\s+Edition"));
     static ISO_IEC_DIGIT: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(ISO/IEC)(\d)").expect("iso iec digit regex"));
-    static IEEE_STD_ANSI_IEEE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^IEEE\s+Std\s+(ANSI/IEEE)").expect("ieee std ansi ieee regex")
-    });
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(ISO/IEC)(\d)"));
+    static IEEE_STD_ANSI_IEEE: LazyLock<Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^IEEE\s+Std\s+(ANSI/IEEE)"));
     static SEMI_UPPER: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r";\s+[A-Z]{2,}").expect("semi upper regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r";\s+[A-Z]{2,}"));
     static SEMI_TAIL: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r";\s+([A-Z][^;]+)$").expect("semi tail regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r";\s+([A-Z][^;]+)$"));
     static EDN_REAFF: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r",\s+(\d{4})\s+Edn\.\s+\(Reaff\s+(\d{4})\)").expect("edn reaff regex")
+        crate::regex_cache::cached_regex(r",\s+(\d{4})\s+Edn\.\s+\(Reaff\s+(\d{4})\)")
     });
     static EDN_REAFF_BARE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"(\d{4})\s+Edn\.\s+\(Reaff\s+(\d{4})\)").expect("edn reaff bare regex")
+        crate::regex_cache::cached_regex(r"(\d{4})\s+Edn\.\s+\(Reaff\s+(\d{4})\)")
     });
     static REAFFIRMED_IRE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"\(Reaffirmed\s+(\d{4}),\s+(\d+\s+IRE[^)]+)\)").expect("reaffirmed ire regex")
+        crate::regex_cache::cached_regex(r"\(Reaffirmed\s+(\d{4}),\s+(\d+\s+IRE[^)]+)\)")
     });
     static YEAR_ANSI: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(\d{4})/ANSI\s+([^(]+)(\s*\(|$)").expect("year ansi regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(\d{4})/ANSI\s+([^(]+)(\s*\(|$)"));
     static ISO_IEC_TR: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(ISO/IEC\s+TR)(\d)").expect("iso iec tr regex"));
-    static STAD: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\bStad\b").expect("stad regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(ISO/IEC\s+TR)(\d)"));
+    static STAD: LazyLock<Regex> = LazyLock::new(|| crate::regex_cache::cached_regex(r"\bStad\b"));
     static LOWER_STD: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"\b(IEEE|ANSI|AIEE)\s+std\b").expect("lower std regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\b(IEEE|ANSI|AIEE)\s+std\b"));
     static LEADING_DRAFT: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^(\d+[-.]\d+)/D\d+").expect("leading draft regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^(\d+[-.]\d+)/D\d+"));
     static AMMENDED: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(?i)\bammended\b").expect("ammended regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(?i)\bammended\b"));
     static INT_COR_DOT: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(\/INT|\/Cor\s+\d+-\d{4})\.").expect("int cor dot regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(\/INT|\/Cor\s+\d+-\d{4})\."));
     static INT_EDITION: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"(\/INT),\s+([A-Z][a-z]+)\s+(\d{4})\s+Edition").expect("int edition regex")
+        crate::regex_cache::cached_regex(r"(\/INT),\s+([A-Z][a-z]+)\s+(\d{4})\s+Edition")
     });
     static TRAILING_ED: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"\s+Ed\.\s*$").expect("trailing ed regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\s+Ed\.\s*$"));
     static STD_DOT: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"\bStd\.\s+").expect("std dot regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\bStd\.\s+"));
     static STANDARD_FOR: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"(\d{4})(\s+\([^)]+\))?\s+-\s+IEEE\s+Standard\s+for.*$")
-            .expect("standard for regex")
+        crate::regex_cache::cached_regex(r"(\d{4})(\s+\([^)]+\))?\s+-\s+IEEE\s+Standard\s+for.*$")
     });
     static IEEE_PC: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^IEEE\s+PC(\d)").expect("ieee pc regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^IEEE\s+PC(\d)"));
     static IEEE_UNAPPROVED_PC: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^IEEE\s+Unapproved\s+Draft\s+Std\s+PC(\d)").expect("unapproved pc regex")
+        crate::regex_cache::cached_regex(r"^IEEE\s+Unapproved\s+Draft\s+Std\s+PC(\d)")
     });
     static IEEE_P_AND_ASHRAE: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^IEEE\s+P(\d+)\s+and\s+ASHRAE").expect("p and ashrae regex"));
-    static ISO_IEC_DATED: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(ISO/IEC \d+[-.]\d+-\d{4}):.*$").expect("iso iec dated regex")
-    });
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^IEEE\s+P(\d+)\s+and\s+ASHRAE"));
+    static ISO_IEC_DATED: LazyLock<Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^(ISO/IEC \d+[-.]\d+-\d{4}):.*$"));
     static ISO_IEC_YEAR: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^(ISO/IEC \d+-\d{4}):.*$").expect("iso iec year regex"));
-    static ISO_IEC_COLON_A: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(ISO/IEC \d+[-.]\d*)\s*:\s*(\d{4})").expect("iso iec colon a regex")
-    });
-    static ISO_IEC_COLON_B: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(ISO/IEC \d+)\s*:\s*(\d{4})").expect("iso iec colon b regex")
-    });
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^(ISO/IEC \d+-\d{4}):.*$"));
+    static ISO_IEC_COLON_A: LazyLock<Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^(ISO/IEC \d+[-.]\d*)\s*:\s*(\d{4})"));
+    static ISO_IEC_COLON_B: LazyLock<Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^(ISO/IEC \d+)\s*:\s*(\d{4})"));
     static IEC_IEEE_UNDERSCORE: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^(IEC/IEEE P[\w.-]+)_D").expect("iec ieee underscore regex"));
-    static IEEE_IEEE_SPACE_D: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(IEEE/IEC P[\w.-]+)\s+D(\d)").expect("ieee iec space d regex")
-    });
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^(IEC/IEEE P[\w.-]+)_D"));
+    static IEEE_IEEE_SPACE_D: LazyLock<Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^(IEEE/IEC P[\w.-]+)\s+D(\d)"));
     static IEEE_IEEE_STAGE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(IEEE/IEC P[\w.-]+)\s+(CDV|FDIS|CD|DIS|ED\d)").expect("ieee iec stage regex")
+        crate::regex_cache::cached_regex(r"^(IEEE/IEC P[\w.-]+)\s+(CDV|FDIS|CD|DIS|ED\d)")
     });
     static ISO_SPACE_IEEE: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^ISO\s+/IEC/IEEE").expect("iso space ieee regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^ISO\s+/IEC/IEEE"));
     static ISO_SPACE_IEC: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^ISO\s+/IEC").expect("iso space iec regex"));
-    static IS0: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^IS0/").expect("IS0 regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^ISO\s+/IEC"));
+    static IS0: LazyLock<Regex> = LazyLock::new(|| crate::regex_cache::cached_regex(r"^IS0/"));
     static IEEE_DASH_P: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^IEEE-P(\d+)-(\d+)-DIS-(.*)").expect("ieee dash p regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^IEEE-P(\d+)-(\d+)-DIS-(.*)"));
     static CSA_DRAFT_NUM: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^IEEE/CSA\s+(P[\d.]+)/([\d.]+)/D(\d+)").expect("csa draft num regex")
+        crate::regex_cache::cached_regex(r"^IEEE/CSA\s+(P[\d.]+)/([\d.]+)/D(\d+)")
     });
     static APPROVED_DRAFT_P: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^IEEE\s+Approved\s+Draft\s+Std\s+(P\d)").expect("approved draft p regex")
+        crate::regex_cache::cached_regex(r"^IEEE\s+Approved\s+Draft\s+Std\s+(P\d)")
     });
     static APPROVED_DRAFT_SLASH: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(IEEE Approved Draft Std P[\w.-]+)\s+/\s*D")
-            .expect("approved draft slash regex")
+        crate::regex_cache::cached_regex(r"^(IEEE Approved Draft Std P[\w.-]+)\s+/\s*D")
     });
     static AIEE_NO_DOT: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^AIEE\s+No\.\s*(\d)").expect("aiee no dot regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^AIEE\s+No\.\s*(\d)"));
     static AIEE_NO_LOWER: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^AIEE\s+no\s").expect("aiee no lower regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^AIEE\s+no\s"));
     static AIEE_STD_NO: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^AIEE\s+Std\s+No\.\s*").expect("aiee std no regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^AIEE\s+Std\s+No\.\s*"));
     static IEEE_PSI: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^IEEE\s+PSI\s+(\d)").expect("ieee psi regex"));
-    static IEEE_IEEE_PC_UNDERSCORE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(IEEE/IEC P[\d.-]+/PC[\d.]+)_D").expect("ieee iec pc underscore regex")
-    });
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^IEEE\s+PSI\s+(\d)"));
+    static IEEE_IEEE_PC_UNDERSCORE: LazyLock<Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^(IEEE/IEC P[\d.-]+/PC[\d.]+)_D"));
     static IEC_P_IEEE_PC: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^IEC\s+(P[\d.-]+)/IEEE\s+(PC[\d.]+)_D").expect("iec p ieee pc regex")
+        crate::regex_cache::cached_regex(r"^IEC\s+(P[\d.-]+)/IEEE\s+(PC[\d.]+)_D")
     });
     static IEC_IEC_P: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^IEC/IEC\s+(P\d)").expect("iec iec p regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^IEC/IEC\s+(P\d)"));
     static NACE_IEEE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(NACE\s+SP\d+-\d+)/(IEEE\s+Std\s+\d+-\d+)$").expect("nace ieee regex")
+        crate::regex_cache::cached_regex(r"^(NACE\s+SP\d+-\d+)/(IEEE\s+Std\s+\d+-\d+)$")
     });
     static LEADING_PC: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^PC(\d)").expect("leading pc regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^PC(\d)"));
     static TWO_DIGIT_DRAFT: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^IEEE\s+(P[\d.-]+)/(\d{2}),\s+([A-Za-z]+)\s+(\d{4})$")
-            .expect("two digit draft regex")
+        crate::regex_cache::cached_regex(r"^IEEE\s+(P[\d.-]+)/(\d{2}),\s+([A-Za-z]+)\s+(\d{4})$")
     });
     static DRAFT_GLUED_MONTH: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(IEEE\s+C?\d[\d.]*/D\d+)([A-Z][a-z]+\s+\d{4})")
-            .expect("draft glued month regex")
+        crate::regex_cache::cached_regex(r"^(IEEE\s+C?\d[\d.]*/D\d+)([A-Z][a-z]+\s+\d{4})")
     });
-    static ANSI_IEEE_STD_COLON: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(ANSI/IEEE Std):\s+.*$").expect("ansi ieee std colon regex")
-    });
+    static ANSI_IEEE_STD_COLON: LazyLock<Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^(ANSI/IEEE Std):\s+.*$"));
     static IEEE_IEC_EDITION: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"(?i)^(IEEE\s+[\d.]+)\s+(IEC\s+\d+[-\d]*\s+.*edition\s+\d{4}-\d{2})$")
-            .expect("ieee iec edition regex")
+        crate::regex_cache::cached_regex(
+            r"(?i)^(IEEE\s+[\d.]+)\s+(IEC\s+\d+[-\d]*\s+.*edition\s+\d{4}-\d{2})$",
+        )
     });
     static IEEE_NO_ASA: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^IEEE\s+No\s+(\d+-\d+)\s+/\s+ASA\s+(.*)").expect("ieee no asa regex")
+        crate::regex_cache::cached_regex(r"^IEEE\s+No\s+(\d+-\d+)\s+/\s+ASA\s+(.*)")
     });
 
     let mut cleaned = replace_first(input, &PDF, "");
@@ -1116,7 +1102,7 @@ pub fn preprocess_ieee(input: &str) -> String {
 /// `Std`, or prints the ISO-style colon-year form.
 fn ieee_std_insertion(cleaned: &str) -> String {
     static COLON_YEAR: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"^[\dA-Za-z.-]+:\d{4}\b").expect("colon year regex"));
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^[\dA-Za-z.-]+:\d{4}\b"));
     let Some(rest) = cleaned.strip_prefix("IEEE ") else {
         return cleaned.to_string();
     };

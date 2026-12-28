@@ -149,10 +149,13 @@ const UPDATE_CODES: &[UpdateCode] = &[
 
 /// The update-codes table applied to a raw input (`Core::UpdateCodes.apply`).
 fn apply_update_codes(input: &str) -> String {
-    static COMMA_PREFIX: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r",\s+(Rev\.|Part\.|Vol\.|Revision|Volume|Part)").unwrap());
-    static CRPL_BAND: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"NBS CRPL-F-B").unwrap());
-    static PT_AFTER_DIGIT: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(\d)pt").unwrap());
+    static COMMA_PREFIX: LazyLock<Regex> = LazyLock::new(|| {
+        crate::regex_cache::cached_regex(r",\s+(Rev\.|Part\.|Vol\.|Revision|Volume|Part)")
+    });
+    static CRPL_BAND: LazyLock<Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"NBS CRPL-F-B"));
+    static PT_AFTER_DIGIT: LazyLock<Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(\d)pt"));
 
     let mut code = input.to_string();
     for entry in UPDATE_CODES {
@@ -307,7 +310,7 @@ macro_rules! stage_regexes {
     ($( $name:ident => $pattern:literal ),* $(,)?) => {
         $(
             static $name: LazyLock<Regex> =
-                LazyLock::new(|| Regex::new($pattern).expect(stringify!($name)));
+                LazyLock::new(|| crate::regex_cache::cached_regex($pattern));
         )*
     };
 }

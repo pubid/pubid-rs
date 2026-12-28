@@ -118,10 +118,9 @@ pub struct IeeeDraft {
 
 fn compound_re() -> &'static Regex {
     static RE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(
+        crate::regex_cache::cached_regex(
             r"=D?(PWI|NP|WD|CDV|FDIS|FCD|DIS|CD)(\d{1,2}[a-z]?)?(?:[.-](\d{1,2}[a-z]?))?(?:-(\d{4})(\d{2}))?$",
         )
-        .expect("compound draft regex")
     });
     &RE
 }
@@ -136,10 +135,9 @@ fn suffix_re() -> &'static Regex {
             .map(|month| format!("{}\\.?", regex::escape(month)))
             .collect::<Vec<_>>()
             .join("|");
-        Regex::new(&format!(
+        crate::regex_cache::cached_regex(&format!(
             r"(?:(, | )({alternation})(?: (\d{{1,2}}))?(?:, | )|, | )((?:19|20)\d{{2}}[a-z]{{0,2}})$"
         ))
-        .expect("draft suffix regex")
     });
     &RE
 }
@@ -313,7 +311,7 @@ impl IeeeDraft {
 
 fn version_verbatim_re() -> &'static Regex {
     static RE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"^(ED\d|(FDIS|FCD|CDV|DIS|CD|WD|PWI|NP))").expect("verbatim draft regex")
+        crate::regex_cache::cached_regex(r"^(ED\d|(FDIS|FCD|CDV|DIS|CD|WD|PWI|NP))")
     });
     &RE
 }
