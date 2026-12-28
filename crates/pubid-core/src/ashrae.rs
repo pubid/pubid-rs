@@ -866,10 +866,10 @@ fn mr_sanitize(value: Option<&str>) -> Option<String> {
     let run = RUN.get_or_init(|| Regex::new(r"[^a-z0-9.-]+").expect("a valid pattern"));
     static EDGE: OnceLock<Regex> = OnceLock::new();
     let edge = EDGE.get_or_init(|| Regex::new(r"^-+|-+$").expect("a valid pattern"));
-    let sanitized = edge
-        .replace_all(&run.replace_all(&value.to_lowercase(), "-").to_string(), "")
-        .to_string();
-    (!sanitized.is_empty()).then(|| sanitized)
+    let lower = value.to_lowercase();
+    let replaced = run.replace_all(&lower, "-");
+    let sanitized = edge.replace_all(&replaced, "").to_string();
+    (!sanitized.is_empty()).then_some(sanitized)
 }
 
 /// The bound hash → the builder tree (the span-wrapped capture leaves
@@ -921,7 +921,7 @@ fn drop_nulls(node: &Value) -> Value {
 }
 
 /// A wrapper capture's object body.
-fn object_of<'a>(value: &'a Value) -> Result<&'a Map<String, Value>> {
+fn object_of(value: &Value) -> Result<&Map<String, Value>> {
     value.as_object().ok_or_else(|| Error::InvalidHash {
         detail: "a supplement wrapper is not a mapping".to_string(),
     })
