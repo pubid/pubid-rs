@@ -113,6 +113,9 @@
 //! (`pubid:iec:societal-technology-trend-report`) — the two classes share
 //! no slot.
 
+use std::sync::OnceLock;
+
+use regex::Regex;
 use serde_json::Value;
 
 use crate::artifact::iec_artifact;
@@ -160,9 +163,77 @@ pub enum IecKind {
     /// (`IECEE TRF 10079-1A:2020`) or the embedded CISPR document it
     /// reports on (`IECEE TRF CISPR 11A:2008`).
     TestReportForm,
+    /// The operational-document class (`OperationalDocument`,
+    /// `pubid:iec:operational-document`): the IECEE `OD` series
+    /// (`IECEE OD 2010`).
+    OperationalDocument,
 }
 
 use IecKind::*;
+
+/// A supplement typed-stage row (the gem's `Amendment`, `Corrigendum`
+/// and `InterpretationSheet` TYPED_STAGES): the token the grammar bound
+/// (matched case-insensitively), the concrete class, the serialized
+/// stage code (`None` on the published stage, which never serializes)
+/// and the printed abbreviation (`typed_stage.abbr.first`, upper-cased
+/// at render).
+struct SupplementStage {
+    kind: IecKind,
+    code: Option<&'static str>,
+}
+
+/// Every supplement typed-stage abbreviation the grammar's
+/// `iec_typed_stages` table can bind on a supplement slot.
+const SUPPLEMENT_STAGES: &[(&str, IecKind, Option<&str>, &str)] = &[
+    ("PWI AMD", Amendment, Some("pwi_amd"), "PWI AMD"),
+    ("NP AMD", Amendment, Some("np_amd"), "NP AMD"),
+    ("ANW AMD", Amendment, Some("anw_amd"), "ANW AMD"),
+    ("WD AMD", Amendment, Some("wd_amd"), "WD AMD"),
+    ("CDAM", Amendment, Some("cdamd"), "CDAM"),
+    ("PDAM", Amendment, Some("pdam"), "PDAM"),
+    ("DAM", Amendment, Some("damd"), "DAM"),
+    ("FDAM", Amendment, Some("fdamd"), "FDAM"),
+    ("PRF AMD", Amendment, Some("fdamd"), "FDAM"),
+    ("FPDAM", Amendment, Some("fpdam"), "FPDAM"),
+    ("AMD", Amendment, None, "AMD"),
+    ("PWI COR", Corrigendum, Some("pwi_cor"), "PWI COR"),
+    ("NP COR", Corrigendum, Some("np_cor"), "NP COR"),
+    ("ANW COR", Corrigendum, Some("anw_cor"), "ANW COR"),
+    ("WDCOR", Corrigendum, Some("wdcor"), "WDCOR"),
+    ("CDCOR", Corrigendum, Some("cdcor"), "CDCOR"),
+    ("DCOR", Corrigendum, Some("dcor"), "DCOR"),
+    ("FDCOR", Corrigendum, Some("fdcor"), "FDCOR"),
+    ("PRF COR", Corrigendum, Some("fdcor"), "FDCOR"),
+    ("COR", Corrigendum, None, "COR"),
+    ("PWI ISH", InterpretationSheet, Some("pwi_ish"), "PWI ISH"),
+    ("NP ISH", InterpretationSheet, Some("np_ish"), "NP ISH"),
+    ("ANW ISH", InterpretationSheet, Some("anw_ish"), "ANW ISH"),
+    ("WD ISH", InterpretationSheet, Some("wd_ish"), "WD ISH"),
+    ("CDISH", InterpretationSheet, Some("cdish"), "CDISH"),
+    ("DISH", InterpretationSheet, Some("dish"), "DISH"),
+    ("ISH", InterpretationSheet, None, "ISH"),
+    ("FRAG", Fragment, None, "FRAG"),
+    ("FRAGC", Fragment, None, "FRAG"),
+];
+
+/// The supplement typed-stage row for a bound token.
+fn supplement_stage(token: &str) -> Option<SupplementStage> {
+    SUPPLEMENT_STAGES
+        .iter()
+        .find(|(key, ..)| key.eq_ignore_ascii_case(token))
+        .map(|(_, kind, code, _)| SupplementStage {
+            kind: *kind,
+            code: *code,
+        })
+}
+
+/// The printed abbreviation a serialized supplement stage code carries.
+fn stage_abbr(code: &str) -> Option<&'static str> {
+    SUPPLEMENT_STAGES
+        .iter()
+        .find(|(_, _, candidate, _)| *candidate == Some(code))
+        .map(|(_, _, _, abbr)| *abbr)
+}
 
 impl IecKind {
     /// The polymorphic `_type` tag (the gem's IEC_TYPE_MAP spellings).
@@ -184,6 +255,7 @@ impl IecKind {
             Fragment => "pubid:iec:fragment-identifier",
             WorkingDocument => "pubid:iec:working-document",
             TestReportForm => "pubid:iec:test-report-form",
+            OperationalDocument => "pubid:iec:operational-document",
         }
     }
 
@@ -205,6 +277,7 @@ impl IecKind {
             Fragment,
             WorkingDocument,
             TestReportForm,
+            OperationalDocument,
         ]
         .into_iter()
         .find(|kind| kind.type_tag() == tag)
@@ -229,6 +302,8 @@ impl IecKind {
             "TECHNOLOGY AND MARKET OUTLOOK PAPER" => Some(TechnologyAndMarketOutlookPaper),
             // The test report form's own head token (IECEE TRF).
             "TRF" => Some(TestReportForm),
+            // The IECEE operational-document token.
+            "OD" => Some(OperationalDocument),
             _ => None,
         }
     }
@@ -236,16 +311,7 @@ impl IecKind {
     /// The supplement token a bound `supplement_type` /
     /// `supp_type_with_stage` capture carries.
     fn from_supplement_token(token: &str) -> Option<Self> {
-        match token.to_uppercase().as_str() {
-            "AMD" => Some(Amendment),
-            "COR" => Some(Corrigendum),
-            "ISH" => Some(InterpretationSheet),
-            // The fragment supplement's own token (the flywheel gap
-            // faces): "/FRAGF: ED2" — a `FRAG` head over the fragment
-            // number.
-            "FRAG" => Some(Fragment),
-            _ => None,
-        }
+        supplement_stage(token).map(|stage| stage.kind)
     }
 
     /// A chain / attached supplement class.
@@ -269,6 +335,7 @@ impl IecKind {
             TechnologyReport => Some("Technology Report"),
             SocietalTechnologyTrendReport => Some("Trend Report"),
             TechnologyAndMarketOutlookPaper => Some("Technology and Market Outlook Paper"),
+            OperationalDocument => Some("OD"),
             _ => None,
         }
     }
@@ -329,6 +396,7 @@ impl IecKind {
             InterpretationSheet => "ish",
             Fragment => "frag",
             TestReportForm => "trf",
+            OperationalDocument => "od",
             _ => "",
         }
     }
@@ -388,6 +456,26 @@ pub struct IecDocument {
     /// flywheel gap faces) — the gem's `database` boolean, printed
     /// after the edition like its render_single prints it after a date.
     pub database: bool,
+    /// The document languages (`IECEE 02:2025-06(en)`): the gem's
+    /// `languages` collection printed after the date.
+    pub languages: Vec<IecLanguage>,
+    /// The dotted sub-number of the designation (`IEC 60038-2.3` — the
+    /// `3`, the gem's `stage_iteration`).
+    pub stage_iteration: Option<String>,
+    /// The undated reference (`IEC 60050:--`): the gem's
+    /// `Components::Date(undated: true)` — a `true` facet that
+    /// serializes as `undated` and renders/URN-s a `--` date.
+    pub undated: bool,
+}
+
+/// A document language (`Components::Language`): the parsed code and the
+/// spelling the input used (`(E)` → code `en`, original `E`).
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct IecLanguage {
+    /// The language code (`en`, `fr`).
+    pub code: String,
+    /// The spelling the input used (`E`, `en`).
+    pub original_code: String,
 }
 
 /// A chain / attached supplement: the class, the ordinal, the year and
@@ -405,6 +493,13 @@ pub struct IecSupplement {
     /// The supplement's own edition facet (`2` in `/FRAGF: ED2`, the
     /// Webstore's colon face): the gem's `FragmentIdentifier#edition`.
     pub edition: Option<String>,
+    /// The draft stage the supplement is at (`damd`, `dcor`, `dish` —
+    /// the gem's typed-stage code); `None` on the published stage,
+    /// which never serializes.
+    pub stage: Option<String>,
+    /// The supplement's dotted sub-number (`IEC 60038-2/DAM 2.3:2022`
+    /// — the `3`, the gem's `stage_iteration`).
+    pub stage_iteration: Option<String>,
 }
 
 /// The iec identifier over the scoped surface.
@@ -588,9 +683,15 @@ impl IecDocument {
     /// prepends the publisher separator).
     fn number_portion(&self) -> String {
         let mut portion = format!(" {}", self.designation());
+        if let Some(stage_iteration) = &self.stage_iteration {
+            portion.push('.');
+            portion.push_str(stage_iteration);
+        }
         if let Some(date) = &self.date {
             portion.push(':');
             portion.push_str(date);
+        } else if self.undated {
+            portion.push_str(":--");
         }
         portion
     }
@@ -726,7 +827,8 @@ impl IecIdentifier {
             });
         }
         let artifact = iec_artifact()?;
-        let bound = artifact.parse_and_bind(Self::ENTRY, input)?;
+        let normalized = normalize_input(input);
+        let bound = artifact.parse_and_bind(Self::ENTRY, &normalized)?;
         Self::build(&bound)
     }
 
@@ -749,6 +851,15 @@ impl IecIdentifier {
         {
             return build_test_report_form(bound);
         }
+        // The legacy DAM-family prefix face (the JTC1 ballot spelling):
+        // the stage token precedes the base designation (`IEC/FDAM
+        // 60038-1`, `ISO/IEC PDAM 2 10646:2012`, `ISO/IEC FPDAM
+        // 9075/1`). Decoded onto the modern identity: the designation
+        // is the base's, kept whole, and the supplement's number is the
+        // captured N, defaulting to 1 (the no-number rule).
+        if let Some(legacy_stage) = optional_at(bound, "legacy_stage") {
+            return build_legacy_supplement(bound, legacy_stage);
+        }
         reject_out_of_scope(bound)?;
         // The standalone supplement face (`IEC/PAS 62717:2011`,
         // `CISPR/TR 16-3:2003`): the artifact binds the type token and
@@ -765,6 +876,18 @@ impl IecIdentifier {
         } else {
             bound
         };
+        // The standalone supplement face (`IEC/DCOR 60038-1`,
+        // `IEC CDCor 60038-1`): a supplement stage token on the primary
+        // type slot — the designation it carries is the BASE's, kept
+        // whole, and the supplement itself is number 1 (the gem's
+        // `ensure_base` / `settle_standalone_layout` ruling).
+        if let Some(token) = optional_at(bound, "type_with_stage") {
+            if let Some(stage) = supplement_stage(token) {
+                if stage.kind != Fragment {
+                    return build_standalone_supplement(bound, stage);
+                }
+            }
+        }
         let head = build_document(bound)?;
         // The sheet face (the flywheel gap faces): the bound sheet
         // number wraps the designation, and the edition capture rides
@@ -772,12 +895,23 @@ impl IecIdentifier {
         // never the base document. A sheet face carries no chain, Vap
         // or supplement of its own.
         if let Some(sheet_number) = optional_at(bound, "sheet_number") {
-            return Ok(IecIdentifier::Sheet {
+            let sheet = IecIdentifier::Sheet {
                 sheet_number: sheet_number.to_string(),
                 sheet_year: optional_at(bound, "sheet_year").map(str::to_string),
                 edition: optional_at(bound, "edition").map(str::to_string),
                 base: Box::new(IecIdentifier::Document(head)),
-            });
+            };
+            // Sheet + supplement (`…/1:1994/COR1:1995`): the sheet wraps
+            // the base, the supplement wraps the sheet.
+            if optional_at(bound, "supp_type_with_stage").is_some() {
+                if let Some(supplement) = attached_supplement(bound)? {
+                    return Ok(IecIdentifier::Supplement {
+                        supplement,
+                        base: Box::new(sheet),
+                    });
+                }
+            }
+            return Ok(sheet);
         }
         let chain = chain_members(bound)?;
         let vap = optional_at(bound, "vap_suffix").map(deliverable_codes);
@@ -836,10 +970,9 @@ impl IecIdentifier {
         // captures wrap the first-supplement form.
         Ok(match optional_at(bound, "supp2_type_with_stage") {
             Some(token) => {
-                let kind =
-                    IecKind::from_supplement_token(token).ok_or_else(|| Error::InvalidHash {
-                        detail: format!("unsupported attached supplement token {token:?}"),
-                    })?;
+                let stage = supplement_stage(token).ok_or_else(|| Error::InvalidHash {
+                    detail: format!("unsupported attached supplement token {token:?}"),
+                })?;
                 let number = optional_at(bound, "supp2_number_with_part").ok_or(
                     Error::MissingAttribute {
                         capture: "supp2_number_with_part",
@@ -847,10 +980,13 @@ impl IecIdentifier {
                 )?;
                 IecIdentifier::Supplement {
                     supplement: IecSupplement {
-                        kind,
+                        kind: stage.kind,
                         number: number.to_string(),
                         date: optional_at(bound, "supp2_date").map(str::to_string),
                         edition: optional_at(bound, "supp2_edition").map(str::to_string),
+                        stage: stage.code.map(str::to_string),
+                        stage_iteration: optional_at(bound, "supp2_stage_iteration")
+                            .map(str::to_string),
                     },
                     base: Box::new(result),
                 }
@@ -940,7 +1076,8 @@ impl IecIdentifier {
             | WhitePaper
             | TechnologyReport
             | SocietalTechnologyTrendReport
-            | TechnologyAndMarketOutlookPaper => Ok(IecIdentifier::Document(IecDocument {
+            | TechnologyAndMarketOutlookPaper
+            | OperationalDocument => Ok(IecIdentifier::Document(IecDocument {
                 kind,
                 publisher: read("publisher").unwrap_or_else(|| "IEC".to_string()),
                 copublishers: hash
@@ -964,6 +1101,11 @@ impl IecIdentifier {
                 database: hash
                     .get("database")
                     .is_some_and(|value| value == &Value::Bool(true)),
+                languages: read_languages_hash(hash),
+                stage_iteration: read("stage_iteration"),
+                undated: hash
+                    .get("undated")
+                    .is_some_and(|value| value == &Value::Bool(true)),
             })),
             Amendment | Corrigendum | InterpretationSheet => {
                 let base = hash
@@ -980,6 +1122,8 @@ impl IecIdentifier {
                             .ok_or(Error::MissingAttribute { capture: "number" })?,
                         date: read_date(hash),
                         edition: None,
+                        stage: read("stage"),
+                        stage_iteration: read("stage_iteration"),
                     },
                     base: Box::new(base),
                 })
@@ -1008,6 +1152,8 @@ impl IecIdentifier {
                         })?,
                         date: read_date(hash),
                         edition: read("edition"),
+                        stage: None,
+                        stage_iteration: None,
                     },
                     base: Box::new(base),
                 })
@@ -1145,6 +1291,12 @@ impl IecIdentifier {
                 }
                 if let Some(edition) = &supplement.edition {
                     object.insert("edition".into(), edition.clone().into());
+                }
+                if let Some(stage) = &supplement.stage {
+                    object.insert("stage".into(), stage.clone().into());
+                }
+                if let Some(stage_iteration) = &supplement.stage_iteration {
+                    object.insert("stage_iteration".into(), stage_iteration.clone().into());
                 }
                 object.insert("base".into(), base.to_hash());
             }
@@ -1287,6 +1439,18 @@ impl IecIdentifier {
                 if document.database {
                     result.push_str(" DB");
                 }
+                if !document.languages.is_empty() {
+                    result.push('(');
+                    result.push_str(
+                        &document
+                            .languages
+                            .iter()
+                            .map(|language| language.code.clone())
+                            .collect::<Vec<_>>()
+                            .join("-"),
+                    );
+                    result.push(')');
+                }
                 result
             }
             IecIdentifier::Consolidated {
@@ -1315,8 +1479,37 @@ impl IecIdentifier {
             IecIdentifier::Supplement { supplement, base } => {
                 let mut result = base.to_human_opts(with_edition);
                 result.push('/');
-                result.push_str(supplement.kind.supplement_abbr());
+                // The corrigendum-fragment face prints "FRAGC" only for
+                // the numbered fragment of a corrigendum (the gem's
+                // `fragment_notation`): a letter-coded designation is the
+                // FRAG face its token declares.
+                let numbered_corrigendum_fragment = supplement.kind == Fragment
+                    && matches!(
+                        base.as_ref(),
+                        IecIdentifier::Supplement { supplement: inner, .. }
+                            if inner.kind == Corrigendum
+                    )
+                    && supplement
+                        .number
+                        .chars()
+                        .next()
+                        .is_some_and(|first| first.is_ascii_digit());
+                if numbered_corrigendum_fragment {
+                    result.push_str("FRAGC");
+                } else {
+                    result.push_str(supplement.abbr());
+                }
+                // The draft-stage ballot face is spaced (`/FDAM 1`,
+                // `/DCOR 1.3`); the published stage keeps the glued
+                // corpus-dominant face (`/AMD1:2011`).
+                if supplement.stage.is_some() && !supplement.number.is_empty() {
+                    result.push(' ');
+                }
                 result.push_str(&supplement.number);
+                if let Some(stage_iteration) = &supplement.stage_iteration {
+                    result.push('.');
+                    result.push_str(stage_iteration);
+                }
                 if let Some(date) = &supplement.date {
                     result.push(':');
                     result.push_str(date);
@@ -1553,19 +1746,25 @@ impl IecIdentifier {
             Some(token) => token.to_string(),
             None => document.kind.urn_type_slot().to_string(),
         };
+        let date_slot = document.date.clone().unwrap_or_else(|| {
+            // The undated reference (`IEC 60050:--`): the date slot
+            // prints the explicit `--` marker.
+            if document.undated {
+                "--".to_string()
+            } else {
+                String::new()
+            }
+        });
         let slots = [
             "urn".to_string(),
             "iec".to_string(),
             "std".to_string(),
             document.authority(),
             document.number_segment(),
-            document.date.clone().unwrap_or_default(),
+            date_slot,
             type_slot,
             self.deliverable_slot(),
-            // The language slot: the scoped surface binds no language
-            // face, so the slot stays (the positional order is the
-            // published corpus's contract).
-            String::new(),
+            self.language_slot(),
         ];
         let mut segments = slots.to_vec();
         segments.extend(self.adjunct_fields());
@@ -1949,6 +2148,9 @@ impl IecIdentifier {
                 date: None,
                 edition: None,
                 database: false,
+                languages: Vec::new(),
+                stage_iteration: None,
+                undated: false,
             },
             IecIdentifier::TestReportForm {
                 publisher,
@@ -1969,8 +2171,26 @@ impl IecIdentifier {
                     date: date.clone(),
                     edition: None,
                     database: false,
+                    languages: Vec::new(),
+                    stage_iteration: None,
+                    undated: false,
                 },
             },
+        }
+    }
+
+    /// The official-URN language slot: the document's own languages
+    /// joined `-` (the gem reads `identifier.languages` off the
+    /// top-level identifier — a wrapper states none).
+    fn language_slot(&self) -> String {
+        match self {
+            IecIdentifier::Document(document) => document
+                .languages
+                .iter()
+                .map(|language| language.code.clone())
+                .collect::<Vec<_>>()
+                .join("-"),
+            _ => String::new(),
         }
     }
 
@@ -2057,6 +2277,15 @@ impl IecIdentifier {
 }
 
 impl IecSupplement {
+    /// The printed abbreviation: the stage's own (`DAM`, `CDCOR`,
+    /// `DISH`) or the published class token (`AMD`, `COR`, `ISH`).
+    fn abbr(&self) -> &'static str {
+        if let Some(abbr) = self.stage.as_deref().and_then(stage_abbr) {
+            return abbr;
+        }
+        self.kind.supplement_abbr()
+    }
+
     /// The official-URN adjunct field group: `plus` rides when the
     /// member is a chain composition (the printed `+` relation), the
     /// attached form leaves the marker slot empty.
@@ -2066,6 +2295,12 @@ impl IecSupplement {
         if self.kind == IecKind::Fragment {
             return Vec::new();
         }
+        // The supplement's dotted sub-number rides its number slot
+        // (`amd:2.3:2022`): the scheme has no version slot.
+        let number = match &self.stage_iteration {
+            Some(iteration) => format!("{}.{iteration}", self.number),
+            None => self.number.clone(),
+        };
         vec![
             if plus {
                 "plus".to_string()
@@ -2073,7 +2308,7 @@ impl IecSupplement {
                 String::new()
             },
             self.kind.urn_adjunct_token().to_string(),
-            self.number.clone(),
+            number,
             self.date.clone().unwrap_or_default(),
         ]
     }
@@ -2105,6 +2340,8 @@ fn supplement_from_member_hash(hash: &Value) -> Result<IecSupplement> {
             .ok_or(Error::MissingAttribute { capture: "number" })?,
         date: read_date(hash),
         edition: optional_hash_str(hash, "edition").map(str::to_string),
+        stage: optional_hash_str(hash, "stage").map(str::to_string),
+        stage_iteration: optional_hash_str(hash, "stage_iteration").map(str::to_string),
     })
 }
 
@@ -2137,6 +2374,7 @@ fn insert_document(object: &mut serde_json::Map<String, Value>, document: &IecDo
         ("part", &document.part),
         ("subpart", &document.subpart),
         ("edition", &document.edition),
+        ("stage_iteration", &document.stage_iteration),
     ] {
         if let Some(value) = value {
             object.insert(field.into(), value.clone().into());
@@ -2144,6 +2382,31 @@ fn insert_document(object: &mut serde_json::Map<String, Value>, document: &IecDo
     }
     if let Some(date) = &document.date {
         insert_date(object, date);
+    }
+    // The Gem's `languages` collection: code + original_code pairs.
+    if !document.languages.is_empty() {
+        object.insert(
+            "languages".into(),
+            Value::Array(
+                document
+                    .languages
+                    .iter()
+                    .map(|language| {
+                        let mut entry = serde_json::Map::new();
+                        entry.insert("code".into(), language.code.clone().into());
+                        entry.insert(
+                            "original_code".into(),
+                            language.original_code.clone().into(),
+                        );
+                        Value::Object(entry)
+                    })
+                    .collect(),
+            ),
+        );
+    }
+    // The undated reference (`IEC 60050:--`): a boolean facet.
+    if document.undated {
+        object.insert("undated".into(), Value::Bool(true));
     }
     // The Webstore's database marker: a boolean facet (the gem's
     // `database` attribute).
@@ -2177,6 +2440,141 @@ fn read_date(hash: &Value) -> Option<String> {
     }
 }
 
+/// `Pubid::Iec::Parser.normalize_input`: the pre-parse ingestion
+/// normalizations every parse path runs — tabs to spaces (`IECEE
+/// AD-001\tED1.6`), the comma-separated edition (`IEC CAB-G01:2025-02,
+/// Ed. 2.1` → `… Ed. 2.1`), and the IEV shorthand at the head (`IEV` →
+/// `IEC 60050`).
+fn normalize_input(input: &str) -> String {
+    if !input.contains('\t') && !input.contains(',') && !input.starts_with("IEV") {
+        return input.to_string();
+    }
+    let normalized = input.replace('\t', " ");
+    static COMMA_ED: OnceLock<Regex> = OnceLock::new();
+    let normalized = COMMA_ED
+        .get_or_init(|| Regex::new(r",\s+Ed\.").expect("a valid pattern"))
+        .replace_all(&normalized, " Ed.")
+        .to_string();
+    if let Some(rest) = normalized.strip_prefix("IEV") {
+        let boundary = rest
+            .chars()
+            .next()
+            .is_none_or(|next| next.is_whitespace() || next == '-');
+        if boundary {
+            return format!("IEC 60050{rest}");
+        }
+    }
+    normalized
+}
+
+/// The legacy DAM-family prefix face: `build_supplement` over the
+/// captured stage token (the number defaults to 1), over the base
+/// document the designation names.
+fn build_legacy_supplement(bound: &Value, legacy_stage: &str) -> Result<IecIdentifier> {
+    let stage = supplement_stage(legacy_stage).ok_or_else(|| Error::InvalidHash {
+        detail: format!("unsupported legacy stage token {legacy_stage:?}"),
+    })?;
+    let supplement_number = optional_at(bound, "legacy_supplement_number").unwrap_or("1");
+    // The designation is the base's: the slash-part spelling kept number
+    // and part apart (`9075/1` → 9075 part 1), the dash one is whole.
+    let (number, part, subpart) = match optional_at(bound, "legacy_base_number_with_part") {
+        Some(number_with_part) => IecDocument::segments(number_with_part),
+        None => (
+            optional_at(bound, "legacy_base_number")
+                .ok_or(Error::MissingAttribute {
+                    capture: "legacy_base_number",
+                })?
+                .to_string(),
+            optional_at(bound, "legacy_base_part").map(str::to_string),
+            None,
+        ),
+    };
+    let document = IecDocument {
+        kind: InternationalStandard,
+        publisher: optional_at(bound, "publisher").unwrap_or("IEC").to_string(),
+        copublishers: optional_at(bound, "legacy_copublisher")
+            .map(|copublisher| vec![copublisher.to_string()])
+            .unwrap_or_default(),
+        number,
+        part,
+        subpart,
+        date: optional_at(bound, "date").map(str::to_string),
+        edition: optional_at(bound, "edition").map(str::to_string),
+        database: false,
+        languages: optional_at(bound, "languages")
+            .map(parse_languages)
+            .unwrap_or_default(),
+        stage_iteration: optional_at(bound, "stage_iteration").map(str::to_string),
+        undated: optional_at(bound, "undated_marker").is_some(),
+    };
+    Ok(IecIdentifier::Supplement {
+        supplement: IecSupplement {
+            kind: stage.kind,
+            number: supplement_number.to_string(),
+            date: None,
+            edition: None,
+            stage: stage.code.map(str::to_string),
+            stage_iteration: None,
+        },
+        base: Box::new(IecIdentifier::Document(document)),
+    })
+}
+
+/// The standalone supplement face: a supplement stage token on the
+/// primary type slot (`IEC/DCOR 60038-1`, `IEC CDCor 60038-1`). The
+/// designation-shaped layout (`60038-1`) moves whole onto the base
+/// document (publisher, copublishers, date and the dotted sub-number go
+/// with it) and the supplement keeps number 1 — the gem's `ensure_base`
+/// legacy-standalone ruling.
+fn build_standalone_supplement(bound: &Value, stage: SupplementStage) -> Result<IecIdentifier> {
+    let number_with_part =
+        optional_at(bound, "number_with_part").ok_or(Error::MissingAttribute {
+            capture: "number_with_part",
+        })?;
+    let (number, part, subpart) = IecDocument::segments(number_with_part);
+    let Some(part) = part else {
+        // A true standalone (no part: `IEC/AMD 1:2017`) carries its own
+        // number over a synthetic base — outside the scoped surface.
+        return Err(Error::InvalidHash {
+            detail: "a standalone supplement without a base designation".to_string(),
+        });
+    };
+    let document = IecDocument {
+        kind: InternationalStandard,
+        publisher: optional_at(bound, "publisher").unwrap_or("IEC").to_string(),
+        copublishers: bound
+            .get("copublishers")
+            .and_then(Value::as_array)
+            .map(|items| {
+                items
+                    .iter()
+                    .filter_map(|item| capture_in(item, "copublisher").map(str::to_string))
+                    .collect()
+            })
+            .unwrap_or_default(),
+        number,
+        part: Some(part),
+        subpart,
+        date: optional_at(bound, "date").map(str::to_string),
+        edition: None,
+        database: false,
+        languages: Vec::new(),
+        stage_iteration: optional_at(bound, "stage_iteration").map(str::to_string),
+        undated: false,
+    };
+    Ok(IecIdentifier::Supplement {
+        supplement: IecSupplement {
+            kind: stage.kind,
+            number: "1".to_string(),
+            date: None,
+            edition: None,
+            stage: stage.code.map(str::to_string),
+            stage_iteration: None,
+        },
+        base: Box::new(IecIdentifier::Document(document)),
+    })
+}
+
 /// The bound-hash reads: shapes outside the consolidated-chain scope
 /// are rejected by name, never silently dropped.
 fn reject_out_of_scope(bound: &Value) -> Result<()> {
@@ -2184,14 +2582,7 @@ fn reject_out_of_scope(bound: &Value) -> Result<()> {
     // with the flywheel gap faces (grammar #188); the working-document
     // and test-report-form classes carry their own captures
     // (`wd_*`, `wp_*`, `trf_org`); the rest stay outside.
-    const OUT_OF_SCOPE: [&str; 6] = [
-        "languages",
-        "all_parts",
-        "stage_iteration",
-        "supp_stage_iteration",
-        "fragment_number",
-        "fragment_type",
-    ];
+    const OUT_OF_SCOPE: [&str; 3] = ["all_parts", "fragment_number", "fragment_type"];
     for capture in OUT_OF_SCOPE {
         if bound.get(capture).is_some_and(|value| !value.is_null()) {
             return Err(Error::InvalidHash {
@@ -2247,7 +2638,69 @@ fn build_document(bound: &Value) -> Result<IecDocument> {
         date: optional_at(bound, "date").map(str::to_string),
         edition: None,
         database: optional_at(bound, "database").is_some(),
+        languages: optional_at(bound, "languages")
+            .map(parse_languages)
+            .unwrap_or_default(),
+        stage_iteration: optional_at(bound, "stage_iteration").map(str::to_string),
+        // The undated reference (`IEC 60050:--`): the marker capture
+        // says the date is the explicitly-undated one.
+        undated: optional_at(bound, "undated_marker").is_some(),
     })
+}
+
+/// `Builder::Base#parse_languages`: the bound `languages` capture (the
+/// house style joins codes with `-`, the ISO one with `,`) splits on
+/// `/` and `,` into `Components::Language` pairs; a single-letter code
+/// maps through the gem's `LANG_CHAR_MAP`.
+fn parse_languages(value: &str) -> Vec<IecLanguage> {
+    value
+        .replace('/', ",")
+        .split(',')
+        .map(|lang| {
+            let lang = lang.trim();
+            let original = lang.to_string();
+            let code = if lang.chars().count() == 1 {
+                match lang {
+                    "R" => "ru",
+                    "F" => "fr",
+                    "E" => "en",
+                    "A" => "ar",
+                    "S" => "es",
+                    "D" => "de",
+                    _ => lang,
+                }
+            } else {
+                lang
+            };
+            IecLanguage {
+                code: code.to_string(),
+                original_code: original,
+            }
+        })
+        .collect()
+}
+
+/// The `languages` array off a canonical hash (`from_hash` side).
+fn read_languages_hash(hash: &Value) -> Vec<IecLanguage> {
+    hash.get("languages")
+        .and_then(Value::as_array)
+        .map(|items| {
+            items
+                .iter()
+                .filter_map(|item| {
+                    let code = item.get("code").and_then(Value::as_str)?;
+                    let original = item
+                        .get("original_code")
+                        .and_then(Value::as_str)
+                        .unwrap_or(code);
+                    Some(IecLanguage {
+                        code: code.to_string(),
+                        original_code: original.to_string(),
+                    })
+                })
+                .collect()
+        })
+        .unwrap_or_default()
 }
 
 /// The working-document class off the bound captures
@@ -2333,6 +2786,9 @@ fn build_test_report_form(bound: &Value) -> Result<IecIdentifier> {
             date: None,
             edition: None,
             database: false,
+            languages: Vec::new(),
+            stage_iteration: None,
+            undated: false,
         };
         return Ok(IecIdentifier::TestReportForm {
             publisher,
@@ -2405,13 +2861,14 @@ fn chain_members(bound: &Value) -> Result<Vec<IecSupplement>> {
         return Ok(members);
     };
     for item in items {
-        let kind = optional_at(item, "supplement_type")
-            .and_then(IecKind::from_supplement_token)
+        let token = optional_at(item, "supplement_type").unwrap_or("");
+        // The consolidated tail prints the type in full (`+AMD1:2009`) or
+        // abbreviated (`+A1:2009`, the webstore's spelling): both build an
+        // Amendment (pubid#933).
+        let kind = IecKind::from_supplement_token(token)
+            .or_else(|| token.eq_ignore_ascii_case("A").then_some(Amendment))
             .ok_or_else(|| Error::InvalidHash {
-                detail: format!(
-                    "unsupported consolidated supplement token {:?}",
-                    optional_at(item, "supplement_type").unwrap_or("")
-                ),
+                detail: format!("unsupported consolidated supplement token {token:?}"),
             })?;
         members.push(IecSupplement {
             kind,
@@ -2422,6 +2879,8 @@ fn chain_members(bound: &Value) -> Result<Vec<IecSupplement>> {
                 })?,
             date: optional_at(item, "supplement_year").map(str::to_string),
             edition: None,
+            stage: None,
+            stage_iteration: None,
         });
     }
     Ok(members)
@@ -2433,11 +2892,11 @@ fn attached_supplement(bound: &Value) -> Result<Option<IecSupplement>> {
     let Some(token) = optional_at(bound, "supp_type_with_stage") else {
         return Ok(None);
     };
-    let kind = IecKind::from_supplement_token(token).ok_or_else(|| Error::InvalidHash {
+    let stage = supplement_stage(token).ok_or_else(|| Error::InvalidHash {
         detail: format!("unsupported attached supplement token {token:?}"),
     })?;
     Ok(Some(IecSupplement {
-        kind,
+        kind: stage.kind,
         number: optional_at(bound, "supp_number_with_part")
             .map(str::to_string)
             .ok_or(Error::MissingAttribute {
@@ -2445,6 +2904,8 @@ fn attached_supplement(bound: &Value) -> Result<Option<IecSupplement>> {
             })?,
         date: optional_at(bound, "supp_date").map(str::to_string),
         edition: optional_at(bound, "supp_edition").map(str::to_string),
+        stage: stage.code.map(str::to_string),
+        stage_iteration: optional_at(bound, "supp_stage_iteration").map(str::to_string),
     }))
 }
 
@@ -2591,6 +3052,9 @@ mod tests {
                 date: Some("2005".to_string()),
                 edition: None,
                 database: false,
+                languages: Vec::new(),
+                stage_iteration: None,
+                undated: false,
             })),
             supplements: vec![
                 IecSupplement {
@@ -2598,12 +3062,16 @@ mod tests {
                     number: "1".to_string(),
                     date: Some("2012".to_string()),
                     edition: None,
+                    stage: None,
+                    stage_iteration: None,
                 },
                 IecSupplement {
                     kind: IecKind::Corrigendum,
                     number: "1".to_string(),
                     date: Some("2012".to_string()),
                     edition: None,
+                    stage: None,
+                    stage_iteration: None,
                 },
             ],
             // The hand-built chain states no edges and still equals
@@ -3418,5 +3886,312 @@ mod tests {
         }
         let id = IecIdentifier::parse("IEC//IEEE// 63195-2 ED2").expect("parse");
         assert_eq!(id.to_urn(), "urn:iec:std:iec-ieee:63195-2:::ed-2:");
+    }
+
+    // --- the draft-supplement and facet faces (the 0.1.3 benchmark
+    // residual: the JTC1 ballot prefixes, the slash stage spellings, the
+    // consolidated `+A1` shorthand, the language / stage-iteration /
+    // undated facets and the sheet-plus-corrigendum composition) ---------
+
+    /// The benchmark rows the 0.1.3 engine rejected or rendered off the
+    /// gem: input, canonical render, official URN.
+    const DRAFT_SUPPLEMENT_ROWS: [(&str, &str, &str); 38] = [
+        (
+            "ISO/IEC PDAM 2 10646:2012",
+            "ISO/IEC 10646:2012/PDAM 2",
+            "urn:iec:std:iso-iec:10646:2012:::::amd:2:",
+        ),
+        (
+            "ISO/IEC PDAM 12207",
+            "ISO/IEC 12207/PDAM 1",
+            "urn:iec:std:iso-iec:12207::::::amd:1:",
+        ),
+        (
+            "ISO/IEC FDAM 1 14496-12:2004",
+            "ISO/IEC 14496-12:2004/FDAM 1",
+            "urn:iec:std:iso-iec:14496-12:2004:::::amd:1:",
+        ),
+        (
+            "ISO/IEC FPDAM 9075/1",
+            "ISO/IEC 9075-1/FPDAM 1",
+            "urn:iec:std:iso-iec:9075-1::::::amd:1:",
+        ),
+        (
+            "IEC/FDAM 60038-1-2:2020",
+            "IEC 60038-1-2:2020/FDAM 1",
+            "urn:iec:std:iec:60038-1-2:2020:::::amd:1:",
+        ),
+        (
+            "IEC/FDAM 60038-2.3",
+            "IEC 60038-2.3/FDAM 1",
+            "urn:iec:std:iec:60038-2::::::amd:1:",
+        ),
+        (
+            "IEC FDAM 60038-1",
+            "IEC 60038-1/FDAM 1",
+            "urn:iec:std:iec:60038-1::::::amd:1:",
+        ),
+        (
+            "IEC DAM 60038-1",
+            "IEC 60038-1/DAM 1",
+            "urn:iec:std:iec:60038-1::::::amd:1:",
+        ),
+        (
+            "IEC CDCor 60038-1",
+            "IEC 60038-1/CDCOR 1",
+            "urn:iec:std:iec:60038-1::::::cor:1:",
+        ),
+        (
+            "IEC DCOR 60038-1:2019",
+            "IEC 60038-1:2019/DCOR 1",
+            "urn:iec:std:iec:60038-1:2019:::::cor:1:",
+        ),
+        (
+            "IEC FDCOR 60038-1",
+            "IEC 60038-1/FDCOR 1",
+            "urn:iec:std:iec:60038-1::::::cor:1:",
+        ),
+        (
+            "IEC/DCOR 60038-1",
+            "IEC 60038-1/DCOR 1",
+            "urn:iec:std:iec:60038-1::::::cor:1:",
+        ),
+        (
+            "IEC FDAM 60038",
+            "IEC 60038/FDAM 1",
+            "urn:iec:std:iec:60038::::::amd:1:",
+        ),
+        (
+            "ISO/IEC 10646:2012/PDAM 2",
+            "ISO/IEC 10646:2012/PDAM 2",
+            "urn:iec:std:iso-iec:10646:2012:::::amd:2:",
+        ),
+        (
+            "ISO/IEC 12207/PDAM 1",
+            "ISO/IEC 12207/PDAM 1",
+            "urn:iec:std:iso-iec:12207::::::amd:1:",
+        ),
+        (
+            "ISO/IEC 14496-12:2004/FDAM 1",
+            "ISO/IEC 14496-12:2004/FDAM 1",
+            "urn:iec:std:iso-iec:14496-12:2004:::::amd:1:",
+        ),
+        (
+            "ISO/IEC 9075-1/FPDAM 1",
+            "ISO/IEC 9075-1/FPDAM 1",
+            "urn:iec:std:iso-iec:9075-1::::::amd:1:",
+        ),
+        (
+            "IEC 60038-1-2:2020/FDAM 1",
+            "IEC 60038-1-2:2020/FDAM 1",
+            "urn:iec:std:iec:60038-1-2:2020:::::amd:1:",
+        ),
+        (
+            "IEC 60038-1/DAM 1",
+            "IEC 60038-1/DAM 1",
+            "urn:iec:std:iec:60038-1::::::amd:1:",
+        ),
+        (
+            "IEC 60038-1/FDAM 1",
+            "IEC 60038-1/FDAM 1",
+            "urn:iec:std:iec:60038-1::::::amd:1:",
+        ),
+        (
+            "IEC 60038-1:2019/FDAM 1",
+            "IEC 60038-1:2019/FDAM 1",
+            "urn:iec:std:iec:60038-1:2019:::::amd:1:",
+        ),
+        (
+            "IEC 60038-2/DAM 2.3:2022",
+            "IEC 60038-2/DAM 2.3:2022",
+            "urn:iec:std:iec:60038-2::::::amd:2.3:2022",
+        ),
+        (
+            "IEC 60038-2.3/FDAM 1",
+            "IEC 60038-2.3/FDAM 1",
+            "urn:iec:std:iec:60038-2::::::amd:1:",
+        ),
+        (
+            "IEC 60038/FDAM 1",
+            "IEC 60038/FDAM 1",
+            "urn:iec:std:iec:60038::::::amd:1:",
+        ),
+        (
+            "IEC 60038-1/DCOR 1",
+            "IEC 60038-1/DCOR 1",
+            "urn:iec:std:iec:60038-1::::::cor:1:",
+        ),
+        (
+            "IEC 60038-1/CDCOR 1",
+            "IEC 60038-1/CDCOR 1",
+            "urn:iec:std:iec:60038-1::::::cor:1:",
+        ),
+        (
+            "IEC 60038-1:2019/DCOR 1",
+            "IEC 60038-1:2019/DCOR 1",
+            "urn:iec:std:iec:60038-1:2019:::::cor:1:",
+        ),
+        (
+            "IEC 60038-1/FDCOR 1",
+            "IEC 60038-1/FDCOR 1",
+            "urn:iec:std:iec:60038-1::::::cor:1:",
+        ),
+        (
+            "IEC 60038-2/DCOR 1.3",
+            "IEC 60038-2/DCOR 1.3",
+            "urn:iec:std:iec:60038-2::::::cor:1.3:",
+        ),
+        (
+            "CISPR 10:2009+A1:2010",
+            "CISPR 10:2009+AMD1:2010",
+            "urn:iec:std:cispr:10:2009::::plus:amd:1:2010",
+        ),
+        (
+            "IEC 61000-4-2:2004+A1:2009",
+            "IEC 61000-4-2:2004+AMD1:2009",
+            "urn:iec:std:iec:61000-4-2:2004::::plus:amd:1:2009",
+        ),
+        (
+            "CISPR 14-1:2020+A1:2021",
+            "CISPR 14-1:2020+AMD1:2021",
+            "urn:iec:std:cispr:14-1:2020::::plus:amd:1:2021",
+        ),
+        (
+            "ISO/IEC 19772:2009/DAM 1:2019(E)",
+            "ISO/IEC 19772:2009(en)/DAM 1:2019",
+            "urn:iec:std:iso-iec:19772:2009:::::amd:1:2019",
+        ),
+        (
+            "ISO/IEC 19772:2009(en)/DAM 1:2019",
+            "ISO/IEC 19772:2009(en)/DAM 1:2019",
+            "urn:iec:std:iso-iec:19772:2009:::::amd:1:2019",
+        ),
+        (
+            "IEC 60050-802/COR1/FRAGC1 ED1",
+            "IEC 60050-802/COR1/FRAGC1 ED1",
+            "urn:iec:std:iec:60050-802:::ed-1:::cor:1:",
+        ),
+        (
+            "IEC Guide 115\tED3",
+            "IEC GUIDE 115 ED3",
+            "urn:iec:std:iec:115::guide:ed-3:",
+        ),
+        (
+            "IECEE 01-S:2025-03, Ed. 5.1",
+            "IECEE 01-S:2025-03 ED5.1",
+            "urn:iec:std:iecee:01-s:2025-03::ed-5.1:",
+        ),
+        (
+            "IEC 60695-2-1/1:1994/COR1:1995",
+            "IEC 60695-2-1/1:1994/COR1:1995",
+            "urn:iec:std:iec:60695-2-1::::::cor:1:1995",
+        ),
+    ];
+
+    #[test]
+    fn the_draft_supplement_faces_match_the_gem() {
+        for (input, human, urn) in DRAFT_SUPPLEMENT_ROWS {
+            let id = IecIdentifier::parse(input).unwrap_or_else(|e| panic!("{input}: {e}"));
+            assert_eq!(id.to_human(), human, "render of {input}");
+            assert_eq!(id.to_urn(), urn, "urn of {input}");
+            // The render is a fixed point and round-trips through the
+            // canonical hash.
+            let reparsed = IecIdentifier::parse(human)
+                .unwrap_or_else(|e| panic!("{input}: the render {human:?} does not re-parse: {e}"));
+            assert_eq!(reparsed, id, "{input}: the render does not re-parse");
+            let rebuilt = IecIdentifier::from_hash(&id.to_hash())
+                .unwrap_or_else(|e| panic!("{input}: from_hash: {e}"));
+            assert_eq!(rebuilt, id, "{input}: from_hash(to_hash) != parse");
+        }
+    }
+
+    #[test]
+    fn the_draft_stage_facets_carry_their_typed_slots() {
+        // The draft stage rides the supplement's `stage` slot and the
+        // dotted sub-number its `stage_iteration`.
+        let dam = IecIdentifier::parse("IEC 60038-2/DAM 2.3:2022").expect("parse");
+        assert_eq!(
+            dam.to_hash(),
+            serde_json::json!({
+                "_type": "pubid:iec:amendment",
+                "number": "2",
+                "year": "2022",
+                "stage": "damd",
+                "stage_iteration": "3",
+                "base": {
+                    "_type": "pubid:iec:international-standard",
+                    "number": "60038",
+                    "part": "2",
+                },
+            })
+        );
+        // The ballot prefix carries its number in front of the base
+        // designation; the base keeps the publisher group.
+        let pdam = IecIdentifier::parse("ISO/IEC PDAM 2 10646:2012").expect("parse");
+        assert_eq!(
+            pdam.to_hash(),
+            serde_json::json!({
+                "_type": "pubid:iec:amendment",
+                "publisher": "ISO",
+                "copublishers": ["IEC"],
+                "number": "2",
+                "stage": "pdam",
+                "base": {
+                    "_type": "pubid:iec:international-standard",
+                    "publisher": "ISO",
+                    "copublishers": ["IEC"],
+                    "number": "10646",
+                    "year": "2012",
+                },
+            })
+        );
+        // The language facet renders the code (the parenthesized
+        // spelling normalizes to it) and hashes both spellings.
+        let language = IecIdentifier::parse("ISO/IEC 19772:2009/DAM 1:2019(E)").expect("parse");
+        assert_eq!(language.to_human(), "ISO/IEC 19772:2009(en)/DAM 1:2019");
+        assert_eq!(
+            language.to_hash()["base"]["languages"],
+            serde_json::json!([{ "code": "en", "original_code": "en" }])
+        );
+        // The comma-separated edition and the tabbed separator normalize
+        // before the grammar runs.
+        let comma = IecIdentifier::parse("IECEE 01-S:2025-03, Ed. 5.1").expect("parse");
+        assert_eq!(comma.to_human(), "IECEE 01-S:2025-03 ED5.1");
+        assert_eq!(
+            comma.to_hash(),
+            serde_json::json!({
+                "_type": "pubid:iec:international-standard",
+                "publisher": "IECEE",
+                "number": "01",
+                "part": "S",
+                "year": "2025",
+                "month": "03",
+                "edition": "5.1",
+            })
+        );
+        let tab = IecIdentifier::parse("IEC Guide 115\tED3").expect("parse");
+        assert_eq!(tab.to_human(), "IEC GUIDE 115 ED3");
+        assert_eq!(
+            tab.to_hash(),
+            serde_json::json!({
+                "_type": "pubid:iec:guide",
+                "number": "115",
+                "edition": "3",
+            })
+        );
+        // The undated reference (the em-dash alias included).
+        for input in ["IEC 60050:--", "IEC 60050:\u{2014}"] {
+            let undated = IecIdentifier::parse(input).expect("parse");
+            assert_eq!(undated.to_human(), "IEC 60050:--");
+            assert_eq!(undated.to_urn(), "urn:iec:std:iec:60050:--:::");
+            assert_eq!(
+                undated.to_hash(),
+                serde_json::json!({
+                    "_type": "pubid:iec:international-standard",
+                    "number": "60050",
+                    "undated": true,
+                })
+            );
+        }
     }
 }
