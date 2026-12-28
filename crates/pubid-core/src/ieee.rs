@@ -161,7 +161,7 @@ fn parse_aiee_direct(input: &str) -> IeeeResult<IeeeIdentifier> {
     let artifact = ieee_artifact().map_err(IeeeFailure::Failed)?;
     let bound = artifact
         .parse_and_bind(AIEE_ENTRY, input)
-        .map_err(|error| IeeeFailure::Failed(crate::error::Error::Parse(error)))?;
+        .map_err(|error| IeeeFailure::Failed(crate::error::Error::Parse(Box::new(error))))?;
     let tree = artifact_to_tree(&bound);
     let builder = IeeeBuilder {
         original_input: input.to_string(),
@@ -174,7 +174,7 @@ fn parse_source(cleaned: &str) -> IeeeResult<builder::Tree> {
     let artifact = ieee_artifact().map_err(IeeeFailure::Failed)?;
     let bound = artifact
         .parse_and_bind(ENTRY, cleaned)
-        .map_err(|error| IeeeFailure::Failed(crate::error::Error::Parse(error)))?;
+        .map_err(|error| IeeeFailure::Failed(crate::error::Error::Parse(Box::new(error))))?;
     Ok(artifact_to_tree(&bound))
 }
 

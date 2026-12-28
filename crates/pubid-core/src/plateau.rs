@@ -111,9 +111,9 @@ impl PlateauIdentifier {
             // Without a strip the input must parse by itself; a volume
             // tail that masked a real parse failure re-raises here.
             Err(err) if volume.is_some() => {
-                return Err(Error::Parse(err));
+                return Err(Error::Parse(Box::new(err)));
             }
-            Err(err) => return Err(Error::Parse(err)),
+            Err(err) => return Err(Error::Parse(Box::new(err))),
         };
 
         let kind = match optional_at(&bound, "type") {

@@ -78,7 +78,7 @@ impl EcmaIdentifier {
             Ok(bound) => bound,
             Err(err) => match normalize_edition(input) {
                 Some(normalized) => artifact.parse_and_bind(Self::ENTRY, &normalized)?,
-                None => return Err(crate::error::Error::Parse(err)),
+                None => return Err(crate::error::Error::Parse(Box::new(err))),
             },
         };
 
