@@ -82,7 +82,7 @@ pub(crate) fn re(pattern: &'static str) -> &'static regex::Regex {
         return compiled;
     }
     let compiled: &'static regex::Regex =
-        Box::leak(Box::new(regex::Regex::new(pattern).expect(pattern)));
+        Box::leak(Box::new(crate::regex_cache::cached_regex(pattern)));
     guard.insert(pattern, compiled);
     compiled
 }

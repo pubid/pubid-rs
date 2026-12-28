@@ -1397,14 +1397,12 @@ use std::sync::OnceLock;
 
 fn language_year_re() -> &'static regex::Regex {
     static RE: OnceLock<regex::Regex> = OnceLock::new();
-    RE.get_or_init(|| {
-        regex::Regex::new(r"/(E|F|G|DE|ES|CN|RU|FR)(\d{4})").expect("language-year pattern")
-    })
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"/(E|F|G|DE|ES|CN|RU|FR)(\d{4})"))
 }
 
 fn spaces_re() -> &'static regex::Regex {
     static RE: OnceLock<regex::Regex> = OnceLock::new();
-    RE.get_or_init(|| regex::Regex::new(r"\s+").expect("spaces pattern"))
+    RE.get_or_init(|| crate::regex_cache::cached_regex(r"\s+"))
 }
 
 #[cfg(test)]

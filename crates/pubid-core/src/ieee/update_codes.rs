@@ -197,7 +197,7 @@ fn compiled_patterns() -> &'static Vec<Regex> {
     static PATTERNS: LazyLock<Vec<Regex>> = LazyLock::new(|| {
         PATTERN_CODES
             .iter()
-            .map(|(pattern, _)| Regex::new(pattern).expect("a valid update-codes pattern"))
+            .map(|(pattern, _)| crate::regex_cache::cached_regex(pattern))
             .collect()
     });
     &PATTERNS

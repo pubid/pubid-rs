@@ -2452,7 +2452,7 @@ fn normalize_input(input: &str) -> String {
     let normalized = input.replace('\t', " ");
     static COMMA_ED: OnceLock<Regex> = OnceLock::new();
     let normalized = COMMA_ED
-        .get_or_init(|| Regex::new(r",\s+Ed\.").expect("a valid pattern"))
+        .get_or_init(|| crate::regex_cache::cached_regex(r",\s+Ed\."))
         .replace_all(&normalized, " Ed.")
         .to_string();
     if let Some(rest) = normalized.strip_prefix("IEV") {

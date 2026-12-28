@@ -245,12 +245,10 @@ impl AshraeIdentifier {
             }
         }
         cleaned = collapse_whitespace(&cleaned);
-        cleaned = Regex::new(r"\(RA\s+(\d{4})\)")
-            .expect("a valid pattern")
+        cleaned = crate::regex_cache::cached_regex(r"\(RA\s+(\d{4})\)")
             .replace_all(&cleaned, "(RA $1)")
             .to_string();
-        cleaned = Regex::new(r"RA\s+(\d{4})")
-            .expect("a valid pattern")
+        cleaned = crate::regex_cache::cached_regex(r"RA\s+(\d{4})")
             .replace_all(&cleaned, "RA $1")
             .to_string();
         if cleaned.ends_with(',') || cleaned.ends_with('.') {
@@ -262,22 +260,17 @@ impl AshraeIdentifier {
         if open > close {
             cleaned.push_str(&")".repeat(open - close));
         }
-        cleaned = Regex::new(r"-\s+")
-            .expect("a valid pattern")
+        cleaned = crate::regex_cache::cached_regex(r"-\s+")
             .replace_all(&cleaned, "-")
             .to_string();
         cleaned = collapse_whitespace(&cleaned);
 
-        if Regex::new(r"\bAddenda\s+")
-            .expect("a valid pattern")
-            .is_match(&cleaned)
-            || Regex::new(r"\bAddendum\s+")
-                .expect("a valid pattern")
-                .is_match(&cleaned)
+        if crate::regex_cache::cached_regex(r"\bAddenda\s+").is_match(&cleaned)
+            || crate::regex_cache::cached_regex(r"\bAddendum\s+").is_match(&cleaned)
         {
             // The code list ends at the first `to` / `for` / `(` boundary;
             // only the portion before it holds the `, and` separators.
-            let boundary = Regex::new(r"\s+(?:to|for|\()").expect("a valid pattern");
+            let boundary = crate::regex_cache::cached_regex(r"\s+(?:to|for|\()");
             cleaned = match boundary.find(&cleaned) {
                 Some(found) => {
                     let (before, after) = cleaned.split_at(found.start());
@@ -286,8 +279,7 @@ impl AshraeIdentifier {
                 None => fold_and_separators(&cleaned),
             };
             // "Addendum a, b" names several addenda: the plural word.
-            cleaned = Regex::new(r"(?i)\bAddendum\s+([a-z]+)\s*,\s*")
-                .expect("a valid pattern")
+            cleaned = crate::regex_cache::cached_regex(r"(?i)\bAddendum\s+([a-z]+)\s*,\s*")
                 .replace_all(&cleaned, "Addenda $1, ")
                 .to_string();
         }
@@ -863,9 +855,9 @@ fn mr_sanitize(value: Option<&str>) -> Option<String> {
         return None;
     }
     static RUN: OnceLock<Regex> = OnceLock::new();
-    let run = RUN.get_or_init(|| Regex::new(r"[^a-z0-9.-]+").expect("a valid pattern"));
+    let run = RUN.get_or_init(|| crate::regex_cache::cached_regex(r"[^a-z0-9.-]+"));
     static EDGE: OnceLock<Regex> = OnceLock::new();
-    let edge = EDGE.get_or_init(|| Regex::new(r"^-+|-+$").expect("a valid pattern"));
+    let edge = EDGE.get_or_init(|| crate::regex_cache::cached_regex(r"^-+|-+$"));
     let lower = value.to_lowercase();
     let replaced = run.replace_all(&lower, "-");
     let sanitized = edge.replace_all(&replaced, "").to_string();
@@ -1006,7 +998,7 @@ fn pad2(value: &str) -> String {
 /// Whitespace runs collapse to one space.
 fn collapse_whitespace(input: &str) -> String {
     static RUN: OnceLock<Regex> = OnceLock::new();
-    RUN.get_or_init(|| Regex::new(r"\s+").expect("a valid pattern"))
+    RUN.get_or_init(|| crate::regex_cache::cached_regex(r"\s+"))
         .replace_all(input, " ")
         .to_string()
 }
@@ -1017,10 +1009,10 @@ fn fold_and_separators(input: &str) -> String {
     static COMMA_AND: OnceLock<Regex> = OnceLock::new();
     static AND: OnceLock<Regex> = OnceLock::new();
     let folded = COMMA_AND
-        .get_or_init(|| Regex::new(r"(?i),\s+and\s+").expect("a valid pattern"))
+        .get_or_init(|| crate::regex_cache::cached_regex(r"(?i),\s+and\s+"))
         .replace_all(input, ", ")
         .to_string();
-    AND.get_or_init(|| Regex::new(r"(?i)\s+and\s+").expect("a valid pattern"))
+    AND.get_or_init(|| crate::regex_cache::cached_regex(r"(?i)\s+and\s+"))
         .replace_all(&folded, ", ")
         .to_string()
 }

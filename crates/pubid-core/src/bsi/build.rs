@@ -115,7 +115,7 @@ pub(super) fn preparse(input: &str) -> String {
     );
     static SPACE_SEPARATED_YEAR: OnceLock<Regex> = OnceLock::new();
     let space_year = SPACE_SEPARATED_YEAR
-        .get_or_init(|| Regex::new(r"\A(BS\s+[0-9]+)\s+([0-9]{4})\z").expect("pattern"));
+        .get_or_init(|| crate::regex_cache::cached_regex(r"\A(BS\s+[0-9]+)\s+([0-9]{4})\z"));
     string = space_year.replace(&string, "${1}:${2}").into_owned();
     fold_adopted_chain(&string)
 }
@@ -135,11 +135,11 @@ fn fold_adopted_chain(input: &str) -> String {
     static FOLDS: OnceLock<[Regex; 5]> = OnceLock::new();
     let folds = FOLDS.get_or_init(|| {
         [
-            Regex::new(r"\AISO\s+IEC\s+IEEE\b").expect("pattern"),
-            Regex::new(r"\AISO/IEC\s+IEEE\b").expect("pattern"),
-            Regex::new(r"\AISO\s+IEC\b").expect("pattern"),
-            Regex::new(r"\AEN\s+IEC\s+IEEE\b").expect("pattern"),
-            Regex::new(r"\AEN\s+ISP\b").expect("pattern"),
+            crate::regex_cache::cached_regex(r"\AISO\s+IEC\s+IEEE\b"),
+            crate::regex_cache::cached_regex(r"\AISO/IEC\s+IEEE\b"),
+            crate::regex_cache::cached_regex(r"\AISO\s+IEC\b"),
+            crate::regex_cache::cached_regex(r"\AEN\s+IEC\s+IEEE\b"),
+            crate::regex_cache::cached_regex(r"\AEN\s+ISP\b"),
         ]
     });
     let replacements = [
@@ -1659,12 +1659,12 @@ fn build_adopted_identifier(data: &mut Tree, original: &mut Tree) -> Result<Opti
         && !data.contains_key("stage");
 
     // Extract Expert Commentary suffixes (case-insensitive).
-    let re_ec_end = Regex::new(r"(?i)expert commentary$").expect("pattern");
-    let re_excomm_paren_end = Regex::new(r"(?i)excomm \($").expect("pattern");
-    let re_excomm_paren = Regex::new(r"(?i)excomm \(").expect("pattern");
-    let re_excomm_topic = Regex::new(r"(?i)excomm\s*\(([^)]+)\)").expect("pattern");
-    let re_excomm_paren_strip = Regex::new(r"(?i)excomm\s*\(.*\)$").expect("pattern");
-    let re_excomm_end = Regex::new(r"(?i)excomm\s*$").expect("pattern");
+    let re_ec_end = crate::regex_cache::cached_regex(r"(?i)expert commentary$");
+    let re_excomm_paren_end = crate::regex_cache::cached_regex(r"(?i)excomm \($");
+    let re_excomm_paren = crate::regex_cache::cached_regex(r"(?i)excomm \(");
+    let re_excomm_topic = crate::regex_cache::cached_regex(r"(?i)excomm\s*\(([^)]+)\)");
+    let re_excomm_paren_strip = crate::regex_cache::cached_regex(r"(?i)excomm\s*\(.*\)$");
+    let re_excomm_end = crate::regex_cache::cached_regex(r"(?i)excomm\s*$");
 
     let set_ex_comm = |topic: Option<String>, data: &mut Tree, original: &mut Tree| {
         if topic.is_none() {
@@ -1731,11 +1731,12 @@ fn build_adopted_identifier(data: &mut Tree, original: &mut Tree) -> Result<Opti
     }
 
     // Extract translation suffixes.
-    let re_paren = Regex::new(r"\s*\(([A-Za-z]+)(?:\s+(Translation|version))?\)\s*$").expect("p");
+    let re_paren =
+        crate::regex_cache::cached_regex(r"\s*\(([A-Za-z]+)(?:\s+(Translation|version))?\)\s*$");
     let re_paren_strip =
-        Regex::new(r"\s*\([A-Za-z]+(?:\s+(?:Translation|version))?\)\s*$").expect("p");
+        crate::regex_cache::cached_regex(r"\s*\([A-Za-z]+(?:\s+(?:Translation|version))?\)\s*$");
     let re_upper =
-        Regex::new(r"\s+(SPANISH|FRENCH|GERMAN|ITALIAN)\s+TRANSLATION\s*$").expect("pattern");
+        crate::regex_cache::cached_regex(r"\s+(SPANISH|FRENCH|GERMAN|ITALIAN)\s+TRANSLATION\s*$");
     if let Some(caps) = re_paren.captures(&adopted_str_val) {
         if let Some(lang) = caps.get(1) {
             data.insert(
@@ -1765,7 +1766,7 @@ fn build_adopted_identifier(data: &mut Tree, original: &mut Tree) -> Result<Opti
     }
 
     // Extract edition (only when NOT bare).
-    let re_edition = Regex::new(r"\s+ED(\d+)\s*$").expect("pattern");
+    let re_edition = crate::regex_cache::cached_regex(r"\s+ED(\d+)\s*$");
     let extracted_edition = if is_bare {
         None
     } else if let Some(caps) = re_edition.captures(&adopted_str_val) {
@@ -1778,8 +1779,8 @@ fn build_adopted_identifier(data: &mut Tree, original: &mut Tree) -> Result<Opti
     let final_edition = text(data, "edition").or(extracted_edition);
 
     // Extract reaffirmation "(R2004)" / "(R03)".
-    let re_reaffirm = Regex::new(r"\s+\(R(\d{2}|\d{4})\)\s*$").expect("pattern");
-    let re_reaffirm_strip = Regex::new(r"\s+\(R(?:\d{2}|\d{4})\)\s*$").expect("pattern");
+    let re_reaffirm = crate::regex_cache::cached_regex(r"\s+\(R(\d{2}|\d{4})\)\s*$");
+    let re_reaffirm_strip = crate::regex_cache::cached_regex(r"\s+\(R(?:\d{2}|\d{4})\)\s*$");
     if let Some(caps) = re_reaffirm.captures(&adopted_str_val) {
         if let Some(digits) = caps.get(1) {
             data.insert(
@@ -1793,10 +1794,9 @@ fn build_adopted_identifier(data: &mut Tree, original: &mut Tree) -> Result<Opti
     // pubid#912 — the BSI printing variants of the adopted body: the
     // month-name date, the space-separated parent chain, the parenthesised
     // IEC part, the ISP profile series without its ISO/IEC parent.
-    let re_month = Regex::new(
+    let re_month = crate::regex_cache::cached_regex(
         r":(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{4})\b",
-    )
-    .expect("pattern");
+    );
     const MONTHS: [&str; 12] = [
         "January",
         "February",
@@ -1822,28 +1822,28 @@ fn build_adopted_identifier(data: &mut Tree, original: &mut Tree) -> Result<Opti
             )
             .into_owned();
     }
-    let re_iso_iec_ieee = Regex::new(r"^ISO\s+IEC\s+IEEE\b").expect("pattern");
+    let re_iso_iec_ieee = crate::regex_cache::cached_regex(r"^ISO\s+IEC\s+IEEE\b");
     adopted_str_val = re_iso_iec_ieee
         .replace(&adopted_str_val, "ISO/IEC/IEEE")
         .into_owned();
-    let re_iso_iec_ieee2 = Regex::new(r"^ISO/IEC\s+IEEE\b").expect("pattern");
+    let re_iso_iec_ieee2 = crate::regex_cache::cached_regex(r"^ISO/IEC\s+IEEE\b");
     adopted_str_val = re_iso_iec_ieee2
         .replace(&adopted_str_val, "ISO/IEC/IEEE")
         .into_owned();
     // pubid#934 — the two-publisher chains the catalogue prints with
     // spaces ("BS ISO IEC 80079-34:2020", "BS EN IEC IEEE 60534-1:2016"),
     // which the ISO and CEN/CENELEC grammars read with the slash.
-    let re_iso_iec = Regex::new(r"^ISO\s+IEC\b").expect("pattern");
+    let re_iso_iec = crate::regex_cache::cached_regex(r"^ISO\s+IEC\b");
     adopted_str_val = re_iso_iec.replace(&adopted_str_val, "ISO/IEC").into_owned();
-    let re_en_iec_ieee = Regex::new(r"^EN\s+IEC\s+IEEE\b").expect("pattern");
+    let re_en_iec_ieee = crate::regex_cache::cached_regex(r"^EN\s+IEC\s+IEEE\b");
     adopted_str_val = re_en_iec_ieee
         .replace(&adopted_str_val, "EN IEC/IEEE")
         .into_owned();
-    let re_paren_part = Regex::new(r"(\d)\((\d{1,3})\)").expect("pattern");
+    let re_paren_part = crate::regex_cache::cached_regex(r"(\d)\((\d{1,3})\)");
     adopted_str_val = re_paren_part
         .replace(&adopted_str_val, "$1-$2")
         .into_owned();
-    let re_en_isp = Regex::new(r"^EN\s+ISP\b").expect("pattern");
+    let re_en_isp = crate::regex_cache::cached_regex(r"^EN\s+ISP\b");
     adopted_str_val = re_en_isp
         .replace(&adopted_str_val, "EN ISO/IEC ISP")
         .into_owned();
@@ -1851,8 +1851,9 @@ fn build_adopted_identifier(data: &mut Tree, original: &mut Tree) -> Result<Opti
     let mut extracted_supplements: Vec<SuppData> = Vec::new();
 
     // The BSI-style supplements: `+A1`, `+AMD1`, `+C1`, `+COR1`.
-    let re_supp = Regex::new(r"([+])(A(\d+)|AMD(\d+)|C(\d+)|COR(\d+))(?::(\d{4}))?(?:\s|$)")
-        .expect("pattern");
+    let re_supp = crate::regex_cache::cached_regex(
+        r"([+])(A(\d+)|AMD(\d+)|C(\d+)|COR(\d+))(?::(\d{4}))?(?:\s|$)",
+    );
     let mut replacement: Vec<(String, SuppData)> = Vec::new();
     {
         for caps in re_supp.captures_iter(&adopted_str_val) {
@@ -1886,7 +1887,7 @@ fn build_adopted_identifier(data: &mut Tree, original: &mut Tree) -> Result<Opti
     // The ISO slash amendment spelling ("BS ISO 5593:1997/A1:2007"); END
     // anchored on purpose.
     let re_slash_supp =
-        Regex::new(r"/(A(\d+)|AMD(\d+)|C(\d+)|COR(\d+))(?::(\d{4}))?$").expect("pattern");
+        crate::regex_cache::cached_regex(r"/(A(\d+)|AMD(\d+)|C(\d+)|COR(\d+))(?::(\d{4}))?$");
     if let Some(caps) = re_slash_supp.captures(&adopted_str_val) {
         let type_code = caps.get(1).unwrap().as_str().to_string();
         let is_amendment = type_code.starts_with('A');
@@ -1907,13 +1908,13 @@ fn build_adopted_identifier(data: &mut Tree, original: &mut Tree) -> Result<Opti
     }
 
     // The bare `AMD n` suffix form.
-    let re_amd_suffix = Regex::new(r"(?i)\s+AMD\s*(AA|\d+)(?:\s|$)").expect("pattern");
+    let re_amd_suffix = crate::regex_cache::cached_regex(r"(?i)\s+AMD\s*(AA|\d+)(?:\s|$)");
     let amd_whole: Option<String> = re_amd_suffix
         .find(&adopted_str_val)
         .map(|m| m.as_str().to_string());
     if let Some(whole) = amd_whole {
         let trimmed = whole.trim();
-        let re_prefix = Regex::new(r"(?i)^AMD\s*").expect("pattern");
+        let re_prefix = crate::regex_cache::cached_regex(r"(?i)^AMD\s*");
         let amd_number = re_prefix.replace(trimmed, "").into_owned();
         extracted_supplements.push(SuppData {
             is_amendment: true,
@@ -1932,9 +1933,9 @@ fn build_adopted_identifier(data: &mut Tree, original: &mut Tree) -> Result<Opti
 
     let mut adopted_id: Option<crate::conformance::Identifier> = None;
 
-    let re_en_iso_iec = Regex::new(r"^EN\s+(ISO/IEC|IEC|ISO)").expect("pattern");
-    let re_en_prefix = Regex::new(r"^EN\s+").expect("pattern");
-    let re_cen_prefix = Regex::new(r"^(EN|CEN|CLC|CR|ES|ENV|HD|CWA)").expect("pattern");
+    let re_en_iso_iec = crate::regex_cache::cached_regex(r"^EN\s+(ISO/IEC|IEC|ISO)");
+    let re_en_prefix = crate::regex_cache::cached_regex(r"^EN\s+");
+    let re_cen_prefix = crate::regex_cache::cached_regex(r"^(EN|CEN|CLC|CR|ES|ENV|HD|CWA)");
     if re_en_iso_iec.is_match(&adopted_str_val) {
         let iso_iec_str = re_en_prefix.replace(&adopted_str_val, "").into_owned();
         let parsed = if iso_iec_str.starts_with("ISO") || iso_iec_str.contains("ISO/IEC") {

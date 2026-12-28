@@ -181,10 +181,10 @@ fn parse_source(cleaned: &str) -> IeeeResult<builder::Tree> {
 /// `normalizeIecAdoption`: the IEC adoption's edition phrase.
 fn normalize_iec_adoption(part: &str) -> String {
     static EDITION_DATE: std::sync::LazyLock<regex::Regex> = std::sync::LazyLock::new(|| {
-        regex::Regex::new(r"\s+Edition\s+([0-9.]+)\s+([0-9-]+)").expect("edition date")
+        crate::regex_cache::cached_regex(r"\s+Edition\s+([0-9.]+)\s+([0-9-]+)")
     });
     static EDITION_TAIL: std::sync::LazyLock<regex::Regex> = std::sync::LazyLock::new(|| {
-        regex::Regex::new(r"\s+Edition\s+([0-9.]+)\s*$").expect("edition tail")
+        crate::regex_cache::cached_regex(r"\s+Edition\s+([0-9.]+)\s*$")
     });
     let rewritten = EDITION_DATE.replace_all(part, ":$2 ED$1").into_owned();
     EDITION_TAIL.replace_all(&rewritten, " ED$1").into_owned()
