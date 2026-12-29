@@ -124,7 +124,7 @@ fn parse_impl(input: &str) -> std::result::Result<NistIdentifier, NistFailure> {
     let artifact = nist_artifact().map_err(NistFailure::Failed)?;
     let bound = artifact
         .parse_and_bind(ENTRY, &preprocessed.cleaned)
-        .map_err(|error| NistFailure::Failed(Error::Parse(error)))?;
+        .map_err(|error| NistFailure::Failed(Error::Parse(Box::new(error))))?;
     let mut tree: Tree = artifact_to_tree(&bound);
     if all_parts {
         tree.insert("all_parts".to_string(), Value::Bool(true));

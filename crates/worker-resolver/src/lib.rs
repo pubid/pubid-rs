@@ -806,7 +806,7 @@ fn failure_position(err: &pubid::Error) -> Option<Value> {
     let pubid::Error::Parse(err) = err else {
         return None;
     };
-    match err {
+    match err.as_ref() {
         PargError::ParseWire {
             offset,
             line,

@@ -15,7 +15,7 @@ pub enum Error {
     /// The PARG engine failed to load or verify an artifact.
     Artifact(String),
     /// Parsing failed: the input is not an identifier of the flavor.
-    Parse(parsanol::PargError),
+    Parse(Box<parsanol::PargError>),
     /// A URN input the flavor's URN grammar rejects.
     Urn(String),
     /// A bound capture the flavor requires is absent or not a string.
@@ -59,7 +59,7 @@ impl std::error::Error for Error {
     fn source(&self) -> Option<&(dyn std::error::Error + 'static)> {
         match self {
             Error::Io(err) => Some(err),
-            Error::Parse(err) => Some(err),
+            Error::Parse(err) => Some(&**err),
             _ => None,
         }
     }
@@ -67,7 +67,7 @@ impl std::error::Error for Error {
 
 impl From<parsanol::PargError> for Error {
     fn from(err: parsanol::PargError) -> Self {
-        Error::Parse(err)
+        Error::Parse(Box::new(err))
     }
 }
 

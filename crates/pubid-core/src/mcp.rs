@@ -168,7 +168,7 @@ fn failure_position(err: &crate::Error) -> Option<Value> {
     let crate::Error::Parse(err) = err else {
         return None;
     };
-    match err {
+    match err.as_ref() {
         parsanol::PargError::ParseWire {
             offset,
             line,

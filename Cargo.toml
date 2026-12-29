@@ -18,7 +18,7 @@ repository = "https://github.com/pubid/pubid-rs"
 authors = ["PubID contributors"]
 
 [workspace.dependencies]
-parsanol = "0.20"
+parsanol = "1.8"
 clap = { version = "4", default-features = false, features = [
     "std",
     "derive",
