@@ -549,15 +549,10 @@ fn normalize_relaton_suffixes(input: String) -> String {
             r"^(.*?)/D-([0-9A-Za-z.+]*)/R-([0-9A-Za-z]+)(?:-((?:19|20)\d\d)(?:-(0[1-9]|1[0-2]))?)?$",
         )
     });
-    static EDITION: LazyLock<Regex> = LazyLock::new(|| {
-        crate::regex_cache::cached_regex(
-            r"^(.*?)/E-(\d+)(?:-((?:19|20)\d\d)(?:-(0[1-9]|1[0-2]))?)?$",
-        )
-    });
     static REVISION: LazyLock<Regex> = LazyLock::new(|| {
         crate::regex_cache::cached_regex(r"^(.*?)/R-([0-9A-Za-z]+)(?:-((?:19|20)\d\d))?$")
     });
-    if !COMBINED.is_match(&input) && !EDITION.is_match(&input) && !REVISION.is_match(&input) {
+    if !COMBINED.is_match(&input) && !REVISION.is_match(&input) {
         return input;
     }
 
@@ -580,22 +575,6 @@ fn normalize_relaton_suffixes(input: String) -> String {
             "{}{date}{draft_part}/R-{}",
             group(1).unwrap_or_default(),
             group(3).unwrap_or_default()
-        );
-    }
-    // /E-N editions: "/E-2-2023-02" → "Edition 2.0 2023-02".
-    if let Some(captures) = EDITION.captures(&cleaned) {
-        let group = |n: usize| captures.get(n).map(|m| m.as_str().to_string());
-        let date = match group(3) {
-            Some(year) => match group(4) {
-                Some(month) => format!(" {year}-{month}"),
-                None => format!(" {year}"),
-            },
-            None => String::new(),
-        };
-        cleaned = format!(
-            "{} Edition {}.0{date}",
-            group(1).unwrap_or_default(),
-            group(2).unwrap_or_default()
         );
     }
     // /R-N revisions: reposition a trailing year onto the number.

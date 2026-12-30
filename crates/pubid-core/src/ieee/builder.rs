@@ -1705,8 +1705,12 @@ impl IeeeBuilder {
             }
         }
 
+        // The `/E-<n>` suffix captures the bare ordinal (`edition_e`): the
+        // normalised edition is `<n>.0`, as the Ruby builder reads it.
         if node_has(&parsed, "edition") {
             attributes.edition = node_str(&parsed, "edition");
+        } else if let Some(edition_e) = node_str(&parsed, "edition_e") {
+            attributes.edition = Some(format!("{edition_e}.0"));
         }
         if node_has(&parsed, "edition_month") {
             attributes.edition_month = node_str(&parsed, "edition_month");

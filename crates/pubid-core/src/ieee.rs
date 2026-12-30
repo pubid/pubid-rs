@@ -483,4 +483,53 @@ mod tests {
             assert_eq!(reparsed.to_hash(), id.to_hash(), "{input}");
         }
     }
+    #[test]
+    fn the_joint_development_edition_face_parses_and_renders() {
+        for (input, human, urn) in [
+            (
+                "IEC/IEEE P63195.2/E-2-2020-02",
+                "IEC/IEEE P63195.2/E-2-2020-02",
+                "urn:ieee:iec-ieee:p:P63195.2:2020:ed.2.0",
+            ),
+            (
+                "IEC/IEEE P63195.2/E-3-2021-02",
+                "IEC/IEEE P63195.2/E-3-2021-02",
+                "urn:ieee:iec-ieee:p:P63195.2:2021:ed.3.0",
+            ),
+            (
+                "IEC/IEEE P80005.1/E-2-2018-10",
+                "IEC/IEEE P80005.1/E-2-2018-10",
+                "urn:ieee:iec-ieee:p:P80005.1:2018:ed.2.0",
+            ),
+            (
+                "IEC/IEEE P80005.3/E-1-2024-02",
+                "IEC/IEEE P80005.3/E-1-2024-02",
+                "urn:ieee:iec-ieee:p:P80005.3:2024:ed.1.0",
+            ),
+            (
+                "IEC/IEEE P63195.2 Edition 2.0 2020-02",
+                "IEC/IEEE P63195.2/E-2-2020-02",
+                "urn:ieee:iec-ieee:p:P63195.2:2020:ed.2.0",
+            ),
+            (
+                "IEC/IEEE P63195.2/E-2-2020",
+                "IEC/IEEE P63195.2/E-2-2020",
+                "urn:ieee:iec-ieee:p:P63195.2:2020:ed.2.0",
+            ),
+            (
+                "IEC/IEEE P63195.2/E-2",
+                "IEC/IEEE P63195.2/E-2",
+                "urn:ieee:iec-ieee:p:P63195.2:ed.2.0",
+            ),
+        ] {
+            let id = IeeeIdentifier::parse(input).expect(input);
+            assert_eq!(id.kind, IeeeKind::JointDevelopment, "{input}");
+            assert_eq!(id.to_human(), human, "{input}");
+            assert_eq!(id.to_urn(), urn, "{input}");
+            let rebuilt = IeeeIdentifier::from_hash(&id.to_hash()).expect("from_hash");
+            assert_eq!(rebuilt.to_human(), human, "{input}");
+            let reparsed = IeeeIdentifier::parse(human).expect("reparse");
+            assert_eq!(reparsed.to_hash(), id.to_hash(), "{input}");
+        }
+    }
 }
