@@ -483,27 +483,51 @@ pub fn pre_parse(input: &str) -> PreParseResult {
 // suffix / revision / joint-stage normalization (parser.rb)
 // ---------------------------------------------------------------------------
 
-fn replace_first(input: &str, regex: &Regex, replacement: &str) -> String {
-    regex.replace(input, replacement).into_owned()
+/// A first-occurrence regex replace that hands the input back untouched
+/// when the pattern does not match: the cleaning pipeline runs ~100
+/// stages per row, so a stage that copied the string before checking the
+/// pattern was the per-parse allocation floor of the ieee lane.
+fn replace_first(input: String, regex: &Regex, replacement: &str) -> String {
+    if !regex.is_match(&input) {
+        return input;
+    }
+    regex.replace(&input, replacement).into_owned()
 }
 
-fn replace_all(input: &str, regex: &Regex, replacement: &str) -> String {
-    regex.replace_all(input, replacement).into_owned()
+fn replace_all(input: String, regex: &Regex, replacement: &str) -> String {
+    if !regex.is_match(&input) {
+        return input;
+    }
+    regex.replace_all(&input, replacement).into_owned()
 }
 
 fn replace_all_with(
-    input: &str,
+    input: String,
     regex: &Regex,
     render: impl Fn(&regex::Captures) -> String,
 ) -> String {
-    regex.replace_all(input, render).into_owned()
+    if !regex.is_match(&input) {
+        return input;
+    }
+    regex.replace_all(&input, render).into_owned()
+}
+
+/// A literal `String#replace` with the same no-match fast path.
+fn replace_literal(input: String, from: &str, to: &str) -> String {
+    if !input.contains(from) {
+        return input;
+    }
+    input.replace(from, to)
 }
 
 /// Replace every `needle` not followed by `forbidden` (the JS `(?!…)`
 /// lookahead the regex crate cannot spell).
-fn replace_not_followed(input: &str, needle: &str, replacement: &str, forbidden: char) -> String {
+fn replace_not_followed(input: String, needle: &str, replacement: &str, forbidden: char) -> String {
+    if !input.contains(needle) {
+        return input;
+    }
     let mut out = String::with_capacity(input.len());
-    let mut rest = input;
+    let mut rest = input.as_str();
     while let Some(index) = rest.find(needle) {
         let (head, tail) = rest.split_at(index);
         out.push_str(head);
@@ -519,7 +543,7 @@ fn replace_not_followed(input: &str, needle: &str, replacement: &str, forbidden:
     out
 }
 
-fn normalize_relaton_suffixes(input: &str) -> String {
+fn normalize_relaton_suffixes(input: String) -> String {
     static COMBINED: LazyLock<Regex> = LazyLock::new(|| {
         crate::regex_cache::cached_regex(
             r"^(.*?)/D-([0-9A-Za-z.+]*)/R-([0-9A-Za-z]+)(?:-((?:19|20)\d\d)(?:-(0[1-9]|1[0-2]))?)?$",
@@ -533,8 +557,11 @@ fn normalize_relaton_suffixes(input: &str) -> String {
     static REVISION: LazyLock<Regex> = LazyLock::new(|| {
         crate::regex_cache::cached_regex(r"^(.*?)/R-([0-9A-Za-z]+)(?:-((?:19|20)\d\d))?$")
     });
+    if !COMBINED.is_match(&input) && !EDITION.is_match(&input) && !REVISION.is_match(&input) {
+        return input;
+    }
 
-    let mut cleaned = input.to_string();
+    let mut cleaned = input;
     // Combined draft + revision and the empty-draft revision-only form.
     if let Some(captures) = COMBINED.captures(&cleaned) {
         let group = |n: usize| captures.get(n).map(|m| m.as_str().to_string());
@@ -622,7 +649,7 @@ fn cor_month(mon: &str) -> Option<&'static str> {
         .map(|(_, number)| *number)
 }
 
-fn normalize_revision_notation(input: &str) -> String {
+fn normalize_revision_notation(input: String) -> String {
     static REV_BEFORE_SEP: LazyLock<Regex> =
         LazyLock::new(|| crate::regex_cache::cached_regex(r"(REV|Rev|rev)[.\-]([A-Za-z])"));
     static DIGIT_REV: LazyLock<Regex> =
@@ -647,22 +674,22 @@ fn normalize_revision_notation(input: &str) -> String {
         )
     });
 
-    let mut cleaned = input.to_string();
+    let mut cleaned = input;
     // The glue-normalizing rewrites (parser.rb): a "REV.x"/"REV-x"
     // after-word separator and a digit-glued "2rev1" normalize to a
     // spaced boundary; the render keeps the glued face.
-    cleaned = replace_all(&cleaned, &REV_BEFORE_SEP, "$1$2");
-    cleaned = replace_all(&cleaned, &DIGIT_REV, "$1 $2");
+    cleaned = replace_all(cleaned, &REV_BEFORE_SEP, "$1$2");
+    cleaned = replace_all(cleaned, &DIGIT_REV, "$1 $2");
     // The joint IEEE/CSA catalogue spells the type word before the
     // project number: the P already carries the project semantics.
-    cleaned = replace_all(&cleaned, &CSA_DRAFT, "IEEE/CSA $1");
-    cleaned = replace_all(&cleaned, &JOINT_DRAFT, "$1 $2");
-    cleaned = replace_all(&cleaned, &DOUBLE_SLASH, "$1/");
-    cleaned = replace_all(&cleaned, &REV_BEFORE_SEP, "$1$2");
-    cleaned = replace_all(&cleaned, &DIGIT_REV, "$1 $2");
+    cleaned = replace_all(cleaned, &CSA_DRAFT, "IEEE/CSA $1");
+    cleaned = replace_all(cleaned, &JOINT_DRAFT, "$1 $2");
+    cleaned = replace_all(cleaned, &DOUBLE_SLASH, "$1/");
+    cleaned = replace_all(cleaned, &REV_BEFORE_SEP, "$1$2");
+    cleaned = replace_all(cleaned, &DIGIT_REV, "$1 $2");
     // The corrigendum's own draft rides before the ordinal in the house
     // order, with the draft's date glued -YYYY-MM.
-    cleaned = replace_all_with(&cleaned, &COR_DRAFT_SLASH, |captures| {
+    cleaned = replace_all_with(cleaned, &COR_DRAFT_SLASH, |captures| {
         let whole = captures.get(0).map(|m| m.as_str()).unwrap_or("");
         let cor = captures.get(1).map(|m| m.as_str()).unwrap_or("");
         let draft = captures.get(2).map(|m| m.as_str()).unwrap_or("");
@@ -673,7 +700,7 @@ fn normalize_revision_notation(input: &str) -> String {
             None => whole.to_string(),
         }
     });
-    cleaned = replace_all_with(&cleaned, &COR_DRAFT_COMMA, |captures| {
+    cleaned = replace_all_with(cleaned, &COR_DRAFT_COMMA, |captures| {
         let whole = captures.get(0).map(|m| m.as_str()).unwrap_or("");
         let cor = captures.get(1).map(|m| m.as_str()).unwrap_or("");
         let draft = captures.get(2).map(|m| m.as_str()).unwrap_or("");
@@ -693,7 +720,7 @@ fn normalize_revision_notation(input: &str) -> String {
     static COR_PARENTHETICAL_TAIL: LazyLock<Regex> = LazyLock::new(|| {
         crate::regex_cache::cached_regex(r"\s*(\([^()]+\))\s*(/Cor(?:rigendum|\.)?\s*\d[^()]*)$")
     });
-    cleaned = replace_all(&cleaned, &COR_PARENTHETICAL_TAIL, "$2 $1");
+    cleaned = replace_all(cleaned, &COR_PARENTHETICAL_TAIL, "$2 $1");
     cleaned
 }
 
@@ -702,7 +729,7 @@ fn stage_month(mon: &str) -> Option<&'static str> {
     cor_month(mon)
 }
 
-fn normalize_joint_stage_spellings(input: &str) -> String {
+fn normalize_joint_stage_spellings(input: String) -> String {
     static THREE_WAY_E: LazyLock<Regex> = LazyLock::new(|| {
         crate::regex_cache::cached_regex(
             r"^((?:ISO/IEC/IEEE|IEEE/ISO/IEC|IEEE/IEC/ISO)\s+[^()]+?[^()\s])\(E\)$",
@@ -765,16 +792,16 @@ fn normalize_joint_stage_spellings(input: &str) -> String {
         )
     });
 
-    let mut cleaned = input.to_string();
+    let mut cleaned = input;
     // The three-way ISO-led list glues the language marker to the year:
     // re-spell the spaced boundary.
-    cleaned = replace_first(&cleaned, &THREE_WAY_E, "$1 (E)");
+    cleaned = replace_first(cleaned, &THREE_WAY_E, "$1 (E)");
     // The stage-first joint draft's dash part carries a bare comma year:
     // drop the non-identity year.
-    cleaned = replace_first(&cleaned, &STAGE_FIRST_COMMA, "$1");
+    cleaned = replace_first(cleaned, &STAGE_FIRST_COMMA, "$1");
     // The IEEE-led joint list's dash/underscore stage tail carries a
     // month-name date: re-spell the stage as the D= designator.
-    cleaned = replace_first_with(&cleaned, &IEEE_LED_DASH_STAGE, |captures| {
+    cleaned = replace_first_with(cleaned, &IEEE_LED_DASH_STAGE, |captures| {
         let whole = captures.get(0).map(|m| m.as_str()).unwrap_or("");
         let pubs = captures.get(1).map(|m| m.as_str()).unwrap_or("");
         let number = captures.get(2).map(|m| m.as_str()).unwrap_or("");
@@ -788,7 +815,7 @@ fn normalize_joint_stage_spellings(input: &str) -> String {
         }
     });
     // The crawl glues the month onto the stage after the code's slash.
-    cleaned = replace_first_with(&cleaned, &GLUED_MONTH_STAGE, |captures| {
+    cleaned = replace_first_with(cleaned, &GLUED_MONTH_STAGE, |captures| {
         let whole = captures.get(0).map(|m| m.as_str()).unwrap_or("");
         let head = captures.get(1).map(|m| m.as_str()).unwrap_or("");
         let stage = captures.get(2).map(|m| m.as_str()).unwrap_or("");
@@ -799,24 +826,27 @@ fn normalize_joint_stage_spellings(input: &str) -> String {
             None => whole.to_string(),
         }
     });
-    cleaned = replace_first(&cleaned, &DRAFT_SLASH_STAGE, "$1$4 $2/$3");
-    cleaned = replace_first(&cleaned, &SLASH_STAGE, "$1$3 $2$4");
-    cleaned = replace_first(&cleaned, &SLASH_STAGE_YEAR, "$1$3 $2-$4");
-    cleaned = replace_first(&cleaned, &SPACE_STAGE, "$1$3 $2$4");
-    cleaned = replace_first(&cleaned, &SPACE_STAGE_DRAFT, "$1$3 $2/$4");
-    cleaned = replace_first(&cleaned, &SLASH_STAGE_DASH_DATE, "$1$3 $2$4");
-    cleaned = replace_first(&cleaned, &STAGE_FIRST_DRAFT, "$1$2 $3/$4");
-    cleaned = replace_first(&cleaned, &DASH_STAGE_WITH_PART, "$1$3$4 P$2.$5$6");
+    cleaned = replace_first(cleaned, &DRAFT_SLASH_STAGE, "$1$4 $2/$3");
+    cleaned = replace_first(cleaned, &SLASH_STAGE, "$1$3 $2$4");
+    cleaned = replace_first(cleaned, &SLASH_STAGE_YEAR, "$1$3 $2-$4");
+    cleaned = replace_first(cleaned, &SPACE_STAGE, "$1$3 $2$4");
+    cleaned = replace_first(cleaned, &SPACE_STAGE_DRAFT, "$1$3 $2/$4");
+    cleaned = replace_first(cleaned, &SLASH_STAGE_DASH_DATE, "$1$3 $2$4");
+    cleaned = replace_first(cleaned, &STAGE_FIRST_DRAFT, "$1$2 $3/$4");
+    cleaned = replace_first(cleaned, &DASH_STAGE_WITH_PART, "$1$3$4 P$2.$5$6");
     cleaned
 }
 
 /// `String.replace` with a callback, first occurrence.
 fn replace_first_with(
-    input: &str,
+    input: String,
     regex: &Regex,
     render: impl Fn(&regex::Captures) -> String,
 ) -> String {
-    regex.replace(input, render).into_owned()
+    if !regex.is_match(&input) {
+        return input;
+    }
+    regex.replace(&input, render).into_owned()
 }
 
 /// The Parser.parse cleaning pipeline, in Ruby order.
@@ -991,41 +1021,42 @@ pub fn preprocess_ieee(input: &str) -> String {
         crate::regex_cache::cached_regex(r"^IEEE\s+No\s+(\d+-\d+)\s+/\s+ASA\s+(.*)")
     });
 
-    let mut cleaned = replace_first(input, &PDF, "");
-    cleaned = replace_all(&cleaned, &WS, " ");
-    cleaned = replace_all(&cleaned, &JOINT_HEAD, "$1 $2");
-    cleaned = normalize_revision_notation(&cleaned);
-    cleaned = normalize_relaton_suffixes(&cleaned);
-    cleaned = replace_all(&cleaned, &SPACE_DASH_YEAR, "$1-$2");
-    cleaned = replace_all(&cleaned, &DASH_SPACE_YEAR, "$1-$2");
-    cleaned = replace_not_followed(&cleaned, "&#x2013;", "-", '-');
-    cleaned = cleaned.replace("&#x2013;-", "-");
-    cleaned = replace_first(&cleaned, &BANG_IEEE, "IEEE ");
-    cleaned = cleaned.replace("IEEE/ ASTM", "IEEE/ASTM");
-    cleaned = cleaned.replace("&#x2122;", "\u{2122}");
-    cleaned = cleaned.replace("&#x2019;", "'");
-    cleaned = cleaned.replace("&amp;amp;", "&");
-    cleaned = cleaned.replace("&amp;", "&");
+    let mut cleaned = input.to_string();
+    cleaned = replace_first(cleaned, &PDF, "");
+    cleaned = replace_all(cleaned, &WS, " ");
+    cleaned = replace_all(cleaned, &JOINT_HEAD, "$1 $2");
+    cleaned = normalize_revision_notation(cleaned);
+    cleaned = normalize_relaton_suffixes(cleaned);
+    cleaned = replace_all(cleaned, &SPACE_DASH_YEAR, "$1-$2");
+    cleaned = replace_all(cleaned, &DASH_SPACE_YEAR, "$1-$2");
+    cleaned = replace_not_followed(cleaned, "&#x2013;", "-", '-');
+    cleaned = replace_literal(cleaned, "&#x2013;-", "-");
+    cleaned = replace_first(cleaned, &BANG_IEEE, "IEEE ");
+    cleaned = replace_literal(cleaned, "IEEE/ ASTM", "IEEE/ASTM");
+    cleaned = replace_literal(cleaned, "&#x2122;", "\u{2122}");
+    cleaned = replace_literal(cleaned, "&#x2019;", "'");
+    cleaned = replace_literal(cleaned, "&amp;amp;", "&");
+    cleaned = replace_literal(cleaned, "&amp;", "&");
     // The "P&V" print tail is NOT parenthesized: the artifact captures it
     // and the builder discards it.
-    cleaned = replace_all(&cleaned, &DOT_SPACE_DOT, "$1$2");
-    cleaned = replace_all(&cleaned, &ONE_TWO_THREE_DIGITS, "$1$2");
+    cleaned = replace_all(cleaned, &DOT_SPACE_DOT, "$1$2");
+    cleaned = replace_all(cleaned, &ONE_TWO_THREE_DIGITS, "$1$2");
     // The 8802-family IEEE-led joint prefix reorders to the ISO/IEC/IEEE
     // label.
-    cleaned = replace_first(&cleaned, &EIGHT_O_TWO, "ISO/IEC/IEEE $1");
-    cleaned = normalize_joint_stage_spellings(&cleaned);
-    cleaned = replace_all(&cleaned, &IEC_IEEE_SEMI, "$1; $2");
-    cleaned = replace_first(&cleaned, &IEC_EDITION_HEAD, "$1$2");
-    cleaned = cleaned.replace('\u{2122}', "");
-    cleaned = cleaned.replace('\u{00AE}', "");
-    cleaned = replace_all(&cleaned, &NINETEEN_SIXTY_NINE, "1969");
-    cleaned = replace_all(&cleaned, &YEAR_COMMA_THREE, "$1, $2");
-    cleaned = cleaned.replace("/lNT", "/INT");
-    cleaned = cleaned.replace(".l/", ".1/");
-    cleaned = replace_all(&cleaned, &I99O, "1990");
-    cleaned = replace_first(&cleaned, &EEE, "IEEE ");
-    cleaned = replace_first(&cleaned, &I_EEE, "IEEE ");
-    cleaned = replace_first(&cleaned, &LEEE, "IEEE ");
+    cleaned = replace_first(cleaned, &EIGHT_O_TWO, "ISO/IEC/IEEE $1");
+    cleaned = normalize_joint_stage_spellings(cleaned);
+    cleaned = replace_all(cleaned, &IEC_IEEE_SEMI, "$1; $2");
+    cleaned = replace_first(cleaned, &IEC_EDITION_HEAD, "$1$2");
+    cleaned = replace_literal(cleaned, "\u{2122}", "");
+    cleaned = replace_literal(cleaned, "\u{00AE}", "");
+    cleaned = replace_all(cleaned, &NINETEEN_SIXTY_NINE, "1969");
+    cleaned = replace_all(cleaned, &YEAR_COMMA_THREE, "$1, $2");
+    cleaned = replace_literal(cleaned, "/lNT", "/INT");
+    cleaned = replace_literal(cleaned, ".l/", ".1/");
+    cleaned = replace_all(cleaned, &I99O, "1990");
+    cleaned = replace_first(cleaned, &EEE, "IEEE ");
+    cleaned = replace_first(cleaned, &I_EEE, "IEEE ");
+    cleaned = replace_first(cleaned, &LEEE, "IEEE ");
     {
         let open = cleaned.matches('(').count() as i32;
         let close = cleaned.matches(')').count() as i32;
@@ -1033,9 +1064,9 @@ pub fn preprocess_ieee(input: &str) -> String {
             cleaned.push(')');
         }
     }
-    cleaned = replace_first(&cleaned, &COMMA_STANDARD, "");
-    cleaned = replace_first(&cleaned, &TRAILING_PUNCT, "");
-    cleaned = replace_first(&cleaned, &AND_IEEE_STD, " and ");
+    cleaned = replace_first(cleaned, &COMMA_STANDARD, "");
+    cleaned = replace_first(cleaned, &TRAILING_PUNCT, "");
+    cleaned = replace_first(cleaned, &AND_IEEE_STD, " and ");
     {
         let open = cleaned.matches('(').count() as i32;
         let close = cleaned.matches(')').count() as i32;
@@ -1048,87 +1079,87 @@ pub fn preprocess_ieee(input: &str) -> String {
             }
         }
     }
-    cleaned = replace_all(&cleaned, &DIGIT_SPACE_YEAR_PAREN, "$1-$2$3");
-    cleaned = replace_all(&cleaned, &SPACE_MINUS_YEAR, "-$1");
-    cleaned = ieee_std_insertion(&cleaned);
-    cleaned = replace_first(&cleaned, &IEEE_NO_DOT, "IEEE Std ");
-    cleaned = replace_first(&cleaned, &IEEE_NO, "IEEE Std ");
-    cleaned = replace_all(&cleaned, &SPACE_SLASH, "/");
-    cleaned = replace_first(&cleaned, &COMMA_YEAR_EDITION, "-$1");
-    cleaned = replace_all(&cleaned, &ISO_IEC_DIGIT, "$1 $2");
-    cleaned = replace_first(&cleaned, &IEEE_STD_ANSI_IEEE, "$1 Std");
+    cleaned = replace_all(cleaned, &DIGIT_SPACE_YEAR_PAREN, "$1-$2$3");
+    cleaned = replace_all(cleaned, &SPACE_MINUS_YEAR, "-$1");
+    cleaned = ieee_std_insertion(cleaned);
+    cleaned = replace_first(cleaned, &IEEE_NO_DOT, "IEEE Std ");
+    cleaned = replace_first(cleaned, &IEEE_NO, "IEEE Std ");
+    cleaned = replace_all(cleaned, &SPACE_SLASH, "/");
+    cleaned = replace_first(cleaned, &COMMA_YEAR_EDITION, "-$1");
+    cleaned = replace_all(cleaned, &ISO_IEC_DIGIT, "$1 $2");
+    cleaned = replace_first(cleaned, &IEEE_STD_ANSI_IEEE, "$1 Std");
     if SEMI_UPPER.is_match(&cleaned) {
-        cleaned = replace_first(&cleaned, &SEMI_TAIL, " ($1)");
+        cleaned = replace_first(cleaned, &SEMI_TAIL, " ($1)");
     }
-    cleaned = replace_all(&cleaned, &EDN_REAFF, "-$1 (R$2)");
-    cleaned = replace_all(&cleaned, &EDN_REAFF_BARE, "$1 (R$2");
-    cleaned = replace_all(&cleaned, &REAFFIRMED_IRE, "(R$1) ($2)");
-    cleaned = replace_all(&cleaned, &YEAR_ANSI, "$1 (ANSI $2)$3");
-    cleaned = replace_all(&cleaned, &ISO_IEC_TR, "$1 $2");
-    cleaned = replace_all(&cleaned, &STAD, "Std");
-    cleaned = replace_all(&cleaned, &LOWER_STD, "$1 Std");
-    cleaned = cleaned.replace("(TM)", "");
+    cleaned = replace_all(cleaned, &EDN_REAFF, "-$1 (R$2)");
+    cleaned = replace_all(cleaned, &EDN_REAFF_BARE, "$1 (R$2");
+    cleaned = replace_all(cleaned, &REAFFIRMED_IRE, "(R$1) ($2)");
+    cleaned = replace_all(cleaned, &YEAR_ANSI, "$1 (ANSI $2)$3");
+    cleaned = replace_all(cleaned, &ISO_IEC_TR, "$1 $2");
+    cleaned = replace_all(cleaned, &STAD, "Std");
+    cleaned = replace_all(cleaned, &LOWER_STD, "$1 Std");
+    cleaned = replace_literal(cleaned, "(TM)", "");
     if LEADING_DRAFT.is_match(&cleaned) {
         cleaned = format!("IEEE P{cleaned}");
     }
-    cleaned = cleaned.replace("Proposed Revision of", "Revision of");
-    cleaned = replace_all(&cleaned, &AMMENDED, "amended");
-    cleaned = replace_all(&cleaned, &INT_COR_DOT, "$1");
-    cleaned = replace_first(&cleaned, &INT_EDITION, "$1, $2 $3");
-    cleaned = replace_first(&cleaned, &TRAILING_ED, "");
-    cleaned = replace_all(&cleaned, &STD_DOT, "Std ");
-    cleaned = replace_first(&cleaned, &STANDARD_FOR, "$1$2");
-    cleaned = replace_first(&cleaned, &IEEE_PC, "IEEE Std PC$1");
+    cleaned = replace_literal(cleaned, "Proposed Revision of", "Revision of");
+    cleaned = replace_all(cleaned, &AMMENDED, "amended");
+    cleaned = replace_all(cleaned, &INT_COR_DOT, "$1");
+    cleaned = replace_first(cleaned, &INT_EDITION, "$1, $2 $3");
+    cleaned = replace_first(cleaned, &TRAILING_ED, "");
+    cleaned = replace_all(cleaned, &STD_DOT, "Std ");
+    cleaned = replace_first(cleaned, &STANDARD_FOR, "$1$2");
+    cleaned = replace_first(cleaned, &IEEE_PC, "IEEE Std PC$1");
     cleaned = replace_first(
-        &cleaned,
+        cleaned,
         &IEEE_UNAPPROVED_PC,
         "IEEE Unapproved Draft Std PC$1",
     );
-    cleaned = replace_first(&cleaned, &IEEE_P_AND_ASHRAE, "IEEE Std P$1 and ASHRAE");
-    cleaned = replace_first(&cleaned, &ISO_IEC_DATED, "$1");
-    cleaned = replace_first(&cleaned, &ISO_IEC_YEAR, "$1");
-    cleaned = replace_first(&cleaned, &ISO_IEC_COLON_A, "$1:$2");
-    cleaned = replace_first(&cleaned, &ISO_IEC_COLON_B, "$1:$2");
-    cleaned = replace_first(&cleaned, &IEC_IEEE_UNDERSCORE, "$1/D");
+    cleaned = replace_first(cleaned, &IEEE_P_AND_ASHRAE, "IEEE Std P$1 and ASHRAE");
+    cleaned = replace_first(cleaned, &ISO_IEC_DATED, "$1");
+    cleaned = replace_first(cleaned, &ISO_IEC_YEAR, "$1");
+    cleaned = replace_first(cleaned, &ISO_IEC_COLON_A, "$1:$2");
+    cleaned = replace_first(cleaned, &ISO_IEC_COLON_B, "$1:$2");
+    cleaned = replace_first(cleaned, &IEC_IEEE_UNDERSCORE, "$1/D");
     // The printed publisher order is identity (pubid#469): no
     // IEEE/ISO/IEC or IEEE/IEC/ISO rewrites.
-    cleaned = replace_first(&cleaned, &IEEE_IEEE_SPACE_D, "$1/D$2");
-    cleaned = replace_first(&cleaned, &IEEE_IEEE_STAGE, "$1/$2");
-    cleaned = replace_first(&cleaned, &ISO_SPACE_IEEE, "ISO/IEC/IEEE");
-    cleaned = replace_first(&cleaned, &ISO_SPACE_IEC, "ISO/IEC");
-    cleaned = replace_first(&cleaned, &IS0, "ISO/");
-    cleaned = replace_first(&cleaned, &IEEE_DASH_P, "ISO/IEC/IEEE P$1-$2/DIS, $3");
-    cleaned = replace_first(&cleaned, &CSA_DRAFT_NUM, "IEEE/CSA $1/D$3");
-    cleaned = replace_first(&cleaned, &APPROVED_DRAFT_P, "IEEE Approved Draft Std $1");
-    cleaned = replace_first(&cleaned, &APPROVED_DRAFT_SLASH, "$1/D");
-    cleaned = replace_first(&cleaned, &AIEE_NO_DOT, "AIEE No. $1");
-    cleaned = replace_first(&cleaned, &AIEE_NO_LOWER, "AIEE No ");
-    cleaned = replace_first(&cleaned, &AIEE_STD_NO, "AIEE Standard No ");
-    cleaned = replace_first(&cleaned, &IEEE_PSI, "IEEE/ASTM PSI $1");
-    cleaned = replace_first(&cleaned, &IEEE_IEEE_PC_UNDERSCORE, "$1/D");
-    cleaned = replace_first(&cleaned, &IEC_P_IEEE_PC, "IEC/IEEE $2/D");
-    cleaned = replace_first(&cleaned, &IEC_IEC_P, "IEC/IEEE $1");
-    cleaned = replace_first(&cleaned, &NACE_IEEE, "$1 ($2)");
-    cleaned = cleaned.replace("Edn.", "Edition");
-    cleaned = cleaned.replace("ASHARE", "ASHRAE");
-    cleaned = replace_first(&cleaned, &LEADING_PC, "P$1");
+    cleaned = replace_first(cleaned, &IEEE_IEEE_SPACE_D, "$1/D$2");
+    cleaned = replace_first(cleaned, &IEEE_IEEE_STAGE, "$1/$2");
+    cleaned = replace_first(cleaned, &ISO_SPACE_IEEE, "ISO/IEC/IEEE");
+    cleaned = replace_first(cleaned, &ISO_SPACE_IEC, "ISO/IEC");
+    cleaned = replace_first(cleaned, &IS0, "ISO/");
+    cleaned = replace_first(cleaned, &IEEE_DASH_P, "ISO/IEC/IEEE P$1-$2/DIS, $3");
+    cleaned = replace_first(cleaned, &CSA_DRAFT_NUM, "IEEE/CSA $1/D$3");
+    cleaned = replace_first(cleaned, &APPROVED_DRAFT_P, "IEEE Approved Draft Std $1");
+    cleaned = replace_first(cleaned, &APPROVED_DRAFT_SLASH, "$1/D");
+    cleaned = replace_first(cleaned, &AIEE_NO_DOT, "AIEE No. $1");
+    cleaned = replace_first(cleaned, &AIEE_NO_LOWER, "AIEE No ");
+    cleaned = replace_first(cleaned, &AIEE_STD_NO, "AIEE Standard No ");
+    cleaned = replace_first(cleaned, &IEEE_PSI, "IEEE/ASTM PSI $1");
+    cleaned = replace_first(cleaned, &IEEE_IEEE_PC_UNDERSCORE, "$1/D");
+    cleaned = replace_first(cleaned, &IEC_P_IEEE_PC, "IEC/IEEE $2/D");
+    cleaned = replace_first(cleaned, &IEC_IEC_P, "IEC/IEEE $1");
+    cleaned = replace_first(cleaned, &NACE_IEEE, "$1 ($2)");
+    cleaned = replace_literal(cleaned, "Edn.", "Edition");
+    cleaned = replace_literal(cleaned, "ASHARE", "ASHRAE");
+    cleaned = replace_first(cleaned, &LEADING_PC, "P$1");
     // A two-digit draft designator spelled without its D.
-    cleaned = replace_first(&cleaned, &TWO_DIGIT_DRAFT, "IEEE $1/D$2, $3 $4");
-    cleaned = replace_first(&cleaned, &DRAFT_GLUED_MONTH, "$1, $2");
-    cleaned = replace_first(&cleaned, &ANSI_IEEE_STD_COLON, "$1");
-    cleaned = replace_first(&cleaned, &IEEE_IEC_EDITION, "$1; $2");
-    cleaned = replace_first(&cleaned, &IEEE_NO_ASA, "IEEE Std $1 (ASA $2)");
+    cleaned = replace_first(cleaned, &TWO_DIGIT_DRAFT, "IEEE $1/D$2, $3 $4");
+    cleaned = replace_first(cleaned, &DRAFT_GLUED_MONTH, "$1, $2");
+    cleaned = replace_first(cleaned, &ANSI_IEEE_STD_COLON, "$1");
+    cleaned = replace_first(cleaned, &IEEE_IEC_EDITION, "$1; $2");
+    cleaned = replace_first(cleaned, &IEEE_NO_ASA, "IEEE Std $1 (ASA $2)");
     cleaned
 }
 
 /// The bare-IEEE Std insertion, with its two negative lookaheads spelled
 /// out: the `IEEE <digit>` head gains `Std` unless it already prints
 /// `Std`, or prints the ISO-style colon-year form.
-fn ieee_std_insertion(cleaned: &str) -> String {
+fn ieee_std_insertion(cleaned: String) -> String {
     static COLON_YEAR: LazyLock<Regex> =
         LazyLock::new(|| crate::regex_cache::cached_regex(r"^[\dA-Za-z.-]+:\d{4}\b"));
     let Some(rest) = cleaned.strip_prefix("IEEE ") else {
-        return cleaned.to_string();
+        return cleaned;
     };
     // `(?!Std\b)`
     if let Some(after) = rest.strip_prefix("Std") {
@@ -1137,15 +1168,15 @@ fn ieee_std_insertion(cleaned: &str) -> String {
             .next()
             .is_none_or(|c| !(c.is_ascii_alphanumeric() || c == '_'));
         if std_word_boundary {
-            return cleaned.to_string();
+            return cleaned;
         }
     }
     // `(?![\dA-Za-z.-]+:\d{4}\b)`
     if COLON_YEAR.is_match(rest) {
-        return cleaned.to_string();
+        return cleaned;
     }
     if !rest.starts_with(|c: char| c.is_ascii_digit()) {
-        return cleaned.to_string();
+        return cleaned;
     }
     format!("IEEE Std {rest}")
 }

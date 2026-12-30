@@ -736,7 +736,9 @@ fn apply_update_codes(input: &str) -> String {
     }
     let mut out = input.to_string();
     for (from, to) in UPDATE_CODE_PATTERNS {
-        out = out.replace(from, to);
+        if out.contains(from) {
+            out = out.replace(from, to);
+        }
     }
     out
 }

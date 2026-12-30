@@ -297,19 +297,21 @@ struct ParseReport<'a> {
 }
 
 fn report<'a>(input: &'a str, parsed: Parsed) -> ParseReport<'a> {
+    // One canonical-hash build feeds both the `_type` tag and the hash
+    // field: the tree is rebuilt per call and the batch lane reads it
+    // for every row.
+    let hash = parsed.identifier.to_hash();
     let urn = parsed.identifier.to_urn();
     let urn_scheme = urn.as_deref().map(urn_scheme);
     ParseReport {
         input,
-        type_tag: parsed
-            .identifier
-            .to_hash()
+        type_tag: hash
             .get("_type")
             .and_then(serde_json::Value::as_str)
             .unwrap_or_default()
             .to_string(),
         flavor: parsed.flavor,
-        hash: parsed.identifier.to_hash(),
+        hash,
         human: parsed.identifier.to_human(),
         urn,
         urn_scheme,
@@ -616,6 +618,17 @@ fn smoke() -> ExitCode {
     }
 }
 
+/// One `pubid batch` answer line: `{"id", "ok": true, "report"}` or
+/// `{"id", "ok": false}`. Serialized straight into the output stream —
+/// the row never passes through an intermediate `Value` tree.
+#[derive(Serialize)]
+struct BatchAnswer<'a> {
+    id: serde_json::Value,
+    ok: bool,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    report: Option<ParseReport<'a>>,
+}
+
 /// `pubid batch`: one process for a whole JSONL stream of rows (the
 /// identifier-parsing benchmark throughput lane — the per-row `parse`
 /// command pays a process spawn + artifact load per row). Reads
@@ -626,15 +639,36 @@ fn smoke() -> ExitCode {
 fn batch() -> ExitCode {
     use std::io::{BufRead, Write};
 
+    /// The output buffer: answers are batched instead of flushed per
+    /// row (one pipe write per answer was the lane's dominant syscall
+    /// and woke the reader per row).
+    const OUTPUT_BUFFER: usize = 64 * 1024;
+
     let stdin = std::io::stdin();
-    let mut out = std::io::BufWriter::new(std::io::stdout().lock());
-    for line in stdin.lock().lines() {
-        let Ok(line) = line else { break };
-        let line = line.trim();
-        if line.is_empty() {
+    // The reader's own buffer is the one the flush-before-blocking-read
+    // check inspects (`BufReader::buffer`); stdin's internal buffer is
+    // not exposed on its lock.
+    let mut reader = std::io::BufReader::with_capacity(OUTPUT_BUFFER, stdin.lock());
+    let mut out = std::io::BufWriter::with_capacity(OUTPUT_BUFFER, std::io::stdout().lock());
+    let mut line = String::new();
+    loop {
+        // An interactive consumer (one row in, wait for its answer)
+        // must never block on an answer still sitting in the buffer:
+        // flush whenever the next read would reach the stream — the
+        // reader has no buffered line left to hand out.
+        if reader.buffer().is_empty() {
+            let _ = out.flush();
+        }
+        line.clear();
+        match reader.read_line(&mut line) {
+            Ok(0) | Err(_) => break,
+            Ok(_) => {}
+        }
+        let trimmed = line.trim();
+        if trimmed.is_empty() {
             continue;
         }
-        let Ok(row) = serde_json::from_str::<serde_json::Value>(line) else {
+        let Ok(row) = serde_json::from_str::<serde_json::Value>(trimmed) else {
             continue;
         };
         let id = row.get("id").cloned().unwrap_or(serde_json::Value::Null);
@@ -643,16 +677,22 @@ fn batch() -> ExitCode {
             .and_then(serde_json::Value::as_str)
             .unwrap_or_default();
         let flavor = row.get("flavor").and_then(serde_json::Value::as_str);
-        let value = match parse_input(input, flavor) {
-            Ok(parsed) => serde_json::json!({
-                "id": id,
-                "ok": true,
-                "report": report(input, parsed),
-            }),
-            Err(_) => serde_json::json!({ "id": id, "ok": false }),
+        let answer = match parse_input(input, flavor) {
+            Ok(parsed) => BatchAnswer {
+                id,
+                ok: true,
+                report: Some(report(input, parsed)),
+            },
+            Err(_) => BatchAnswer {
+                id,
+                ok: false,
+                report: None,
+            },
         };
-        let _ = writeln!(out, "{value}");
-        let _ = out.flush();
+        if serde_json::to_writer(&mut out, &answer).is_ok() {
+            let _ = out.write_all(b"\n");
+        }
     }
+    let _ = out.flush();
     ExitCode::SUCCESS
 }
