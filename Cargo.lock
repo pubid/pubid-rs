@@ -997,7 +997,7 @@ dependencies = [
 
 [[package]]
 name = "pubid-wasm"
-version = "0.1.7"
+version = "0.1.8"
 dependencies = [
  "console_error_panic_hook",
  "js-sys",
