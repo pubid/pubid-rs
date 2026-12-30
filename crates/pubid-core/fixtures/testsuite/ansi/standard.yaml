@@ -26,6 +26,18 @@
 - id: ansi.standard.0003
   identifier:
     _type: pubid:ansi:standard
+    number: C135.2
+    year: '1987'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  representations:
+    human: ANSI C135.2-1987
+    urn: urn:ansi:C135.2:1987
+  style: v3
+- id: ansi.standard.0004
+  identifier:
+    _type: pubid:ansi:standard
     number: C135.22
     year: '1988'
     publisher:
@@ -35,7 +47,7 @@
     human: ANSI C135.22-1988
     urn: urn:ansi:C135.22:1988
   style: v3
-- id: ansi.standard.0004
+- id: ansi.standard.0005
   identifier:
     _type: pubid:ansi:standard
     number: C135.30
@@ -47,7 +59,7 @@
     human: ANSI C135.30-1988
     urn: urn:ansi:C135.30:1988
   style: v3
-- id: ansi.standard.0005
+- id: ansi.standard.0006
   identifier:
     _type: pubid:ansi:standard
     number: C135.31
@@ -59,7 +71,7 @@
     human: ANSI C135.31-1988
     urn: urn:ansi:C135.31:1988
   style: v3
-- id: ansi.standard.0006
+- id: ansi.standard.0007
   identifier:
     _type: pubid:ansi:standard
     number: C135.35
@@ -71,7 +83,7 @@
     human: ANSI C135.35-1988
     urn: urn:ansi:C135.35:1988
   style: v3
-- id: ansi.standard.0007
+- id: ansi.standard.0008
   identifier:
     _type: pubid:ansi:standard
     number: C135.38
@@ -83,7 +95,7 @@
     human: ANSI C135.38-1987
     urn: urn:ansi:C135.38:1987
   style: v3
-- id: ansi.standard.0008
+- id: ansi.standard.0009
   identifier:
     _type: pubid:ansi:standard
     number: C37.06
@@ -95,7 +107,7 @@
     human: ANSI C37.06-2000
     urn: urn:ansi:C37.06:2000
   style: v3
-- id: ansi.standard.0009
+- id: ansi.standard.0010
   identifier:
     _type: pubid:ansi:standard
     number: C37.06.1
@@ -107,7 +119,7 @@
     human: ANSI C37.06.1-2000
     urn: urn:ansi:C37.06.1:2000
   style: v3
-- id: ansi.standard.0010
+- id: ansi.standard.0011
   identifier:
     _type: pubid:ansi:standard
     number: C37.0781
@@ -119,7 +131,7 @@
     human: ANSI C37.0781-1972
     urn: urn:ansi:C37.0781:1972
   style: v3
-- id: ansi.standard.0011
+- id: ansi.standard.0012
   identifier:
     _type: pubid:ansi:standard
     number: C37.12
@@ -131,7 +143,7 @@
     human: ANSI C37.12-1981
     urn: urn:ansi:C37.12:1981
   style: v3
-- id: ansi.standard.0012
+- id: ansi.standard.0013
   identifier:
     _type: pubid:ansi:standard
     number: C37.121
@@ -143,7 +155,7 @@
     human: ANSI C37.121-1989
     urn: urn:ansi:C37.121:1989
   style: v3
-- id: ansi.standard.0013
+- id: ansi.standard.0014
   identifier:
     _type: pubid:ansi:standard
     number: C37.16
@@ -155,7 +167,7 @@
     human: ANSI C37.16-2000
     urn: urn:ansi:C37.16:2000
   style: v3
-- id: ansi.standard.0014
+- id: ansi.standard.0015
   identifier:
     _type: pubid:ansi:standard
     number: C37.17
@@ -167,7 +179,7 @@
     human: ANSI C37.17-1972
     urn: urn:ansi:C37.17:1972
   style: v3
-- id: ansi.standard.0015
+- id: ansi.standard.0016
   identifier:
     _type: pubid:ansi:standard
     number: C37.17
@@ -179,7 +191,7 @@
     human: ANSI C37.17-1997
     urn: urn:ansi:C37.17:1997
   style: v3
-- id: ansi.standard.0016
+- id: ansi.standard.0017
   identifier:
     _type: pubid:ansi:standard
     number: C37.22
@@ -191,7 +203,7 @@
     human: ANSI C37.22-1997
     urn: urn:ansi:C37.22:1997
   style: v3
-- id: ansi.standard.0017
+- id: ansi.standard.0018
   identifier:
     _type: pubid:ansi:standard
     number: C37.32
@@ -203,7 +215,7 @@
     human: ANSI C37.32-1996
     urn: urn:ansi:C37.32:1996
   style: v3
-- id: ansi.standard.0018
+- id: ansi.standard.0019
   identifier:
     _type: pubid:ansi:standard
     number: C37.42
@@ -215,7 +227,7 @@
     human: ANSI C37.42-1996
     urn: urn:ansi:C37.42:1996
   style: v3
-- id: ansi.standard.0019
+- id: ansi.standard.0020
   identifier:
     _type: pubid:ansi:standard
     number: C50.10
@@ -227,7 +239,19 @@
     human: ANSI C50.10-1977
     urn: urn:ansi:C50.10:1977
   style: v3
-- id: ansi.standard.0020
+- id: ansi.standard.0021
+  identifier:
+    _type: pubid:ansi:standard
+    number: C50.32
+    year: '1976'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  representations:
+    human: ANSI C50.32-1976
+    urn: urn:ansi:C50.32:1976
+  style: v3
+- id: ansi.standard.0022
   identifier:
     _type: pubid:ansi:standard
     number: C57.12.10
@@ -239,7 +263,7 @@
     human: ANSI C57.12.10-1988
     urn: urn:ansi:C57.12.10:1988
   style: v3
-- id: ansi.standard.0021
+- id: ansi.standard.0023
   identifier:
     _type: pubid:ansi:standard
     number: C57.12.10
@@ -251,7 +275,7 @@
     human: ANSI C57.12.10-1997
     urn: urn:ansi:C57.12.10:1997
   style: v3
-- id: ansi.standard.0022
+- id: ansi.standard.0024
   identifier:
     _type: pubid:ansi:standard
     number: C57.12.20
@@ -263,7 +287,7 @@
     human: ANSI C57.12.20-1997
     urn: urn:ansi:C57.12.20:1997
   style: v3
-- id: ansi.standard.0023
+- id: ansi.standard.0025
   identifier:
     _type: pubid:ansi:standard
     number: C57.12.21
@@ -275,7 +299,7 @@
     human: ANSI C57.12.21-1992
     urn: urn:ansi:C57.12.21:1992
   style: v3
-- id: ansi.standard.0024
+- id: ansi.standard.0026
   identifier:
     _type: pubid:ansi:standard
     number: C57.12.24
@@ -287,7 +311,7 @@
     human: ANSI C57.12.24-2000
     urn: urn:ansi:C57.12.24:2000
   style: v3
-- id: ansi.standard.0025
+- id: ansi.standard.0027
   identifier:
     _type: pubid:ansi:standard
     number: C57.12.25
@@ -299,7 +323,7 @@
     human: ANSI C57.12.25-1990
     urn: urn:ansi:C57.12.25:1990
   style: v3
-- id: ansi.standard.0026
+- id: ansi.standard.0028
   identifier:
     _type: pubid:ansi:standard
     number: C57.12.26
@@ -311,7 +335,7 @@
     human: ANSI C57.12.26-1987
     urn: urn:ansi:C57.12.26:1987
   style: v3
-- id: ansi.standard.0027
+- id: ansi.standard.0029
   identifier:
     _type: pubid:ansi:standard
     number: C57.12.29
@@ -323,7 +347,7 @@
     human: ANSI C57.12.29-1991
     urn: urn:ansi:C57.12.29:1991
   style: v3
-- id: ansi.standard.0028
+- id: ansi.standard.0030
   identifier:
     _type: pubid:ansi:standard
     number: C57.12.40
@@ -335,7 +359,7 @@
     human: ANSI C57.12.40-2000
     urn: urn:ansi:C57.12.40:2000
   style: v3
-- id: ansi.standard.0029
+- id: ansi.standard.0031
   identifier:
     _type: pubid:ansi:standard
     number: C57.12.52
@@ -347,7 +371,7 @@
     human: ANSI C57.12.52-1981
     urn: urn:ansi:C57.12.52:1981
   style: v3
-- id: ansi.standard.0030
+- id: ansi.standard.0032
   identifier:
     _type: pubid:ansi:standard
     number: C57.12.57
@@ -359,7 +383,7 @@
     human: ANSI C57.12.57-1987
     urn: urn:ansi:C57.12.57:1987
   style: v3
-- id: ansi.standard.0031
+- id: ansi.standard.0033
   identifier:
     _type: pubid:ansi:standard
     number: C57.13.2
@@ -371,7 +395,7 @@
     human: ANSI C57.13.2-1986
     urn: urn:ansi:C57.13.2:1986
   style: v3
-- id: ansi.standard.0032
+- id: ansi.standard.0034
   identifier:
     _type: pubid:ansi:standard
     number: C63.011
@@ -383,7 +407,7 @@
     human: ANSI C63.011-2000
     urn: urn:ansi:C63.011:2000
   style: v3
-- id: ansi.standard.0033
+- id: ansi.standard.0035
   identifier:
     _type: pubid:ansi:standard
     number: C63.10
@@ -395,7 +419,7 @@
     human: ANSI C63.10-2009
     urn: urn:ansi:C63.10:2009
   style: v3
-- id: ansi.standard.0034
+- id: ansi.standard.0036
   identifier:
     _type: pubid:ansi:standard
     number: C63.10
@@ -407,7 +431,7 @@
     human: ANSI C63.10-2013
     urn: urn:ansi:C63.10:2013
   style: v3
-- id: ansi.standard.0035
+- id: ansi.standard.0037
   identifier:
     _type: pubid:ansi:standard
     number: C63.10
@@ -419,7 +443,7 @@
     human: ANSI C63.10-2020
     urn: urn:ansi:C63.10:2020
   style: v3
-- id: ansi.standard.0036
+- id: ansi.standard.0038
   identifier:
     _type: pubid:ansi:standard
     number: C63.12
@@ -431,7 +455,7 @@
     human: ANSI C63.12-1987
     urn: urn:ansi:C63.12:1987
   style: v3
-- id: ansi.standard.0037
+- id: ansi.standard.0039
   identifier:
     _type: pubid:ansi:standard
     number: C63.12
@@ -443,7 +467,7 @@
     human: ANSI C63.12-1999
     urn: urn:ansi:C63.12:1999
   style: v3
-- id: ansi.standard.0038
+- id: ansi.standard.0040
   identifier:
     _type: pubid:ansi:standard
     number: C63.13
@@ -455,7 +479,7 @@
     human: ANSI C63.13-1991
     urn: urn:ansi:C63.13:1991
   style: v3
-- id: ansi.standard.0039
+- id: ansi.standard.0041
   identifier:
     _type: pubid:ansi:standard
     number: C63.14
@@ -467,7 +491,7 @@
     human: ANSI C63.14-1992
     urn: urn:ansi:C63.14:1992
   style: v3
-- id: ansi.standard.0040
+- id: ansi.standard.0042
   identifier:
     _type: pubid:ansi:standard
     number: C63.14
@@ -479,7 +503,7 @@
     human: ANSI C63.14-1998
     urn: urn:ansi:C63.14:1998
   style: v3
-- id: ansi.standard.0041
+- id: ansi.standard.0043
   identifier:
     _type: pubid:ansi:standard
     number: C63.14
@@ -491,7 +515,7 @@
     human: ANSI C63.14-2009
     urn: urn:ansi:C63.14:2009
   style: v3
-- id: ansi.standard.0042
+- id: ansi.standard.0044
   identifier:
     _type: pubid:ansi:standard
     number: C63.15
@@ -503,7 +527,7 @@
     human: ANSI C63.15-2010
     urn: urn:ansi:C63.15:2010
   style: v3
-- id: ansi.standard.0043
+- id: ansi.standard.0045
   identifier:
     _type: pubid:ansi:standard
     number: C63.15
@@ -515,7 +539,7 @@
     human: ANSI C63.15-2017
     urn: urn:ansi:C63.15:2017
   style: v3
-- id: ansi.standard.0044
+- id: ansi.standard.0046
   identifier:
     _type: pubid:ansi:standard
     number: C63.17
@@ -527,7 +551,7 @@
     human: ANSI C63.17-1998
     urn: urn:ansi:C63.17:1998
   style: v3
-- id: ansi.standard.0045
+- id: ansi.standard.0047
   identifier:
     _type: pubid:ansi:standard
     number: C63.17
@@ -539,7 +563,7 @@
     human: ANSI C63.17-2013
     urn: urn:ansi:C63.17:2013
   style: v3
-- id: ansi.standard.0046
+- id: ansi.standard.0048
   identifier:
     _type: pubid:ansi:standard
     number: C63.18
@@ -551,7 +575,7 @@
     human: ANSI C63.18-1997
     urn: urn:ansi:C63.18:1997
   style: v3
-- id: ansi.standard.0047
+- id: ansi.standard.0049
   identifier:
     _type: pubid:ansi:standard
     number: C63.19
@@ -563,7 +587,7 @@
     human: ANSI C63.19-2001
     urn: urn:ansi:C63.19:2001
   style: v3
-- id: ansi.standard.0048
+- id: ansi.standard.0050
   identifier:
     _type: pubid:ansi:standard
     number: C63.19
@@ -575,7 +599,7 @@
     human: ANSI C63.19-2007
     urn: urn:ansi:C63.19:2007
   style: v3
-- id: ansi.standard.0049
+- id: ansi.standard.0051
   identifier:
     _type: pubid:ansi:standard
     number: C63.2
@@ -587,7 +611,7 @@
     human: ANSI C63.2-1980
     urn: urn:ansi:C63.2:1980
   style: v3
-- id: ansi.standard.0050
+- id: ansi.standard.0052
   identifier:
     _type: pubid:ansi:standard
     number: C63.2
@@ -599,7 +623,7 @@
     human: ANSI C63.2-1987
     urn: urn:ansi:C63.2:1987
   style: v3
-- id: ansi.standard.0051
+- id: ansi.standard.0053
   identifier:
     _type: pubid:ansi:standard
     number: C63.2
@@ -611,7 +635,7 @@
     human: ANSI C63.2-1996
     urn: urn:ansi:C63.2:1996
   style: v3
-- id: ansi.standard.0052
+- id: ansi.standard.0054
   identifier:
     _type: pubid:ansi:standard
     number: C63.22
@@ -623,7 +647,7 @@
     human: ANSI C63.22-2004
     urn: urn:ansi:C63.22:2004
   style: v3
-- id: ansi.standard.0053
+- id: ansi.standard.0055
   identifier:
     _type: pubid:ansi:standard
     number: C63.23
@@ -635,7 +659,7 @@
     human: ANSI C63.23-2012
     urn: urn:ansi:C63.23:2012
   style: v3
-- id: ansi.standard.0054
+- id: ansi.standard.0056
   identifier:
     _type: pubid:ansi:standard
     number: C63.24
@@ -647,7 +671,7 @@
     human: ANSI C63.24-2021
     urn: urn:ansi:C63.24:2021
   style: v3
-- id: ansi.standard.0055
+- id: ansi.standard.0057
   identifier:
     _type: pubid:ansi:standard
     number: C63.25.1
@@ -659,7 +683,7 @@
     human: ANSI C63.25.1-2018
     urn: urn:ansi:C63.25.1:2018
   style: v3
-- id: ansi.standard.0056
+- id: ansi.standard.0058
   identifier:
     _type: pubid:ansi:standard
     number: C63.26
@@ -671,7 +695,7 @@
     human: ANSI C63.26-2015
     urn: urn:ansi:C63.26:2015
   style: v3
-- id: ansi.standard.0057
+- id: ansi.standard.0059
   identifier:
     _type: pubid:ansi:standard
     number: C63.27
@@ -683,7 +707,7 @@
     human: ANSI C63.27-2017
     urn: urn:ansi:C63.27:2017
   style: v3
-- id: ansi.standard.0058
+- id: ansi.standard.0060
   identifier:
     _type: pubid:ansi:standard
     number: C63.30
@@ -695,7 +719,19 @@
     human: ANSI C63.30-2021
     urn: urn:ansi:C63.30:2021
   style: v3
-- id: ansi.standard.0059
+- id: ansi.standard.0061
+  identifier:
+    _type: pubid:ansi:standard
+    number: C63.4
+    year: '1981'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  representations:
+    human: ANSI C63.4-1981
+    urn: urn:ansi:C63.4:1981
+  style: v3
+- id: ansi.standard.0062
   identifier:
     _type: pubid:ansi:standard
     number: C63.4
@@ -707,7 +743,7 @@
     human: ANSI C63.4-1991
     urn: urn:ansi:C63.4:1991
   style: v3
-- id: ansi.standard.0060
+- id: ansi.standard.0063
   identifier:
     _type: pubid:ansi:standard
     number: C63.4
@@ -719,7 +755,7 @@
     human: ANSI C63.4-1992
     urn: urn:ansi:C63.4:1992
   style: v3
-- id: ansi.standard.0061
+- id: ansi.standard.0064
   identifier:
     _type: pubid:ansi:standard
     number: C63.4
@@ -731,7 +767,7 @@
     human: ANSI C63.4-2001
     urn: urn:ansi:C63.4:2001
   style: v3
-- id: ansi.standard.0062
+- id: ansi.standard.0065
   identifier:
     _type: pubid:ansi:standard
     number: C63.4
@@ -743,7 +779,7 @@
     human: ANSI C63.4-2009
     urn: urn:ansi:C63.4:2009
   style: v3
-- id: ansi.standard.0063
+- id: ansi.standard.0066
   identifier:
     _type: pubid:ansi:standard
     number: C63.4
@@ -755,7 +791,7 @@
     human: ANSI C63.4-2014
     urn: urn:ansi:C63.4:2014
   style: v3
-- id: ansi.standard.0064
+- id: ansi.standard.0067
   identifier:
     _type: pubid:ansi:standard
     number: C63.5
@@ -767,7 +803,7 @@
     human: ANSI C63.5-1988
     urn: urn:ansi:C63.5:1988
   style: v3
-- id: ansi.standard.0065
+- id: ansi.standard.0068
   identifier:
     _type: pubid:ansi:standard
     number: C63.5
@@ -779,7 +815,7 @@
     human: ANSI C63.5-1998
     urn: urn:ansi:C63.5:1998
   style: v3
-- id: ansi.standard.0066
+- id: ansi.standard.0069
   identifier:
     _type: pubid:ansi:standard
     number: C63.6
@@ -791,7 +827,7 @@
     human: ANSI C63.6-1988
     urn: urn:ansi:C63.6:1988
   style: v3
-- id: ansi.standard.0067
+- id: ansi.standard.0070
   identifier:
     _type: pubid:ansi:standard
     number: C63.6
@@ -803,7 +839,7 @@
     human: ANSI C63.6-1996
     urn: urn:ansi:C63.6:1996
   style: v3
-- id: ansi.standard.0068
+- id: ansi.standard.0071
   identifier:
     _type: pubid:ansi:standard
     number: C63.7
@@ -815,7 +851,7 @@
     human: ANSI C63.7-1988
     urn: urn:ansi:C63.7:1988
   style: v3
-- id: ansi.standard.0069
+- id: ansi.standard.0072
   identifier:
     _type: pubid:ansi:standard
     number: C63.7
@@ -827,7 +863,7 @@
     human: ANSI C63.7-1992
     urn: urn:ansi:C63.7:1992
   style: v3
-- id: ansi.standard.0070
+- id: ansi.standard.0073
   identifier:
     _type: pubid:ansi:standard
     number: C63.9
@@ -839,7 +875,7 @@
     human: ANSI C63.9-2008
     urn: urn:ansi:C63.9:2008
   style: v3
-- id: ansi.standard.0071
+- id: ansi.standard.0074
   identifier:
     _type: pubid:ansi:standard
     number: C92.2
@@ -851,7 +887,7 @@
     human: ANSI C92.2-1987
     urn: urn:ansi:C92.2:1987
   style: v3
-- id: ansi.standard.0072
+- id: ansi.standard.0075
   identifier:
     _type: pubid:ansi:standard
     number: C93.1
@@ -863,7 +899,7 @@
     human: ANSI C93.1-1999
     urn: urn:ansi:C93.1:1999
   style: v3
-- id: ansi.standard.0073
+- id: ansi.standard.0076
   identifier:
     _type: pubid:ansi:standard
     number: C93.3
@@ -875,7 +911,7 @@
     human: ANSI C93.3-1995
     urn: urn:ansi:C93.3:1995
   style: v3
-- id: ansi.standard.0074
+- id: ansi.standard.0077
   identifier:
     _type: pubid:ansi:standard
     number: C93.5
@@ -887,7 +923,7 @@
     human: ANSI C93.5-1997
     urn: urn:ansi:C93.5:1997
   style: v3
-- id: ansi.standard.0075
+- id: ansi.standard.0078
   identifier:
     _type: pubid:ansi:standard
     number: C95.1
@@ -899,7 +935,7 @@
     human: ANSI C95.1-1982
     urn: urn:ansi:C95.1:1982
   style: v3
-- id: ansi.standard.0076
+- id: ansi.standard.0079
   identifier:
     _type: pubid:ansi:standard
     number: C95.2
@@ -911,7 +947,7 @@
     human: ANSI C95.2-1982
     urn: urn:ansi:C95.2:1982
   style: v3
-- id: ansi.standard.0077
+- id: ansi.standard.0080
   identifier:
     _type: pubid:ansi:standard
     number: C95.3
@@ -923,7 +959,7 @@
     human: ANSI C95.3-1973
     urn: urn:ansi:C95.3:1973
   style: v3
-- id: ansi.standard.0078
+- id: ansi.standard.0081
   identifier:
     _type: pubid:ansi:standard
     number: C95.5
@@ -935,7 +971,7 @@
     human: ANSI C95.5-1981
     urn: urn:ansi:C95.5:1981
   style: v3
-- id: ansi.standard.0079
+- id: ansi.standard.0082
   identifier:
     _type: pubid:ansi:standard
     number: N317
@@ -947,7 +983,7 @@
     human: ANSI N317-1980
     urn: urn:ansi:N317:1980
   style: v3
-- id: ansi.standard.0080
+- id: ansi.standard.0083
   identifier:
     _type: pubid:ansi:standard
     number: N320
@@ -959,7 +995,7 @@
     human: ANSI N320-1979
     urn: urn:ansi:N320:1979
   style: v3
-- id: ansi.standard.0081
+- id: ansi.standard.0084
   identifier:
     _type: pubid:ansi:standard
     number: N322
@@ -971,7 +1007,7 @@
     human: ANSI N322-1977
     urn: urn:ansi:N322:1977
   style: v3
-- id: ansi.standard.0082
+- id: ansi.standard.0085
   identifier:
     _type: pubid:ansi:standard
     number: N322
@@ -983,7 +1019,7 @@
     human: ANSI N322-1997
     urn: urn:ansi:N322:1997
   style: v3
-- id: ansi.standard.0083
+- id: ansi.standard.0086
   identifier:
     _type: pubid:ansi:standard
     number: N323
@@ -995,7 +1031,7 @@
     human: ANSI N323-1978
     urn: urn:ansi:N323:1978
   style: v3
-- id: ansi.standard.0084
+- id: ansi.standard.0087
   identifier:
     _type: pubid:ansi:standard
     number: N323A
@@ -1007,7 +1043,7 @@
     human: ANSI N323A-1997
     urn: urn:ansi:N323A:1997
   style: v3
-- id: ansi.standard.0085
+- id: ansi.standard.0088
   identifier:
     _type: pubid:ansi:standard
     number: N323B
@@ -1019,7 +1055,7 @@
     human: ANSI N323B-2003
     urn: urn:ansi:N323B:2003
   style: v3
-- id: ansi.standard.0086
+- id: ansi.standard.0089
   identifier:
     _type: pubid:ansi:standard
     number: N323D
@@ -1031,7 +1067,7 @@
     human: ANSI N323D-2002
     urn: urn:ansi:N323D:2002
   style: v3
-- id: ansi.standard.0087
+- id: ansi.standard.0090
   identifier:
     _type: pubid:ansi:standard
     number: N42.12
@@ -1043,7 +1079,7 @@
     human: ANSI N42.12-1980
     urn: urn:ansi:N42.12:1980
   style: v3
-- id: ansi.standard.0088
+- id: ansi.standard.0091
   identifier:
     _type: pubid:ansi:standard
     number: N42.12
@@ -1055,7 +1091,7 @@
     human: ANSI N42.12-1994
     urn: urn:ansi:N42.12:1994
   style: v3
-- id: ansi.standard.0089
+- id: ansi.standard.0092
   identifier:
     _type: pubid:ansi:standard
     number: N42.13
@@ -1067,7 +1103,7 @@
     human: ANSI N42.13-1986
     urn: urn:ansi:N42.13:1986
   style: v3
-- id: ansi.standard.0090
+- id: ansi.standard.0093
   identifier:
     _type: pubid:ansi:standard
     number: N42.14
@@ -1079,7 +1115,7 @@
     human: ANSI N42.14-1978
     urn: urn:ansi:N42.14:1978
   style: v3
-- id: ansi.standard.0091
+- id: ansi.standard.0094
   identifier:
     _type: pubid:ansi:standard
     number: N42.14
@@ -1091,7 +1127,7 @@
     human: ANSI N42.14-1991
     urn: urn:ansi:N42.14:1991
   style: v3
-- id: ansi.standard.0092
+- id: ansi.standard.0095
   identifier:
     _type: pubid:ansi:standard
     number: N42.14
@@ -1103,7 +1139,7 @@
     human: ANSI N42.14-1999
     urn: urn:ansi:N42.14:1999
   style: v3
-- id: ansi.standard.0093
+- id: ansi.standard.0096
   identifier:
     _type: pubid:ansi:standard
     number: N42.15
@@ -1115,7 +1151,7 @@
     human: ANSI N42.15-1980
     urn: urn:ansi:N42.15:1980
   style: v3
-- id: ansi.standard.0094
+- id: ansi.standard.0097
   identifier:
     _type: pubid:ansi:standard
     number: N42.15
@@ -1127,7 +1163,7 @@
     human: ANSI N42.15-1990
     urn: urn:ansi:N42.15:1990
   style: v3
-- id: ansi.standard.0095
+- id: ansi.standard.0098
   identifier:
     _type: pubid:ansi:standard
     number: N42.15
@@ -1139,7 +1175,7 @@
     human: ANSI N42.15-1997
     urn: urn:ansi:N42.15:1997
   style: v3
-- id: ansi.standard.0096
+- id: ansi.standard.0099
   identifier:
     _type: pubid:ansi:standard
     number: N42.16
@@ -1151,7 +1187,7 @@
     human: ANSI N42.16-1986
     urn: urn:ansi:N42.16:1986
   style: v3
-- id: ansi.standard.0097
+- id: ansi.standard.0100
   identifier:
     _type: pubid:ansi:standard
     number: N42.17A
@@ -1163,7 +1199,7 @@
     human: ANSI N42.17A-1989
     urn: urn:ansi:N42.17A:1989
   style: v3
-- id: ansi.standard.0098
+- id: ansi.standard.0101
   identifier:
     _type: pubid:ansi:standard
     number: N42.17B
@@ -1175,7 +1211,7 @@
     human: ANSI N42.17B-1989
     urn: urn:ansi:N42.17B:1989
   style: v3
-- id: ansi.standard.0099
+- id: ansi.standard.0102
   identifier:
     _type: pubid:ansi:standard
     number: N42.17C
@@ -1187,7 +1223,7 @@
     human: ANSI N42.17C-1989
     urn: urn:ansi:N42.17C:1989
   style: v3
-- id: ansi.standard.0100
+- id: ansi.standard.0103
   identifier:
     _type: pubid:ansi:standard
     number: N42.18
@@ -1199,7 +1235,7 @@
     human: ANSI N42.18-1980
     urn: urn:ansi:N42.18:1980
   style: v3
-- id: ansi.standard.0101
+- id: ansi.standard.0104
   identifier:
     _type: pubid:ansi:standard
     number: N42.20
@@ -1211,7 +1247,7 @@
     human: ANSI N42.20-1995
     urn: urn:ansi:N42.20:1995
   style: v3
-- id: ansi.standard.0102
+- id: ansi.standard.0105
   identifier:
     _type: pubid:ansi:standard
     number: N42.22
@@ -1223,7 +1259,7 @@
     human: ANSI N42.22-1995
     urn: urn:ansi:N42.22:1995
   style: v3
-- id: ansi.standard.0103
+- id: ansi.standard.0106
   identifier:
     _type: pubid:ansi:standard
     number: N42.23
@@ -1235,7 +1271,7 @@
     human: ANSI N42.23-1996
     urn: urn:ansi:N42.23:1996
   style: v3
-- id: ansi.standard.0104
+- id: ansi.standard.0107
   identifier:
     _type: pubid:ansi:standard
     number: N42.25
@@ -1247,7 +1283,7 @@
     human: ANSI N42.25-1997
     urn: urn:ansi:N42.25:1997
   style: v3
-- id: ansi.standard.0105
+- id: ansi.standard.0108
   identifier:
     _type: pubid:ansi:standard
     number: N42.27
@@ -1259,7 +1295,7 @@
     human: ANSI N42.27-1999
     urn: urn:ansi:N42.27:1999
   style: v3
-- id: ansi.standard.0106
+- id: ansi.standard.0109
   identifier:
     _type: pubid:ansi:standard
     number: N42.28
@@ -1271,7 +1307,7 @@
     human: ANSI N42.28-2002
     urn: urn:ansi:N42.28:2002
   style: v3
-- id: ansi.standard.0107
+- id: ansi.standard.0110
   identifier:
     _type: pubid:ansi:standard
     number: N42.30
@@ -1283,7 +1319,7 @@
     human: ANSI N42.30-2002
     urn: urn:ansi:N42.30:2002
   style: v3
-- id: ansi.standard.0108
+- id: ansi.standard.0111
   identifier:
     _type: pubid:ansi:standard
     number: N42.31
@@ -1295,7 +1331,7 @@
     human: ANSI N42.31-2003
     urn: urn:ansi:N42.31:2003
   style: v3
-- id: ansi.standard.0109
+- id: ansi.standard.0112
   identifier:
     _type: pubid:ansi:standard
     number: N42.32
@@ -1307,7 +1343,7 @@
     human: ANSI N42.32-2003
     urn: urn:ansi:N42.32:2003
   style: v3
-- id: ansi.standard.0110
+- id: ansi.standard.0113
   identifier:
     _type: pubid:ansi:standard
     number: N42.33
@@ -1319,7 +1355,7 @@
     human: ANSI N42.33-2003
     urn: urn:ansi:N42.33:2003
   style: v3
-- id: ansi.standard.0111
+- id: ansi.standard.0114
   identifier:
     _type: pubid:ansi:standard
     number: N42.34
@@ -1331,7 +1367,7 @@
     human: ANSI N42.34-2003
     urn: urn:ansi:N42.34:2003
   style: v3
-- id: ansi.standard.0112
+- id: ansi.standard.0115
   identifier:
     _type: pubid:ansi:standard
     number: N42.35
@@ -1343,7 +1379,7 @@
     human: ANSI N42.35-2004
     urn: urn:ansi:N42.35:2004
   style: v3
-- id: ansi.standard.0113
+- id: ansi.standard.0116
   identifier:
     _type: pubid:ansi:standard
     number: N42.37
@@ -1355,7 +1391,7 @@
     human: ANSI N42.37-2006
     urn: urn:ansi:N42.37:2006
   style: v3
-- id: ansi.standard.0114
+- id: ansi.standard.0117
   identifier:
     _type: pubid:ansi:standard
     number: N42.38
@@ -1367,7 +1403,7 @@
     human: ANSI N42.38-2006
     urn: urn:ansi:N42.38:2006
   style: v3
-- id: ansi.standard.0115
+- id: ansi.standard.0118
   identifier:
     _type: pubid:ansi:standard
     number: N42.4
@@ -1379,7 +1415,7 @@
     human: ANSI N42.4-1971
     urn: urn:ansi:N42.4:1971
   style: v3
-- id: ansi.standard.0116
+- id: ansi.standard.0119
   identifier:
     _type: pubid:ansi:standard
     number: N42.41
@@ -1391,7 +1427,19 @@
     human: ANSI N42.41-2007
     urn: urn:ansi:N42.41:2007
   style: v3
-- id: ansi.standard.0117
+- id: ansi.standard.0120
+  identifier:
+    _type: pubid:ansi:standard
+    number: N42.41
+    year: '2021'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  representations:
+    human: ANSI N42.41-2021
+    urn: urn:ansi:N42.41:2021
+  style: v3
+- id: ansi.standard.0121
   identifier:
     _type: pubid:ansi:standard
     number: N42.42
@@ -1403,7 +1451,7 @@
     human: ANSI N42.42-2006
     urn: urn:ansi:N42.42:2006
   style: v3
-- id: ansi.standard.0118
+- id: ansi.standard.0122
   identifier:
     _type: pubid:ansi:standard
     number: N42.43
@@ -1415,7 +1463,7 @@
     human: ANSI N42.43-2006
     urn: urn:ansi:N42.43:2006
   style: v3
-- id: ansi.standard.0119
+- id: ansi.standard.0123
   identifier:
     _type: pubid:ansi:standard
     number: N42.45
@@ -1427,7 +1475,19 @@
     human: ANSI N42.45-2011
     urn: urn:ansi:N42.45:2011
   style: v3
-- id: ansi.standard.0120
+- id: ansi.standard.0124
+  identifier:
+    _type: pubid:ansi:standard
+    number: N42.45
+    year: '2021'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  representations:
+    human: ANSI N42.45-2021
+    urn: urn:ansi:N42.45:2021
+  style: v3
+- id: ansi.standard.0125
   identifier:
     _type: pubid:ansi:standard
     number: N42.46
@@ -1439,7 +1499,7 @@
     human: ANSI N42.46-2008
     urn: urn:ansi:N42.46:2008
   style: v3
-- id: ansi.standard.0121
+- id: ansi.standard.0126
   identifier:
     _type: pubid:ansi:standard
     number: N42.47
@@ -1451,7 +1511,7 @@
     human: ANSI N42.47-2010
     urn: urn:ansi:N42.47:2010
   style: v3
-- id: ansi.standard.0122
+- id: ansi.standard.0127
   identifier:
     _type: pubid:ansi:standard
     number: N42.48
@@ -1463,7 +1523,7 @@
     human: ANSI N42.48-2008
     urn: urn:ansi:N42.48:2008
   style: v3
-- id: ansi.standard.0123
+- id: ansi.standard.0128
   identifier:
     _type: pubid:ansi:standard
     number: N42.49A
@@ -1475,7 +1535,7 @@
     human: ANSI N42.49A-2011
     urn: urn:ansi:N42.49A:2011
   style: v3
-- id: ansi.standard.0124
+- id: ansi.standard.0129
   identifier:
     _type: pubid:ansi:standard
     number: N42.49B
@@ -1487,7 +1547,7 @@
     human: ANSI N42.49B-2013
     urn: urn:ansi:N42.49B:2013
   style: v3
-- id: ansi.standard.0125
+- id: ansi.standard.0130
   identifier:
     _type: pubid:ansi:standard
     number: N42.5
@@ -1499,7 +1559,19 @@
     human: ANSI N42.5-1965
     urn: urn:ansi:N42.5:1965
   style: v3
-- id: ansi.standard.0126
+- id: ansi.standard.0131
+  identifier:
+    _type: pubid:ansi:standard
+    number: N42.50
+    year: '2022'
+    publisher:
+      body: ANSI
+    date_separator: "-"
+  representations:
+    human: ANSI N42.50-2022
+    urn: urn:ansi:N42.50:2022
+  style: v3
+- id: ansi.standard.0132
   identifier:
     _type: pubid:ansi:standard
     number: N42.53
@@ -1511,7 +1583,7 @@
     human: ANSI N42.53-2013
     urn: urn:ansi:N42.53:2013
   style: v3
-- id: ansi.standard.0127
+- id: ansi.standard.0133
   identifier:
     _type: pubid:ansi:standard
     number: N42.54
@@ -1523,7 +1595,7 @@
     human: ANSI N42.54-2018
     urn: urn:ansi:N42.54:2018
   style: v3
-- id: ansi.standard.0128
+- id: ansi.standard.0134
   identifier:
     _type: pubid:ansi:standard
     number: N42.55
@@ -1535,7 +1607,7 @@
     human: ANSI N42.55-2013
     urn: urn:ansi:N42.55:2013
   style: v3
-- id: ansi.standard.0129
+- id: ansi.standard.0135
   identifier:
     _type: pubid:ansi:standard
     number: N42.6
@@ -1547,7 +1619,7 @@
     human: ANSI N42.6-1980
     urn: urn:ansi:N42.6:1980
   style: v3
-- id: ansi.standard.0130
+- id: ansi.standard.0136
   identifier:
     _type: pubid:ansi:standard
     number: N42.60
@@ -1559,7 +1631,7 @@
     human: ANSI N42.60-2019
     urn: urn:ansi:N42.60:2019
   style: v3
-- id: ansi.standard.0131
+- id: ansi.standard.0137
   identifier:
     _type: pubid:ansi:standard
     number: N449.1
@@ -1571,7 +1643,7 @@
     human: ANSI N449.1-1978
     urn: urn:ansi:N449.1:1978
   style: v3
-- id: ansi.standard.0132
+- id: ansi.standard.0138
   identifier:
     _type: pubid:ansi:standard
     number: X3.4
@@ -1583,7 +1655,7 @@
     human: ANSI X3.4-1986
     urn: urn:ansi:X3.4:1986
   style: v3
-- id: ansi.standard.0133
+- id: ansi.standard.0139
   identifier:
     _type: pubid:ansi:standard
     number: X9.62
@@ -1595,7 +1667,7 @@
     human: ANSI X9.62-2005
     urn: urn:ansi:X9.62:2005
   style: v3
-- id: ansi.standard.0134
+- id: ansi.standard.0140
   identifier:
     _type: pubid:ansi:standard
     number: X9.8
@@ -1607,7 +1679,7 @@
     human: ANSI X9.8-1:2007
     urn: urn:ansi:X9.8:-1:2007
   style: v3
-- id: ansi.standard.0135
+- id: ansi.standard.0141
   identifier:
     _type: pubid:ansi:standard
     number: X9.95
@@ -1619,7 +1691,7 @@
     human: ANSI X9.95-2022
     urn: urn:ansi:X9.95:2022
   style: v3
-- id: ansi.standard.0136
+- id: ansi.standard.0142
   identifier:
     _type: pubid:ansi:standard
     number: Y32.9
@@ -1631,7 +1703,7 @@
     human: ANSI Y32.9-1972
     urn: urn:ansi:Y32.9:1972
   style: v3
-- id: ansi.standard.0137
+- id: ansi.standard.0143
   identifier:
     _type: pubid:ansi:standard
     number: Z535.1
@@ -1643,7 +1715,7 @@
     human: ANSI Z535.1-2022
     urn: urn:ansi:Z535.1:2022
   style: v3
-- id: ansi.standard.0138
+- id: ansi.standard.0144
   identifier:
     _type: pubid:ansi:standard
     number: ST79
@@ -1656,7 +1728,7 @@
     human: ANSI/AAMI ST79:2017
     urn: urn:ansi-aami:ST79:2017
   style: v3
-- id: ansi.standard.0139
+- id: ansi.standard.0145
   identifier:
     _type: pubid:ansi:standard
     number: '8.1'
@@ -1671,7 +1743,7 @@
     human: ANSI/ANS-8.1-2014
     urn: urn:ansi-ans:8.1:2014
   style: v3
-- id: ansi.standard.0140
+- id: ansi.standard.0146
   identifier:
     _type: pubid:ansi:standard
     number: X9.95
@@ -1685,7 +1757,7 @@
     human: ANSI/ASC X9.95-2022
     urn: urn:ansi-asc:X9.95:2022
   style: v3
-- id: ansi.standard.0141
+- id: ansi.standard.0147
   identifier:
     _type: pubid:ansi:standard
     number: '90.1'
@@ -1699,7 +1771,7 @@
     human: ANSI/ASHRAE 90.1-2019
     urn: urn:ansi-ashrae:90.1:2019
   style: v3
-- id: ansi.standard.0142
+- id: ansi.standard.0148
   identifier:
     _type: pubid:ansi:standard
     number: '90.1'
@@ -1714,7 +1786,7 @@
     human: ANSI/ASHRAE/IES 90.1-2019
     urn: urn:ansi-ashrae-ies:90.1:2019
   style: v3
-- id: ansi.standard.0143
+- id: ansi.standard.0149
   identifier:
     _type: pubid:ansi:standard
     number: B16.5
@@ -1726,7 +1798,7 @@
     human: ANSI/ASME B16.5
     urn: urn:ansi-asme:B16.5
   style: v3
-- id: ansi.standard.0144
+- id: ansi.standard.0150
   identifier:
     _type: pubid:ansi:standard
     number: Z359.1
@@ -1740,7 +1812,7 @@
     human: ANSI/ASSP Z359.1-2020
     urn: urn:ansi-assp:Z359.1:2020
   style: v3
-- id: ansi.standard.0145
+- id: ansi.standard.0151
   identifier:
     _type: pubid:ansi:standard
     number: E1527
@@ -1752,7 +1824,7 @@
     human: ANSI/ASTM E1527
     urn: urn:ansi-astm:E1527
   style: v3
-- id: ansi.standard.0146
+- id: ansi.standard.0152
   identifier:
     _type: pubid:ansi:standard
     number: E1527
@@ -1766,7 +1838,7 @@
     human: ANSI/ASTM E1527-2013
     urn: urn:ansi-astm:E1527:2013
   style: v3
-- id: ansi.standard.0147
+- id: ansi.standard.0153
   identifier:
     _type: pubid:ansi:standard
     number: '60601'
@@ -1779,7 +1851,7 @@
     human: ANSI/IEC 60601-1
     urn: urn:ansi-iec:60601:-1
   style: v3
-- id: ansi.standard.0148
+- id: ansi.standard.0154
   identifier:
     _type: pubid:ansi:standard
     number: '1'
@@ -1793,7 +1865,7 @@
     human: ANSI/IEEE 1-1986
     urn: urn:ansi-ieee:1:1986
   style: v3
-- id: ansi.standard.0149
+- id: ansi.standard.0155
   identifier:
     _type: pubid:ansi:standard
     number: '1000'
@@ -1807,7 +1879,7 @@
     human: ANSI/IEEE 1000-1987
     urn: urn:ansi-ieee:1000:1987
   style: v3
-- id: ansi.standard.0150
+- id: ansi.standard.0156
   identifier:
     _type: pubid:ansi:standard
     number: '1001'
@@ -1821,7 +1893,7 @@
     human: ANSI/IEEE 1001-1988
     urn: urn:ansi-ieee:1001:1988
   style: v3
-- id: ansi.standard.0151
+- id: ansi.standard.0157
   identifier:
     _type: pubid:ansi:standard
     number: '1004'
@@ -1835,7 +1907,7 @@
     human: ANSI/IEEE 1004-1987
     urn: urn:ansi-ieee:1004:1987
   style: v3
-- id: ansi.standard.0152
+- id: ansi.standard.0158
   identifier:
     _type: pubid:ansi:standard
     number: '1008'
@@ -1849,7 +1921,7 @@
     human: ANSI/IEEE 1008-1987
     urn: urn:ansi-ieee:1008:1987
   style: v3
-- id: ansi.standard.0153
+- id: ansi.standard.0159
   identifier:
     _type: pubid:ansi:standard
     number: '1010'
@@ -1863,7 +1935,7 @@
     human: ANSI/IEEE 1010-1987
     urn: urn:ansi-ieee:1010:1987
   style: v3
-- id: ansi.standard.0154
+- id: ansi.standard.0160
   identifier:
     _type: pubid:ansi:standard
     number: '1014'
@@ -1877,7 +1949,7 @@
     human: ANSI/IEEE 1014-1987
     urn: urn:ansi-ieee:1014:1987
   style: v3
-- id: ansi.standard.0155
+- id: ansi.standard.0161
   identifier:
     _type: pubid:ansi:standard
     number: '1021'
@@ -1891,7 +1963,7 @@
     human: ANSI/IEEE 1021-1988
     urn: urn:ansi-ieee:1021:1988
   style: v3
-- id: ansi.standard.0156
+- id: ansi.standard.0162
   identifier:
     _type: pubid:ansi:standard
     number: '1030'
@@ -1905,7 +1977,7 @@
     human: ANSI/IEEE 1030-1987
     urn: urn:ansi-ieee:1030:1987
   style: v3
-- id: ansi.standard.0157
+- id: ansi.standard.0163
   identifier:
     _type: pubid:ansi:standard
     number: '1035'
@@ -1919,7 +1991,7 @@
     human: ANSI/IEEE 1035-1989
     urn: urn:ansi-ieee:1035:1989
   style: v3
-- id: ansi.standard.0158
+- id: ansi.standard.0164
   identifier:
     _type: pubid:ansi:standard
     number: '1042'
@@ -1933,7 +2005,7 @@
     human: ANSI/IEEE 1042-1987
     urn: urn:ansi-ieee:1042:1987
   style: v3
-- id: ansi.standard.0159
+- id: ansi.standard.0165
   identifier:
     _type: pubid:ansi:standard
     number: '1051'
@@ -1947,7 +2019,7 @@
     human: ANSI/IEEE 1051-1988
     urn: urn:ansi-ieee:1051:1988
   style: v3
-- id: ansi.standard.0160
+- id: ansi.standard.0166
   identifier:
     _type: pubid:ansi:standard
     number: '1070'
@@ -1961,7 +2033,7 @@
     human: ANSI/IEEE 1070-1988
     urn: urn:ansi-ieee:1070:1988
   style: v3
-- id: ansi.standard.0161
+- id: ansi.standard.0167
   identifier:
     _type: pubid:ansi:standard
     number: '1076'
@@ -1975,7 +2047,7 @@
     human: ANSI/IEEE 1076-1993
     urn: urn:ansi-ieee:1076:1993
   style: v3
-- id: ansi.standard.0162
+- id: ansi.standard.0168
   identifier:
     _type: pubid:ansi:standard
     number: '1084'
@@ -1989,7 +2061,7 @@
     human: ANSI/IEEE 1084-1986
     urn: urn:ansi-ieee:1084:1986
   style: v3
-- id: ansi.standard.0163
+- id: ansi.standard.0169
   identifier:
     _type: pubid:ansi:standard
     number: '1096'
@@ -2003,7 +2075,7 @@
     human: ANSI/IEEE 1096-1988
     urn: urn:ansi-ieee:1096:1988
   style: v3
-- id: ansi.standard.0164
+- id: ansi.standard.0170
   identifier:
     _type: pubid:ansi:standard
     number: '1101'
@@ -2017,7 +2089,7 @@
     human: ANSI/IEEE 1101-1987
     urn: urn:ansi-ieee:1101:1987
   style: v3
-- id: ansi.standard.0165
+- id: ansi.standard.0171
   identifier:
     _type: pubid:ansi:standard
     number: '1106'
@@ -2031,7 +2103,7 @@
     human: ANSI/IEEE 1106-1987
     urn: urn:ansi-ieee:1106:1987
   style: v3
-- id: ansi.standard.0166
+- id: ansi.standard.0172
   identifier:
     _type: pubid:ansi:standard
     number: '1122'
@@ -2045,7 +2117,7 @@
     human: ANSI/IEEE 1122-1987
     urn: urn:ansi-ieee:1122:1987
   style: v3
-- id: ansi.standard.0167
+- id: ansi.standard.0173
   identifier:
     _type: pubid:ansi:standard
     number: '113'
@@ -2059,7 +2131,7 @@
     human: ANSI/IEEE 113-1985
     urn: urn:ansi-ieee:113:1985
   style: v3
-- id: ansi.standard.0168
+- id: ansi.standard.0174
   identifier:
     _type: pubid:ansi:standard
     number: '1131'
@@ -2073,7 +2145,7 @@
     human: ANSI/IEEE 1131-1987
     urn: urn:ansi-ieee:1131:1987
   style: v3
-- id: ansi.standard.0169
+- id: ansi.standard.0175
   identifier:
     _type: pubid:ansi:standard
     number: '116'
@@ -2087,7 +2159,7 @@
     human: ANSI/IEEE 116-1975
     urn: urn:ansi-ieee:116:1975
   style: v3
-- id: ansi.standard.0170
+- id: ansi.standard.0176
   identifier:
     _type: pubid:ansi:standard
     number: '152'
@@ -2101,7 +2173,7 @@
     human: ANSI/IEEE 152-1953
     urn: urn:ansi-ieee:152:1953
   style: v3
-- id: ansi.standard.0171
+- id: ansi.standard.0177
   identifier:
     _type: pubid:ansi:standard
     number: '275'
@@ -2115,7 +2187,7 @@
     human: ANSI/IEEE 275-1981
     urn: urn:ansi-ieee:275:1981
   style: v3
-- id: ansi.standard.0172
+- id: ansi.standard.0178
   identifier:
     _type: pubid:ansi:standard
     number: '450'
@@ -2129,7 +2201,7 @@
     human: ANSI/IEEE 450-1980
     urn: urn:ansi-ieee:450:1980
   style: v3
-- id: ansi.standard.0173
+- id: ansi.standard.0179
   identifier:
     _type: pubid:ansi:standard
     number: 802.1b
@@ -2143,7 +2215,7 @@
     human: ANSI/IEEE 802.1b-1995
     urn: urn:ansi-ieee:802.1b:1995
   style: v3
-- id: ansi.standard.0174
+- id: ansi.standard.0180
   identifier:
     _type: pubid:ansi:standard
     number: 802.3j
@@ -2157,7 +2229,7 @@
     human: ANSI/IEEE 802.3j-1993
     urn: urn:ansi-ieee:802.3j:1993
   style: v3
-- id: ansi.standard.0175
+- id: ansi.standard.0181
   identifier:
     _type: pubid:ansi:standard
     number: C37.012
@@ -2171,7 +2243,7 @@
     human: ANSI/IEEE C37.012-1979
     urn: urn:ansi-ieee:C37.012:1979
   style: v3
-- id: ansi.standard.0176
+- id: ansi.standard.0182
   identifier:
     _type: pubid:ansi:standard
     number: C37.1
@@ -2185,7 +2257,7 @@
     human: ANSI/IEEE C37.1-1979
     urn: urn:ansi-ieee:C37.1:1979
   style: v3
-- id: ansi.standard.0177
+- id: ansi.standard.0183
   identifier:
     _type: pubid:ansi:standard
     number: C37.101
@@ -2199,7 +2271,7 @@
     human: ANSI/IEEE C37.101-1985
     urn: urn:ansi-ieee:C37.101:1985
   style: v3
-- id: ansi.standard.0178
+- id: ansi.standard.0184
   identifier:
     _type: pubid:ansi:standard
     number: C37.14
@@ -2213,7 +2285,7 @@
     human: ANSI/IEEE C37.14-1979
     urn: urn:ansi-ieee:C37.14:1979
   style: v3
-- id: ansi.standard.0179
+- id: ansi.standard.0185
   identifier:
     _type: pubid:ansi:standard
     number: C37.60
@@ -2227,7 +2299,7 @@
     human: ANSI/IEEE C37.60-1981
     urn: urn:ansi-ieee:C37.60:1981
   style: v3
-- id: ansi.standard.0180
+- id: ansi.standard.0186
   identifier:
     _type: pubid:ansi:standard
     number: C37.95
@@ -2241,7 +2313,7 @@
     human: ANSI/IEEE C37.95-1973
     urn: urn:ansi-ieee:C37.95:1973
   style: v3
-- id: ansi.standard.0181
+- id: ansi.standard.0187
   identifier:
     _type: pubid:ansi:standard
     number: C57.12.00
@@ -2255,7 +2327,7 @@
     human: ANSI/IEEE C57.12.00-1980
     urn: urn:ansi-ieee:C57.12.00:1980
   style: v3
-- id: ansi.standard.0182
+- id: ansi.standard.0188
   identifier:
     _type: pubid:ansi:standard
     number: C57.98
@@ -2269,7 +2341,7 @@
     human: ANSI/IEEE C57.98-1986
     urn: urn:ansi-ieee:C57.98:1986
   style: v3
-- id: ansi.standard.0183
+- id: ansi.standard.0189
   identifier:
     _type: pubid:ansi:standard
     number: C62.32
@@ -2283,7 +2355,7 @@
     human: ANSI/IEEE C62.32-1981
     urn: urn:ansi-ieee:C62.32:1981
   style: v3
-- id: ansi.standard.0184
+- id: ansi.standard.0190
   identifier:
     _type: pubid:ansi:standard
     number: C67.92
@@ -2297,7 +2369,7 @@
     human: ANSI/IEEE C67.92-1987
     urn: urn:ansi-ieee:C67.92:1987
   style: v3
-- id: ansi.standard.0185
+- id: ansi.standard.0191
   identifier:
     _type: pubid:ansi:standard
     number: '154'
@@ -2311,7 +2383,7 @@
     human: ANSI/INCITS 154-1988
     urn: urn:ansi-incits:154:1988
   style: v3
-- id: ansi.standard.0186
+- id: ansi.standard.0192
   identifier:
     _type: pubid:ansi:standard
     number: '359'
@@ -2325,7 +2397,7 @@
     human: ANSI/INCITS 359-2004
     urn: urn:ansi-incits:359:2004
   style: v3
-- id: ansi.standard.0187
+- id: ansi.standard.0193
   identifier:
     _type: pubid:ansi:standard
     number: '5.1'
@@ -2340,7 +2412,7 @@
     human: ANSI/ISA-5.1-2009
     urn: urn:ansi-isa:5.1:2009
   style: v3
-- id: ansi.standard.0188
+- id: ansi.standard.0194
   identifier:
     _type: pubid:ansi:standard
     number: '61511'
@@ -2356,7 +2428,7 @@
     human: ANSI/ISA-61511-1-2018
     urn: urn:ansi-isa:61511:-1:2018
   style: v3
-- id: ansi.standard.0189
+- id: ansi.standard.0195
   identifier:
     _type: pubid:ansi:standard
     number: '9899'
@@ -2369,7 +2441,7 @@
     human: ANSI/ISO 9899:1990
     urn: urn:ansi-iso:9899:1990
   style: v3
-- id: ansi.standard.0190
+- id: ansi.standard.0196
   identifier:
     _type: pubid:ansi:standard
     number: C78.377
@@ -2383,7 +2455,7 @@
     human: ANSI/NEMA C78.377-2017
     urn: urn:ansi-nema:C78.377:2017
   style: v3
-- id: ansi.standard.0191
+- id: ansi.standard.0197
   identifier:
     _type: pubid:ansi:standard
     number: Z39.50
@@ -2397,7 +2469,7 @@
     human: ANSI/NISO Z39.50-2003
     urn: urn:ansi-niso:Z39.50:2003
   style: v3
-- id: ansi.standard.0192
+- id: ansi.standard.0198
   identifier:
     _type: pubid:ansi:standard
     number: Z39.88
@@ -2411,7 +2483,7 @@
     human: ANSI/NISO Z39.88-2004
     urn: urn:ansi-niso:Z39.88:2004
   style: v3
-- id: ansi.standard.0193
+- id: ansi.standard.0199
   identifier:
     _type: pubid:ansi:standard
     number: J1939
@@ -2423,7 +2495,7 @@
     human: ANSI/SAE J1939
     urn: urn:ansi-sae:J1939
   style: v3
-- id: ansi.standard.0194
+- id: ansi.standard.0200
   identifier:
     _type: pubid:ansi:standard
     number: '568.2'
@@ -2437,7 +2509,7 @@
     human: ANSI/TIA-568.2-D
     urn: urn:ansi-tia:568.2:rev-D
   style: v3
-- id: ansi.standard.0195
+- id: ansi.standard.0201
   identifier:
     _type: pubid:ansi:standard
     number: '1449'
@@ -2451,7 +2523,7 @@
     human: ANSI/UL 1449-2021
     urn: urn:ansi-ul:1449:2021
   style: v3
-- id: ansi.standard.0196
+- id: ansi.standard.0202
   identifier:
     _type: pubid:ansi:standard
     number: '94'
@@ -2464,4 +2536,88 @@
   representations:
     human: ANSI/UL 94-2023
     urn: urn:ansi-ul:94:2023
+  style: v3
+- id: ansi.standard.0203
+  identifier:
+    _type: pubid:ansi:standard
+    number: C63.14
+    year: '2023'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: USEMCSC
+    date_separator: "-"
+  representations:
+    human: ANSI/USEMCSC C63.14-2023
+    urn: urn:ansi-usemcsc:C63.14:2023
+  style: v3
+- id: ansi.standard.0204
+  identifier:
+    _type: pubid:ansi:standard
+    number: C63.2
+    year: '2023'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: USEMCSC
+    date_separator: "-"
+  representations:
+    human: ANSI/USEMCSC C63.2-2023
+    urn: urn:ansi-usemcsc:C63.2:2023
+  style: v3
+- id: ansi.standard.0205
+  identifier:
+    _type: pubid:ansi:standard
+    number: C63.25.2
+    year: '2024'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: USEMCSC
+    date_separator: "-"
+  representations:
+    human: ANSI/USEMCSC C63.25.2-2024
+    urn: urn:ansi-usemcsc:C63.25.2:2024
+  style: v3
+- id: ansi.standard.0206
+  identifier:
+    _type: pubid:ansi:standard
+    number: C63.27
+    year: '2021'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: USEMCSC
+    date_separator: "-"
+  representations:
+    human: ANSI/USEMCSC C63.27-2021
+    urn: urn:ansi-usemcsc:C63.27:2021
+  style: v3
+- id: ansi.standard.0207
+  identifier:
+    _type: pubid:ansi:standard
+    number: C63.29
+    year: '2022'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: USEMCSC
+    date_separator: "-"
+  representations:
+    human: ANSI/USEMCSC C63.29-2022
+    urn: urn:ansi-usemcsc:C63.29:2022
+  style: v3
+- id: ansi.standard.0208
+  identifier:
+    _type: pubid:ansi:standard
+    number: C63.9
+    year: '2024'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: USEMCSC
+    date_separator: "-"
+  representations:
+    human: ANSI/USEMCSC C63.9-2024
+    urn: urn:ansi-usemcsc:C63.9:2024
   style: v3

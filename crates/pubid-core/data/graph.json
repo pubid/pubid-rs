@@ -3,7 +3,7 @@
   "notes": [
     "Extracted from pubid/pubid-testsuite (see /pins.yaml, testsuite_ref_relations): the rows that attest the relations wire key (the document-graph round, pubid#806).",
     "Extraction: every identifier subtree node carrying a relations key becomes one entry; the holder materializes through the flavor's from_hash (the canonical human and URN are the chain lookup keys); entries dedup on the equality form of (holder, relations), first attested occurrence wins.",
-    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec, iso, bsi, csa); rows read: 26488; entries emitted: 1635",
+    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec, iso, bsi, csa); rows read: 26988; entries emitted: 1661",
     "Skips (documented, never faked): none"
   ],
   "entries": [
@@ -64819,6 +64819,1089 @@
               "part": "1",
               "publisher": "IEC",
               "year": "2015"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "62752",
+          "publisher": "IEC"
+        },
+        "number": "1",
+        "publisher": "IEC",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "62752",
+                "publisher": "IEC"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "stage": "committee_draft_amd"
+      },
+      "human": "IEC 62752/CD Amd 1",
+      "urn": "urn:iso:std:iec:62752:stage-30.00:amd:1:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "62752",
+              "publisher": "IEC"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "62752",
+          "publisher": "IEC",
+          "year": "2016"
+        },
+        "number": "1",
+        "publisher": "IEC",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "62752",
+                "publisher": "IEC",
+                "year": "2016"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "stage": "committee_draft_amd"
+      },
+      "human": "IEC 62752:2016/CD Amd 1",
+      "urn": "urn:iso:std:iec:62752:stage-30.00:amd:1:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "62752",
+              "publisher": "IEC",
+              "year": "2016"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "62752",
+          "publisher": "IEC",
+          "year": "2016"
+        },
+        "languages": [
+          {
+            "code": "en",
+            "original_code": "E"
+          }
+        ],
+        "number": "1",
+        "publisher": "IEC",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "62752",
+                "publisher": "IEC",
+                "year": "2016"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "stage": "committee_draft_amd"
+      },
+      "human": "IEC 62752:2016/CD Amd 1(E)",
+      "urn": "urn:iso:std:iec:62752:stage-30.00:amd:1:v1:en",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "62752",
+              "publisher": "IEC",
+              "year": "2016"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "1000"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "1000"
+              }
+            ],
+            "type": "amends"
+          }
+        ]
+      },
+      "human": "ISO 1000/Amd 1",
+      "urn": "urn:iso:std:iso:1000:amd:1:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "1000"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "1000",
+          "year": "1992"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "1000",
+                "year": "1992"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "1998"
+      },
+      "human": "ISO 1000:1992/Amd 1:1998",
+      "urn": "urn:iso:std:iso:1000:amd:1:1998:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "1000",
+              "year": "1992"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "1000",
+          "year": "1992"
+        },
+        "languages": [
+          {
+            "code": "en",
+            "original_code": "E"
+          }
+        ],
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "1000",
+                "year": "1992"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "1998"
+      },
+      "human": "ISO 1000:1992/Amd 1:1998(E)",
+      "urn": "urn:iso:std:iso:1000:amd:1:1998:v1:en",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "1000",
+              "year": "1992"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10033",
+          "part": "1"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10033",
+                "part": "1"
+              }
+            ],
+            "type": "amends"
+          }
+        ]
+      },
+      "human": "ISO 10033-1/Amd 1",
+      "urn": "urn:iso:std:iso:10033:-1:amd:1:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10033",
+              "part": "1"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10033",
+          "part": "1",
+          "year": "2011"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10033",
+                "part": "1",
+                "year": "2011"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "2024"
+      },
+      "human": "ISO 10033-1:2011/Amd 1:2024",
+      "urn": "urn:iso:std:iso:10033:-1:amd:1:2024:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10033",
+              "part": "1",
+              "year": "2011"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10033",
+          "part": "1",
+          "year": "2011"
+        },
+        "languages": [
+          {
+            "code": "en",
+            "original_code": "E"
+          }
+        ],
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10033",
+                "part": "1",
+                "year": "2011"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "2024"
+      },
+      "human": "ISO 10033-1:2011/Amd 1:2024(E)",
+      "urn": "urn:iso:std:iso:10033:-1:amd:1:2024:v1:en",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10033",
+              "part": "1",
+              "year": "2011"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10052"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10052"
+              }
+            ],
+            "type": "amends"
+          }
+        ]
+      },
+      "human": "ISO 10052/Amd 1",
+      "urn": "urn:iso:std:iso:10052:amd:1:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10052"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10052",
+          "year": "2004"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10052",
+                "year": "2004"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "2010"
+      },
+      "human": "ISO 10052:2004/Amd 1:2010",
+      "urn": "urn:iso:std:iso:10052:amd:1:2010:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10052",
+              "year": "2004"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10052",
+          "year": "2004"
+        },
+        "languages": [
+          {
+            "code": "en",
+            "original_code": "E"
+          }
+        ],
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10052",
+                "year": "2004"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "2010"
+      },
+      "human": "ISO 10052:2004/Amd 1:2010(E)",
+      "urn": "urn:iso:std:iso:10052:amd:1:2010:v1:en",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10052",
+              "year": "2004"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10062"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10062"
+              }
+            ],
+            "type": "amends"
+          }
+        ]
+      },
+      "human": "ISO 10062/Amd 1",
+      "urn": "urn:iso:std:iso:10062:amd:1:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10062"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10062",
+          "year": "2022"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10062",
+                "year": "2022"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "2024"
+      },
+      "human": "ISO 10062:2022/Amd 1:2024",
+      "urn": "urn:iso:std:iso:10062:amd:1:2024:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10062",
+              "year": "2022"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10062",
+          "year": "2022"
+        },
+        "languages": [
+          {
+            "code": "en",
+            "original_code": "E"
+          }
+        ],
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10062",
+                "year": "2022"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "2024"
+      },
+      "human": "ISO 10062:2022/Amd 1:2024(E)",
+      "urn": "urn:iso:std:iso:10062:amd:1:2024:v1:en",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10062",
+              "year": "2022"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10066"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10066"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "stage": "committee_draft_amd"
+      },
+      "human": "ISO 10066/CD Amd 1",
+      "urn": "urn:iso:std:iso:10066:stage-30.00:amd:1:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10066"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10066",
+          "year": "1991"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10066",
+                "year": "1991"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "stage": "committee_draft_amd"
+      },
+      "human": "ISO 10066:1991/CD Amd 1",
+      "urn": "urn:iso:std:iso:10066:stage-30.00:amd:1:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10066",
+              "year": "1991"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10066",
+          "year": "1991"
+        },
+        "languages": [
+          {
+            "code": "en",
+            "original_code": "E"
+          }
+        ],
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10066",
+                "year": "1991"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "stage": "committee_draft_amd"
+      },
+      "human": "ISO 10066:1991/CD Amd 1(E)",
+      "urn": "urn:iso:std:iso:10066:stage-30.00:amd:1:v1:en",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10066",
+              "year": "1991"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10077",
+          "part": "2"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10077",
+                "part": "2"
+              }
+            ],
+            "type": "amends"
+          }
+        ]
+      },
+      "human": "ISO 10077-2/Amd 1",
+      "urn": "urn:iso:std:iso:10077:-2:amd:1:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10077",
+              "part": "2"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10077",
+          "part": "2",
+          "year": "2017"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10077",
+                "part": "2",
+                "year": "2017"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "2024"
+      },
+      "human": "ISO 10077-2:2017/Amd 1:2024",
+      "urn": "urn:iso:std:iso:10077:-2:amd:1:2024:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10077",
+              "part": "2",
+              "year": "2017"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10077",
+          "part": "2",
+          "year": "2017"
+        },
+        "languages": [
+          {
+            "code": "en",
+            "original_code": "E"
+          }
+        ],
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10077",
+                "part": "2",
+                "year": "2017"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "2024"
+      },
+      "human": "ISO 10077-2:2017/Amd 1:2024(E)",
+      "urn": "urn:iso:std:iso:10077:-2:amd:1:2024:v1:en",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10077",
+              "part": "2",
+              "year": "2017"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10079",
+          "part": "1"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10079",
+                "part": "1"
+              }
+            ],
+            "type": "amends"
+          }
+        ]
+      },
+      "human": "ISO 10079-1/Amd 1",
+      "urn": "urn:iso:std:iso:10079:-1:amd:1:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10079",
+              "part": "1"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10079",
+          "part": "1",
+          "year": "2015"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10079",
+                "part": "1",
+                "year": "2015"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "2018"
+      },
+      "human": "ISO 10079-1:2015/Amd 1:2018",
+      "urn": "urn:iso:std:iso:10079:-1:amd:1:2018:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10079",
+              "part": "1",
+              "year": "2015"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10079",
+          "part": "1",
+          "year": "2015"
+        },
+        "languages": [
+          {
+            "code": "en",
+            "original_code": "E"
+          }
+        ],
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10079",
+                "part": "1",
+                "year": "2015"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "2018"
+      },
+      "human": "ISO 10079-1:2015/Amd 1:2018(E)",
+      "urn": "urn:iso:std:iso:10079:-1:amd:1:2018:v1:en",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10079",
+              "part": "1",
+              "year": "2015"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10079",
+          "part": "1",
+          "year": "2022"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10079",
+                "part": "1",
+                "year": "2022"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "2026"
+      },
+      "human": "ISO 10079-1:2022/Amd 1:2026",
+      "urn": "urn:iso:std:iso:10079:-1:amd:1:2026:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10079",
+              "part": "1",
+              "year": "2022"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "10079",
+          "part": "1",
+          "year": "2022"
+        },
+        "languages": [
+          {
+            "code": "en",
+            "original_code": "E"
+          }
+        ],
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10079",
+                "part": "1",
+                "year": "2022"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "2026"
+      },
+      "human": "ISO 10079-1:2022/Amd 1:2026(E)",
+      "urn": "urn:iso:std:iso:10079:-1:amd:1:2026:v1:en",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10079",
+              "part": "1",
+              "year": "2022"
             }
           ],
           "type": "amends"

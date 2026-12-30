@@ -567,7 +567,7 @@ passes, nothing hidden:
 | doi_pfs        |           3 |       6 |                    4 |        6 |       3 |       3 |            3 |
 | cen_pfs        |         201 |     201 |                    9 |      201 |     201 |     201 |          201 |
 | calconnect_pfs |         189 |     189 |                    8 |      189 |     189 |     189 |          189 |
-| bsi_pfs        |         873 |     890 |                   57 |      890 |     873 |     873 |          873 |
+| bsi_pfs        |       1,041 |   1,071 |                   57 |    1,071 |   1,041 |   1,041 |        1,041 |
 | etsi_pfs       |      24,718 |  24,718 |                    0 |   24,718 |  24,718 |  24,718 |       24,718 |
 | isbn           |           3 |       5 |                    4 |        5 |       3 |       3 |            3 |
 | iana           |          30 |      30 |                    5 |       30 |      30 |      30 |           30 |
@@ -581,7 +581,7 @@ passes, nothing hidden:
 | amca           |          42 |      55 |                    5 |       55 |      42 |      42 |           42 |
 | nesc           |          11 |      19 |                    0 |       19 |      11 |      11 |           11 |
 | ire            |           1 |       1 |                    0 |        1 |       1 |       1 |            1 |
-| ansi           |         196 |     196 |                    0 |      196 |     196 |     196 |          196 |
+| ansi           |         208 |     208 |                    0 |      208 |     208 |     208 |          208 |
 | ecma           |         833 |     839 |                    0 |      839 |     833 |     833 |          833 |
 | gb             |          10 |      10 |                    5 |       10 |      10 |      10 |           10 |
 | gost           |         199 |     399 |                    0 |      399 |     199 |     199 |          199 |
@@ -593,13 +593,13 @@ passes, nothing hidden:
 | etsi           |      24,718 |  24,718 |                    0 |   24,718 |  24,718 |  24,718 |       24,718 |
 | eu             |          15 |      35 |                    7 |       35 |      15 |      15 |           15 |
 | arxiv          |          14 |      21 |                   15 |       21 |      14 |      14 |           14 |
-| wmo            |          40 |      58 |                   12 |       58 |      40 |      40 |           40 |
+| wmo            |         540 |     558 |                   12 |      558 |     540 |     540 |          540 |
 | iho            |         184 |     214 |                    4 |      214 |     184 |     184 |          184 |
 | iala           |         880 |     900 |                    6 |      900 |     880 |     718 |          880 |
 | nema           |           7 |       8 |                    0 |        8 |       7 |       7 |            7 |
-| iso            |       7,669 |   7,886 |                    3 |    7,886 |   7,669 |   7,669 |        7,669 |
-| ieee           |       9,358 |  16,360 |                   59 |   16,360 |   9,358 |   9,358 |        9,358 |
-| itu            |       2,756 |   2,756 |                    0 |    2,756 |   2,756 |   2,756 |        2,756 |
+| iso            |       8,169 |   8,386 |                    3 |    8,386 |   8,169 |   8,169 |        8,169 |
+| ieee           |       9,720 |  16,861 |                   59 |   16,861 |   9,720 |   9,720 |        9,720 |
+| itu            |       3,256 |   3,256 |                    0 |    3,256 |   3,256 |   3,256 |        3,256 |
 | nist           |      19,834 |  22,260 |                    0 |   22,260 |  19,834 |  19,834 |       19,834 |
 | bsi            |       1,644 |   1,746 |                   57 |    1,746 |   1,644 |   1,644 |        1,644 |
 | asme           |         958 |   1,192 |                    0 |    1,192 |     958 |     958 |          958 |
@@ -621,7 +621,7 @@ passes, nothing hidden:
 | adobe          |           3 |       5 |                    0 |        5 |       3 |       3 |            3 |
 | ashrae         |       2,178 |   3,657 |                    0 |    3,657 |   2,178 |   2,178 |        2,178 |
 | oiml           |          90 |      94 |                    5 |       94 |      90 |      90 |           90 |
-| **all**        | **114,785** | **126,913** |              **413** | **126,913** | **114,785** | **113,983** |  **114,785** |
+| **all**        | **116,827** | **129,107** |              **413** | **129,107** | **116,827** | **116,025** |  **116,827** |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -640,7 +640,7 @@ zero mismatches against the pinned slice (the testsuite's own
 `_status.yaml` documents residual reference divergences the frozen
 corpus no longer shares), under its ceiling, so the run exits green.
 The `itu` slice carries no `_negative.yaml` and a clean ledger, so all
-2,756 of its rows gate. The `nist` slice is clean too (19,834 gated
+3,256 of its rows gate. The `nist` slice is clean too (19,834 gated
 cases, no `_negative.yaml`) so every one of its rows gates. The `bsi`
 slice is clean too — 1,644 gated cases plus 57 `_negative.yaml` rows
 rejected — so every one of its rows gates. The `asme`, `jcgm` and
@@ -695,19 +695,30 @@ human prints the calendar tail only when both month and day are present,
 the URN joins the date group with `-`) lives in
 `crates/pubid-core/src/calconnect_pfs.rs`.
 The `bsi_pfs` slice is the fourth PFS-compiled twin (pubid#50): clean (0
-known mismatches); the class fixtures (873 gated cases / 890 parses
-incl. its 17 aliases) plus 57 `_negative.yaml` rows. 872 of the 873 rows
-are byte-identical with a coded `bsi` row; the one exception is the
-standalone `BS ISO 5593:1997/A1:2007` amendment (the coded flavor models
-that input as a consolidated edition, the compiled twin as a bare
-amendment over the adopted international standard). The twin builds the
-coded `bsi` identity over its own flat bound map: the designation tokens
-(`PAS` / `PD` / `DD` / `TS`, plus the face-only `AMD`) carry the
-typed-stage trio, the adopted-base dispatch parses the run with the lead
-token's owning flavor (the `EN ISO …` / `EN IEC …` faces strip the `EN`
-token and parse ISO / IEC directly, wrapped in the CEN adopted European
-norm), the glued edition face lifts onto the wrapper, and the
-`supplement_kind` run is the consolidated edition or the standalone
+known mismatches); the 14 class fixtures (1,041 gated cases / 1,071
+parses incl. its 30 aliases) plus 57 `_negative.yaml` rows. One row
+keeps its pre-existing divergence: the standalone
+`BS ISO 5593:1997/A1:2007` amendment (the coded flavor models that input
+as a consolidated edition, the compiled twin as a bare amendment over
+the adopted international standard). The twin builds the coded `bsi`
+identity over its own flat bound map: the designation tokens
+(`PAS` / `PD` / `DD` / `TS`, plus the face-only `AMD` and `Flex`) carry
+the typed-stage trio, the `index_format` / `test_id` select leaves pick
+the index and test-method classes (the `:` / ` ` format capture is
+value-mapped to the stored `colon` / `space` column), the addendum
+wrapper keeps its own `addendum_number` / `addendum_year` /
+`addendum_type` / `separator` columns off the base leaf, the
+adopted-base dispatch folds the spaced chain spellings (`ISO IEC` →
+`ISO/IEC`, `ISO IEC IEEE` → `ISO/IEC/IEEE`, `EN IEC IEEE` →
+`EN IEC/IEEE`) and parses the run with the lead token's owning flavor
+(the `EN ISO …` / `EN IEC …` faces strip the `EN` token and parse ISO /
+IEC directly, wrapped in the CEN adopted European norm; `IWA` routes to
+ISO, `CISPR` to IEC), the glued edition face and the reaffirmation
+marker lift onto the wrapper, the flat catalogue columns (edition,
+padded month, supplement code, print code and separator, reaffirmation)
+bind straight off the captures, and the `supplement_kind` run is the
+consolidated edition (for a `+` run or a keyword-suffix `AMD1` /
+`AMD AA` run, the member carrying `amd_suffix_form`) or the standalone
 amendment (the coded renderer's standalone supplement prints behind its
 slash and carries its `:amd:` / `:cor:` URN chain).
 The `etsi_pfs` slice is the fifth and last PFS-compiled twin (pubid#50):

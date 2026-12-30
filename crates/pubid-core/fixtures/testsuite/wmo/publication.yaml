@@ -2,13 +2,2123 @@
 - id: wmo.publication.0001
   identifier:
     _type: pubid:wmo:publication
+    number: '1'
+    series: GAW
+  representations:
+    human: GAW Report No. 1
+    urn: urn:mrn:wmo:pub:gaw-1
+  style: v3
+- id: wmo.publication.0002
+  identifier:
+    _type: pubid:wmo:publication
+    number: '10'
+    series: GAW
+  representations:
+    human: GAW Report No. 10
+    urn: urn:mrn:wmo:pub:gaw-10
+  style: v3
+- id: wmo.publication.0003
+  identifier:
+    _type: pubid:wmo:publication
+    number: '100'
+    series: GAW
+  representations:
+    human: GAW Report No. 100
+    urn: urn:mrn:wmo:pub:gaw-100
+  style: v3
+- id: wmo.publication.0004
+  identifier:
+    _type: pubid:wmo:publication
+    number: '101'
+    series: GAW
+  representations:
+    human: GAW Report No. 101
+    urn: urn:mrn:wmo:pub:gaw-101
+  style: v3
+- id: wmo.publication.0005
+  identifier:
+    _type: pubid:wmo:publication
+    number: '102'
+    series: GAW
+  representations:
+    human: GAW Report No. 102
+    urn: urn:mrn:wmo:pub:gaw-102
+  style: v3
+- id: wmo.publication.0006
+  identifier:
+    _type: pubid:wmo:publication
+    number: '103'
+    series: GAW
+  representations:
+    human: GAW Report No. 103
+    urn: urn:mrn:wmo:pub:gaw-103
+  style: v3
+- id: wmo.publication.0007
+  identifier:
+    _type: pubid:wmo:publication
+    number: '104'
+    series: GAW
+  representations:
+    human: GAW Report No. 104
+    urn: urn:mrn:wmo:pub:gaw-104
+  style: v3
+- id: wmo.publication.0008
+  identifier:
+    _type: pubid:wmo:publication
+    number: '105'
+    series: GAW
+  representations:
+    human: GAW Report No. 105
+    urn: urn:mrn:wmo:pub:gaw-105
+  style: v3
+- id: wmo.publication.0009
+  identifier:
+    _type: pubid:wmo:publication
+    number: '106'
+    series: GAW
+  representations:
+    human: GAW Report No. 106
+    urn: urn:mrn:wmo:pub:gaw-106
+  style: v3
+- id: wmo.publication.0010
+  identifier:
+    _type: pubid:wmo:publication
+    number: '107'
+    series: GAW
+  representations:
+    human: GAW Report No. 107
+    urn: urn:mrn:wmo:pub:gaw-107
+  style: v3
+- id: wmo.publication.0011
+  identifier:
+    _type: pubid:wmo:publication
+    number: '108'
+    series: GAW
+  representations:
+    human: GAW Report No. 108
+    urn: urn:mrn:wmo:pub:gaw-108
+  style: v3
+- id: wmo.publication.0012
+  identifier:
+    _type: pubid:wmo:publication
+    number: '109'
+    series: GAW
+  representations:
+    human: GAW Report No. 109
+    urn: urn:mrn:wmo:pub:gaw-109
+  style: v3
+- id: wmo.publication.0013
+  identifier:
+    _type: pubid:wmo:publication
+    number: '11'
+    series: GAW
+  representations:
+    human: GAW Report No. 11
+    urn: urn:mrn:wmo:pub:gaw-11
+  style: v3
+- id: wmo.publication.0014
+  identifier:
+    _type: pubid:wmo:publication
+    number: '110'
+    series: GAW
+  representations:
+    human: GAW Report No. 110
+    urn: urn:mrn:wmo:pub:gaw-110
+  style: v3
+- id: wmo.publication.0015
+  identifier:
+    _type: pubid:wmo:publication
+    number: '111'
+    series: GAW
+  representations:
+    human: GAW Report No. 111
+    urn: urn:mrn:wmo:pub:gaw-111
+  style: v3
+- id: wmo.publication.0016
+  identifier:
+    _type: pubid:wmo:publication
+    number: '112'
+    series: GAW
+  representations:
+    human: GAW Report No. 112
+    urn: urn:mrn:wmo:pub:gaw-112
+  style: v3
+- id: wmo.publication.0017
+  identifier:
+    _type: pubid:wmo:publication
+    number: '113'
+    series: GAW
+  representations:
+    human: GAW Report No. 113
+    urn: urn:mrn:wmo:pub:gaw-113
+  style: v3
+- id: wmo.publication.0018
+  identifier:
+    _type: pubid:wmo:publication
+    number: '114'
+    series: GAW
+  representations:
+    human: GAW Report No. 114
+    urn: urn:mrn:wmo:pub:gaw-114
+  style: v3
+- id: wmo.publication.0019
+  identifier:
+    _type: pubid:wmo:publication
+    number: '115'
+    series: GAW
+  representations:
+    human: GAW Report No. 115
+    urn: urn:mrn:wmo:pub:gaw-115
+  style: v3
+- id: wmo.publication.0020
+  identifier:
+    _type: pubid:wmo:publication
+    number: '116'
+    series: GAW
+  representations:
+    human: GAW Report No. 116
+    urn: urn:mrn:wmo:pub:gaw-116
+  style: v3
+- id: wmo.publication.0021
+  identifier:
+    _type: pubid:wmo:publication
+    number: '117'
+    series: GAW
+    volume: I
+  representations:
+    human: GAW Report No. 117, Volume I
+    urn: urn:mrn:wmo:pub:gaw-117:vol-i
+  style: v3
+- id: wmo.publication.0022
+  identifier:
+    _type: pubid:wmo:publication
+    number: '117'
+    series: GAW
+    volume: II
+  representations:
+    human: GAW Report No. 117, Volume II
+    urn: urn:mrn:wmo:pub:gaw-117:vol-ii
+  style: v3
+- id: wmo.publication.0023
+  identifier:
+    _type: pubid:wmo:publication
+    number: '118'
+    series: GAW
+  representations:
+    human: GAW Report No. 118
+    urn: urn:mrn:wmo:pub:gaw-118
+  style: v3
+- id: wmo.publication.0024
+  identifier:
+    _type: pubid:wmo:publication
+    number: '119'
+    series: GAW
+  representations:
+    human: GAW Report No. 119
+    urn: urn:mrn:wmo:pub:gaw-119
+  style: v3
+- id: wmo.publication.0025
+  identifier:
+    _type: pubid:wmo:publication
+    number: '12'
+    series: GAW
+  representations:
+    human: GAW Report No. 12
+    urn: urn:mrn:wmo:pub:gaw-12
+  style: v3
+- id: wmo.publication.0026
+  identifier:
+    _type: pubid:wmo:publication
+    number: '120'
+    series: GAW
+  representations:
+    human: GAW Report No. 120
+    urn: urn:mrn:wmo:pub:gaw-120
+  style: v3
+- id: wmo.publication.0027
+  identifier:
+    _type: pubid:wmo:publication
+    number: '121'
+    series: GAW
+  representations:
+    human: GAW Report No. 121
+    urn: urn:mrn:wmo:pub:gaw-121
+  style: v3
+- id: wmo.publication.0028
+  identifier:
+    _type: pubid:wmo:publication
+    number: '122'
+    series: GAW
+  representations:
+    human: GAW Report No. 122
+    urn: urn:mrn:wmo:pub:gaw-122
+  style: v3
+- id: wmo.publication.0029
+  identifier:
+    _type: pubid:wmo:publication
+    number: '123'
+    series: GAW
+  representations:
+    human: GAW Report No. 123
+    urn: urn:mrn:wmo:pub:gaw-123
+  style: v3
+- id: wmo.publication.0030
+  identifier:
+    _type: pubid:wmo:publication
+    number: '124'
+    series: GAW
+  representations:
+    human: GAW Report No. 124
+    urn: urn:mrn:wmo:pub:gaw-124
+  style: v3
+- id: wmo.publication.0031
+  identifier:
+    _type: pubid:wmo:publication
+    number: '125'
+    series: GAW
+  representations:
+    human: GAW Report No. 125
+    urn: urn:mrn:wmo:pub:gaw-125
+  style: v3
+- id: wmo.publication.0032
+  identifier:
+    _type: pubid:wmo:publication
+    number: '126'
+    series: GAW
+  representations:
+    human: GAW Report No. 126
+    urn: urn:mrn:wmo:pub:gaw-126
+  style: v3
+- id: wmo.publication.0033
+  identifier:
+    _type: pubid:wmo:publication
+    number: '127'
+    series: GAW
+  representations:
+    human: GAW Report No. 127
+    urn: urn:mrn:wmo:pub:gaw-127
+  style: v3
+- id: wmo.publication.0034
+  identifier:
+    _type: pubid:wmo:publication
+    number: '128'
+    series: GAW
+  representations:
+    human: GAW Report No. 128
+    urn: urn:mrn:wmo:pub:gaw-128
+  style: v3
+- id: wmo.publication.0035
+  identifier:
+    _type: pubid:wmo:publication
+    number: '129'
+    series: GAW
+  representations:
+    human: GAW Report No. 129
+    urn: urn:mrn:wmo:pub:gaw-129
+  style: v3
+- id: wmo.publication.0036
+  identifier:
+    _type: pubid:wmo:publication
+    number: '13'
+    series: GAW
+  representations:
+    human: GAW Report No. 13
+    urn: urn:mrn:wmo:pub:gaw-13
+  style: v3
+- id: wmo.publication.0037
+  identifier:
+    _type: pubid:wmo:publication
+    number: '130'
+    series: GAW
+  representations:
+    human: GAW Report No. 130
+    urn: urn:mrn:wmo:pub:gaw-130
+  style: v3
+- id: wmo.publication.0038
+  identifier:
+    _type: pubid:wmo:publication
+    number: '131'
+    series: GAW
+  representations:
+    human: GAW Report No. 131
+    urn: urn:mrn:wmo:pub:gaw-131
+  style: v3
+- id: wmo.publication.0039
+  identifier:
+    _type: pubid:wmo:publication
+    number: '132'
+    series: GAW
+  representations:
+    human: GAW Report No. 132
+    urn: urn:mrn:wmo:pub:gaw-132
+  style: v3
+- id: wmo.publication.0040
+  identifier:
+    _type: pubid:wmo:publication
+    number: '133'
+    series: GAW
+  representations:
+    human: GAW Report No. 133
+    urn: urn:mrn:wmo:pub:gaw-133
+  style: v3
+- id: wmo.publication.0041
+  identifier:
+    _type: pubid:wmo:publication
+    number: '134'
+    series: GAW
+  representations:
+    human: GAW Report No. 134
+    urn: urn:mrn:wmo:pub:gaw-134
+  style: v3
+- id: wmo.publication.0042
+  identifier:
+    _type: pubid:wmo:publication
+    number: '135'
+    series: GAW
+  representations:
+    human: GAW Report No. 135
+    urn: urn:mrn:wmo:pub:gaw-135
+  style: v3
+- id: wmo.publication.0043
+  identifier:
+    _type: pubid:wmo:publication
+    number: '136'
+    series: GAW
+    volume: I
+  representations:
+    human: GAW Report No. 136, Volume I
+    urn: urn:mrn:wmo:pub:gaw-136:vol-i
+  style: v3
+- id: wmo.publication.0044
+  identifier:
+    _type: pubid:wmo:publication
+    number: '136'
+    series: GAW
+    volume: II
+  representations:
+    human: GAW Report No. 136, Volume II
+    urn: urn:mrn:wmo:pub:gaw-136:vol-ii
+  style: v3
+- id: wmo.publication.0045
+  identifier:
+    _type: pubid:wmo:publication
+    number: '137'
+    series: GAW
+  representations:
+    human: GAW Report No. 137
+    urn: urn:mrn:wmo:pub:gaw-137
+  style: v3
+- id: wmo.publication.0046
+  identifier:
+    _type: pubid:wmo:publication
+    number: '138'
+    series: GAW
+  representations:
+    human: GAW Report No. 138
+    urn: urn:mrn:wmo:pub:gaw-138
+  style: v3
+- id: wmo.publication.0047
+  identifier:
+    _type: pubid:wmo:publication
+    number: '139'
+    series: GAW
+  representations:
+    human: GAW Report No. 139
+    urn: urn:mrn:wmo:pub:gaw-139
+  style: v3
+- id: wmo.publication.0048
+  identifier:
+    _type: pubid:wmo:publication
+    number: '14'
+    series: GAW
+  representations:
+    human: GAW Report No. 14
+    urn: urn:mrn:wmo:pub:gaw-14
+  style: v3
+- id: wmo.publication.0049
+  identifier:
+    _type: pubid:wmo:publication
+    number: '140'
+    series: GAW
+  representations:
+    human: GAW Report No. 140
+    urn: urn:mrn:wmo:pub:gaw-140
+  style: v3
+- id: wmo.publication.0050
+  identifier:
+    _type: pubid:wmo:publication
+    number: '141'
+    series: GAW
+  representations:
+    human: GAW Report No. 141
+    urn: urn:mrn:wmo:pub:gaw-141
+  style: v3
+- id: wmo.publication.0051
+  identifier:
+    _type: pubid:wmo:publication
+    number: '142'
+    series: GAW
+  representations:
+    human: GAW Report No. 142
+    urn: urn:mrn:wmo:pub:gaw-142
+  style: v3
+- id: wmo.publication.0052
+  identifier:
+    _type: pubid:wmo:publication
+    number: '143'
+    series: GAW
+  representations:
+    human: GAW Report No. 143
+    urn: urn:mrn:wmo:pub:gaw-143
+  style: v3
+- id: wmo.publication.0053
+  identifier:
+    _type: pubid:wmo:publication
+    number: '144'
+    series: GAW
+  representations:
+    human: GAW Report No. 144
+    urn: urn:mrn:wmo:pub:gaw-144
+  style: v3
+- id: wmo.publication.0054
+  identifier:
+    _type: pubid:wmo:publication
+    number: '145'
+    series: GAW
+  representations:
+    human: GAW Report No. 145
+    urn: urn:mrn:wmo:pub:gaw-145
+  style: v3
+- id: wmo.publication.0055
+  identifier:
+    _type: pubid:wmo:publication
+    number: '146'
+    series: GAW
+  representations:
+    human: GAW Report No. 146
+    urn: urn:mrn:wmo:pub:gaw-146
+  style: v3
+- id: wmo.publication.0056
+  identifier:
+    _type: pubid:wmo:publication
+    number: '147'
+    series: GAW
+  representations:
+    human: GAW Report No. 147
+    urn: urn:mrn:wmo:pub:gaw-147
+  style: v3
+- id: wmo.publication.0057
+  identifier:
+    _type: pubid:wmo:publication
+    number: '148'
+    series: GAW
+  representations:
+    human: GAW Report No. 148
+    urn: urn:mrn:wmo:pub:gaw-148
+  style: v3
+- id: wmo.publication.0058
+  identifier:
+    _type: pubid:wmo:publication
+    number: '149'
+    series: GAW
+  representations:
+    human: GAW Report No. 149
+    urn: urn:mrn:wmo:pub:gaw-149
+  style: v3
+- id: wmo.publication.0059
+  identifier:
+    _type: pubid:wmo:publication
+    number: '15'
+    series: GAW
+  representations:
+    human: GAW Report No. 15
+    urn: urn:mrn:wmo:pub:gaw-15
+  style: v3
+- id: wmo.publication.0060
+  identifier:
+    _type: pubid:wmo:publication
+    number: '150'
+    series: GAW
+  representations:
+    human: GAW Report No. 150
+    urn: urn:mrn:wmo:pub:gaw-150
+  style: v3
+- id: wmo.publication.0061
+  identifier:
+    _type: pubid:wmo:publication
+    number: '151'
+    series: GAW
+  representations:
+    human: GAW Report No. 151
+    urn: urn:mrn:wmo:pub:gaw-151
+  style: v3
+- id: wmo.publication.0062
+  identifier:
+    _type: pubid:wmo:publication
+    number: '152'
+    series: GAW
+  representations:
+    human: GAW Report No. 152
+    urn: urn:mrn:wmo:pub:gaw-152
+  style: v3
+- id: wmo.publication.0063
+  identifier:
+    _type: pubid:wmo:publication
+    number: '153'
+    series: GAW
+  representations:
+    human: GAW Report No. 153
+    urn: urn:mrn:wmo:pub:gaw-153
+  style: v3
+- id: wmo.publication.0064
+  identifier:
+    _type: pubid:wmo:publication
+    number: '154'
+    series: GAW
+  representations:
+    human: GAW Report No. 154
+    urn: urn:mrn:wmo:pub:gaw-154
+  style: v3
+- id: wmo.publication.0065
+  identifier:
+    _type: pubid:wmo:publication
+    number: '155'
+    series: GAW
+  representations:
+    human: GAW Report No. 155
+    urn: urn:mrn:wmo:pub:gaw-155
+  style: v3
+- id: wmo.publication.0066
+  identifier:
+    _type: pubid:wmo:publication
+    number: '156'
+    series: GAW
+  representations:
+    human: GAW Report No. 156
+    urn: urn:mrn:wmo:pub:gaw-156
+  style: v3
+- id: wmo.publication.0067
+  identifier:
+    _type: pubid:wmo:publication
+    number: '157'
+    series: GAW
+  representations:
+    human: GAW Report No. 157
+    urn: urn:mrn:wmo:pub:gaw-157
+  style: v3
+- id: wmo.publication.0068
+  identifier:
+    _type: pubid:wmo:publication
+    number: '158'
+    series: GAW
+  representations:
+    human: GAW Report No. 158
+    urn: urn:mrn:wmo:pub:gaw-158
+  style: v3
+- id: wmo.publication.0069
+  identifier:
+    _type: pubid:wmo:publication
+    number: '159'
+    series: GAW
+  representations:
+    human: GAW Report No. 159
+    urn: urn:mrn:wmo:pub:gaw-159
+  style: v3
+- id: wmo.publication.0070
+  identifier:
+    _type: pubid:wmo:publication
+    number: '16'
+    series: GAW
+  representations:
+    human: GAW Report No. 16
+    urn: urn:mrn:wmo:pub:gaw-16
+  style: v3
+- id: wmo.publication.0071
+  identifier:
+    _type: pubid:wmo:publication
+    number: '160'
+    series: GAW
+  representations:
+    human: GAW Report No. 160
+    urn: urn:mrn:wmo:pub:gaw-160
+  style: v3
+- id: wmo.publication.0072
+  identifier:
+    _type: pubid:wmo:publication
+    number: '161'
+    series: GAW
+  representations:
+    human: GAW Report No. 161
+    urn: urn:mrn:wmo:pub:gaw-161
+  style: v3
+- id: wmo.publication.0073
+  identifier:
+    _type: pubid:wmo:publication
+    number: '162'
+    series: GAW
+  representations:
+    human: GAW Report No. 162
+    urn: urn:mrn:wmo:pub:gaw-162
+  style: v3
+- id: wmo.publication.0074
+  identifier:
+    _type: pubid:wmo:publication
+    number: '163'
+    series: GAW
+  representations:
+    human: GAW Report No. 163
+    urn: urn:mrn:wmo:pub:gaw-163
+  style: v3
+- id: wmo.publication.0075
+  identifier:
+    _type: pubid:wmo:publication
+    number: '164'
+    series: GAW
+  representations:
+    human: GAW Report No. 164
+    urn: urn:mrn:wmo:pub:gaw-164
+  style: v3
+- id: wmo.publication.0076
+  identifier:
+    _type: pubid:wmo:publication
+    number: '165'
+    series: GAW
+  representations:
+    human: GAW Report No. 165
+    urn: urn:mrn:wmo:pub:gaw-165
+  style: v3
+- id: wmo.publication.0077
+  identifier:
+    _type: pubid:wmo:publication
+    number: '166'
+    series: GAW
+  representations:
+    human: GAW Report No. 166
+    urn: urn:mrn:wmo:pub:gaw-166
+  style: v3
+- id: wmo.publication.0078
+  identifier:
+    _type: pubid:wmo:publication
+    number: '167'
+    series: GAW
+  representations:
+    human: GAW Report No. 167
+    urn: urn:mrn:wmo:pub:gaw-167
+  style: v3
+- id: wmo.publication.0079
+  identifier:
+    _type: pubid:wmo:publication
+    number: '168'
+    series: GAW
+  representations:
+    human: GAW Report No. 168
+    urn: urn:mrn:wmo:pub:gaw-168
+  style: v3
+- id: wmo.publication.0080
+  identifier:
+    _type: pubid:wmo:publication
+    number: '169'
+    series: GAW
+  representations:
+    human: GAW Report No. 169
+    urn: urn:mrn:wmo:pub:gaw-169
+  style: v3
+- id: wmo.publication.0081
+  identifier:
+    _type: pubid:wmo:publication
+    number: '17'
+    series: GAW
+  representations:
+    human: GAW Report No. 17
+    urn: urn:mrn:wmo:pub:gaw-17
+  style: v3
+- id: wmo.publication.0082
+  identifier:
+    _type: pubid:wmo:publication
+    number: '171'
+    series: GAW
+  representations:
+    human: GAW Report No. 171
+    urn: urn:mrn:wmo:pub:gaw-171
+  style: v3
+- id: wmo.publication.0083
+  identifier:
+    _type: pubid:wmo:publication
+    number: '172'
+    series: GAW
+  representations:
+    human: GAW Report No. 172
+    urn: urn:mrn:wmo:pub:gaw-172
+  style: v3
+- id: wmo.publication.0084
+  identifier:
+    _type: pubid:wmo:publication
+    number: '173'
+    series: GAW
+  representations:
+    human: GAW Report No. 173
+    urn: urn:mrn:wmo:pub:gaw-173
+  style: v3
+- id: wmo.publication.0085
+  identifier:
+    _type: pubid:wmo:publication
+    number: '174'
+    series: GAW
+  representations:
+    human: GAW Report No. 174
+    urn: urn:mrn:wmo:pub:gaw-174
+  style: v3
+- id: wmo.publication.0086
+  identifier:
+    _type: pubid:wmo:publication
+    number: '175'
+    series: GAW
+  representations:
+    human: GAW Report No. 175
+    urn: urn:mrn:wmo:pub:gaw-175
+  style: v3
+- id: wmo.publication.0087
+  identifier:
+    _type: pubid:wmo:publication
+    number: '176'
+    series: GAW
+  representations:
+    human: GAW Report No. 176
+    urn: urn:mrn:wmo:pub:gaw-176
+  style: v3
+- id: wmo.publication.0088
+  identifier:
+    _type: pubid:wmo:publication
+    number: '177'
+    series: GAW
+  representations:
+    human: GAW Report No. 177
+    urn: urn:mrn:wmo:pub:gaw-177
+  style: v3
+- id: wmo.publication.0089
+  identifier:
+    _type: pubid:wmo:publication
+    number: '178'
+    series: GAW
+  representations:
+    human: GAW Report No. 178
+    urn: urn:mrn:wmo:pub:gaw-178
+  style: v3
+- id: wmo.publication.0090
+  identifier:
+    _type: pubid:wmo:publication
+    number: '179'
+    series: GAW
+  representations:
+    human: GAW Report No. 179
+    urn: urn:mrn:wmo:pub:gaw-179
+  style: v3
+- id: wmo.publication.0091
+  identifier:
+    _type: pubid:wmo:publication
+    number: '18'
+    series: GAW
+  representations:
+    human: GAW Report No. 18
+    urn: urn:mrn:wmo:pub:gaw-18
+  style: v3
+- id: wmo.publication.0092
+  identifier:
+    _type: pubid:wmo:publication
+    number: '180'
+    series: GAW
+  representations:
+    human: GAW Report No. 180
+    urn: urn:mrn:wmo:pub:gaw-180
+  style: v3
+- id: wmo.publication.0093
+  identifier:
+    _type: pubid:wmo:publication
+    number: '181'
+    series: GAW
+  representations:
+    human: GAW Report No. 181
+    urn: urn:mrn:wmo:pub:gaw-181
+  style: v3
+- id: wmo.publication.0094
+  identifier:
+    _type: pubid:wmo:publication
+    number: '182'
+    series: GAW
+  representations:
+    human: GAW Report No. 182
+    urn: urn:mrn:wmo:pub:gaw-182
+  style: v3
+- id: wmo.publication.0095
+  identifier:
+    _type: pubid:wmo:publication
+    number: '183'
+    series: GAW
+  representations:
+    human: GAW Report No. 183
+    urn: urn:mrn:wmo:pub:gaw-183
+  style: v3
+- id: wmo.publication.0096
+  identifier:
+    _type: pubid:wmo:publication
+    number: '184'
+    series: GAW
+  representations:
+    human: GAW Report No. 184
+    urn: urn:mrn:wmo:pub:gaw-184
+  style: v3
+- id: wmo.publication.0097
+  identifier:
+    _type: pubid:wmo:publication
+    number: '185'
+    series: GAW
+  representations:
+    human: GAW Report No. 185
+    urn: urn:mrn:wmo:pub:gaw-185
+  style: v3
+- id: wmo.publication.0098
+  identifier:
+    _type: pubid:wmo:publication
+    number: '186'
+    series: GAW
+  representations:
+    human: GAW Report No. 186
+    urn: urn:mrn:wmo:pub:gaw-186
+  style: v3
+- id: wmo.publication.0099
+  identifier:
+    _type: pubid:wmo:publication
+    number: '187'
+    series: GAW
+  representations:
+    human: GAW Report No. 187
+    urn: urn:mrn:wmo:pub:gaw-187
+  style: v3
+- id: wmo.publication.0100
+  identifier:
+    _type: pubid:wmo:publication
+    number: '188'
+    series: GAW
+  representations:
+    human: GAW Report No. 188
+    urn: urn:mrn:wmo:pub:gaw-188
+  style: v3
+- id: wmo.publication.0101
+  identifier:
+    _type: pubid:wmo:publication
+    number: '189'
+    series: GAW
+  representations:
+    human: GAW Report No. 189
+    urn: urn:mrn:wmo:pub:gaw-189
+  style: v3
+- id: wmo.publication.0102
+  identifier:
+    _type: pubid:wmo:publication
+    number: '19'
+    series: GAW
+  representations:
+    human: GAW Report No. 19
+    urn: urn:mrn:wmo:pub:gaw-19
+  style: v3
+- id: wmo.publication.0103
+  identifier:
+    _type: pubid:wmo:publication
+    number: '190'
+    series: GAW
+  representations:
+    human: GAW Report No. 190
+    urn: urn:mrn:wmo:pub:gaw-190
+  style: v3
+- id: wmo.publication.0104
+  identifier:
+    _type: pubid:wmo:publication
+    number: '191'
+    series: GAW
+  representations:
+    human: GAW Report No. 191
+    urn: urn:mrn:wmo:pub:gaw-191
+  style: v3
+- id: wmo.publication.0105
+  identifier:
+    _type: pubid:wmo:publication
+    number: '192'
+    series: GAW
+  representations:
+    human: GAW Report No. 192
+    urn: urn:mrn:wmo:pub:gaw-192
+  style: v3
+- id: wmo.publication.0106
+  identifier:
+    _type: pubid:wmo:publication
+    number: '193'
+    series: GAW
+  representations:
+    human: GAW Report No. 193
+    urn: urn:mrn:wmo:pub:gaw-193
+  style: v3
+- id: wmo.publication.0107
+  identifier:
+    _type: pubid:wmo:publication
+    number: '194'
+    series: GAW
+  representations:
+    human: GAW Report No. 194
+    urn: urn:mrn:wmo:pub:gaw-194
+  style: v3
+- id: wmo.publication.0108
+  identifier:
+    _type: pubid:wmo:publication
+    number: '195'
+    series: GAW
+  representations:
+    human: GAW Report No. 195
+    urn: urn:mrn:wmo:pub:gaw-195
+  style: v3
+- id: wmo.publication.0109
+  identifier:
+    _type: pubid:wmo:publication
+    number: '196'
+    series: GAW
+  representations:
+    human: GAW Report No. 196
+    urn: urn:mrn:wmo:pub:gaw-196
+  style: v3
+- id: wmo.publication.0110
+  identifier:
+    _type: pubid:wmo:publication
+    number: '197'
+    series: GAW
+  representations:
+    human: GAW Report No. 197
+    urn: urn:mrn:wmo:pub:gaw-197
+  style: v3
+- id: wmo.publication.0111
+  identifier:
+    _type: pubid:wmo:publication
+    number: '198'
+    series: GAW
+  representations:
+    human: GAW Report No. 198
+    urn: urn:mrn:wmo:pub:gaw-198
+  style: v3
+- id: wmo.publication.0112
+  identifier:
+    _type: pubid:wmo:publication
+    number: '199'
+    series: GAW
+  representations:
+    human: GAW Report No. 199
+    urn: urn:mrn:wmo:pub:gaw-199
+  style: v3
+- id: wmo.publication.0113
+  identifier:
+    _type: pubid:wmo:publication
+    number: '2'
+    series: GAW
+  representations:
+    human: GAW Report No. 2
+    urn: urn:mrn:wmo:pub:gaw-2
+  style: v3
+- id: wmo.publication.0114
+  identifier:
+    _type: pubid:wmo:publication
+    number: '20'
+    series: GAW
+  representations:
+    human: GAW Report No. 20
+    urn: urn:mrn:wmo:pub:gaw-20
+  style: v3
+- id: wmo.publication.0115
+  identifier:
+    _type: pubid:wmo:publication
+    number: '200'
+    series: GAW
+  representations:
+    human: GAW Report No. 200
+    urn: urn:mrn:wmo:pub:gaw-200
+  style: v3
+- id: wmo.publication.0116
+  identifier:
+    _type: pubid:wmo:publication
+    number: '201'
+    series: GAW
+  representations:
+    human: GAW Report No. 201
+    urn: urn:mrn:wmo:pub:gaw-201
+  style: v3
+- id: wmo.publication.0117
+  identifier:
+    _type: pubid:wmo:publication
+    number: '202'
+    series: GAW
+  representations:
+    human: GAW Report No. 202
+    urn: urn:mrn:wmo:pub:gaw-202
+  style: v3
+- id: wmo.publication.0118
+  identifier:
+    _type: pubid:wmo:publication
+    number: '203'
+    series: GAW
+  representations:
+    human: GAW Report No. 203
+    urn: urn:mrn:wmo:pub:gaw-203
+  style: v3
+- id: wmo.publication.0119
+  identifier:
+    _type: pubid:wmo:publication
+    number: '204'
+    series: GAW
+  representations:
+    human: GAW Report No. 204
+    urn: urn:mrn:wmo:pub:gaw-204
+  style: v3
+- id: wmo.publication.0120
+  identifier:
+    _type: pubid:wmo:publication
+    number: '205'
+    series: GAW
+  representations:
+    human: GAW Report No. 205
+    urn: urn:mrn:wmo:pub:gaw-205
+  style: v3
+- id: wmo.publication.0121
+  identifier:
+    _type: pubid:wmo:publication
+    number: '206'
+    series: GAW
+  representations:
+    human: GAW Report No. 206
+    urn: urn:mrn:wmo:pub:gaw-206
+  style: v3
+- id: wmo.publication.0122
+  identifier:
+    _type: pubid:wmo:publication
+    number: '207'
+    series: GAW
+  representations:
+    human: GAW Report No. 207
+    urn: urn:mrn:wmo:pub:gaw-207
+  style: v3
+- id: wmo.publication.0123
+  identifier:
+    _type: pubid:wmo:publication
+    number: '208'
+    series: GAW
+  representations:
+    human: GAW Report No. 208
+    urn: urn:mrn:wmo:pub:gaw-208
+  style: v3
+- id: wmo.publication.0124
+  identifier:
+    _type: pubid:wmo:publication
+    number: '209'
+    series: GAW
+  representations:
+    human: GAW Report No. 209
+    urn: urn:mrn:wmo:pub:gaw-209
+  style: v3
+- id: wmo.publication.0125
+  identifier:
+    _type: pubid:wmo:publication
+    number: '21'
+    series: GAW
+  representations:
+    human: GAW Report No. 21
+    urn: urn:mrn:wmo:pub:gaw-21
+  style: v3
+- id: wmo.publication.0126
+  identifier:
+    _type: pubid:wmo:publication
+    number: '210'
+    series: GAW
+  representations:
+    human: GAW Report No. 210
+    urn: urn:mrn:wmo:pub:gaw-210
+  style: v3
+- id: wmo.publication.0127
+  identifier:
+    _type: pubid:wmo:publication
+    number: '211'
+    series: GAW
+  representations:
+    human: GAW Report No. 211
+    urn: urn:mrn:wmo:pub:gaw-211
+  style: v3
+- id: wmo.publication.0128
+  identifier:
+    _type: pubid:wmo:publication
+    number: '212'
+    series: GAW
+  representations:
+    human: GAW Report No. 212
+    urn: urn:mrn:wmo:pub:gaw-212
+  style: v3
+- id: wmo.publication.0129
+  identifier:
+    _type: pubid:wmo:publication
+    number: '213'
+    series: GAW
+  representations:
+    human: GAW Report No. 213
+    urn: urn:mrn:wmo:pub:gaw-213
+  style: v3
+- id: wmo.publication.0130
+  identifier:
+    _type: pubid:wmo:publication
+    number: '214'
+    series: GAW
+  representations:
+    human: GAW Report No. 214
+    urn: urn:mrn:wmo:pub:gaw-214
+  style: v3
+- id: wmo.publication.0131
+  identifier:
+    _type: pubid:wmo:publication
+    number: '215'
+    series: GAW
+  representations:
+    human: GAW Report No. 215
+    urn: urn:mrn:wmo:pub:gaw-215
+  style: v3
+- id: wmo.publication.0132
+  identifier:
+    _type: pubid:wmo:publication
+    number: '216'
+    series: GAW
+  representations:
+    human: GAW Report No. 216
+    urn: urn:mrn:wmo:pub:gaw-216
+  style: v3
+- id: wmo.publication.0133
+  identifier:
+    _type: pubid:wmo:publication
+    number: '217'
+    series: GAW
+  representations:
+    human: GAW Report No. 217
+    urn: urn:mrn:wmo:pub:gaw-217
+  style: v3
+- id: wmo.publication.0134
+  identifier:
+    _type: pubid:wmo:publication
+    number: '218'
+    series: GAW
+  representations:
+    human: GAW Report No. 218
+    urn: urn:mrn:wmo:pub:gaw-218
+  style: v3
+- id: wmo.publication.0135
+  identifier:
+    _type: pubid:wmo:publication
+    number: '219'
+    series: GAW
+  representations:
+    human: GAW Report No. 219
+    urn: urn:mrn:wmo:pub:gaw-219
+  style: v3
+- id: wmo.publication.0136
+  identifier:
+    _type: pubid:wmo:publication
+    number: '22'
+    series: GAW
+  representations:
+    human: GAW Report No. 22
+    urn: urn:mrn:wmo:pub:gaw-22
+  style: v3
+- id: wmo.publication.0137
+  identifier:
+    _type: pubid:wmo:publication
+    number: '220'
+    series: GAW
+  representations:
+    human: GAW Report No. 220
+    urn: urn:mrn:wmo:pub:gaw-220
+  style: v3
+- id: wmo.publication.0138
+  identifier:
+    _type: pubid:wmo:publication
+    number: '221'
+    series: GAW
+  representations:
+    human: GAW Report No. 221
+    urn: urn:mrn:wmo:pub:gaw-221
+  style: v3
+- id: wmo.publication.0139
+  identifier:
+    _type: pubid:wmo:publication
+    number: '222'
+    series: GAW
+  representations:
+    human: GAW Report No. 222
+    urn: urn:mrn:wmo:pub:gaw-222
+  style: v3
+- id: wmo.publication.0140
+  identifier:
+    _type: pubid:wmo:publication
+    number: '223'
+    series: GAW
+  representations:
+    human: GAW Report No. 223
+    urn: urn:mrn:wmo:pub:gaw-223
+  style: v3
+- id: wmo.publication.0141
+  identifier:
+    _type: pubid:wmo:publication
+    number: '224'
+    series: GAW
+  representations:
+    human: GAW Report No. 224
+    urn: urn:mrn:wmo:pub:gaw-224
+  style: v3
+- id: wmo.publication.0142
+  identifier:
+    _type: pubid:wmo:publication
+    number: '225'
+    series: GAW
+  representations:
+    human: GAW Report No. 225
+    urn: urn:mrn:wmo:pub:gaw-225
+  style: v3
+- id: wmo.publication.0143
+  identifier:
+    _type: pubid:wmo:publication
+    number: '226'
+    series: GAW
+  representations:
+    human: GAW Report No. 226
+    urn: urn:mrn:wmo:pub:gaw-226
+  style: v3
+- id: wmo.publication.0144
+  identifier:
+    _type: pubid:wmo:publication
+    number: '227'
+    series: GAW
+  representations:
+    human: GAW Report No. 227
+    urn: urn:mrn:wmo:pub:gaw-227
+  style: v3
+- id: wmo.publication.0145
+  identifier:
+    _type: pubid:wmo:publication
+    number: '228'
+    series: GAW
+  representations:
+    human: GAW Report No. 228
+    urn: urn:mrn:wmo:pub:gaw-228
+  style: v3
+- id: wmo.publication.0146
+  identifier:
+    _type: pubid:wmo:publication
+    number: '229'
+    series: GAW
+  representations:
+    human: GAW Report No. 229
+    urn: urn:mrn:wmo:pub:gaw-229
+  style: v3
+- id: wmo.publication.0147
+  identifier:
+    _type: pubid:wmo:publication
+    number: '23'
+    series: GAW
+  representations:
+    human: GAW Report No. 23
+    urn: urn:mrn:wmo:pub:gaw-23
+  style: v3
+- id: wmo.publication.0148
+  identifier:
+    _type: pubid:wmo:publication
+    number: '230'
+    series: GAW
+  representations:
+    human: GAW Report No. 230
+    urn: urn:mrn:wmo:pub:gaw-230
+  style: v3
+- id: wmo.publication.0149
+  identifier:
+    _type: pubid:wmo:publication
+    number: '231'
+    series: GAW
+  representations:
+    human: GAW Report No. 231
+    urn: urn:mrn:wmo:pub:gaw-231
+  style: v3
+- id: wmo.publication.0150
+  identifier:
+    _type: pubid:wmo:publication
+    number: '232'
+    series: GAW
+  representations:
+    human: GAW Report No. 232
+    urn: urn:mrn:wmo:pub:gaw-232
+  style: v3
+- id: wmo.publication.0151
+  identifier:
+    _type: pubid:wmo:publication
+    number: '233'
+    series: GAW
+  representations:
+    human: GAW Report No. 233
+    urn: urn:mrn:wmo:pub:gaw-233
+  style: v3
+- id: wmo.publication.0152
+  identifier:
+    _type: pubid:wmo:publication
+    number: '234'
+    series: GAW
+  representations:
+    human: GAW Report No. 234
+    urn: urn:mrn:wmo:pub:gaw-234
+  style: v3
+- id: wmo.publication.0153
+  identifier:
+    _type: pubid:wmo:publication
+    number: '235'
+    series: GAW
+  representations:
+    human: GAW Report No. 235
+    urn: urn:mrn:wmo:pub:gaw-235
+  style: v3
+- id: wmo.publication.0154
+  identifier:
+    _type: pubid:wmo:publication
+    number: '236'
+    series: GAW
+  representations:
+    human: GAW Report No. 236
+    urn: urn:mrn:wmo:pub:gaw-236
+  style: v3
+- id: wmo.publication.0155
+  identifier:
+    _type: pubid:wmo:publication
+    number: '238'
+    series: GAW
+  representations:
+    human: GAW Report No. 238
+    urn: urn:mrn:wmo:pub:gaw-238
+  style: v3
+- id: wmo.publication.0156
+  identifier:
+    _type: pubid:wmo:publication
+    number: '239'
+    series: GAW
+  representations:
+    human: GAW Report No. 239
+    urn: urn:mrn:wmo:pub:gaw-239
+  style: v3
+- id: wmo.publication.0157
+  identifier:
+    _type: pubid:wmo:publication
+    number: '24'
+    series: GAW
+  representations:
+    human: GAW Report No. 24
+    urn: urn:mrn:wmo:pub:gaw-24
+  style: v3
+- id: wmo.publication.0158
+  identifier:
+    _type: pubid:wmo:publication
+    number: '240'
+    series: GAW
+  representations:
+    human: GAW Report No. 240
+    urn: urn:mrn:wmo:pub:gaw-240
+  style: v3
+- id: wmo.publication.0159
+  identifier:
+    _type: pubid:wmo:publication
+    number: '241'
+    series: GAW
+  representations:
+    human: GAW Report No. 241
+    urn: urn:mrn:wmo:pub:gaw-241
+  style: v3
+- id: wmo.publication.0160
+  identifier:
+    _type: pubid:wmo:publication
+    number: '242'
+    series: GAW
+  representations:
+    human: GAW Report No. 242
+    urn: urn:mrn:wmo:pub:gaw-242
+  style: v3
+- id: wmo.publication.0161
+  identifier:
+    _type: pubid:wmo:publication
+    number: '243'
+    series: GAW
+  representations:
+    human: GAW Report No. 243
+    urn: urn:mrn:wmo:pub:gaw-243
+  style: v3
+- id: wmo.publication.0162
+  identifier:
+    _type: pubid:wmo:publication
+    number: '244'
+    series: GAW
+  representations:
+    human: GAW Report No. 244
+    urn: urn:mrn:wmo:pub:gaw-244
+  style: v3
+- id: wmo.publication.0163
+  identifier:
+    _type: pubid:wmo:publication
+    number: '245'
+    series: GAW
+  representations:
+    human: GAW Report No. 245
+    urn: urn:mrn:wmo:pub:gaw-245
+  style: v3
+- id: wmo.publication.0164
+  identifier:
+    _type: pubid:wmo:publication
+    number: '246'
+    series: GAW
+  representations:
+    human: GAW Report No. 246
+    urn: urn:mrn:wmo:pub:gaw-246
+  style: v3
+- id: wmo.publication.0165
+  identifier:
+    _type: pubid:wmo:publication
+    number: '247'
+    series: GAW
+  representations:
+    human: GAW Report No. 247
+    urn: urn:mrn:wmo:pub:gaw-247
+  style: v3
+- id: wmo.publication.0166
+  identifier:
+    _type: pubid:wmo:publication
+    number: '248'
+    series: GAW
+  representations:
+    human: GAW Report No. 248
+    urn: urn:mrn:wmo:pub:gaw-248
+  style: v3
+- id: wmo.publication.0167
+  identifier:
+    _type: pubid:wmo:publication
+    number: '249'
+    series: GAW
+  representations:
+    human: GAW Report No. 249
+    urn: urn:mrn:wmo:pub:gaw-249
+  style: v3
+- id: wmo.publication.0168
+  identifier:
+    _type: pubid:wmo:publication
+    number: '25'
+    series: GAW
+  representations:
+    human: GAW Report No. 25
+    urn: urn:mrn:wmo:pub:gaw-25
+  style: v3
+- id: wmo.publication.0169
+  identifier:
+    _type: pubid:wmo:publication
+    number: '250'
+    series: GAW
+  representations:
+    human: GAW Report No. 250
+    urn: urn:mrn:wmo:pub:gaw-250
+  style: v3
+- id: wmo.publication.0170
+  identifier:
+    _type: pubid:wmo:publication
+    number: '251'
+    series: GAW
+  representations:
+    human: GAW Report No. 251
+    urn: urn:mrn:wmo:pub:gaw-251
+  style: v3
+- id: wmo.publication.0171
+  identifier:
+    _type: pubid:wmo:publication
+    number: '252'
+    series: GAW
+  representations:
+    human: GAW Report No. 252
+    urn: urn:mrn:wmo:pub:gaw-252
+  style: v3
+- id: wmo.publication.0172
+  identifier:
+    _type: pubid:wmo:publication
+    number: '253'
+    series: GAW
+  representations:
+    human: GAW Report No. 253
+    urn: urn:mrn:wmo:pub:gaw-253
+  style: v3
+- id: wmo.publication.0173
+  identifier:
+    _type: pubid:wmo:publication
+    number: '254'
+    series: GAW
+  representations:
+    human: GAW Report No. 254
+    urn: urn:mrn:wmo:pub:gaw-254
+  style: v3
+- id: wmo.publication.0174
+  identifier:
+    _type: pubid:wmo:publication
+    number: '255'
+    series: GAW
+  representations:
+    human: GAW Report No. 255
+    urn: urn:mrn:wmo:pub:gaw-255
+  style: v3
+- id: wmo.publication.0175
+  identifier:
+    _type: pubid:wmo:publication
+    number: '256'
+    series: GAW
+  representations:
+    human: GAW Report No. 256
+    urn: urn:mrn:wmo:pub:gaw-256
+  style: v3
+- id: wmo.publication.0176
+  identifier:
+    _type: pubid:wmo:publication
+    number: '257'
+    series: GAW
+  representations:
+    human: GAW Report No. 257
+    urn: urn:mrn:wmo:pub:gaw-257
+  style: v3
+- id: wmo.publication.0177
+  identifier:
+    _type: pubid:wmo:publication
+    number: '258'
+    series: GAW
+  representations:
+    human: GAW Report No. 258
+    urn: urn:mrn:wmo:pub:gaw-258
+  style: v3
+- id: wmo.publication.0178
+  identifier:
+    _type: pubid:wmo:publication
+    number: '259'
+    series: GAW
+  representations:
+    human: GAW Report No. 259
+    urn: urn:mrn:wmo:pub:gaw-259
+  style: v3
+- id: wmo.publication.0179
+  identifier:
+    _type: pubid:wmo:publication
+    number: '26'
+    series: GAW
+  representations:
+    human: GAW Report No. 26
+    urn: urn:mrn:wmo:pub:gaw-26
+  style: v3
+- id: wmo.publication.0180
+  identifier:
+    _type: pubid:wmo:publication
+    number: '260'
+    series: GAW
+  representations:
+    human: GAW Report No. 260
+    urn: urn:mrn:wmo:pub:gaw-260
+  style: v3
+- id: wmo.publication.0181
+  identifier:
+    _type: pubid:wmo:publication
+    number: '261'
+    series: GAW
+  representations:
+    human: GAW Report No. 261
+    urn: urn:mrn:wmo:pub:gaw-261
+  style: v3
+- id: wmo.publication.0182
+  identifier:
+    _type: pubid:wmo:publication
+    number: '262'
+    series: GAW
+  representations:
+    human: GAW Report No. 262
+    urn: urn:mrn:wmo:pub:gaw-262
+  style: v3
+- id: wmo.publication.0183
+  identifier:
+    _type: pubid:wmo:publication
+    number: '263'
+    series: GAW
+  representations:
+    human: GAW Report No. 263
+    urn: urn:mrn:wmo:pub:gaw-263
+  style: v3
+- id: wmo.publication.0184
+  identifier:
+    _type: pubid:wmo:publication
+    number: '264'
+    series: GAW
+  representations:
+    human: GAW Report No. 264
+    urn: urn:mrn:wmo:pub:gaw-264
+  style: v3
+- id: wmo.publication.0185
+  identifier:
+    _type: pubid:wmo:publication
+    number: '265'
+    series: GAW
+  representations:
+    human: GAW Report No. 265
+    urn: urn:mrn:wmo:pub:gaw-265
+  style: v3
+- id: wmo.publication.0186
+  identifier:
+    _type: pubid:wmo:publication
+    number: '266'
+    series: GAW
+  representations:
+    human: GAW Report No. 266
+    urn: urn:mrn:wmo:pub:gaw-266
+  style: v3
+- id: wmo.publication.0187
+  identifier:
+    _type: pubid:wmo:publication
+    number: '267'
+    series: GAW
+  representations:
+    human: GAW Report No. 267
+    urn: urn:mrn:wmo:pub:gaw-267
+  style: v3
+- id: wmo.publication.0188
+  identifier:
+    _type: pubid:wmo:publication
+    number: '268'
+    series: GAW
+  representations:
+    human: GAW Report No. 268
+    urn: urn:mrn:wmo:pub:gaw-268
+  style: v3
+- id: wmo.publication.0189
+  identifier:
+    _type: pubid:wmo:publication
+    number: '269'
+    series: GAW
+  representations:
+    human: GAW Report No. 269
+    urn: urn:mrn:wmo:pub:gaw-269
+  style: v3
+- id: wmo.publication.0190
+  identifier:
+    _type: pubid:wmo:publication
+    number: '27'
+    series: GAW
+  representations:
+    human: GAW Report No. 27
+    urn: urn:mrn:wmo:pub:gaw-27
+  style: v3
+- id: wmo.publication.0191
+  identifier:
+    _type: pubid:wmo:publication
+    number: '270'
+    series: GAW
+  representations:
+    human: GAW Report No. 270
+    urn: urn:mrn:wmo:pub:gaw-270
+  style: v3
+- id: wmo.publication.0192
+  identifier:
+    _type: pubid:wmo:publication
+    number: '271'
+    series: GAW
+  representations:
+    human: GAW Report No. 271
+    urn: urn:mrn:wmo:pub:gaw-271
+  style: v3
+- id: wmo.publication.0193
+  identifier:
+    _type: pubid:wmo:publication
+    number: '272'
+    series: GAW
+  representations:
+    human: GAW Report No. 272
+    urn: urn:mrn:wmo:pub:gaw-272
+  style: v3
+- id: wmo.publication.0194
+  identifier:
+    _type: pubid:wmo:publication
+    number: '273'
+    series: GAW
+  representations:
+    human: GAW Report No. 273
+    urn: urn:mrn:wmo:pub:gaw-273
+  style: v3
+- id: wmo.publication.0195
+  identifier:
+    _type: pubid:wmo:publication
+    number: '275'
+    series: GAW
+  representations:
+    human: GAW Report No. 275
+    urn: urn:mrn:wmo:pub:gaw-275
+  style: v3
+- id: wmo.publication.0196
+  identifier:
+    _type: pubid:wmo:publication
+    number: '276'
+    series: GAW
+  representations:
+    human: GAW Report No. 276
+    urn: urn:mrn:wmo:pub:gaw-276
+  style: v3
+- id: wmo.publication.0197
+  identifier:
+    _type: pubid:wmo:publication
+    number: '277'
+    series: GAW
+  representations:
+    human: GAW Report No. 277
+    urn: urn:mrn:wmo:pub:gaw-277
+  style: v3
+- id: wmo.publication.0198
+  identifier:
+    _type: pubid:wmo:publication
+    number: '278'
+    series: GAW
+  representations:
+    human: GAW Report No. 278
+    urn: urn:mrn:wmo:pub:gaw-278
+  style: v3
+- id: wmo.publication.0199
+  identifier:
+    _type: pubid:wmo:publication
+    number: '279'
+    series: GAW
+  representations:
+    human: GAW Report No. 279
+    urn: urn:mrn:wmo:pub:gaw-279
+  style: v3
+- id: wmo.publication.0200
+  identifier:
+    _type: pubid:wmo:publication
+    number: '28'
+    series: GAW
+  representations:
+    human: GAW Report No. 28
+    urn: urn:mrn:wmo:pub:gaw-28
+  style: v3
+- id: wmo.publication.0201
+  identifier:
+    _type: pubid:wmo:publication
+    number: '280'
+    series: GAW
+  representations:
+    human: GAW Report No. 280
+    urn: urn:mrn:wmo:pub:gaw-280
+  style: v3
+- id: wmo.publication.0202
+  identifier:
+    _type: pubid:wmo:publication
+    number: '281'
+    series: GAW
+  representations:
+    human: GAW Report No. 281
+    urn: urn:mrn:wmo:pub:gaw-281
+  style: v3
+- id: wmo.publication.0203
+  identifier:
+    _type: pubid:wmo:publication
+    number: '282'
+    series: GAW
+  representations:
+    human: GAW Report No. 282
+    urn: urn:mrn:wmo:pub:gaw-282
+  style: v3
+- id: wmo.publication.0204
+  identifier:
+    _type: pubid:wmo:publication
+    number: '283'
+    series: GAW
+  representations:
+    human: GAW Report No. 283
+    urn: urn:mrn:wmo:pub:gaw-283
+  style: v3
+- id: wmo.publication.0205
+  identifier:
+    _type: pubid:wmo:publication
+    number: '284'
+    series: GAW
+  representations:
+    human: GAW Report No. 284
+    urn: urn:mrn:wmo:pub:gaw-284
+  style: v3
+- id: wmo.publication.0206
+  identifier:
+    _type: pubid:wmo:publication
     number: '285'
     series: GAW
   representations:
     human: GAW Report No. 285
     urn: urn:mrn:wmo:pub:gaw-285
   style: v3
-- id: wmo.publication.0002
+- id: wmo.publication.0207
+  identifier:
+    _type: pubid:wmo:publication
+    number: '286'
+    series: GAW
+  representations:
+    human: GAW Report No. 286
+    urn: urn:mrn:wmo:pub:gaw-286
+  style: v3
+- id: wmo.publication.0208
+  identifier:
+    _type: pubid:wmo:publication
+    number: '287'
+    series: GAW
+  representations:
+    human: GAW Report No. 287
+    urn: urn:mrn:wmo:pub:gaw-287
+  style: v3
+- id: wmo.publication.0209
+  identifier:
+    _type: pubid:wmo:publication
+    number: '288'
+    series: GAW
+  representations:
+    human: GAW Report No. 288
+    urn: urn:mrn:wmo:pub:gaw-288
+  style: v3
+- id: wmo.publication.0210
+  identifier:
+    _type: pubid:wmo:publication
+    number: '289'
+    series: GAW
+  representations:
+    human: GAW Report No. 289
+    urn: urn:mrn:wmo:pub:gaw-289
+  style: v3
+- id: wmo.publication.0211
+  identifier:
+    _type: pubid:wmo:publication
+    number: '29'
+    series: GAW
+  representations:
+    human: GAW Report No. 29
+    urn: urn:mrn:wmo:pub:gaw-29
+  style: v3
+- id: wmo.publication.0212
+  identifier:
+    _type: pubid:wmo:publication
+    number: '290'
+    series: GAW
+  representations:
+    human: GAW Report No. 290
+    urn: urn:mrn:wmo:pub:gaw-290
+  style: v3
+- id: wmo.publication.0213
+  identifier:
+    _type: pubid:wmo:publication
+    number: '291'
+    series: GAW
+  representations:
+    human: GAW Report No. 291
+    urn: urn:mrn:wmo:pub:gaw-291
+  style: v3
+- id: wmo.publication.0214
+  identifier:
+    _type: pubid:wmo:publication
+    number: '292'
+    series: GAW
+  representations:
+    human: GAW Report No. 292
+    urn: urn:mrn:wmo:pub:gaw-292
+  style: v3
+- id: wmo.publication.0215
+  identifier:
+    _type: pubid:wmo:publication
+    number: '293'
+    series: GAW
+  representations:
+    human: GAW Report No. 293
+    urn: urn:mrn:wmo:pub:gaw-293
+  style: v3
+- id: wmo.publication.0216
+  identifier:
+    _type: pubid:wmo:publication
+    number: '294'
+    series: GAW
+  representations:
+    human: GAW Report No. 294
+    urn: urn:mrn:wmo:pub:gaw-294
+  style: v3
+- id: wmo.publication.0217
+  identifier:
+    _type: pubid:wmo:publication
+    number: '295'
+    series: GAW
+  representations:
+    human: GAW Report No. 295
+    urn: urn:mrn:wmo:pub:gaw-295
+  style: v3
+- id: wmo.publication.0218
+  identifier:
+    _type: pubid:wmo:publication
+    number: '296'
+    series: GAW
+  representations:
+    human: GAW Report No. 296
+    urn: urn:mrn:wmo:pub:gaw-296
+  style: v3
+- id: wmo.publication.0219
+  identifier:
+    _type: pubid:wmo:publication
+    number: '297'
+    series: GAW
+  representations:
+    human: GAW Report No. 297
+    urn: urn:mrn:wmo:pub:gaw-297
+  style: v3
+- id: wmo.publication.0220
+  identifier:
+    _type: pubid:wmo:publication
+    number: '298'
+    series: GAW
+  representations:
+    human: GAW Report No. 298
+    urn: urn:mrn:wmo:pub:gaw-298
+  style: v3
+- id: wmo.publication.0221
+  identifier:
+    _type: pubid:wmo:publication
+    number: '299'
+    series: GAW
+  representations:
+    human: GAW Report No. 299
+    urn: urn:mrn:wmo:pub:gaw-299
+  style: v3
+- id: wmo.publication.0222
+  identifier:
+    _type: pubid:wmo:publication
+    number: '3'
+    series: GAW
+  representations:
+    human: GAW Report No. 3
+    urn: urn:mrn:wmo:pub:gaw-3
+  style: v3
+- id: wmo.publication.0223
+  identifier:
+    _type: pubid:wmo:publication
+    number: '300'
+    series: GAW
+  representations:
+    human: GAW Report No. 300
+    urn: urn:mrn:wmo:pub:gaw-300
+  style: v3
+- id: wmo.publication.0224
+  identifier:
+    _type: pubid:wmo:publication
+    number: '301'
+    series: GAW
+  representations:
+    human: GAW Report No. 301
+    urn: urn:mrn:wmo:pub:gaw-301
+  style: v3
+- id: wmo.publication.0225
+  identifier:
+    _type: pubid:wmo:publication
+    number: '302'
+    series: GAW
+  representations:
+    human: GAW Report No. 302
+    urn: urn:mrn:wmo:pub:gaw-302
+  style: v3
+- id: wmo.publication.0226
+  identifier:
+    _type: pubid:wmo:publication
+    number: '303'
+    series: GAW
+  representations:
+    human: GAW Report No. 303
+    urn: urn:mrn:wmo:pub:gaw-303
+  style: v3
+- id: wmo.publication.0227
+  identifier:
+    _type: pubid:wmo:publication
+    number: '304'
+    series: GAW
+  representations:
+    human: GAW Report No. 304
+    urn: urn:mrn:wmo:pub:gaw-304
+  style: v3
+- id: wmo.publication.0228
+  identifier:
+    _type: pubid:wmo:publication
+    number: '305'
+    series: GAW
+  representations:
+    human: GAW Report No. 305
+    urn: urn:mrn:wmo:pub:gaw-305
+  style: v3
+- id: wmo.publication.0229
+  identifier:
+    _type: pubid:wmo:publication
+    number: '306'
+    series: GAW
+  representations:
+    human: GAW Report No. 306
+    urn: urn:mrn:wmo:pub:gaw-306
+  style: v3
+- id: wmo.publication.0230
+  identifier:
+    _type: pubid:wmo:publication
+    number: '307'
+    series: GAW
+  representations:
+    human: GAW Report No. 307
+    urn: urn:mrn:wmo:pub:gaw-307
+  style: v3
+- id: wmo.publication.0231
+  identifier:
+    _type: pubid:wmo:publication
+    number: '308'
+    series: GAW
+  representations:
+    human: GAW Report No. 308
+    urn: urn:mrn:wmo:pub:gaw-308
+  style: v3
+- id: wmo.publication.0232
+  identifier:
+    _type: pubid:wmo:publication
+    number: '309'
+    series: GAW
+  representations:
+    human: GAW Report No. 309
+    urn: urn:mrn:wmo:pub:gaw-309
+  style: v3
+- id: wmo.publication.0233
+  identifier:
+    _type: pubid:wmo:publication
+    number: '31'
+    series: GAW
+  representations:
+    human: GAW Report No. 31
+    urn: urn:mrn:wmo:pub:gaw-31
+  style: v3
+- id: wmo.publication.0234
+  identifier:
+    _type: pubid:wmo:publication
+    number: '310'
+    series: GAW
+  representations:
+    human: GAW Report No. 310
+    urn: urn:mrn:wmo:pub:gaw-310
+  style: v3
+- id: wmo.publication.0235
+  identifier:
+    _type: pubid:wmo:publication
+    number: '311'
+    series: GAW
+  representations:
+    human: GAW Report No. 311
+    urn: urn:mrn:wmo:pub:gaw-311
+  style: v3
+- id: wmo.publication.0236
   identifier:
     _type: pubid:wmo:publication
     number: '312'
@@ -20,7 +2130,876 @@
   non_normalized_aliases:
   - spelling: urn:mrn:wmo:pub:gaw-312
     style: v3
-- id: wmo.publication.0003
+- id: wmo.publication.0237
+  identifier:
+    _type: pubid:wmo:publication
+    number: '313'
+    series: GAW
+  representations:
+    human: GAW Report No. 313
+    urn: urn:mrn:wmo:pub:gaw-313
+  style: v3
+- id: wmo.publication.0238
+  identifier:
+    _type: pubid:wmo:publication
+    number: '314'
+    series: GAW
+  representations:
+    human: GAW Report No. 314
+    urn: urn:mrn:wmo:pub:gaw-314
+  style: v3
+- id: wmo.publication.0239
+  identifier:
+    _type: pubid:wmo:publication
+    number: '315'
+    series: GAW
+  representations:
+    human: GAW Report No. 315
+    urn: urn:mrn:wmo:pub:gaw-315
+  style: v3
+- id: wmo.publication.0240
+  identifier:
+    _type: pubid:wmo:publication
+    number: '316'
+    series: GAW
+  representations:
+    human: GAW Report No. 316
+    urn: urn:mrn:wmo:pub:gaw-316
+  style: v3
+- id: wmo.publication.0241
+  identifier:
+    _type: pubid:wmo:publication
+    number: '317'
+    series: GAW
+  representations:
+    human: GAW Report No. 317
+    urn: urn:mrn:wmo:pub:gaw-317
+  style: v3
+- id: wmo.publication.0242
+  identifier:
+    _type: pubid:wmo:publication
+    number: '318'
+    series: GAW
+  representations:
+    human: GAW Report No. 318
+    urn: urn:mrn:wmo:pub:gaw-318
+  style: v3
+- id: wmo.publication.0243
+  identifier:
+    _type: pubid:wmo:publication
+    number: '319'
+    series: GAW
+  representations:
+    human: GAW Report No. 319
+    urn: urn:mrn:wmo:pub:gaw-319
+  style: v3
+- id: wmo.publication.0244
+  identifier:
+    _type: pubid:wmo:publication
+    number: '32'
+    series: GAW
+  representations:
+    human: GAW Report No. 32
+    urn: urn:mrn:wmo:pub:gaw-32
+  style: v3
+- id: wmo.publication.0245
+  identifier:
+    _type: pubid:wmo:publication
+    number: '320'
+    series: GAW
+  representations:
+    human: GAW Report No. 320
+    urn: urn:mrn:wmo:pub:gaw-320
+  style: v3
+- id: wmo.publication.0246
+  identifier:
+    _type: pubid:wmo:publication
+    number: '321'
+    series: GAW
+  representations:
+    human: GAW Report No. 321
+    urn: urn:mrn:wmo:pub:gaw-321
+  style: v3
+- id: wmo.publication.0247
+  identifier:
+    _type: pubid:wmo:publication
+    number: '322'
+    series: GAW
+  representations:
+    human: GAW Report No. 322
+    urn: urn:mrn:wmo:pub:gaw-322
+  style: v3
+- id: wmo.publication.0248
+  identifier:
+    _type: pubid:wmo:publication
+    number: '323'
+    series: GAW
+  representations:
+    human: GAW Report No. 323
+    urn: urn:mrn:wmo:pub:gaw-323
+  style: v3
+- id: wmo.publication.0249
+  identifier:
+    _type: pubid:wmo:publication
+    number: '324'
+    series: GAW
+  representations:
+    human: GAW Report No. 324
+    urn: urn:mrn:wmo:pub:gaw-324
+  style: v3
+- id: wmo.publication.0250
+  identifier:
+    _type: pubid:wmo:publication
+    number: '325'
+    series: GAW
+  representations:
+    human: GAW Report No. 325
+    urn: urn:mrn:wmo:pub:gaw-325
+  style: v3
+- id: wmo.publication.0251
+  identifier:
+    _type: pubid:wmo:publication
+    number: '33'
+    series: GAW
+  representations:
+    human: GAW Report No. 33
+    urn: urn:mrn:wmo:pub:gaw-33
+  style: v3
+- id: wmo.publication.0252
+  identifier:
+    _type: pubid:wmo:publication
+    number: '34'
+    series: GAW
+  representations:
+    human: GAW Report No. 34
+    urn: urn:mrn:wmo:pub:gaw-34
+  style: v3
+- id: wmo.publication.0253
+  identifier:
+    _type: pubid:wmo:publication
+    number: '35'
+    series: GAW
+  representations:
+    human: GAW Report No. 35
+    urn: urn:mrn:wmo:pub:gaw-35
+  style: v3
+- id: wmo.publication.0254
+  identifier:
+    _type: pubid:wmo:publication
+    number: '36'
+    series: GAW
+    volume: I
+  representations:
+    human: GAW Report No. 36, Volume I
+    urn: urn:mrn:wmo:pub:gaw-36:vol-i
+  style: v3
+- id: wmo.publication.0255
+  identifier:
+    _type: pubid:wmo:publication
+    number: '37'
+    series: GAW
+  representations:
+    human: GAW Report No. 37
+    urn: urn:mrn:wmo:pub:gaw-37
+  style: v3
+- id: wmo.publication.0256
+  identifier:
+    _type: pubid:wmo:publication
+    number: '38'
+    series: GAW
+  representations:
+    human: GAW Report No. 38
+    urn: urn:mrn:wmo:pub:gaw-38
+  style: v3
+- id: wmo.publication.0257
+  identifier:
+    _type: pubid:wmo:publication
+    number: '39'
+    series: GAW
+  representations:
+    human: GAW Report No. 39
+    urn: urn:mrn:wmo:pub:gaw-39
+  style: v3
+- id: wmo.publication.0258
+  identifier:
+    _type: pubid:wmo:publication
+    number: '4'
+    series: GAW
+  representations:
+    human: GAW Report No. 4
+    urn: urn:mrn:wmo:pub:gaw-4
+  style: v3
+- id: wmo.publication.0259
+  identifier:
+    _type: pubid:wmo:publication
+    number: '40'
+    series: GAW
+  representations:
+    human: GAW Report No. 40
+    urn: urn:mrn:wmo:pub:gaw-40
+  style: v3
+- id: wmo.publication.0260
+  identifier:
+    _type: pubid:wmo:publication
+    number: '41'
+    series: GAW
+    volume: II
+  representations:
+    human: GAW Report No. 41, Volume II
+    urn: urn:mrn:wmo:pub:gaw-41:vol-ii
+  style: v3
+- id: wmo.publication.0261
+  identifier:
+    _type: pubid:wmo:publication
+    number: '42'
+    series: GAW
+  representations:
+    human: GAW Report No. 42
+    urn: urn:mrn:wmo:pub:gaw-42
+  style: v3
+- id: wmo.publication.0262
+  identifier:
+    _type: pubid:wmo:publication
+    number: '43'
+    series: GAW
+  representations:
+    human: GAW Report No. 43
+    urn: urn:mrn:wmo:pub:gaw-43
+  style: v3
+- id: wmo.publication.0263
+  identifier:
+    _type: pubid:wmo:publication
+    number: '44'
+    series: GAW
+  representations:
+    human: GAW Report No. 44
+    urn: urn:mrn:wmo:pub:gaw-44
+  style: v3
+- id: wmo.publication.0264
+  identifier:
+    _type: pubid:wmo:publication
+    number: '45'
+    series: GAW
+    volume: I
+  representations:
+    human: GAW Report No. 45, Volume I
+    urn: urn:mrn:wmo:pub:gaw-45:vol-i
+  style: v3
+- id: wmo.publication.0265
+  identifier:
+    _type: pubid:wmo:publication
+    number: '45'
+    series: GAW
+    volume: II
+  representations:
+    human: GAW Report No. 45, Volume II
+    urn: urn:mrn:wmo:pub:gaw-45:vol-ii
+  style: v3
+- id: wmo.publication.0266
+  identifier:
+    _type: pubid:wmo:publication
+    number: '45'
+    series: GAW
+    volume: III
+  representations:
+    human: GAW Report No. 45, Volume III
+    urn: urn:mrn:wmo:pub:gaw-45:vol-iii
+  style: v3
+- id: wmo.publication.0267
+  identifier:
+    _type: pubid:wmo:publication
+    number: '45'
+    series: GAW
+    volume: IV
+  representations:
+    human: GAW Report No. 45, Volume IV
+    urn: urn:mrn:wmo:pub:gaw-45:vol-iv
+  style: v3
+- id: wmo.publication.0268
+  identifier:
+    _type: pubid:wmo:publication
+    number: '46'
+    series: GAW
+  representations:
+    human: GAW Report No. 46
+    urn: urn:mrn:wmo:pub:gaw-46
+  style: v3
+- id: wmo.publication.0269
+  identifier:
+    _type: pubid:wmo:publication
+    number: '47'
+    series: GAW
+  representations:
+    human: GAW Report No. 47
+    urn: urn:mrn:wmo:pub:gaw-47
+  style: v3
+- id: wmo.publication.0270
+  identifier:
+    _type: pubid:wmo:publication
+    number: '48'
+    series: GAW
+  representations:
+    human: GAW Report No. 48
+    urn: urn:mrn:wmo:pub:gaw-48
+  style: v3
+- id: wmo.publication.0271
+  identifier:
+    _type: pubid:wmo:publication
+    number: '49'
+    series: GAW
+    volume: I
+  representations:
+    human: GAW Report No. 49, Volume I
+    urn: urn:mrn:wmo:pub:gaw-49:vol-i
+  style: v3
+- id: wmo.publication.0272
+  identifier:
+    _type: pubid:wmo:publication
+    number: '49'
+    series: GAW
+    volume: II
+  representations:
+    human: GAW Report No. 49, Volume II
+    urn: urn:mrn:wmo:pub:gaw-49:vol-ii
+  style: v3
+- id: wmo.publication.0273
+  identifier:
+    _type: pubid:wmo:publication
+    number: '5'
+    series: GAW
+  representations:
+    human: GAW Report No. 5
+    urn: urn:mrn:wmo:pub:gaw-5
+  style: v3
+- id: wmo.publication.0274
+  identifier:
+    _type: pubid:wmo:publication
+    number: '50'
+    series: GAW
+  representations:
+    human: GAW Report No. 50
+    urn: urn:mrn:wmo:pub:gaw-50
+  style: v3
+- id: wmo.publication.0275
+  identifier:
+    _type: pubid:wmo:publication
+    number: '51'
+    series: GAW
+  representations:
+    human: GAW Report No. 51
+    urn: urn:mrn:wmo:pub:gaw-51
+  style: v3
+- id: wmo.publication.0276
+  identifier:
+    _type: pubid:wmo:publication
+    number: '52'
+    series: GAW
+    volume: I
+  representations:
+    human: GAW Report No. 52, Volume I
+    urn: urn:mrn:wmo:pub:gaw-52:vol-i
+  style: v3
+- id: wmo.publication.0277
+  identifier:
+    _type: pubid:wmo:publication
+    number: '53'
+    series: GAW
+  representations:
+    human: GAW Report No. 53
+    urn: urn:mrn:wmo:pub:gaw-53
+  style: v3
+- id: wmo.publication.0278
+  identifier:
+    _type: pubid:wmo:publication
+    number: '54'
+    series: GAW
+    volume: II
+  representations:
+    human: GAW Report No. 54, Volume II
+    urn: urn:mrn:wmo:pub:gaw-54:vol-ii
+  style: v3
+- id: wmo.publication.0279
+  identifier:
+    _type: pubid:wmo:publication
+    number: '55'
+    series: GAW
+  representations:
+    human: GAW Report No. 55
+    urn: urn:mrn:wmo:pub:gaw-55
+  style: v3
+- id: wmo.publication.0280
+  identifier:
+    _type: pubid:wmo:publication
+    number: '56'
+    series: GAW
+  representations:
+    human: GAW Report No. 56
+    urn: urn:mrn:wmo:pub:gaw-56
+  style: v3
+- id: wmo.publication.0281
+  identifier:
+    _type: pubid:wmo:publication
+    number: '57'
+    series: GAW
+    volume: I
+  representations:
+    human: GAW Report No. 57, Volume I
+    urn: urn:mrn:wmo:pub:gaw-57:vol-i
+  style: v3
+- id: wmo.publication.0282
+  identifier:
+    _type: pubid:wmo:publication
+    number: '58'
+    series: GAW
+  representations:
+    human: GAW Report No. 58
+    urn: urn:mrn:wmo:pub:gaw-58
+  style: v3
+- id: wmo.publication.0283
+  identifier:
+    _type: pubid:wmo:publication
+    number: '59'
+    series: GAW
+  representations:
+    human: GAW Report No. 59
+    urn: urn:mrn:wmo:pub:gaw-59
+  style: v3
+- id: wmo.publication.0284
+  identifier:
+    _type: pubid:wmo:publication
+    number: '6'
+    series: GAW
+  representations:
+    human: GAW Report No. 6
+    urn: urn:mrn:wmo:pub:gaw-6
+  style: v3
+- id: wmo.publication.0285
+  identifier:
+    _type: pubid:wmo:publication
+    number: '60'
+    series: GAW
+    volume: II
+  representations:
+    human: GAW Report No. 60, Volume II
+    urn: urn:mrn:wmo:pub:gaw-60:vol-ii
+  style: v3
+- id: wmo.publication.0286
+  identifier:
+    _type: pubid:wmo:publication
+    number: '61'
+    series: GAW
+    volume: I
+  representations:
+    human: GAW Report No. 61, Volume I
+    urn: urn:mrn:wmo:pub:gaw-61:vol-i
+  style: v3
+- id: wmo.publication.0287
+  identifier:
+    _type: pubid:wmo:publication
+    number: '62'
+    series: GAW
+  representations:
+    human: GAW Report No. 62
+    urn: urn:mrn:wmo:pub:gaw-62
+  style: v3
+- id: wmo.publication.0288
+  identifier:
+    _type: pubid:wmo:publication
+    number: '63'
+    series: GAW
+  representations:
+    human: GAW Report No. 63
+    urn: urn:mrn:wmo:pub:gaw-63
+  style: v3
+- id: wmo.publication.0289
+  identifier:
+    _type: pubid:wmo:publication
+    number: '64'
+    series: GAW
+  representations:
+    human: GAW Report No. 64
+    urn: urn:mrn:wmo:pub:gaw-64
+  style: v3
+- id: wmo.publication.0290
+  identifier:
+    _type: pubid:wmo:publication
+    number: '65'
+    series: GAW
+  representations:
+    human: GAW Report No. 65
+    urn: urn:mrn:wmo:pub:gaw-65
+  style: v3
+- id: wmo.publication.0291
+  identifier:
+    _type: pubid:wmo:publication
+    number: '66'
+    series: GAW
+  representations:
+    human: GAW Report No. 66
+    urn: urn:mrn:wmo:pub:gaw-66
+  style: v3
+- id: wmo.publication.0292
+  identifier:
+    _type: pubid:wmo:publication
+    number: '67'
+    series: GAW
+  representations:
+    human: GAW Report No. 67
+    urn: urn:mrn:wmo:pub:gaw-67
+  style: v3
+- id: wmo.publication.0293
+  identifier:
+    _type: pubid:wmo:publication
+    number: '68'
+    series: GAW
+    volume: I
+  representations:
+    human: GAW Report No. 68, Volume I
+    urn: urn:mrn:wmo:pub:gaw-68:vol-i
+  style: v3
+- id: wmo.publication.0294
+  identifier:
+    _type: pubid:wmo:publication
+    number: '69'
+    series: GAW
+  representations:
+    human: GAW Report No. 69
+    urn: urn:mrn:wmo:pub:gaw-69
+  style: v3
+- id: wmo.publication.0295
+  identifier:
+    _type: pubid:wmo:publication
+    number: '70'
+    series: GAW
+  representations:
+    human: GAW Report No. 70
+    urn: urn:mrn:wmo:pub:gaw-70
+  style: v3
+- id: wmo.publication.0296
+  identifier:
+    _type: pubid:wmo:publication
+    number: '71'
+    series: GAW
+  representations:
+    human: GAW Report No. 71
+    urn: urn:mrn:wmo:pub:gaw-71
+  style: v3
+- id: wmo.publication.0297
+  identifier:
+    _type: pubid:wmo:publication
+    number: '72'
+    series: GAW
+  representations:
+    human: GAW Report No. 72
+    urn: urn:mrn:wmo:pub:gaw-72
+  style: v3
+- id: wmo.publication.0298
+  identifier:
+    _type: pubid:wmo:publication
+    number: '73'
+    series: GAW
+  representations:
+    human: GAW Report No. 73
+    urn: urn:mrn:wmo:pub:gaw-73
+  style: v3
+- id: wmo.publication.0299
+  identifier:
+    _type: pubid:wmo:publication
+    number: '74'
+    series: GAW
+  representations:
+    human: GAW Report No. 74
+    urn: urn:mrn:wmo:pub:gaw-74
+  style: v3
+- id: wmo.publication.0300
+  identifier:
+    _type: pubid:wmo:publication
+    number: '75'
+    series: GAW
+  representations:
+    human: GAW Report No. 75
+    urn: urn:mrn:wmo:pub:gaw-75
+  style: v3
+- id: wmo.publication.0301
+  identifier:
+    _type: pubid:wmo:publication
+    number: '76'
+    series: GAW
+  representations:
+    human: GAW Report No. 76
+    urn: urn:mrn:wmo:pub:gaw-76
+  style: v3
+- id: wmo.publication.0302
+  identifier:
+    _type: pubid:wmo:publication
+    number: '77'
+    series: GAW
+  representations:
+    human: GAW Report No. 77
+    urn: urn:mrn:wmo:pub:gaw-77
+  style: v3
+- id: wmo.publication.0303
+  identifier:
+    _type: pubid:wmo:publication
+    number: '78'
+    series: GAW
+  representations:
+    human: GAW Report No. 78
+    urn: urn:mrn:wmo:pub:gaw-78
+  style: v3
+- id: wmo.publication.0304
+  identifier:
+    _type: pubid:wmo:publication
+    number: '79'
+    series: GAW
+  representations:
+    human: GAW Report No. 79
+    urn: urn:mrn:wmo:pub:gaw-79
+  style: v3
+- id: wmo.publication.0305
+  identifier:
+    _type: pubid:wmo:publication
+    number: '8'
+    series: GAW
+  representations:
+    human: GAW Report No. 8
+    urn: urn:mrn:wmo:pub:gaw-8
+  style: v3
+- id: wmo.publication.0306
+  identifier:
+    _type: pubid:wmo:publication
+    number: '80'
+    series: GAW
+  representations:
+    human: GAW Report No. 80
+    urn: urn:mrn:wmo:pub:gaw-80
+  style: v3
+- id: wmo.publication.0307
+  identifier:
+    _type: pubid:wmo:publication
+    number: '81'
+    series: GAW
+  representations:
+    human: GAW Report No. 81
+    urn: urn:mrn:wmo:pub:gaw-81
+  style: v3
+- id: wmo.publication.0308
+  identifier:
+    _type: pubid:wmo:publication
+    number: '82'
+    series: GAW
+  representations:
+    human: GAW Report No. 82
+    urn: urn:mrn:wmo:pub:gaw-82
+  style: v3
+- id: wmo.publication.0309
+  identifier:
+    _type: pubid:wmo:publication
+    number: '83'
+    series: GAW
+  representations:
+    human: GAW Report No. 83
+    urn: urn:mrn:wmo:pub:gaw-83
+  style: v3
+- id: wmo.publication.0310
+  identifier:
+    _type: pubid:wmo:publication
+    number: '84'
+    series: GAW
+  representations:
+    human: GAW Report No. 84
+    urn: urn:mrn:wmo:pub:gaw-84
+  style: v3
+- id: wmo.publication.0311
+  identifier:
+    _type: pubid:wmo:publication
+    number: '85'
+    series: GAW
+  representations:
+    human: GAW Report No. 85
+    urn: urn:mrn:wmo:pub:gaw-85
+  style: v3
+- id: wmo.publication.0312
+  identifier:
+    _type: pubid:wmo:publication
+    number: '86'
+    series: GAW
+  representations:
+    human: GAW Report No. 86
+    urn: urn:mrn:wmo:pub:gaw-86
+  style: v3
+- id: wmo.publication.0313
+  identifier:
+    _type: pubid:wmo:publication
+    number: '87'
+    series: GAW
+  representations:
+    human: GAW Report No. 87
+    urn: urn:mrn:wmo:pub:gaw-87
+  style: v3
+- id: wmo.publication.0314
+  identifier:
+    _type: pubid:wmo:publication
+    number: '88'
+    series: GAW
+  representations:
+    human: GAW Report No. 88
+    urn: urn:mrn:wmo:pub:gaw-88
+  style: v3
+- id: wmo.publication.0315
+  identifier:
+    _type: pubid:wmo:publication
+    number: '89'
+    series: GAW
+  representations:
+    human: GAW Report No. 89
+    urn: urn:mrn:wmo:pub:gaw-89
+  style: v3
+- id: wmo.publication.0316
+  identifier:
+    _type: pubid:wmo:publication
+    number: '9'
+    series: GAW
+  representations:
+    human: GAW Report No. 9
+    urn: urn:mrn:wmo:pub:gaw-9
+  style: v3
+- id: wmo.publication.0317
+  identifier:
+    _type: pubid:wmo:publication
+    number: '90'
+    series: GAW
+  representations:
+    human: GAW Report No. 90
+    urn: urn:mrn:wmo:pub:gaw-90
+  style: v3
+- id: wmo.publication.0318
+  identifier:
+    _type: pubid:wmo:publication
+    number: '91'
+    series: GAW
+  representations:
+    human: GAW Report No. 91
+    urn: urn:mrn:wmo:pub:gaw-91
+  style: v3
+- id: wmo.publication.0319
+  identifier:
+    _type: pubid:wmo:publication
+    number: '92'
+    series: GAW
+  representations:
+    human: GAW Report No. 92
+    urn: urn:mrn:wmo:pub:gaw-92
+  style: v3
+- id: wmo.publication.0320
+  identifier:
+    _type: pubid:wmo:publication
+    number: '93'
+    series: GAW
+  representations:
+    human: GAW Report No. 93
+    urn: urn:mrn:wmo:pub:gaw-93
+  style: v3
+- id: wmo.publication.0321
+  identifier:
+    _type: pubid:wmo:publication
+    number: '94'
+    series: GAW
+  representations:
+    human: GAW Report No. 94
+    urn: urn:mrn:wmo:pub:gaw-94
+  style: v3
+- id: wmo.publication.0322
+  identifier:
+    _type: pubid:wmo:publication
+    number: '95'
+    series: GAW
+  representations:
+    human: GAW Report No. 95
+    urn: urn:mrn:wmo:pub:gaw-95
+  style: v3
+- id: wmo.publication.0323
+  identifier:
+    _type: pubid:wmo:publication
+    number: '96'
+    series: GAW
+  representations:
+    human: GAW Report No. 96
+    urn: urn:mrn:wmo:pub:gaw-96
+  style: v3
+- id: wmo.publication.0324
+  identifier:
+    _type: pubid:wmo:publication
+    number: '97'
+    series: GAW
+  representations:
+    human: GAW Report No. 97
+    urn: urn:mrn:wmo:pub:gaw-97
+  style: v3
+- id: wmo.publication.0325
+  identifier:
+    _type: pubid:wmo:publication
+    number: '98'
+    series: GAW
+  representations:
+    human: GAW Report No. 98
+    urn: urn:mrn:wmo:pub:gaw-98
+  style: v3
+- id: wmo.publication.0326
+  identifier:
+    _type: pubid:wmo:publication
+    number: '99'
+    series: GAW
+  representations:
+    human: GAW Report No. 99
+    urn: urn:mrn:wmo:pub:gaw-99
+  style: v3
+- id: wmo.publication.0327
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 1
+    urn: urn:mrn:wmo:pub:jcomm-tr-1
+  style: v3
+- id: wmo.publication.0328
+  identifier:
+    _type: pubid:wmo:publication
+    number: '10'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 10
+    urn: urn:mrn:wmo:pub:jcomm-tr-10
+  style: v3
+- id: wmo.publication.0329
+  identifier:
+    _type: pubid:wmo:publication
+    number: '11'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 11
+    urn: urn:mrn:wmo:pub:jcomm-tr-11
+  style: v3
+- id: wmo.publication.0330
+  identifier:
+    _type: pubid:wmo:publication
+    number: '12'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 12
+    urn: urn:mrn:wmo:pub:jcomm-tr-12
+  style: v3
+- id: wmo.publication.0331
+  identifier:
+    _type: pubid:wmo:publication
+    number: '13'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 13
+    urn: urn:mrn:wmo:pub:jcomm-tr-13
+  style: v3
+- id: wmo.publication.0332
   identifier:
     _type: pubid:wmo:publication
     number: '14'
@@ -32,7 +3011,97 @@
   non_normalized_aliases:
   - spelling: urn:mrn:wmo:pub:jcomm-tr-14
     style: v3
-- id: wmo.publication.0004
+- id: wmo.publication.0333
+  identifier:
+    _type: pubid:wmo:publication
+    number: '15'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 15
+    urn: urn:mrn:wmo:pub:jcomm-tr-15
+  style: v3
+- id: wmo.publication.0334
+  identifier:
+    _type: pubid:wmo:publication
+    number: '16'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 16
+    urn: urn:mrn:wmo:pub:jcomm-tr-16
+  style: v3
+- id: wmo.publication.0335
+  identifier:
+    _type: pubid:wmo:publication
+    number: '17'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 17
+    urn: urn:mrn:wmo:pub:jcomm-tr-17
+  style: v3
+- id: wmo.publication.0336
+  identifier:
+    _type: pubid:wmo:publication
+    number: '18'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 18
+    urn: urn:mrn:wmo:pub:jcomm-tr-18
+  style: v3
+- id: wmo.publication.0337
+  identifier:
+    _type: pubid:wmo:publication
+    number: '19'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 19
+    urn: urn:mrn:wmo:pub:jcomm-tr-19
+  style: v3
+- id: wmo.publication.0338
+  identifier:
+    _type: pubid:wmo:publication
+    number: '2'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 2
+    urn: urn:mrn:wmo:pub:jcomm-tr-2
+  style: v3
+- id: wmo.publication.0339
+  identifier:
+    _type: pubid:wmo:publication
+    number: '20'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 20
+    urn: urn:mrn:wmo:pub:jcomm-tr-20
+  style: v3
+- id: wmo.publication.0340
+  identifier:
+    _type: pubid:wmo:publication
+    number: '21'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 21
+    urn: urn:mrn:wmo:pub:jcomm-tr-21
+  style: v3
+- id: wmo.publication.0341
+  identifier:
+    _type: pubid:wmo:publication
+    number: '22'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 22
+    urn: urn:mrn:wmo:pub:jcomm-tr-22
+  style: v3
+- id: wmo.publication.0342
+  identifier:
+    _type: pubid:wmo:publication
+    number: '23'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 23
+    urn: urn:mrn:wmo:pub:jcomm-tr-23
+  style: v3
+- id: wmo.publication.0343
   identifier:
     _type: pubid:wmo:publication
     number: '24'
@@ -41,7 +3110,215 @@
     human: JCOMM Technical Report No. 24
     urn: urn:mrn:wmo:pub:jcomm-tr-24
   style: v3
-- id: wmo.publication.0005
+- id: wmo.publication.0344
+  identifier:
+    _type: pubid:wmo:publication
+    number: '25'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 25
+    urn: urn:mrn:wmo:pub:jcomm-tr-25
+  style: v3
+- id: wmo.publication.0345
+  identifier:
+    _type: pubid:wmo:publication
+    number: '26'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 26
+    urn: urn:mrn:wmo:pub:jcomm-tr-26
+  style: v3
+- id: wmo.publication.0346
+  identifier:
+    _type: pubid:wmo:publication
+    number: '27'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 27
+    urn: urn:mrn:wmo:pub:jcomm-tr-27
+  style: v3
+- id: wmo.publication.0347
+  identifier:
+    _type: pubid:wmo:publication
+    number: '28'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 28
+    urn: urn:mrn:wmo:pub:jcomm-tr-28
+  style: v3
+- id: wmo.publication.0348
+  identifier:
+    _type: pubid:wmo:publication
+    number: '29'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 29
+    urn: urn:mrn:wmo:pub:jcomm-tr-29
+  style: v3
+- id: wmo.publication.0349
+  identifier:
+    _type: pubid:wmo:publication
+    number: '3'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 3
+    urn: urn:mrn:wmo:pub:jcomm-tr-3
+  style: v3
+- id: wmo.publication.0350
+  identifier:
+    _type: pubid:wmo:publication
+    number: '30'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 30
+    urn: urn:mrn:wmo:pub:jcomm-tr-30
+  style: v3
+- id: wmo.publication.0351
+  identifier:
+    _type: pubid:wmo:publication
+    number: '31'
+    series: JCOMM
+    volume: IV
+  representations:
+    human: JCOMM Technical Report No. 31, Volume IV
+    urn: urn:mrn:wmo:pub:jcomm-tr-31:vol-iv
+  style: v3
+- id: wmo.publication.0352
+  identifier:
+    _type: pubid:wmo:publication
+    number: '32'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 32
+    urn: urn:mrn:wmo:pub:jcomm-tr-32
+  style: v3
+- id: wmo.publication.0353
+  identifier:
+    _type: pubid:wmo:publication
+    number: '33'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 33
+    urn: urn:mrn:wmo:pub:jcomm-tr-33
+  style: v3
+- id: wmo.publication.0354
+  identifier:
+    _type: pubid:wmo:publication
+    number: '34'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 34
+    urn: urn:mrn:wmo:pub:jcomm-tr-34
+  style: v3
+- id: wmo.publication.0355
+  identifier:
+    _type: pubid:wmo:publication
+    number: '35'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 35
+    urn: urn:mrn:wmo:pub:jcomm-tr-35
+  style: v3
+- id: wmo.publication.0356
+  identifier:
+    _type: pubid:wmo:publication
+    number: '36'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 36
+    urn: urn:mrn:wmo:pub:jcomm-tr-36
+  style: v3
+- id: wmo.publication.0357
+  identifier:
+    _type: pubid:wmo:publication
+    number: '37'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 37
+    urn: urn:mrn:wmo:pub:jcomm-tr-37
+  style: v3
+- id: wmo.publication.0358
+  identifier:
+    _type: pubid:wmo:publication
+    number: '38'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 38
+    urn: urn:mrn:wmo:pub:jcomm-tr-38
+  style: v3
+- id: wmo.publication.0359
+  identifier:
+    _type: pubid:wmo:publication
+    number: '39'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 39
+    urn: urn:mrn:wmo:pub:jcomm-tr-39
+  style: v3
+- id: wmo.publication.0360
+  identifier:
+    _type: pubid:wmo:publication
+    number: '40'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 40
+    urn: urn:mrn:wmo:pub:jcomm-tr-40
+  style: v3
+- id: wmo.publication.0361
+  identifier:
+    _type: pubid:wmo:publication
+    number: '41'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 41
+    urn: urn:mrn:wmo:pub:jcomm-tr-41
+  style: v3
+- id: wmo.publication.0362
+  identifier:
+    _type: pubid:wmo:publication
+    number: '42'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 42
+    urn: urn:mrn:wmo:pub:jcomm-tr-42
+  style: v3
+- id: wmo.publication.0363
+  identifier:
+    _type: pubid:wmo:publication
+    number: '43'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 43
+    urn: urn:mrn:wmo:pub:jcomm-tr-43
+  style: v3
+- id: wmo.publication.0364
+  identifier:
+    _type: pubid:wmo:publication
+    number: '44'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 44
+    urn: urn:mrn:wmo:pub:jcomm-tr-44
+  style: v3
+- id: wmo.publication.0365
+  identifier:
+    _type: pubid:wmo:publication
+    number: '45'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 45
+    urn: urn:mrn:wmo:pub:jcomm-tr-45
+  style: v3
+- id: wmo.publication.0366
+  identifier:
+    _type: pubid:wmo:publication
+    number: '46'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 46
+    urn: urn:mrn:wmo:pub:jcomm-tr-46
+  style: v3
+- id: wmo.publication.0367
   identifier:
     _type: pubid:wmo:publication
     number: '47'
@@ -50,7 +3327,1157 @@
     human: JCOMM Technical Report No. 47
     urn: urn:mrn:wmo:pub:jcomm-tr-47
   style: v3
-- id: wmo.publication.0014
+- id: wmo.publication.0368
+  identifier:
+    _type: pubid:wmo:publication
+    number: '48'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 48
+    urn: urn:mrn:wmo:pub:jcomm-tr-48
+  style: v3
+- id: wmo.publication.0369
+  identifier:
+    _type: pubid:wmo:publication
+    number: '49'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 49
+    urn: urn:mrn:wmo:pub:jcomm-tr-49
+  style: v3
+- id: wmo.publication.0370
+  identifier:
+    _type: pubid:wmo:publication
+    number: '5'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 5
+    urn: urn:mrn:wmo:pub:jcomm-tr-5
+  style: v3
+- id: wmo.publication.0371
+  identifier:
+    _type: pubid:wmo:publication
+    number: '51'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 51
+    urn: urn:mrn:wmo:pub:jcomm-tr-51
+  style: v3
+- id: wmo.publication.0372
+  identifier:
+    _type: pubid:wmo:publication
+    number: '52'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 52
+    urn: urn:mrn:wmo:pub:jcomm-tr-52
+  style: v3
+- id: wmo.publication.0373
+  identifier:
+    _type: pubid:wmo:publication
+    number: '53'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 53
+    urn: urn:mrn:wmo:pub:jcomm-tr-53
+  style: v3
+- id: wmo.publication.0374
+  identifier:
+    _type: pubid:wmo:publication
+    number: '54'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 54
+    urn: urn:mrn:wmo:pub:jcomm-tr-54
+  style: v3
+- id: wmo.publication.0375
+  identifier:
+    _type: pubid:wmo:publication
+    number: '55'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 55
+    urn: urn:mrn:wmo:pub:jcomm-tr-55
+  style: v3
+- id: wmo.publication.0376
+  identifier:
+    _type: pubid:wmo:publication
+    number: '56'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 56
+    urn: urn:mrn:wmo:pub:jcomm-tr-56
+  style: v3
+- id: wmo.publication.0377
+  identifier:
+    _type: pubid:wmo:publication
+    number: '57'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 57
+    urn: urn:mrn:wmo:pub:jcomm-tr-57
+  style: v3
+- id: wmo.publication.0378
+  identifier:
+    _type: pubid:wmo:publication
+    number: '58'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 58
+    urn: urn:mrn:wmo:pub:jcomm-tr-58
+  style: v3
+- id: wmo.publication.0379
+  identifier:
+    _type: pubid:wmo:publication
+    number: '59'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 59
+    urn: urn:mrn:wmo:pub:jcomm-tr-59
+  style: v3
+- id: wmo.publication.0380
+  identifier:
+    _type: pubid:wmo:publication
+    number: '6'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 6
+    urn: urn:mrn:wmo:pub:jcomm-tr-6
+  style: v3
+- id: wmo.publication.0381
+  identifier:
+    _type: pubid:wmo:publication
+    number: '60'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 60
+    urn: urn:mrn:wmo:pub:jcomm-tr-60
+  style: v3
+- id: wmo.publication.0382
+  identifier:
+    _type: pubid:wmo:publication
+    number: '61'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 61
+    urn: urn:mrn:wmo:pub:jcomm-tr-61
+  style: v3
+- id: wmo.publication.0383
+  identifier:
+    _type: pubid:wmo:publication
+    number: '62'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 62
+    urn: urn:mrn:wmo:pub:jcomm-tr-62
+  style: v3
+- id: wmo.publication.0384
+  identifier:
+    _type: pubid:wmo:publication
+    number: '63'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 63
+    urn: urn:mrn:wmo:pub:jcomm-tr-63
+  style: v3
+- id: wmo.publication.0385
+  identifier:
+    _type: pubid:wmo:publication
+    number: '64'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 64
+    urn: urn:mrn:wmo:pub:jcomm-tr-64
+  style: v3
+- id: wmo.publication.0386
+  identifier:
+    _type: pubid:wmo:publication
+    number: '65'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 65
+    urn: urn:mrn:wmo:pub:jcomm-tr-65
+  style: v3
+- id: wmo.publication.0387
+  identifier:
+    _type: pubid:wmo:publication
+    number: '66'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 66
+    urn: urn:mrn:wmo:pub:jcomm-tr-66
+  style: v3
+- id: wmo.publication.0388
+  identifier:
+    _type: pubid:wmo:publication
+    number: '67'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 67
+    urn: urn:mrn:wmo:pub:jcomm-tr-67
+  style: v3
+- id: wmo.publication.0389
+  identifier:
+    _type: pubid:wmo:publication
+    number: '68'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 68
+    urn: urn:mrn:wmo:pub:jcomm-tr-68
+  style: v3
+- id: wmo.publication.0390
+  identifier:
+    _type: pubid:wmo:publication
+    number: '69'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 69
+    urn: urn:mrn:wmo:pub:jcomm-tr-69
+  style: v3
+- id: wmo.publication.0391
+  identifier:
+    _type: pubid:wmo:publication
+    number: '7'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 7
+    urn: urn:mrn:wmo:pub:jcomm-tr-7
+  style: v3
+- id: wmo.publication.0392
+  identifier:
+    _type: pubid:wmo:publication
+    number: '70'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 70
+    urn: urn:mrn:wmo:pub:jcomm-tr-70
+  style: v3
+- id: wmo.publication.0393
+  identifier:
+    _type: pubid:wmo:publication
+    number: '77'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 77
+    urn: urn:mrn:wmo:pub:jcomm-tr-77
+  style: v3
+- id: wmo.publication.0394
+  identifier:
+    _type: pubid:wmo:publication
+    number: '8'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 8
+    urn: urn:mrn:wmo:pub:jcomm-tr-8
+  style: v3
+- id: wmo.publication.0395
+  identifier:
+    _type: pubid:wmo:publication
+    number: '83'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 83
+    urn: urn:mrn:wmo:pub:jcomm-tr-83
+  style: v3
+- id: wmo.publication.0396
+  identifier:
+    _type: pubid:wmo:publication
+    number: '84'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 84
+    urn: urn:mrn:wmo:pub:jcomm-tr-84
+  style: v3
+- id: wmo.publication.0397
+  identifier:
+    _type: pubid:wmo:publication
+    number: '9'
+    series: JCOMM
+  representations:
+    human: JCOMM Technical Report No. 9
+    urn: urn:mrn:wmo:pub:jcomm-tr-9
+  style: v3
+- id: wmo.publication.0406
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1'
+    volume: I
+  representations:
+    human: WMO-No. 1, Volume I
+    urn: urn:mrn:wmo:pub:wmo-1:vol-i
+  style: v3
+- id: wmo.publication.0407
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1'
+    volume: II
+  representations:
+    human: WMO-No. 1, Volume II
+    urn: urn:mrn:wmo:pub:wmo-1:vol-ii
+  style: v3
+- id: wmo.publication.0408
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1'
+    volume: III
+  representations:
+    human: WMO-No. 1, Volume III
+    urn: urn:mrn:wmo:pub:wmo-1:vol-iii
+  style: v3
+- id: wmo.publication.0409
+  identifier:
+    _type: pubid:wmo:publication
+    number: '10'
+  representations:
+    human: WMO-No. 10
+    urn: urn:mrn:wmo:pub:wmo-10
+  style: v3
+- id: wmo.publication.0410
+  identifier:
+    _type: pubid:wmo:publication
+    number: '100'
+    edition: '2023'
+  representations:
+    human: WMO-No. 100, 2023 edition
+    urn: urn:mrn:wmo:pub:wmo-100:ed2023
+  style: v3
+- id: wmo.publication.0411
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1000'
+  representations:
+    human: WMO-No. 1000
+    urn: urn:mrn:wmo:pub:wmo-1000
+  style: v3
+- id: wmo.publication.0412
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1001'
+  representations:
+    human: WMO-No. 1001
+    urn: urn:mrn:wmo:pub:wmo-1001
+  style: v3
+- id: wmo.publication.0413
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1002'
+  representations:
+    human: WMO-No. 1002
+    urn: urn:mrn:wmo:pub:wmo-1002
+  style: v3
+- id: wmo.publication.0414
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1003'
+  representations:
+    human: WMO-No. 1003
+    urn: urn:mrn:wmo:pub:wmo-1003
+  style: v3
+- id: wmo.publication.0415
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1004'
+  representations:
+    human: WMO-No. 1004
+    urn: urn:mrn:wmo:pub:wmo-1004
+  style: v3
+- id: wmo.publication.0416
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1005'
+  representations:
+    human: WMO-No. 1005
+    urn: urn:mrn:wmo:pub:wmo-1005
+  style: v3
+- id: wmo.publication.0417
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1006'
+  representations:
+    human: WMO-No. 1006
+    urn: urn:mrn:wmo:pub:wmo-1006
+  style: v3
+- id: wmo.publication.0418
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1007'
+  representations:
+    human: WMO-No. 1007
+    urn: urn:mrn:wmo:pub:wmo-1007
+  style: v3
+- id: wmo.publication.0419
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1008'
+  representations:
+    human: WMO-No. 1008
+    urn: urn:mrn:wmo:pub:wmo-1008
+  style: v3
+- id: wmo.publication.0420
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1009'
+  representations:
+    human: WMO-No. 1009
+    urn: urn:mrn:wmo:pub:wmo-1009
+  style: v3
+- id: wmo.publication.0421
+  identifier:
+    _type: pubid:wmo:publication
+    number: '101'
+  representations:
+    human: WMO-No. 101
+    urn: urn:mrn:wmo:pub:wmo-101
+  style: v3
+- id: wmo.publication.0422
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1010'
+  representations:
+    human: WMO-No. 1010
+    urn: urn:mrn:wmo:pub:wmo-1010
+  style: v3
+- id: wmo.publication.0423
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1011'
+  representations:
+    human: WMO-No. 1011
+    urn: urn:mrn:wmo:pub:wmo-1011
+  style: v3
+- id: wmo.publication.0424
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1012'
+  representations:
+    human: WMO-No. 1012
+    urn: urn:mrn:wmo:pub:wmo-1012
+  style: v3
+- id: wmo.publication.0425
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1013'
+  representations:
+    human: WMO-No. 1013
+    urn: urn:mrn:wmo:pub:wmo-1013
+  style: v3
+- id: wmo.publication.0426
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1014'
+  representations:
+    human: WMO-No. 1014
+    urn: urn:mrn:wmo:pub:wmo-1014
+  style: v3
+- id: wmo.publication.0427
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1015'
+  representations:
+    human: WMO-No. 1015
+    urn: urn:mrn:wmo:pub:wmo-1015
+  style: v3
+- id: wmo.publication.0428
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1016'
+  representations:
+    human: WMO-No. 1016
+    urn: urn:mrn:wmo:pub:wmo-1016
+  style: v3
+- id: wmo.publication.0429
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1017'
+  representations:
+    human: WMO-No. 1017
+    urn: urn:mrn:wmo:pub:wmo-1017
+  style: v3
+- id: wmo.publication.0430
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1018'
+  representations:
+    human: WMO-No. 1018
+    urn: urn:mrn:wmo:pub:wmo-1018
+  style: v3
+- id: wmo.publication.0431
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1019'
+  representations:
+    human: WMO-No. 1019
+    urn: urn:mrn:wmo:pub:wmo-1019
+  style: v3
+- id: wmo.publication.0432
+  identifier:
+    _type: pubid:wmo:publication
+    number: '102'
+  representations:
+    human: WMO-No. 102
+    urn: urn:mrn:wmo:pub:wmo-102
+  style: v3
+- id: wmo.publication.0433
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1020'
+  representations:
+    human: WMO-No. 1020
+    urn: urn:mrn:wmo:pub:wmo-1020
+  style: v3
+- id: wmo.publication.0434
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1021'
+  representations:
+    human: WMO-No. 1021
+    urn: urn:mrn:wmo:pub:wmo-1021
+  style: v3
+- id: wmo.publication.0435
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1022'
+  representations:
+    human: WMO-No. 1022
+    urn: urn:mrn:wmo:pub:wmo-1022
+  style: v3
+- id: wmo.publication.0436
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1023'
+  representations:
+    human: WMO-No. 1023
+    urn: urn:mrn:wmo:pub:wmo-1023
+  style: v3
+- id: wmo.publication.0437
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1024'
+  representations:
+    human: WMO-No. 1024
+    urn: urn:mrn:wmo:pub:wmo-1024
+  style: v3
+- id: wmo.publication.0438
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1025'
+  representations:
+    human: WMO-No. 1025
+    urn: urn:mrn:wmo:pub:wmo-1025
+  style: v3
+- id: wmo.publication.0439
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1026'
+  representations:
+    human: WMO-No. 1026
+    urn: urn:mrn:wmo:pub:wmo-1026
+  style: v3
+- id: wmo.publication.0440
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1027'
+  representations:
+    human: WMO-No. 1027
+    urn: urn:mrn:wmo:pub:wmo-1027
+  style: v3
+- id: wmo.publication.0441
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1028'
+  representations:
+    human: WMO-No. 1028
+    urn: urn:mrn:wmo:pub:wmo-1028
+  style: v3
+- id: wmo.publication.0442
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1029'
+  representations:
+    human: WMO-No. 1029
+    urn: urn:mrn:wmo:pub:wmo-1029
+  style: v3
+- id: wmo.publication.0443
+  identifier:
+    _type: pubid:wmo:publication
+    number: '103'
+  representations:
+    human: WMO-No. 103
+    urn: urn:mrn:wmo:pub:wmo-103
+  style: v3
+- id: wmo.publication.0444
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1030'
+  representations:
+    human: WMO-No. 1030
+    urn: urn:mrn:wmo:pub:wmo-1030
+  style: v3
+- id: wmo.publication.0445
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1031'
+  representations:
+    human: WMO-No. 1031
+    urn: urn:mrn:wmo:pub:wmo-1031
+  style: v3
+- id: wmo.publication.0446
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1032'
+  representations:
+    human: WMO-No. 1032
+    urn: urn:mrn:wmo:pub:wmo-1032
+  style: v3
+- id: wmo.publication.0447
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1033'
+  representations:
+    human: WMO-No. 1033
+    urn: urn:mrn:wmo:pub:wmo-1033
+  style: v3
+- id: wmo.publication.0448
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1034'
+  representations:
+    human: WMO-No. 1034
+    urn: urn:mrn:wmo:pub:wmo-1034
+  style: v3
+- id: wmo.publication.0449
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1035'
+  representations:
+    human: WMO-No. 1035
+    urn: urn:mrn:wmo:pub:wmo-1035
+  style: v3
+- id: wmo.publication.0450
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1036'
+  representations:
+    human: WMO-No. 1036
+    urn: urn:mrn:wmo:pub:wmo-1036
+  style: v3
+- id: wmo.publication.0451
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1037'
+  representations:
+    human: WMO-No. 1037
+    urn: urn:mrn:wmo:pub:wmo-1037
+  style: v3
+- id: wmo.publication.0452
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1038'
+  representations:
+    human: WMO-No. 1038
+    urn: urn:mrn:wmo:pub:wmo-1038
+  style: v3
+- id: wmo.publication.0453
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1039'
+  representations:
+    human: WMO-No. 1039
+    urn: urn:mrn:wmo:pub:wmo-1039
+  style: v3
+- id: wmo.publication.0454
+  identifier:
+    _type: pubid:wmo:publication
+    number: '104'
+  representations:
+    human: WMO-No. 104
+    urn: urn:mrn:wmo:pub:wmo-104
+  style: v3
+- id: wmo.publication.0455
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1040'
+  representations:
+    human: WMO-No. 1040
+    urn: urn:mrn:wmo:pub:wmo-1040
+  style: v3
+- id: wmo.publication.0456
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1041'
+  representations:
+    human: WMO-No. 1041
+    urn: urn:mrn:wmo:pub:wmo-1041
+  style: v3
+- id: wmo.publication.0457
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1042'
+  representations:
+    human: WMO-No. 1042
+    urn: urn:mrn:wmo:pub:wmo-1042
+  style: v3
+- id: wmo.publication.0458
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1043'
+  representations:
+    human: WMO-No. 1043
+    urn: urn:mrn:wmo:pub:wmo-1043
+  style: v3
+- id: wmo.publication.0459
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1044'
+    volume: I
+  representations:
+    human: WMO-No. 1044, Volume I
+    urn: urn:mrn:wmo:pub:wmo-1044:vol-i
+  style: v3
+- id: wmo.publication.0460
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1044'
+    volume: II
+  representations:
+    human: WMO-No. 1044, Volume II
+    urn: urn:mrn:wmo:pub:wmo-1044:vol-ii
+  style: v3
+- id: wmo.publication.0461
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1045'
+  representations:
+    human: WMO-No. 1045
+    urn: urn:mrn:wmo:pub:wmo-1045
+  style: v3
+- id: wmo.publication.0462
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1046'
+  representations:
+    human: WMO-No. 1046
+    urn: urn:mrn:wmo:pub:wmo-1046
+  style: v3
+- id: wmo.publication.0463
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1047'
+  representations:
+    human: WMO-No. 1047
+    urn: urn:mrn:wmo:pub:wmo-1047
+  style: v3
+- id: wmo.publication.0464
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1048'
+  representations:
+    human: WMO-No. 1048
+    urn: urn:mrn:wmo:pub:wmo-1048
+  style: v3
+- id: wmo.publication.0465
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1049'
+  representations:
+    human: WMO-No. 1049
+    urn: urn:mrn:wmo:pub:wmo-1049
+  style: v3
+- id: wmo.publication.0466
+  identifier:
+    _type: pubid:wmo:publication
+    number: '105'
+  representations:
+    human: WMO-No. 105
+    urn: urn:mrn:wmo:pub:wmo-105
+  style: v3
+- id: wmo.publication.0467
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1050'
+  representations:
+    human: WMO-No. 1050
+    urn: urn:mrn:wmo:pub:wmo-1050
+  style: v3
+- id: wmo.publication.0468
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1051'
+  representations:
+    human: WMO-No. 1051
+    urn: urn:mrn:wmo:pub:wmo-1051
+  style: v3
+- id: wmo.publication.0469
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1052'
+  representations:
+    human: WMO-No. 1052
+    urn: urn:mrn:wmo:pub:wmo-1052
+  style: v3
+- id: wmo.publication.0470
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1053'
+  representations:
+    human: WMO-No. 1053
+    urn: urn:mrn:wmo:pub:wmo-1053
+  style: v3
+- id: wmo.publication.0471
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1054'
+  representations:
+    human: WMO-No. 1054
+    urn: urn:mrn:wmo:pub:wmo-1054
+  style: v3
+- id: wmo.publication.0472
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1055'
+  representations:
+    human: WMO-No. 1055
+    urn: urn:mrn:wmo:pub:wmo-1055
+  style: v3
+- id: wmo.publication.0473
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1056'
+  representations:
+    human: WMO-No. 1056
+    urn: urn:mrn:wmo:pub:wmo-1056
+  style: v3
+- id: wmo.publication.0474
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1057'
+  representations:
+    human: WMO-No. 1057
+    urn: urn:mrn:wmo:pub:wmo-1057
+  style: v3
+- id: wmo.publication.0475
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1058'
+  representations:
+    human: WMO-No. 1058
+    urn: urn:mrn:wmo:pub:wmo-1058
+  style: v3
+- id: wmo.publication.0476
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1059'
+  representations:
+    human: WMO-No. 1059
+    urn: urn:mrn:wmo:pub:wmo-1059
+  style: v3
+- id: wmo.publication.0477
+  identifier:
+    _type: pubid:wmo:publication
+    number: '106'
+  representations:
+    human: WMO-No. 106
+    urn: urn:mrn:wmo:pub:wmo-106
+  style: v3
+- id: wmo.publication.0478
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1060'
+  representations:
+    human: WMO-No. 1060
+    urn: urn:mrn:wmo:pub:wmo-1060
+  style: v3
+- id: wmo.publication.0479
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1060'
+    edition: '2023'
+    volume: I
+  representations:
+    human: WMO-No. 1060, Volume I, 2023 edition
+    urn: urn:mrn:wmo:pub:wmo-1060:vol-i:ed2023
+  style: v3
+- id: wmo.publication.0480
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1060'
+    volume: II
+  representations:
+    human: WMO-No. 1060, Volume II
+    urn: urn:mrn:wmo:pub:wmo-1060:vol-ii
+  style: v3
+- id: wmo.publication.0481
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1061'
+    edition: '2023'
+    volume: I
+    updated_in: '2024'
+  representations:
+    human: WMO-No. 1061, Volume I, 2023 edition, updated in 2024
+    urn: urn:mrn:wmo:pub:wmo-1061:vol-i:ed2023:updated-2024
+  style: v3
+- id: wmo.publication.0482
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1061'
+    edition: '2024'
+    volume: II
+  representations:
+    human: WMO-No. 1061, Volume II, 2024 edition
+    urn: urn:mrn:wmo:pub:wmo-1061:vol-ii:ed2024
+  style: v3
+- id: wmo.publication.0483
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1062'
+  representations:
+    human: WMO-No. 1062
+    urn: urn:mrn:wmo:pub:wmo-1062
+  style: v3
+- id: wmo.publication.0484
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1063'
+  representations:
+    human: WMO-No. 1063
+    urn: urn:mrn:wmo:pub:wmo-1063
+  style: v3
+- id: wmo.publication.0485
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1064'
+  representations:
+    human: WMO-No. 1064
+    urn: urn:mrn:wmo:pub:wmo-1064
+  style: v3
+- id: wmo.publication.0486
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1065'
+  representations:
+    human: WMO-No. 1065
+    urn: urn:mrn:wmo:pub:wmo-1065
+  style: v3
+- id: wmo.publication.0487
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1066'
+  representations:
+    human: WMO-No. 1066
+    urn: urn:mrn:wmo:pub:wmo-1066
+  style: v3
+- id: wmo.publication.0488
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1067'
+  representations:
+    human: WMO-No. 1067
+    urn: urn:mrn:wmo:pub:wmo-1067
+  style: v3
+- id: wmo.publication.0489
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1068'
+  representations:
+    human: WMO-No. 1068
+    urn: urn:mrn:wmo:pub:wmo-1068
+  style: v3
+- id: wmo.publication.0490
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1069'
+  representations:
+    human: WMO-No. 1069
+    urn: urn:mrn:wmo:pub:wmo-1069
+  style: v3
+- id: wmo.publication.0491
+  identifier:
+    _type: pubid:wmo:publication
+    number: '107'
+  representations:
+    human: WMO-No. 107
+    urn: urn:mrn:wmo:pub:wmo-107
+  style: v3
+- id: wmo.publication.0492
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1070'
+  representations:
+    human: WMO-No. 1070
+    urn: urn:mrn:wmo:pub:wmo-1070
+  style: v3
+- id: wmo.publication.0493
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1071'
+  representations:
+    human: WMO-No. 1071
+    urn: urn:mrn:wmo:pub:wmo-1071
+  style: v3
+- id: wmo.publication.0494
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1072'
+  representations:
+    human: WMO-No. 1072
+    urn: urn:mrn:wmo:pub:wmo-1072
+  style: v3
+- id: wmo.publication.0495
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1073'
+  representations:
+    human: WMO-No. 1073
+    urn: urn:mrn:wmo:pub:wmo-1073
+  style: v3
+- id: wmo.publication.0496
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1074'
+  representations:
+    human: WMO-No. 1074
+    urn: urn:mrn:wmo:pub:wmo-1074
+  style: v3
+- id: wmo.publication.0497
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1075'
+  representations:
+    human: WMO-No. 1075
+    urn: urn:mrn:wmo:pub:wmo-1075
+  style: v3
+- id: wmo.publication.0498
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1076'
+  representations:
+    human: WMO-No. 1076
+    urn: urn:mrn:wmo:pub:wmo-1076
+  style: v3
+- id: wmo.publication.0499
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1077'
+  representations:
+    human: WMO-No. 1077
+    urn: urn:mrn:wmo:pub:wmo-1077
+  style: v3
+- id: wmo.publication.0500
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1078'
+  representations:
+    human: WMO-No. 1078
+    urn: urn:mrn:wmo:pub:wmo-1078
+  style: v3
+- id: wmo.publication.0501
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1079'
+  representations:
+    human: WMO-No. 1079
+    urn: urn:mrn:wmo:pub:wmo-1079
+  style: v3
+- id: wmo.publication.0502
+  identifier:
+    _type: pubid:wmo:publication
+    number: '108'
+  representations:
+    human: WMO-No. 108
+    urn: urn:mrn:wmo:pub:wmo-108
+  style: v3
+- id: wmo.publication.0503
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1080'
+  representations:
+    human: WMO-No. 1080
+    urn: urn:mrn:wmo:pub:wmo-1080
+  style: v3
+- id: wmo.publication.0504
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1081'
+  representations:
+    human: WMO-No. 1081
+    urn: urn:mrn:wmo:pub:wmo-1081
+  style: v3
+- id: wmo.publication.0505
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1082'
+  representations:
+    human: WMO-No. 1082
+    urn: urn:mrn:wmo:pub:wmo-1082
+  style: v3
+- id: wmo.publication.0506
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1083'
+    edition: '2023'
+    volume: I
+  representations:
+    human: WMO-No. 1083, Volume I, 2023 edition
+    urn: urn:mrn:wmo:pub:wmo-1083:vol-i:ed2023
+  style: v3
+- id: wmo.publication.0507
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1084'
+  representations:
+    human: WMO-No. 1084
+    urn: urn:mrn:wmo:pub:wmo-1084
+  style: v3
+- id: wmo.publication.0508
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1085'
+  representations:
+    human: WMO-No. 1085
+    urn: urn:mrn:wmo:pub:wmo-1085
+  style: v3
+- id: wmo.publication.0509
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1086'
+  representations:
+    human: WMO-No. 1086
+    urn: urn:mrn:wmo:pub:wmo-1086
+  style: v3
+- id: wmo.publication.0510
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1087'
+  representations:
+    human: WMO-No. 1087
+    urn: urn:mrn:wmo:pub:wmo-1087
+  style: v3
+- id: wmo.publication.0511
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1088'
+  representations:
+    human: WMO-No. 1088
+    urn: urn:mrn:wmo:pub:wmo-1088
+  style: v3
+- id: wmo.publication.0512
+  identifier:
+    _type: pubid:wmo:publication
+    number: '1089'
+  representations:
+    human: WMO-No. 1089
+    urn: urn:mrn:wmo:pub:wmo-1089
+  style: v3
+- id: wmo.publication.0513
+  identifier:
+    _type: pubid:wmo:publication
+    number: '109'
+  representations:
+    human: WMO-No. 109
+    urn: urn:mrn:wmo:pub:wmo-109
+  style: v3
+- id: wmo.publication.0514
   identifier:
     _type: pubid:wmo:publication
     number: '1160'
@@ -59,7 +4486,7 @@
     human: WMO-No. 1160, 2023 edition
     urn: urn:mrn:wmo:pub:wmo-1160:ed2023
   style: v3
-- id: wmo.publication.0015
+- id: wmo.publication.0515
   identifier:
     _type: pubid:wmo:publication
     number: '1364'
@@ -70,7 +4497,7 @@
   non_normalized_aliases:
   - spelling: urn:mrn:wmo:pub:wmo-1364
     style: v3
-- id: wmo.publication.0016
+- id: wmo.publication.0516
   identifier:
     _type: pubid:wmo:publication
     number: '1364'
@@ -79,7 +4506,7 @@
     human: WMO-No. 1364, 2023 edition
     urn: urn:mrn:wmo:pub:wmo-1364:ed2023
   style: v3
-- id: wmo.publication.0017
+- id: wmo.publication.0517
   identifier:
     _type: pubid:wmo:publication
     number: '1364'
@@ -92,7 +4519,7 @@
   non_normalized_aliases:
   - spelling: urn:mrn:wmo:pub:wmo-1364:ed2023:updated-2025
     style: v3
-- id: wmo.publication.0018
+- id: wmo.publication.0518
   identifier:
     _type: pubid:wmo:publication
     number: '1364'
@@ -108,7 +4535,7 @@
     style: v3
   - spelling: urn:mrn:wmo:pub:wmo-1364:ed2025
     style: v3
-- id: wmo.publication.0019
+- id: wmo.publication.0519
   identifier:
     _type: pubid:wmo:publication
     number: '306'
@@ -119,7 +4546,7 @@
   non_normalized_aliases:
   - spelling: urn:mrn:wmo:pub:wmo-306
     style: v3
-- id: wmo.publication.0020
+- id: wmo.publication.0520
   identifier:
     _type: pubid:wmo:publication
     number: '306'
@@ -131,7 +4558,7 @@
   non_normalized_aliases:
   - spelling: urn:mrn:wmo:pub:wmo-306:vol-i.1
     style: v3
-- id: wmo.publication.0021
+- id: wmo.publication.0521
   identifier:
     _type: pubid:wmo:publication
     number: '306'
@@ -141,7 +4568,7 @@
     human: WMO-No. 306, Volume I.1, 2020 edition
     urn: urn:mrn:wmo:pub:wmo-306:vol-i.1:ed2020
   style: v3
-- id: wmo.publication.0022
+- id: wmo.publication.0522
   identifier:
     _type: pubid:wmo:publication
     number: '386'
@@ -150,7 +4577,7 @@
     human: WMO-No. 386, 2020 edition
     urn: urn:mrn:wmo:pub:wmo-386:ed2020
   style: v3
-- id: wmo.publication.0023
+- id: wmo.publication.0523
   identifier:
     _type: pubid:wmo:publication
     number: '49'
@@ -158,7 +4585,7 @@
     human: WMO-No. 49
     urn: urn:mrn:wmo:pub:wmo-49
   style: v3
-- id: wmo.publication.0024
+- id: wmo.publication.0524
   identifier:
     _type: pubid:wmo:publication
     number: '49'
@@ -170,7 +4597,7 @@
   non_normalized_aliases:
   - spelling: urn:mrn:wmo:pub:wmo-49:ed2019
     style: v3
-- id: wmo.publication.0025
+- id: wmo.publication.0525
   identifier:
     _type: pubid:wmo:publication
     number: '49'
@@ -179,7 +4606,7 @@
     human: WMO-No. 49, Volume III
     urn: urn:mrn:wmo:pub:wmo-49:vol-iii
   style: v3
-- id: wmo.publication.0026
+- id: wmo.publication.0526
   identifier:
     _type: pubid:wmo:publication
     number: '574'
@@ -187,7 +4614,7 @@
     human: WMO-No. 574
     urn: urn:mrn:wmo:pub:wmo-574
   style: v3
-- id: wmo.publication.0027
+- id: wmo.publication.0527
   identifier:
     _type: pubid:wmo:publication
     number: '574'
@@ -196,7 +4623,7 @@
     human: WMO-No. 574, 2024 edition
     urn: urn:mrn:wmo:pub:wmo-574:ed2024
   style: v3
-- id: wmo.publication.0028
+- id: wmo.publication.0528
   identifier:
     _type: pubid:wmo:publication
     number: '8'
@@ -204,7 +4631,7 @@
     human: WMO-No. 8
     urn: urn:mrn:wmo:pub:wmo-8
   style: v3
-- id: wmo.publication.0029
+- id: wmo.publication.0529
   identifier:
     _type: pubid:wmo:publication
     number: '8'
@@ -216,7 +4643,7 @@
   non_normalized_aliases:
   - spelling: urn:mrn:wmo:pub:wmo-8:ed2021-2018
     style: v3
-- id: wmo.publication.0030
+- id: wmo.publication.0530
   identifier:
     _type: pubid:wmo:publication
     number: '8'
@@ -229,7 +4656,7 @@
   non_normalized_aliases:
   - spelling: urn:mrn:wmo:pub:wmo-8:status-provisional:ed2026
     style: v3
-- id: wmo.publication.0031
+- id: wmo.publication.0531
   identifier:
     _type: pubid:wmo:publication
     number: '8'
@@ -238,7 +4665,7 @@
     human: WMO-No. 8, Volume I
     urn: urn:mrn:wmo:pub:wmo-8:vol-i
   style: v3
-- id: wmo.publication.0032
+- id: wmo.publication.0532
   identifier:
     _type: pubid:wmo:publication
     number: '8'
@@ -247,7 +4674,7 @@
     human: WMO-No. 8, Volume II
     urn: urn:mrn:wmo:pub:wmo-8:vol-ii
   style: v3
-- id: wmo.publication.0033
+- id: wmo.publication.0533
   identifier:
     _type: pubid:wmo:publication
     number: '8'
@@ -256,7 +4683,7 @@
     human: WMO-No. 8, Volume III
     urn: urn:mrn:wmo:pub:wmo-8:vol-iii
   style: v3
-- id: wmo.publication.0034
+- id: wmo.publication.0534
   identifier:
     _type: pubid:wmo:publication
     number: '8'
@@ -265,7 +4692,7 @@
     human: WMO-No. 8, Volume IV
     urn: urn:mrn:wmo:pub:wmo-8:vol-iv
   style: v3
-- id: wmo.publication.0035
+- id: wmo.publication.0535
   identifier:
     _type: pubid:wmo:publication
     number: '8'
@@ -274,7 +4701,7 @@
     human: WMO-No. 8, Volume V
     urn: urn:mrn:wmo:pub:wmo-8:vol-v
   style: v3
-- id: wmo.publication.0036
+- id: wmo.publication.0536
   identifier:
     _type: pubid:wmo:publication
     number: '9'
@@ -283,7 +4710,7 @@
     human: WMO-No. 9, Volume D
     urn: urn:mrn:wmo:pub:wmo-9:vol-d
   style: v3
-- id: wmo.publication.0037
+- id: wmo.publication.0537
   identifier:
     _type: pubid:wmo:publication
     number: '1086'
@@ -292,7 +4719,7 @@
     human: WMO/TD-No. 1086
     urn: urn:mrn:wmo:pub:wmo-td-1086
   style: v3
-- id: wmo.publication.0038
+- id: wmo.publication.0538
   identifier:
     _type: pubid:wmo:publication
     number: '1215'
@@ -301,7 +4728,7 @@
     human: WMO/TD-No. 1215
     urn: urn:mrn:wmo:pub:wmo-td-1215
   style: v3
-- id: wmo.publication.0039
+- id: wmo.publication.0539
   identifier:
     _type: pubid:wmo:publication
     number: '1466'
@@ -310,7 +4737,7 @@
     human: WMO/TD-No. 1466
     urn: urn:mrn:wmo:pub:wmo-td-1466
   style: v3
-- id: wmo.publication.0040
+- id: wmo.publication.0540
   identifier:
     _type: pubid:wmo:publication
     number: '196'

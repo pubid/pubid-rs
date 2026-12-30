@@ -1,5 +1,5 @@
 ---
-- id: iso.directives.6857
+- id: iso.directives.7357
   identifier:
     _type: pubid:iso:directives
     number: '1'
@@ -14,7 +14,7 @@
     style: v3
   - spelling: ISO/IEC Directives, Part 1
     style: v3
-- id: iso.directives.6863
+- id: iso.directives.7363
   identifier:
     _type: pubid:iso:directives
     number: '1'
@@ -28,7 +28,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC Directives, Part 1:2022
     style: v3
-- id: iso.directives.6865
+- id: iso.directives.7365
   identifier:
     _type: pubid:iso:directives
     number: '2'
@@ -43,7 +43,7 @@
     style: v3
   - spelling: ISO/IEC Directives, Part 2
     style: v3
-- id: iso.directives.6866
+- id: iso.directives.7366
   identifier:
     _type: pubid:iso:directives
     number: '2'
@@ -54,7 +54,7 @@
     human: ISO/IEC DIR 2 IEC
     urn: urn:iso:doc:iso-iec:dir:2:iec
   style: v3
-- id: iso.directives.6867
+- id: iso.directives.7367
   identifier:
     _type: pubid:iso:directives
     number: '2'
@@ -66,7 +66,7 @@
     human: ISO/IEC DIR 2 IEC:2022
     urn: urn:iso:doc:iso-iec:dir:2:iec:2022
   style: v3
-- id: iso.directives.6868
+- id: iso.directives.7368
   identifier:
     _type: pubid:iso:directives
     number: '2'
@@ -77,7 +77,7 @@
     human: ISO/IEC DIR 2 ISO
     urn: urn:iso:doc:iso-iec:dir:2:iso
   style: v3
-- id: iso.directives.6869
+- id: iso.directives.7369
   identifier:
     _type: pubid:iso:directives
     number: '2'
@@ -89,7 +89,7 @@
     human: ISO/IEC DIR 2 ISO:2022
     urn: urn:iso:doc:iso-iec:dir:2:iso:2022
   style: v3
-- id: iso.directives.6870
+- id: iso.directives.7370
   identifier:
     _type: pubid:iso:directives
     number: '2'
@@ -103,7 +103,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC Directives, Part 2:2021
     style: v3
-- id: iso.directives.6916
+- id: iso.directives.7416
   identifier:
     _type: pubid:iso:directives
     copublishers:
@@ -113,7 +113,7 @@
     human: ISO/IEC JTC 1 DIR
     urn: urn:iso:doc:iso-iec:jtc:1:dir
   style: v3
-- id: iso.directives.6917
+- id: iso.directives.7417
   identifier:
     _type: pubid:iso:directives
     year: '2004'

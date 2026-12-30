@@ -1,5 +1,5 @@
 ---
-- id: itu.errata.2303
+- id: itu.errata.2803
   identifier:
     _type: pubid:itu:errata
     number: '1'
@@ -19,7 +19,7 @@
     human: ITU-T G.722.2 Annex B (2002) Err. 1 (07/2003)
     urn: urn:itu:t:G.722.2:annex:b:2002:1:07/2003
   style: v3
-- id: itu.errata.2347
+- id: itu.errata.2847
   identifier:
     _type: pubid:itu:errata
     number: '1'
@@ -36,7 +36,7 @@
     human: ITU-T IMPL-8 (2010) Err. 1 (12/2011)
     urn: urn:itu:t:IMPL-8:2010:1:12/2011
   style: v3
-- id: itu.errata.2475
+- id: itu.errata.2975
   identifier:
     _type: pubid:itu:errata
     number: '1'

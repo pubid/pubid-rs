@@ -1,5 +1,5 @@
 ---
-- id: iso.consolidated_identifier.0017
+- id: iso.consolidated_identifier.0216
   identifier:
     _type: pubid:iso:consolidated-identifier
     relations:
@@ -24,7 +24,7 @@
   non_normalized_aliases:
   - spelling: ISO 10033-1:2011+A1:2024
     style: v3
-- id: iso.consolidated_identifier.1080
+- id: iso.consolidated_identifier.1580
   identifier:
     _type: pubid:iso:consolidated-identifier
     relations:
@@ -49,7 +49,7 @@
   non_normalized_aliases:
   - spelling: ISO 13061-3:2014+A1:2017
     style: v3
-- id: iso.consolidated_identifier.4052
+- id: iso.consolidated_identifier.4552
   identifier:
     _type: pubid:iso:consolidated-identifier
     relations:
@@ -72,7 +72,7 @@
   non_normalized_aliases:
   - spelling: ISO 23233:2016+A1:2017
     style: v3
-- id: iso.consolidated_identifier.4238
+- id: iso.consolidated_identifier.4738
   identifier:
     _type: pubid:iso:consolidated-identifier
     relations:
@@ -95,7 +95,7 @@
   non_normalized_aliases:
   - spelling: ISO 24221:2024+A1:2026
     style: v3
-- id: iso.consolidated_identifier.4564
+- id: iso.consolidated_identifier.5064
   identifier:
     _type: pubid:iso:consolidated-identifier
     relations:
@@ -120,7 +120,7 @@
   non_normalized_aliases:
   - spelling: ISO 30134-2:2016+A1:2018
     style: v3
-- id: iso.consolidated_identifier.5007
+- id: iso.consolidated_identifier.5507
   identifier:
     _type: pubid:iso:consolidated-identifier
     relations:
