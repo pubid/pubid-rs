@@ -693,6 +693,12 @@ impl IeeeIdentifier {
                         .collect();
                     result.push_str(&format!(" ({})", adopted.join(" and ")));
                 }
+                if let Some(parenthetical) = &self.parenthetical_content {
+                    result.push_str(&format!(" ({parenthetical})"));
+                }
+                if self.redline {
+                    result.push_str(" - Redline");
+                }
                 result
             }
             CsaDualPublished => {

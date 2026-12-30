@@ -122,7 +122,7 @@ fn parse_dispatched(input: &str) -> IeeeResult<IeeeIdentifier> {
             identifier.adopted_identifiers = vec![AdoptedIdentifier::Ieee(Box::new(asa))];
             Ok(identifier)
         }
-        Dispatch::Adopted => build_adopted(&result.parts),
+        Dispatch::Adopted => build_adopted(&result),
         Dispatch::Standard => parse_single(&result.input).or_else(|_| parse_single(input)),
     }
 }
@@ -240,7 +240,15 @@ fn parse_adopted_part(part: &str) -> IeeeResult<AdoptedIdentifier> {
 }
 
 /// `buildAdopted`: the IEEE designation plus its adopted designations.
-fn build_adopted(parts: &[String]) -> IeeeResult<IeeeIdentifier> {
+///
+/// The tails after the adoption parenthetical (pubid#981) ride on the
+/// result: a redline marker sets `redline`; a trailing parenthetical
+/// (`(Revision of …)`, `(Revision to …)`, a printed `(IPCEA …)` token) is
+/// read by the standard grammar and whatever it keeps (relationships,
+/// revision_of, parenthetical_content) is attached — unreadable text is an
+/// error rather than silently dropped.
+fn build_adopted(result: &PreParseResult) -> IeeeResult<IeeeIdentifier> {
+    let parts = &result.parts;
     let ieee = parse_single(&parts[0])?;
     let adopted = parts[1]
         .split(',')
@@ -250,6 +258,30 @@ fn build_adopted(parts: &[String]) -> IeeeResult<IeeeIdentifier> {
     let mut identifier = IeeeIdentifier::new(IeeeKind::AdoptedStandard);
     identifier.ieee_identifier = Some(Box::new(ieee));
     identifier.adopted_identifiers = adopted;
+    if result.tail.redline {
+        identifier.redline = true;
+    }
+    if let Some(trailing) = &result.tail.parenthetical {
+        let residual = parse_single(&format!("{} {}", parts[0], trailing))?;
+        let mut any = false;
+        if !residual.relationships.is_empty() {
+            identifier.relationships = residual.relationships;
+            any = true;
+        }
+        if residual.revision_of.is_some() {
+            identifier.revision_of = residual.revision_of;
+            any = true;
+        }
+        if residual.parenthetical_content.is_some() {
+            identifier.parenthetical_content = residual.parenthetical_content;
+            any = true;
+        }
+        if !any {
+            return Err(IeeeFailure::Failed(crate::error::Error::InvalidHash {
+                detail: format!("unable to read text after adoption parenthetical: {trailing}"),
+            }));
+        }
+    }
     Ok(identifier)
 }
 
@@ -427,6 +459,50 @@ mod tests {
             .expect("nesc edition");
         assert_eq!(nesc.kind, IeeeKind::NescEdition);
         assert_eq!(nesc.to_urn(), "urn:ieee:ieee:C2:2017");
+    }
+
+    #[test]
+    fn keeps_or_rejects_the_adoption_tail() {
+        // pubid#981: a trailing Redline marker stays on the AdoptedStandard.
+        let redline = parse("IEEE Std C37.111-2013 (IEC 60255-24 Edition 2.0 2013-04) - Redline")
+            .expect("redline adoption");
+        assert_eq!(redline.kind, IeeeKind::AdoptedStandard);
+        assert!(redline.redline);
+        assert_eq!(
+            redline.to_human(),
+            "IEEE Std C37.111-2013 (IEC 60255-24:2013-04 ED2.0) - Redline"
+        );
+        assert_eq!(redline.to_urn(), "urn:ieee:ieee:C37.111:2013:redline");
+        assert_eq!(redline.to_hash()["redline"], json!(true));
+
+        // A trailing "(Revision of …)" relationship stays on the result.
+        let revision = parse(
+            "IEEE Std 588-1976 (ANSI C37.86-1975) (Revision of IEEE Std 288-1969 and IEEE Std 328-1971)",
+        )
+        .expect("revision adoption");
+        assert_eq!(revision.kind, IeeeKind::AdoptedStandard);
+        assert_eq!(revision.relationships.len(), 1);
+        assert_eq!(revision.relationships[0].relationship_type, "revision_of");
+        assert_eq!(revision.to_human(), "IEEE Std 588-1976 (ANSI C37.86-1975)");
+        assert_eq!(
+            revision.to_urn(),
+            "urn:ieee:ieee:588:1976:rel.Revision of IEEE Std 288-1969 and IEEE Std 328-1971"
+        );
+
+        // A trailing printed parenthetical is kept and rendered back.
+        let parenthetical = parse("IEEE Std 588-1976 (ANSI C37.86-1975) (IPCEA P46-426)")
+            .expect("parenthetical adoption");
+        assert_eq!(
+            parenthetical.parenthetical_content.as_deref(),
+            Some("IPCEA P46-426")
+        );
+        assert_eq!(
+            parenthetical.to_human(),
+            "IEEE Std 588-1976 (ANSI C37.86-1975) (IPCEA P46-426)"
+        );
+
+        // Unreadable trailing text raises instead of vanishing.
+        assert!(parse("IEEE Unapproved P802.3-2008/D2.0-2009-07 (IEEE P802.3bb)/FOO").is_err());
     }
 
     #[test]

@@ -1,19 +1,18 @@
 # Vendored fixture provenance
 
 > **Latest refresh:** the slices are byte-copied from
-> `pubid/pubid-testsuite@e3f2e6ea7d51da0e2332ce462d42f57f81f47c64`,
-> `tests/<flavor>/` (the `testsuite_ref` pin) — the 2026-12-30 rounds at
-> gem 654f6e20: the thin-flavor flywheel graduation (#192: ansi +12
-> canonical, iso +500, itu +500, wmo +500, ieee +362 canonical +139
-> aliases) and the bsi_pfs corpus round (#193, the rebake from the #190
-> definition: 873 → 1,041 cases, `_debt.yaml` 1,668 → 1,324, the new
-> `addendum_document`, `flex`, `index` and `test_method` class fixtures),
-> over the v2.0.106 freeze at cc7b78ce. Since the previous pin (cc7b78ce)
-> 68 vendored files changed across `ansi`, `bsi_pfs`, `ieee`, `iso`,
-> `itu` and `wmo` (64 modified plus the 4 new bsi_pfs fixtures): every
-> other slice here is byte-identical across the refresh, cmp-verified
-> (421 vendored files compared), and no vendored slice is off
-> `testsuite_ref`.
+> `pubid/pubid-testsuite@d420a7093d8dca6d3ee5990c6472206c443bb007`,
+> `tests/<flavor>/` (the `testsuite_ref` pin) — the 2026-12-31 ieee
+> adoption-tail round (pubid#981: the gem PR at oracle 0d5552cc,
+> pubid v2.0.111): the IEEE corpus gains the redline adopted-standard
+> canonical case and the `/FOO` negative (text after an adoption
+> parenthetical is kept when it is a Redline marker or a readable
+> relationship parenthetical, and rejected otherwise), over the
+> e3f2e6ea freeze at pubid v2.0.109. Since the previous pin (e3f2e6ea)
+> 11 vendored files changed in the `ieee` slice (the new case and
+> negative plus shifted ids across the class fixtures): every other
+> slice here is byte-identical across the refresh, cmp-verified, and
+> no vendored slice is off `testsuite_ref`.
 
 The flavor directories beside this note hold the byte-copied
 pubid-testsuite corpora (see `/pins.yaml`, `testsuite_ref`). Every
@@ -563,30 +562,30 @@ File sha256s at the pinned ref:
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `registry.yaml` sha256 2077673fe12fb728fc31ede8ff56117265cdcea5d35925aa6470a3fe07d56251
 - ieee:
-  - `_debt.yaml` sha256 997a599c0843a7630743fbe93722ccacb7891c9d85a0965aa25bbdab86d0665b
-  - `_negative.yaml` sha256 fafff0df03c9bc6ebf66ec624d5cc8356282f37840bf8b85ba252e1a5ac6ad6b
-  - `_normalization.yaml` sha256 ce25e335757892b2889761e7e14681dd5dc15009167573201deff1002cdf7b90
+  - `_debt.yaml` sha256 68e0b11473607332e55955b3c47f457d5acafe2c04fdc01eed1f0bda44f866d9
+  - `_negative.yaml` sha256 c26d024cc704f32e3237788577c426dd6324a6bef1250b1c30ee050e174f0aa9
+  - `_normalization.yaml` sha256 e77cd05dec4c4bf2d402e3c19d7e893e1ea0deb551429d633a59cbbfad229a1e
   - `_status.yaml` sha256 9cf15a660741d3c03421a990c4119cf0ed257effcc9e4b862cbc34a5de3dba1b
-  - `adopted_standard.yaml` sha256 baa55d7e9ebfa2a9547aad0ca52959c10e617f9fae3d1ecdde0b3e92c47e1d7d
+  - `adopted_standard.yaml` sha256 8e904f170dcc75e64eebcc3175f4ebdb4743ce9104cffef04d08041d0ac21161
   - `aiee.yaml` sha256 850ececc25ce18e1584705e12e778660b7227a6eba511523f0bdf83cfe75b320
-  - `amendment.yaml` sha256 48e16b17f44980358f871d7f187151adcbbe4f7d698cf2cbdc80919a39d23e8a
+  - `amendment.yaml` sha256 b97c7343c9d45a15272ad79ad27f56a54114dfbc0a679b3c2a24d16f9af15fb4
   - `conformance_identifier.yaml` sha256 934e05747575ccd8bd1b0f8658e552062fe1c4e982e7de70f5cc35de51566105
-  - `corrigendum.yaml` sha256 7c0979970ccea1e0755d712457ebeb6057f15e30cf3e7dfb146b5490dc39b894
+  - `corrigendum.yaml` sha256 fd07a1fc64ec34f66901912678e781aa073af2c9de2c38777f91c0c426a5f8d4
   - `csa_dual_published.yaml` sha256 3105f828daf8fb924956fa626a6ec6df96469229126dbe407facbe9070514e7d
-  - `dual_published.yaml` sha256 97b67eb0154d944d49c075fadbe4d14762b4fbc133eafb3a26764e30dc58d5fe
+  - `dual_published.yaml` sha256 bb206e4cc478b07beb6154f32da8585845cee513ac0f0ccb5dfabad2d0919ec2
   - `iec_ieee_copublished.yaml` sha256 ac854df18bc1fa6f6a30f962bcc1fd8342d4f17eba8cd4b57506a0a081419647
   - `interpretation_identifier.yaml` sha256 9eb506a2ac65d19e3d3611da72f404a931c72c37786295519285b92779f71976
   - `ire.yaml` sha256 5b214f2ca0fe688fa24e8199946dbd176bfb8556575bc08fbf40fd138a5ac287
-  - `joint_development.yaml` sha256 dd7a0d77a826253db86f23a61a62d9a3afe102d67c74305e9f777541f025b1c4
+  - `joint_development.yaml` sha256 82d1fd78e78fec50a65802b1e9ae59574835698cc163ab87c02149b5878bb4ce
   - `multi_numbered_identifier.yaml` sha256 463f48e274e94fe9164325a5c20e03ea8be3f03f2c3ce87f8fc44ddfbde22a6b
   - `nesc_edition.yaml` sha256 eb5461f7ab304adf04158891dafc283e3c59cfc6b039835ccf2acb15d72c0b88
   - `nesc_handbook.yaml` sha256 2cb5f8c641333053400e509dd0fe7bdf3618155de8fd1d869b29c05dc39c6dba
   - `nesc_preprint.yaml` sha256 bd321cd8bcc31d933cb3a6c3ba4e926dbc79f7ca3f48bd4b5b52ccb413a8ef08
   - `nesc_redline.yaml` sha256 34da306bdc68ced053cc691d6b7fb01c451116100edcc71707331970944fa7a3
   - `nesc_standard.yaml` sha256 17503a2ab986463817ee4bb1df408ab5fe7b7bfecaeb2debc5ea77302e6d048c
-  - `project_draft_identifier.yaml` sha256 414d029a74d8a474b57f6486f9542cf14041ae3e1989a2e14bc42d14f9e7a99d
-  - `si_standard.yaml` sha256 df4aa6c7dd2fc97bf03e935f26d1e1f84da74f08c3f0c76fab188f7d142c8775
-  - `standard.yaml` sha256 ffe198c307c03a32107c7c4560f418e154dac5492c4cbd2577f9dd6113b94a38
+  - `project_draft_identifier.yaml` sha256 0cb70bd584ba51f1270b6cbe973ccd8badea62154c6526ed35789ed935218e3a
+  - `si_standard.yaml` sha256 e0bbac401a19ee4add2d6027fd1ed7ba24de1a0689eb661a37d69825cd18c659
+  - `standard.yaml` sha256 e0ff434b6a6e1e878b2c1e06298d7c7b11dafcb89a715eac2a6ed16dda3067fa
 - ietf:
   - `_status.yaml` sha256 da8b5c732041f6936d83e8f046b33824cea9c87e149da4d107ae8efd143a050f
   - `bcp.yaml` sha256 5550f54365fa3abe45c266d956fc5c0bc239fb1e652ca3abc845ea1d8d5bf764

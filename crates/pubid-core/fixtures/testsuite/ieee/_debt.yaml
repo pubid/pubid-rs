@@ -1081,3 +1081,10 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''(R)'', '',''] at line 1 char 32.'
+- id: ieee.debt.5c5ee8874a81
+  input: IEEE Unapproved P802.3-2008/D2.0-2009-07 (IEEE P802.3bb)/FOO
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of ['' '', '':''] at line 1 char 57.'

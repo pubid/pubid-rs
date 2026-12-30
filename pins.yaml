@@ -5,32 +5,28 @@
 # on any drift. Update both pins together when refreshing the vendored
 # copies, and record what changed in the pin comment.
 #
-# pubid-testsuite main (e3f2e6ea, the corpus freeze at pubid v2.0.109 —
-# the 2026-12-30 rounds at gem 654f6e20: the thin-flavor flywheel
-# graduation (#192: ansi +12 canonical, iso +500, itu +500, wmo +500,
-# ieee +362 canonical +139 aliases) and the bsi_pfs corpus round (#193,
-# the rebake from the #190 definition: 873 -> 1,041 cases, _debt.yaml
-# 1,668 -> 1,324, the new addendum_document / flex / index / test_method
-# fixtures), with the grammar oracle re-pinned to faeb435c (#194), over
-# the v2.0.106 freeze at cc7b78ce). Since the previous pin (cc7b78ce) 68
-# vendored files changed across tests/ansi, tests/bsi_pfs, tests/ieee,
-# tests/iso, tests/itu and tests/wmo (64 modified plus the four new
-# bsi_pfs fixtures): every other slice is byte-identical across the
-# refresh, cmp-verified (421 vendored files compared). The
-# testsuite-checkout conformance run passes for every ported flavor but
-# iec, whose port is the scoped surface (no corpus gate; its module
+# pubid-testsuite main (d420a709, the 2026-12-31 ieee adoption-tail
+# round at pubid v2.0.111, gem PR oracle 0d5552cc — pubid#981): the
+# IEEE corpus gains the redline adopted-standard canonical case and the
+# `/FOO` negative (text after an adoption parenthetical is kept when it
+# is a Redline marker or a readable relationship parenthetical, and
+# rejected otherwise), over the e3f2e6ea freeze at pubid v2.0.109.
+# Since the previous pin (e3f2e6ea) 11 vendored files changed in
+# tests/ieee (the new case and negative plus shifted ids across the
+# class fixtures): every other slice is byte-identical across the
+# refresh, cmp-verified, and no vendored slice is off testsuite_ref.
+# The testsuite-checkout conformance run passes for every ported flavor
+# but iec, whose port is the scoped surface (no corpus gate; its module
 # tests carry the gate).
-testsuite_ref: e3f2e6ea7d51da0e2332ce462d42f57f81f47c64
-# pubid-testsuite main (e3f2e6ea): the relations-round source of the
+testsuite_ref: d420a7093d8dca6d3ee5990c6472206c443bb007
+# pubid-testsuite main (d420a709): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
 # bytes (the CI drift gate runs `extract-graph` and compares). Moved
-# together with testsuite_ref: the rows are read at the new iso (and the
-# refreshed ansi, bsi_pfs, ieee, itu and wmo corpora). Rows read 26488 ->
-# 26988, entries 1635 -> 1661 (the 26 new entries are ISO amendment
-# holders from the thin-flavor rows; every pre-existing entry is
-# byte-identical); the skip ledger stays none.
-testsuite_ref_relations: e3f2e6ea7d51da0e2332ce462d42f57f81f47c64
+# together with testsuite_ref: the IEEE adoption-tail row adds no
+# relationship entry, and the extractor still reads 26988 rows / 1661
+# entries, byte-identical; the skip ledger stays none.
+testsuite_ref_relations: d420a7093d8dca6d3ee5990c6472206c443bb007
 # pubid-grammar main (faeb435c, the bsi_pfs PFS round of
 # pubid-grammar#222 — the bsi_pfs definition's #190 declaration surfaces
 # on the PFS compiler 2.0.0): every vendored artifact is a byte copy of

@@ -42,6 +42,17 @@ pub enum Dispatch {
     Adopted,
 }
 
+/// The adoption tails (pubid#981): the redline marker and the trailing
+/// parenthetical clause after the adoption parenthetical.
+#[derive(Debug, Clone, Default)]
+pub struct AdoptionTail {
+    /// A redline marker (` - Redline` / ` Redline`) trails the paren.
+    pub redline: bool,
+    /// A parenthetical clause after the adoption paren (`(Revision of …)`),
+    /// read by the standard grammar in `build_adopted`.
+    pub parenthetical: Option<String>,
+}
+
 /// The pre-parse result.
 #[derive(Debug, Clone)]
 pub struct PreParseResult {
@@ -53,6 +64,8 @@ pub struct PreParseResult {
     pub parts: Vec<String>,
     /// The reaffirmation year the reaffirmed routes carry.
     pub reaffirmed: String,
+    /// The adoption tail (the adopted route only).
+    pub tail: AdoptionTail,
 }
 
 const PUBLISHERS: &[&str] = &[
@@ -195,14 +208,14 @@ fn adoption_pattern(input: &str) -> bool {
     if main_part.is_empty() {
         return false;
     }
-    // A corrigendum suffix riding after the parenthetical ("… (IEEE
-    // P802.3bb)/Cor. 1") is a corrigendum on a parenthetical-tagged base,
-    // not an adoption — the adoption split would drop the suffix
-    // (pubid#963). Let the :standard route read it; the cleaning pipeline
-    // re-spells the suffix before the paren.
-    static COR_AFTER: LazyLock<Regex> =
-        LazyLock::new(|| crate::regex_cache::cached_regex(r"(?i)^\s*/Cor"));
-    if COR_AFTER.is_match(&input[end..]) {
+    // Only an empty tail, a redline marker or a parenthetical relationship
+    // clause is an adoption tail (pubid#981). A corrigendum suffix riding
+    // after the parenthetical ("… (IEEE P802.3bb)/Cor. 1") is a corrigendum
+    // on a parenthetical-tagged base, not an adoption — the adoption split
+    // would drop the suffix (pubid#963). Any other trailing text (/FOO) is
+    // refused here too, so the standard route raises ParseError instead of
+    // dropping it.
+    if adoption_tail(&input[end..]).is_none() {
         return false;
     }
     if non_adoption_keyword(adoption_part) {
@@ -212,6 +225,37 @@ fn adoption_pattern(input: &str) -> bool {
     prefix_space.is_match(adoption_part)
         || prefix_head.is_match(adoption_part)
         || std_number.is_match(adoption_part)
+}
+
+/// Classify the text after the adoption parenthetical. `None` means the tail
+/// is not an adoption tail (the caller refuses the adoption dispatch). Valid
+/// tails: empty; a redline marker; a parenthetical clause (relationship
+/// face, revision target or printed parenthetical), optionally followed by a
+/// redline marker.
+fn adoption_tail(tail: &str) -> Option<AdoptionTail> {
+    let rest = tail.trim();
+    if rest.is_empty() {
+        return Some(AdoptionTail::default());
+    }
+    static REDLINE: LazyLock<Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(?i)^(?:-\s*)?Redline$"));
+    if REDLINE.is_match(rest) {
+        return Some(AdoptionTail {
+            redline: true,
+            parenthetical: None,
+        });
+    }
+    static RELATIONSHIP: LazyLock<Regex> = LazyLock::new(|| {
+        crate::regex_cache::cached_regex(r"(?i)^(\(.*\))(?:\s+(?:-\s*)?Redline)?$")
+    });
+    let captures = RELATIONSHIP.captures(rest)?;
+    let full = captures.get(0)?.as_str();
+    let parenthetical = captures.get(1)?.as_str().to_string();
+    let redline = full.trim() != parenthetical;
+    Some(AdoptionTail {
+        redline,
+        parenthetical: Some(parenthetical),
+    })
 }
 
 /// The content of the first `(...)` group.
@@ -292,6 +336,7 @@ fn standard_result(input: &str) -> PreParseResult {
         input: input.to_string(),
         parts: Vec::new(),
         reaffirmed: String::new(),
+        tail: AdoptionTail::default(),
     }
 }
 
@@ -305,6 +350,7 @@ fn build_dual_semicolon(input: &str) -> PreParseResult {
         input: input.to_string(),
         parts: vec![parts[0].trim().to_string(), parts[1].trim().to_string()],
         reaffirmed: String::new(),
+        tail: AdoptionTail::default(),
     }
 }
 
@@ -327,6 +373,7 @@ fn build_dual_reaffirmed(input: &str) -> PreParseResult {
         input: rewritten,
         parts: Vec::new(),
         reaffirmed,
+        tail: AdoptionTail::default(),
     }
 }
 
@@ -358,6 +405,7 @@ fn build_dual_ire(input: &str) -> PreParseResult {
         input: input.to_string(),
         parts: vec![main_part, ire],
         reaffirmed,
+        tail: AdoptionTail::default(),
     }
 }
 
@@ -382,6 +430,7 @@ fn build_dual_space_separated(input: &str) -> PreParseResult {
             input[split_pos..].trim().to_string(),
         ],
         reaffirmed: String::new(),
+        tail: AdoptionTail::default(),
     }
 }
 
@@ -397,6 +446,7 @@ fn build_dual_and(input: &str) -> PreParseResult {
             input[position + 5..].trim().to_string(),
         ],
         reaffirmed: String::new(),
+        tail: AdoptionTail::default(),
     }
 }
 
@@ -410,6 +460,7 @@ fn build_dual_ampersand(input: &str) -> PreParseResult {
         input: input.to_string(),
         parts: vec![parts[0].trim().to_string(), parts[1].trim().to_string()],
         reaffirmed: String::new(),
+        tail: AdoptionTail::default(),
     }
 }
 
@@ -432,22 +483,30 @@ fn build_aiee_asa_adoption(input: &str) -> PreParseResult {
         input: input.to_string(),
         parts: vec![main_part, adoption],
         reaffirmed: String::new(),
+        tail: AdoptionTail::default(),
     }
 }
 
 fn build_adopted(input: &str) -> PreParseResult {
     let main_part = input.split('(').next().unwrap_or("").trim().to_string();
+    let Some((_, end)) = first_paren_span(input) else {
+        return standard_result(input);
+    };
     let Some(adoption_part) = first_paren_group(input).map(str::to_string) else {
         return standard_result(input);
     };
     if main_part.is_empty() {
         return standard_result(input);
     }
+    let Some(tail) = adoption_tail(&input[end..]) else {
+        return standard_result(input);
+    };
     PreParseResult {
         dispatch: Dispatch::Adopted,
         input: input.to_string(),
         parts: vec![main_part, adoption_part],
         reaffirmed: String::new(),
+        tail,
     }
 }
 
@@ -460,12 +519,14 @@ pub fn pre_parse(input: &str) -> PreParseResult {
             input: comma_dual,
             parts: Vec::new(),
             reaffirmed: String::new(),
+            tail: AdoptionTail::default(),
         },
         Some(Dispatch::IecIeeeCopublished) => PreParseResult {
             dispatch: Dispatch::IecIeeeCopublished,
             input: comma_dual,
             parts: Vec::new(),
             reaffirmed: String::new(),
+            tail: AdoptionTail::default(),
         },
         Some(Dispatch::DualSemicolon) => build_dual_semicolon(&comma_dual),
         Some(Dispatch::DualReaffirmed) => build_dual_reaffirmed(&comma_dual),

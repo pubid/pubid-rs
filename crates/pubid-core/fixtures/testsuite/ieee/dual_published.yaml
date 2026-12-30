@@ -679,7 +679,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 960-1993, IEEE Std 1177-1993
     style: v3
-- id: ieee.dual_published.9410
+- id: ieee.dual_published.9411
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -707,7 +707,7 @@
   non_normalized_aliases:
   - spelling: 'ISO/IEC13210: 1994 (E) ANSI/IEEE Std 1003.3-1991'
     style: v3
-- id: ieee.dual_published.9422
+- id: ieee.dual_published.9423
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -739,7 +739,7 @@
   - spelling: 'International Standard ISO/IEC 8802-9: 1996(E) ANSI/IEEE Std 802.9,
       1996 Edition'
     style: v3
-- id: ieee.dual_published.9720
+- id: ieee.dual_published.9721
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:

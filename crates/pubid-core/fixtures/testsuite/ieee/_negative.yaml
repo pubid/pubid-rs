@@ -116,6 +116,11 @@
   expect:
     error:
       code: unclassified
+- id: ieee.neg.base.0024
+  input: IEEE Unapproved P802.3-2008/D2.0-2009-07 (IEEE P802.3bb)/FOO
+  expect:
+    error:
+      code: unclassified
 - id: ieee.neg.standard.0001
   input: 2017 National Electrical Safety Code(R) (NESC(R)) - Redline
   expect:
