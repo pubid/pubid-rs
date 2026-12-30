@@ -4630,7 +4630,7 @@
     human: NBS FIPS 99
     urn: urn:nist:fips:99.supp
   style: v3
-- id: nist.federal_information_processing_standards.12262
+- id: nist.federal_information_processing_standards.12263
   identifier:
     _type: pubid:nist:federal-information-processing-standards
     number: 11-1
@@ -4647,7 +4647,7 @@
   non_normalized_aliases:
   - spelling: NBS.FIPS.11-1-Sep30
     style: v3
-- id: nist.federal_information_processing_standards.19797
+- id: nist.federal_information_processing_standards.19798
   identifier:
     _type: pubid:nist:federal-information-processing-standards
     number: '197'
@@ -4664,7 +4664,7 @@
     human: NIST.FIPS.197-upd1
     urn: urn:nist:fips:197./Upd1.supp
   style: v3
-- id: nist.federal_information_processing_standards.19798
+- id: nist.federal_information_processing_standards.19799
   identifier:
     _type: pubid:nist:federal-information-processing-standards
     number: 54-1
@@ -4681,7 +4681,7 @@
   non_normalized_aliases:
   - spelling: NIST.FIPS.54-1-Jan15
     style: v3
-- id: nist.federal_information_processing_standards.19799
+- id: nist.federal_information_processing_standards.19800
   identifier:
     _type: pubid:nist:federal-information-processing-standards
     number: 54-1

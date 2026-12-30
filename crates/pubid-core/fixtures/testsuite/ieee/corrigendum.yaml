@@ -4754,6 +4754,52 @@
   non_normalized_aliases:
   - spelling: IEEE Unapproved Draft Std P802.3-2005/Cor 2/D2.0, Mar 2007
     style: v3
+- id: ieee.corrigendum.8817
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2008'
+      draft_status: Unapproved
+      draft: D1.1-2009-01
+      parenthetical_content: IEEE P802.3bb
+      prefix: P
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Unapproved P802.3-2008/D1.1-2009-01 (IEEE P802.3bb)/Cor. 1
+    urn: urn:ieee:ieee:2008
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P802.3-2008 (P802.3bb)/Cor 1/D1.1, Jan 2009
+    style: v3
+- id: ieee.corrigendum.8818
+  identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2008'
+      draft_status: Unapproved
+      draft: D2.0-2009-07
+      parenthetical_content: IEEE P802.3bb
+      prefix: P
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Unapproved P802.3-2008/D2.0-2009-07 (IEEE P802.3bb)/Cor. 1
+    urn: urn:ieee:ieee:2008
+  style: v3
+  non_normalized_aliases:
+  - spelling: IEEE Unapproved Draft Std P802.3-2008 (P802.3bb)/Cor 1/D2.0, Jul 2009
+    style: v3
 - id: ieee.corrigendum.8862
   identifier:
     _type: pubid:ieee:corrigendum

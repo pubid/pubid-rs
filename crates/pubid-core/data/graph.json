@@ -3,7 +3,7 @@
   "notes": [
     "Extracted from pubid/pubid-testsuite (see /pins.yaml, testsuite_ref_relations): the rows that attest the relations wire key (the document-graph round, pubid#806).",
     "Extraction: every identifier subtree node carrying a relations key becomes one entry; the holder materializes through the flavor's from_hash (the canonical human and URN are the chain lookup keys); entries dedup on the equality form of (holder, relations), first attested occurrence wins.",
-    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec, iso, bsi, csa); rows read: 26463; entries emitted: 1627",
+    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec, iso, bsi, csa); rows read: 26488; entries emitted: 1635",
     "Skips (documented, never faked): none"
   ],
   "entries": [
@@ -73404,6 +73404,318 @@
     {
       "flavor": "iso",
       "holder": {
+        "_type": "pubid:iso:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iso:international-standard",
+            "number": "10033",
+            "part": "1",
+            "year": "2011"
+          },
+          {
+            "_type": "pubid:iso:amendment",
+            "number": "1",
+            "year": "2024"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "10033",
+                "part": "1",
+                "year": "2011"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "ISO 10033-1:2011+AMD1:2024",
+      "urn": "urn:iso:std:iso:10033:-1:amd:1:2024:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "10033",
+              "part": "1",
+              "year": "2011"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iso:international-standard",
+            "number": "13061",
+            "part": "3",
+            "year": "2014"
+          },
+          {
+            "_type": "pubid:iso:amendment",
+            "number": "1",
+            "year": "2017"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "13061",
+                "part": "3",
+                "year": "2014"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "ISO 13061-3:2014+AMD1:2017",
+      "urn": "urn:iso:std:iso:13061:-3:amd:1:2017:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "13061",
+              "part": "3",
+              "year": "2014"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iso:international-standard",
+            "number": "23233",
+            "year": "2016"
+          },
+          {
+            "_type": "pubid:iso:amendment",
+            "number": "1",
+            "year": "2017"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "23233",
+                "year": "2016"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "ISO 23233:2016+AMD1:2017",
+      "urn": "urn:iso:std:iso:23233:amd:1:2017:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "23233",
+              "year": "2016"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iso:international-standard",
+            "number": "24221",
+            "year": "2024"
+          },
+          {
+            "_type": "pubid:iso:amendment",
+            "number": "1",
+            "year": "2026"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "24221",
+                "year": "2024"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "ISO 24221:2024+AMD1:2026",
+      "urn": "urn:iso:std:iso:24221:amd:1:2026:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "24221",
+              "year": "2024"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iso:international-standard",
+            "number": "30134",
+            "part": "2",
+            "year": "2016"
+          },
+          {
+            "_type": "pubid:iso:amendment",
+            "number": "1",
+            "year": "2018"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "30134",
+                "part": "2",
+                "year": "2016"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "ISO 30134-2:2016+AMD1:2018",
+      "urn": "urn:iso:std:iso:30134:-2:amd:1:2018:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "30134",
+              "part": "2",
+              "year": "2016"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iso:international-standard",
+            "number": "4918",
+            "year": "2016"
+          },
+          {
+            "_type": "pubid:iso:amendment",
+            "number": "1",
+            "year": "2018"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "4918",
+                "year": "2016"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "ISO 4918:2016+AMD1:2018",
+      "urn": "urn:iso:std:iso:4918:amd:1:2018:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "4918",
+              "year": "2016"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "number": "9001",
+          "year": "2015"
+        },
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "number": "9001",
+                "year": "2015"
+              }
+            ],
+            "type": "amends"
+          }
+        ],
+        "year": "2017"
+      },
+      "human": "ISO 9001:2015/Amd 1:2017",
+      "urn": "urn:iso:std:iso:9001:amd:1:2017:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "number": "9001",
+              "year": "2015"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
         "_type": "pubid:iso:amendment",
         "base": {
           "_type": "pubid:iso:international-standard",
@@ -73503,6 +73815,56 @@
               "number": "13818",
               "part": "1",
               "year": "2015"
+            }
+          ],
+          "type": "amends"
+        }
+      ]
+    },
+    {
+      "flavor": "iso",
+      "holder": {
+        "_type": "pubid:iso:amendment",
+        "base": {
+          "_type": "pubid:iso:international-standard",
+          "copublishers": [
+            "IEC"
+          ],
+          "number": "14443",
+          "part": "2"
+        },
+        "copublishers": [
+          "IEC"
+        ],
+        "number": "1",
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iso:international-standard",
+                "copublishers": [
+                  "IEC"
+                ],
+                "number": "14443",
+                "part": "2"
+              }
+            ],
+            "type": "amends"
+          }
+        ]
+      },
+      "human": "ISO/IEC 14443-2/Amd 1",
+      "urn": "urn:iso:std:iso-iec:14443:-2:amd:1:v1",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iso:international-standard",
+              "copublishers": [
+                "IEC"
+              ],
+              "number": "14443",
+              "part": "2"
             }
           ],
           "type": "amends"

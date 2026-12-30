@@ -44099,9 +44099,6 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE P42010.WD4:2019(E)
     style: v3
-    rounds: 2
-  - spelling: ISO/IEC/IEEE P42010/D4, 2019
-    style: v3
 - id: ieee.project_draft_identifier.9235
   identifier:
     _type: pubid:ieee:project-draft-identifier

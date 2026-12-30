@@ -20,7 +20,7 @@
     human: IEC 80369-5:2016/Cor 2:2021(en,fr)
     urn: urn:iso:std:iec:80369:-5:cor:2:2021:v1:en,fr
   style: v3
-- id: iso.corrigendum.0083
+- id: iso.corrigendum.0085
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -34,7 +34,7 @@
     human: ISO 10303-111:2007/NP Cor 2
     urn: urn:iso:std:iso:10303:-111:stage-10.00:cor:2:v1
   style: v3
-- id: iso.corrigendum.0118
+- id: iso.corrigendum.0121
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -48,7 +48,7 @@
     human: ISO 10360-1:2000/Cor 1:2002
     urn: urn:iso:std:iso:10360:-1:cor:1:2002:v1
   style: v3
-- id: iso.corrigendum.0150
+- id: iso.corrigendum.0153
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -62,7 +62,7 @@
     human: ISO 10414-2:2011/NP Cor 1
     urn: urn:iso:std:iso:10414:-2:stage-10.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.0249
+- id: iso.corrigendum.0252
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -76,7 +76,7 @@
     human: ISO 105-G01:1993/COR 1:1995
     urn: urn:iso:std:iso:105:-G01:cor:1:1995:v1
   style: v3
-- id: iso.corrigendum.0251
+- id: iso.corrigendum.0254
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -90,7 +90,7 @@
     human: ISO 105-G02:1993/COR 2:2009
     urn: urn:iso:std:iso:105:-G02:cor:2:2009:v1
   style: v3
-- id: iso.corrigendum.0256
+- id: iso.corrigendum.0259
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -104,7 +104,7 @@
     human: ISO 105-J02:1997/COR 1:1998
     urn: urn:iso:std:iso:105:-J02:cor:1:1998:v1
   style: v3
-- id: iso.corrigendum.0261
+- id: iso.corrigendum.0264
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -118,7 +118,7 @@
     human: ISO 105-P02:1993/COR 1:1999
     urn: urn:iso:std:iso:105:-P02:cor:1:1999:v1
   style: v3
-- id: iso.corrigendum.0789
+- id: iso.corrigendum.0792
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -138,7 +138,7 @@
   non_normalized_aliases:
   - spelling: ISO 11783-2:2012/Cor.1:2012(fr)
     style: v2
-- id: iso.corrigendum.0873
+- id: iso.corrigendum.0876
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -151,7 +151,7 @@
     human: ISO 12128:1995/CD Cor 1
     urn: urn:iso:std:iso:12128:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.1175
+- id: iso.corrigendum.1179
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -164,7 +164,7 @@
     human: ISO 13431:1999/AWI Cor 1
     urn: urn:iso:std:iso:13431:stage-10.99:cor:1:v1
   style: v3
-- id: iso.corrigendum.1176
+- id: iso.corrigendum.1180
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -177,7 +177,7 @@
     human: ISO 13431:1999/WD Cor 1
     urn: urn:iso:std:iso:13431:stage-20.20:cor:1:v1
   style: v3
-- id: iso.corrigendum.1427
+- id: iso.corrigendum.1431
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -196,7 +196,7 @@
   non_normalized_aliases:
   - spelling: ISO 1436:2009/Cor.1:2010(ru)
     style: v2
-- id: iso.corrigendum.1553
+- id: iso.corrigendum.1557
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -216,7 +216,7 @@
   non_normalized_aliases:
   - spelling: ISO 14687-1:1999/Cor.1:2001(fr)
     style: v2
-- id: iso.corrigendum.1683
+- id: iso.corrigendum.1687
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -230,7 +230,7 @@
     human: ISO 15022-2:1999/Cor 1:1999
     urn: urn:iso:std:iso:15022:-2:cor:1:1999:v1
   style: v3
-- id: iso.corrigendum.2455
+- id: iso.corrigendum.2461
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -245,7 +245,7 @@
     human: ISO 17301-1:2016/AWI Cor 1.2
     urn: urn:iso:std:iso:17301:-1:stage-10.99:cor:1:v1.2
   style: v3
-- id: iso.corrigendum.2456
+- id: iso.corrigendum.2462
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -261,7 +261,7 @@
     human: ISO 17301-1:2016/AWI Cor 1.2:2022
     urn: urn:iso:std:iso:17301:-1:stage-10.99:cor:1:2022:v1.2
   style: v3
-- id: iso.corrigendum.2457
+- id: iso.corrigendum.2463
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -276,7 +276,7 @@
     human: ISO 17301-1:2016/AWI Cor 2.2
     urn: urn:iso:std:iso:17301:-1:stage-10.99:cor:2:v1.2
   style: v3
-- id: iso.corrigendum.2458
+- id: iso.corrigendum.2464
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -292,7 +292,7 @@
     human: ISO 17301-1:2016/AWI Cor 2.2:2022
     urn: urn:iso:std:iso:17301:-1:stage-10.99:cor:2:2022:v1.2
   style: v3
-- id: iso.corrigendum.2464
+- id: iso.corrigendum.2470
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -307,7 +307,7 @@
     human: ISO 17301-1:2016/CD Cor 1.3
     urn: urn:iso:std:iso:17301:-1:stage-30.00:cor:1:v1.3
   style: v3
-- id: iso.corrigendum.2465
+- id: iso.corrigendum.2471
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -323,7 +323,7 @@
     human: ISO 17301-1:2016/CD Cor 1.3:2022
     urn: urn:iso:std:iso:17301:-1:stage-30.00:cor:1:2022:v1.3
   style: v3
-- id: iso.corrigendum.2466
+- id: iso.corrigendum.2472
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -338,7 +338,7 @@
     human: ISO 17301-1:2016/CD Cor 2.3
     urn: urn:iso:std:iso:17301:-1:stage-30.00:cor:2:v1.3
   style: v3
-- id: iso.corrigendum.2467
+- id: iso.corrigendum.2473
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -354,7 +354,7 @@
     human: ISO 17301-1:2016/CD Cor 2.3:2022
     urn: urn:iso:std:iso:17301:-1:stage-30.00:cor:2:2022:v1.3
   style: v3
-- id: iso.corrigendum.2468
+- id: iso.corrigendum.2474
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -368,7 +368,7 @@
     human: ISO 17301-1:2016/COR 2.3
     urn: urn:iso:std:iso:17301:-1:cor:2:v1.3
   style: v3
-- id: iso.corrigendum.2469
+- id: iso.corrigendum.2475
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -383,7 +383,7 @@
     human: ISO 17301-1:2016/COR 2.3:2002
     urn: urn:iso:std:iso:17301:-1:cor:2:2002:v1.3
   style: v3
-- id: iso.corrigendum.2474
+- id: iso.corrigendum.2480
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -398,7 +398,7 @@
     human: ISO 17301-1:2016/DCOR 1.3
     urn: urn:iso:std:iso:17301:-1:stage-40.00:cor:1:v1.3
   style: v3
-- id: iso.corrigendum.2475
+- id: iso.corrigendum.2481
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -414,7 +414,7 @@
     human: ISO 17301-1:2016/DCOR 1.3:2002
     urn: urn:iso:std:iso:17301:-1:stage-40.00:cor:1:2002:v1.3
   style: v3
-- id: iso.corrigendum.2476
+- id: iso.corrigendum.2482
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -429,7 +429,7 @@
     human: ISO 17301-1:2016/DCor 1.3
     urn: urn:iso:std:iso:17301:-1:stage-40.00:cor:1:v1.3
   style: v3
-- id: iso.corrigendum.2477
+- id: iso.corrigendum.2483
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -445,7 +445,7 @@
     human: ISO 17301-1:2016/DCor 1.3:2002
     urn: urn:iso:std:iso:17301:-1:stage-40.00:cor:1:2002:v1.3
   style: v3
-- id: iso.corrigendum.2478
+- id: iso.corrigendum.2484
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -460,7 +460,7 @@
     human: ISO 17301-1:2016/DCor 2.3
     urn: urn:iso:std:iso:17301:-1:stage-40.00:cor:2:v1.3
   style: v3
-- id: iso.corrigendum.2479
+- id: iso.corrigendum.2485
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -476,7 +476,7 @@
     human: ISO 17301-1:2016/DCor 2.3:2002
     urn: urn:iso:std:iso:17301:-1:stage-40.00:cor:2:2002:v1.3
   style: v3
-- id: iso.corrigendum.2484
+- id: iso.corrigendum.2490
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -491,7 +491,7 @@
     human: ISO 17301-1:2016/FDCOR 1.3
     urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:1:v1.3
   style: v3
-- id: iso.corrigendum.2485
+- id: iso.corrigendum.2491
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -507,7 +507,7 @@
     human: ISO 17301-1:2016/FDCOR 1.3:2022
     urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:1:2022:v1.3
   style: v3
-- id: iso.corrigendum.2486
+- id: iso.corrigendum.2492
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -525,7 +525,7 @@
   non_normalized_aliases:
   - spelling: ISO 17301-1:2016/FCOR 2.3
     style: v3
-- id: iso.corrigendum.2487
+- id: iso.corrigendum.2493
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -544,7 +544,7 @@
   non_normalized_aliases:
   - spelling: ISO 17301-1:2016/FCOR 2.3:2022
     style: v3
-- id: iso.corrigendum.2488
+- id: iso.corrigendum.2494
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -559,7 +559,7 @@
     human: ISO 17301-1:2016/FDCor 1.3
     urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:1:v1.3
   style: v3
-- id: iso.corrigendum.2489
+- id: iso.corrigendum.2495
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -575,7 +575,7 @@
     human: ISO 17301-1:2016/FDCor 1.3:2022
     urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:1:2022:v1.3
   style: v3
-- id: iso.corrigendum.2490
+- id: iso.corrigendum.2496
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -590,7 +590,7 @@
     human: ISO 17301-1:2016/FDCor 2.3
     urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:2:v1.3
   style: v3
-- id: iso.corrigendum.2491
+- id: iso.corrigendum.2497
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -606,7 +606,7 @@
     human: ISO 17301-1:2016/FDCor 2.3:2022
     urn: urn:iso:std:iso:17301:-1:stage-50.00:cor:2:2022:v1.3
   style: v3
-- id: iso.corrigendum.2496
+- id: iso.corrigendum.2502
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -621,7 +621,7 @@
     human: ISO 17301-1:2016/NP Cor 1.2
     urn: urn:iso:std:iso:17301:-1:stage-10.00:cor:1:v1.2
   style: v3
-- id: iso.corrigendum.2497
+- id: iso.corrigendum.2503
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -637,7 +637,7 @@
     human: ISO 17301-1:2016/NP Cor 1.2:2022
     urn: urn:iso:std:iso:17301:-1:stage-10.00:cor:1:2022:v1.2
   style: v3
-- id: iso.corrigendum.2498
+- id: iso.corrigendum.2504
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -652,7 +652,7 @@
     human: ISO 17301-1:2016/NP Cor 2.2
     urn: urn:iso:std:iso:17301:-1:stage-10.00:cor:2:v1.2
   style: v3
-- id: iso.corrigendum.2499
+- id: iso.corrigendum.2505
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -668,7 +668,7 @@
     human: ISO 17301-1:2016/NP Cor 2.2:2022
     urn: urn:iso:std:iso:17301:-1:stage-10.00:cor:2:2022:v1.2
   style: v3
-- id: iso.corrigendum.2504
+- id: iso.corrigendum.2510
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -683,7 +683,7 @@
     human: ISO 17301-1:2016/WD Cor 1.2
     urn: urn:iso:std:iso:17301:-1:stage-20.20:cor:1:v1.2
   style: v3
-- id: iso.corrigendum.2505
+- id: iso.corrigendum.2511
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -699,7 +699,7 @@
     human: ISO 17301-1:2016/WD Cor 1.2:2022
     urn: urn:iso:std:iso:17301:-1:stage-20.20:cor:1:2022:v1.2
   style: v3
-- id: iso.corrigendum.2506
+- id: iso.corrigendum.2512
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -714,7 +714,7 @@
     human: ISO 17301-1:2016/WD Cor 2.2
     urn: urn:iso:std:iso:17301:-1:stage-20.20:cor:2:v1.2
   style: v3
-- id: iso.corrigendum.2507
+- id: iso.corrigendum.2513
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -730,7 +730,7 @@
     human: ISO 17301-1:2016/WD Cor 2.2:2022
     urn: urn:iso:std:iso:17301:-1:stage-20.20:cor:2:2022:v1.2
   style: v3
-- id: iso.corrigendum.2581
+- id: iso.corrigendum.2587
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -743,7 +743,7 @@
     human: ISO 17615:2007/Cor 1:2008
     urn: urn:iso:std:iso:17615:cor:1:2008:v1
   style: v3
-- id: iso.corrigendum.3986
+- id: iso.corrigendum.3992
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -756,7 +756,7 @@
     human: ISO 22958:2005/Cor 1:2009
     urn: urn:iso:std:iso:22958:cor:1:2009:v1
   style: v3
-- id: iso.corrigendum.4423
+- id: iso.corrigendum.4431
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -769,7 +769,7 @@
     human: ISO 2818:1994/Cor 1:2007
     urn: urn:iso:std:iso:2818:cor:1:2007:v1
   style: v3
-- id: iso.corrigendum.4510
+- id: iso.corrigendum.4518
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -783,7 +783,7 @@
     human: ISO 294-4:2001/Cor 1:2007
     urn: urn:iso:std:iso:294:-4:cor:1:2007:v1
   style: v3
-- id: iso.corrigendum.4760
+- id: iso.corrigendum.4769
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -797,7 +797,7 @@
     human: ISO 3822-3:1997/PWI Cor 1
     urn: urn:iso:std:iso:3822:-3:stage-00.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.4768
+- id: iso.corrigendum.4777
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -811,7 +811,7 @@
     human: ISO 3834-5:2005/Cor 1:2007
     urn: urn:iso:std:iso:3834:-5:cor:1:2007:v1
   style: v3
-- id: iso.corrigendum.4772
+- id: iso.corrigendum.4781
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -825,7 +825,7 @@
     human: ISO 3864-2:2004/CD Cor 1
     urn: urn:iso:std:iso:3864:-2:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.5089
+- id: iso.corrigendum.5099
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -838,7 +838,7 @@
     human: ISO 5495:2005/Cor 1:2006
     urn: urn:iso:std:iso:5495:cor:1:2006:v1
   style: v3
-- id: iso.corrigendum.5122
+- id: iso.corrigendum.5135
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -852,7 +852,7 @@
     human: ISO 5725-2:1994/Cor 1:2002
     urn: urn:iso:std:iso:5725:-2:cor:1:2002:v1
   style: v3
-- id: iso.corrigendum.5123
+- id: iso.corrigendum.5136
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -866,7 +866,7 @@
     human: ISO 5725-5:1998/Cor 1:2005
     urn: urn:iso:std:iso:5725:-5:cor:1:2005:v1
   style: v3
-- id: iso.corrigendum.5316
+- id: iso.corrigendum.5332
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -882,7 +882,7 @@
   non_normalized_aliases:
   - spelling: ISO 6709:2008/Cor. 1:2009
     style: v3
-- id: iso.corrigendum.5865
+- id: iso.corrigendum.5882
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -896,7 +896,33 @@
     human: ISO 8968-3:2004/Cor 1:2011
     urn: urn:iso:std:iso:8968:-3:cor:1:2011:v1
   style: v3
-- id: iso.corrigendum.6077
+- id: iso.corrigendum.5908
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2018'
+    base:
+      _type: pubid:iso:amendment
+      number: '1'
+      year: '2017'
+      relations:
+      - type: amends
+        targets:
+        - _type: pubid:iso:international-standard
+          number: '9001'
+          year: '2015'
+      base:
+        _type: pubid:iso:international-standard
+        number: '9001'
+        year: '2015'
+  representations:
+    human: ISO 9001:2015/AMD 1:2017/COR 1:2018
+    urn: urn:iso:std:iso:9001:amd:1:2017:v1:cor:1:2018:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 9001:2015/AMD 1:2017 + COR 1:2018
+    style: v3
+- id: iso.corrigendum.6095
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -916,7 +942,7 @@
   non_normalized_aliases:
   - spelling: ISO 9606-1:2012/Cor.2:2013(F)
     style: v2
-- id: iso.corrigendum.6078
+- id: iso.corrigendum.6096
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -933,7 +959,7 @@
     human: ISO 9606-1:2012/Cor 2:2013(fr)
     urn: urn:iso:std:iso:9606:-1:cor:2:2013:v1:fr
   style: v3
-- id: iso.corrigendum.6236
+- id: iso.corrigendum.6255
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -972,7 +998,7 @@
   non_normalized_aliases:
   - spelling: ISO/CEI 10164-5:1993/Amd.1:1995/Cor.1:1996(fr)
     style: v2
-- id: iso.corrigendum.6239
+- id: iso.corrigendum.6258
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -995,7 +1021,7 @@
   non_normalized_aliases:
   - spelling: ISO/CEI 17025:2005/Cor.1:2006(F)
     style: v2
-- id: iso.corrigendum.6313
+- id: iso.corrigendum.6332
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -1016,7 +1042,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC 10646-1:1993/pDCOR.2
     style: v3
-- id: iso.corrigendum.6335
+- id: iso.corrigendum.6354
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1049,7 +1075,7 @@
     human: ISO/IEC 13818-1:2015/Amd 3:2016/Cor 1:2017
     urn: urn:iso:std:iso-iec:13818:-1:amd:3:2016:v1:cor:1:2017:v1
   style: v3
-- id: iso.corrigendum.6336
+- id: iso.corrigendum.6355
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -1067,7 +1093,7 @@
     human: ISO/IEC 13818-1:2015/Cor 2:2017
     urn: urn:iso:std:iso-iec:13818:-1:cor:2:2017:v1
   style: v3
-- id: iso.corrigendum.6338
+- id: iso.corrigendum.6357
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1085,7 +1111,7 @@
     human: ISO/IEC 13818-1:2019/Cor 1:2020
     urn: urn:iso:std:iso-iec:13818:-1:cor:1:2020:v1
   style: v3
-- id: iso.corrigendum.6339
+- id: iso.corrigendum.6358
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1106,7 +1132,7 @@
     human: ISO/IEC 13818-1:2019/Cor 1:2020(en)
     urn: urn:iso:std:iso-iec:13818:-1:cor:1:2020:v1:en
   style: v3
-- id: iso.corrigendum.6341
+- id: iso.corrigendum.6360
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -1124,7 +1150,41 @@
     human: ISO/IEC 13818-7:2006/Cor 2:2010
     urn: urn:iso:std:iso-iec:13818:-7:cor:2:2010:v1
   style: v3
-- id: iso.corrigendum.6352
+- id: iso.corrigendum.6368
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '1'
+    year: '2007'
+    month: '11'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:amendment
+      number: '1'
+      copublishers:
+      - IEC
+      relations:
+      - type: amends
+        targets:
+        - _type: pubid:iso:international-standard
+          number: '14443'
+          part: '2'
+          copublishers:
+          - IEC
+      base:
+        _type: pubid:iso:international-standard
+        number: '14443'
+        part: '2'
+        copublishers:
+        - IEC
+  representations:
+    human: ISO/IEC 14443-2/Amd 1/Cor 1:2007-11
+    urn: urn:iso:std:iso-iec:14443:-2:amd:1:v1:cor:1:2007:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC 14443-2 AMD 1 CORR 1 (11/07)
+    style: v3
+- id: iso.corrigendum.6372
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1141,7 +1201,7 @@
     human: ISO/IEC 14496-12/DCOR 1
     urn: urn:iso:std:iso-iec:14496:-12:stage-40.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6355
+- id: iso.corrigendum.6375
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1159,7 +1219,7 @@
     human: ISO/IEC 14496-15:2010/Cor 1:2011
     urn: urn:iso:std:iso-iec:14496:-15:cor:1:2011:v1
   style: v3
-- id: iso.corrigendum.6357
+- id: iso.corrigendum.6377
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1177,7 +1237,7 @@
     human: ISO/IEC 14496-20:2008/Cor 1:2010
     urn: urn:iso:std:iso-iec:14496:-20:cor:1:2010:v1
   style: v3
-- id: iso.corrigendum.6358
+- id: iso.corrigendum.6378
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1195,7 +1255,7 @@
     human: ISO/IEC 14496-21:2006/Cor 1:2007
     urn: urn:iso:std:iso-iec:14496:-21:cor:1:2007:v1
   style: v3
-- id: iso.corrigendum.6384
+- id: iso.corrigendum.6404
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1213,7 +1273,7 @@
     human: ISO/IEC 1539-1:2018/Cor 1:2021
     urn: urn:iso:std:iso-iec:1539:-1:cor:1:2021:v1
   style: v3
-- id: iso.corrigendum.6386
+- id: iso.corrigendum.6406
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1231,7 +1291,7 @@
     human: ISO/IEC 15408-2:1999/CD Cor 1
     urn: urn:iso:std:iso-iec:15408:-2:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6422
+- id: iso.corrigendum.6442
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1267,7 +1327,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC 15938-7:2003/Amd 5:2010/CD Cor 1
     style: v3
-- id: iso.corrigendum.6454
+- id: iso.corrigendum.6474
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1290,7 +1350,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC 17025:2005/Cor.1:2006(F)
     style: v2
-- id: iso.corrigendum.6455
+- id: iso.corrigendum.6475
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1313,7 +1373,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC 17025:2005/Cor.1:2006(fr)
     style: v2
-- id: iso.corrigendum.6502
+- id: iso.corrigendum.6522
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1330,7 +1390,7 @@
     human: ISO/IEC 19752:2004/Cor 1:2012
     urn: urn:iso:std:iso-iec:19752:cor:1:2012:v1
   style: v3
-- id: iso.corrigendum.6520
+- id: iso.corrigendum.6540
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1366,7 +1426,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC 19794-7:2014/Amd 1:2015/CD Cor 1
     style: v3
-- id: iso.corrigendum.6521
+- id: iso.corrigendum.6541
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1384,7 +1444,7 @@
     human: ISO/IEC 19794-9:2011/Cor 1:2012
     urn: urn:iso:std:iso-iec:19794:-9:cor:1:2012:v1
   style: v3
-- id: iso.corrigendum.6550
+- id: iso.corrigendum.6570
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1401,7 +1461,7 @@
     human: ISO/IEC 2022:1994/Cor 1:1999
     urn: urn:iso:std:iso-iec:2022:cor:1:1999:v1
   style: v3
-- id: iso.corrigendum.6564
+- id: iso.corrigendum.6584
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1419,7 +1479,7 @@
     human: ISO/IEC 21122-3:2019/CD Cor 1
     urn: urn:iso:std:iso-iec:21122:-3:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6613
+- id: iso.corrigendum.6633
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1437,7 +1497,7 @@
     human: ISO/IEC 23009-5:2017/CD Cor 1
     urn: urn:iso:std:iso-iec:23009:-5:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6666
+- id: iso.corrigendum.6686
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1455,7 +1515,7 @@
     human: ISO/IEC 24824-3:2008/CD Cor 1
     urn: urn:iso:std:iso-iec:24824:-3:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6689
+- id: iso.corrigendum.6709
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -1472,7 +1532,7 @@
     human: ISO/IEC 26300:2006/DCOR 2
     urn: urn:iso:std:iso-iec:26300:stage-40.00:cor:2:v1
   style: v3
-- id: iso.corrigendum.6705
+- id: iso.corrigendum.6725
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1489,7 +1549,7 @@
     human: ISO/IEC 27001:2013/Cor 1:2014
     urn: urn:iso:std:iso-iec:27001:cor:1:2014:v1
   style: v3
-- id: iso.corrigendum.6714
+- id: iso.corrigendum.6734
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1506,7 +1566,7 @@
     human: ISO/IEC 27019:2017/CD Cor 1
     urn: urn:iso:std:iso-iec:27019:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6743
+- id: iso.corrigendum.6763
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1524,7 +1584,7 @@
     human: ISO/IEC 29120-1:2015/CD Cor 1
     urn: urn:iso:std:iso-iec:29120:-1:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6746
+- id: iso.corrigendum.6766
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1541,7 +1601,7 @@
     human: ISO/IEC 29134:2017/CD Cor 1
     urn: urn:iso:std:iso-iec:29134:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6750
+- id: iso.corrigendum.6770
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1558,7 +1618,7 @@
     human: ISO/IEC 29180:2012/Cor 1:2015
     urn: urn:iso:std:iso-iec:29180:cor:1:2015:v1
   style: v3
-- id: iso.corrigendum.6790
+- id: iso.corrigendum.6810
   identifier:
     _type: pubid:iso:corrigendum
     number: '3'
@@ -1575,7 +1635,7 @@
     human: ISO/IEC 8825-1/DCOR 3
     urn: urn:iso:std:iso-iec:8825:-1:stage-40.00:cor:3:v1
   style: v3
-- id: iso.corrigendum.6791
+- id: iso.corrigendum.6811
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1593,7 +1653,7 @@
     human: ISO/IEC 8825-5:2015/CD Cor 1
     urn: urn:iso:std:iso-iec:8825:-5:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6795
+- id: iso.corrigendum.6815
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1611,7 +1671,7 @@
     human: ISO/IEC 9075-10:2016/CD Cor 1
     urn: urn:iso:std:iso-iec:9075:-10:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6796
+- id: iso.corrigendum.6816
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -1629,7 +1689,7 @@
     human: ISO/IEC 9075-13:2016/CD Cor 2
     urn: urn:iso:std:iso-iec:9075:-13:stage-30.00:cor:2:v1
   style: v3
-- id: iso.corrigendum.6797
+- id: iso.corrigendum.6817
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -1647,7 +1707,7 @@
     human: ISO/IEC 9075-14:2011/Cor 2:2015
     urn: urn:iso:std:iso-iec:9075:-14:cor:2:2015:v1
   style: v3
-- id: iso.corrigendum.6798
+- id: iso.corrigendum.6818
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -1665,7 +1725,7 @@
     human: ISO/IEC 9075-14:2016/CD Cor 2
     urn: urn:iso:std:iso-iec:9075:-14:stage-30.00:cor:2:v1
   style: v3
-- id: iso.corrigendum.6799
+- id: iso.corrigendum.6819
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1683,7 +1743,7 @@
     human: ISO/IEC 9075-14:2016/Cor 1:2019
     urn: urn:iso:std:iso-iec:9075:-14:cor:1:2019:v1
   style: v3
-- id: iso.corrigendum.6800
+- id: iso.corrigendum.6820
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1701,7 +1761,7 @@
     human: ISO/IEC 9075-15:2019/CD Cor 1
     urn: urn:iso:std:iso-iec:9075:-15:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6801
+- id: iso.corrigendum.6821
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -1719,7 +1779,7 @@
     human: ISO/IEC 9075-1:2011/NP Cor 2
     urn: urn:iso:std:iso-iec:9075:-1:stage-10.00:cor:2:v1
   style: v3
-- id: iso.corrigendum.6802
+- id: iso.corrigendum.6822
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1737,7 +1797,7 @@
     human: ISO/IEC 9075-1:2016/CD Cor 1
     urn: urn:iso:std:iso-iec:9075:-1:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6803
+- id: iso.corrigendum.6823
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -1755,7 +1815,28 @@
     human: ISO/IEC 9075-2:2016/CD Cor 2
     urn: urn:iso:std:iso-iec:9075:-2:stage-30.00:cor:2:v1
   style: v3
-- id: iso.corrigendum.6804
+- id: iso.corrigendum.6824
+  identifier:
+    _type: pubid:iso:corrigendum
+    number: '2'
+    year: '2022'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:international-standard
+      number: '9075'
+      part: '2'
+      year: '2016'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC 9075-2:2016/Cor 2:2022
+    urn: urn:iso:std:iso-iec:9075:-2:cor:2:2022:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: 'ISO/IEC 9075-2:2016/Cor.2: 2022'
+    style: v2
+- id: iso.corrigendum.6825
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1773,7 +1854,7 @@
     human: ISO/IEC 9075-3:2016/CD Cor 1
     urn: urn:iso:std:iso-iec:9075:-3:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6805
+- id: iso.corrigendum.6826
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1791,7 +1872,7 @@
     human: ISO/IEC 9075-4:2016/Cor 1:2019
     urn: urn:iso:std:iso-iec:9075:-4:cor:1:2019:v1
   style: v3
-- id: iso.corrigendum.6812
+- id: iso.corrigendum.6833
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1809,7 +1890,7 @@
     human: ISO/IEC 9594-8:2017/CD Cor 1
     urn: urn:iso:std:iso-iec:9594:-8:stage-30.00:cor:1:v1
   style: v3
-- id: iso.corrigendum.6879
+- id: iso.corrigendum.6903
   identifier:
     _type: pubid:iso:corrigendum
     number: '2'
@@ -1827,7 +1908,7 @@
     human: ISO/IEC ISP 10611-4:1997/CD Cor 2
     urn: urn:iso:std:iso-iec:isp:10611:-4:stage-30.00:cor:2:v1
   style: v3
-- id: iso.corrigendum.7068
+- id: iso.corrigendum.7092
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1847,7 +1928,7 @@
     human: ISO/IEC/IEEE 8802-21:2018/Cor 1:2018
     urn: urn:iso:std:iso-iec-ieee:8802:-21:cor:1:2018:v1
   style: v3
-- id: iso.corrigendum.7077
+- id: iso.corrigendum.7101
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'
@@ -1865,7 +1946,7 @@
     human: ISO/IEEE 11073-10418:2014/Cor 1:2016
     urn: urn:iso:std:iso-ieee:11073:-10418:cor:1:2016:v1
   style: v3
-- id: iso.corrigendum.7348
+- id: iso.corrigendum.7372
   identifier:
     _type: pubid:iso:corrigendum
     number: '1'

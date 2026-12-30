@@ -45,7 +45,7 @@
     human: IEC 62366-1:2015/Amd 1:2020
     urn: urn:iso:std:iec:62366:-1:amd:1:2020:v1
   style: v3
-- id: iso.amendment.0060
+- id: iso.amendment.0062
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -64,7 +64,7 @@
     human: ISO 10231:2003/Amd 1:2015
     urn: urn:iso:std:iso:10231:amd:1:2015:v1
   style: v3
-- id: iso.amendment.0196
+- id: iso.amendment.0199
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -85,7 +85,7 @@
     human: ISO 105-B01:1994/AMD 1:1998
     urn: urn:iso:std:iso:105:-B01:amd:1:1998:v1
   style: v3
-- id: iso.amendment.0199
+- id: iso.amendment.0202
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -106,7 +106,7 @@
     human: ISO 105-B02:1994/AMD 1:1998
     urn: urn:iso:std:iso:105:-B02:amd:1:1998:v1
   style: v3
-- id: iso.amendment.0200
+- id: iso.amendment.0203
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -127,7 +127,7 @@
     human: ISO 105-B02:1994/AMD 2:2000
     urn: urn:iso:std:iso:105:-B02:amd:2:2000:v1
   style: v3
-- id: iso.amendment.0354
+- id: iso.amendment.0357
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -148,7 +148,7 @@
     human: ISO 10791-6:2014/PWI Amd 1
     urn: urn:iso:std:iso:10791:-6:stage-00.00:amd:1:v1
   style: v3
-- id: iso.amendment.0428
+- id: iso.amendment.0431
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -172,7 +172,7 @@
   non_normalized_aliases:
   - spelling: ISO 10993-18:2020/DAmd 1
     style: v3
-- id: iso.amendment.0440
+- id: iso.amendment.0443
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -199,7 +199,7 @@
   non_normalized_aliases:
   - spelling: ISO 10993-4:2002/Amd.1:2006(E)
     style: v2
-- id: iso.amendment.0464
+- id: iso.amendment.0467
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -218,7 +218,7 @@
     human: ISO 11070:2014/Amd 1:2018
     urn: urn:iso:std:iso:11070:amd:1:2018:v1
   style: v3
-- id: iso.amendment.0543
+- id: iso.amendment.0546
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -242,7 +242,7 @@
   non_normalized_aliases:
   - spelling: ISO 11137-2:2013/FDAmd 1
     style: v3
-- id: iso.amendment.0603
+- id: iso.amendment.0606
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -261,7 +261,7 @@
     human: ISO 11311:2011/AWI Amd 1
     urn: urn:iso:std:iso:11311:stage-10.99:amd:1:v1
   style: v3
-- id: iso.amendment.0814
+- id: iso.amendment.0817
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -282,7 +282,7 @@
     human: ISO 11855-1:2021/WD Amd 1
     urn: urn:iso:std:iso:11855:-1:stage-20.20:amd:1:v1
   style: v3
-- id: iso.amendment.0815
+- id: iso.amendment.0818
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -303,7 +303,7 @@
     human: ISO 11855-2:2021/AWI Amd 1
     urn: urn:iso:std:iso:11855:-2:stage-10.99:amd:1:v1
   style: v3
-- id: iso.amendment.0816
+- id: iso.amendment.0819
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -324,7 +324,7 @@
     human: ISO 11855-5:2021/AWI Amd 1
     urn: urn:iso:std:iso:11855:-5:stage-10.99:amd:1:v1
   style: v3
-- id: iso.amendment.0944
+- id: iso.amendment.0947
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -349,7 +349,7 @@
   non_normalized_aliases:
   - spelling: ISO 1247:1974/Amd.1:1982(fr)
     style: v2
-- id: iso.amendment.1050
+- id: iso.amendment.1053
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -374,7 +374,7 @@
   non_normalized_aliases:
   - spelling: ISO 13017:2012/Amd.1:2015(fr)
     style: v2
-- id: iso.amendment.1253
+- id: iso.amendment.1257
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -396,7 +396,7 @@
     human: ISO 13688:2013/Amd 1:2021(en)
     urn: urn:iso:std:iso:13688:amd:1:2021:v1:en
   style: v3
-- id: iso.amendment.1332
+- id: iso.amendment.1336
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -415,7 +415,7 @@
     human: ISO 14021:2016/Amd 1:2021
     urn: urn:iso:std:iso:14021:amd:1:2021:v1
   style: v3
-- id: iso.amendment.1338
+- id: iso.amendment.1342
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -434,7 +434,7 @@
     human: ISO 14044:2006/Amd 2:2020
     urn: urn:iso:std:iso:14044:amd:2:2020:v1
   style: v3
-- id: iso.amendment.1635
+- id: iso.amendment.1639
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -453,7 +453,7 @@
     human: ISO 14930:2012/Amd 1:2021
     urn: urn:iso:std:iso:14930:amd:1:2021:v1
   style: v3
-- id: iso.amendment.1664
+- id: iso.amendment.1668
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -478,7 +478,7 @@
   non_normalized_aliases:
   - spelling: ISO 15002:2008/DAmd 2(fr)
     style: v3
-- id: iso.amendment.1665
+- id: iso.amendment.1669
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -501,7 +501,7 @@
     human: ISO 15002:2008/DAM 2:2020(F)
     urn: urn:iso:std:iso:15002:stage-40.00:amd:2:2020:v1:fr
   style: v3
-- id: iso.amendment.1783
+- id: iso.amendment.1787
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -520,7 +520,7 @@
     human: ISO 15372:2000/Amd 1:2021
     urn: urn:iso:std:iso:15372:amd:1:2021:v1
   style: v3
-- id: iso.amendment.1851
+- id: iso.amendment.1856
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -544,7 +544,7 @@
   non_normalized_aliases:
   - spelling: ISO 15614-1:2017/FDAmd 2
     style: v3
-- id: iso.amendment.1968
+- id: iso.amendment.1973
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -568,7 +568,7 @@
   non_normalized_aliases:
   - spelling: ISO 15874-2:2013/FDAmd 2
     style: v3
-- id: iso.amendment.1969
+- id: iso.amendment.1974
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -589,7 +589,7 @@
     human: ISO 15874-3:2013/DAM 2
     urn: urn:iso:std:iso:15874:-3:stage-40.00:amd:2:v1
   style: v3
-- id: iso.amendment.1970
+- id: iso.amendment.1975
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -614,7 +614,7 @@
     human: ISO 15874-3:2013/DAM 2:2020(E)
     urn: urn:iso:std:iso:15874:-3:stage-40.00:amd:2:2020:v1:en
   style: v3
-- id: iso.amendment.1971
+- id: iso.amendment.1976
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -638,7 +638,7 @@
   non_normalized_aliases:
   - spelling: ISO 15877-5:2009 FDAM 1
     style: v3
-- id: iso.amendment.2451
+- id: iso.amendment.2457
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -660,7 +660,7 @@
     human: ISO 17301-1:2016/AWI Amd 1.2
     urn: urn:iso:std:iso:17301:-1:stage-10.99:amd:1:v1.2
   style: v3
-- id: iso.amendment.2452
+- id: iso.amendment.2458
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -683,7 +683,7 @@
     human: ISO 17301-1:2016/AWI Amd 1.2:2022
     urn: urn:iso:std:iso:17301:-1:stage-10.99:amd:1:2022:v1.2
   style: v3
-- id: iso.amendment.2453
+- id: iso.amendment.2459
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -705,7 +705,7 @@
     human: ISO 17301-1:2016/AWI Amd 2.2
     urn: urn:iso:std:iso:17301:-1:stage-10.99:amd:2:v1.2
   style: v3
-- id: iso.amendment.2454
+- id: iso.amendment.2460
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -728,7 +728,7 @@
     human: ISO 17301-1:2016/AWI Amd 2.2:2022
     urn: urn:iso:std:iso:17301:-1:stage-10.99:amd:2:2022:v1.2
   style: v3
-- id: iso.amendment.2459
+- id: iso.amendment.2465
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -755,7 +755,7 @@
   non_normalized_aliases:
   - spelling: ISO 17301-1:2016/Amd.1:2017(F)
     style: v2
-- id: iso.amendment.2460
+- id: iso.amendment.2466
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -777,7 +777,7 @@
     human: ISO 17301-1:2016/CD Amd 1.3
     urn: urn:iso:std:iso:17301:-1:stage-30.00:amd:1:v1.3
   style: v3
-- id: iso.amendment.2461
+- id: iso.amendment.2467
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -800,7 +800,7 @@
     human: ISO 17301-1:2016/CD Amd 1.3:2022
     urn: urn:iso:std:iso:17301:-1:stage-30.00:amd:1:2022:v1.3
   style: v3
-- id: iso.amendment.2462
+- id: iso.amendment.2468
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -822,7 +822,7 @@
     human: ISO 17301-1:2016/CD Amd 2.3
     urn: urn:iso:std:iso:17301:-1:stage-30.00:amd:2:v1.3
   style: v3
-- id: iso.amendment.2463
+- id: iso.amendment.2469
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -845,7 +845,7 @@
     human: ISO 17301-1:2016/CD Amd 2.3:2022
     urn: urn:iso:std:iso:17301:-1:stage-30.00:amd:2:2022:v1.3
   style: v3
-- id: iso.amendment.2470
+- id: iso.amendment.2476
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -870,7 +870,7 @@
   non_normalized_aliases:
   - spelling: ISO 17301-1:2016/DAmd 1.3
     style: v3
-- id: iso.amendment.2471
+- id: iso.amendment.2477
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -896,7 +896,7 @@
   non_normalized_aliases:
   - spelling: ISO 17301-1:2016/DAmd 1.3:2002
     style: v3
-- id: iso.amendment.2472
+- id: iso.amendment.2478
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -921,7 +921,7 @@
   non_normalized_aliases:
   - spelling: ISO 17301-1:2016/DAmd 2.3
     style: v3
-- id: iso.amendment.2473
+- id: iso.amendment.2479
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -947,7 +947,7 @@
   non_normalized_aliases:
   - spelling: ISO 17301-1:2016/DAmd 2.3:2002
     style: v3
-- id: iso.amendment.2480
+- id: iso.amendment.2486
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -972,7 +972,7 @@
   non_normalized_aliases:
   - spelling: ISO 17301-1:2016/FDAmd 1.3
     style: v3
-- id: iso.amendment.2481
+- id: iso.amendment.2487
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -998,7 +998,7 @@
   non_normalized_aliases:
   - spelling: ISO 17301-1:2016/FDAmd 1.3:2022
     style: v3
-- id: iso.amendment.2482
+- id: iso.amendment.2488
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -1023,7 +1023,7 @@
   non_normalized_aliases:
   - spelling: ISO 17301-1:2016/FDAmd 2.3
     style: v3
-- id: iso.amendment.2483
+- id: iso.amendment.2489
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -1049,7 +1049,7 @@
   non_normalized_aliases:
   - spelling: ISO 17301-1:2016/FDAmd 2.3:2022
     style: v3
-- id: iso.amendment.2492
+- id: iso.amendment.2498
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1071,7 +1071,7 @@
     human: ISO 17301-1:2016/NP Amd 1.2
     urn: urn:iso:std:iso:17301:-1:stage-10.00:amd:1:v1.2
   style: v3
-- id: iso.amendment.2493
+- id: iso.amendment.2499
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1094,7 +1094,7 @@
     human: ISO 17301-1:2016/NP Amd 1.2:2022
     urn: urn:iso:std:iso:17301:-1:stage-10.00:amd:1:2022:v1.2
   style: v3
-- id: iso.amendment.2494
+- id: iso.amendment.2500
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -1116,7 +1116,7 @@
     human: ISO 17301-1:2016/NP Amd 2.2
     urn: urn:iso:std:iso:17301:-1:stage-10.00:amd:2:v1.2
   style: v3
-- id: iso.amendment.2495
+- id: iso.amendment.2501
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -1139,7 +1139,7 @@
     human: ISO 17301-1:2016/NP Amd 2.2:2022
     urn: urn:iso:std:iso:17301:-1:stage-10.00:amd:2:2022:v1.2
   style: v3
-- id: iso.amendment.2500
+- id: iso.amendment.2506
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1161,7 +1161,7 @@
     human: ISO 17301-1:2016/WD Amd 1.2
     urn: urn:iso:std:iso:17301:-1:stage-20.20:amd:1:v1.2
   style: v3
-- id: iso.amendment.2501
+- id: iso.amendment.2507
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1184,7 +1184,7 @@
     human: ISO 17301-1:2016/WD Amd 1.2:2022
     urn: urn:iso:std:iso:17301:-1:stage-20.20:amd:1:2022:v1.2
   style: v3
-- id: iso.amendment.2502
+- id: iso.amendment.2508
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -1206,7 +1206,7 @@
     human: ISO 17301-1:2016/WD Amd 2.2
     urn: urn:iso:std:iso:17301:-1:stage-20.20:amd:2:v1.2
   style: v3
-- id: iso.amendment.2503
+- id: iso.amendment.2509
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -1229,7 +1229,7 @@
     human: ISO 17301-1:2016/WD Amd 2.2:2022
     urn: urn:iso:std:iso:17301:-1:stage-20.20:amd:2:2022:v1.2
   style: v3
-- id: iso.amendment.2678
+- id: iso.amendment.2684
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1254,7 +1254,7 @@
   non_normalized_aliases:
   - spelling: ISO 178:2010/Amd.1:2013(fr)
     style: v2
-- id: iso.amendment.2756
+- id: iso.amendment.2762
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1273,7 +1273,7 @@
     human: ISO 18362:2016/PRF Amd 1
     urn: urn:iso:std:iso:18362:stage-50.00:amd:1:v1
   style: v3
-- id: iso.amendment.2934
+- id: iso.amendment.2940
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1292,7 +1292,7 @@
     human: ISO 19110:2005/FDAM 1
     urn: urn:iso:std:iso:19110:stage-50.00:amd:1:v1
   style: v3
-- id: iso.amendment.2935
+- id: iso.amendment.2941
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1314,7 +1314,7 @@
   non_normalized_aliases:
   - spelling: ISO/PDAM 19110:2005/Amd.1
     style: v2
-- id: iso.amendment.2936
+- id: iso.amendment.2942
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1334,7 +1334,7 @@
     human: ISO 19115-2:2019/Amd 1
     urn: urn:iso:std:iso:19115:-2:amd:1:v1
   style: v3
-- id: iso.amendment.2937
+- id: iso.amendment.2943
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1353,7 +1353,7 @@
     human: ISO 19115:2003/PWI Amd 1
     urn: urn:iso:std:iso:19115:stage-00.00:amd:1:v1
   style: v3
-- id: iso.amendment.2938
+- id: iso.amendment.2944
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1375,7 +1375,7 @@
   non_normalized_aliases:
   - spelling: ISO/FDAM 19119:2005/Amd.1
     style: v2
-- id: iso.amendment.2939
+- id: iso.amendment.2945
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1396,7 +1396,7 @@
     human: ISO 19135-1:2015/Amd 1:2021
     urn: urn:iso:std:iso:19135:-1:amd:1:2021:v1
   style: v3
-- id: iso.amendment.2943
+- id: iso.amendment.2949
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1415,7 +1415,7 @@
     human: ISO 19157:2013/Amd 1:2018
     urn: urn:iso:std:iso:19157:amd:1:2018:v1
   style: v3
-- id: iso.amendment.3054
+- id: iso.amendment.3060
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1439,7 +1439,7 @@
   non_normalized_aliases:
   - spelling: ISO 19776-2:2005/Am1:2006
     style: v3
-- id: iso.amendment.3122
+- id: iso.amendment.3128
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1465,7 +1465,7 @@
     style: v3
   - spelling: ISO/PDAM 19973-2/Amd.1
     style: v2
-- id: iso.amendment.3137
+- id: iso.amendment.3143
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1484,7 +1484,7 @@
     human: ISO 20038:2017/AWI Amd 1
     urn: urn:iso:std:iso:20038:stage-10.99:amd:1:v1
   style: v3
-- id: iso.amendment.3154
+- id: iso.amendment.3160
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1505,7 +1505,7 @@
     human: ISO 20138-2:2019/WD Amd 1
     urn: urn:iso:std:iso:20138:-2:stage-20.20:amd:1:v1
   style: v3
-- id: iso.amendment.3661
+- id: iso.amendment.3667
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1524,7 +1524,7 @@
     human: ISO 21709:2020/Amd 1:2021
     urn: urn:iso:std:iso:21709:amd:1:2021:v1
   style: v3
-- id: iso.amendment.3725
+- id: iso.amendment.3731
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1545,7 +1545,7 @@
     human: ISO 21940-11:2016/PRF Amd 1
     urn: urn:iso:std:iso:21940:-11:stage-50.00:amd:1:v1
   style: v3
-- id: iso.amendment.3726
+- id: iso.amendment.3732
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1566,7 +1566,7 @@
     human: ISO 21940-14:2012/PRF Amd 1
     urn: urn:iso:std:iso:21940:-14:stage-50.00:amd:1:v1
   style: v3
-- id: iso.amendment.3731
+- id: iso.amendment.3737
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1585,7 +1585,7 @@
     human: ISO 21978:2021/WD Amd 1
     urn: urn:iso:std:iso:21978:stage-20.20:amd:1:v1
   style: v3
-- id: iso.amendment.4021
+- id: iso.amendment.4027
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1604,7 +1604,7 @@
     human: ISO 23125:2010/Amd 1:2012
     urn: urn:iso:std:iso:23125:amd:1:2012:v1
   style: v3
-- id: iso.amendment.4122
+- id: iso.amendment.4129
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1623,7 +1623,7 @@
     human: ISO 23591:2021/PWI Amd 1
     urn: urn:iso:std:iso:23591:stage-00.00:amd:1:v1
   style: v3
-- id: iso.amendment.4324
+- id: iso.amendment.4332
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1642,7 +1642,7 @@
     human: ISO 25424:2018/Amd 1:2022
     urn: urn:iso:std:iso:25424:amd:1:2022:v1
   style: v3
-- id: iso.amendment.4336
+- id: iso.amendment.4344
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1661,7 +1661,7 @@
     human: ISO 25862:2019/AWI Amd 1
     urn: urn:iso:std:iso:25862:stage-10.99:amd:1:v1
   style: v3
-- id: iso.amendment.4399
+- id: iso.amendment.4407
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1683,7 +1683,7 @@
     human: ISO 27608:2010/DAM 1(en)
     urn: urn:iso:std:iso:27608:stage-40.00:amd:1:v1:en
   style: v3
-- id: iso.amendment.4471
+- id: iso.amendment.4479
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1704,7 +1704,7 @@
     human: ISO 28927-1:2009/Amd 1:2017
     urn: urn:iso:std:iso:28927:-1:amd:1:2017:v1
   style: v3
-- id: iso.amendment.4537
+- id: iso.amendment.4545
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1723,7 +1723,7 @@
     human: ISO 29767:2008/Amd 1:2014
     urn: urn:iso:std:iso:29767:amd:1:2014:v1
   style: v3
-- id: iso.amendment.4559
+- id: iso.amendment.4568
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1742,7 +1742,7 @@
     human: ISO 30401:2018/PRF Amd 1
     urn: urn:iso:std:iso:30401:stage-50.00:amd:1:v1
   style: v3
-- id: iso.amendment.4577
+- id: iso.amendment.4586
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1764,7 +1764,7 @@
   non_normalized_aliases:
   - spelling: ISO 3164:2013/FDAmd 1
     style: v3
-- id: iso.amendment.4592
+- id: iso.amendment.4601
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1789,7 +1789,7 @@
   non_normalized_aliases:
   - spelling: ISO 3183:2012/DAmd 1(fr)
     style: v3
-- id: iso.amendment.4600
+- id: iso.amendment.4609
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1811,7 +1811,7 @@
   non_normalized_aliases:
   - spelling: ISO 3245:2015/FDAmd 1
     style: v3
-- id: iso.amendment.4881
+- id: iso.amendment.4890
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1833,7 +1833,7 @@
     human: ISO 4254-1:2005/FDAM 1:2007
     urn: urn:iso:std:iso:4254:-1:stage-50.00:amd:1:2007:v1
   style: v3
-- id: iso.amendment.4998
+- id: iso.amendment.5008
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1852,7 +1852,7 @@
     human: ISO 4918:2016/AMD 1:2018
     urn: urn:iso:std:iso:4918:amd:1:2018:v1
   style: v3
-- id: iso.amendment.5031
+- id: iso.amendment.5041
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -1879,7 +1879,7 @@
   non_normalized_aliases:
   - spelling: ISO 5149-1:2014/DAmd 2(fr)
     style: v3
-- id: iso.amendment.5032
+- id: iso.amendment.5042
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -1904,7 +1904,7 @@
     human: ISO 5149-1:2014/DAM 2:2019(F)
     urn: urn:iso:std:iso:5149:-1:stage-40.00:amd:2:2019:v1:fr
   style: v3
-- id: iso.amendment.5084
+- id: iso.amendment.5094
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1929,7 +1929,7 @@
   non_normalized_aliases:
   - spelling: ISO 5492:2008/Amd.1:2016(de)
     style: v2
-- id: iso.amendment.5085
+- id: iso.amendment.5095
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1954,7 +1954,7 @@
   non_normalized_aliases:
   - spelling: ISO 5492:2008/Amd.1:2016(es)
     style: v2
-- id: iso.amendment.5086
+- id: iso.amendment.5096
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -1979,7 +1979,7 @@
   non_normalized_aliases:
   - spelling: ISO 5492:2008/Amd.1:2016(fr)
     style: v2
-- id: iso.amendment.5087
+- id: iso.amendment.5097
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2004,7 +2004,7 @@
   non_normalized_aliases:
   - spelling: ISO 5492:2008/Amd.1:2016(ru)
     style: v2
-- id: iso.amendment.5091
+- id: iso.amendment.5101
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2023,7 +2023,7 @@
     human: ISO 5496:2006/Amd 1:2018
     urn: urn:iso:std:iso:5496:amd:1:2018:v1
   style: v3
-- id: iso.amendment.5308
+- id: iso.amendment.5324
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2045,7 +2045,7 @@
     human: ISO 668:2013/DAM 1(en)
     urn: urn:iso:std:iso:668:stage-40.00:amd:1:v1:en
   style: v3
-- id: iso.amendment.5309
+- id: iso.amendment.5325
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2067,7 +2067,7 @@
   non_normalized_aliases:
   - spelling: ISO 668:2020/FDAmd 1
     style: v3
-- id: iso.amendment.5380
+- id: iso.amendment.5396
   identifier:
     _type: pubid:iso:amendment
     number: '4'
@@ -2086,7 +2086,7 @@
     human: ISO 7010:2019/Amd 4:2021
     urn: urn:iso:std:iso:7010:amd:4:2021:v1
   style: v3
-- id: iso.amendment.5381
+- id: iso.amendment.5397
   identifier:
     _type: pubid:iso:amendment
     number: '5'
@@ -2105,7 +2105,7 @@
     human: ISO 7010:2019/Amd 5:2022
     urn: urn:iso:std:iso:7010:amd:5:2022:v1
   style: v3
-- id: iso.amendment.5382
+- id: iso.amendment.5398
   identifier:
     _type: pubid:iso:amendment
     number: '114'
@@ -2127,7 +2127,7 @@
   non_normalized_aliases:
   - spelling: ISO 7010:2019/DAmd 114
     style: v3
-- id: iso.amendment.5383
+- id: iso.amendment.5399
   identifier:
     _type: pubid:iso:amendment
     number: '118'
@@ -2149,7 +2149,7 @@
   non_normalized_aliases:
   - spelling: ISO 7010:2019/DAmd 118
     style: v3
-- id: iso.amendment.5384
+- id: iso.amendment.5400
   identifier:
     _type: pubid:iso:amendment
     number: '124'
@@ -2171,7 +2171,7 @@
   non_normalized_aliases:
   - spelling: ISO 7010:2019/DAmd 124
     style: v3
-- id: iso.amendment.5385
+- id: iso.amendment.5401
   identifier:
     _type: pubid:iso:amendment
     number: '125'
@@ -2193,7 +2193,7 @@
   non_normalized_aliases:
   - spelling: ISO 7010:2019/DAmd 125
     style: v3
-- id: iso.amendment.5386
+- id: iso.amendment.5402
   identifier:
     _type: pubid:iso:amendment
     number: '129'
@@ -2215,7 +2215,7 @@
   non_normalized_aliases:
   - spelling: ISO 7010:2019/DAmd 129
     style: v3
-- id: iso.amendment.5423
+- id: iso.amendment.5439
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -2240,7 +2240,7 @@
     human: ISO 7207-2:2011/DAM 2:2019(F)
     urn: urn:iso:std:iso:7207:-2:stage-40.00:amd:2:2019:v1:fr
   style: v3
-- id: iso.amendment.5500
+- id: iso.amendment.5517
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -2259,7 +2259,7 @@
     human: ISO 772:1996/Amd 2:2004
     urn: urn:iso:std:iso:772:amd:2:2004:v1
   style: v3
-- id: iso.amendment.5637
+- id: iso.amendment.5654
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -2280,7 +2280,7 @@
     human: ISO 8124-1:2000/Amd 2:2007
     urn: urn:iso:std:iso:8124:-1:amd:2:2007:v1
   style: v3
-- id: iso.amendment.5638
+- id: iso.amendment.5655
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -2301,7 +2301,7 @@
     human: ISO 8124-3:2010/Amd 2:2018
     urn: urn:iso:std:iso:8124:-3:amd:2:2018:v1
   style: v3
-- id: iso.amendment.5639
+- id: iso.amendment.5656
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2322,7 +2322,7 @@
     human: ISO 8124-3:2020/PWI Amd 1
     urn: urn:iso:std:iso:8124:-3:stage-00.00:amd:1:v1
   style: v3
-- id: iso.amendment.5641
+- id: iso.amendment.5658
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2343,7 +2343,7 @@
     human: ISO 8124-7:2015/Amd 1:2020
     urn: urn:iso:std:iso:8124:-7:amd:1:2020:v1
   style: v3
-- id: iso.amendment.5797
+- id: iso.amendment.5814
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2368,7 +2368,7 @@
   non_normalized_aliases:
   - spelling: ISO 8624:2011/Amd.1:2015(fr)
     style: v2
-- id: iso.amendment.5801
+- id: iso.amendment.5818
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2393,7 +2393,7 @@
   non_normalized_aliases:
   - spelling: ISO 8637:2010/Amd.1:2013(ru)
     style: v2
-- id: iso.amendment.5828
+- id: iso.amendment.5845
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2415,7 +2415,7 @@
     human: ISO 8727:1997/DAM 1(en)
     urn: urn:iso:std:iso:8727:stage-40.00:amd:1:v1:en
   style: v3
-- id: iso.amendment.5916
+- id: iso.amendment.5934
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2436,7 +2436,7 @@
     human: ISO 9022-4:2014/WD Amd 1
     urn: urn:iso:std:iso:9022:-4:stage-20.20:amd:1:v1
   style: v3
-- id: iso.amendment.5944
+- id: iso.amendment.5962
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2456,7 +2456,7 @@
   non_normalized_aliases:
   - spelling: ISO 9075/Am1:1999
     style: v3
-- id: iso.amendment.6094
+- id: iso.amendment.6112
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -2475,7 +2475,7 @@
     human: ISO 9660:1988/Amd 2:2020
     urn: urn:iso:std:iso:9660:amd:2:2020:v1
   style: v3
-- id: iso.amendment.6295
+- id: iso.amendment.6314
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2502,7 +2502,7 @@
     human: ISO/IEC 10118-1:2016/Amd 1:2021
     urn: urn:iso:std:iso-iec:10118:-1:amd:1:2021:v1
   style: v3
-- id: iso.amendment.6304
+- id: iso.amendment.6323
   identifier:
     _type: pubid:iso:amendment
     number: '9'
@@ -2531,7 +2531,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC FPDAM 10373-6/Amd 9:2001
     style: v3
-- id: iso.amendment.6307
+- id: iso.amendment.6326
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2558,7 +2558,7 @@
     human: ISO/IEC 10373-6:2020/Amd 1:2021
     urn: urn:iso:std:iso-iec:10373:-6:amd:1:2021:v1
   style: v3
-- id: iso.amendment.6314
+- id: iso.amendment.6333
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -2586,7 +2586,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC PDAM 2 10646:2012
     style: v3
-- id: iso.amendment.6315
+- id: iso.amendment.6334
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -2611,7 +2611,7 @@
     human: ISO/IEC 10646:2017/Amd 2:2019
     urn: urn:iso:std:iso-iec:10646:amd:2:2019:v1
   style: v3
-- id: iso.amendment.6316
+- id: iso.amendment.6335
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2636,7 +2636,7 @@
     human: ISO/IEC 10646:2020/CD Amd 1
     urn: urn:iso:std:iso-iec:10646:stage-30.00:amd:1:v1
   style: v3
-- id: iso.amendment.6318
+- id: iso.amendment.6337
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2661,7 +2661,7 @@
     human: ISO/IEC 11572:1997/Amd 1:1997
     urn: urn:iso:std:iso-iec:11572:amd:1:1997:v1
   style: v3
-- id: iso.amendment.6319
+- id: iso.amendment.6338
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2688,7 +2688,7 @@
     human: ISO/IEC 11770-4:2017/Amd 1:2019
     urn: urn:iso:std:iso-iec:11770:-4:amd:1:2019:v1
   style: v3
-- id: iso.amendment.6320
+- id: iso.amendment.6339
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -2715,7 +2715,7 @@
     human: ISO/IEC 11770-4:2017/Amd 2:2021
     urn: urn:iso:std:iso-iec:11770:-4:amd:2:2021:v1
   style: v3
-- id: iso.amendment.6324
+- id: iso.amendment.6343
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2741,7 +2741,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC PDAM 12207
     style: v3
-- id: iso.amendment.6332
+- id: iso.amendment.6351
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2769,7 +2769,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC 13818-1/DAmd 1
     style: v3
-- id: iso.amendment.6333
+- id: iso.amendment.6352
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2796,7 +2796,7 @@
     human: ISO/IEC 13818-1:2013/Amd 1:2014
     urn: urn:iso:std:iso-iec:13818:-1:amd:1:2014:v1
   style: v3
-- id: iso.amendment.6334
+- id: iso.amendment.6353
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2823,7 +2823,7 @@
     human: ISO/IEC 13818-1:2015/Amd 1:2015
     urn: urn:iso:std:iso-iec:13818:-1:amd:1:2015:v1
   style: v3
-- id: iso.amendment.6337
+- id: iso.amendment.6356
   identifier:
     _type: pubid:iso:amendment
     number: '4'
@@ -2850,7 +2850,7 @@
     human: ISO/IEC 13818-1:2019/CD Amd 4
     urn: urn:iso:std:iso-iec:13818:-1:stage-30.00:amd:4:v1
   style: v3
-- id: iso.amendment.6346
+- id: iso.amendment.6365
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2877,7 +2877,7 @@
     human: ISO/IEC 14165-122:2005/Amd 1:2008
     urn: urn:iso:std:iso-iec:14165:-122:amd:1:2008:v1
   style: v3
-- id: iso.amendment.6349
+- id: iso.amendment.6369
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2904,7 +2904,7 @@
     human: ISO/IEC 14443-3:2018/Amd 1:2021
     urn: urn:iso:std:iso-iec:14443:-3:amd:1:2021:v1
   style: v3
-- id: iso.amendment.6350
+- id: iso.amendment.6370
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2934,7 +2934,7 @@
     human: ISO/IEC 14496-10:2014/FPDAM 1(en)
     urn: urn:iso:std:iso-iec:14496:-10:stage-50.00:amd:1:v1:en
   style: v3
-- id: iso.amendment.6351
+- id: iso.amendment.6371
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -2961,7 +2961,7 @@
     human: ISO/IEC 14496-10:2020/CD Amd 1
     urn: urn:iso:std:iso-iec:14496:-10:stage-30.00:amd:1:v1
   style: v3
-- id: iso.amendment.6353
+- id: iso.amendment.6373
   identifier:
     _type: pubid:iso:amendment
     number: '4'
@@ -2986,7 +2986,7 @@
     human: ISO/IEC 14496-12/PDAM 4
     urn: urn:iso:std:iso-iec:14496:-12:stage-30.00:amd:4:v1
   style: v3
-- id: iso.amendment.6354
+- id: iso.amendment.6374
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3016,7 +3016,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC FDAM 1 14496-12:2004
     style: v3
-- id: iso.amendment.6356
+- id: iso.amendment.6376
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -3047,7 +3047,7 @@
     human: ISO/IEC 14496-15:2019/DAM 2:2020(E)
     urn: urn:iso:std:iso-iec:14496:-15:stage-40.00:amd:2:2020:v1:en
   style: v3
-- id: iso.amendment.6359
+- id: iso.amendment.6379
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3077,7 +3077,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC 14496-30:2018/FDAmd 1
     style: v3
-- id: iso.amendment.6361
+- id: iso.amendment.6381
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -3104,7 +3104,7 @@
     human: ISO/IEC 14496-3:2009/Amd 2:2010
     urn: urn:iso:std:iso-iec:14496:-3:amd:2:2010:v1
   style: v3
-- id: iso.amendment.6469
+- id: iso.amendment.6489
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3131,7 +3131,7 @@
     human: ISO/IEC 18000-6:2004/Amd 1:2006
     urn: urn:iso:std:iso-iec:18000:-6:amd:1:2006:v1
   style: v3
-- id: iso.amendment.6471
+- id: iso.amendment.6491
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3158,7 +3158,7 @@
     human: ISO/IEC 18013-2:2020/CD Amd 1
     urn: urn:iso:std:iso-iec:18013:-2:stage-30.00:amd:1:v1
   style: v3
-- id: iso.amendment.6472
+- id: iso.amendment.6492
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3185,7 +3185,7 @@
     human: ISO/IEC 18013-3:2017/Amd 1:2022
     urn: urn:iso:std:iso-iec:18013:-3:amd:1:2022:v1
   style: v3
-- id: iso.amendment.6500
+- id: iso.amendment.6520
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3212,7 +3212,7 @@
     human: ISO/IEC 19566-5:2019/Amd 1:2021
     urn: urn:iso:std:iso-iec:19566:-5:amd:1:2021:v1
   style: v3
-- id: iso.amendment.6501
+- id: iso.amendment.6521
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -3239,7 +3239,7 @@
     human: ISO/IEC 19566-5:2019/WD Amd 2
     urn: urn:iso:std:iso-iec:19566:-5:stage-20.20:amd:2:v1
   style: v3
-- id: iso.amendment.6513
+- id: iso.amendment.6533
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3270,7 +3270,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC FDAM 19776-2:2005/Am1:2006
     style: v3
-- id: iso.amendment.6515
+- id: iso.amendment.6535
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3297,7 +3297,7 @@
     human: ISO/IEC 19788-1:2011/Amd 1:2014
     urn: urn:iso:std:iso-iec:19788:-1:amd:1:2014:v1
   style: v3
-- id: iso.amendment.6516
+- id: iso.amendment.6536
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3327,7 +3327,7 @@
     human: ISO/IEC 19788-2:2011/FPDAM 1(en)
     urn: urn:iso:std:iso-iec:19788:-2:stage-50.00:amd:1:v1:en
   style: v3
-- id: iso.amendment.6542
+- id: iso.amendment.6562
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3352,7 +3352,7 @@
     human: ISO/IEC 19944:2017/PDAM 1
     urn: urn:iso:std:iso-iec:19944:stage-30.00:amd:1:v1
   style: v3
-- id: iso.amendment.6543
+- id: iso.amendment.6563
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3380,7 +3380,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC PDAM 19973-2
     style: v3
-- id: iso.amendment.6546
+- id: iso.amendment.6566
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3407,7 +3407,7 @@
     human: ISO/IEC 20000-2:2019/Amd 1:2020
     urn: urn:iso:std:iso-iec:20000:-2:amd:1:2020:v1
   style: v3
-- id: iso.amendment.6563
+- id: iso.amendment.6583
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3434,7 +3434,7 @@
     human: ISO/IEC 21122-2:2019/AWI Amd 1
     urn: urn:iso:std:iso-iec:21122:-2:stage-10.99:amd:1:v1
   style: v3
-- id: iso.amendment.6568
+- id: iso.amendment.6588
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3461,7 +3461,7 @@
     human: ISO/IEC 21794-2:2021/Amd 1:2021
     urn: urn:iso:std:iso-iec:21794:-2:amd:1:2021:v1
   style: v3
-- id: iso.amendment.6580
+- id: iso.amendment.6600
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -3491,7 +3491,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC 23000-19:2020/DAmd 2
     style: v3
-- id: iso.amendment.6581
+- id: iso.amendment.6601
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -3521,7 +3521,7 @@
     human: ISO/IEC 23001-8:2013/FPDAM 2(en)
     urn: urn:iso:std:iso-iec:23001:-8:stage-50.00:amd:2:v1:en
   style: v3
-- id: iso.amendment.6582
+- id: iso.amendment.6602
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3551,7 +3551,7 @@
     human: ISO/IEC 23001-9:2014/FPDAM 1(en)
     urn: urn:iso:std:iso-iec:23001:-9:stage-50.00:amd:1:v1:en
   style: v3
-- id: iso.amendment.6585
+- id: iso.amendment.6605
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3578,7 +3578,7 @@
     human: ISO/IEC 23002-7:2021/CD Amd 1
     urn: urn:iso:std:iso-iec:23002:-7:stage-30.00:amd:1:v1
   style: v3
-- id: iso.amendment.6586
+- id: iso.amendment.6606
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -3605,7 +3605,7 @@
     human: ISO/IEC 23003-1:2007/Amd 2:2008
     urn: urn:iso:std:iso-iec:23003:-1:amd:2:2008:v1
   style: v3
-- id: iso.amendment.6587
+- id: iso.amendment.6607
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3632,7 +3632,7 @@
     human: ISO/IEC 23003-4:2020/PRF Amd 1
     urn: urn:iso:std:iso-iec:23003:-4:stage-50.00:amd:1:v1
   style: v3
-- id: iso.amendment.6596
+- id: iso.amendment.6616
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -3662,7 +3662,7 @@
     human: ISO/IEC 23008-1:2014/FPDAM 2(en)
     urn: urn:iso:std:iso-iec:23008:-1:stage-50.00:amd:2:v1:en
   style: v3
-- id: iso.amendment.6597
+- id: iso.amendment.6617
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -3689,7 +3689,7 @@
     human: ISO/IEC 23008-2:2017/Amd 2:2018
     urn: urn:iso:std:iso-iec:23008:-2:amd:2:2018:v1
   style: v3
-- id: iso.amendment.6598
+- id: iso.amendment.6618
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3716,7 +3716,7 @@
     human: ISO/IEC 23008-2:2020/Amd 1:2021
     urn: urn:iso:std:iso-iec:23008:-2:amd:1:2021:v1
   style: v3
-- id: iso.amendment.6599
+- id: iso.amendment.6619
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -3743,7 +3743,7 @@
     human: ISO/IEC 23008-2:2020/CD Amd 2
     urn: urn:iso:std:iso-iec:23008:-2:stage-30.00:amd:2:v1
   style: v3
-- id: iso.amendment.6600
+- id: iso.amendment.6620
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3770,7 +3770,7 @@
     human: ISO/IEC 23008-3:2015/Amd 1:2016
     urn: urn:iso:std:iso-iec:23008:-3:amd:1:2016:v1
   style: v3
-- id: iso.amendment.6601
+- id: iso.amendment.6621
   identifier:
     _type: pubid:iso:amendment
     number: '3'
@@ -3797,7 +3797,7 @@
     human: ISO/IEC 23008-3:2015/Amd 3:2017
     urn: urn:iso:std:iso-iec:23008:-3:amd:3:2017:v1
   style: v3
-- id: iso.amendment.6606
+- id: iso.amendment.6626
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3822,7 +3822,7 @@
     human: ISO/IEC 23008-8/PDAM 1
     urn: urn:iso:std:iso-iec:23008:-8:stage-30.00:amd:1:v1
   style: v3
-- id: iso.amendment.6608
+- id: iso.amendment.6628
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -3849,7 +3849,7 @@
     human: ISO/IEC 23009-1:2014/Amd 2:2015
     urn: urn:iso:std:iso-iec:23009:-1:amd:2:2015:v1
   style: v3
-- id: iso.amendment.6609
+- id: iso.amendment.6629
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -3876,7 +3876,7 @@
     human: ISO/IEC 23009-1:2019/CD Amd 2
     urn: urn:iso:std:iso-iec:23009:-1:stage-30.00:amd:2:v1
   style: v3
-- id: iso.amendment.6616
+- id: iso.amendment.6636
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3903,7 +3903,7 @@
     human: ISO/IEC 23090-2:2021/CD Amd 1
     urn: urn:iso:std:iso-iec:23090:-2:stage-30.00:amd:1:v1
   style: v3
-- id: iso.amendment.6617
+- id: iso.amendment.6637
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3930,7 +3930,7 @@
     human: ISO/IEC 23091-3:2018/PRF Amd 1
     urn: urn:iso:std:iso-iec:23091:-3:stage-50.00:amd:1:v1
   style: v3
-- id: iso.amendment.6619
+- id: iso.amendment.6639
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3957,7 +3957,7 @@
     human: ISO/IEC 23092-4:2020/CD Amd 1
     urn: urn:iso:std:iso-iec:23092:-4:stage-30.00:amd:1:v1
   style: v3
-- id: iso.amendment.6646
+- id: iso.amendment.6666
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -3984,7 +3984,7 @@
     human: ISO/IEC 24760-1:2019/CD Amd 1
     urn: urn:iso:std:iso-iec:24760:-1:stage-30.00:amd:1:v1
   style: v3
-- id: iso.amendment.6688
+- id: iso.amendment.6708
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -4012,7 +4012,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC 26300:2006/Amd.1:2012
     style: v2
-- id: iso.amendment.6706
+- id: iso.amendment.6726
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -4040,7 +4040,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC 27001:2013/DAmd 1
     style: v3
-- id: iso.amendment.6711
+- id: iso.amendment.6731
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -4065,7 +4065,7 @@
     human: ISO/IEC 27006:2015/PDAM 1
     urn: urn:iso:std:iso-iec:27006:stage-30.00:amd:1:v1
   style: v3
-- id: iso.amendment.6768
+- id: iso.amendment.6788
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -4092,7 +4092,7 @@
     human: ISO/IEC 30134-1:2016/Amd 1:2018
     urn: urn:iso:std:iso-iec:30134:-1:amd:1:2018:v1
   style: v3
-- id: iso.amendment.6774
+- id: iso.amendment.6794
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -4120,7 +4120,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC 30193:2020/DAmd 1
     style: v3
-- id: iso.amendment.6780
+- id: iso.amendment.6800
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -4147,7 +4147,7 @@
     human: ISO/IEC 39794-4:2019/WD Amd 1
     urn: urn:iso:std:iso-iec:39794:-4:stage-20.20:amd:1:v1
   style: v3
-- id: iso.amendment.6794
+- id: iso.amendment.6814
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -4175,7 +4175,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC FPDAM 9075/1
     style: v3
-- id: iso.amendment.6811
+- id: iso.amendment.6832
   identifier:
     _type: pubid:iso:amendment
     number: '4'
@@ -4203,7 +4203,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC PDAM 9541-1/Amd.4
     style: v2
-- id: iso.amendment.6855
+- id: iso.amendment.6876
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -4236,7 +4236,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC DIS 23008-1/DAmd 2(en)
     style: v3
-- id: iso.amendment.6856
+- id: iso.amendment.6877
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -4267,7 +4267,7 @@
     human: ISO/IEC DIS 23008-1/DAM 2:2021(E)
     urn: urn:iso:std:iso-iec:23008:-1:stage-40.00:amd:2:2021:v1:en
   style: v3
-- id: iso.amendment.6857
+- id: iso.amendment.6878
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -4294,7 +4294,7 @@
     human: ISO/IEC DIS 23008-1/WD Amd 1
     urn: urn:iso:std:iso-iec:23008:-1:stage-20.20:amd:1:v1
   style: v3
-- id: iso.amendment.6858
+- id: iso.amendment.6879
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -4321,7 +4321,7 @@
     human: ISO/IEC DIS 23090-18/WD Amd 1
     urn: urn:iso:std:iso-iec:23090:-18:stage-20.20:amd:1:v1
   style: v3
-- id: iso.amendment.6859
+- id: iso.amendment.6880
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -4348,7 +4348,7 @@
     human: ISO/IEC DIS 23090-7/WD Amd 1
     urn: urn:iso:std:iso-iec:23090:-7:stage-20.20:amd:1:v1
   style: v3
-- id: iso.amendment.6865
+- id: iso.amendment.6886
   identifier:
     _type: pubid:iso:amendment
     number: '2'
@@ -4375,7 +4375,7 @@
     human: ISO/IEC FDIS 23009-1/WD Amd 2
     urn: urn:iso:std:iso-iec:23009:-1:stage-20.20:amd:2:v1
   style: v3
-- id: iso.amendment.6981
+- id: iso.amendment.7005
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -4403,7 +4403,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC PDAM TR 9573-11/Amd.1
     style: v2
-- id: iso.amendment.7072
+- id: iso.amendment.7096
   identifier:
     _type: pubid:iso:amendment
     number: '1'
@@ -4436,7 +4436,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/FDAmd 1
     style: v3
-- id: iso.amendment.7073
+- id: iso.amendment.7097
   identifier:
     _type: pubid:iso:amendment
     number: '10'
@@ -4469,7 +4469,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/FDAmd 10
     style: v3
-- id: iso.amendment.7074
+- id: iso.amendment.7098
   identifier:
     _type: pubid:iso:amendment
     number: '11'

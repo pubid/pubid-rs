@@ -330,6 +330,28 @@ mod tests {
     }
 
     #[test]
+    fn a_historical_dash_edition_renders_after_the_update() {
+        // The edition `-1` belongs to the update, not to the number: the
+        // grammar reads it after the update, so the render keeps it there
+        // (pubid#954).
+        assert_faces(
+            "NBS TN 7C/Upd89-1",
+            json!({
+                "_type": "pubid:nist:technical-note",
+                "number": "7",
+                "part": {"value": "C"},
+                "edition": {"type": "-", "id": "1"},
+                "publisher": "NBS",
+                "series": "TN",
+                "update_component": {"number": "89", "prefix": "slash"},
+                "update": {"number": "89", "prefix": "slash"},
+            }),
+            "NBS TN 7C/Upd89-1",
+            "urn:nist:tn:7.-1.C./Upd89.supp",
+        );
+    }
+
+    #[test]
     fn circular_supplements_and_historical_editions() {
         assert_faces(
             "NBS CIRC 13e11sup1928",

@@ -2052,7 +2052,7 @@
     human: NBS HB 99
     urn: urn:nist:hb:99.supp
   style: v3
-- id: nist.handbook.12545
+- id: nist.handbook.12546
   identifier:
     _type: pubid:nist:handbook
     number: 105-1
@@ -2068,7 +2068,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 105-1-2019
     style: v3
-- id: nist.handbook.12546
+- id: nist.handbook.12547
   identifier:
     _type: pubid:nist:handbook
     number: 105-1
@@ -2084,7 +2084,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 105-1-1990
     style: v3
-- id: nist.handbook.12547
+- id: nist.handbook.12548
   identifier:
     _type: pubid:nist:handbook
     number: 105-2
@@ -2097,7 +2097,7 @@
     human: NIST HB 105-2e2021
     urn: urn:nist:hb:105-2.e2021.supp
   style: v3
-- id: nist.handbook.12548
+- id: nist.handbook.12549
   identifier:
     _type: pubid:nist:handbook
     number: 105-3
@@ -2110,7 +2110,7 @@
     human: NIST HB 105-3r1997
     urn: urn:nist:hb:105-3.r1997.supp
   style: v3
-- id: nist.handbook.12549
+- id: nist.handbook.12550
   identifier:
     _type: pubid:nist:handbook
     number: 105-4
@@ -2120,7 +2120,7 @@
     human: NIST HB 105-4
     urn: urn:nist:hb:105-4.supp
   style: v3
-- id: nist.handbook.12550
+- id: nist.handbook.12551
   identifier:
     _type: pubid:nist:handbook
     number: 105-4
@@ -2136,7 +2136,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 105-4-2016
     style: v3
-- id: nist.handbook.12551
+- id: nist.handbook.12552
   identifier:
     _type: pubid:nist:handbook
     number: 105-5
@@ -2146,7 +2146,7 @@
     human: NIST HB 105-5
     urn: urn:nist:hb:105-5.supp
   style: v3
-- id: nist.handbook.12552
+- id: nist.handbook.12553
   identifier:
     _type: pubid:nist:handbook
     number: 105-6
@@ -2156,7 +2156,7 @@
     human: NIST HB 105-6
     urn: urn:nist:hb:105-6.supp
   style: v3
-- id: nist.handbook.12553
+- id: nist.handbook.12554
   identifier:
     _type: pubid:nist:handbook
     number: 105-7
@@ -2166,7 +2166,7 @@
     human: NIST HB 105-7
     urn: urn:nist:hb:105-7.supp
   style: v3
-- id: nist.handbook.12554
+- id: nist.handbook.12555
   identifier:
     _type: pubid:nist:handbook
     number: 105-8
@@ -2176,7 +2176,7 @@
     human: NIST HB 105-8
     urn: urn:nist:hb:105-8.supp
   style: v3
-- id: nist.handbook.12555
+- id: nist.handbook.12556
   identifier:
     _type: pubid:nist:handbook
     number: 105-8
@@ -2192,7 +2192,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 105-8-2019
     style: v3
-- id: nist.handbook.12556
+- id: nist.handbook.12557
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2202,7 +2202,7 @@
     human: NIST HB 130
     urn: urn:nist:hb:130.supp
   style: v3
-- id: nist.handbook.12557
+- id: nist.handbook.12558
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2218,7 +2218,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-1989
     style: v3
-- id: nist.handbook.12558
+- id: nist.handbook.12559
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2234,7 +2234,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-1990
     style: v3
-- id: nist.handbook.12559
+- id: nist.handbook.12560
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2250,7 +2250,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-1991
     style: v3
-- id: nist.handbook.12560
+- id: nist.handbook.12561
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2266,7 +2266,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-1992
     style: v3
-- id: nist.handbook.12561
+- id: nist.handbook.12562
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2282,7 +2282,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-1993
     style: v3
-- id: nist.handbook.12562
+- id: nist.handbook.12563
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2298,7 +2298,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-1995
     style: v3
-- id: nist.handbook.12563
+- id: nist.handbook.12564
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2314,7 +2314,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-1996
     style: v3
-- id: nist.handbook.12564
+- id: nist.handbook.12565
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2330,7 +2330,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-1997
     style: v3
-- id: nist.handbook.12565
+- id: nist.handbook.12566
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2346,7 +2346,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-1998
     style: v3
-- id: nist.handbook.12566
+- id: nist.handbook.12567
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2362,7 +2362,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-1999
     style: v3
-- id: nist.handbook.12567
+- id: nist.handbook.12568
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2378,7 +2378,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2000
     style: v3
-- id: nist.handbook.12568
+- id: nist.handbook.12569
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2394,7 +2394,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2001
     style: v3
-- id: nist.handbook.12569
+- id: nist.handbook.12570
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2410,7 +2410,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2002
     style: v3
-- id: nist.handbook.12570
+- id: nist.handbook.12571
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2426,7 +2426,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2003
     style: v3
-- id: nist.handbook.12571
+- id: nist.handbook.12572
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2442,7 +2442,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2004
     style: v3
-- id: nist.handbook.12572
+- id: nist.handbook.12573
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2458,7 +2458,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2005
     style: v3
-- id: nist.handbook.12573
+- id: nist.handbook.12574
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2474,7 +2474,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2006
     style: v3
-- id: nist.handbook.12574
+- id: nist.handbook.12575
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2490,7 +2490,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2008
     style: v3
-- id: nist.handbook.12575
+- id: nist.handbook.12576
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2506,7 +2506,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2009
     style: v3
-- id: nist.handbook.12576
+- id: nist.handbook.12577
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2522,7 +2522,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2012
     style: v3
-- id: nist.handbook.12577
+- id: nist.handbook.12578
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2538,7 +2538,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2013
     style: v3
-- id: nist.handbook.12578
+- id: nist.handbook.12579
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2554,7 +2554,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2014
     style: v3
-- id: nist.handbook.12579
+- id: nist.handbook.12580
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2570,7 +2570,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2015
     style: v3
-- id: nist.handbook.12580
+- id: nist.handbook.12581
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2586,7 +2586,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2016
     style: v3
-- id: nist.handbook.12581
+- id: nist.handbook.12582
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2602,7 +2602,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2017
     style: v3
-- id: nist.handbook.12582
+- id: nist.handbook.12583
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2618,7 +2618,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2018
     style: v3
-- id: nist.handbook.12583
+- id: nist.handbook.12584
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2634,7 +2634,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2019
     style: v3
-- id: nist.handbook.12584
+- id: nist.handbook.12585
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2650,7 +2650,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2020
     style: v3
-- id: nist.handbook.12585
+- id: nist.handbook.12586
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -2666,7 +2666,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 130-2022
     style: v3
-- id: nist.handbook.12586
+- id: nist.handbook.12587
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2682,7 +2682,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 133-2013
     style: v3
-- id: nist.handbook.12587
+- id: nist.handbook.12588
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2698,7 +2698,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 133-2014
     style: v3
-- id: nist.handbook.12588
+- id: nist.handbook.12589
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2714,7 +2714,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 133-2015
     style: v3
-- id: nist.handbook.12589
+- id: nist.handbook.12590
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2730,7 +2730,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 133-2016
     style: v3
-- id: nist.handbook.12590
+- id: nist.handbook.12591
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2746,7 +2746,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 133-2017
     style: v3
-- id: nist.handbook.12591
+- id: nist.handbook.12592
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2762,7 +2762,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 133-2018
     style: v3
-- id: nist.handbook.12592
+- id: nist.handbook.12593
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2778,7 +2778,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 133-2019
     style: v3
-- id: nist.handbook.12593
+- id: nist.handbook.12594
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2794,7 +2794,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 133-2020
     style: v3
-- id: nist.handbook.12594
+- id: nist.handbook.12595
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2807,7 +2807,7 @@
     human: NIST HB 133e3
     urn: urn:nist:hb:133.e3.supp
   style: v3
-- id: nist.handbook.12595
+- id: nist.handbook.12596
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2825,7 +2825,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 133e3supp1990
     style: v3
-- id: nist.handbook.12596
+- id: nist.handbook.12597
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2843,7 +2843,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 133e3supp2
     style: v3
-- id: nist.handbook.12597
+- id: nist.handbook.12598
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2861,7 +2861,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 133e3supp3
     style: v3
-- id: nist.handbook.12598
+- id: nist.handbook.12599
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2879,7 +2879,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 133e3supp4
     style: v3
-- id: nist.handbook.12599
+- id: nist.handbook.12600
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2892,7 +2892,7 @@
     human: NIST HB 133e4
     urn: urn:nist:hb:133.e4.supp
   style: v3
-- id: nist.handbook.12600
+- id: nist.handbook.12601
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2906,7 +2906,7 @@
     human: NIST HB 133e4-2003
     urn: urn:nist:hb:133.e4.2003.supp
   style: v3
-- id: nist.handbook.12601
+- id: nist.handbook.12602
   identifier:
     _type: pubid:nist:handbook
     number: '133'
@@ -2920,7 +2920,7 @@
     human: NIST HB 133e4-2005
     urn: urn:nist:hb:133.e4.2005.supp
   style: v3
-- id: nist.handbook.12602
+- id: nist.handbook.12603
   identifier:
     _type: pubid:nist:handbook
     number: '135'
@@ -2936,7 +2936,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 135-1995
     style: v3
-- id: nist.handbook.12603
+- id: nist.handbook.12604
   identifier:
     _type: pubid:nist:handbook
     number: '135'
@@ -2952,7 +2952,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 135-2020
     style: v3
-- id: nist.handbook.12604
+- id: nist.handbook.12605
   identifier:
     _type: pubid:nist:handbook
     number: '135'
@@ -2965,7 +2965,7 @@
     human: NIST HB 135e2022
     urn: urn:nist:hb:135.e2022.supp
   style: v3
-- id: nist.handbook.12605
+- id: nist.handbook.12606
   identifier:
     _type: pubid:nist:handbook
     number: '135'
@@ -2991,7 +2991,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 135e2022-upd1
     style: v3
-- id: nist.handbook.12606
+- id: nist.handbook.12607
   identifier:
     _type: pubid:nist:handbook
     number: '143'
@@ -3007,7 +3007,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 143-1996
     style: v3
-- id: nist.handbook.12607
+- id: nist.handbook.12608
   identifier:
     _type: pubid:nist:handbook
     number: '143'
@@ -3023,7 +3023,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 143-1997
     style: v3
-- id: nist.handbook.12608
+- id: nist.handbook.12609
   identifier:
     _type: pubid:nist:handbook
     number: '143'
@@ -3039,7 +3039,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 143-2003
     style: v3
-- id: nist.handbook.12609
+- id: nist.handbook.12610
   identifier:
     _type: pubid:nist:handbook
     number: '143'
@@ -3055,7 +3055,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 143-2007
     style: v3
-- id: nist.handbook.12610
+- id: nist.handbook.12611
   identifier:
     _type: pubid:nist:handbook
     number: '143'
@@ -3071,7 +3071,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 143-2019
     style: v3
-- id: nist.handbook.12611
+- id: nist.handbook.12612
   identifier:
     _type: pubid:nist:handbook
     number: '146'
@@ -3082,7 +3082,7 @@
     human: NIST HB 146v1
     urn: urn:nist:hb:146.v1.supp
   style: v3
-- id: nist.handbook.12612
+- id: nist.handbook.12613
   identifier:
     _type: pubid:nist:handbook
     number: '146'
@@ -3099,7 +3099,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 146v1-1991
     style: v3
-- id: nist.handbook.12613
+- id: nist.handbook.12614
   identifier:
     _type: pubid:nist:handbook
     number: '146'
@@ -3110,7 +3110,7 @@
     human: NIST HB 146v2
     urn: urn:nist:hb:146.v2.supp
   style: v3
-- id: nist.handbook.12614
+- id: nist.handbook.12615
   identifier:
     _type: pubid:nist:handbook
     number: '146'
@@ -3127,7 +3127,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 146v2-1991
     style: v3
-- id: nist.handbook.12615
+- id: nist.handbook.12616
   identifier:
     _type: pubid:nist:handbook
     number: '146'
@@ -3138,7 +3138,7 @@
     human: NIST HB 146v3
     urn: urn:nist:hb:146.v3.supp
   style: v3
-- id: nist.handbook.12616
+- id: nist.handbook.12617
   identifier:
     _type: pubid:nist:handbook
     number: '147'
@@ -3148,7 +3148,7 @@
     human: NIST HB 147
     urn: urn:nist:hb:147.supp
   style: v3
-- id: nist.handbook.12617
+- id: nist.handbook.12618
   identifier:
     _type: pubid:nist:handbook
     number: '150'
@@ -3158,7 +3158,7 @@
     human: NIST HB 150
     urn: urn:nist:hb:150.supp
   style: v3
-- id: nist.handbook.12618
+- id: nist.handbook.12619
   identifier:
     _type: pubid:nist:handbook
     number: 150-1
@@ -3168,7 +3168,7 @@
     human: NIST HB 150-1
     urn: urn:nist:hb:150-1.supp
   style: v3
-- id: nist.handbook.12619
+- id: nist.handbook.12620
   identifier:
     _type: pubid:nist:handbook
     number: 150-10
@@ -3178,7 +3178,7 @@
     human: NIST HB 150-10
     urn: urn:nist:hb:150-10.supp
   style: v3
-- id: nist.handbook.12620
+- id: nist.handbook.12621
   identifier:
     _type: pubid:nist:handbook
     number: 150-10
@@ -3194,7 +3194,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-10-2020
     style: v3
-- id: nist.handbook.12621
+- id: nist.handbook.12622
   identifier:
     _type: pubid:nist:handbook
     number: 150-11
@@ -3204,7 +3204,7 @@
     human: NIST HB 150-11
     urn: urn:nist:hb:150-11.supp
   style: v3
-- id: nist.handbook.12622
+- id: nist.handbook.12623
   identifier:
     _type: pubid:nist:handbook
     number: 150-12
@@ -3214,7 +3214,7 @@
     human: NIST HB 150-12
     urn: urn:nist:hb:150-12.supp
   style: v3
-- id: nist.handbook.12623
+- id: nist.handbook.12624
   identifier:
     _type: pubid:nist:handbook
     number: 150-13
@@ -3224,7 +3224,7 @@
     human: NIST HB 150-13
     urn: urn:nist:hb:150-13.supp
   style: v3
-- id: nist.handbook.12624
+- id: nist.handbook.12625
   identifier:
     _type: pubid:nist:handbook
     number: 150-15
@@ -3234,7 +3234,7 @@
     human: NIST HB 150-15
     urn: urn:nist:hb:150-15.supp
   style: v3
-- id: nist.handbook.12625
+- id: nist.handbook.12626
   identifier:
     _type: pubid:nist:handbook
     number: 150-15
@@ -3250,7 +3250,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-15-2020
     style: v3
-- id: nist.handbook.12626
+- id: nist.handbook.12627
   identifier:
     _type: pubid:nist:handbook
     number: 150-16
@@ -3260,7 +3260,7 @@
     human: NIST HB 150-16
     urn: urn:nist:hb:150-16.supp
   style: v3
-- id: nist.handbook.12627
+- id: nist.handbook.12628
   identifier:
     _type: pubid:nist:handbook
     number: 150-17
@@ -3270,7 +3270,7 @@
     human: NIST HB 150-17
     urn: urn:nist:hb:150-17.supp
   style: v3
-- id: nist.handbook.12628
+- id: nist.handbook.12629
   identifier:
     _type: pubid:nist:handbook
     number: 150-17
@@ -3286,7 +3286,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-17-2020
     style: v3
-- id: nist.handbook.12629
+- id: nist.handbook.12630
   identifier:
     _type: pubid:nist:handbook
     number: 150-17
@@ -3302,7 +3302,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-17-2021
     style: v3
-- id: nist.handbook.12630
+- id: nist.handbook.12631
   identifier:
     _type: pubid:nist:handbook
     number: 150-17
@@ -3315,7 +3315,7 @@
     human: NIST HB 150-17e2022
     urn: urn:nist:hb:150-17.e2022.supp
   style: v3
-- id: nist.handbook.12631
+- id: nist.handbook.12632
   identifier:
     _type: pubid:nist:handbook
     number: 150-18
@@ -3325,7 +3325,7 @@
     human: NIST HB 150-18
     urn: urn:nist:hb:150-18.supp
   style: v3
-- id: nist.handbook.12632
+- id: nist.handbook.12633
   identifier:
     _type: pubid:nist:handbook
     number: 150-18
@@ -3341,7 +3341,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-18-2006
     style: v3
-- id: nist.handbook.12633
+- id: nist.handbook.12634
   identifier:
     _type: pubid:nist:handbook
     number: 150-19
@@ -3351,7 +3351,7 @@
     human: NIST HB 150-19
     urn: urn:nist:hb:150-19.supp
   style: v3
-- id: nist.handbook.12634
+- id: nist.handbook.12635
   identifier:
     _type: pubid:nist:handbook
     number: 150-1
@@ -3366,7 +3366,7 @@
     human: NIST HB 150-1Ae2009
     urn: urn:nist:hb:150-1.e2009.A.supp
   style: v3
-- id: nist.handbook.12635
+- id: nist.handbook.12636
   identifier:
     _type: pubid:nist:handbook
     number: 150-1
@@ -3382,7 +3382,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-1-2017
     style: v3
-- id: nist.handbook.12636
+- id: nist.handbook.12637
   identifier:
     _type: pubid:nist:handbook
     number: 150-1
@@ -3398,7 +3398,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-1-2019
     style: v3
-- id: nist.handbook.12637
+- id: nist.handbook.12638
   identifier:
     _type: pubid:nist:handbook
     number: 150-20
@@ -3408,7 +3408,7 @@
     human: NIST HB 150-20
     urn: urn:nist:hb:150-20.supp
   style: v3
-- id: nist.handbook.12638
+- id: nist.handbook.12639
   identifier:
     _type: pubid:nist:handbook
     number: 150-21
@@ -3418,7 +3418,7 @@
     human: NIST HB 150-21
     urn: urn:nist:hb:150-21.supp
   style: v3
-- id: nist.handbook.12639
+- id: nist.handbook.12640
   identifier:
     _type: pubid:nist:handbook
     number: 150-22
@@ -3434,7 +3434,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-22-2005
     style: v3
-- id: nist.handbook.12640
+- id: nist.handbook.12641
   identifier:
     _type: pubid:nist:handbook
     number: 150-22
@@ -3450,7 +3450,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-22-2008
     style: v3
-- id: nist.handbook.12641
+- id: nist.handbook.12642
   identifier:
     _type: pubid:nist:handbook
     number: 150-22
@@ -3466,7 +3466,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-22-2017
     style: v3
-- id: nist.handbook.12642
+- id: nist.handbook.12643
   identifier:
     _type: pubid:nist:handbook
     number: 150-22
@@ -3482,7 +3482,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-22-2021
     style: v3
-- id: nist.handbook.12643
+- id: nist.handbook.12644
   identifier:
     _type: pubid:nist:handbook
     number: 150-23
@@ -3495,7 +3495,7 @@
     human: NIST HB 150-23e2022
     urn: urn:nist:hb:150-23.e2022.supp
   style: v3
-- id: nist.handbook.12644
+- id: nist.handbook.12645
   identifier:
     _type: pubid:nist:handbook
     number: 150-24
@@ -3511,7 +3511,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-24-2021
     style: v3
-- id: nist.handbook.12645
+- id: nist.handbook.12646
   identifier:
     _type: pubid:nist:handbook
     number: 150-2
@@ -3523,7 +3523,7 @@
     human: NIST HB 150-2A
     urn: urn:nist:hb:150-2.A.supp
   style: v3
-- id: nist.handbook.12646
+- id: nist.handbook.12647
   identifier:
     _type: pubid:nist:handbook
     number: 150-2
@@ -3535,7 +3535,7 @@
     human: NIST HB 150-2B
     urn: urn:nist:hb:150-2.B.supp
   style: v3
-- id: nist.handbook.12647
+- id: nist.handbook.12648
   identifier:
     _type: pubid:nist:handbook
     number: 150-2
@@ -3547,7 +3547,7 @@
     human: NIST HB 150-2C
     urn: urn:nist:hb:150-2.C.supp
   style: v3
-- id: nist.handbook.12648
+- id: nist.handbook.12649
   identifier:
     _type: pubid:nist:handbook
     number: 150-2
@@ -3564,7 +3564,7 @@
     style: v3
   - spelling: NIST HB 150-2d
     style: v3
-- id: nist.handbook.12649
+- id: nist.handbook.12650
   identifier:
     _type: pubid:nist:handbook
     number: 150-2
@@ -3576,7 +3576,7 @@
     human: NIST HB 150-2E
     urn: urn:nist:hb:150-2.E.supp
   style: v3
-- id: nist.handbook.12650
+- id: nist.handbook.12651
   identifier:
     _type: pubid:nist:handbook
     number: 150-2
@@ -3588,7 +3588,7 @@
     human: NIST HB 150-2F
     urn: urn:nist:hb:150-2.F.supp
   style: v3
-- id: nist.handbook.12651
+- id: nist.handbook.12652
   identifier:
     _type: pubid:nist:handbook
     number: 150-2
@@ -3600,7 +3600,7 @@
     human: NIST HB 150-2G
     urn: urn:nist:hb:150-2.G.supp
   style: v3
-- id: nist.handbook.12652
+- id: nist.handbook.12653
   identifier:
     _type: pubid:nist:handbook
     number: 150-2
@@ -3612,7 +3612,7 @@
     human: NIST HB 150-2H
     urn: urn:nist:hb:150-2.H.supp
   style: v3
-- id: nist.handbook.12653
+- id: nist.handbook.12654
   identifier:
     _type: pubid:nist:handbook
     number: 150-2
@@ -3628,7 +3628,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-2-2016
     style: v3
-- id: nist.handbook.12654
+- id: nist.handbook.12655
   identifier:
     _type: pubid:nist:handbook
     number: 150-2
@@ -3644,7 +3644,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-2-2019
     style: v3
-- id: nist.handbook.12655
+- id: nist.handbook.12656
   identifier:
     _type: pubid:nist:handbook
     number: 150-3
@@ -3654,7 +3654,7 @@
     human: NIST HB 150-3
     urn: urn:nist:hb:150-3.supp
   style: v3
-- id: nist.handbook.12656
+- id: nist.handbook.12657
   identifier:
     _type: pubid:nist:handbook
     number: 150-31
@@ -3670,7 +3670,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-31-2017
     style: v3
-- id: nist.handbook.12657
+- id: nist.handbook.12658
   identifier:
     _type: pubid:nist:handbook
     number: 150-31
@@ -3686,7 +3686,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-31-2021
     style: v3
-- id: nist.handbook.12658
+- id: nist.handbook.12659
   identifier:
     _type: pubid:nist:handbook
     number: 150-4
@@ -3696,7 +3696,7 @@
     human: NIST HB 150-4
     urn: urn:nist:hb:150-4.supp
   style: v3
-- id: nist.handbook.12659
+- id: nist.handbook.12660
   identifier:
     _type: pubid:nist:handbook
     number: 150-4
@@ -3712,7 +3712,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-4-2019
     style: v3
-- id: nist.handbook.12660
+- id: nist.handbook.12661
   identifier:
     _type: pubid:nist:handbook
     number: 150-5
@@ -3722,7 +3722,7 @@
     human: NIST HB 150-5
     urn: urn:nist:hb:150-5.supp
   style: v3
-- id: nist.handbook.12661
+- id: nist.handbook.12662
   identifier:
     _type: pubid:nist:handbook
     number: 150-5
@@ -3738,7 +3738,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-5-2020
     style: v3
-- id: nist.handbook.12662
+- id: nist.handbook.12663
   identifier:
     _type: pubid:nist:handbook
     number: 150-6
@@ -3748,7 +3748,7 @@
     human: NIST HB 150-6
     urn: urn:nist:hb:150-6.supp
   style: v3
-- id: nist.handbook.12663
+- id: nist.handbook.12664
   identifier:
     _type: pubid:nist:handbook
     number: 150-6
@@ -3764,7 +3764,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-6-2020
     style: v3
-- id: nist.handbook.12664
+- id: nist.handbook.12665
   identifier:
     _type: pubid:nist:handbook
     number: 150-7
@@ -3774,7 +3774,7 @@
     human: NIST HB 150-7
     urn: urn:nist:hb:150-7.supp
   style: v3
-- id: nist.handbook.12665
+- id: nist.handbook.12666
   identifier:
     _type: pubid:nist:handbook
     number: 150-8
@@ -3784,7 +3784,7 @@
     human: NIST HB 150-8
     urn: urn:nist:hb:150-8.supp
   style: v3
-- id: nist.handbook.12666
+- id: nist.handbook.12667
   identifier:
     _type: pubid:nist:handbook
     number: 150-8
@@ -3800,7 +3800,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-8-2018
     style: v3
-- id: nist.handbook.12667
+- id: nist.handbook.12668
   identifier:
     _type: pubid:nist:handbook
     number: 150-9
@@ -3810,7 +3810,7 @@
     human: NIST HB 150-9
     urn: urn:nist:hb:150-9.supp
   style: v3
-- id: nist.handbook.12668
+- id: nist.handbook.12669
   identifier:
     _type: pubid:nist:handbook
     number: '150'
@@ -3826,7 +3826,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-2001
     style: v3
-- id: nist.handbook.12669
+- id: nist.handbook.12670
   identifier:
     _type: pubid:nist:handbook
     number: '150'
@@ -3842,7 +3842,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-2006
     style: v3
-- id: nist.handbook.12670
+- id: nist.handbook.12671
   identifier:
     _type: pubid:nist:handbook
     number: '150'
@@ -3858,7 +3858,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-2016
     style: v3
-- id: nist.handbook.12671
+- id: nist.handbook.12672
   identifier:
     _type: pubid:nist:handbook
     number: '150'
@@ -3874,7 +3874,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 150-2020
     style: v3
-- id: nist.handbook.12672
+- id: nist.handbook.12673
   identifier:
     _type: pubid:nist:handbook
     number: '152'
@@ -3884,7 +3884,7 @@
     human: NIST HB 152
     urn: urn:nist:hb:152.supp
   style: v3
-- id: nist.handbook.12673
+- id: nist.handbook.12674
   identifier:
     _type: pubid:nist:handbook
     number: '153'
@@ -3900,7 +3900,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 153-2007
     style: v3
-- id: nist.handbook.12674
+- id: nist.handbook.12675
   identifier:
     _type: pubid:nist:handbook
     number: '153'
@@ -3916,7 +3916,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 153-2009
     style: v3
-- id: nist.handbook.12675
+- id: nist.handbook.12676
   identifier:
     _type: pubid:nist:handbook
     number: '155'
@@ -3932,7 +3932,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 155-2017
     style: v3
-- id: nist.handbook.12676
+- id: nist.handbook.12677
   identifier:
     _type: pubid:nist:handbook
     number: '156'
@@ -3942,7 +3942,7 @@
     human: NIST HB 156
     urn: urn:nist:hb:156.supp
   style: v3
-- id: nist.handbook.12677
+- id: nist.handbook.12678
   identifier:
     _type: pubid:nist:handbook
     number: '157'
@@ -3952,7 +3952,7 @@
     human: NIST HB 157
     urn: urn:nist:hb:157.supp
   style: v3
-- id: nist.handbook.12678
+- id: nist.handbook.12679
   identifier:
     _type: pubid:nist:handbook
     number: '158'
@@ -3962,7 +3962,7 @@
     human: NIST HB 158
     urn: urn:nist:hb:158.supp
   style: v3
-- id: nist.handbook.12679
+- id: nist.handbook.12680
   identifier:
     _type: pubid:nist:handbook
     number: '159'
@@ -3972,7 +3972,7 @@
     human: NIST HB 159
     urn: urn:nist:hb:159.supp
   style: v3
-- id: nist.handbook.12680
+- id: nist.handbook.12681
   identifier:
     _type: pubid:nist:handbook
     number: '159'
@@ -3988,7 +3988,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 159-2017
     style: v3
-- id: nist.handbook.12681
+- id: nist.handbook.12682
   identifier:
     _type: pubid:nist:handbook
     number: '160'
@@ -3998,7 +3998,7 @@
     human: NIST HB 160
     urn: urn:nist:hb:160.supp
   style: v3
-- id: nist.handbook.12682
+- id: nist.handbook.12683
   identifier:
     _type: pubid:nist:handbook
     number: '161'
@@ -4008,7 +4008,7 @@
     human: NIST HB 161
     urn: urn:nist:hb:161.supp
   style: v3
-- id: nist.handbook.12683
+- id: nist.handbook.12684
   identifier:
     _type: pubid:nist:handbook
     number: '162'
@@ -4018,7 +4018,7 @@
     human: NIST HB 162
     urn: urn:nist:hb:162.supp
   style: v3
-- id: nist.handbook.12684
+- id: nist.handbook.12685
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4034,7 +4034,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-1989
     style: v3
-- id: nist.handbook.12685
+- id: nist.handbook.12686
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4050,7 +4050,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-1990
     style: v3
-- id: nist.handbook.12686
+- id: nist.handbook.12687
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4066,7 +4066,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-1991
     style: v3
-- id: nist.handbook.12687
+- id: nist.handbook.12688
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4082,7 +4082,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-1992
     style: v3
-- id: nist.handbook.12688
+- id: nist.handbook.12689
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4098,7 +4098,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-1993
     style: v3
-- id: nist.handbook.12689
+- id: nist.handbook.12690
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4114,7 +4114,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-1994
     style: v3
-- id: nist.handbook.12690
+- id: nist.handbook.12691
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4130,7 +4130,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-1995
     style: v3
-- id: nist.handbook.12691
+- id: nist.handbook.12692
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4146,7 +4146,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-1996
     style: v3
-- id: nist.handbook.12692
+- id: nist.handbook.12693
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4162,7 +4162,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-1997
     style: v3
-- id: nist.handbook.12693
+- id: nist.handbook.12694
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4178,7 +4178,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-1998
     style: v3
-- id: nist.handbook.12694
+- id: nist.handbook.12695
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4194,7 +4194,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-1999
     style: v3
-- id: nist.handbook.12695
+- id: nist.handbook.12696
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4210,7 +4210,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2000
     style: v3
-- id: nist.handbook.12696
+- id: nist.handbook.12697
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4226,7 +4226,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2001
     style: v3
-- id: nist.handbook.12697
+- id: nist.handbook.12698
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4242,7 +4242,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2002
     style: v3
-- id: nist.handbook.12698
+- id: nist.handbook.12699
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4258,7 +4258,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2003
     style: v3
-- id: nist.handbook.12699
+- id: nist.handbook.12700
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4274,7 +4274,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2004
     style: v3
-- id: nist.handbook.12700
+- id: nist.handbook.12701
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4290,7 +4290,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2005
     style: v3
-- id: nist.handbook.12701
+- id: nist.handbook.12702
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4306,7 +4306,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2006
     style: v3
-- id: nist.handbook.12702
+- id: nist.handbook.12703
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4322,7 +4322,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2007
     style: v3
-- id: nist.handbook.12703
+- id: nist.handbook.12704
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4338,7 +4338,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2008
     style: v3
-- id: nist.handbook.12704
+- id: nist.handbook.12705
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4354,7 +4354,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2009
     style: v3
-- id: nist.handbook.12705
+- id: nist.handbook.12706
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4370,7 +4370,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2010
     style: v3
-- id: nist.handbook.12706
+- id: nist.handbook.12707
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4386,7 +4386,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2012
     style: v3
-- id: nist.handbook.12707
+- id: nist.handbook.12708
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4402,7 +4402,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2015
     style: v3
-- id: nist.handbook.12708
+- id: nist.handbook.12709
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4418,7 +4418,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2016
     style: v3
-- id: nist.handbook.12709
+- id: nist.handbook.12710
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4434,7 +4434,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2017
     style: v3
-- id: nist.handbook.12710
+- id: nist.handbook.12711
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4450,7 +4450,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2018
     style: v3
-- id: nist.handbook.12711
+- id: nist.handbook.12712
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4466,7 +4466,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2019
     style: v3
-- id: nist.handbook.12712
+- id: nist.handbook.12713
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4482,7 +4482,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2020
     style: v3
-- id: nist.handbook.12713
+- id: nist.handbook.12714
   identifier:
     _type: pubid:nist:handbook
     number: '44'
@@ -4498,7 +4498,7 @@
   non_normalized_aliases:
   - spelling: NIST HB 44-2022
     style: v3
-- id: nist.handbook.19801
+- id: nist.handbook.19802
   identifier:
     _type: pubid:nist:handbook
     number: 105-1
@@ -4515,7 +4515,7 @@
   non_normalized_aliases:
   - spelling: NIST.hb.150-1-2017
     style: v3
-- id: nist.handbook.19802
+- id: nist.handbook.19803
   identifier:
     _type: pubid:nist:handbook
     number: '130'
@@ -4538,7 +4538,7 @@
   non_normalized_aliases:
   - spelling: NIST.HB.130-2024-upd1
     style: v3
-- id: nist.handbook.19803
+- id: nist.handbook.19804
   identifier:
     _type: pubid:nist:handbook
     number: '135'
@@ -4558,7 +4558,7 @@
     human: NIST.HB.135e2022-upd1
     urn: urn:nist:hb:135.e2022./Upd1.supp
   style: v3
-- id: nist.handbook.19804
+- id: nist.handbook.19805
   identifier:
     _type: pubid:nist:handbook
     number: '44'

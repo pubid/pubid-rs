@@ -546,9 +546,9 @@ passes, nothing hidden:
 | -------------- | ----------: | ------: | -------------------: | -------: | ------: | ------: | -----------: |
 | doi            |           3 |       6 |                    4 |        6 |       3 |       3 |            3 |
 | doi_pfs        |           3 |       6 |                    4 |        6 |       3 |       3 |            3 |
-| cen_pfs        |         200 |     200 |                    9 |      200 |     200 |     200 |          200 |
+| cen_pfs        |         201 |     201 |                    9 |      201 |     201 |     201 |          201 |
 | calconnect_pfs |         189 |     189 |                    8 |      189 |     189 |     189 |          189 |
-| bsi_pfs        |         871 |     888 |                   49 |      888 |     871 |     871 |          871 |
+| bsi_pfs        |         873 |     890 |                   57 |      890 |     873 |     873 |          873 |
 | etsi_pfs       |      24,718 |  24,718 |                    0 |   24,718 |  24,718 |  24,718 |       24,718 |
 | isbn           |           3 |       5 |                    4 |        5 |       3 |       3 |            3 |
 | iana           |          30 |      30 |                    5 |       30 |      30 |      30 |           30 |
@@ -558,7 +558,7 @@ passes, nothing hidden:
 | ogc            |          88 |      88 |                    6 |       88 |      88 |      88 |           88 |
 | ietf           |       2,526 |   2,526 |                    0 |    2,526 |   2,526 |   2,526 |        2,526 |
 | w3c            |          29 |      29 |                    0 |       29 |      29 |      29 |           29 |
-| api            |         252 |     318 |                    4 |      318 |     252 |     252 |          252 |
+| api            |         252 |     318 |                    0 |      318 |     252 |     252 |          252 |
 | amca           |          42 |      55 |                    5 |       55 |      42 |      42 |           42 |
 | nesc           |          11 |      19 |                    0 |       19 |      11 |      11 |           11 |
 | ire            |           1 |       1 |                    0 |        1 |       1 |       1 |            1 |
@@ -569,7 +569,7 @@ passes, nothing hidden:
 | plateau        |         118 |     119 |                    0 |      119 |     118 |     118 |          118 |
 | evs            |          53 |      53 |                    0 |       53 |      53 |      53 |           53 |
 | ccsds          |         491 |     492 |                    0 |      492 |     491 |     488 |          491 |
-| cen_cenelec    |         200 |     209 |                    9 |      209 |     200 |     200 |          200 |
+| cen_cenelec    |         201 |     211 |                    9 |      211 |     201 |     201 |          201 |
 | jis            |      10,575 |  10,576 |                    0 |   10,576 |  10,575 |  10,575 |       10,575 |
 | etsi           |      24,718 |  24,718 |                    0 |   24,718 |  24,718 |  24,718 |       24,718 |
 | eu             |          15 |      35 |                    7 |       35 |      15 |      15 |           15 |
@@ -578,16 +578,16 @@ passes, nothing hidden:
 | iho            |         184 |     214 |                    4 |      214 |     184 |     184 |          184 |
 | iala           |         880 |     900 |                    6 |      900 |     880 |     718 |          880 |
 | nema           |           7 |       8 |                    0 |        8 |       7 |       7 |            7 |
-| iso            |       7,652 |   7,858 |                    3 |    7,858 |   7,652 |   7,652 |        7,652 |
-| ieee           |       9,358 |  16,366 |                   59 |   16,363 |   9,358 |   9,358 |        9,358 |
+| iso            |       7,669 |   7,886 |                    3 |    7,886 |   7,669 |   7,669 |        7,669 |
+| ieee           |       9,358 |  16,360 |                   59 |   16,360 |   9,358 |   9,358 |        9,358 |
 | itu            |       2,756 |   2,756 |                    0 |    2,756 |   2,756 |   2,756 |        2,756 |
-| nist           |      19,833 |  22,259 |                    0 |   22,259 |  19,833 |  19,833 |       19,833 |
-| bsi            |       1,644 |   1,746 |                   49 |    1,746 |   1,644 |   1,644 |        1,644 |
-| asme           |         961 |   1,201 |                    3 |    1,201 |     961 |     961 |          961 |
+| nist           |      19,834 |  22,260 |                    0 |   22,260 |  19,834 |  19,834 |       19,834 |
+| bsi            |       1,644 |   1,746 |                   57 |    1,746 |   1,644 |   1,644 |        1,644 |
+| asme           |         958 |   1,192 |                    0 |    1,192 |     958 |     958 |          958 |
 | jcgm           |          31 |      33 |                    0 |       33 |      31 |      31 |           31 |
 | omg            |          21 |      21 |                    5 |       21 |      21 |      21 |           21 |
-| sae            |          42 |      42 |                    3 |       42 |      42 |      42 |           42 |
-| astm           |         320 |     398 |                    4 |      398 |     320 |     320 |          320 |
+| sae            |          53 |      53 |                    3 |       53 |      53 |      53 |           53 |
+| astm           |         320 |     398 |                    0 |      398 |     320 |     320 |          320 |
 | tgpp           |          32 |      32 |                    0 |       32 |      32 |      32 |           32 |
 | idf            |          77 |     127 |                    9 |      127 |      77 |      77 |           77 |
 | csa            |         832 |     902 |                   80 |      902 |     832 |     231 |          832 |
@@ -602,7 +602,7 @@ passes, nothing hidden:
 | adobe          |           3 |       5 |                    0 |        5 |       3 |       3 |            3 |
 | ashrae         |       2,178 |   3,657 |                    0 |    3,657 |   2,178 |   2,178 |        2,178 |
 | oiml           |          90 |      94 |                    5 |       94 |      90 |      90 |           90 |
-| **all**        | **114,755** | 126,883 |                  408 |  126,880 | 114,755 | 113,953 |      114,755 |
+| **all**        | **114,785** | **126,913** |              **413** | **126,913** | **114,785** | **113,983** |  **114,785** |
 
 Counts: `parsed` covers the canonical humans plus every non-normalized
 alias spelling; `rejected` covers the `_negative.yaml` rows (plus the
@@ -621,13 +621,13 @@ zero mismatches against the pinned slice (the testsuite's own
 `_status.yaml` documents residual reference divergences the frozen
 corpus no longer shares), under its ceiling, so the run exits green.
 The `itu` slice carries no `_negative.yaml` and a clean ledger, so all
-2,756 of its rows gate. The `nist` slice is clean too (19,833 gated
+2,756 of its rows gate. The `nist` slice is clean too (19,834 gated
 cases, no `_negative.yaml`) so every one of its rows gates. The `bsi`
-slice is clean too — 1,644 gated cases plus 49 `_negative.yaml` rows
+slice is clean too — 1,644 gated cases plus 57 `_negative.yaml` rows
 rejected — so every one of its rows gates. The `asme`, `jcgm` and
-`astm` slices are clean and carry no `_negative.yaml` (961, 31 and 320
+`astm` slices are clean and carry no `_negative.yaml` (958, 31 and 320
 gated cases), so all of their rows gate; the `omg` slice is clean with 21
-gated cases plus 5 `_negative.yaml` rows; the `sae` slice is clean with 42
+gated cases plus 5 `_negative.yaml` rows; the `sae` slice is clean with 53
 gated cases plus 3 negatives; the `tgpp` slice is clean with 32 gated
 cases and no negatives; the `idf` slice is clean with 77 gated cases (127
 parses incl. its 50 aliases) plus 9 `_negative.yaml` rows; the `csa`
@@ -660,7 +660,7 @@ row's hash / human / URN byte-identical with the coded `doi` slice's — the
 twin is the compiled alias of the same scheme, so it parses through its
 own envelope and returns the coded `doi` identity.
 The `cen_pfs` slice is the second PFS-compiled twin (pubid#50): clean (0
-known mismatches), the 14 class fixtures (200 gated cases) plus 9
+known mismatches), the 14 class fixtures (201 gated cases) plus 9
 `_negative.yaml` rows; every row's hash / human / URN is byte-identical
 with a coded `cen_cenelec` row, so the twin builds the coded `cen_cenelec`
 identity (the flat `part`/`part_separator` bound map, the declared
@@ -676,8 +676,8 @@ human prints the calendar tail only when both month and day are present,
 the URN joins the date group with `-`) lives in
 `crates/pubid-core/src/calconnect_pfs.rs`.
 The `bsi_pfs` slice is the fourth PFS-compiled twin (pubid#50): clean (0
-known mismatches); the class fixtures (871 gated cases / 888 parses
-incl. its 17 aliases) plus 49 `_negative.yaml` rows. 870 of the 871 rows
+known mismatches); the class fixtures (873 gated cases / 890 parses
+incl. its 17 aliases) plus 57 `_negative.yaml` rows. 872 of the 873 rows
 are byte-identical with a coded `bsi` row; the one exception is the
 standalone `BS ISO 5593:1997/A1:2007` amendment (the coded flavor models
 that input as a consolidated edition, the compiled twin as a bare

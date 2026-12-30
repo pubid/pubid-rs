@@ -188,11 +188,21 @@ fn adoption_pattern(input: &str) -> bool {
         return false;
     }
     let main_part = input.split('(').next().unwrap_or("").trim();
-    let adoption_match = first_paren_group(input);
-    let Some(adoption_part) = adoption_match else {
+    let Some((start, end)) = first_paren_span(input) else {
         return false;
     };
+    let adoption_part = &input[start + 1..end - 1];
     if main_part.is_empty() {
+        return false;
+    }
+    // A corrigendum suffix riding after the parenthetical ("… (IEEE
+    // P802.3bb)/Cor. 1") is a corrigendum on a parenthetical-tagged base,
+    // not an adoption — the adoption split would drop the suffix
+    // (pubid#963). Let the :standard route read it; the cleaning pipeline
+    // re-spells the suffix before the paren.
+    static COR_AFTER: LazyLock<Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(?i)^\s*/Cor"));
+    if COR_AFTER.is_match(&input[end..]) {
         return false;
     }
     if non_adoption_keyword(adoption_part) {
@@ -206,10 +216,14 @@ fn adoption_pattern(input: &str) -> bool {
 
 /// The content of the first `(...)` group.
 fn first_paren_group(input: &str) -> Option<&str> {
-    static RE: LazyLock<Regex> = LazyLock::new(|| crate::regex_cache::cached_regex(r"\(([^)]+)\)"));
-    RE.captures(input)
-        .and_then(|captures| captures.get(1))
-        .map(|m| m.as_str())
+    let (start, end) = first_paren_span(input)?;
+    Some(&input[start + 1..end - 1])
+}
+
+/// The byte span of the first `(...)` group (the parentheses included).
+fn first_paren_span(input: &str) -> Option<(usize, usize)> {
+    static RE: LazyLock<Regex> = LazyLock::new(|| crate::regex_cache::cached_regex(r"\([^)]+\)"));
+    RE.find(input).map(|m| (m.start(), m.end()))
 }
 
 fn dual_reaffirmed_res() -> &'static [Regex; 2] {
@@ -670,6 +684,16 @@ fn normalize_revision_notation(input: &str) -> String {
             None => whole.to_string(),
         }
     });
+    // The corrigendum suffix rides after the base's parenthetical in the
+    // rendered face ("IEEE Unapproved P802.3-2008/D2.0-2009-07
+    // (IEEE P802.3bb)/Cor. 1"): the grammar reads a parenthetical as the
+    // base's parenthetical_content only after the corrigendum clause, so
+    // re-spell the suffix before it — the shape the raw spelling's
+    // UpdateCodes rewrite already produces (pubid#963).
+    static COR_PARENTHETICAL_TAIL: LazyLock<Regex> = LazyLock::new(|| {
+        crate::regex_cache::cached_regex(r"\s*(\([^()]+\))\s*(/Cor(?:rigendum|\.)?\s*\d[^()]*)$")
+    });
+    cleaned = replace_all(&cleaned, &COR_PARENTHETICAL_TAIL, "$2 $1");
     cleaned
 }
 

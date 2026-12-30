@@ -249,6 +249,65 @@ pub struct SaeIdentifier {
 /// the null-valued members dropped, a top-level capture array folded.
 type Tree = Map<String, Value>;
 
+/// The spellings the baked 0.3.0 grammar cannot read, rewritten to the
+/// canonical spelling it does (`lib/pubid/sae/identifiers/base.rb`
+/// `self.preparse`, pubid#941). Every one is the same document printed
+/// another way, so the identity is unchanged and the canonical spelling
+/// is what `to_s` renders:
+///
+/// - The joint ANSI Z26.1 spelling of the J3097 glazing standard: SAE's
+///   own product code is `SAEJ3097/ANSIZ26.1_202604`, where the code's
+///   canonical form is J3097Z26_202604.
+/// - The numeric series: `SAE1007A` (the MOBILUS product code) and the
+///   storefront's `SAE 1007A:2024` print the number with no family
+///   token; the canonical spelling carries the "SAE" family token.
+/// - The welded publisher mark of the BSI storefront's alternate
+///   designators (`SAEJ1349_202511:2025`, `SAEAS 1007M:2022`,
+///   `SAEAMS C27725E:2025`): the grammar requires the space after the
+///   SAE mark.
+/// - The AS Amendment Record tail `AS12810AR-6`: the grammar's capture
+///   order (number, dash, tail) cannot print a dash after a tail, so
+///   the two segments are swapped (`AS12810-6AR`) and the builder puts
+///   them back in printed order.
+fn preparse(input: &str) -> String {
+    use std::sync::LazyLock;
+    static JOINT_J3097_ANSI: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^SAE ?J3097/ANSIZ26\.1"));
+    static AMENDMENT_RECORD: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^(SAE )AS ?(\d+)AR-(\d+)([_:]|$)"));
+    let string = JOINT_J3097_ANSI.replace(input, "SAE J3097Z26");
+    let string = glued_numeric(&string);
+    let string = glued_mark(&string);
+    AMENDMENT_RECORD
+        .replace(&string, "${1}AS${2}-${3}AR${4}")
+        .into_owned()
+}
+
+/// `\ASAE ?(?=\d)` → `SAE SAE` (the lookahead written out).
+fn glued_numeric(input: &str) -> String {
+    let Some(rest) = input.strip_prefix("SAE") else {
+        return input.to_string();
+    };
+    let after = rest.strip_prefix(' ').unwrap_or(rest);
+    if after.starts_with(|c: char| c.is_ascii_digit()) {
+        format!("SAE SAE{after}")
+    } else {
+        input.to_string()
+    }
+}
+
+/// `\ASAE(?=[A-Z])` → `SAE ` (the lookahead written out).
+fn glued_mark(input: &str) -> String {
+    let Some(rest) = input.strip_prefix("SAE") else {
+        return input.to_string();
+    };
+    if rest.starts_with(|c: char| c.is_ascii_uppercase()) {
+        format!("SAE {rest}")
+    } else {
+        input.to_string()
+    }
+}
+
 impl SaeIdentifier {
     /// The artifact entry the grammar exposes.
     pub const ENTRY: &'static str = "identifier";
@@ -256,7 +315,7 @@ impl SaeIdentifier {
     /// Parse an input through the vendored artifact.
     pub fn parse(input: &str) -> Result<Self> {
         let artifact = sae_artifact()?;
-        let bound = artifact.parse_and_bind(Self::ENTRY, input)?;
+        let bound = artifact.parse_and_bind(Self::ENTRY, &preparse(input))?;
         Self::build(&bound)
     }
 
@@ -348,8 +407,24 @@ impl SaeIdentifier {
             self.apply_folded_revision(tree, text("appendix_revision"), "appendix")?;
         }
 
-        // A dash number: a USCAR revision, elsewhere part of the number.
-        if let Some(dash) = text("dash") {
+        // An AS Amendment Record (`AS12810AR-6`, `AS12840AR-5`): the AR
+        // suffix prints before the dash number, where the grammar's
+        // capture order (number, dash, tail) cannot reach. The pre-parse
+        // hands it over as `AS12810-6AR`; put the printed order back —
+        // number `12810AR-6`, which the renderer prints verbatim, so the
+        // designation is its own fixed point and every record keeps its
+        // own index bucket (`Builder#amendment_record?`, pubid#941).
+        let dash = text("dash");
+        let tail = text("tail");
+        let amendment_record = abbr == "AS" && tail == Some("AR") && dash.is_some();
+        if amendment_record {
+            self.number.push_str(&format!(
+                "{}-{}",
+                tail.unwrap_or_default(),
+                dash.unwrap_or_default()
+            ));
+        } else if let Some(dash) = dash {
+            // A dash number: a USCAR revision, elsewhere part of the number.
             if DASH_REVISION.contains(&abbr) {
                 self.revision = Some(dash.to_string());
             } else {
@@ -360,25 +435,29 @@ impl SaeIdentifier {
         // A supplement keyed on its parent (`AS1339SUP1A`): a separate
         // document, so SUP<n> folds into `number` and keeps its own
         // bucket the way a lettered tail naming another document does.
-        if let Some(supplement) = text("supplement") {
-            self.number.push_str(&format!("SUP{supplement}"));
-            self.apply_folded_revision(tree, text("supplement_revision"), "supplement")?;
+        if !amendment_record {
+            if let Some(supplement) = text("supplement") {
+                self.number.push_str(&format!("SUP{supplement}"));
+                self.apply_folded_revision(tree, text("supplement_revision"), "supplement")?;
+            }
         }
 
         // The letter tail: a revision letter, or another document's name.
-        if let Some(tail) = text("tail") {
-            if !revision_letter(abbr, tail) {
-                self.number.push_str(tail);
-            } else if tree.contains_key("part") || self.revision.is_some() {
-                // A revision letter before a part (`AMS4121J/2`) or after
-                // a dash revision (`USCAR2-6A`) has no place in the model:
-                // storing it in `number` would split the index bucket and
-                // print a string that does not parse back.
-                return Err(refuse(format!(
-                    "a revision letter {tail} before a part or after a dash revision"
-                )));
-            } else {
-                self.revision = Some(tail.to_string());
+        if !amendment_record {
+            if let Some(tail) = tail {
+                if !revision_letter(abbr, tail) {
+                    self.number.push_str(tail);
+                } else if tree.contains_key("part") || self.revision.is_some() {
+                    // A revision letter before a part (`AMS4121J/2`) or after
+                    // a dash revision (`USCAR2-6A`) has no place in the model:
+                    // storing it in `number` would split the index bucket and
+                    // print a string that does not parse back.
+                    return Err(refuse(format!(
+                        "a revision letter {tail} before a part or after a dash revision"
+                    )));
+                } else {
+                    self.revision = Some(tail.to_string());
+                }
             }
         }
 
@@ -1048,7 +1127,6 @@ mod tests {
             "SAE J3016_2021",
             "SAE XYZ1",
             "SAE CPGM2016",
-            "SAE6857",
             "ISO 9001:2015",
         ] {
             assert!(
@@ -1083,5 +1161,65 @@ mod tests {
         assert_eq!(superseded.to_urn(), "urn:sae:as:7222B:1998");
         let rebuilt = SaeIdentifier::from_hash(&superseded.to_hash()).expect("from_hash");
         assert_eq!(rebuilt, superseded);
+    }
+
+    #[test]
+    fn the_as_amendment_record_keeps_the_printed_ar_dash_number_order() {
+        assert_eq!(super::preparse("SAE AS12810AR-6"), "SAE AS12810-6AR");
+        // `AS12810AR-6`: the AR suffix prints before the dash number; the
+        // pre-parse swaps the segments and the builder restores the printed
+        // order (pubid#941).
+        for (input, number, urn) in [
+            ("SAE AS12810AR-6", "12810AR-6", "urn:sae:as:12810AR-6"),
+            ("SAE AS12840AR-5", "12840AR-5", "urn:sae:as:12840AR-5"),
+        ] {
+            let id = parse(input);
+            assert_eq!(id.number, number, "{input}");
+            assert_eq!(id.revision, None, "{input}");
+            assert_eq!(id.type_.as_ref().map(|t| t.abbr.as_str()), Some("AS"));
+            assert_eq!(id.to_human(), input, "{input}");
+            assert_eq!(id.to_urn(), urn, "{input}");
+            let rebuilt = SaeIdentifier::from_hash(&id.to_hash()).expect("from_hash");
+            assert_eq!(rebuilt, id, "{input}");
+        }
+        // The AR tail only swaps on the AS family; another family keeps the
+        // ordinary tail/revision rules.
+        assert_eq!(parse("SAE AS12810-6").number, "12810-6");
+    }
+
+    #[test]
+    fn the_residual_glued_and_joint_spellings_normalize() {
+        // The numeric series without a family token, the joint ANSI Z26.1
+        // spelling and the welded publisher mark all fold to the canonical
+        // spelling the grammar reads (pubid#941).
+        for (input, human, urn) in [
+            ("SAE1007A", "SAE SAE1007A", "urn:sae:sae:1007A"),
+            (
+                "SAE 1007A:2024",
+                "SAE SAE1007A:2024",
+                "urn:sae:sae:1007A:2024",
+            ),
+            (
+                "SAEJ3097/ANSIZ26.1_202604",
+                "SAE J3097Z26_202604",
+                "urn:sae:j:3097Z26:202604",
+            ),
+            (
+                "SAEAS 1007M:2022",
+                "SAE AS1007M:2022",
+                "urn:sae:as:1007M:2022",
+            ),
+        ] {
+            let id = parse(input);
+            assert_eq!(id.to_human(), human, "{input}");
+            assert_eq!(id.to_urn(), urn, "{input}");
+        }
+        // The welded mark of the storefront's alternate designators is the
+        // spaced spelling it rewrites to.
+        assert_eq!(
+            parse("SAEJ1349_202511:2025"),
+            parse("SAE J1349_202511:2025")
+        );
+        assert_eq!(parse("SAEAMS C27725E:2025"), parse("SAE AMS C27725E:2025"));
     }
 }

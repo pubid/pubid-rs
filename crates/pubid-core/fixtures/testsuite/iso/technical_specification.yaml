@@ -1,5 +1,5 @@
 ---
-- id: iso.technical_specification.6281
+- id: iso.technical_specification.6300
   identifier:
     _type: pubid:iso:technical-specification
     number: '18759'
@@ -8,7 +8,7 @@
     human: ISO/DTS 18759
     urn: urn:iso:std:iso:ts:18759:stage-40.00
   style: v3
-- id: iso.technical_specification.6282
+- id: iso.technical_specification.6301
   identifier:
     _type: pubid:iso:technical-specification
     number: '21328'
@@ -18,7 +18,7 @@
     human: ISO/DTS 21328.4
     urn: urn:iso:std:iso:ts:21328:stage-40.00.v4
   style: v3
-- id: iso.technical_specification.6283
+- id: iso.technical_specification.6302
   identifier:
     _type: pubid:iso:technical-specification
     number: '21602'
@@ -27,7 +27,7 @@
     human: ISO/DTS 21602
     urn: urn:iso:std:iso:ts:21602:stage-40.00
   style: v3
-- id: iso.technical_specification.6284
+- id: iso.technical_specification.6303
   identifier:
     _type: pubid:iso:technical-specification
     number: '23885'
@@ -37,7 +37,7 @@
     human: ISO/DTS 23885.3
     urn: urn:iso:std:iso:ts:23885:stage-40.00.v3
   style: v3
-- id: iso.technical_specification.6285
+- id: iso.technical_specification.6304
   identifier:
     _type: pubid:iso:technical-specification
     number: '24064'
@@ -47,7 +47,7 @@
     human: ISO/DTS 24064.2
     urn: urn:iso:std:iso:ts:24064:stage-40.00.v2
   style: v3
-- id: iso.technical_specification.6286
+- id: iso.technical_specification.6305
   identifier:
     _type: pubid:iso:technical-specification
     number: '24420'
@@ -56,7 +56,7 @@
     human: ISO/DTS 24420
     urn: urn:iso:std:iso:ts:24420:stage-40.00
   style: v3
-- id: iso.technical_specification.6287
+- id: iso.technical_specification.6306
   identifier:
     _type: pubid:iso:technical-specification
     number: '24519'
@@ -66,7 +66,7 @@
     human: ISO/DTS 24519.2
     urn: urn:iso:std:iso:ts:24519:stage-40.00.v2
   style: v3
-- id: iso.technical_specification.6862
+- id: iso.technical_specification.6883
   identifier:
     _type: pubid:iso:technical-specification
     number: '25052'
@@ -79,7 +79,7 @@
     human: ISO/IEC DTS 25052-1.2
     urn: urn:iso:std:iso-iec:ts:25052:-1:stage-40.00.v2
   style: v3
-- id: iso.technical_specification.6863
+- id: iso.technical_specification.6884
   identifier:
     _type: pubid:iso:technical-specification
     number: '4213'
@@ -91,7 +91,7 @@
     human: ISO/IEC DTS 4213.2
     urn: urn:iso:std:iso-iec:ts:4213:stage-40.00.v2
   style: v3
-- id: iso.technical_specification.6864
+- id: iso.technical_specification.6885
   identifier:
     _type: pubid:iso:technical-specification
     number: '5723'
@@ -102,7 +102,7 @@
     human: ISO/IEC DTS 5723
     urn: urn:iso:std:iso-iec:ts:5723:stage-40.00
   style: v3
-- id: iso.technical_specification.6897
+- id: iso.technical_specification.6921
   identifier:
     _type: pubid:iso:technical-specification
     number: '19583'
@@ -114,7 +114,7 @@
     human: ISO/IEC PDTS 19583-24
     urn: urn:iso:std:iso-iec:ts:19583:-24:stage-30.00
   style: v3
-- id: iso.technical_specification.6898
+- id: iso.technical_specification.6922
   identifier:
     _type: pubid:iso:technical-specification
     number: '27008'
@@ -125,7 +125,7 @@
     human: ISO/IEC PDTS 27008
     urn: urn:iso:std:iso-iec:ts:27008:stage-30.00
   style: v3
-- id: iso.technical_specification.6899
+- id: iso.technical_specification.6923
   identifier:
     _type: pubid:iso:technical-specification
     number: '27035'
@@ -137,7 +137,7 @@
     human: ISO/IEC PDTS 27035-3
     urn: urn:iso:std:iso-iec:ts:27035:-3:stage-30.00
   style: v3
-- id: iso.technical_specification.6982
+- id: iso.technical_specification.7006
   identifier:
     _type: pubid:iso:technical-specification
     number: '17021'
@@ -148,7 +148,7 @@
     human: ISO/IEC TS 17021-10
     urn: urn:iso:std:iso-iec:ts:17021:-10
   style: v3
-- id: iso.technical_specification.6983
+- id: iso.technical_specification.7007
   identifier:
     _type: pubid:iso:technical-specification
     number: '17021'
@@ -159,7 +159,7 @@
     human: ISO/IEC TS 17021-11
     urn: urn:iso:std:iso-iec:ts:17021:-11
   style: v3
-- id: iso.technical_specification.6984
+- id: iso.technical_specification.7008
   identifier:
     _type: pubid:iso:technical-specification
     number: '17021'
@@ -173,7 +173,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/TS 17021-2
     style: v3
-- id: iso.technical_specification.6985
+- id: iso.technical_specification.7009
   identifier:
     _type: pubid:iso:technical-specification
     number: '17021'
@@ -185,7 +185,7 @@
     human: ISO/IEC TS 17021-2:2012
     urn: urn:iso:std:iso-iec:ts:17021:-2
   style: v3
-- id: iso.technical_specification.6986
+- id: iso.technical_specification.7010
   identifier:
     _type: pubid:iso:technical-specification
     number: '17021'
@@ -199,7 +199,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/TS 17021-3
     style: v3
-- id: iso.technical_specification.6987
+- id: iso.technical_specification.7011
   identifier:
     _type: pubid:iso:technical-specification
     number: '17021'
@@ -210,7 +210,7 @@
     human: ISO/IEC TS 17021-4
     urn: urn:iso:std:iso-iec:ts:17021:-4
   style: v3
-- id: iso.technical_specification.6988
+- id: iso.technical_specification.7012
   identifier:
     _type: pubid:iso:technical-specification
     number: '17021'
@@ -222,7 +222,7 @@
     human: ISO/IEC TS 17021-5:2014
     urn: urn:iso:std:iso-iec:ts:17021:-5
   style: v3
-- id: iso.technical_specification.6989
+- id: iso.technical_specification.7013
   identifier:
     _type: pubid:iso:technical-specification
     number: '17021'
@@ -233,7 +233,7 @@
     human: ISO/IEC TS 17021-6
     urn: urn:iso:std:iso-iec:ts:17021:-6
   style: v3
-- id: iso.technical_specification.6990
+- id: iso.technical_specification.7014
   identifier:
     _type: pubid:iso:technical-specification
     number: '17021'
@@ -244,7 +244,7 @@
     human: ISO/IEC TS 17021-7
     urn: urn:iso:std:iso-iec:ts:17021:-7
   style: v3
-- id: iso.technical_specification.6991
+- id: iso.technical_specification.7015
   identifier:
     _type: pubid:iso:technical-specification
     number: '17021'
@@ -255,7 +255,7 @@
     human: ISO/IEC TS 17021-9
     urn: urn:iso:std:iso-iec:ts:17021:-9
   style: v3
-- id: iso.technical_specification.6992
+- id: iso.technical_specification.7016
   identifier:
     _type: pubid:iso:technical-specification
     number: '17961'
@@ -266,7 +266,7 @@
     human: ISO/IEC TS 17961:2013
     urn: urn:iso:std:iso-iec:ts:17961
   style: v3
-- id: iso.technical_specification.6993
+- id: iso.technical_specification.7017
   identifier:
     _type: pubid:iso:technical-specification
     number: '18661'
@@ -277,7 +277,7 @@
     human: ISO/IEC TS 18661-1
     urn: urn:iso:std:iso-iec:ts:18661:-1
   style: v3
-- id: iso.technical_specification.6994
+- id: iso.technical_specification.7018
   identifier:
     _type: pubid:iso:technical-specification
     number: '18661'
@@ -288,7 +288,7 @@
     human: ISO/IEC TS 18661-3
     urn: urn:iso:std:iso-iec:ts:18661:-3
   style: v3
-- id: iso.technical_specification.6995
+- id: iso.technical_specification.7019
   identifier:
     _type: pubid:iso:technical-specification
     number: '18661'
@@ -299,7 +299,7 @@
     human: ISO/IEC TS 18661-4
     urn: urn:iso:std:iso-iec:ts:18661:-4
   style: v3
-- id: iso.technical_specification.6996
+- id: iso.technical_specification.7020
   identifier:
     _type: pubid:iso:technical-specification
     number: '18661'
@@ -310,7 +310,7 @@
     human: ISO/IEC TS 18661-5
     urn: urn:iso:std:iso-iec:ts:18661:-5
   style: v3
-- id: iso.technical_specification.6997
+- id: iso.technical_specification.7021
   identifier:
     _type: pubid:iso:technical-specification
     number: '19795'
@@ -324,7 +324,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/TS 19795-9
     style: v3
-- id: iso.technical_specification.6998
+- id: iso.technical_specification.7022
   identifier:
     _type: pubid:iso:technical-specification
     number: '20540'
@@ -335,7 +335,7 @@
     human: ISO/IEC TS 20540:2018
     urn: urn:iso:std:iso-iec:ts:20540
   style: v3
-- id: iso.technical_specification.6999
+- id: iso.technical_specification.7023
   identifier:
     _type: pubid:iso:technical-specification
     number: '22424'
@@ -346,7 +346,7 @@
     human: ISO/IEC TS 22424-2
     urn: urn:iso:std:iso-iec:ts:22424:-2
   style: v3
-- id: iso.technical_specification.7000
+- id: iso.technical_specification.7024
   identifier:
     _type: pubid:iso:technical-specification
     number: '24192'
@@ -360,7 +360,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/TS 24192-1
     style: v3
-- id: iso.technical_specification.7001
+- id: iso.technical_specification.7025
   identifier:
     _type: pubid:iso:technical-specification
     number: '24192'
@@ -374,7 +374,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/TS 24192-2
     style: v3
-- id: iso.technical_specification.7002
+- id: iso.technical_specification.7026
   identifier:
     _type: pubid:iso:technical-specification
     number: '24748'
@@ -385,7 +385,7 @@
     human: ISO/IEC TS 24748-6
     urn: urn:iso:std:iso-iec:ts:24748:-6
   style: v3
-- id: iso.technical_specification.7003
+- id: iso.technical_specification.7027
   identifier:
     _type: pubid:iso:technical-specification
     number: '25011'
@@ -396,7 +396,7 @@
     human: ISO/IEC TS 25011:2017
     urn: urn:iso:std:iso-iec:ts:25011
   style: v3
-- id: iso.technical_specification.7004
+- id: iso.technical_specification.7028
   identifier:
     _type: pubid:iso:technical-specification
     number: '29112'
@@ -407,7 +407,7 @@
     human: ISO/IEC TS 29112:2012
     urn: urn:iso:std:iso-iec:ts:29112
   style: v3
-- id: iso.technical_specification.7005
+- id: iso.technical_specification.7029
   identifier:
     _type: pubid:iso:technical-specification
     number: '29125'
@@ -418,7 +418,7 @@
     human: ISO/IEC TS 29125:2017
     urn: urn:iso:std:iso-iec:ts:29125
   style: v3
-- id: iso.technical_specification.7006
+- id: iso.technical_specification.7030
   identifier:
     _type: pubid:iso:technical-specification
     number: '30103'
@@ -429,7 +429,7 @@
     human: ISO/IEC TS 30103:2015
     urn: urn:iso:std:iso-iec:ts:30103
   style: v3
-- id: iso.technical_specification.7007
+- id: iso.technical_specification.7031
   identifier:
     _type: pubid:iso:technical-specification
     number: '30104'
@@ -440,7 +440,7 @@
     human: ISO/IEC TS 30104:2015
     urn: urn:iso:std:iso-iec:ts:30104
   style: v3
-- id: iso.technical_specification.7016
+- id: iso.technical_specification.7040
   identifier:
     _type: pubid:iso:technical-specification
     number: '25025'
@@ -451,7 +451,7 @@
     human: ISO/IEC WD TS 25025
     urn: urn:iso:std:iso-iec:ts:25025:stage-20.20
   style: v3
-- id: iso.technical_specification.7090
+- id: iso.technical_specification.7114
   identifier:
     _type: pubid:iso:technical-specification
     number: '20594'
@@ -461,7 +461,7 @@
     human: ISO/NP TS 20594-1
     urn: urn:iso:std:iso:ts:20594:-1:stage-10.00
   style: v3
-- id: iso.technical_specification.7091
+- id: iso.technical_specification.7115
   identifier:
     _type: pubid:iso:technical-specification
     number: '20597'
@@ -471,7 +471,7 @@
     human: ISO/NP TS 20597-1
     urn: urn:iso:std:iso:ts:20597:-1:stage-10.00
   style: v3
-- id: iso.technical_specification.7092
+- id: iso.technical_specification.7116
   identifier:
     _type: pubid:iso:technical-specification
     number: '20598'
@@ -481,7 +481,7 @@
     human: ISO/NP TS 20598-1
     urn: urn:iso:std:iso:ts:20598:-1:stage-10.00
   style: v3
-- id: iso.technical_specification.7168
+- id: iso.technical_specification.7192
   identifier:
     _type: pubid:iso:technical-specification
     number: '6304'
@@ -490,7 +490,7 @@
     human: ISO/PRF TS 6304
     urn: urn:iso:std:iso:ts:6304:stage-50.00
   style: v3
-- id: iso.technical_specification.7387
+- id: iso.technical_specification.7411
   identifier:
     _type: pubid:iso:technical-specification
     number: '10303'
@@ -499,7 +499,7 @@
     human: ISO/TS 10303-1634
     urn: urn:iso:std:iso:ts:10303:-1634
   style: v3
-- id: iso.technical_specification.7388
+- id: iso.technical_specification.7412
   identifier:
     _type: pubid:iso:technical-specification
     number: '10303'
@@ -509,7 +509,7 @@
     human: ISO/TS 10303-1634:2014
     urn: urn:iso:std:iso:ts:10303:-1634
   style: v3
-- id: iso.technical_specification.7389
+- id: iso.technical_specification.7413
   identifier:
     _type: pubid:iso:technical-specification
     number: '10303'
@@ -518,7 +518,7 @@
     human: ISO/TS 10303-1690
     urn: urn:iso:std:iso:ts:10303:-1690
   style: v3
-- id: iso.technical_specification.7390
+- id: iso.technical_specification.7414
   identifier:
     _type: pubid:iso:technical-specification
     number: '10303'
@@ -528,7 +528,7 @@
     human: ISO/TS 10303-1690:2014
     urn: urn:iso:std:iso:ts:10303:-1690
   style: v3
-- id: iso.technical_specification.7391
+- id: iso.technical_specification.7415
   identifier:
     _type: pubid:iso:technical-specification
     number: '10303'
@@ -537,7 +537,7 @@
     human: ISO/TS 10303-1751
     urn: urn:iso:std:iso:ts:10303:-1751
   style: v3
-- id: iso.technical_specification.7392
+- id: iso.technical_specification.7416
   identifier:
     _type: pubid:iso:technical-specification
     number: '10303'
@@ -550,7 +550,7 @@
   non_normalized_aliases:
   - spelling: ISO/TS 10303- 1751:2014
     style: v3
-- id: iso.technical_specification.7393
+- id: iso.technical_specification.7417
   identifier:
     _type: pubid:iso:technical-specification
     number: '10303'
@@ -559,7 +559,7 @@
     human: ISO/TS 10303-1804
     urn: urn:iso:std:iso:ts:10303:-1804
   style: v3
-- id: iso.technical_specification.7394
+- id: iso.technical_specification.7418
   identifier:
     _type: pubid:iso:technical-specification
     number: '10303'
@@ -568,7 +568,7 @@
     human: ISO/TS 10303-1846
     urn: urn:iso:std:iso:ts:10303:-1846
   style: v3
-- id: iso.technical_specification.7395
+- id: iso.technical_specification.7419
   identifier:
     _type: pubid:iso:technical-specification
     number: '10303'
@@ -577,7 +577,7 @@
     human: ISO/TS 10303-304
     urn: urn:iso:std:iso:ts:10303:-304
   style: v3
-- id: iso.technical_specification.7396
+- id: iso.technical_specification.7420
   identifier:
     _type: pubid:iso:technical-specification
     number: '10303'
@@ -587,7 +587,7 @@
     human: ISO/TS 10303-325:2004
     urn: urn:iso:std:iso:ts:10303:-325
   style: v3
-- id: iso.technical_specification.7397
+- id: iso.technical_specification.7421
   identifier:
     _type: pubid:iso:technical-specification
     number: '10832'
@@ -596,7 +596,7 @@
     human: ISO/TS 10832:2009
     urn: urn:iso:std:iso:ts:10832
   style: v3
-- id: iso.technical_specification.7398
+- id: iso.technical_specification.7422
   identifier:
     _type: pubid:iso:technical-specification
     number: '10993'
@@ -605,7 +605,7 @@
     human: ISO/TS 10993-20
     urn: urn:iso:std:iso:ts:10993:-20
   style: v3
-- id: iso.technical_specification.7399
+- id: iso.technical_specification.7423
   identifier:
     _type: pubid:iso:technical-specification
     number: '10993'
@@ -615,7 +615,7 @@
     human: ISO/TS 10993-20:2006
     urn: urn:iso:std:iso:ts:10993:-20
   style: v3
-- id: iso.technical_specification.7400
+- id: iso.technical_specification.7424
   identifier:
     _type: pubid:iso:technical-specification
     number: '11080'
@@ -624,7 +624,7 @@
     human: ISO/TS 11080:2009
     urn: urn:iso:std:iso:ts:11080
   style: v3
-- id: iso.technical_specification.7401
+- id: iso.technical_specification.7425
   identifier:
     _type: pubid:iso:technical-specification
     number: '11133'
@@ -634,7 +634,7 @@
     human: ISO/TS 11133-1:2000
     urn: urn:iso:std:iso:ts:11133:-1
   style: v3
-- id: iso.technical_specification.7402
+- id: iso.technical_specification.7426
   identifier:
     _type: pubid:iso:technical-specification
     number: '11133'
@@ -644,7 +644,7 @@
     human: ISO/TS 11133-2:2003
     urn: urn:iso:std:iso:ts:11133:-2
   style: v3
-- id: iso.technical_specification.7403
+- id: iso.technical_specification.7427
   identifier:
     _type: pubid:iso:technical-specification
     number: '11155'
@@ -654,7 +654,7 @@
     human: ISO/TS 11155-1:2001
     urn: urn:iso:std:iso:ts:11155:-1
   style: v3
-- id: iso.technical_specification.7404
+- id: iso.technical_specification.7428
   identifier:
     _type: pubid:iso:technical-specification
     number: '11155'
@@ -664,7 +664,7 @@
     human: ISO/TS 11155-2:2002
     urn: urn:iso:std:iso:ts:11155:-2
   style: v3
-- id: iso.technical_specification.7405
+- id: iso.technical_specification.7429
   identifier:
     _type: pubid:iso:technical-specification
     number: '11405'
@@ -673,7 +673,7 @@
     human: ISO/TS 11405:2015
     urn: urn:iso:std:iso:ts:11405
   style: v3
-- id: iso.technical_specification.7406
+- id: iso.technical_specification.7430
   identifier:
     _type: pubid:iso:technical-specification
     number: '11633'
@@ -683,7 +683,7 @@
     human: ISO/TS 11633-1:2019
     urn: urn:iso:std:iso:ts:11633:-1
   style: v3
-- id: iso.technical_specification.7407
+- id: iso.technical_specification.7431
   identifier:
     _type: pubid:iso:technical-specification
     number: '11665'
@@ -693,7 +693,7 @@
     human: ISO/TS 11665-13:2017
     urn: urn:iso:std:iso:ts:11665:-13
   style: v3
-- id: iso.technical_specification.7408
+- id: iso.technical_specification.7432
   identifier:
     _type: pubid:iso:technical-specification
     number: '11774'
@@ -702,7 +702,7 @@
     human: ISO/TS 11774:2011
     urn: urn:iso:std:iso:ts:11774
   style: v3
-- id: iso.technical_specification.7409
+- id: iso.technical_specification.7433
   identifier:
     _type: pubid:iso:technical-specification
     number: '11999'
@@ -712,7 +712,7 @@
     human: ISO/TS 11999-2:2015
     urn: urn:iso:std:iso:ts:11999:-2
   style: v3
-- id: iso.technical_specification.7410
+- id: iso.technical_specification.7434
   identifier:
     _type: pubid:iso:technical-specification
     number: '12103'
@@ -721,7 +721,7 @@
     human: ISO/TS 12103-3
     urn: urn:iso:std:iso:ts:12103:-3
   style: v3
-- id: iso.technical_specification.7411
+- id: iso.technical_specification.7435
   identifier:
     _type: pubid:iso:technical-specification
     number: '12512'
@@ -730,7 +730,7 @@
     human: ISO/TS 12512:2017
     urn: urn:iso:std:iso:ts:12512
   style: v3
-- id: iso.technical_specification.7412
+- id: iso.technical_specification.7436
   identifier:
     _type: pubid:iso:technical-specification
     number: '12913'
@@ -740,7 +740,7 @@
     human: ISO/TS 12913-2:2018
     urn: urn:iso:std:iso:ts:12913:-2
   style: v3
-- id: iso.technical_specification.7413
+- id: iso.technical_specification.7437
   identifier:
     _type: pubid:iso:technical-specification
     number: '13140'
@@ -750,7 +750,7 @@
     human: ISO/TS 13140-2:2012
     urn: urn:iso:std:iso:ts:13140:-2
   style: v3
-- id: iso.technical_specification.7414
+- id: iso.technical_specification.7438
   identifier:
     _type: pubid:iso:technical-specification
     number: '13143'
@@ -760,7 +760,7 @@
     human: ISO/TS 13143-1:2011
     urn: urn:iso:std:iso:ts:13143:-1
   style: v3
-- id: iso.technical_specification.7415
+- id: iso.technical_specification.7439
   identifier:
     _type: pubid:iso:technical-specification
     number: '13143'
@@ -770,7 +770,7 @@
     human: ISO/TS 13143-2:2011
     urn: urn:iso:std:iso:ts:13143:-2
   style: v3
-- id: iso.technical_specification.7416
+- id: iso.technical_specification.7440
   identifier:
     _type: pubid:iso:technical-specification
     number: '13471'
@@ -780,7 +780,7 @@
     human: ISO/TS 13471-1:2017
     urn: urn:iso:std:iso:ts:13471:-1
   style: v3
-- id: iso.technical_specification.7417
+- id: iso.technical_specification.7441
   identifier:
     _type: pubid:iso:technical-specification
     number: '13498'
@@ -789,7 +789,7 @@
     human: ISO/TS 13498:2011
     urn: urn:iso:std:iso:ts:13498
   style: v3
-- id: iso.technical_specification.7418
+- id: iso.technical_specification.7442
   identifier:
     _type: pubid:iso:technical-specification
     number: '13499'
@@ -798,7 +798,7 @@
     human: ISO/TS 13499:2014
     urn: urn:iso:std:iso:ts:13499
   style: v3
-- id: iso.technical_specification.7419
+- id: iso.technical_specification.7443
   identifier:
     _type: pubid:iso:technical-specification
     number: '13499'
@@ -807,7 +807,7 @@
     human: ISO/TS 13499:2019
     urn: urn:iso:std:iso:ts:13499
   style: v3
-- id: iso.technical_specification.7420
+- id: iso.technical_specification.7444
   identifier:
     _type: pubid:iso:technical-specification
     number: '14067'
@@ -816,7 +816,7 @@
     human: ISO/TS 14067:2014
     urn: urn:iso:std:iso:ts:14067
   style: v3
-- id: iso.technical_specification.7421
+- id: iso.technical_specification.7445
   identifier:
     _type: pubid:iso:technical-specification
     number: '14071'
@@ -825,7 +825,7 @@
     human: ISO/TS 14071:2014
     urn: urn:iso:std:iso:ts:14071
   style: v3
-- id: iso.technical_specification.7422
+- id: iso.technical_specification.7446
   identifier:
     _type: pubid:iso:technical-specification
     number: '14071'
@@ -834,7 +834,7 @@
     human: ISO/TS 14071:2016
     urn: urn:iso:std:iso:ts:14071
   style: v3
-- id: iso.technical_specification.7423
+- id: iso.technical_specification.7447
   identifier:
     _type: pubid:iso:technical-specification
     number: '14072'
@@ -843,7 +843,7 @@
     human: ISO/TS 14072:2014
     urn: urn:iso:std:iso:ts:14072
   style: v3
-- id: iso.technical_specification.7424
+- id: iso.technical_specification.7448
   identifier:
     _type: pubid:iso:technical-specification
     number: '14415'
@@ -852,7 +852,7 @@
     human: ISO/TS 14415:2005
     urn: urn:iso:std:iso:ts:14415
   style: v3
-- id: iso.technical_specification.7425
+- id: iso.technical_specification.7449
   identifier:
     _type: pubid:iso:technical-specification
     number: '14441'
@@ -861,7 +861,7 @@
     human: ISO/TS 14441:2013
     urn: urn:iso:std:iso:ts:14441
   style: v3
-- id: iso.technical_specification.7426
+- id: iso.technical_specification.7450
   identifier:
     _type: pubid:iso:technical-specification
     number: '14569'
@@ -871,7 +871,7 @@
     human: ISO/TS 14569-2:2001
     urn: urn:iso:std:iso:ts:14569:-2
   style: v3
-- id: iso.technical_specification.7427
+- id: iso.technical_specification.7451
   identifier:
     _type: pubid:iso:technical-specification
     number: '14907'
@@ -881,7 +881,7 @@
     human: ISO/TS 14907-1:2005
     urn: urn:iso:std:iso:ts:14907:-1
   style: v3
-- id: iso.technical_specification.7428
+- id: iso.technical_specification.7452
   identifier:
     _type: pubid:iso:technical-specification
     number: '14907'
@@ -891,7 +891,7 @@
     human: ISO/TS 14907-1:2010
     urn: urn:iso:std:iso:ts:14907:-1
   style: v3
-- id: iso.technical_specification.7429
+- id: iso.technical_specification.7453
   identifier:
     _type: pubid:iso:technical-specification
     number: '14907'
@@ -901,7 +901,7 @@
     human: ISO/TS 14907-1:2015
     urn: urn:iso:std:iso:ts:14907:-1
   style: v3
-- id: iso.technical_specification.7430
+- id: iso.technical_specification.7454
   identifier:
     _type: pubid:iso:technical-specification
     number: '14907'
@@ -910,7 +910,7 @@
     human: ISO/TS 14907-2
     urn: urn:iso:std:iso:ts:14907:-2
   style: v3
-- id: iso.technical_specification.7431
+- id: iso.technical_specification.7455
   identifier:
     _type: pubid:iso:technical-specification
     number: '14907'
@@ -920,7 +920,7 @@
     human: ISO/TS 14907-2:2006
     urn: urn:iso:std:iso:ts:14907:-2
   style: v3
-- id: iso.technical_specification.7432
+- id: iso.technical_specification.7456
   identifier:
     _type: pubid:iso:technical-specification
     number: '14907'
@@ -930,7 +930,7 @@
     human: ISO/TS 14907-2:2016
     urn: urn:iso:std:iso:ts:14907:-2
   style: v3
-- id: iso.technical_specification.7433
+- id: iso.technical_specification.7457
   identifier:
     _type: pubid:iso:technical-specification
     number: '14934'
@@ -940,7 +940,7 @@
     human: ISO/TS 14934-1:2002
     urn: urn:iso:std:iso:ts:14934:-1
   style: v3
-- id: iso.technical_specification.7434
+- id: iso.technical_specification.7458
   identifier:
     _type: pubid:iso:technical-specification
     number: '14934'
@@ -950,7 +950,7 @@
     human: ISO/TS 14934-4:2007
     urn: urn:iso:std:iso:ts:14934:-4
   style: v3
-- id: iso.technical_specification.7435
+- id: iso.technical_specification.7459
   identifier:
     _type: pubid:iso:technical-specification
     number: '15029'
@@ -960,7 +960,7 @@
     human: ISO/TS 15029-2:2012
     urn: urn:iso:std:iso:ts:15029:-2
   style: v3
-- id: iso.technical_specification.7436
+- id: iso.technical_specification.7460
   identifier:
     _type: pubid:iso:technical-specification
     number: '15311'
@@ -969,7 +969,7 @@
     human: ISO/TS 15311-1
     urn: urn:iso:std:iso:ts:15311:-1
   style: v3
-- id: iso.technical_specification.7437
+- id: iso.technical_specification.7461
   identifier:
     _type: pubid:iso:technical-specification
     number: '15311'
@@ -979,7 +979,7 @@
     human: ISO/TS 15311-1:2016
     urn: urn:iso:std:iso:ts:15311:-1
   style: v3
-- id: iso.technical_specification.7438
+- id: iso.technical_specification.7462
   identifier:
     _type: pubid:iso:technical-specification
     number: '15311'
@@ -989,7 +989,7 @@
     human: ISO/TS 15311-1:2019
     urn: urn:iso:std:iso:ts:15311:-1
   style: v3
-- id: iso.technical_specification.7439
+- id: iso.technical_specification.7463
   identifier:
     _type: pubid:iso:technical-specification
     number: '15311'
@@ -999,7 +999,7 @@
     human: ISO/TS 15311-2:2018
     urn: urn:iso:std:iso:ts:15311:-2
   style: v3
-- id: iso.technical_specification.7440
+- id: iso.technical_specification.7464
   identifier:
     _type: pubid:iso:technical-specification
     number: '15791'
@@ -1009,7 +1009,7 @@
     human: ISO/TS 15791-2:2017
     urn: urn:iso:std:iso:ts:15791:-2
   style: v3
-- id: iso.technical_specification.7441
+- id: iso.technical_specification.7465
   identifier:
     _type: pubid:iso:technical-specification
     number: '15827'
@@ -1018,7 +1018,7 @@
     human: ISO/TS 15827:2007
     urn: urn:iso:std:iso:ts:15827
   style: v3
-- id: iso.technical_specification.7442
+- id: iso.technical_specification.7466
   identifier:
     _type: pubid:iso:technical-specification
     number: '15883'
@@ -1028,7 +1028,7 @@
     human: ISO/TS 15883-5:2005
     urn: urn:iso:std:iso:ts:15883:-5
   style: v3
-- id: iso.technical_specification.7443
+- id: iso.technical_specification.7467
   identifier:
     _type: pubid:iso:technical-specification
     number: '15926'
@@ -1038,7 +1038,7 @@
     human: ISO/TS 15926-12:2018
     urn: urn:iso:std:iso:ts:15926:-12
   style: v3
-- id: iso.technical_specification.7444
+- id: iso.technical_specification.7468
   identifier:
     _type: pubid:iso:technical-specification
     number: '15926'
@@ -1048,7 +1048,7 @@
     human: ISO/TS 15926-8:2011
     urn: urn:iso:std:iso:ts:15926:-8
   style: v3
-- id: iso.technical_specification.7445
+- id: iso.technical_specification.7469
   identifier:
     _type: pubid:iso:technical-specification
     number: '16189'
@@ -1056,7 +1056,7 @@
     human: ISO/TS 16189
     urn: urn:iso:std:iso:ts:16189
   style: v3
-- id: iso.technical_specification.7446
+- id: iso.technical_specification.7470
   identifier:
     _type: pubid:iso:technical-specification
     number: '16190'
@@ -1064,7 +1064,7 @@
     human: ISO/TS 16190
     urn: urn:iso:std:iso:ts:16190
   style: v3
-- id: iso.technical_specification.7447
+- id: iso.technical_specification.7471
   identifier:
     _type: pubid:iso:technical-specification
     number: '16195'
@@ -1073,7 +1073,7 @@
     human: ISO/TS 16195:2013
     urn: urn:iso:std:iso:ts:16195
   style: v3
-- id: iso.technical_specification.7448
+- id: iso.technical_specification.7472
   identifier:
     _type: pubid:iso:technical-specification
     number: '16401'
@@ -1083,7 +1083,7 @@
     human: ISO/TS 16401-1:2012
     urn: urn:iso:std:iso:ts:16401:-1
   style: v3
-- id: iso.technical_specification.7449
+- id: iso.technical_specification.7473
   identifier:
     _type: pubid:iso:technical-specification
     number: '16401'
@@ -1093,7 +1093,7 @@
     human: ISO/TS 16401-2:2012
     urn: urn:iso:std:iso:ts:16401:-2
   style: v3
-- id: iso.technical_specification.7450
+- id: iso.technical_specification.7474
   identifier:
     _type: pubid:iso:technical-specification
     number: '16403'
@@ -1102,7 +1102,7 @@
     human: ISO/TS 16403-1
     urn: urn:iso:std:iso:ts:16403:-1
   style: v3
-- id: iso.technical_specification.7451
+- id: iso.technical_specification.7475
   identifier:
     _type: pubid:iso:technical-specification
     number: '16407'
@@ -1112,7 +1112,7 @@
     human: ISO/TS 16407-1:2011
     urn: urn:iso:std:iso:ts:16407:-1
   style: v3
-- id: iso.technical_specification.7452
+- id: iso.technical_specification.7476
   identifier:
     _type: pubid:iso:technical-specification
     number: '16407'
@@ -1122,7 +1122,7 @@
     human: ISO/TS 16407-2:2012
     urn: urn:iso:std:iso:ts:16407:-2
   style: v3
-- id: iso.technical_specification.7453
+- id: iso.technical_specification.7477
   identifier:
     _type: pubid:iso:technical-specification
     number: '16410'
@@ -1132,7 +1132,7 @@
     human: ISO/TS 16410-1:2011
     urn: urn:iso:std:iso:ts:16410:-1
   style: v3
-- id: iso.technical_specification.7454
+- id: iso.technical_specification.7478
   identifier:
     _type: pubid:iso:technical-specification
     number: '16410'
@@ -1142,7 +1142,7 @@
     human: ISO/TS 16410-2:2012
     urn: urn:iso:std:iso:ts:16410:-2
   style: v3
-- id: iso.technical_specification.7455
+- id: iso.technical_specification.7479
   identifier:
     _type: pubid:iso:technical-specification
     number: '16479'
@@ -1151,7 +1151,7 @@
     human: ISO/TS 16479:2012
     urn: urn:iso:std:iso:ts:16479
   style: v3
-- id: iso.technical_specification.7456
+- id: iso.technical_specification.7480
   identifier:
     _type: pubid:iso:technical-specification
     number: '16491'
@@ -1160,7 +1160,7 @@
     human: ISO/TS 16491:2012
     urn: urn:iso:std:iso:ts:16491
   style: v3
-- id: iso.technical_specification.7457
+- id: iso.technical_specification.7481
   identifier:
     _type: pubid:iso:technical-specification
     number: '16553'
@@ -1169,7 +1169,7 @@
     human: ISO/TS 16553:2006
     urn: urn:iso:std:iso:ts:16553
   style: v3
-- id: iso.technical_specification.7458
+- id: iso.technical_specification.7482
   identifier:
     _type: pubid:iso:technical-specification
     number: '16630'
@@ -1178,7 +1178,7 @@
     human: ISO/TS 16630:2003
     urn: urn:iso:std:iso:ts:16630
   style: v3
-- id: iso.technical_specification.7459
+- id: iso.technical_specification.7483
   identifier:
     _type: pubid:iso:technical-specification
     number: '16688'
@@ -1187,7 +1187,7 @@
     human: ISO/TS 16688:2017
     urn: urn:iso:std:iso:ts:16688
   style: v3
-- id: iso.technical_specification.7460
+- id: iso.technical_specification.7484
   identifier:
     _type: pubid:iso:technical-specification
     number: '16774'
@@ -1197,7 +1197,7 @@
     human: ISO/TS 16774-3:2016
     urn: urn:iso:std:iso:ts:16774:-3
   style: v3
-- id: iso.technical_specification.7461
+- id: iso.technical_specification.7485
   identifier:
     _type: pubid:iso:technical-specification
     number: '16774'
@@ -1207,7 +1207,7 @@
     human: ISO/TS 16774-4:2016
     urn: urn:iso:std:iso:ts:16774:-4
   style: v3
-- id: iso.technical_specification.7462
+- id: iso.technical_specification.7486
   identifier:
     _type: pubid:iso:technical-specification
     number: '16774'
@@ -1217,7 +1217,7 @@
     human: ISO/TS 16774-5:2017
     urn: urn:iso:std:iso:ts:16774:-5
   style: v3
-- id: iso.technical_specification.7463
+- id: iso.technical_specification.7487
   identifier:
     _type: pubid:iso:technical-specification
     number: '16774'
@@ -1227,7 +1227,7 @@
     human: ISO/TS 16774-6:2017
     urn: urn:iso:std:iso:ts:16774:-6
   style: v3
-- id: iso.technical_specification.7464
+- id: iso.technical_specification.7488
   identifier:
     _type: pubid:iso:technical-specification
     number: '16782'
@@ -1236,7 +1236,7 @@
     human: ISO/TS 16782:2016
     urn: urn:iso:std:iso:ts:16782
   style: v3
-- id: iso.technical_specification.7465
+- id: iso.technical_specification.7489
   identifier:
     _type: pubid:iso:technical-specification
     number: '16791'
@@ -1244,7 +1244,7 @@
     human: ISO/TS 16791
     urn: urn:iso:std:iso:ts:16791
   style: v3
-- id: iso.technical_specification.7466
+- id: iso.technical_specification.7490
   identifier:
     _type: pubid:iso:technical-specification
     number: '16791'
@@ -1253,7 +1253,7 @@
     human: ISO/TS 16791:2014
     urn: urn:iso:std:iso:ts:16791
   style: v3
-- id: iso.technical_specification.7467
+- id: iso.technical_specification.7491
   identifier:
     _type: pubid:iso:technical-specification
     number: '16943'
@@ -1261,7 +1261,7 @@
     human: ISO/TS 16943
     urn: urn:iso:std:iso:ts:16943
   style: v3
-- id: iso.technical_specification.7468
+- id: iso.technical_specification.7492
   identifier:
     _type: pubid:iso:technical-specification
     number: '16949'
@@ -1270,7 +1270,7 @@
     human: ISO/TS 16949:2002
     urn: urn:iso:std:iso:ts:16949
   style: v3
-- id: iso.technical_specification.7469
+- id: iso.technical_specification.7493
   identifier:
     _type: pubid:iso:technical-specification
     number: '17033'
@@ -1279,7 +1279,7 @@
     human: ISO/TS 17033:2019
     urn: urn:iso:std:iso:ts:17033
   style: v3
-- id: iso.technical_specification.7470
+- id: iso.technical_specification.7494
   identifier:
     _type: pubid:iso:technical-specification
     number: '17226'
@@ -1287,7 +1287,7 @@
     human: ISO/TS 17226
     urn: urn:iso:std:iso:ts:17226
   style: v3
-- id: iso.technical_specification.7471
+- id: iso.technical_specification.7495
   identifier:
     _type: pubid:iso:technical-specification
     number: '17234'
@@ -1296,7 +1296,7 @@
     human: ISO/TS 17234:2003
     urn: urn:iso:std:iso:ts:17234
   style: v3
-- id: iso.technical_specification.7472
+- id: iso.technical_specification.7496
   identifier:
     _type: pubid:iso:technical-specification
     number: '17251'
@@ -1305,7 +1305,7 @@
     human: ISO/TS 17251:2016
     urn: urn:iso:std:iso:ts:17251
   style: v3
-- id: iso.technical_specification.7473
+- id: iso.technical_specification.7497
   identifier:
     _type: pubid:iso:technical-specification
     number: '17420'
@@ -1314,7 +1314,7 @@
     human: ISO/TS 17420-4
     urn: urn:iso:std:iso:ts:17420:-4
   style: v3
-- id: iso.technical_specification.7474
+- id: iso.technical_specification.7498
   identifier:
     _type: pubid:iso:technical-specification
     number: '17420'
@@ -1323,7 +1323,7 @@
     human: ISO/TS 17420-5
     urn: urn:iso:std:iso:ts:17420:-5
   style: v3
-- id: iso.technical_specification.7475
+- id: iso.technical_specification.7499
   identifier:
     _type: pubid:iso:technical-specification
     number: '17420'
@@ -1332,7 +1332,7 @@
     human: ISO/TS 17420-9
     urn: urn:iso:std:iso:ts:17420:-9
   style: v3
-- id: iso.technical_specification.7476
+- id: iso.technical_specification.7500
   identifier:
     _type: pubid:iso:technical-specification
     number: '17423'
@@ -1341,7 +1341,7 @@
     human: ISO/TS 17423:2014
     urn: urn:iso:std:iso:ts:17423
   style: v3
-- id: iso.technical_specification.7477
+- id: iso.technical_specification.7501
   identifier:
     _type: pubid:iso:technical-specification
     number: '17431'
@@ -1350,7 +1350,7 @@
     human: ISO/TS 17431:2006
     urn: urn:iso:std:iso:ts:17431
   style: v3
-- id: iso.technical_specification.7478
+- id: iso.technical_specification.7502
   identifier:
     _type: pubid:iso:technical-specification
     number: '17477'
@@ -1359,7 +1359,7 @@
     human: ISO/TS 17477:2003
     urn: urn:iso:std:iso:ts:17477
   style: v3
-- id: iso.technical_specification.7479
+- id: iso.technical_specification.7503
   identifier:
     _type: pubid:iso:technical-specification
     number: '17536'
@@ -1369,7 +1369,7 @@
     human: ISO/TS 17536-2:2017
     urn: urn:iso:std:iso:ts:17536:-2
   style: v3
-- id: iso.technical_specification.7480
+- id: iso.technical_specification.7504
   identifier:
     _type: pubid:iso:technical-specification
     number: '17536'
@@ -1379,7 +1379,7 @@
     human: ISO/TS 17536-5:2018
     urn: urn:iso:std:iso:ts:17536:-5
   style: v3
-- id: iso.technical_specification.7481
+- id: iso.technical_specification.7505
   identifier:
     _type: pubid:iso:technical-specification
     number: '17582'
@@ -1388,7 +1388,7 @@
     human: ISO/TS 17582:2014
     urn: urn:iso:std:iso:ts:17582
   style: v3
-- id: iso.technical_specification.7482
+- id: iso.technical_specification.7506
   identifier:
     _type: pubid:iso:technical-specification
     number: '17822'
@@ -1398,7 +1398,7 @@
     human: ISO/TS 17822-1:2014
     urn: urn:iso:std:iso:ts:17822:-1
   style: v3
-- id: iso.technical_specification.7483
+- id: iso.technical_specification.7507
   identifier:
     _type: pubid:iso:technical-specification
     number: '17865'
@@ -1407,7 +1407,7 @@
     human: ISO/TS 17865:2016
     urn: urn:iso:std:iso:ts:17865
   style: v3
-- id: iso.technical_specification.7484
+- id: iso.technical_specification.7508
   identifier:
     _type: pubid:iso:technical-specification
     number: '17892'
@@ -1417,7 +1417,7 @@
     human: ISO/TS 17892-10:2004
     urn: urn:iso:std:iso:ts:17892:-10
   style: v3
-- id: iso.technical_specification.7485
+- id: iso.technical_specification.7509
   identifier:
     _type: pubid:iso:technical-specification
     number: '17892'
@@ -1427,7 +1427,7 @@
     human: ISO/TS 17892-11:2004
     urn: urn:iso:std:iso:ts:17892:-11
   style: v3
-- id: iso.technical_specification.7486
+- id: iso.technical_specification.7510
   identifier:
     _type: pubid:iso:technical-specification
     number: '17892'
@@ -1437,7 +1437,7 @@
     human: ISO/TS 17892-12:2004
     urn: urn:iso:std:iso:ts:17892:-12
   style: v3
-- id: iso.technical_specification.7487
+- id: iso.technical_specification.7511
   identifier:
     _type: pubid:iso:technical-specification
     number: '17892'
@@ -1447,7 +1447,7 @@
     human: ISO/TS 17892-1:2004
     urn: urn:iso:std:iso:ts:17892:-1
   style: v3
-- id: iso.technical_specification.7488
+- id: iso.technical_specification.7512
   identifier:
     _type: pubid:iso:technical-specification
     number: '17892'
@@ -1457,7 +1457,7 @@
     human: ISO/TS 17892-4:2004
     urn: urn:iso:std:iso:ts:17892:-4
   style: v3
-- id: iso.technical_specification.7489
+- id: iso.technical_specification.7513
   identifier:
     _type: pubid:iso:technical-specification
     number: '17892'
@@ -1467,7 +1467,7 @@
     human: ISO/TS 17892-5:2004
     urn: urn:iso:std:iso:ts:17892:-5
   style: v3
-- id: iso.technical_specification.7490
+- id: iso.technical_specification.7514
   identifier:
     _type: pubid:iso:technical-specification
     number: '17892'
@@ -1477,7 +1477,7 @@
     human: ISO/TS 17892-6:2004
     urn: urn:iso:std:iso:ts:17892:-6
   style: v3
-- id: iso.technical_specification.7491
+- id: iso.technical_specification.7515
   identifier:
     _type: pubid:iso:technical-specification
     number: '17892'
@@ -1487,7 +1487,7 @@
     human: ISO/TS 17892-7:2004
     urn: urn:iso:std:iso:ts:17892:-7
   style: v3
-- id: iso.technical_specification.7492
+- id: iso.technical_specification.7516
   identifier:
     _type: pubid:iso:technical-specification
     number: '17892'
@@ -1497,7 +1497,7 @@
     human: ISO/TS 17892-8:2004
     urn: urn:iso:std:iso:ts:17892:-8
   style: v3
-- id: iso.technical_specification.7493
+- id: iso.technical_specification.7517
   identifier:
     _type: pubid:iso:technical-specification
     number: '17892'
@@ -1507,7 +1507,7 @@
     human: ISO/TS 17892-9:2004
     urn: urn:iso:std:iso:ts:17892:-9
   style: v3
-- id: iso.technical_specification.7494
+- id: iso.technical_specification.7518
   identifier:
     _type: pubid:iso:technical-specification
     number: '17975'
@@ -1516,7 +1516,7 @@
     human: ISO/TS 17975:2015
     urn: urn:iso:std:iso:ts:17975
   style: v3
-- id: iso.technical_specification.7495
+- id: iso.technical_specification.7519
   identifier:
     _type: pubid:iso:technical-specification
     number: '17988'
@@ -1524,7 +1524,7 @@
     human: ISO/TS 17988
     urn: urn:iso:std:iso:ts:17988
   style: v3
-- id: iso.technical_specification.7496
+- id: iso.technical_specification.7520
   identifier:
     _type: pubid:iso:technical-specification
     number: '17988'
@@ -1533,7 +1533,7 @@
     human: ISO/TS 17988:2014
     urn: urn:iso:std:iso:ts:17988
   style: v3
-- id: iso.technical_specification.7497
+- id: iso.technical_specification.7521
   identifier:
     _type: pubid:iso:technical-specification
     number: '18173'
@@ -1542,7 +1542,7 @@
     human: ISO/TS 18173:2005
     urn: urn:iso:std:iso:ts:18173
   style: v3
-- id: iso.technical_specification.7498
+- id: iso.technical_specification.7522
   identifier:
     _type: pubid:iso:technical-specification
     number: '18220'
@@ -1551,7 +1551,7 @@
     human: ISO/TS 18220:2016
     urn: urn:iso:std:iso:ts:18220
   style: v3
-- id: iso.technical_specification.7499
+- id: iso.technical_specification.7523
   identifier:
     _type: pubid:iso:technical-specification
     number: '18506'
@@ -1560,7 +1560,7 @@
     human: ISO/TS 18506:2014
     urn: urn:iso:std:iso:ts:18506
   style: v3
-- id: iso.technical_specification.7500
+- id: iso.technical_specification.7524
   identifier:
     _type: pubid:iso:technical-specification
     number: '18625'
@@ -1571,7 +1571,7 @@
   non_normalized_aliases:
   - spelling: 'ИСО/ТС 18625 # This means ISO/TS 18625'
     style: v3
-- id: iso.technical_specification.7501
+- id: iso.technical_specification.7525
   identifier:
     _type: pubid:iso:technical-specification
     number: '18684'
@@ -1580,7 +1580,7 @@
     human: ISO/TS 18684:2015
     urn: urn:iso:std:iso:ts:18684
   style: v3
-- id: iso.technical_specification.7502
+- id: iso.technical_specification.7526
   identifier:
     _type: pubid:iso:technical-specification
     number: '19016'
@@ -1589,7 +1589,7 @@
     human: ISO/TS 19016:2019
     urn: urn:iso:std:iso:ts:19016
   style: v3
-- id: iso.technical_specification.7503
+- id: iso.technical_specification.7527
   identifier:
     _type: pubid:iso:technical-specification
     number: '19021'
@@ -1598,7 +1598,7 @@
     human: ISO/TS 19021:2018
     urn: urn:iso:std:iso:ts:19021
   style: v3
-- id: iso.technical_specification.7504
+- id: iso.technical_specification.7528
   identifier:
     _type: pubid:iso:technical-specification
     number: '19150'
@@ -1608,7 +1608,7 @@
     human: ISO/TS 19150-1:2012
     urn: urn:iso:std:iso:ts:19150:-1
   style: v3
-- id: iso.technical_specification.7505
+- id: iso.technical_specification.7529
   identifier:
     _type: pubid:iso:technical-specification
     number: '19256'
@@ -1616,7 +1616,7 @@
     human: ISO/TS 19256
     urn: urn:iso:std:iso:ts:19256
   style: v3
-- id: iso.technical_specification.7506
+- id: iso.technical_specification.7530
   identifier:
     _type: pubid:iso:technical-specification
     number: '19256'
@@ -1625,7 +1625,7 @@
     human: ISO/TS 19256:2016
     urn: urn:iso:std:iso:ts:19256
   style: v3
-- id: iso.technical_specification.7507
+- id: iso.technical_specification.7531
   identifier:
     _type: pubid:iso:technical-specification
     number: '19278'
@@ -1634,7 +1634,7 @@
     human: ISO/TS 19278:2019
     urn: urn:iso:std:iso:ts:19278
   style: v3
-- id: iso.technical_specification.7508
+- id: iso.technical_specification.7532
   identifier:
     _type: pubid:iso:technical-specification
     number: '19293'
@@ -1643,7 +1643,7 @@
     human: ISO/TS 19293:2018
     urn: urn:iso:std:iso:ts:19293
   style: v3
-- id: iso.technical_specification.7509
+- id: iso.technical_specification.7533
   identifier:
     _type: pubid:iso:technical-specification
     number: '19466'
@@ -1652,7 +1652,7 @@
     human: ISO/TS 19466:2017
     urn: urn:iso:std:iso:ts:19466
   style: v3
-- id: iso.technical_specification.7510
+- id: iso.technical_specification.7534
   identifier:
     _type: pubid:iso:technical-specification
     number: '19475'
@@ -1662,7 +1662,7 @@
     human: ISO/TS 19475-1:2018
     urn: urn:iso:std:iso:ts:19475:-1
   style: v3
-- id: iso.technical_specification.7511
+- id: iso.technical_specification.7535
   identifier:
     _type: pubid:iso:technical-specification
     number: '19475'
@@ -1672,7 +1672,7 @@
     human: ISO/TS 19475-3:2018
     urn: urn:iso:std:iso:ts:19475:-3
   style: v3
-- id: iso.technical_specification.7512
+- id: iso.technical_specification.7536
   identifier:
     _type: pubid:iso:technical-specification
     number: '19713'
@@ -1682,7 +1682,7 @@
     human: ISO/TS 19713-1:2010
     urn: urn:iso:std:iso:ts:19713:-1
   style: v3
-- id: iso.technical_specification.7513
+- id: iso.technical_specification.7537
   identifier:
     _type: pubid:iso:technical-specification
     number: '19713'
@@ -1692,7 +1692,7 @@
     human: ISO/TS 19713-2:2010
     urn: urn:iso:std:iso:ts:19713:-2
   style: v3
-- id: iso.technical_specification.7514
+- id: iso.technical_specification.7538
   identifier:
     _type: pubid:iso:technical-specification
     number: '19736'
@@ -1701,7 +1701,7 @@
     human: ISO/TS 19736:2017
     urn: urn:iso:std:iso:ts:19736
   style: v3
-- id: iso.technical_specification.7515
+- id: iso.technical_specification.7539
   identifier:
     _type: pubid:iso:technical-specification
     number: '19808'
@@ -1709,7 +1709,7 @@
     human: ISO/TS 19808
     urn: urn:iso:std:iso:ts:19808
   style: v3
-- id: iso.technical_specification.7516
+- id: iso.technical_specification.7540
   identifier:
     _type: pubid:iso:technical-specification
     number: '19850'
@@ -1717,7 +1717,7 @@
     human: ISO/TS 19850
     urn: urn:iso:std:iso:ts:19850
   style: v3
-- id: iso.technical_specification.7517
+- id: iso.technical_specification.7541
   identifier:
     _type: pubid:iso:technical-specification
     number: '19858'
@@ -1726,7 +1726,7 @@
     human: ISO/TS 19858:2015
     urn: urn:iso:std:iso:ts:19858
   style: v3
-- id: iso.technical_specification.7518
+- id: iso.technical_specification.7542
   identifier:
     _type: pubid:iso:technical-specification
     number: '19880'
@@ -1736,7 +1736,7 @@
     human: ISO/TS 19880-1:2016
     urn: urn:iso:std:iso:ts:19880:-1
   style: v3
-- id: iso.technical_specification.7519
+- id: iso.technical_specification.7543
   identifier:
     _type: pubid:iso:technical-specification
     number: '20026'
@@ -1745,7 +1745,7 @@
     human: ISO/TS 20026:2017
     urn: urn:iso:std:iso:ts:20026
   style: v3
-- id: iso.technical_specification.7520
+- id: iso.technical_specification.7544
   identifier:
     _type: pubid:iso:technical-specification
     number: '20049'
@@ -1754,7 +1754,7 @@
     human: ISO/TS 20049-2
     urn: urn:iso:std:iso:ts:20049:-2
   style: v3
-- id: iso.technical_specification.7521
+- id: iso.technical_specification.7545
   identifier:
     _type: pubid:iso:technical-specification
     number: '20131'
@@ -1764,7 +1764,7 @@
     human: ISO/TS 20131-1:2018
     urn: urn:iso:std:iso:ts:20131:-1
   style: v3
-- id: iso.technical_specification.7522
+- id: iso.technical_specification.7546
   identifier:
     _type: pubid:iso:technical-specification
     number: '20282'
@@ -1774,7 +1774,7 @@
     human: ISO/TS 20282-2:2013
     urn: urn:iso:std:iso:ts:20282:-2
   style: v3
-- id: iso.technical_specification.7523
+- id: iso.technical_specification.7547
   identifier:
     _type: pubid:iso:technical-specification
     number: '20399'
@@ -1784,7 +1784,7 @@
     human: ISO/TS 20399-1:2018
     urn: urn:iso:std:iso:ts:20399:-1
   style: v3
-- id: iso.technical_specification.7524
+- id: iso.technical_specification.7548
   identifier:
     _type: pubid:iso:technical-specification
     number: '20405'
@@ -1793,7 +1793,7 @@
     human: ISO/TS 20405:2018
     urn: urn:iso:std:iso:ts:20405
   style: v3
-- id: iso.technical_specification.7525
+- id: iso.technical_specification.7549
   identifier:
     _type: pubid:iso:technical-specification
     number: '20452'
@@ -1802,7 +1802,7 @@
     human: ISO/TS 20452:2007
     urn: urn:iso:std:iso:ts:20452
   style: v3
-- id: iso.technical_specification.7526
+- id: iso.technical_specification.7550
   identifier:
     _type: pubid:iso:technical-specification
     number: '20460'
@@ -1811,7 +1811,7 @@
     human: ISO/TS 20460:2015
     urn: urn:iso:std:iso:ts:20460
   style: v3
-- id: iso.technical_specification.7527
+- id: iso.technical_specification.7551
   identifier:
     _type: pubid:iso:technical-specification
     number: '20612'
@@ -1820,7 +1820,7 @@
     human: ISO/TS 20612:2007
     urn: urn:iso:std:iso:ts:20612
   style: v3
-- id: iso.technical_specification.7528
+- id: iso.technical_specification.7552
   identifier:
     _type: pubid:iso:technical-specification
     number: '20836'
@@ -1829,7 +1829,7 @@
     human: ISO/TS 20836:2005
     urn: urn:iso:std:iso:ts:20836
   style: v3
-- id: iso.technical_specification.7529
+- id: iso.technical_specification.7553
   identifier:
     _type: pubid:iso:technical-specification
     number: '21083'
@@ -1839,7 +1839,7 @@
     human: ISO/TS 21083-2:2019
     urn: urn:iso:std:iso:ts:21083:-2
   style: v3
-- id: iso.technical_specification.7530
+- id: iso.technical_specification.7554
   identifier:
     _type: pubid:iso:technical-specification
     number: '21189'
@@ -1848,7 +1848,7 @@
     human: ISO/TS 21189:2019
     urn: urn:iso:std:iso:ts:21189
   style: v3
-- id: iso.technical_specification.7531
+- id: iso.technical_specification.7555
   identifier:
     _type: pubid:iso:technical-specification
     number: '21193'
@@ -1857,7 +1857,7 @@
     human: ISO/TS 21193:2019
     urn: urn:iso:std:iso:ts:21193
   style: v3
-- id: iso.technical_specification.7532
+- id: iso.technical_specification.7556
   identifier:
     _type: pubid:iso:technical-specification
     number: '21256'
@@ -1866,7 +1866,7 @@
     human: ISO/TS 21256-1
     urn: urn:iso:std:iso:ts:21256:-1
   style: v3
-- id: iso.technical_specification.7533
+- id: iso.technical_specification.7557
   identifier:
     _type: pubid:iso:technical-specification
     number: '21268'
@@ -1876,7 +1876,7 @@
     human: ISO/TS 21268-1:2007
     urn: urn:iso:std:iso:ts:21268:-1
   style: v3
-- id: iso.technical_specification.7534
+- id: iso.technical_specification.7558
   identifier:
     _type: pubid:iso:technical-specification
     number: '21268'
@@ -1886,7 +1886,7 @@
     human: ISO/TS 21268-2:2007
     urn: urn:iso:std:iso:ts:21268:-2
   style: v3
-- id: iso.technical_specification.7535
+- id: iso.technical_specification.7559
   identifier:
     _type: pubid:iso:technical-specification
     number: '21268'
@@ -1896,7 +1896,7 @@
     human: ISO/TS 21268-3:2007
     urn: urn:iso:std:iso:ts:21268:-3
   style: v3
-- id: iso.technical_specification.7536
+- id: iso.technical_specification.7560
   identifier:
     _type: pubid:iso:technical-specification
     number: '21387'
@@ -1904,7 +1904,7 @@
     human: ISO/TS 21387
     urn: urn:iso:std:iso:ts:21387
   style: v3
-- id: iso.technical_specification.7537
+- id: iso.technical_specification.7561
   identifier:
     _type: pubid:iso:technical-specification
     number: '21522'
@@ -1913,7 +1913,7 @@
     human: ISO/TS 21522:2017
     urn: urn:iso:std:iso:ts:21522
   style: v3
-- id: iso.technical_specification.7538
+- id: iso.technical_specification.7562
   identifier:
     _type: pubid:iso:technical-specification
     number: '21526'
@@ -1922,7 +1922,7 @@
     human: ISO/TS 21526:2019
     urn: urn:iso:std:iso:ts:21526
   style: v3
-- id: iso.technical_specification.7539
+- id: iso.technical_specification.7563
   identifier:
     _type: pubid:iso:technical-specification
     number: '21547'
@@ -1931,7 +1931,7 @@
     human: ISO/TS 21547:2010
     urn: urn:iso:std:iso:ts:21547
   style: v3
-- id: iso.technical_specification.7540
+- id: iso.technical_specification.7564
   identifier:
     _type: pubid:iso:technical-specification
     number: '21913'
@@ -1939,7 +1939,7 @@
     human: ISO/TS 21913
     urn: urn:iso:std:iso:ts:21913
   style: v3
-- id: iso.technical_specification.7541
+- id: iso.technical_specification.7565
   identifier:
     _type: pubid:iso:technical-specification
     number: '21957'
@@ -1947,7 +1947,7 @@
     human: ISO/TS 21957
     urn: urn:iso:std:iso:ts:21957
   style: v3
-- id: iso.technical_specification.7542
+- id: iso.technical_specification.7566
   identifier:
     _type: pubid:iso:technical-specification
     number: '22003'
@@ -1956,7 +1956,7 @@
     human: ISO/TS 22003:2013
     urn: urn:iso:std:iso:ts:22003
   style: v3
-- id: iso.technical_specification.7543
+- id: iso.technical_specification.7567
   identifier:
     _type: pubid:iso:technical-specification
     number: '22077'
@@ -1966,7 +1966,7 @@
     human: ISO/TS 22077-4:2019
     urn: urn:iso:std:iso:ts:22077:-4
   style: v3
-- id: iso.technical_specification.7544
+- id: iso.technical_specification.7568
   identifier:
     _type: pubid:iso:technical-specification
     number: '22133'
@@ -1975,7 +1975,7 @@
     human: ISO/TS 22133-1
     urn: urn:iso:std:iso:ts:22133:-1
   style: v3
-- id: iso.technical_specification.7545
+- id: iso.technical_specification.7569
   identifier:
     _type: pubid:iso:technical-specification
     number: '22163'
@@ -1984,7 +1984,7 @@
     human: ISO/TS 22163:2017
     urn: urn:iso:std:iso:ts:22163
   style: v3
-- id: iso.technical_specification.7546
+- id: iso.technical_specification.7570
   identifier:
     _type: pubid:iso:technical-specification
     number: '22239'
@@ -1994,7 +1994,7 @@
     human: ISO/TS 22239-1:2009
     urn: urn:iso:std:iso:ts:22239:-1
   style: v3
-- id: iso.technical_specification.7547
+- id: iso.technical_specification.7571
   identifier:
     _type: pubid:iso:technical-specification
     number: '22239'
@@ -2004,7 +2004,7 @@
     human: ISO/TS 22239-1:2018
     urn: urn:iso:std:iso:ts:22239:-1
   style: v3
-- id: iso.technical_specification.7548
+- id: iso.technical_specification.7572
   identifier:
     _type: pubid:iso:technical-specification
     number: '22269'
@@ -2013,7 +2013,7 @@
     human: ISO/TS 22269:2005
     urn: urn:iso:std:iso:ts:22269
   style: v3
-- id: iso.technical_specification.7549
+- id: iso.technical_specification.7573
   identifier:
     _type: pubid:iso:technical-specification
     number: '22421'
@@ -2021,7 +2021,7 @@
     human: ISO/TS 22421
     urn: urn:iso:std:iso:ts:22421
   style: v3
-- id: iso.technical_specification.7550
+- id: iso.technical_specification.7574
   identifier:
     _type: pubid:iso:technical-specification
     number: '22456'
@@ -2029,7 +2029,7 @@
     human: ISO/TS 22456
     urn: urn:iso:std:iso:ts:22456
   style: v3
-- id: iso.technical_specification.7551
+- id: iso.technical_specification.7575
   identifier:
     _type: pubid:iso:technical-specification
     number: '22475'
@@ -2039,7 +2039,7 @@
     human: ISO/TS 22475-2:2006
     urn: urn:iso:std:iso:ts:22475:-2
   style: v3
-- id: iso.technical_specification.7552
+- id: iso.technical_specification.7576
   identifier:
     _type: pubid:iso:technical-specification
     number: '22476'
@@ -2049,7 +2049,7 @@
     human: ISO/TS 22476-10:2005
     urn: urn:iso:std:iso:ts:22476:-10
   style: v3
-- id: iso.technical_specification.7553
+- id: iso.technical_specification.7577
   identifier:
     _type: pubid:iso:technical-specification
     number: '22476'
@@ -2059,7 +2059,7 @@
     human: ISO/TS 22476-11:2005
     urn: urn:iso:std:iso:ts:22476:-11
   style: v3
-- id: iso.technical_specification.7554
+- id: iso.technical_specification.7578
   identifier:
     _type: pubid:iso:technical-specification
     number: '22499'
@@ -2068,7 +2068,7 @@
     human: ISO/TS 22499:2019
     urn: urn:iso:std:iso:ts:22499
   style: v3
-- id: iso.technical_specification.7555
+- id: iso.technical_specification.7579
   identifier:
     _type: pubid:iso:technical-specification
     number: '22559'
@@ -2078,7 +2078,7 @@
     human: ISO/TS 22559-1:2004
     urn: urn:iso:std:iso:ts:22559:-1
   style: v3
-- id: iso.technical_specification.7556
+- id: iso.technical_specification.7580
   identifier:
     _type: pubid:iso:technical-specification
     number: '22559'
@@ -2088,7 +2088,7 @@
     human: ISO/TS 22559-2:2010
     urn: urn:iso:std:iso:ts:22559:-2
   style: v3
-- id: iso.technical_specification.7557
+- id: iso.technical_specification.7581
   identifier:
     _type: pubid:iso:technical-specification
     number: '22559'
@@ -2098,7 +2098,7 @@
     human: ISO/TS 22559-3:2011
     urn: urn:iso:std:iso:ts:22559:-3
   style: v3
-- id: iso.technical_specification.7558
+- id: iso.technical_specification.7582
   identifier:
     _type: pubid:iso:technical-specification
     number: '22559'
@@ -2108,7 +2108,7 @@
     human: ISO/TS 22559-4:2011
     urn: urn:iso:std:iso:ts:22559:-4
   style: v3
-- id: iso.technical_specification.7559
+- id: iso.technical_specification.7583
   identifier:
     _type: pubid:iso:technical-specification
     number: '22583'
@@ -2116,7 +2116,7 @@
     human: ISO/TS 22583
     urn: urn:iso:std:iso:ts:22583
   style: v3
-- id: iso.technical_specification.7560
+- id: iso.technical_specification.7584
   identifier:
     _type: pubid:iso:technical-specification
     number: '22756'
@@ -2124,7 +2124,7 @@
     human: ISO/TS 22756
     urn: urn:iso:std:iso:ts:22756
   style: v3
-- id: iso.technical_specification.7561
+- id: iso.technical_specification.7585
   identifier:
     _type: pubid:iso:technical-specification
     number: '22911'
@@ -2133,7 +2133,7 @@
     human: ISO/TS 22911:2005
     urn: urn:iso:std:iso:ts:22911
   style: v3
-- id: iso.technical_specification.7562
+- id: iso.technical_specification.7586
   identifier:
     _type: pubid:iso:technical-specification
     number: '22911'
@@ -2142,7 +2142,7 @@
     human: ISO/TS 22911:2016
     urn: urn:iso:std:iso:ts:22911
   style: v3
-- id: iso.technical_specification.7563
+- id: iso.technical_specification.7587
   identifier:
     _type: pubid:iso:technical-specification
     number: '23016'
@@ -2152,7 +2152,7 @@
     human: ISO/TS 23016-1:2019
     urn: urn:iso:std:iso:ts:23016:-1
   style: v3
-- id: iso.technical_specification.7564
+- id: iso.technical_specification.7588
   identifier:
     _type: pubid:iso:technical-specification
     number: '23051'
@@ -2160,7 +2160,7 @@
     human: ISO/TS 23051
     urn: urn:iso:std:iso:ts:23051
   style: v3
-- id: iso.technical_specification.7565
+- id: iso.technical_specification.7589
   identifier:
     _type: pubid:iso:technical-specification
     number: '23128'
@@ -2168,7 +2168,7 @@
     human: ISO/TS 23128
     urn: urn:iso:std:iso:ts:23128
   style: v3
-- id: iso.technical_specification.7566
+- id: iso.technical_specification.7590
   identifier:
     _type: pubid:iso:technical-specification
     number: '23165'
@@ -2177,7 +2177,7 @@
     human: ISO/TS 23165:2006
     urn: urn:iso:std:iso:ts:23165
   style: v3
-- id: iso.technical_specification.7567
+- id: iso.technical_specification.7591
   identifier:
     _type: pubid:iso:technical-specification
     number: '23258'
@@ -2185,7 +2185,7 @@
     human: ISO/TS 23258
     urn: urn:iso:std:iso:ts:23258
   style: v3
-- id: iso.technical_specification.7568
+- id: iso.technical_specification.7592
   identifier:
     _type: pubid:iso:technical-specification
     number: '23261'
@@ -2193,7 +2193,7 @@
     human: ISO/TS 23261
     urn: urn:iso:std:iso:ts:23261
   style: v3
-- id: iso.technical_specification.7569
+- id: iso.technical_specification.7593
   identifier:
     _type: pubid:iso:technical-specification
     number: '23406'
@@ -2201,7 +2201,7 @@
     human: ISO/TS 23406
     urn: urn:iso:std:iso:ts:23406
   style: v3
-- id: iso.technical_specification.7570
+- id: iso.technical_specification.7594
   identifier:
     _type: pubid:iso:technical-specification
     number: '23520'
@@ -2209,7 +2209,7 @@
     human: ISO/TS 23520
     urn: urn:iso:std:iso:ts:23520
   style: v3
-- id: iso.technical_specification.7571
+- id: iso.technical_specification.7595
   identifier:
     _type: pubid:iso:technical-specification
     number: '23565'
@@ -2217,7 +2217,7 @@
     human: ISO/TS 23565
     urn: urn:iso:std:iso:ts:23565
   style: v3
-- id: iso.technical_specification.7572
+- id: iso.technical_specification.7596
   identifier:
     _type: pubid:iso:technical-specification
     number: '23657'
@@ -2225,7 +2225,7 @@
     human: ISO/TS 23657
     urn: urn:iso:std:iso:ts:23657
   style: v3
-- id: iso.technical_specification.7573
+- id: iso.technical_specification.7597
   identifier:
     _type: pubid:iso:technical-specification
     number: '23810'
@@ -2234,7 +2234,7 @@
     human: ISO/TS 23810:2006
     urn: urn:iso:std:iso:ts:23810
   style: v3
-- id: iso.technical_specification.7574
+- id: iso.technical_specification.7598
   identifier:
     _type: pubid:iso:technical-specification
     number: '23810'
@@ -2243,7 +2243,7 @@
     human: ISO/TS 23810:2012
     urn: urn:iso:std:iso:ts:23810
   style: v3
-- id: iso.technical_specification.7575
+- id: iso.technical_specification.7599
   identifier:
     _type: pubid:iso:technical-specification
     number: '23810'
@@ -2252,7 +2252,7 @@
     human: ISO/TS 23810:2018
     urn: urn:iso:std:iso:ts:23810
   style: v3
-- id: iso.technical_specification.7576
+- id: iso.technical_specification.7600
   identifier:
     _type: pubid:iso:technical-specification
     number: '24155'
@@ -2261,7 +2261,7 @@
     human: ISO/TS 24155:2007
     urn: urn:iso:std:iso:ts:24155
   style: v3
-- id: iso.technical_specification.7577
+- id: iso.technical_specification.7601
   identifier:
     _type: pubid:iso:technical-specification
     number: '24172'
@@ -2269,7 +2269,7 @@
     human: ISO/TS 24172
     urn: urn:iso:std:iso:ts:24172
   style: v3
-- id: iso.technical_specification.7578
+- id: iso.technical_specification.7602
   identifier:
     _type: pubid:iso:technical-specification
     number: '24399'
@@ -2277,7 +2277,7 @@
     human: ISO/TS 24399
     urn: urn:iso:std:iso:ts:24399
   style: v3
-- id: iso.technical_specification.7579
+- id: iso.technical_specification.7603
   identifier:
     _type: pubid:iso:technical-specification
     number: '24534'
@@ -2287,7 +2287,7 @@
     human: ISO/TS 24534-2:2007
     urn: urn:iso:std:iso:ts:24534:-2
   style: v3
-- id: iso.technical_specification.7580
+- id: iso.technical_specification.7604
   identifier:
     _type: pubid:iso:technical-specification
     number: '24817'
@@ -2296,7 +2296,7 @@
     human: ISO/TS 24817:2006
     urn: urn:iso:std:iso:ts:24817
   style: v3
-- id: iso.technical_specification.7581
+- id: iso.technical_specification.7605
   identifier:
     _type: pubid:iso:technical-specification
     number: '24817'
@@ -2305,7 +2305,7 @@
     human: ISO/TS 24817:2011
     urn: urn:iso:std:iso:ts:24817
   style: v3
-- id: iso.technical_specification.7582
+- id: iso.technical_specification.7606
   identifier:
     _type: pubid:iso:technical-specification
     number: '25107'
@@ -2314,7 +2314,7 @@
     human: ISO/TS 25107:2019
     urn: urn:iso:std:iso:ts:25107
   style: v3
-- id: iso.technical_specification.7583
+- id: iso.technical_specification.7607
   identifier:
     _type: pubid:iso:technical-specification
     number: '25108'
@@ -2323,7 +2323,7 @@
     human: ISO/TS 25108:2018
     urn: urn:iso:std:iso:ts:25108
   style: v3
-- id: iso.technical_specification.7584
+- id: iso.technical_specification.7608
   identifier:
     _type: pubid:iso:technical-specification
     number: '25238'
@@ -2331,7 +2331,7 @@
     human: ISO/TS 25238
     urn: urn:iso:std:iso:ts:25238
   style: v3
-- id: iso.technical_specification.7585
+- id: iso.technical_specification.7609
   identifier:
     _type: pubid:iso:technical-specification
     number: '27469'
@@ -2340,7 +2340,7 @@
     human: ISO/TS 27469:2010
     urn: urn:iso:std:iso:ts:27469
   style: v3
-- id: iso.technical_specification.7586
+- id: iso.technical_specification.7610
   identifier:
     _type: pubid:iso:technical-specification
     number: '27469'
@@ -2349,7 +2349,7 @@
     human: ISO/TS 27469:2011
     urn: urn:iso:std:iso:ts:27469
   style: v3
-- id: iso.technical_specification.7587
+- id: iso.technical_specification.7611
   identifier:
     _type: pubid:iso:technical-specification
     number: '29001'
@@ -2358,7 +2358,7 @@
     human: ISO/TS 29001:2003
     urn: urn:iso:std:iso:ts:29001
   style: v3
-- id: iso.technical_specification.7588
+- id: iso.technical_specification.7612
   identifier:
     _type: pubid:iso:technical-specification
     number: '29001'
@@ -2367,7 +2367,7 @@
     human: ISO/TS 29001:2007
     urn: urn:iso:std:iso:ts:29001
   style: v3
-- id: iso.technical_specification.7589
+- id: iso.technical_specification.7613
   identifier:
     _type: pubid:iso:technical-specification
     number: '29001'
@@ -2376,7 +2376,7 @@
     human: ISO/TS 29001:2010
     urn: urn:iso:std:iso:ts:29001
   style: v3
-- id: iso.technical_specification.7590
+- id: iso.technical_specification.7614
   identifier:
     _type: pubid:iso:technical-specification
     number: '29001'
@@ -2385,7 +2385,7 @@
     human: ISO/TS 29001:2011
     urn: urn:iso:std:iso:ts:29001
   style: v3
-- id: iso.technical_specification.7591
+- id: iso.technical_specification.7615
   identifier:
     _type: pubid:iso:technical-specification
     number: '29062'
@@ -2394,7 +2394,7 @@
     human: ISO/TS 29062:2009
     urn: urn:iso:std:iso:ts:29062
   style: v3
-- id: iso.technical_specification.7592
+- id: iso.technical_specification.7616
   identifier:
     _type: pubid:iso:technical-specification
     number: '34700'
@@ -2403,7 +2403,7 @@
     human: ISO/TS 34700:2016
     urn: urn:iso:std:iso:ts:34700
   style: v3
-- id: iso.technical_specification.7593
+- id: iso.technical_specification.7617
   identifier:
     _type: pubid:iso:technical-specification
     number: '3632'
@@ -2413,7 +2413,7 @@
     human: ISO/TS 3632-2:2003
     urn: urn:iso:std:iso:ts:3632:-2
   style: v3
-- id: iso.technical_specification.7594
+- id: iso.technical_specification.7618
   identifier:
     _type: pubid:iso:technical-specification
     number: '3691'
@@ -2423,7 +2423,7 @@
     human: ISO/TS 3691-7:2011
     urn: urn:iso:std:iso:ts:3691:-7
   style: v3
-- id: iso.technical_specification.7595
+- id: iso.technical_specification.7619
   identifier:
     _type: pubid:iso:technical-specification
     number: '3691'
@@ -2433,7 +2433,7 @@
     human: ISO/TS 3691-8:2012
     urn: urn:iso:std:iso:ts:3691:-8
   style: v3
-- id: iso.technical_specification.7596
+- id: iso.technical_specification.7620
   identifier:
     _type: pubid:iso:technical-specification
     number: '3691'
@@ -2443,7 +2443,7 @@
     human: ISO/TS 3691-8:2019
     urn: urn:iso:std:iso:ts:3691:-8
   style: v3
-- id: iso.technical_specification.7597
+- id: iso.technical_specification.7621
   identifier:
     _type: pubid:iso:technical-specification
     number: '37151'
@@ -2452,7 +2452,7 @@
     human: ISO/TS 37151:2015
     urn: urn:iso:std:iso:ts:37151
   style: v3
-- id: iso.technical_specification.7598
+- id: iso.technical_specification.7622
   identifier:
     _type: pubid:iso:technical-specification
     number: '3716'
@@ -2460,7 +2460,7 @@
     human: ISO/TS 3716
     urn: urn:iso:std:iso:ts:3716
   style: v3
-- id: iso.technical_specification.7599
+- id: iso.technical_specification.7623
   identifier:
     _type: pubid:iso:technical-specification
     number: '3716'
@@ -2469,7 +2469,7 @@
     human: ISO/TS 3716:2006
     urn: urn:iso:std:iso:ts:3716
   style: v3
-- id: iso.technical_specification.7600
+- id: iso.technical_specification.7624
   identifier:
     _type: pubid:iso:technical-specification
     number: '3814'
@@ -2478,7 +2478,7 @@
     human: ISO/TS 3814:2014
     urn: urn:iso:std:iso:ts:3814
   style: v3
-- id: iso.technical_specification.7601
+- id: iso.technical_specification.7625
   identifier:
     _type: pubid:iso:technical-specification
     number: '4869'
@@ -2488,7 +2488,7 @@
     human: ISO/TS 4869-5:2006
     urn: urn:iso:std:iso:ts:4869:-5
   style: v3
-- id: iso.technical_specification.7602
+- id: iso.technical_specification.7626
   identifier:
     _type: pubid:iso:technical-specification
     number: '54001'
@@ -2497,7 +2497,7 @@
     human: ISO/TS 54001:2019
     urn: urn:iso:std:iso:ts:54001
   style: v3
-- id: iso.technical_specification.7603
+- id: iso.technical_specification.7627
   identifier:
     _type: pubid:iso:technical-specification
     number: '5658'
@@ -2507,7 +2507,7 @@
     human: ISO/TS 5658-1:2006
     urn: urn:iso:std:iso:ts:5658:-1
   style: v3
-- id: iso.technical_specification.7604
+- id: iso.technical_specification.7628
   identifier:
     _type: pubid:iso:technical-specification
     number: '5660'
@@ -2517,7 +2517,7 @@
     human: ISO/TS 5660-4:2016
     urn: urn:iso:std:iso:ts:5660:-4
   style: v3
-- id: iso.technical_specification.7605
+- id: iso.technical_specification.7629
   identifier:
     _type: pubid:iso:technical-specification
     number: '7240'
@@ -2526,7 +2526,7 @@
     human: ISO/TS 7240-30
     urn: urn:iso:std:iso:ts:7240:-30
   style: v3
-- id: iso.technical_specification.7606
+- id: iso.technical_specification.7630
   identifier:
     _type: pubid:iso:technical-specification
     number: '7240'
@@ -2536,7 +2536,7 @@
     human: ISO/TS 7240-9:2006
     urn: urn:iso:std:iso:ts:7240:-9
   style: v3
-- id: iso.technical_specification.7607
+- id: iso.technical_specification.7631
   identifier:
     _type: pubid:iso:technical-specification
     number: '7240'
@@ -2546,7 +2546,7 @@
     human: ISO/TS 7240-9:2012
     urn: urn:iso:std:iso:ts:7240:-9
   style: v3
-- id: iso.technical_specification.7608
+- id: iso.technical_specification.7632
   identifier:
     _type: pubid:iso:technical-specification
     number: '7821'
@@ -2555,7 +2555,7 @@
     human: ISO/TS 7821:2005
     urn: urn:iso:std:iso:ts:7821
   style: v3
-- id: iso.technical_specification.7609
+- id: iso.technical_specification.7633
   identifier:
     _type: pubid:iso:technical-specification
     number: '80004'
@@ -2568,7 +2568,7 @@
     human: ISO/TS 80004-3:2010(F)
     urn: urn:iso:std:iso:ts:80004:-3:fr
   style: v3
-- id: iso.technical_specification.7610
+- id: iso.technical_specification.7634
   identifier:
     _type: pubid:iso:technical-specification
     number: '80004'
@@ -2581,7 +2581,7 @@
     human: ISO/TS 80004-3:2010(fr)
     urn: urn:iso:std:iso:ts:80004:-3:fr
   style: v3
-- id: iso.technical_specification.7611
+- id: iso.technical_specification.7635
   identifier:
     _type: pubid:iso:technical-specification
     number: '8100'
@@ -2591,7 +2591,7 @@
     human: ISO/TS 8100-21:2018
     urn: urn:iso:std:iso:ts:8100:-21
   style: v3
-- id: iso.technical_specification.7612
+- id: iso.technical_specification.7636
   identifier:
     _type: pubid:iso:technical-specification
     number: '8100'
@@ -2601,7 +2601,7 @@
     human: ISO/TS 8100-3:2019
     urn: urn:iso:std:iso:ts:8100:-3
   style: v3
-- id: iso.technical_specification.7613
+- id: iso.technical_specification.7637
   identifier:
     _type: pubid:iso:technical-specification
     number: '81060'
@@ -2610,7 +2610,7 @@
     human: ISO/TS 81060-4
     urn: urn:iso:std:iso:ts:81060:-4
   style: v3
-- id: iso.technical_specification.7614
+- id: iso.technical_specification.7638
   identifier:
     _type: pubid:iso:technical-specification
     number: '81060'
@@ -2619,7 +2619,7 @@
     human: ISO/TS 81060-5
     urn: urn:iso:std:iso:ts:81060:-5
   style: v3
-- id: iso.technical_specification.7615
+- id: iso.technical_specification.7639
   identifier:
     _type: pubid:iso:technical-specification
     number: '82304'
@@ -2628,7 +2628,7 @@
     human: ISO/TS 82304-2
     urn: urn:iso:std:iso:ts:82304:-2
   style: v3
-- id: iso.technical_specification.7616
+- id: iso.technical_specification.7640
   identifier:
     _type: pubid:iso:technical-specification
     number: '8611'

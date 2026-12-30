@@ -5,41 +5,38 @@
 # on any drift. Update both pins together when refreshing the vendored
 # copies, and record what changed in the pin comment.
 #
-# pubid-testsuite main (75414e6, the corpus freeze at pubid v2.0.102 —
-# the 2.0.102 re-sync of api and asme over the eleven-flavour sync at
-# 301049e). The rounds since the previous pin (c7124a71, #180) moved
-# tests/amca, tests/api, tests/asme, tests/astm, tests/bsi, tests/bsi_pfs,
-# tests/csa, tests/iec and tests/sae, and added the aami and ul corpora
-# (66 vendored files changed; every other slice is byte-identical across
-# the refresh, cmp-verified). The asd_stan and aia flavor-only pins
-# COLLAPSE here: both slices are byte-identical between 1dbf5515 and this
-# ref, so the generic gate reads them at testsuite_ref again — the shape
-# the ansi, wmo, iho and iala slices took when their bytes collapsed.
-# tests/aami (69 gated cases, 10 negatives) and tests/ul (12 gated
-# cases, 4 negatives) join the vendored slices: both ports were already
-# in place and both corpora pass. tests/adobe (2 files: the tech notes
-# and the clean status gate) joins them for the adobe port of the
-# benchmark-parity round. tests/ashrae (10 files, 2,178 gated cases) and
-# tests/oiml (14 files, 90 gated cases plus 5 negatives) join them for
-# the ashrae and oiml ports of the same round. The testsuite-checkout
+# pubid-testsuite main (cc7b78ce, the corpus freeze at pubid v2.0.106 —
+# the 2026-12-29 wave at gem 67bc74fd: the BSI print tails (iso), the
+# reseller BPVC/source-designation/corrigendum/update faces (asme,
+# cen_cenelec, ieee, nist, sae), the bare-NA rejection (bsi), plus the
+# compiled-twin PFS resyncs, over the ieee one-shot-normalization freeze
+# at 725f665a/#955). The rounds since the previous pin (75414e6, the
+# v2.0.102 freeze) moved tests/asme, tests/bsi, tests/bsi_pfs,
+# tests/cen_cenelec, tests/cen_pfs, tests/ieee, tests/iso, tests/nist
+# and tests/sae, and added two iso fixtures (consolidated_identifier.yaml,
+# supplement.yaml): 81 vendored files changed; every other slice is
+# byte-identical across the refresh, cmp-verified. The testsuite-checkout
 # conformance run passes for every ported flavor but iec, whose port is
 # the scoped surface (no corpus gate; its module tests carry the gate).
-testsuite_ref: 75414e6a523129c0575d52148a5089172e85df25
-# pubid-testsuite main (75414e6): the relations-round source of the
+testsuite_ref: cc7b78ce163b16e4901ccbde7376d64e227bf92f
+# pubid-testsuite main (cc7b78ce): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
 # bytes (the CI drift gate runs `extract-graph` and compares). Moved
-# together with testsuite_ref: the rows are read at the new bsi, iec and
-# iso corpora. Rows read 25603 -> 26463, entries 1608 -> 1627 (the
-# existing entries are byte-identical); the skip ledger stays none.
-testsuite_ref_relations: 75414e6a523129c0575d52148a5089172e85df25
-# pubid-grammar main (cefb2413, the amca year fix — the head commit after
-# the residual-faces wave of pubid-grammar#218/#219 and the ieee adopted-
-# member re-bake of #220): every vendored artifact is a byte copy of
-# artifacts/<flavor>.json at this ref, and no envelope moved since the
-# previous pin, so the artifacts re-vendor unchanged. The asd_stan and aia
-# flavor-only grammar pins COLLAPSE here: both envelopes are byte-identical
-# to the ones at grammar_ref, so the single drift gate reads them — the
-# shape the eu/arxiv, ansi, wmo, iho, iala and iec envelopes took when
-# their blobs collapsed into grammar_ref.
-grammar_ref: cefb24136c4dae589cf01750ba34bfb9fc7e9978
+# together with testsuite_ref: the rows are read at the new iso (and the
+# refreshed bsi, csa, cen_cenelec and evs corpora). Rows read 26463 ->
+# 26488, entries 1627 -> 1635 (the eight new entries are the six ISO
+# consolidated-amendment faces and two ISO amendment rows; every
+# pre-existing entry is byte-identical); the skip ledger stays none.
+testsuite_ref_relations: cc7b78ce163b16e4901ccbde7376d64e227bf92f
+# pubid-grammar main (d39eb3e, the bsi spaced-adopted-chain pin of
+# pubid-grammar#221 — the head commit after the amca year fix at
+# cefb2413, the residual-faces wave of pubid-grammar#218/#219 and the
+# ieee adopted-member re-bake of #220): every vendored artifact is a byte
+# copy of artifacts/<flavor>.json at this ref. Only bsi.json moved since
+# the previous pin (cefb2413): its embedded accept/example corpus gained
+# the spaced adopted chains; the grammar rules are unchanged (the bsi
+# pre-parse folds carry the spaced chains) and the other 59 envelopes are
+# byte-identical. The testsuite at cc7b78ce was frozen against this
+# grammar ref.
+grammar_ref: d39eb3e9628f6f914e37096d5d33dbb728dd9589

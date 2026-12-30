@@ -204,6 +204,10 @@ pub struct BipmIdentifier {
     pub annex: Option<String>,
     /// The `Part N.M` tail.
     pub part: Option<String>,
+    /// The standoc bibdata structured-identifier `<subpart>` component: the
+    /// second half of the part-subpart dash form of `number` (pubid#960).
+    /// Parsed identifiers never set it; it serializes like `part` does.
+    pub subpart: Option<String>,
 }
 
 impl BipmIdentifier {
@@ -229,6 +233,7 @@ impl BipmIdentifier {
             appendix: None,
             annex: None,
             part: None,
+            subpart: None,
         }
     }
 
@@ -285,6 +290,7 @@ impl BipmIdentifier {
         id.appendix = optional_hash_str(hash, "appendix").map(str::to_string);
         id.annex = optional_hash_str(hash, "annex").map(str::to_string);
         id.part = optional_hash_str(hash, "part").map(str::to_string);
+        id.subpart = optional_hash_str(hash, "subpart").map(str::to_string);
         Ok(id)
     }
 
@@ -315,6 +321,7 @@ impl BipmIdentifier {
         put(&mut object, "appendix", &self.appendix);
         put(&mut object, "annex", &self.annex);
         put(&mut object, "part", &self.part);
+        put(&mut object, "subpart", &self.subpart);
         Value::Object(object)
     }
 
@@ -1038,5 +1045,27 @@ mod tests {
                 "{input} unexpectedly parsed"
             );
         }
+    }
+
+    #[test]
+    fn the_structured_identifier_subpart_maps_through_the_hash() {
+        // The standoc bibdata `<subpart>` component is explicit on the
+        // key_value mapping (pubid#960); parsed identifiers never set it.
+        let parsed = parse("CIPM DECN 111-10-2");
+        assert_eq!(parsed.subpart, None);
+        assert!(parsed.to_hash().get("subpart").is_none());
+
+        let hash = json!({
+            "_type": "pubid:bipm:committee-document",
+            "group": "BIPM",
+            "number": "2-5-6",
+            "appendix": "3",
+            "annex": "4",
+            "part": "5",
+            "subpart": "6",
+        });
+        let id = BipmIdentifier::from_hash(&hash).expect("from_hash");
+        assert_eq!(id.subpart.as_deref(), Some("6"));
+        assert_eq!(id.to_hash(), hash);
     }
 }

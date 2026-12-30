@@ -47,7 +47,7 @@
     human: CEN Guide 414:2017
     urn: urn:cen:cen:414:2017
   style: v3
-- id: cen_cenelec.guide.0010
+- id: cen_cenelec.guide.0011
   identifier:
     _type: pubid:cencenelec:guide
     number: '25'
@@ -59,7 +59,7 @@
     human: CEN/CLC Guide 25:2023
     urn: urn:cen:cen-clc:25:2023
   style: v3
-- id: cen_cenelec.guide.0011
+- id: cen_cenelec.guide.0012
   identifier:
     _type: pubid:cencenelec:guide
     number: '28'
@@ -71,7 +71,7 @@
     human: CEN/CLC Guide 28:2014
     urn: urn:cen:cen-clc:28:2014
   style: v3
-- id: cen_cenelec.guide.0012
+- id: cen_cenelec.guide.0013
   identifier:
     _type: pubid:cencenelec:guide
     number: '32'
@@ -86,7 +86,7 @@
   non_normalized_aliases:
   - spelling: CEN-CLC Guide 32:2016
     style: v3
-- id: cen_cenelec.guide.0013
+- id: cen_cenelec.guide.0014
   identifier:
     _type: pubid:cencenelec:guide
     number: '34'
@@ -98,7 +98,7 @@
     human: CEN/CLC Guide 34:2021
     urn: urn:cen:cen-clc:34:2021
   style: v3
-- id: cen_cenelec.guide.0023
+- id: cen_cenelec.guide.0024
   identifier:
     _type: pubid:cencenelec:guide
     number: '1'
@@ -110,7 +110,7 @@
   non_normalized_aliases:
   - spelling: CLC GUIDE 1
     style: v3
-- id: cen_cenelec.guide.0024
+- id: cen_cenelec.guide.0025
   identifier:
     _type: pubid:cencenelec:guide
     number: '1'

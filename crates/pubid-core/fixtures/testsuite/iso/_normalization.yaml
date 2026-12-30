@@ -123,6 +123,24 @@
   to: ISO 19973-2/PDAM 1
 - from: ISO/IEC Directives, Part 1:2022 + IEC Supplement:2022
   to: ISO/IEC DIR 1:2022 + IEC SUP:2022
+- from: ISO 10033-1:2011+A1:2024
+  to: ISO 10033-1:2011+AMD1:2024
+- from: ISO 13061-3:2014+A1:2017
+  to: ISO 13061-3:2014+AMD1:2017
+- from: ISO 23233:2016+A1:2017
+  to: ISO 23233:2016+AMD1:2017
+- from: ISO 24221:2024+A1:2026
+  to: ISO 24221:2024+AMD1:2026
+- from: ISO 4918:2016+A1:2018
+  to: ISO 4918:2016+AMD1:2018
+- from: ISO 30134-2:2016+A1:2018
+  to: ISO 30134-2:2016+AMD1:2018
+- from: ISO/IEC 14443-2 AMD 1 CORR 1 (11/07)
+  to: ISO/IEC 14443-2/Amd 1/Cor 1:2007-11
+- from: 'ISO/IEC 9075-2:2016/Cor.2: 2022'
+  to: ISO/IEC 9075-2:2016/Cor 2:2022
+- from: ISO 9001:2015/AMD 1:2017 + COR 1:2018
+  to: ISO 9001:2015/AMD 1:2017/COR 1:2018
 - from: ISO 11783-2:2012/Cor.1:2012(fr)
   to: ISO 11783-2:2012/Cor 1:2012(fr)
 - from: ISO 1436:2009/Cor.1:2010(ru)
@@ -169,6 +187,12 @@
   to: ISO/IEC DIR IEC SUP:2022
 - from: ISO/IEC Directives, Part 1 -- Consolidated ISO Supplement
   to: ISO/IEC DIR 1 ISO SUP
+- from: ISO GUIDE 27:1983 (R10)
+  to: ISO Guide 27:1983 (R10)
+- from: ISO/IEC GUIDE 23:1982 (R10)
+  to: ISO/IEC Guide 23:1982 (R10)
+- from: ISO/IEC GUIDE28:2004 (R10)Ed 2
+  to: ISO/IEC Guide 28:2004 (R10)
 - from: Руководства ИСО 2
   to: ISO Guide 2
 - from: Руководства ИСО 82
@@ -199,6 +223,16 @@
   to: ISO/IEC Guide 38:1983
 - from: ISO/IEC GUIDE 39:1988
   to: ISO/IEC Guide 39:1988
+- from: ISO 10086-1:2000 (R05) Ed 1
+  to: ISO 10086-1:2000 (R05)
+- from: ISO 10303-44:2000 (R05) Ed 2
+  to: ISO 10303-44:2000 (R05)
+- from: ISO 15605:2000 Ed 1 (R10)
+  to: ISO 15605:2000 (R10)
+- from: ISO 5815-1:2003 (R08) Ed 1
+  to: ISO 5815-1:2003 (R08)
+- from: ISO 5815-2:2003 (R08) Ed 1
+  to: ISO 5815-2:2003 (R08)
 - from: ИСО 10335
   to: ISO 10335
 - from: ИСО 1126
@@ -357,6 +391,8 @@
   to: WD IWA 19
 - from: ISO/R 170-1960
   to: ISO/R 170:1960
+- from: ISO/IEC Guide 98-3 SUPP1 (11/08)
+  to: ISO/IEC Guide 98-3/Suppl 1:2008-11
 - from: ISO/TC 184/SC/QC 4 N246
   to: ISO/TC 184/SC/QC 4 N 246
 - from: ISO TC 46 N 3064

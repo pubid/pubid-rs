@@ -9564,7 +9564,7 @@
     human: NBS CIRC 9e8
     urn: urn:nist:circ:9.e8.supp
   style: v3
-- id: nist.circular.12259
+- id: nist.circular.12260
   identifier:
     _type: pubid:nist:circular
     number: '154'
@@ -9577,7 +9577,7 @@
     human: NBS.CIRC.154suprev
     urn: urn:nist:circ:154.supprev
   style: v3
-- id: nist.circular.12260
+- id: nist.circular.12261
   identifier:
     _type: pubid:nist:circular
     edition:
@@ -9590,7 +9590,7 @@
     human: NBS.CIRC.e2
     urn: urn:nist:circ:e2.supp
   style: v3
-- id: nist.circular.12261
+- id: nist.circular.12262
   identifier:
     _type: pubid:nist:circular
     publisher: NBS

@@ -1015,10 +1015,12 @@ impl NistIdentifier {
         }
 
         if let Some(edition) = &self.edition {
-            if !edition.original_prefix.is_empty() || self.number.is_some() {
-                result.push_str(&edition.render());
-            } else {
-                result.push_str(&format!(" {}", edition.render()));
+            if !self.deferred_dash_edition() {
+                if !edition.original_prefix.is_empty() || self.number.is_some() {
+                    result.push_str(&edition.render());
+                } else {
+                    result.push_str(&format!(" {}", edition.render()));
+                }
             }
         }
 
@@ -1055,6 +1057,15 @@ impl NistIdentifier {
             result.push_str(&format!("-upd{}", update.number));
         }
 
+        // A historical dash edition ("-N") deferred from the edition slot:
+        // the grammar reads the "-N" after the update, not after the
+        // number, so it re-parses to the same edition (pubid#954).
+        if self.deferred_dash_edition() {
+            if let Some(edition) = &self.edition {
+                result.push_str(&edition.render());
+            }
+        }
+
         if let Some(draft_number) = &self.draft_number {
             result.push_str(&format!(" {draft_number}pd"));
         } else if let Some(draft) = &self.draft {
@@ -1077,6 +1088,19 @@ impl NistIdentifier {
         }
 
         result
+    }
+
+    /// A historical dash edition ("-1") glued to the number reads back as
+    /// part of the report number ("NBS TN 7C-1" -> number "7C-1"), not as
+    /// an edition — so with an update also present the render/parse
+    /// closure breaks. The grammar reads the "-N" after the update
+    /// ("NBS TN 7C/Upd89-1"), so render it there instead (pubid#954).
+    fn deferred_dash_edition(&self) -> bool {
+        self.edition.as_ref().is_some_and(|edition| {
+            edition.kind == "-"
+                && edition.additional_text.is_empty()
+                && (self.update_component.is_some() || self.update.is_some())
+        })
     }
 
     /// `#append_mr_components`: the optional component tail of the MR face.
