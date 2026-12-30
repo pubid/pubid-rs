@@ -145,3 +145,11 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39], ''IS'', ''Fpr'', ''pr''] at line 1 char 10.'
+- id: cen_pfs.debt.0ffe47123db4
+  input: CEN ISO/TS 15694 (ISO/TS 15694:2004) AS
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x41-\x5a], [\x61-\x7a], '','', [E], [F], [A], [R], [D], [S],
+    '')''] at line 1 char 18.'

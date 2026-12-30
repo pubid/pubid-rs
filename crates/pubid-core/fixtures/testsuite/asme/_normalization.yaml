@@ -1,4 +1,8 @@
 ---
+- from: ASME BPVC Section VIII Div. 1:2023
+  to: ASME BPVC.VIII.1-2023
+- from: ASME BPVC-VIII-1:2023
+  to: ASME BPVC.VIII.1-2023
 - from: ASME B29.21M:1996 (R03)
   to: ASME B29.21M-1996 (R03)
 - from: ASME Y14.38:2007
@@ -32,7 +36,7 @@
 - from: ASME Y14.38 Addenda:2002
   to: ASME Y14.38-2002 Addenda
 - from: ASME PTC4.3:68(R91)
-  to: ASME PTC4.3-68 (R91)
+  to: ASME PTC4.3:68 (R91)
 - from: ASME PTC 6a-2000 (R2026)
   to: ASME PTC6a-2000 (R2026)
 - from: ASME 3A Appendices:2023
@@ -75,8 +79,12 @@
   to: ASME NUC CODE CASES-2025 (Digital)
 - from: ASME BPVC.CC.NC.S2:2025 (Digital)
   to: ASME BPVC.CC.NC.S2-2025 (Digital)
+- from: ASME NC (Code Cases)-2021 Supp1
+  to: ASME NC-2021 (CODE CASES) Supp1
+- from: ASME NC (Code Cases)-2021 Supp2
+  to: ASME NC-2021 (CODE CASES) Supp2
 - from: ASME NUC Code Cases:2019
-  to: ASME NUC Code Cases-2019
+  to: ASME NUC CODE CASES-2019
 - from: ASME AG-1A Addenda:2004
   to: ASME AG-1A-2004 Addenda
 - from: ASME STP-NU-062:2013
@@ -112,7 +120,7 @@
 - from: ASME 3977-2:2000
   to: ASME 3977-2-2000
 - from: ASME Y14.7.2:78(R99)
-  to: ASME Y14.7.2-78 (R99)
+  to: ASME Y14.7.2:78 (R99)
 - from: ASME B30.25A Addenda:2001
   to: ASME B30.25A-2001 Addenda
 - from: ASME TR A17.1-8.4:2013 Supp1
@@ -132,7 +140,7 @@
 - from: ASME A17.2.2 ADD A:1998
   to: ASME A17.2.2-1998 ADD A
 - from: ASME PTC31:72(R91)
-  to: ASME PTC31-72 (R91)
+  to: ASME PTC31:72 (R91)
 - from: ASME A18.1:2005 Errata
   to: ASME A18.1-2005 Errata
 - from: ASME B5.35:1983 (R02) (+ Errata)
@@ -196,9 +204,9 @@
 - from: ASME A18.1B:2001 Addenda
   to: ASME A18.1B-2001 Addenda
 - from: ASME PvHO-1:2007
-  to: ASME PvHO-1-2007
+  to: ASME PVHO-1-2007
 - from: ASME PvHO-2:2003
-  to: ASME PvHO-2-2003
+  to: ASME PVHO-2-2003
 - from: ASME 1:2023
   to: ASME 1-2023
 - from: ASME 1:2023 (Digital)
@@ -346,13 +354,13 @@
 - from: ASME STS-1A:2000 (10/03)
   to: ASME STS-1A-2000 (10/03)
 - from: ASME Y32.18:72(R08)
-  to: ASME Y32.18-72 (R08)
+  to: ASME Y32.18:72 (R08)
 - from: ASME B94.9:1999 (+ Errata)
   to: ASME B94.9-1999 (+ Errata)
 - from: ASME B89.1.9:2002 Errata
   to: ASME B89.1.9-2002 Errata
 - from: ASME B18.10:96(R00)
-  to: ASME B18.10-96 (R00)
+  to: ASME B18.10:96 (R00)
 - from: ASME B56.1B:2003 Erratum
   to: ASME B56.1B-2003 Erratum
 - from: ASME OMA-S/G:2001 Addenda

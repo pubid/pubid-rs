@@ -85,14 +85,52 @@ pub struct AsmeIdentifier {
 /// null-valued members dropped, a top-level capture array folded.
 type Tree = Map<String, Value>;
 
+/// The Roman-numeral sections, longest first so `VIII` wins over `V`.
+const ROMAN_SECTION: &str = "XIII|XII|XI|VIII|VII|VI|IV|IX|X|III|II|V|I";
+
+/// The asme.org store prints a BPVC subdivision in words — "ASME BPVC
+/// Section VIII Div. 1:2023" — where the catalogue designation is dotted
+/// ("ASME BPVC.VIII.1-2023", the docidentifier relaton-data-asme records).
+/// The product URL prints the same subdivision with dashes
+/// ("BPVC-VIII-1"). Both normalize to the dotted spell the grammar reads
+/// (the gem's `Parser.normalize_input`, pubid#916).
+fn normalize_input(input: &str) -> String {
+    use std::sync::LazyLock;
+    static VERBOSE: LazyLock<regex::Regex> = LazyLock::new(|| {
+        crate::regex_cache::cached_regex(&format!(
+            r"^(?P<head>ASME\s+BPVC)\s+(?i:Section)\s+(?P<section>{ROMAN_SECTION})\b(?:\s*,?\s*(?i:Division|Div\.?)\s*(?P<division>\d)\b)?"
+        ))
+    });
+    static SUBDIVISION: LazyLock<regex::Regex> = LazyLock::new(|| {
+        crate::regex_cache::cached_regex(&format!(
+            r"^(?P<head>ASME\s+BPVC)[.-](?P<section>{ROMAN_SECTION})[.-](?P<division>\d)\b"
+        ))
+    });
+    let caps = VERBOSE
+        .captures(input)
+        .or_else(|| SUBDIVISION.captures(input));
+    let Some(caps) = caps else {
+        return input.to_string();
+    };
+    let whole = caps.get(0).expect("the whole match");
+    let head = caps.name("head").expect("head").as_str();
+    let section = caps.name("section").expect("section").as_str();
+    let division = caps
+        .name("division")
+        .map(|m| format!(".{}", m.as_str()))
+        .unwrap_or_default();
+    format!("{head}.{section}{division}{}", &input[whole.end()..])
+}
+
 impl AsmeIdentifier {
     /// The artifact entry the grammar exposes.
     pub const ENTRY: &'static str = "identifier";
 
     /// Parse an input through the vendored artifact.
     pub fn parse(input: &str) -> Result<Self> {
+        let normalized = normalize_input(input);
         let artifact = asme_artifact()?;
-        let bound = artifact.parse_and_bind(Self::ENTRY, input)?;
+        let bound = artifact.parse_and_bind(Self::ENTRY, &normalized)?;
         Self::build(&bound)
     }
 
@@ -926,5 +964,35 @@ mod tests {
         assert_eq!(split("ASME B30.1-2020"), None);
         assert_eq!(split("Revision of "), None);
         assert_eq!(split(""), None);
+    }
+
+    #[test]
+    fn the_bpvc_verbose_and_dash_subdivisions_normalize_to_the_dotted_designation() {
+        // The asme.org store's verbose spelling and the product URL's dash
+        // form both carry the catalogue designation (pubid#916).
+        for input in [
+            "ASME BPVC Section VIII Div. 1:2023",
+            "ASME BPVC Section VIII, Division 1:2023",
+            "ASME BPVC-VIII-1:2023",
+            "ASME BPVC.VIII-1:2023",
+            "ASME BPVC-VIII.1:2023",
+        ] {
+            let id = AsmeIdentifier::parse(input).expect(input);
+            assert_eq!(id.number, "BPVC.VIII.1", "{input}");
+            assert_eq!(id.year.as_deref(), Some("2023"), "{input}");
+            assert_eq!(id.to_human(), "ASME BPVC.VIII.1-2023", "{input}");
+            assert_eq!(id.to_urn(), "urn:asme:asme:BPVC.VIII.1:2023", "{input}");
+        }
+        // The division is a single digit at a word boundary (a year glued
+        // to the section is not one), and subdivisions beyond the
+        // section/division pair keep their spelling.
+        for input in [
+            "ASME BPVC.I-2021",
+            "ASME BPVC.III.1.NB-2023",
+            "ASME BPVC-CC-BPV-2019",
+        ] {
+            let id = AsmeIdentifier::parse(input).expect(input);
+            assert_eq!(id.to_human(), input, "{input}");
+        }
     }
 }

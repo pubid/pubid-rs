@@ -450,27 +450,27 @@
   ],
   "cen_cenelec": [
     {
-      "id": "cen_cenelec.amendment.0008",
+      "id": "cen_cenelec.amendment.0009",
       "input": "CEN ISO/TS 21003-7:2008/A1:2010",
       "urn": "urn:cen:cen:iso:ts:21003-7:2008:amd:1:2010"
     },
     {
-      "id": "cen_cenelec.amendment.0062",
+      "id": "cen_cenelec.amendment.0063",
       "input": "EN 13250:2000/A1:2005",
       "urn": "urn:cen:en:13250:2000:amd:1:2005"
     },
     {
-      "id": "cen_cenelec.amendment.0067",
+      "id": "cen_cenelec.amendment.0068",
       "input": "EN 13251:2000/A1:2005",
       "urn": "urn:cen:en:13251:2000:amd:1:2005"
     },
     {
-      "id": "cen_cenelec.amendment.0072",
+      "id": "cen_cenelec.amendment.0073",
       "input": "EN 13252:2000/A1:2005",
       "urn": "urn:cen:en:13252:2000:amd:1:2005"
     },
     {
-      "id": "cen_cenelec.amendment.0077",
+      "id": "cen_cenelec.amendment.0078",
       "input": "EN 13253:2000/A1:2005",
       "urn": "urn:cen:en:13253:2000:amd:1:2005"
     }
@@ -478,28 +478,28 @@
   "cen_pfs": [
     {
       "id": "cen_pfs.adopted_european_norm.0006",
+      "input": "CEN ISO/TS 15694:2004",
+      "urn": "urn:cen:cen:iso:ts:15694:2004"
+    },
+    {
+      "id": "cen_pfs.adopted_european_norm.0007",
       "input": "CEN ISO/TS 21003-7",
       "urn": "urn:cen:cen:iso:ts:21003-7"
     },
     {
-      "id": "cen_pfs.adopted_european_norm.0007",
+      "id": "cen_pfs.adopted_european_norm.0008",
       "input": "CEN ISO/TS 21003-7:2008",
       "urn": "urn:cen:cen:iso:ts:21003-7:2008"
     },
     {
-      "id": "cen_pfs.adopted_european_norm.0009",
+      "id": "cen_pfs.adopted_european_norm.0010",
       "input": "CEN ISO/TS 21003-7:2019",
       "urn": "urn:cen:cen:iso:ts:21003-7:2019"
     },
     {
-      "id": "cen_pfs.adopted_european_norm.0052",
+      "id": "cen_pfs.adopted_european_norm.0053",
       "input": "CR ISO 13434:1999",
       "urn": "urn:cen:cr:iso:13434:1999"
-    },
-    {
-      "id": "cen_pfs.adopted_european_norm.0138",
-      "input": "EN 60065:2014",
-      "urn": "urn:cen:en:iec:60065:2014"
     }
   ],
   "cie": [
@@ -1004,17 +1004,17 @@
       "urn": "urn:iso:std:iec:62366:-1:amd:1:2020:v1"
     },
     {
-      "id": "iso.amendment.0060",
+      "id": "iso.amendment.0062",
       "input": "ISO 10231:2003/Amd 1:2015",
       "urn": "urn:iso:std:iso:10231:amd:1:2015:v1"
     },
     {
-      "id": "iso.amendment.0196",
+      "id": "iso.amendment.0199",
       "input": "ISO 105-B01:1994/AMD 1:1998",
       "urn": "urn:iso:std:iso:105:-B01:amd:1:1998:v1"
     },
     {
-      "id": "iso.amendment.0199",
+      "id": "iso.amendment.0202",
       "input": "ISO 105-B02:1994/AMD 1:1998",
       "urn": "urn:iso:std:iso:105:-B02:amd:1:1998:v1"
     }

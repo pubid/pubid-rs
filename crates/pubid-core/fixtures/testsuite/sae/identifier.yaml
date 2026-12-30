@@ -251,6 +251,26 @@
 - id: sae.identifier.0022
   identifier:
     _type: pubid:sae:identifier
+    number: 12810AR-6
+    type:
+      abbr: AS
+  representations:
+    human: SAE AS12810AR-6
+    urn: urn:sae:as:12810AR-6
+  style: v3
+- id: sae.identifier.0023
+  identifier:
+    _type: pubid:sae:identifier
+    number: 12840AR-5
+    type:
+      abbr: AS
+  representations:
+    human: SAE AS12840AR-5
+    urn: urn:sae:as:12840AR-5
+  style: v3
+- id: sae.identifier.0024
+  identifier:
+    _type: pubid:sae:identifier
     number: '22520'
     part: '45'
     type:
@@ -260,7 +280,7 @@
     human: SAE AS22520/45A
     urn: urn:sae:as:22520/45A
   style: v3
-- id: sae.identifier.0023
+- id: sae.identifier.0025
   identifier:
     _type: pubid:sae:identifier
     number: '5259'
@@ -273,7 +293,7 @@
     human: SAE AS5259/7A_A1
     urn: urn:sae:as:5259/7A_A1
   style: v3
-- id: sae.identifier.0024
+- id: sae.identifier.0026
   identifier:
     _type: pubid:sae:identifier
     number: '7222'
@@ -286,7 +306,7 @@
     human: SAE AS7222B:1998(S2024)
     urn: urn:sae:as:7222B:1998
   style: v3
-- id: sae.identifier.0025
+- id: sae.identifier.0027
   identifier:
     _type: pubid:sae:identifier
     number: 1_19LT5CORV
@@ -297,7 +317,7 @@
     human: SAE CPGM1_19LT5CORV:2018
     urn: urn:sae:cpgm:1_19LT5CORV:2018
   style: v3
-- id: sae.identifier.0026
+- id: sae.identifier.0028
   identifier:
     _type: pubid:sae:identifier
     number: 649-1
@@ -308,7 +328,7 @@
     human: SAE EIA-649-1A
     urn: urn:sae:eia:649-1A
   style: v3
-- id: sae.identifier.0027
+- id: sae.identifier.0029
   identifier:
     _type: pubid:sae:identifier
     number: EDIF1
@@ -319,7 +339,7 @@
     human: SAE EIA-EDIF1:2016
     urn: urn:sae:eia:EDIF1:2016
   style: v3
-- id: sae.identifier.0028
+- id: sae.identifier.0030
   identifier:
     _type: pubid:sae:identifier
     number: '4899'
@@ -331,7 +351,7 @@
     human: SAE EIA-STD-4899D:2025
     urn: urn:sae:eia-std:4899D:2025
   style: v3
-- id: sae.identifier.0029
+- id: sae.identifier.0031
   identifier:
     _type: pubid:sae:identifier
     number: '0001'
@@ -341,7 +361,7 @@
     human: SAE GEIA-STD-0001
     urn: urn:sae:geia-std:0001
   style: v3
-- id: sae.identifier.0030
+- id: sae.identifier.0032
   identifier:
     _type: pubid:sae:identifier
     number: 0005-1
@@ -353,7 +373,7 @@
     human: SAE GEIA-STD-0005-1B:2023
     urn: urn:sae:geia-std:0005-1B:2023
   style: v3
-- id: sae.identifier.0031
+- id: sae.identifier.0033
   identifier:
     _type: pubid:sae:identifier
     number: '0006'
@@ -365,7 +385,7 @@
     human: SAE GEIA-STD-0006C:2021
     urn: urn:sae:geia-std:0006C:2021
   style: v3
-- id: sae.identifier.0032
+- id: sae.identifier.0034
   identifier:
     _type: pubid:sae:identifier
     number: '1132'
@@ -378,7 +398,7 @@
     human: SAE J1132_197601
     urn: urn:sae:j:1132:197601
   style: v3
-- id: sae.identifier.0033
+- id: sae.identifier.0035
   identifier:
     _type: pubid:sae:identifier
     number: '1744'
@@ -391,7 +411,7 @@
     human: SAE J1744_199406
     urn: urn:sae:j:1744:199406
   style: v3
-- id: sae.identifier.0034
+- id: sae.identifier.0036
   identifier:
     _type: pubid:sae:identifier
     number: '1939'
@@ -401,7 +421,7 @@
     human: SAE J1939
     urn: urn:sae:j:1939
   style: v3
-- id: sae.identifier.0035
+- id: sae.identifier.0037
   identifier:
     _type: pubid:sae:identifier
     number: 1939-71
@@ -412,7 +432,7 @@
     human: SAE J1939-71:2020
     urn: urn:sae:j:1939-71:2020
   style: v3
-- id: sae.identifier.0036
+- id: sae.identifier.0038
   identifier:
     _type: pubid:sae:identifier
     number: '2945'
@@ -423,7 +443,7 @@
     human: SAE J2945/AS
     urn: urn:sae:j:2945/AS
   style: v3
-- id: sae.identifier.0037
+- id: sae.identifier.0039
   identifier:
     _type: pubid:sae:identifier
     number: '3016'
@@ -433,7 +453,7 @@
     human: SAE J3016
     urn: urn:sae:j:3016
   style: v3
-- id: sae.identifier.0038
+- id: sae.identifier.0040
   identifier:
     _type: pubid:sae:identifier
     number: '3016'
@@ -446,7 +466,20 @@
     human: SAE J3016_202104
     urn: urn:sae:j:3016:202104
   style: v3
-- id: sae.identifier.0039
+- id: sae.identifier.0041
+  identifier:
+    _type: pubid:sae:identifier
+    number: 3097Z26
+    date:
+      year: 2026
+      month: 4
+    type:
+      abbr: J
+  representations:
+    human: SAE J3097Z26_202604
+    urn: urn:sae:j:3097Z26:202604
+  style: v3
+- id: sae.identifier.0042
   identifier:
     _type: pubid:sae:identifier
     number: '3117'
@@ -460,7 +493,7 @@
     human: SAE J3117/2_202209
     urn: urn:sae:j:3117/2:202209
   style: v3
-- id: sae.identifier.0040
+- id: sae.identifier.0043
   identifier:
     _type: pubid:sae:identifier
     number: '2203'
@@ -471,7 +504,7 @@
     human: SAE MAM2203:2002
     urn: urn:sae:mam:2203:2002
   style: v3
-- id: sae.identifier.0041
+- id: sae.identifier.0044
   identifier:
     _type: pubid:sae:identifier
     number: '21600'
@@ -483,7 +516,93 @@
     human: SAE MAP21600B:2019
     urn: urn:sae:map:21600B:2019
   style: v3
-- id: sae.identifier.0042
+- id: sae.identifier.0045
+  identifier:
+    _type: pubid:sae:identifier
+    number: '1007'
+    type:
+      abbr: SAE
+    revision: A
+  representations:
+    human: SAE SAE1007A
+    urn: urn:sae:sae:1007A
+  style: v3
+- id: sae.identifier.0046
+  identifier:
+    _type: pubid:sae:identifier
+    number: '1007'
+    year: '2024'
+    type:
+      abbr: SAE
+    revision: A
+  representations:
+    human: SAE SAE1007A:2024
+    urn: urn:sae:sae:1007A:2024
+  style: v3
+- id: sae.identifier.0047
+  identifier:
+    _type: pubid:sae:identifier
+    number: '1008'
+    type:
+      abbr: SAE
+    revision: A
+  representations:
+    human: SAE SAE1008A
+    urn: urn:sae:sae:1008A
+  style: v3
+- id: sae.identifier.0048
+  identifier:
+    _type: pubid:sae:identifier
+    number: '1010'
+    type:
+      abbr: SAE
+    revision: A
+  representations:
+    human: SAE SAE1010A
+    urn: urn:sae:sae:1010A
+  style: v3
+- id: sae.identifier.0049
+  identifier:
+    _type: pubid:sae:identifier
+    number: '1025'
+    type:
+      abbr: SAE
+  representations:
+    human: SAE SAE1025
+    urn: urn:sae:sae:1025
+  style: v3
+- id: sae.identifier.0050
+  identifier:
+    _type: pubid:sae:identifier
+    number: '1026'
+    type:
+      abbr: SAE
+  representations:
+    human: SAE SAE1026
+    urn: urn:sae:sae:1026
+  style: v3
+- id: sae.identifier.0051
+  identifier:
+    _type: pubid:sae:identifier
+    number: '6906'
+    type:
+      abbr: SAE
+    revision: A
+  representations:
+    human: SAE SAE6906A
+    urn: urn:sae:sae:6906A
+  style: v3
+- id: sae.identifier.0052
+  identifier:
+    _type: pubid:sae:identifier
+    number: '8579'
+    type:
+      abbr: SAE
+  representations:
+    human: SAE SAE8579
+    urn: urn:sae:sae:8579
+  style: v3
+- id: sae.identifier.0053
   identifier:
     _type: pubid:sae:identifier
     number: '0017'

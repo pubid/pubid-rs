@@ -703,7 +703,8 @@ fn optional_str(value: &Option<String>) -> &str {
 /// The parser-side normalization (the reference's `Parser.parse`):
 /// non-breaking/soft hyphens to dashes, the `#` comment tail and the
 /// `(corrigendum)` parenthetical off, the `CEN-CLC` and `GUIDE`
-/// spellings to their canonical faces.
+/// spellings to their canonical faces, and the catalogue's
+/// source-designation tail folded onto the adoption.
 fn preprocess(input: &str) -> String {
     let normalized = input
         .replace(['\u{2011}', '\u{00AD}'], "-")
@@ -715,7 +716,36 @@ fn preprocess(input: &str) -> String {
         None => normalized.as_str(),
     }
     .trim();
-    drop_parenthetical(stripped).to_string()
+    strip_source_designation_tail(drop_parenthetical(stripped))
+}
+
+/// "CEN ISO/TS 15694 (ISO/TS 15694:2004) AS" -> "CEN ISO/TS 15694:2004":
+/// the parenthesised source is the adopted document
+/// ("ISO/TS 15694:2004"), and its year is the adoption's own when the
+/// designation does not already carry one (pubid#920).
+fn strip_source_designation_tail(input: &str) -> String {
+    use std::sync::LazyLock;
+    static TAIL: LazyLock<regex::Regex> = LazyLock::new(|| {
+        crate::regex_cache::cached_regex(r"\s*\((?P<source>(?:ISO|IEC|CISPR)[^()]*)\)\s+AS$")
+    });
+    static SOURCE_YEAR: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r":(\d{4})$"));
+    static PREFIX_YEAR: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r":\d{4}$"));
+    let Some(caps) = TAIL.captures(input) else {
+        return input.to_string();
+    };
+    let whole = caps.get(0).expect("the whole match");
+    let prefix = &input[..whole.start()];
+    let source = caps.name("source").expect("source").as_str();
+    let year = SOURCE_YEAR
+        .captures(source)
+        .and_then(|caps| caps.get(1))
+        .map(|m| m.as_str());
+    match year {
+        Some(year) if !PREFIX_YEAR.is_match(prefix) => format!("{prefix}:{year}"),
+        _ => prefix.to_string(),
+    }
 }
 
 /// Strip a trailing `(...)` only when it mentions "corrigendum".
@@ -2102,5 +2132,31 @@ mod tests {
             assert_eq!(rebuilt.to_hash(), parsed.to_hash(), "{spelling}");
             assert_eq!(rebuilt.to_human(), parsed.to_human(), "{spelling}");
         }
+    }
+
+    #[test]
+    fn the_catalogue_source_designation_tail_folds_onto_the_adoption() {
+        // The BSI storefront prints an adopted norm's origin designation in
+        // parentheses and marks the row "AS"; the year comes from the
+        // source (pubid#920).
+        let id = CenIdentifier::parse("CEN ISO/TS 15694 (ISO/TS 15694:2004) AS").expect("parse");
+        assert_eq!(id.to_human(), "CEN ISO/TS 15694:2004");
+        assert_eq!(id.to_urn(), "urn:cen:cen:iso:ts:15694:2004");
+        assert_eq!(id.to_hash()["adopted"]["number"], json!("15694"));
+        assert_eq!(id.to_hash()["adopted"]["year"], json!("2004"));
+        // A designation that already carries its year keeps it.
+        let kept =
+            CenIdentifier::parse("CEN ISO/TS 15694:2004 (ISO/TS 15694:2004) AS").expect("parse");
+        assert_eq!(kept.to_human(), "CEN ISO/TS 15694:2004");
+        // The tail without an `AS` marker or with a non-source parenthetical
+        // is untouched.
+        assert_eq!(
+            super::strip_source_designation_tail("CEN ISO/TS 15694 (ISO/TS 15694:2004)"),
+            "CEN ISO/TS 15694 (ISO/TS 15694:2004)"
+        );
+        assert_eq!(
+            super::strip_source_designation_tail("EN 1234 (corrigendum) AS"),
+            "EN 1234 (corrigendum) AS"
+        );
     }
 }

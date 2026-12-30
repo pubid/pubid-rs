@@ -3626,20 +3626,6 @@
 - id: asme.standard.0319
   identifier:
     _type: pubid:asme:standard
-    number: B18.10-96
-    publisher: ASME
-    year: '00'
-    reaffirmation: R00
-  representations:
-    human: ASME B18.10-96:00 (R00)
-    urn: urn:asme:asme:B18.10-96:00:reaff.R00
-  style: v3
-  non_normalized_aliases:
-  - spelling: ASME B18.10-96 (R00)
-    style: v3
-- id: asme.standard.0320
-  identifier:
-    _type: pubid:asme:standard
     number: B18.10
     publisher: ASME
     year: '96'
@@ -3651,7 +3637,7 @@
   non_normalized_aliases:
   - spelling: ASME B18.10:96(R00)
     style: v3
-- id: asme.standard.0321
+- id: asme.standard.0320
   identifier:
     _type: pubid:asme:standard
     number: B18.12
@@ -3661,7 +3647,7 @@
     human: ASME B18.12-2012
     urn: urn:asme:asme:B18.12:2012
   style: v3
-- id: asme.standard.0322
+- id: asme.standard.0321
   identifier:
     _type: pubid:asme:standard
     number: B18.12
@@ -3671,7 +3657,7 @@
     human: ASME B18.12-2020
     urn: urn:asme:asme:B18.12:2020
   style: v3
-- id: asme.standard.0323
+- id: asme.standard.0322
   identifier:
     _type: pubid:asme:standard
     number: B18.15
@@ -3681,7 +3667,7 @@
     human: ASME B18.15-2015
     urn: urn:asme:asme:B18.15:2015
   style: v3
-- id: asme.standard.0324
+- id: asme.standard.0323
   identifier:
     _type: pubid:asme:standard
     number: B18.18.2M
@@ -3695,7 +3681,7 @@
   non_normalized_aliases:
   - spelling: ASME B18.18.2M Supp:1994
     style: v3
-- id: asme.standard.0325
+- id: asme.standard.0324
   identifier:
     _type: pubid:asme:standard
     number: B18.2.1
@@ -3705,7 +3691,7 @@
     human: ASME B18.2.1 Erratum (2003)
     urn: urn:asme:asme:B18.2.1
   style: v3
-- id: asme.standard.0326
+- id: asme.standard.0325
   identifier:
     _type: pubid:asme:standard
     number: B18.2.1
@@ -3715,7 +3701,7 @@
     human: ASME B18.2.1-2012
     urn: urn:asme:asme:B18.2.1:2012
   style: v3
-- id: asme.standard.0327
+- id: asme.standard.0326
   identifier:
     _type: pubid:asme:standard
     number: B18.2.1
@@ -3729,7 +3715,7 @@
   non_normalized_aliases:
   - spelling: ASME B18.2.1:2012 (Including Errata)
     style: v3
-- id: asme.standard.0328
+- id: asme.standard.0327
   identifier:
     _type: pubid:asme:standard
     number: B18.2.2
@@ -3739,7 +3725,7 @@
     human: ASME B18.2.2-2015
     urn: urn:asme:asme:B18.2.2:2015
   style: v3
-- id: asme.standard.0329
+- id: asme.standard.0328
   identifier:
     _type: pubid:asme:standard
     number: B18.2.2
@@ -3749,7 +3735,7 @@
     human: ASME B18.2.2-2022
     urn: urn:asme:asme:B18.2.2:2022
   style: v3
-- id: asme.standard.0330
+- id: asme.standard.0329
   identifier:
     _type: pubid:asme:standard
     number: B18.2.6
@@ -3759,7 +3745,7 @@
     human: ASME B18.2.6 Supp1 (05/11)
     urn: urn:asme:asme:B18.2.6
   style: v3
-- id: asme.standard.0331
+- id: asme.standard.0330
   identifier:
     _type: pubid:asme:standard
     number: B18.21.1
@@ -3769,7 +3755,7 @@
     human: ASME B18.21.1-2009
     urn: urn:asme:asme:B18.21.1:2009
   style: v3
-- id: asme.standard.0332
+- id: asme.standard.0331
   identifier:
     _type: pubid:asme:standard
     number: B18.29.1
@@ -3784,7 +3770,7 @@
   non_normalized_aliases:
   - spelling: ASME B18.29.1:1993 (+ Errata) (R07)
     style: v3
-- id: asme.standard.0333
+- id: asme.standard.0332
   identifier:
     _type: pubid:asme:standard
     number: B18.3
@@ -3794,7 +3780,7 @@
     human: ASME B18.3-2012
     urn: urn:asme:asme:B18.3:2012
   style: v3
-- id: asme.standard.0334
+- id: asme.standard.0333
   identifier:
     _type: pubid:asme:standard
     number: B18.3
@@ -3806,7 +3792,7 @@
     urn: urn:asme:asme:B18.3:20XX:revnote.[Draft Proposed Revision of ASME B18.3-2012
       (R2017)]
   style: v3
-- id: asme.standard.0335
+- id: asme.standard.0334
   identifier:
     _type: pubid:asme:standard
     number: B18.31.2
@@ -3816,7 +3802,7 @@
     human: ASME B18.31.2-2014
     urn: urn:asme:asme:B18.31.2:2014
   style: v3
-- id: asme.standard.0336
+- id: asme.standard.0335
   identifier:
     _type: pubid:asme:standard
     number: B18.6.3
@@ -3826,7 +3812,7 @@
     human: ASME B18.6.3-2013
     urn: urn:asme:asme:B18.6.3:2013
   style: v3
-- id: asme.standard.0337
+- id: asme.standard.0336
   identifier:
     _type: pubid:asme:standard
     number: B18.6.3
@@ -3836,7 +3822,7 @@
     human: ASME B18.6.3-2024
     urn: urn:asme:asme:B18.6.3:2024
   style: v3
-- id: asme.standard.0338
+- id: asme.standard.0337
   identifier:
     _type: pubid:asme:standard
     number: B18.8.1
@@ -3846,7 +3832,7 @@
     human: ASME B18.8.1-2014
     urn: urn:asme:asme:B18.8.1:2014
   style: v3
-- id: asme.standard.0339
+- id: asme.standard.0338
   identifier:
     _type: pubid:asme:standard
     number: B18.8.2
@@ -3856,7 +3842,7 @@
     human: ASME B18.8.2-2020
     urn: urn:asme:asme:B18.8.2:2020
   style: v3
-- id: asme.standard.0340
+- id: asme.standard.0339
   identifier:
     _type: pubid:asme:standard
     number: B20.1
@@ -3866,7 +3852,7 @@
     human: ASME B20.1-2003
     urn: urn:asme:asme:B20.1:2003
   style: v3
-- id: asme.standard.0341
+- id: asme.standard.0340
   identifier:
     _type: pubid:asme:standard
     number: B20.1
@@ -3876,7 +3862,7 @@
     human: ASME B20.1-2009
     urn: urn:asme:asme:B20.1:2009
   style: v3
-- id: asme.standard.0342
+- id: asme.standard.0341
   identifier:
     _type: pubid:asme:standard
     number: B20.1
@@ -3886,7 +3872,7 @@
     human: ASME B20.1-2012
     urn: urn:asme:asme:B20.1:2012
   style: v3
-- id: asme.standard.0343
+- id: asme.standard.0342
   identifier:
     _type: pubid:asme:standard
     number: B20.1
@@ -3896,7 +3882,7 @@
     human: ASME B20.1-2015
     urn: urn:asme:asme:B20.1:2015
   style: v3
-- id: asme.standard.0344
+- id: asme.standard.0343
   identifier:
     _type: pubid:asme:standard
     number: B20.1
@@ -3906,7 +3892,7 @@
     human: ASME B20.1-2018
     urn: urn:asme:asme:B20.1:2018
   style: v3
-- id: asme.standard.0345
+- id: asme.standard.0344
   identifier:
     _type: pubid:asme:standard
     number: B20.1
@@ -3916,7 +3902,7 @@
     human: ASME B20.1-2021
     urn: urn:asme:asme:B20.1:2021
   style: v3
-- id: asme.standard.0346
+- id: asme.standard.0345
   identifier:
     _type: pubid:asme:standard
     number: B20.1
@@ -3926,7 +3912,7 @@
     human: ASME B20.1-2024
     urn: urn:asme:asme:B20.1:2024
   style: v3
-- id: asme.standard.0347
+- id: asme.standard.0346
   identifier:
     _type: pubid:asme:standard
     number: B29-15M
@@ -3937,7 +3923,7 @@
     human: ASME B29-15M-1997 (R2021)
     urn: urn:asme:asme:B29-15M:1997:reaff.R2021
   style: v3
-- id: asme.standard.0348
+- id: asme.standard.0347
   identifier:
     _type: pubid:asme:standard
     number: B29.100
@@ -3951,7 +3937,7 @@
   non_normalized_aliases:
   - spelling: ASME B29.100:2002 Erratum
     style: v3
-- id: asme.standard.0349
+- id: asme.standard.0348
   identifier:
     _type: pubid:asme:standard
     number: B29.21M
@@ -3965,7 +3951,7 @@
   non_normalized_aliases:
   - spelling: ASME B29.21M:1996 (R03)
     style: v3
-- id: asme.standard.0350
+- id: asme.standard.0349
   identifier:
     _type: pubid:asme:standard
     number: B29.300
@@ -3976,7 +3962,7 @@
     human: ASME B29.300-2015 (R2021)
     urn: urn:asme:asme:B29.300:2015:reaff.R2021
   style: v3
-- id: asme.standard.0351
+- id: asme.standard.0350
   identifier:
     _type: pubid:asme:standard
     number: B30.1
@@ -3986,7 +3972,7 @@
     human: ASME B30.1-2015
     urn: urn:asme:asme:B30.1:2015
   style: v3
-- id: asme.standard.0352
+- id: asme.standard.0351
   identifier:
     _type: pubid:asme:standard
     number: B30.1
@@ -3996,7 +3982,7 @@
     human: ASME B30.1-2020
     urn: urn:asme:asme:B30.1:2020
   style: v3
-- id: asme.standard.0353
+- id: asme.standard.0352
   identifier:
     _type: pubid:asme:standard
     number: B30.10
@@ -4006,7 +3992,7 @@
     human: ASME B30.10-2009
     urn: urn:asme:asme:B30.10:2009
   style: v3
-- id: asme.standard.0354
+- id: asme.standard.0353
   identifier:
     _type: pubid:asme:standard
     number: B30.10
@@ -4016,7 +4002,7 @@
     human: ASME B30.10-2014
     urn: urn:asme:asme:B30.10:2014
   style: v3
-- id: asme.standard.0355
+- id: asme.standard.0354
   identifier:
     _type: pubid:asme:standard
     number: B30.10
@@ -4026,7 +4012,7 @@
     human: ASME B30.10-2019
     urn: urn:asme:asme:B30.10:2019
   style: v3
-- id: asme.standard.0356
+- id: asme.standard.0355
   identifier:
     _type: pubid:asme:standard
     number: B30.10
@@ -4036,7 +4022,7 @@
     human: ASME B30.10-2024
     urn: urn:asme:asme:B30.10:2024
   style: v3
-- id: asme.standard.0357
+- id: asme.standard.0356
   identifier:
     _type: pubid:asme:standard
     number: B30.12
@@ -4046,7 +4032,7 @@
     human: ASME B30.12-2011
     urn: urn:asme:asme:B30.12:2011
   style: v3
-- id: asme.standard.0358
+- id: asme.standard.0357
   identifier:
     _type: pubid:asme:standard
     number: B30.12
@@ -4056,7 +4042,7 @@
     human: ASME B30.12-2024
     urn: urn:asme:asme:B30.12:2024
   style: v3
-- id: asme.standard.0359
+- id: asme.standard.0358
   identifier:
     _type: pubid:asme:standard
     number: B30.13
@@ -4066,7 +4052,7 @@
     human: ASME B30.13-2011
     urn: urn:asme:asme:B30.13:2011
   style: v3
-- id: asme.standard.0360
+- id: asme.standard.0359
   identifier:
     _type: pubid:asme:standard
     number: B30.13
@@ -4076,7 +4062,7 @@
     human: ASME B30.13-2017
     urn: urn:asme:asme:B30.13:2017
   style: v3
-- id: asme.standard.0361
+- id: asme.standard.0360
   identifier:
     _type: pubid:asme:standard
     number: B30.13
@@ -4086,7 +4072,7 @@
     human: ASME B30.13-2022
     urn: urn:asme:asme:B30.13:2022
   style: v3
-- id: asme.standard.0362
+- id: asme.standard.0361
   identifier:
     _type: pubid:asme:standard
     number: B30.14
@@ -4096,7 +4082,7 @@
     human: ASME B30.14 Addenda A (97)
     urn: urn:asme:asme:B30.14
   style: v3
-- id: asme.standard.0363
+- id: asme.standard.0362
   identifier:
     _type: pubid:asme:standard
     number: B30.14
@@ -4106,7 +4092,7 @@
     human: ASME B30.14 Addenda B (99)
     urn: urn:asme:asme:B30.14
   style: v3
-- id: asme.standard.0364
+- id: asme.standard.0363
   identifier:
     _type: pubid:asme:standard
     number: B30.14
@@ -4116,7 +4102,7 @@
     human: ASME B30.14 Addenda C (01)
     urn: urn:asme:asme:B30.14
   style: v3
-- id: asme.standard.0365
+- id: asme.standard.0364
   identifier:
     _type: pubid:asme:standard
     number: B30.14
@@ -4126,7 +4112,7 @@
     human: ASME B30.14-2015
     urn: urn:asme:asme:B30.14:2015
   style: v3
-- id: asme.standard.0366
+- id: asme.standard.0365
   identifier:
     _type: pubid:asme:standard
     number: B30.14
@@ -4136,7 +4122,7 @@
     human: ASME B30.14-2025
     urn: urn:asme:asme:B30.14:2025
   style: v3
-- id: asme.standard.0367
+- id: asme.standard.0366
   identifier:
     _type: pubid:asme:standard
     number: B30.16
@@ -4146,7 +4132,7 @@
     human: ASME B30.16-2012
     urn: urn:asme:asme:B30.16:2012
   style: v3
-- id: asme.standard.0368
+- id: asme.standard.0367
   identifier:
     _type: pubid:asme:standard
     number: B30.16
@@ -4156,7 +4142,7 @@
     human: ASME B30.16-2017
     urn: urn:asme:asme:B30.16:2017
   style: v3
-- id: asme.standard.0369
+- id: asme.standard.0368
   identifier:
     _type: pubid:asme:standard
     number: B30.16
@@ -4166,7 +4152,7 @@
     human: ASME B30.16-2022
     urn: urn:asme:asme:B30.16:2022
   style: v3
-- id: asme.standard.0370
+- id: asme.standard.0369
   identifier:
     _type: pubid:asme:standard
     number: B30.17
@@ -4176,7 +4162,7 @@
     human: ASME B30.17-2015
     urn: urn:asme:asme:B30.17:2015
   style: v3
-- id: asme.standard.0371
+- id: asme.standard.0370
   identifier:
     _type: pubid:asme:standard
     number: B30.17
@@ -4186,7 +4172,7 @@
     human: ASME B30.17-2020
     urn: urn:asme:asme:B30.17:2020
   style: v3
-- id: asme.standard.0372
+- id: asme.standard.0371
   identifier:
     _type: pubid:asme:standard
     number: B30.18
@@ -4196,7 +4182,7 @@
     human: ASME B30.18-2016
     urn: urn:asme:asme:B30.18:2016
   style: v3
-- id: asme.standard.0373
+- id: asme.standard.0372
   identifier:
     _type: pubid:asme:standard
     number: B30.18
@@ -4206,7 +4192,7 @@
     human: ASME B30.18-2021
     urn: urn:asme:asme:B30.18:2021
   style: v3
-- id: asme.standard.0374
+- id: asme.standard.0373
   identifier:
     _type: pubid:asme:standard
     number: B30.2
@@ -4216,7 +4202,7 @@
     human: ASME B30.2-2011
     urn: urn:asme:asme:B30.2:2011
   style: v3
-- id: asme.standard.0375
+- id: asme.standard.0374
   identifier:
     _type: pubid:asme:standard
     number: B30.2
@@ -4226,7 +4212,7 @@
     human: ASME B30.2-2016
     urn: urn:asme:asme:B30.2:2016
   style: v3
-- id: asme.standard.0376
+- id: asme.standard.0375
   identifier:
     _type: pubid:asme:standard
     number: B30.2
@@ -4236,7 +4222,7 @@
     human: ASME B30.2-2022
     urn: urn:asme:asme:B30.2:2022
   style: v3
-- id: asme.standard.0377
+- id: asme.standard.0376
   identifier:
     _type: pubid:asme:standard
     number: B30.20
@@ -4246,7 +4232,7 @@
     human: ASME B30.20-2010
     urn: urn:asme:asme:B30.20:2010
   style: v3
-- id: asme.standard.0378
+- id: asme.standard.0377
   identifier:
     _type: pubid:asme:standard
     number: B30.20
@@ -4256,7 +4242,7 @@
     human: ASME B30.20-2013
     urn: urn:asme:asme:B30.20:2013
   style: v3
-- id: asme.standard.0379
+- id: asme.standard.0378
   identifier:
     _type: pubid:asme:standard
     number: B30.20
@@ -4266,7 +4252,7 @@
     human: ASME B30.20-2018
     urn: urn:asme:asme:B30.20:2018
   style: v3
-- id: asme.standard.0380
+- id: asme.standard.0379
   identifier:
     _type: pubid:asme:standard
     number: B30.20
@@ -4276,7 +4262,7 @@
     human: ASME B30.20-2021
     urn: urn:asme:asme:B30.20:2021
   style: v3
-- id: asme.standard.0381
+- id: asme.standard.0380
   identifier:
     _type: pubid:asme:standard
     number: B30.20
@@ -4286,7 +4272,7 @@
     human: ASME B30.20-2025
     urn: urn:asme:asme:B30.20:2025
   style: v3
-- id: asme.standard.0382
+- id: asme.standard.0381
   identifier:
     _type: pubid:asme:standard
     number: B30.21
@@ -4296,7 +4282,7 @@
     human: ASME B30.21-2014
     urn: urn:asme:asme:B30.21:2014
   style: v3
-- id: asme.standard.0383
+- id: asme.standard.0382
   identifier:
     _type: pubid:asme:standard
     number: B30.21
@@ -4306,7 +4292,7 @@
     human: ASME B30.21-2025
     urn: urn:asme:asme:B30.21:2025
   style: v3
-- id: asme.standard.0384
+- id: asme.standard.0383
   identifier:
     _type: pubid:asme:standard
     number: B30.22
@@ -4319,7 +4305,7 @@
   non_normalized_aliases:
   - spelling: ASME B30.22:2005
     style: v3
-- id: asme.standard.0385
+- id: asme.standard.0384
   identifier:
     _type: pubid:asme:standard
     number: B30.22
@@ -4329,7 +4315,7 @@
     human: ASME B30.22-2016
     urn: urn:asme:asme:B30.22:2016
   style: v3
-- id: asme.standard.0386
+- id: asme.standard.0385
   identifier:
     _type: pubid:asme:standard
     number: B30.22
@@ -4339,7 +4325,7 @@
     human: ASME B30.22-2023
     urn: urn:asme:asme:B30.22:2023
   style: v3
-- id: asme.standard.0387
+- id: asme.standard.0386
   identifier:
     _type: pubid:asme:standard
     number: B30.23
@@ -4349,7 +4335,7 @@
     human: ASME B30.23-2011
     urn: urn:asme:asme:B30.23:2011
   style: v3
-- id: asme.standard.0388
+- id: asme.standard.0387
   identifier:
     _type: pubid:asme:standard
     number: B30.23
@@ -4359,7 +4345,7 @@
     human: ASME B30.23-2016
     urn: urn:asme:asme:B30.23:2016
   style: v3
-- id: asme.standard.0389
+- id: asme.standard.0388
   identifier:
     _type: pubid:asme:standard
     number: B30.23
@@ -4369,7 +4355,7 @@
     human: ASME B30.23-2022
     urn: urn:asme:asme:B30.23:2022
   style: v3
-- id: asme.standard.0390
+- id: asme.standard.0389
   identifier:
     _type: pubid:asme:standard
     number: B30.25A
@@ -4383,7 +4369,7 @@
   non_normalized_aliases:
   - spelling: ASME B30.25A Addenda:2001
     style: v3
-- id: asme.standard.0391
+- id: asme.standard.0390
   identifier:
     _type: pubid:asme:standard
     number: B30.26
@@ -4393,7 +4379,7 @@
     human: ASME B30.26-2010
     urn: urn:asme:asme:B30.26:2010
   style: v3
-- id: asme.standard.0392
+- id: asme.standard.0391
   identifier:
     _type: pubid:asme:standard
     number: B30.26
@@ -4403,7 +4389,7 @@
     human: ASME B30.26-2015
     urn: urn:asme:asme:B30.26:2015
   style: v3
-- id: asme.standard.0393
+- id: asme.standard.0392
   identifier:
     _type: pubid:asme:standard
     number: B30.27
@@ -4413,7 +4399,7 @@
     human: ASME B30.27-2009
     urn: urn:asme:asme:B30.27:2009
   style: v3
-- id: asme.standard.0394
+- id: asme.standard.0393
   identifier:
     _type: pubid:asme:standard
     number: B30.27
@@ -4423,7 +4409,7 @@
     human: ASME B30.27-2014
     urn: urn:asme:asme:B30.27:2014
   style: v3
-- id: asme.standard.0395
+- id: asme.standard.0394
   identifier:
     _type: pubid:asme:standard
     number: B30.27
@@ -4433,7 +4419,7 @@
     human: ASME B30.27-2019
     urn: urn:asme:asme:B30.27:2019
   style: v3
-- id: asme.standard.0396
+- id: asme.standard.0395
   identifier:
     _type: pubid:asme:standard
     number: B30.27
@@ -4443,7 +4429,7 @@
     human: ASME B30.27-2025
     urn: urn:asme:asme:B30.27:2025
   style: v3
-- id: asme.standard.0397
+- id: asme.standard.0396
   identifier:
     _type: pubid:asme:standard
     number: B30.28
@@ -4453,7 +4439,7 @@
     human: ASME B30.28-2010
     urn: urn:asme:asme:B30.28:2010
   style: v3
-- id: asme.standard.0398
+- id: asme.standard.0397
   identifier:
     _type: pubid:asme:standard
     number: B30.28
@@ -4463,7 +4449,7 @@
     human: ASME B30.28-2015
     urn: urn:asme:asme:B30.28:2015
   style: v3
-- id: asme.standard.0399
+- id: asme.standard.0398
   identifier:
     _type: pubid:asme:standard
     number: B30.29
@@ -4473,7 +4459,7 @@
     human: ASME B30.29-2012
     urn: urn:asme:asme:B30.29:2012
   style: v3
-- id: asme.standard.0400
+- id: asme.standard.0399
   identifier:
     _type: pubid:asme:standard
     number: B30.29
@@ -4483,7 +4469,7 @@
     human: ASME B30.29-2018
     urn: urn:asme:asme:B30.29:2018
   style: v3
-- id: asme.standard.0401
+- id: asme.standard.0400
   identifier:
     _type: pubid:asme:standard
     number: B30.3
@@ -4493,7 +4479,7 @@
     human: ASME B30.3-2012
     urn: urn:asme:asme:B30.3:2012
   style: v3
-- id: asme.standard.0402
+- id: asme.standard.0401
   identifier:
     _type: pubid:asme:standard
     number: B30.3
@@ -4503,7 +4489,7 @@
     human: ASME B30.3-2016
     urn: urn:asme:asme:B30.3:2016
   style: v3
-- id: asme.standard.0403
+- id: asme.standard.0402
   identifier:
     _type: pubid:asme:standard
     number: B30.3
@@ -4513,7 +4499,7 @@
     human: ASME B30.3-2019
     urn: urn:asme:asme:B30.3:2019
   style: v3
-- id: asme.standard.0404
+- id: asme.standard.0403
   identifier:
     _type: pubid:asme:standard
     number: B30.3
@@ -4523,7 +4509,7 @@
     human: ASME B30.3-2025
     urn: urn:asme:asme:B30.3:2025
   style: v3
-- id: asme.standard.0405
+- id: asme.standard.0404
   identifier:
     _type: pubid:asme:standard
     number: B30.3
@@ -4537,7 +4523,7 @@
   non_normalized_aliases:
   - spelling: ASME B30.3-20XX (Proposed revision of ASME B30.1-2020)
     style: v3
-- id: asme.standard.0406
+- id: asme.standard.0405
   identifier:
     _type: pubid:asme:standard
     number: B30.30
@@ -4547,7 +4533,7 @@
     human: ASME B30.30-2019
     urn: urn:asme:asme:B30.30:2019
   style: v3
-- id: asme.standard.0407
+- id: asme.standard.0406
   identifier:
     _type: pubid:asme:standard
     number: B30.30
@@ -4557,7 +4543,7 @@
     human: ASME B30.30-2023
     urn: urn:asme:asme:B30.30:2023
   style: v3
-- id: asme.standard.0408
+- id: asme.standard.0407
   identifier:
     _type: pubid:asme:standard
     number: B30.3A
@@ -4571,7 +4557,7 @@
   non_normalized_aliases:
   - spelling: ASME B30.3A Addenda:1997
     style: v3
-- id: asme.standard.0409
+- id: asme.standard.0408
   identifier:
     _type: pubid:asme:standard
     number: B30.3B
@@ -4585,7 +4571,7 @@
   non_normalized_aliases:
   - spelling: ASME B30.3B Addenda:1998
     style: v3
-- id: asme.standard.0410
+- id: asme.standard.0409
   identifier:
     _type: pubid:asme:standard
     number: B30.3C
@@ -4599,7 +4585,7 @@
   non_normalized_aliases:
   - spelling: ASME B30.3C Addenda:1999
     style: v3
-- id: asme.standard.0411
+- id: asme.standard.0410
   identifier:
     _type: pubid:asme:standard
     number: B30.4
@@ -4609,7 +4595,7 @@
     human: ASME B30.4-2010
     urn: urn:asme:asme:B30.4:2010
   style: v3
-- id: asme.standard.0412
+- id: asme.standard.0411
   identifier:
     _type: pubid:asme:standard
     number: B30.4
@@ -4619,7 +4605,7 @@
     human: ASME B30.4-2015
     urn: urn:asme:asme:B30.4:2015
   style: v3
-- id: asme.standard.0413
+- id: asme.standard.0412
   identifier:
     _type: pubid:asme:standard
     number: B30.4
@@ -4629,7 +4615,7 @@
     human: ASME B30.4-2020
     urn: urn:asme:asme:B30.4:2020
   style: v3
-- id: asme.standard.0414
+- id: asme.standard.0413
   identifier:
     _type: pubid:asme:standard
     number: B30.5
@@ -4639,7 +4625,7 @@
     human: ASME B30.5-2007
     urn: urn:asme:asme:B30.5:2007
   style: v3
-- id: asme.standard.0415
+- id: asme.standard.0414
   identifier:
     _type: pubid:asme:standard
     number: B30.5
@@ -4649,7 +4635,7 @@
     human: ASME B30.5-2011
     urn: urn:asme:asme:B30.5:2011
   style: v3
-- id: asme.standard.0416
+- id: asme.standard.0415
   identifier:
     _type: pubid:asme:standard
     number: B30.5
@@ -4659,7 +4645,7 @@
     human: ASME B30.5-2014
     urn: urn:asme:asme:B30.5:2014
   style: v3
-- id: asme.standard.0417
+- id: asme.standard.0416
   identifier:
     _type: pubid:asme:standard
     number: B30.5
@@ -4669,7 +4655,7 @@
     human: ASME B30.5-2018
     urn: urn:asme:asme:B30.5:2018
   style: v3
-- id: asme.standard.0418
+- id: asme.standard.0417
   identifier:
     _type: pubid:asme:standard
     number: B30.5
@@ -4679,7 +4665,7 @@
     human: ASME B30.5-2021
     urn: urn:asme:asme:B30.5:2021
   style: v3
-- id: asme.standard.0419
+- id: asme.standard.0418
   identifier:
     _type: pubid:asme:standard
     number: B30.5A
@@ -4693,7 +4679,7 @@
   non_normalized_aliases:
   - spelling: ASME B30.5A:2002 Addenda
     style: v3
-- id: asme.standard.0420
+- id: asme.standard.0419
   identifier:
     _type: pubid:asme:standard
     number: B30.6
@@ -4703,7 +4689,7 @@
     human: ASME B30.6-2015
     urn: urn:asme:asme:B30.6:2015
   style: v3
-- id: asme.standard.0421
+- id: asme.standard.0420
   identifier:
     _type: pubid:asme:standard
     number: B30.6
@@ -4713,7 +4699,7 @@
     human: ASME B30.6-2020
     urn: urn:asme:asme:B30.6:2020
   style: v3
-- id: asme.standard.0422
+- id: asme.standard.0421
   identifier:
     _type: pubid:asme:standard
     number: B30.6
@@ -4723,7 +4709,7 @@
     human: ASME B30.6-2025
     urn: urn:asme:asme:B30.6:2025
   style: v3
-- id: asme.standard.0423
+- id: asme.standard.0422
   identifier:
     _type: pubid:asme:standard
     number: B30.7
@@ -4733,7 +4719,7 @@
     human: ASME B30.7-2011
     urn: urn:asme:asme:B30.7:2011
   style: v3
-- id: asme.standard.0424
+- id: asme.standard.0423
   identifier:
     _type: pubid:asme:standard
     number: B30.7
@@ -4743,7 +4729,7 @@
     human: ASME B30.7-2016
     urn: urn:asme:asme:B30.7:2016
   style: v3
-- id: asme.standard.0425
+- id: asme.standard.0424
   identifier:
     _type: pubid:asme:standard
     number: B30.7
@@ -4753,7 +4739,7 @@
     human: ASME B30.7-2021
     urn: urn:asme:asme:B30.7:2021
   style: v3
-- id: asme.standard.0426
+- id: asme.standard.0425
   identifier:
     _type: pubid:asme:standard
     number: B30.8
@@ -4763,7 +4749,7 @@
     human: ASME B30.8-2010
     urn: urn:asme:asme:B30.8:2010
   style: v3
-- id: asme.standard.0427
+- id: asme.standard.0426
   identifier:
     _type: pubid:asme:standard
     number: B30.8
@@ -4773,7 +4759,7 @@
     human: ASME B30.8-2015
     urn: urn:asme:asme:B30.8:2015
   style: v3
-- id: asme.standard.0428
+- id: asme.standard.0427
   identifier:
     _type: pubid:asme:standard
     number: B30.8
@@ -4783,7 +4769,7 @@
     human: ASME B30.8-2020
     urn: urn:asme:asme:B30.8:2020
   style: v3
-- id: asme.standard.0429
+- id: asme.standard.0428
   identifier:
     _type: pubid:asme:standard
     number: B30.9
@@ -4793,7 +4779,7 @@
     human: ASME B30.9-2010
     urn: urn:asme:asme:B30.9:2010
   style: v3
-- id: asme.standard.0430
+- id: asme.standard.0429
   identifier:
     _type: pubid:asme:standard
     number: B30.9
@@ -4803,7 +4789,7 @@
     human: ASME B30.9-2014
     urn: urn:asme:asme:B30.9:2014
   style: v3
-- id: asme.standard.0431
+- id: asme.standard.0430
   identifier:
     _type: pubid:asme:standard
     number: B30.9
@@ -4813,7 +4799,7 @@
     human: ASME B30.9-2018
     urn: urn:asme:asme:B30.9:2018
   style: v3
-- id: asme.standard.0432
+- id: asme.standard.0431
   identifier:
     _type: pubid:asme:standard
     number: B30.9
@@ -4823,7 +4809,7 @@
     human: ASME B30.9-2021
     urn: urn:asme:asme:B30.9:2021
   style: v3
-- id: asme.standard.0433
+- id: asme.standard.0432
   identifier:
     _type: pubid:asme:standard
     number: B30.9
@@ -4833,7 +4819,7 @@
     human: ASME B30.9-2025
     urn: urn:asme:asme:B30.9:2025
   style: v3
-- id: asme.standard.0434
+- id: asme.standard.0433
   identifier:
     _type: pubid:asme:standard
     number: B30.9C
@@ -4847,7 +4833,7 @@
   non_normalized_aliases:
   - spelling: ASME B30.9C Addenda:2000
     style: v3
-- id: asme.standard.0435
+- id: asme.standard.0434
   identifier:
     _type: pubid:asme:standard
     number: B31.1
@@ -4857,7 +4843,7 @@
     human: ASME B31.1 Addenda (06/08)
     urn: urn:asme:asme:B31.1
   style: v3
-- id: asme.standard.0436
+- id: asme.standard.0435
   identifier:
     _type: pubid:asme:standard
     number: B31.1
@@ -4867,7 +4853,7 @@
     human: ASME B31.1 Addenda (08/09)
     urn: urn:asme:asme:B31.1
   style: v3
-- id: asme.standard.0437
+- id: asme.standard.0436
   identifier:
     _type: pubid:asme:standard
     number: B31.1
@@ -4877,7 +4863,7 @@
     human: ASME B31.1-2010
     urn: urn:asme:asme:B31.1:2010
   style: v3
-- id: asme.standard.0438
+- id: asme.standard.0437
   identifier:
     _type: pubid:asme:standard
     number: B31.1
@@ -4887,7 +4873,7 @@
     human: ASME B31.1-2012
     urn: urn:asme:asme:B31.1:2012
   style: v3
-- id: asme.standard.0439
+- id: asme.standard.0438
   identifier:
     _type: pubid:asme:standard
     number: B31.1
@@ -4900,7 +4886,7 @@
   non_normalized_aliases:
   - spelling: ASME B31.1:2014
     style: v3
-- id: asme.standard.0440
+- id: asme.standard.0439
   identifier:
     _type: pubid:asme:standard
     number: B31.1
@@ -4910,7 +4896,7 @@
     human: ASME B31.1-2016
     urn: urn:asme:asme:B31.1:2016
   style: v3
-- id: asme.standard.0441
+- id: asme.standard.0440
   identifier:
     _type: pubid:asme:standard
     number: B31.1
@@ -4920,7 +4906,7 @@
     human: ASME B31.1-2018
     urn: urn:asme:asme:B31.1:2018
   style: v3
-- id: asme.standard.0442
+- id: asme.standard.0441
   identifier:
     _type: pubid:asme:standard
     number: B31.1
@@ -4930,7 +4916,7 @@
     human: ASME B31.1-2020
     urn: urn:asme:asme:B31.1:2020
   style: v3
-- id: asme.standard.0443
+- id: asme.standard.0442
   identifier:
     _type: pubid:asme:standard
     number: B31.1
@@ -4940,7 +4926,7 @@
     human: ASME B31.1-2022
     urn: urn:asme:asme:B31.1:2022
   style: v3
-- id: asme.standard.0444
+- id: asme.standard.0443
   identifier:
     _type: pubid:asme:standard
     number: B31.1
@@ -4950,7 +4936,7 @@
     human: ASME B31.1-2024
     urn: urn:asme:asme:B31.1:2024
   style: v3
-- id: asme.standard.0445
+- id: asme.standard.0444
   identifier:
     _type: pubid:asme:standard
     number: B31.12
@@ -4960,7 +4946,7 @@
     human: ASME B31.12-2011
     urn: urn:asme:asme:B31.12:2011
   style: v3
-- id: asme.standard.0446
+- id: asme.standard.0445
   identifier:
     _type: pubid:asme:standard
     number: B31.12
@@ -4970,7 +4956,7 @@
     human: ASME B31.12-2014
     urn: urn:asme:asme:B31.12:2014
   style: v3
-- id: asme.standard.0447
+- id: asme.standard.0446
   identifier:
     _type: pubid:asme:standard
     number: B31.12
@@ -4980,7 +4966,7 @@
     human: ASME B31.12-2019
     urn: urn:asme:asme:B31.12:2019
   style: v3
-- id: asme.standard.0448
+- id: asme.standard.0447
   identifier:
     _type: pubid:asme:standard
     number: B31.12
@@ -4990,7 +4976,7 @@
     human: ASME B31.12-2023
     urn: urn:asme:asme:B31.12:2023
   style: v3
-- id: asme.standard.0449
+- id: asme.standard.0448
   identifier:
     _type: pubid:asme:standard
     number: B31.3
@@ -5000,7 +4986,7 @@
     human: ASME B31.3-2006
     urn: urn:asme:asme:B31.3:2006
   style: v3
-- id: asme.standard.0450
+- id: asme.standard.0449
   identifier:
     _type: pubid:asme:standard
     number: B31.3
@@ -5010,7 +4996,7 @@
     human: ASME B31.3-2008
     urn: urn:asme:asme:B31.3:2008
   style: v3
-- id: asme.standard.0451
+- id: asme.standard.0450
   identifier:
     _type: pubid:asme:standard
     number: B31.3
@@ -5020,7 +5006,7 @@
     human: ASME B31.3-2010
     urn: urn:asme:asme:B31.3:2010
   style: v3
-- id: asme.standard.0452
+- id: asme.standard.0451
   identifier:
     _type: pubid:asme:standard
     number: B31.3
@@ -5030,7 +5016,7 @@
     human: ASME B31.3-2012
     urn: urn:asme:asme:B31.3:2012
   style: v3
-- id: asme.standard.0453
+- id: asme.standard.0452
   identifier:
     _type: pubid:asme:standard
     number: B31.3
@@ -5040,7 +5026,7 @@
     human: ASME B31.3-2014
     urn: urn:asme:asme:B31.3:2014
   style: v3
-- id: asme.standard.0454
+- id: asme.standard.0453
   identifier:
     _type: pubid:asme:standard
     number: B31.3
@@ -5050,7 +5036,7 @@
     human: ASME B31.3-2016
     urn: urn:asme:asme:B31.3:2016
   style: v3
-- id: asme.standard.0455
+- id: asme.standard.0454
   identifier:
     _type: pubid:asme:standard
     number: B31.3
@@ -5060,7 +5046,7 @@
     human: ASME B31.3-2018
     urn: urn:asme:asme:B31.3:2018
   style: v3
-- id: asme.standard.0456
+- id: asme.standard.0455
   identifier:
     _type: pubid:asme:standard
     number: B31.3
@@ -5070,7 +5056,7 @@
     human: ASME B31.3-2020
     urn: urn:asme:asme:B31.3:2020
   style: v3
-- id: asme.standard.0457
+- id: asme.standard.0456
   identifier:
     _type: pubid:asme:standard
     number: B31.3
@@ -5080,7 +5066,7 @@
     human: ASME B31.3-2022
     urn: urn:asme:asme:B31.3:2022
   style: v3
-- id: asme.standard.0458
+- id: asme.standard.0457
   identifier:
     _type: pubid:asme:standard
     number: B31.3
@@ -5090,7 +5076,7 @@
     human: ASME B31.3-2024
     urn: urn:asme:asme:B31.3:2024
   style: v3
-- id: asme.standard.0459
+- id: asme.standard.0458
   identifier:
     _type: pubid:asme:standard
     number: B31.4
@@ -5100,7 +5086,7 @@
     human: ASME B31.4-2006
     urn: urn:asme:asme:B31.4:2006
   style: v3
-- id: asme.standard.0460
+- id: asme.standard.0459
   identifier:
     _type: pubid:asme:standard
     number: B31.4
@@ -5110,7 +5096,7 @@
     human: ASME B31.4-2009
     urn: urn:asme:asme:B31.4:2009
   style: v3
-- id: asme.standard.0461
+- id: asme.standard.0460
   identifier:
     _type: pubid:asme:standard
     number: B31.4
@@ -5120,7 +5106,7 @@
     human: ASME B31.4-2012
     urn: urn:asme:asme:B31.4:2012
   style: v3
-- id: asme.standard.0462
+- id: asme.standard.0461
   identifier:
     _type: pubid:asme:standard
     number: B31.4
@@ -5130,7 +5116,7 @@
     human: ASME B31.4-2016
     urn: urn:asme:asme:B31.4:2016
   style: v3
-- id: asme.standard.0463
+- id: asme.standard.0462
   identifier:
     _type: pubid:asme:standard
     number: B31.4
@@ -5140,7 +5126,7 @@
     human: ASME B31.4-2019
     urn: urn:asme:asme:B31.4:2019
   style: v3
-- id: asme.standard.0464
+- id: asme.standard.0463
   identifier:
     _type: pubid:asme:standard
     number: B31.4
@@ -5150,7 +5136,7 @@
     human: ASME B31.4-2022
     urn: urn:asme:asme:B31.4:2022
   style: v3
-- id: asme.standard.0465
+- id: asme.standard.0464
   identifier:
     _type: pubid:asme:standard
     number: B31.5
@@ -5160,7 +5146,7 @@
     human: ASME B31.5-2013
     urn: urn:asme:asme:B31.5:2013
   style: v3
-- id: asme.standard.0466
+- id: asme.standard.0465
   identifier:
     _type: pubid:asme:standard
     number: B31.5
@@ -5170,7 +5156,7 @@
     human: ASME B31.5-2016
     urn: urn:asme:asme:B31.5:2016
   style: v3
-- id: asme.standard.0467
+- id: asme.standard.0466
   identifier:
     _type: pubid:asme:standard
     number: B31.5
@@ -5180,7 +5166,7 @@
     human: ASME B31.5-2019
     urn: urn:asme:asme:B31.5:2019
   style: v3
-- id: asme.standard.0468
+- id: asme.standard.0467
   identifier:
     _type: pubid:asme:standard
     number: B31.5
@@ -5190,7 +5176,7 @@
     human: ASME B31.5-2022
     urn: urn:asme:asme:B31.5:2022
   style: v3
-- id: asme.standard.0469
+- id: asme.standard.0468
   identifier:
     _type: pubid:asme:standard
     number: B31.8
@@ -5200,7 +5186,7 @@
     human: ASME B31.8-2007
     urn: urn:asme:asme:B31.8:2007
   style: v3
-- id: asme.standard.0470
+- id: asme.standard.0469
   identifier:
     _type: pubid:asme:standard
     number: B31.8
@@ -5210,7 +5196,7 @@
     human: ASME B31.8-2012
     urn: urn:asme:asme:B31.8:2012
   style: v3
-- id: asme.standard.0471
+- id: asme.standard.0470
   identifier:
     _type: pubid:asme:standard
     number: B31.8
@@ -5220,7 +5206,7 @@
     human: ASME B31.8-2014
     urn: urn:asme:asme:B31.8:2014
   style: v3
-- id: asme.standard.0472
+- id: asme.standard.0471
   identifier:
     _type: pubid:asme:standard
     number: B31.8
@@ -5230,7 +5216,7 @@
     human: ASME B31.8-2016
     urn: urn:asme:asme:B31.8:2016
   style: v3
-- id: asme.standard.0473
+- id: asme.standard.0472
   identifier:
     _type: pubid:asme:standard
     number: B31.8
@@ -5244,7 +5230,7 @@
   non_normalized_aliases:
   - spelling: ASME B31.8 (SPANISH)-2016
     style: v3
-- id: asme.standard.0474
+- id: asme.standard.0473
   identifier:
     _type: pubid:asme:standard
     number: B31.8
@@ -5254,7 +5240,7 @@
     human: ASME B31.8-2018
     urn: urn:asme:asme:B31.8:2018
   style: v3
-- id: asme.standard.0475
+- id: asme.standard.0474
   identifier:
     _type: pubid:asme:standard
     number: B31.8
@@ -5264,7 +5250,7 @@
     human: ASME B31.8-2020
     urn: urn:asme:asme:B31.8:2020
   style: v3
-- id: asme.standard.0476
+- id: asme.standard.0475
   identifier:
     _type: pubid:asme:standard
     number: B31.8
@@ -5274,7 +5260,7 @@
     human: ASME B31.8-2022
     urn: urn:asme:asme:B31.8:2022
   style: v3
-- id: asme.standard.0477
+- id: asme.standard.0476
   identifier:
     _type: pubid:asme:standard
     number: B31.8
@@ -5284,7 +5270,7 @@
     human: ASME B31.8-2025
     urn: urn:asme:asme:B31.8:2025
   style: v3
-- id: asme.standard.0478
+- id: asme.standard.0477
   identifier:
     _type: pubid:asme:standard
     number: B31.8S
@@ -5294,7 +5280,7 @@
     human: ASME B31.8S-2010
     urn: urn:asme:asme:B31.8S:2010
   style: v3
-- id: asme.standard.0479
+- id: asme.standard.0478
   identifier:
     _type: pubid:asme:standard
     number: B31.8S
@@ -5304,7 +5290,7 @@
     human: ASME B31.8S-2012
     urn: urn:asme:asme:B31.8S:2012
   style: v3
-- id: asme.standard.0480
+- id: asme.standard.0479
   identifier:
     _type: pubid:asme:standard
     number: B31.8S
@@ -5314,7 +5300,7 @@
     human: ASME B31.8S-2014
     urn: urn:asme:asme:B31.8S:2014
   style: v3
-- id: asme.standard.0481
+- id: asme.standard.0480
   identifier:
     _type: pubid:asme:standard
     number: B31.8S
@@ -5324,7 +5310,7 @@
     human: ASME B31.8S-2016
     urn: urn:asme:asme:B31.8S:2016
   style: v3
-- id: asme.standard.0482
+- id: asme.standard.0481
   identifier:
     _type: pubid:asme:standard
     number: B31.8S
@@ -5334,7 +5320,7 @@
     human: ASME B31.8S-2018
     urn: urn:asme:asme:B31.8S:2018
   style: v3
-- id: asme.standard.0483
+- id: asme.standard.0482
   identifier:
     _type: pubid:asme:standard
     number: B31.8S
@@ -5344,7 +5330,7 @@
     human: ASME B31.8S-2020
     urn: urn:asme:asme:B31.8S:2020
   style: v3
-- id: asme.standard.0484
+- id: asme.standard.0483
   identifier:
     _type: pubid:asme:standard
     number: B31.8S
@@ -5354,7 +5340,7 @@
     human: ASME B31.8S-2022
     urn: urn:asme:asme:B31.8S:2022
   style: v3
-- id: asme.standard.0485
+- id: asme.standard.0484
   identifier:
     _type: pubid:asme:standard
     number: B31.8S
@@ -5364,7 +5350,7 @@
     human: ASME B31.8S-2025
     urn: urn:asme:asme:B31.8S:2025
   style: v3
-- id: asme.standard.0486
+- id: asme.standard.0485
   identifier:
     _type: pubid:asme:standard
     number: B31.9
@@ -5374,7 +5360,7 @@
     human: ASME B31.9-2011
     urn: urn:asme:asme:B31.9:2011
   style: v3
-- id: asme.standard.0487
+- id: asme.standard.0486
   identifier:
     _type: pubid:asme:standard
     number: B31.9
@@ -5384,7 +5370,7 @@
     human: ASME B31.9-2014
     urn: urn:asme:asme:B31.9:2014
   style: v3
-- id: asme.standard.0488
+- id: asme.standard.0487
   identifier:
     _type: pubid:asme:standard
     number: B31.9
@@ -5394,7 +5380,7 @@
     human: ASME B31.9-2017
     urn: urn:asme:asme:B31.9:2017
   style: v3
-- id: asme.standard.0489
+- id: asme.standard.0488
   identifier:
     _type: pubid:asme:standard
     number: B31.9
@@ -5404,7 +5390,7 @@
     human: ASME B31.9-2020
     urn: urn:asme:asme:B31.9:2020
   style: v3
-- id: asme.standard.0490
+- id: asme.standard.0489
   identifier:
     _type: pubid:asme:standard
     number: B31.9
@@ -5414,7 +5400,7 @@
     human: ASME B31.9-2025
     urn: urn:asme:asme:B31.9:2025
   style: v3
-- id: asme.standard.0491
+- id: asme.standard.0490
   identifier:
     _type: pubid:asme:standard
     number: B31G
@@ -5424,7 +5410,7 @@
     human: ASME B31G-2009
     urn: urn:asme:asme:B31G:2009
   style: v3
-- id: asme.standard.0492
+- id: asme.standard.0491
   identifier:
     _type: pubid:asme:standard
     number: B31G
@@ -5434,7 +5420,7 @@
     human: ASME B31G-2012
     urn: urn:asme:asme:B31G:2012
   style: v3
-- id: asme.standard.0493
+- id: asme.standard.0492
   identifier:
     _type: pubid:asme:standard
     number: B31G
@@ -5444,7 +5430,7 @@
     human: ASME B31G-2023
     urn: urn:asme:asme:B31G:2023
   style: v3
-- id: asme.standard.0494
+- id: asme.standard.0493
   identifier:
     _type: pubid:asme:standard
     number: B31J
@@ -5454,7 +5440,7 @@
     human: ASME B31J-2017
     urn: urn:asme:asme:B31J:2017
   style: v3
-- id: asme.standard.0495
+- id: asme.standard.0494
   identifier:
     _type: pubid:asme:standard
     number: B31J
@@ -5464,7 +5450,7 @@
     human: ASME B31J-2023
     urn: urn:asme:asme:B31J:2023
   style: v3
-- id: asme.standard.0496
+- id: asme.standard.0495
   identifier:
     _type: pubid:asme:standard
     number: B31P
@@ -5474,7 +5460,7 @@
     human: ASME B31P-2017
     urn: urn:asme:asme:B31P:2017
   style: v3
-- id: asme.standard.0497
+- id: asme.standard.0496
   identifier:
     _type: pubid:asme:standard
     number: B31P
@@ -5484,7 +5470,7 @@
     human: ASME B31P-2023
     urn: urn:asme:asme:B31P:2023
   style: v3
-- id: asme.standard.0498
+- id: asme.standard.0497
   identifier:
     _type: pubid:asme:standard
     number: B31Q
@@ -5494,7 +5480,7 @@
     human: ASME B31Q-2014
     urn: urn:asme:asme:B31Q:2014
   style: v3
-- id: asme.standard.0499
+- id: asme.standard.0498
   identifier:
     _type: pubid:asme:standard
     number: B31Q
@@ -5504,7 +5490,7 @@
     human: ASME B31Q-2016
     urn: urn:asme:asme:B31Q:2016
   style: v3
-- id: asme.standard.0500
+- id: asme.standard.0499
   identifier:
     _type: pubid:asme:standard
     number: B31Q
@@ -5514,7 +5500,7 @@
     human: ASME B31Q-2018
     urn: urn:asme:asme:B31Q:2018
   style: v3
-- id: asme.standard.0501
+- id: asme.standard.0500
   identifier:
     _type: pubid:asme:standard
     number: B31Q
@@ -5524,7 +5510,7 @@
     human: ASME B31Q-2021
     urn: urn:asme:asme:B31Q:2021
   style: v3
-- id: asme.standard.0502
+- id: asme.standard.0501
   identifier:
     _type: pubid:asme:standard
     number: B31Q
@@ -5534,7 +5520,7 @@
     human: ASME B31Q-2025
     urn: urn:asme:asme:B31Q:2025
   style: v3
-- id: asme.standard.0503
+- id: asme.standard.0502
   identifier:
     _type: pubid:asme:standard
     number: B31T
@@ -5544,7 +5530,7 @@
     human: ASME B31T-2015
     urn: urn:asme:asme:B31T:2015
   style: v3
-- id: asme.standard.0504
+- id: asme.standard.0503
   identifier:
     _type: pubid:asme:standard
     number: B31T
@@ -5554,7 +5540,7 @@
     human: ASME B31T-2018
     urn: urn:asme:asme:B31T:2018
   style: v3
-- id: asme.standard.0505
+- id: asme.standard.0504
   identifier:
     _type: pubid:asme:standard
     number: B31T
@@ -5564,7 +5550,7 @@
     human: ASME B31T-2021
     urn: urn:asme:asme:B31T:2021
   style: v3
-- id: asme.standard.0506
+- id: asme.standard.0505
   identifier:
     _type: pubid:asme:standard
     number: B31T
@@ -5574,7 +5560,7 @@
     human: ASME B31T-2024
     urn: urn:asme:asme:B31T:2024
   style: v3
-- id: asme.standard.0507
+- id: asme.standard.0506
   identifier:
     _type: pubid:asme:standard
     number: B36.10
@@ -5584,7 +5570,7 @@
     human: ASME B36.10-2022
     urn: urn:asme:asme:B36.10:2022
   style: v3
-- id: asme.standard.0508
+- id: asme.standard.0507
   identifier:
     _type: pubid:asme:standard
     number: B36.19M
@@ -5594,7 +5580,7 @@
     human: ASME B36.19M-2018
     urn: urn:asme:asme:B36.19M:2018
   style: v3
-- id: asme.standard.0509
+- id: asme.standard.0508
   identifier:
     _type: pubid:asme:standard
     number: B4.2
@@ -5604,7 +5590,7 @@
     human: ASME B4.2-1978
     urn: urn:asme:asme:B4.2:1978
   style: v3
-- id: asme.standard.0510
+- id: asme.standard.0509
   identifier:
     _type: pubid:asme:standard
     number: B40.100
@@ -5614,7 +5600,7 @@
     human: ASME B40.100-2013
     urn: urn:asme:asme:B40.100:2013
   style: v3
-- id: asme.standard.0511
+- id: asme.standard.0510
   identifier:
     _type: pubid:asme:standard
     number: B40.100
@@ -5624,7 +5610,7 @@
     human: ASME B40.100-2022
     urn: urn:asme:asme:B40.100:2022
   style: v3
-- id: asme.standard.0512
+- id: asme.standard.0511
   identifier:
     _type: pubid:asme:standard
     number: B40.100A
@@ -5638,7 +5624,7 @@
   non_normalized_aliases:
   - spelling: ASME B40.100A:2001 Addenda
     style: v3
-- id: asme.standard.0513
+- id: asme.standard.0512
   identifier:
     _type: pubid:asme:standard
     number: B40.200
@@ -5648,7 +5634,7 @@
     human: ASME B40.200-2008
     urn: urn:asme:asme:B40.200:2008
   style: v3
-- id: asme.standard.0514
+- id: asme.standard.0513
   identifier:
     _type: pubid:asme:standard
     number: B46.1
@@ -5658,7 +5644,7 @@
     human: ASME B46.1-1995
     urn: urn:asme:asme:B46.1:1995
   style: v3
-- id: asme.standard.0515
+- id: asme.standard.0514
   identifier:
     _type: pubid:asme:standard
     number: B46.1
@@ -5668,7 +5654,7 @@
     human: ASME B46.1-2002
     urn: urn:asme:asme:B46.1:2002
   style: v3
-- id: asme.standard.0516
+- id: asme.standard.0515
   identifier:
     _type: pubid:asme:standard
     number: B46.1
@@ -5678,7 +5664,7 @@
     human: ASME B46.1-2009
     urn: urn:asme:asme:B46.1:2009
   style: v3
-- id: asme.standard.0517
+- id: asme.standard.0516
   identifier:
     _type: pubid:asme:standard
     number: B46.1
@@ -5688,7 +5674,7 @@
     human: ASME B46.1-2019
     urn: urn:asme:asme:B46.1:2019
   style: v3
-- id: asme.standard.0518
+- id: asme.standard.0517
   identifier:
     _type: pubid:asme:standard
     number: B5.25M
@@ -5702,7 +5688,7 @@
   non_normalized_aliases:
   - spelling: ASME B5.25M:1980 (1992)
     style: v3
-- id: asme.standard.0519
+- id: asme.standard.0518
   identifier:
     _type: pubid:asme:standard
     number: B5.35
@@ -5717,7 +5703,7 @@
   non_normalized_aliases:
   - spelling: ASME B5.35:1983 (R02) (+ Errata)
     style: v3
-- id: asme.standard.0520
+- id: asme.standard.0519
   identifier:
     _type: pubid:asme:standard
     number: B5.48
@@ -5732,7 +5718,7 @@
   non_normalized_aliases:
   - spelling: ASME B5.48:1977 (R02) (+ Errata)
     style: v3
-- id: asme.standard.0521
+- id: asme.standard.0520
   identifier:
     _type: pubid:asme:standard
     number: B5.50
@@ -5746,7 +5732,7 @@
   non_normalized_aliases:
   - spelling: ASME B5.50:1994 Errata
     style: v3
-- id: asme.standard.0522
+- id: asme.standard.0521
   identifier:
     _type: pubid:asme:standard
     number: B5.60
@@ -5760,7 +5746,7 @@
   non_normalized_aliases:
   - spelling: ASME B5.60 Addenda:2005
     style: v3
-- id: asme.standard.0523
+- id: asme.standard.0522
   identifier:
     _type: pubid:asme:standard
     number: B5.9
@@ -5770,7 +5756,7 @@
     human: ASME B5.9-1967
     urn: urn:asme:asme:B5.9:1967
   style: v3
-- id: asme.standard.0524
+- id: asme.standard.0523
   identifier:
     _type: pubid:asme:standard
     number: B56.11.4
@@ -5780,7 +5766,7 @@
     human: ASME B56.11.4 Addenda A (94)
     urn: urn:asme:asme:B56.11.4
   style: v3
-- id: asme.standard.0525
+- id: asme.standard.0524
   identifier:
     _type: pubid:asme:standard
     number: B56.11.4
@@ -5790,7 +5776,7 @@
     human: ASME B56.11.4 Notice (93)
     urn: urn:asme:asme:B56.11.4
   style: v3
-- id: asme.standard.0526
+- id: asme.standard.0525
   identifier:
     _type: pubid:asme:standard
     number: B56.11.5
@@ -5800,7 +5786,7 @@
     human: ASME B56.11.5 Addenda A (94)
     urn: urn:asme:asme:B56.11.5
   style: v3
-- id: asme.standard.0527
+- id: asme.standard.0526
   identifier:
     _type: pubid:asme:standard
     number: B56.11.5
@@ -5810,7 +5796,7 @@
     human: ASME B56.11.5 Notice (93)
     urn: urn:asme:asme:B56.11.5
   style: v3
-- id: asme.standard.0528
+- id: asme.standard.0527
   identifier:
     _type: pubid:asme:standard
     number: B56.1B
@@ -5824,7 +5810,7 @@
   non_normalized_aliases:
   - spelling: ASME B56.1B Addenda:2003
     style: v3
-- id: asme.standard.0529
+- id: asme.standard.0528
   identifier:
     _type: pubid:asme:standard
     number: B56.1B
@@ -5838,7 +5824,7 @@
   non_normalized_aliases:
   - spelling: ASME B56.1B:2003 Erratum
     style: v3
-- id: asme.standard.0530
+- id: asme.standard.0529
   identifier:
     _type: pubid:asme:standard
     number: B56.5
@@ -5848,7 +5834,7 @@
     human: ASME B56.5 Addenda A (94)
     urn: urn:asme:asme:B56.5
   style: v3
-- id: asme.standard.0531
+- id: asme.standard.0530
   identifier:
     _type: pubid:asme:standard
     number: B73.1
@@ -5859,7 +5845,7 @@
     human: ASME B73.1-20XX (Revision of ASME B73.1-2020)
     urn: urn:asme:asme:B73.1:20XX:prev.(Revision of ASME B73.1-2020)
   style: v3
-- id: asme.standard.0532
+- id: asme.standard.0531
   identifier:
     _type: pubid:asme:standard
     number: B73.2
@@ -5869,7 +5855,7 @@
     human: ASME B73.2-2016
     urn: urn:asme:asme:B73.2:2016
   style: v3
-- id: asme.standard.0533
+- id: asme.standard.0532
   identifier:
     _type: pubid:asme:standard
     number: B73.2
@@ -5879,7 +5865,7 @@
     human: ASME B73.2-2023
     urn: urn:asme:asme:B73.2:2023
   style: v3
-- id: asme.standard.0534
+- id: asme.standard.0533
   identifier:
     _type: pubid:asme:standard
     number: B89-1-13
@@ -5892,7 +5878,7 @@
   non_normalized_aliases:
   - spelling: ASME B89-1-13:2001
     style: v3
-- id: asme.standard.0535
+- id: asme.standard.0534
   identifier:
     _type: pubid:asme:standard
     number: B89.1.10M
@@ -5902,7 +5888,7 @@
     human: ASME B89.1.10M-2001
     urn: urn:asme:asme:B89.1.10M:2001
   style: v3
-- id: asme.standard.0536
+- id: asme.standard.0535
   identifier:
     _type: pubid:asme:standard
     number: B89.1.13
@@ -5912,7 +5898,7 @@
     human: ASME B89.1.13-2013
     urn: urn:asme:asme:B89.1.13:2013
   style: v3
-- id: asme.standard.0537
+- id: asme.standard.0536
   identifier:
     _type: pubid:asme:standard
     number: B89.1.6
@@ -5922,7 +5908,7 @@
     human: ASME B89.1.6-2002
     urn: urn:asme:asme:B89.1.6:2002
   style: v3
-- id: asme.standard.0538
+- id: asme.standard.0537
   identifier:
     _type: pubid:asme:standard
     number: B89.1.7
@@ -5932,7 +5918,7 @@
     human: ASME B89.1.7-2009
     urn: urn:asme:asme:B89.1.7:2009
   style: v3
-- id: asme.standard.0539
+- id: asme.standard.0538
   identifier:
     _type: pubid:asme:standard
     number: B89.1.9
@@ -5946,7 +5932,7 @@
   non_normalized_aliases:
   - spelling: ASME B89.1.9:2002 Errata
     style: v3
-- id: asme.standard.0540
+- id: asme.standard.0539
   identifier:
     _type: pubid:asme:standard
     number: B89.3.7
@@ -5956,7 +5942,7 @@
     human: ASME B89.3.7-2013
     urn: urn:asme:asme:B89.3.7:2013
   style: v3
-- id: asme.standard.0541
+- id: asme.standard.0540
   identifier:
     _type: pubid:asme:standard
     number: B89.4.10360.2
@@ -5966,7 +5952,7 @@
     human: ASME B89.4.10360.2-2008
     urn: urn:asme:asme:B89.4.10360.2:2008
   style: v3
-- id: asme.standard.0542
+- id: asme.standard.0541
   identifier:
     _type: pubid:asme:standard
     number: B89.4.1B
@@ -5980,7 +5966,7 @@
   non_normalized_aliases:
   - spelling: ASME B89.4.1B:2001 Addenda
     style: v3
-- id: asme.standard.0543
+- id: asme.standard.0542
   identifier:
     _type: pubid:asme:standard
     number: B89.4.22
@@ -5990,7 +5976,7 @@
     human: ASME B89.4.22-2004
     urn: urn:asme:asme:B89.4.22:2004
   style: v3
-- id: asme.standard.0544
+- id: asme.standard.0543
   identifier:
     _type: pubid:asme:standard
     number: B89.6.2
@@ -6000,7 +5986,7 @@
     human: ASME B89.6.2-1973
     urn: urn:asme:asme:B89.6.2:1973
   style: v3
-- id: asme.standard.0545
+- id: asme.standard.0544
   identifier:
     _type: pubid:asme:standard
     number: B89.7.2
@@ -6010,7 +5996,7 @@
     human: ASME B89.7.2-2014
     urn: urn:asme:asme:B89.7.2:2014
   style: v3
-- id: asme.standard.0546
+- id: asme.standard.0545
   identifier:
     _type: pubid:asme:standard
     number: B89.7.3.2
@@ -6020,7 +6006,7 @@
     human: ASME B89.7.3.2-2007
     urn: urn:asme:asme:B89.7.3.2:2007
   style: v3
-- id: asme.standard.0547
+- id: asme.standard.0546
   identifier:
     _type: pubid:asme:standard
     number: B94.9
@@ -6034,7 +6020,7 @@
   non_normalized_aliases:
   - spelling: ASME B94.9:1999 (+ Errata)
     style: v3
-- id: asme.standard.0548
+- id: asme.standard.0547
   identifier:
     _type: pubid:asme:standard
     number: BPE
@@ -6044,7 +6030,7 @@
     human: ASME BPE Errata1 (01/13)
     urn: urn:asme:asme:BPE
   style: v3
-- id: asme.standard.0549
+- id: asme.standard.0548
   identifier:
     _type: pubid:asme:standard
     number: BPE
@@ -6058,7 +6044,7 @@
   non_normalized_aliases:
   - spelling: ASME BPE Addenda A:2004
     style: v3
-- id: asme.standard.0550
+- id: asme.standard.0549
   identifier:
     _type: pubid:asme:standard
     number: BPE
@@ -6068,7 +6054,7 @@
     human: ASME BPE-2012
     urn: urn:asme:asme:BPE:2012
   style: v3
-- id: asme.standard.0551
+- id: asme.standard.0550
   identifier:
     _type: pubid:asme:standard
     number: BPE
@@ -6078,7 +6064,7 @@
     human: ASME BPE-2014
     urn: urn:asme:asme:BPE:2014
   style: v3
-- id: asme.standard.0552
+- id: asme.standard.0551
   identifier:
     _type: pubid:asme:standard
     number: BPE
@@ -6088,7 +6074,7 @@
     human: ASME BPE-2016
     urn: urn:asme:asme:BPE:2016
   style: v3
-- id: asme.standard.0553
+- id: asme.standard.0552
   identifier:
     _type: pubid:asme:standard
     number: BPE
@@ -6098,7 +6084,7 @@
     human: ASME BPE-2019
     urn: urn:asme:asme:BPE:2019
   style: v3
-- id: asme.standard.0554
+- id: asme.standard.0553
   identifier:
     _type: pubid:asme:standard
     number: BPE
@@ -6108,7 +6094,7 @@
     human: ASME BPE-2022
     urn: urn:asme:asme:BPE:2022
   style: v3
-- id: asme.standard.0555
+- id: asme.standard.0554
   identifier:
     _type: pubid:asme:standard
     number: BPE
@@ -6119,7 +6105,7 @@
     human: ASME BPE-2022 ERRATA (06/23)
     urn: urn:asme:asme:BPE:2022
   style: v3
-- id: asme.standard.0556
+- id: asme.standard.0555
   identifier:
     _type: pubid:asme:standard
     number: BPE
@@ -6129,7 +6115,7 @@
     human: ASME BPE-2024
     urn: urn:asme:asme:BPE:2024
   style: v3
-- id: asme.standard.0557
+- id: asme.standard.0556
   identifier:
     _type: pubid:asme:standard
     number: BPV CODE CASES
@@ -6139,7 +6125,7 @@
     human: ASME BPV CODE CASES-2019
     urn: urn:asme:asme:BPV CODE CASES:2019
   style: v3
-- id: asme.standard.0558
+- id: asme.standard.0557
   identifier:
     _type: pubid:asme:standard
     number: BPV CODE CASES
@@ -6149,7 +6135,7 @@
     human: ASME BPV CODE CASES-2021
     urn: urn:asme:asme:BPV CODE CASES:2021
   style: v3
-- id: asme.standard.0559
+- id: asme.standard.0558
   identifier:
     _type: pubid:asme:standard
     number: BPV CODE CASES
@@ -6163,7 +6149,7 @@
   non_normalized_aliases:
   - spelling: 'ASME BPV CODE CASES : 2021 SUPP3'
     style: v3
-- id: asme.standard.0560
+- id: asme.standard.0559
   identifier:
     _type: pubid:asme:standard
     number: BPV CODE CASES
@@ -6177,7 +6163,7 @@
   non_normalized_aliases:
   - spelling: 'ASME BPV CODE CASES : 2021 SUPP4'
     style: v3
-- id: asme.standard.0561
+- id: asme.standard.0560
   identifier:
     _type: pubid:asme:standard
     number: BPV CODE CASES
@@ -6191,7 +6177,7 @@
   non_normalized_aliases:
   - spelling: ASME BPV CODE CASES:2023 (Header)
     style: v3
-- id: asme.standard.0562
+- id: asme.standard.0561
   identifier:
     _type: pubid:asme:standard
     number: BPV CODE CASES
@@ -6205,7 +6191,7 @@
   non_normalized_aliases:
   - spelling: ASME BPV CODE CASES:2023 (TEXT)
     style: v3
-- id: asme.standard.0563
+- id: asme.standard.0562
   identifier:
     _type: pubid:asme:standard
     number: BPV CODE CASES
@@ -6219,7 +6205,7 @@
   non_normalized_aliases:
   - spelling: ASME BPV CODE CASES:2025 (Header)
     style: v3
-- id: asme.standard.0564
+- id: asme.standard.0563
   identifier:
     _type: pubid:asme:standard
     number: BPV CODE CASES
@@ -6233,7 +6219,7 @@
   non_normalized_aliases:
   - spelling: ASME BPV CODE CASES:2025 (TEXT)
     style: v3
-- id: asme.standard.0565
+- id: asme.standard.0564
   identifier:
     _type: pubid:asme:standard
     number: BPVC COMPLETE CODE BIND
@@ -6243,7 +6229,7 @@
     human: ASME BPVC COMPLETE CODE BIND-2019
     urn: urn:asme:asme:BPVC COMPLETE CODE BIND:2019
   style: v3
-- id: asme.standard.0566
+- id: asme.standard.0565
   identifier:
     _type: pubid:asme:standard
     number: BPVC COMPLETE CODE BIND
@@ -6253,7 +6239,7 @@
     human: ASME BPVC COMPLETE CODE BIND-2021
     urn: urn:asme:asme:BPVC COMPLETE CODE BIND:2021
   style: v3
-- id: asme.standard.0567
+- id: asme.standard.0566
   identifier:
     _type: pubid:asme:standard
     number: BPVC COMPLETE CODE BIND
@@ -6263,7 +6249,7 @@
     human: ASME BPVC COMPLETE CODE BIND-2023
     urn: urn:asme:asme:BPVC COMPLETE CODE BIND:2023
   style: v3
-- id: asme.standard.0568
+- id: asme.standard.0567
   identifier:
     _type: pubid:asme:standard
     number: BPVC-CC-BPV
@@ -6273,7 +6259,7 @@
     human: ASME BPVC-CC-BPV-2019
     urn: urn:asme:asme:BPVC-CC-BPV:2019
   style: v3
-- id: asme.standard.0569
+- id: asme.standard.0568
   identifier:
     _type: pubid:asme:standard
     number: BPVC-CC-NUC
@@ -6283,7 +6269,7 @@
     human: ASME BPVC-CC-NUC-2019
     urn: urn:asme:asme:BPVC-CC-NUC:2019
   style: v3
-- id: asme.standard.0570
+- id: asme.standard.0569
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV
@@ -6293,7 +6279,7 @@
     human: ASME BPVC.CC.BPV-2021
     urn: urn:asme:asme:BPVC.CC.BPV:2021
   style: v3
-- id: asme.standard.0571
+- id: asme.standard.0570
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV
@@ -6303,7 +6289,7 @@
     human: ASME BPVC.CC.BPV-2023
     urn: urn:asme:asme:BPVC.CC.BPV:2023
   style: v3
-- id: asme.standard.0572
+- id: asme.standard.0571
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV
@@ -6313,7 +6299,7 @@
     human: ASME BPVC.CC.BPV-2025
     urn: urn:asme:asme:BPVC.CC.BPV:2025
   style: v3
-- id: asme.standard.0573
+- id: asme.standard.0572
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV.I
@@ -6323,7 +6309,7 @@
     human: ASME BPVC.CC.BPV.I-2019
     urn: urn:asme:asme:BPVC.CC.BPV.I:2019
   style: v3
-- id: asme.standard.0574
+- id: asme.standard.0573
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV.I
@@ -6333,7 +6319,7 @@
     human: ASME BPVC.CC.BPV.I-2021
     urn: urn:asme:asme:BPVC.CC.BPV.I:2021
   style: v3
-- id: asme.standard.0575
+- id: asme.standard.0574
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV.I
@@ -6343,7 +6329,7 @@
     human: ASME BPVC.CC.BPV.I-2023
     urn: urn:asme:asme:BPVC.CC.BPV.I:2023
   style: v3
-- id: asme.standard.0576
+- id: asme.standard.0575
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV.IV
@@ -6353,7 +6339,7 @@
     human: ASME BPVC.CC.BPV.IV-2019
     urn: urn:asme:asme:BPVC.CC.BPV.IV:2019
   style: v3
-- id: asme.standard.0577
+- id: asme.standard.0576
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV.IV
@@ -6363,7 +6349,7 @@
     human: ASME BPVC.CC.BPV.IV-2021
     urn: urn:asme:asme:BPVC.CC.BPV.IV:2021
   style: v3
-- id: asme.standard.0578
+- id: asme.standard.0577
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV.IV
@@ -6373,7 +6359,7 @@
     human: ASME BPVC.CC.BPV.IV-2023
     urn: urn:asme:asme:BPVC.CC.BPV.IV:2023
   style: v3
-- id: asme.standard.0579
+- id: asme.standard.0578
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV.S1
@@ -6387,7 +6373,7 @@
   non_normalized_aliases:
   - spelling: ASME BPVC.CC.BPV.S1:2025 (Digital)
     style: v3
-- id: asme.standard.0580
+- id: asme.standard.0579
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV.S2
@@ -6401,7 +6387,7 @@
   non_normalized_aliases:
   - spelling: ASME BPVC.CC.BPV.S2:2023 (Digital)
     style: v3
-- id: asme.standard.0581
+- id: asme.standard.0580
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV.S5
@@ -6412,7 +6398,7 @@
     human: ASME BPVC.CC.BPV.S5-2023 (Digital)
     urn: urn:asme:asme:BPVC.CC.BPV.S5:2023
   style: v3
-- id: asme.standard.0582
+- id: asme.standard.0581
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV.S7
@@ -6423,7 +6409,7 @@
     human: ASME BPVC.CC.BPV.S7-2023 (Digital)
     urn: urn:asme:asme:BPVC.CC.BPV.S7:2023
   style: v3
-- id: asme.standard.0583
+- id: asme.standard.0582
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV.VIII
@@ -6433,7 +6419,7 @@
     human: ASME BPVC.CC.BPV.VIII-2019
     urn: urn:asme:asme:BPVC.CC.BPV.VIII:2019
   style: v3
-- id: asme.standard.0584
+- id: asme.standard.0583
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV.VIII
@@ -6443,7 +6429,7 @@
     human: ASME BPVC.CC.BPV.VIII-2021
     urn: urn:asme:asme:BPVC.CC.BPV.VIII:2021
   style: v3
-- id: asme.standard.0585
+- id: asme.standard.0584
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.BPV.VIII
@@ -6453,7 +6439,7 @@
     human: ASME BPVC.CC.BPV.VIII-2023
     urn: urn:asme:asme:BPVC.CC.BPV.VIII:2023
   style: v3
-- id: asme.standard.0586
+- id: asme.standard.0585
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.NC
@@ -6463,7 +6449,7 @@
     human: ASME BPVC.CC.NC-2019
     urn: urn:asme:asme:BPVC.CC.NC:2019
   style: v3
-- id: asme.standard.0587
+- id: asme.standard.0586
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.NC
@@ -6473,7 +6459,7 @@
     human: ASME BPVC.CC.NC-2021
     urn: urn:asme:asme:BPVC.CC.NC:2021
   style: v3
-- id: asme.standard.0588
+- id: asme.standard.0587
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.NC
@@ -6483,7 +6469,7 @@
     human: ASME BPVC.CC.NC-2023
     urn: urn:asme:asme:BPVC.CC.NC:2023
   style: v3
-- id: asme.standard.0589
+- id: asme.standard.0588
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.NC
@@ -6493,7 +6479,7 @@
     human: ASME BPVC.CC.NC-2025
     urn: urn:asme:asme:BPVC.CC.NC:2025
   style: v3
-- id: asme.standard.0590
+- id: asme.standard.0589
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.NC.III
@@ -6503,7 +6489,7 @@
     human: ASME BPVC.CC.NC.III-2019
     urn: urn:asme:asme:BPVC.CC.NC.III:2019
   style: v3
-- id: asme.standard.0591
+- id: asme.standard.0590
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.NC.III
@@ -6513,7 +6499,7 @@
     human: ASME BPVC.CC.NC.III-2021
     urn: urn:asme:asme:BPVC.CC.NC.III:2021
   style: v3
-- id: asme.standard.0592
+- id: asme.standard.0591
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.NC.III
@@ -6523,7 +6509,7 @@
     human: ASME BPVC.CC.NC.III-2023
     urn: urn:asme:asme:BPVC.CC.NC.III:2023
   style: v3
-- id: asme.standard.0593
+- id: asme.standard.0592
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.NC.S2
@@ -6537,7 +6523,7 @@
   non_normalized_aliases:
   - spelling: ASME BPVC.CC.NC.S2:2025 (Digital)
     style: v3
-- id: asme.standard.0594
+- id: asme.standard.0593
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.NC.S6
@@ -6551,7 +6537,7 @@
   non_normalized_aliases:
   - spelling: ASME BPVC.CC.NC.S6:2025 (Digital)
     style: v3
-- id: asme.standard.0595
+- id: asme.standard.0594
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.NC.XI
@@ -6561,7 +6547,7 @@
     human: ASME BPVC.CC.NC.XI-2019
     urn: urn:asme:asme:BPVC.CC.NC.XI:2019
   style: v3
-- id: asme.standard.0596
+- id: asme.standard.0595
   identifier:
     _type: pubid:asme:standard
     number: BPVC.CC.NC.XI
@@ -6571,7 +6557,7 @@
     human: ASME BPVC.CC.NC.XI-2023
     urn: urn:asme:asme:BPVC.CC.NC.XI:2023
   style: v3
-- id: asme.standard.0597
+- id: asme.standard.0596
   identifier:
     _type: pubid:asme:standard
     number: BPVC.I
@@ -6581,7 +6567,7 @@
     human: ASME BPVC.I-2021
     urn: urn:asme:asme:BPVC.I:2021
   style: v3
-- id: asme.standard.0598
+- id: asme.standard.0597
   identifier:
     _type: pubid:asme:standard
     number: BPVC.I
@@ -6591,7 +6577,7 @@
     human: ASME BPVC.I-2023
     urn: urn:asme:asme:BPVC.I:2023
   style: v3
-- id: asme.standard.0599
+- id: asme.standard.0598
   identifier:
     _type: pubid:asme:standard
     number: BPVC.I
@@ -6601,7 +6587,7 @@
     human: ASME BPVC.I-2025
     urn: urn:asme:asme:BPVC.I:2025
   style: v3
-- id: asme.standard.0600
+- id: asme.standard.0599
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.A
@@ -6611,7 +6597,7 @@
     human: ASME BPVC.II.A-2021
     urn: urn:asme:asme:BPVC.II.A:2021
   style: v3
-- id: asme.standard.0601
+- id: asme.standard.0600
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.A
@@ -6621,7 +6607,7 @@
     human: ASME BPVC.II.A-2023
     urn: urn:asme:asme:BPVC.II.A:2023
   style: v3
-- id: asme.standard.0602
+- id: asme.standard.0601
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.A
@@ -6631,7 +6617,7 @@
     human: ASME BPVC.II.A-2025
     urn: urn:asme:asme:BPVC.II.A:2025
   style: v3
-- id: asme.standard.0603
+- id: asme.standard.0602
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.B
@@ -6641,7 +6627,7 @@
     human: ASME BPVC.II.B-2021
     urn: urn:asme:asme:BPVC.II.B:2021
   style: v3
-- id: asme.standard.0604
+- id: asme.standard.0603
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.B
@@ -6651,7 +6637,7 @@
     human: ASME BPVC.II.B-2023
     urn: urn:asme:asme:BPVC.II.B:2023
   style: v3
-- id: asme.standard.0605
+- id: asme.standard.0604
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.B
@@ -6661,7 +6647,7 @@
     human: ASME BPVC.II.B-2025
     urn: urn:asme:asme:BPVC.II.B:2025
   style: v3
-- id: asme.standard.0606
+- id: asme.standard.0605
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.C
@@ -6671,7 +6657,7 @@
     human: ASME BPVC.II.C-2021
     urn: urn:asme:asme:BPVC.II.C:2021
   style: v3
-- id: asme.standard.0607
+- id: asme.standard.0606
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.C
@@ -6681,7 +6667,7 @@
     human: ASME BPVC.II.C-2023
     urn: urn:asme:asme:BPVC.II.C:2023
   style: v3
-- id: asme.standard.0608
+- id: asme.standard.0607
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.C
@@ -6691,7 +6677,7 @@
     human: ASME BPVC.II.C-2025
     urn: urn:asme:asme:BPVC.II.C:2025
   style: v3
-- id: asme.standard.0609
+- id: asme.standard.0608
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.D.C
@@ -6701,7 +6687,7 @@
     human: ASME BPVC.II.D.C-2021
     urn: urn:asme:asme:BPVC.II.D.C:2021
   style: v3
-- id: asme.standard.0610
+- id: asme.standard.0609
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.D.C
@@ -6711,7 +6697,7 @@
     human: ASME BPVC.II.D.C-2023
     urn: urn:asme:asme:BPVC.II.D.C:2023
   style: v3
-- id: asme.standard.0611
+- id: asme.standard.0610
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.D.C
@@ -6721,7 +6707,7 @@
     human: ASME BPVC.II.D.C-2025
     urn: urn:asme:asme:BPVC.II.D.C:2025
   style: v3
-- id: asme.standard.0612
+- id: asme.standard.0611
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.D.M
@@ -6731,7 +6717,7 @@
     human: ASME BPVC.II.D.M-2021
     urn: urn:asme:asme:BPVC.II.D.M:2021
   style: v3
-- id: asme.standard.0613
+- id: asme.standard.0612
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.D.M
@@ -6741,7 +6727,7 @@
     human: ASME BPVC.II.D.M-2023
     urn: urn:asme:asme:BPVC.II.D.M:2023
   style: v3
-- id: asme.standard.0614
+- id: asme.standard.0613
   identifier:
     _type: pubid:asme:standard
     number: BPVC.II.D.M
@@ -6751,7 +6737,7 @@
     human: ASME BPVC.II.D.M-2025
     urn: urn:asme:asme:BPVC.II.D.M:2025
   style: v3
-- id: asme.standard.0615
+- id: asme.standard.0614
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NB
@@ -6761,7 +6747,7 @@
     human: ASME BPVC.III.1.NB-2015
     urn: urn:asme:asme:BPVC.III.1.NB:2015
   style: v3
-- id: asme.standard.0616
+- id: asme.standard.0615
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NB
@@ -6771,7 +6757,7 @@
     human: ASME BPVC.III.1.NB-2017
     urn: urn:asme:asme:BPVC.III.1.NB:2017
   style: v3
-- id: asme.standard.0617
+- id: asme.standard.0616
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NB
@@ -6781,7 +6767,7 @@
     human: ASME BPVC.III.1.NB-2019
     urn: urn:asme:asme:BPVC.III.1.NB:2019
   style: v3
-- id: asme.standard.0618
+- id: asme.standard.0617
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NB
@@ -6791,7 +6777,7 @@
     human: ASME BPVC.III.1.NB-2021
     urn: urn:asme:asme:BPVC.III.1.NB:2021
   style: v3
-- id: asme.standard.0619
+- id: asme.standard.0618
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NB
@@ -6801,7 +6787,7 @@
     human: ASME BPVC.III.1.NB-2023
     urn: urn:asme:asme:BPVC.III.1.NB:2023
   style: v3
-- id: asme.standard.0620
+- id: asme.standard.0619
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NB
@@ -6811,7 +6797,7 @@
     human: ASME BPVC.III.1.NB-2025
     urn: urn:asme:asme:BPVC.III.1.NB:2025
   style: v3
-- id: asme.standard.0621
+- id: asme.standard.0620
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NC
@@ -6821,7 +6807,7 @@
     human: ASME BPVC.III.1.NC-2013
     urn: urn:asme:asme:BPVC.III.1.NC:2013
   style: v3
-- id: asme.standard.0622
+- id: asme.standard.0621
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NC
@@ -6831,7 +6817,7 @@
     human: ASME BPVC.III.1.NC-2017
     urn: urn:asme:asme:BPVC.III.1.NC:2017
   style: v3
-- id: asme.standard.0623
+- id: asme.standard.0622
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NC
@@ -6841,7 +6827,7 @@
     human: ASME BPVC.III.1.NC-2019
     urn: urn:asme:asme:BPVC.III.1.NC:2019
   style: v3
-- id: asme.standard.0624
+- id: asme.standard.0623
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NCD
@@ -6851,7 +6837,7 @@
     human: ASME BPVC.III.1.NCD-2021
     urn: urn:asme:asme:BPVC.III.1.NCD:2021
   style: v3
-- id: asme.standard.0625
+- id: asme.standard.0624
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NCD
@@ -6861,7 +6847,7 @@
     human: ASME BPVC.III.1.NCD-2023
     urn: urn:asme:asme:BPVC.III.1.NCD:2023
   style: v3
-- id: asme.standard.0626
+- id: asme.standard.0625
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NCD
@@ -6871,7 +6857,7 @@
     human: ASME BPVC.III.1.NCD-2025
     urn: urn:asme:asme:BPVC.III.1.NCD:2025
   style: v3
-- id: asme.standard.0627
+- id: asme.standard.0626
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.ND
@@ -6881,7 +6867,7 @@
     human: ASME BPVC.III.1.ND-2017
     urn: urn:asme:asme:BPVC.III.1.ND:2017
   style: v3
-- id: asme.standard.0628
+- id: asme.standard.0627
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.ND
@@ -6891,7 +6877,7 @@
     human: ASME BPVC.III.1.ND-2019
     urn: urn:asme:asme:BPVC.III.1.ND:2019
   style: v3
-- id: asme.standard.0629
+- id: asme.standard.0628
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NE
@@ -6901,7 +6887,7 @@
     human: ASME BPVC.III.1.NE-2017
     urn: urn:asme:asme:BPVC.III.1.NE:2017
   style: v3
-- id: asme.standard.0630
+- id: asme.standard.0629
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NE
@@ -6911,7 +6897,7 @@
     human: ASME BPVC.III.1.NE-2019
     urn: urn:asme:asme:BPVC.III.1.NE:2019
   style: v3
-- id: asme.standard.0631
+- id: asme.standard.0630
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NE
@@ -6921,7 +6907,7 @@
     human: ASME BPVC.III.1.NE-2021
     urn: urn:asme:asme:BPVC.III.1.NE:2021
   style: v3
-- id: asme.standard.0632
+- id: asme.standard.0631
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NE
@@ -6931,7 +6917,7 @@
     human: ASME BPVC.III.1.NE-2023
     urn: urn:asme:asme:BPVC.III.1.NE:2023
   style: v3
-- id: asme.standard.0633
+- id: asme.standard.0632
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NE
@@ -6941,7 +6927,7 @@
     human: ASME BPVC.III.1.NE-2025
     urn: urn:asme:asme:BPVC.III.1.NE:2025
   style: v3
-- id: asme.standard.0634
+- id: asme.standard.0633
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NF
@@ -6951,7 +6937,7 @@
     human: ASME BPVC.III.1.NF-2017
     urn: urn:asme:asme:BPVC.III.1.NF:2017
   style: v3
-- id: asme.standard.0635
+- id: asme.standard.0634
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NF
@@ -6961,7 +6947,7 @@
     human: ASME BPVC.III.1.NF-2019
     urn: urn:asme:asme:BPVC.III.1.NF:2019
   style: v3
-- id: asme.standard.0636
+- id: asme.standard.0635
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NF
@@ -6971,7 +6957,7 @@
     human: ASME BPVC.III.1.NF-2021
     urn: urn:asme:asme:BPVC.III.1.NF:2021
   style: v3
-- id: asme.standard.0637
+- id: asme.standard.0636
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NF
@@ -6981,7 +6967,7 @@
     human: ASME BPVC.III.1.NF-2023
     urn: urn:asme:asme:BPVC.III.1.NF:2023
   style: v3
-- id: asme.standard.0638
+- id: asme.standard.0637
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NF
@@ -6991,7 +6977,7 @@
     human: ASME BPVC.III.1.NF-2025
     urn: urn:asme:asme:BPVC.III.1.NF:2025
   style: v3
-- id: asme.standard.0639
+- id: asme.standard.0638
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NG
@@ -7001,7 +6987,7 @@
     human: ASME BPVC.III.1.NG-2019
     urn: urn:asme:asme:BPVC.III.1.NG:2019
   style: v3
-- id: asme.standard.0640
+- id: asme.standard.0639
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NG
@@ -7011,7 +6997,7 @@
     human: ASME BPVC.III.1.NG-2021
     urn: urn:asme:asme:BPVC.III.1.NG:2021
   style: v3
-- id: asme.standard.0641
+- id: asme.standard.0640
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NG
@@ -7021,7 +7007,7 @@
     human: ASME BPVC.III.1.NG-2023
     urn: urn:asme:asme:BPVC.III.1.NG:2023
   style: v3
-- id: asme.standard.0642
+- id: asme.standard.0641
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.1.NG
@@ -7031,7 +7017,7 @@
     human: ASME BPVC.III.1.NG-2025
     urn: urn:asme:asme:BPVC.III.1.NG:2025
   style: v3
-- id: asme.standard.0643
+- id: asme.standard.0642
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.2
@@ -7041,7 +7027,7 @@
     human: ASME BPVC.III.2-2017
     urn: urn:asme:asme:BPVC.III.2:2017
   style: v3
-- id: asme.standard.0644
+- id: asme.standard.0643
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.2
@@ -7051,7 +7037,7 @@
     human: ASME BPVC.III.2-2019
     urn: urn:asme:asme:BPVC.III.2:2019
   style: v3
-- id: asme.standard.0645
+- id: asme.standard.0644
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.2
@@ -7061,7 +7047,7 @@
     human: ASME BPVC.III.2-2021
     urn: urn:asme:asme:BPVC.III.2:2021
   style: v3
-- id: asme.standard.0646
+- id: asme.standard.0645
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.2
@@ -7071,7 +7057,7 @@
     human: ASME BPVC.III.2-2023
     urn: urn:asme:asme:BPVC.III.2:2023
   style: v3
-- id: asme.standard.0647
+- id: asme.standard.0646
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.2
@@ -7081,7 +7067,7 @@
     human: ASME BPVC.III.2-2025
     urn: urn:asme:asme:BPVC.III.2:2025
   style: v3
-- id: asme.standard.0648
+- id: asme.standard.0647
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.3
@@ -7091,7 +7077,7 @@
     human: ASME BPVC.III.3-2017
     urn: urn:asme:asme:BPVC.III.3:2017
   style: v3
-- id: asme.standard.0649
+- id: asme.standard.0648
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.3
@@ -7101,7 +7087,7 @@
     human: ASME BPVC.III.3-2019
     urn: urn:asme:asme:BPVC.III.3:2019
   style: v3
-- id: asme.standard.0650
+- id: asme.standard.0649
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.3
@@ -7111,7 +7097,7 @@
     human: ASME BPVC.III.3-2021
     urn: urn:asme:asme:BPVC.III.3:2021
   style: v3
-- id: asme.standard.0651
+- id: asme.standard.0650
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.3
@@ -7121,7 +7107,7 @@
     human: ASME BPVC.III.3-2023
     urn: urn:asme:asme:BPVC.III.3:2023
   style: v3
-- id: asme.standard.0652
+- id: asme.standard.0651
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.3
@@ -7131,7 +7117,7 @@
     human: ASME BPVC.III.3-2025
     urn: urn:asme:asme:BPVC.III.3:2025
   style: v3
-- id: asme.standard.0653
+- id: asme.standard.0652
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.4
@@ -7141,7 +7127,7 @@
     human: ASME BPVC.III.4-2023
     urn: urn:asme:asme:BPVC.III.4:2023
   style: v3
-- id: asme.standard.0654
+- id: asme.standard.0653
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.4
@@ -7151,7 +7137,7 @@
     human: ASME BPVC.III.4-2025
     urn: urn:asme:asme:BPVC.III.4:2025
   style: v3
-- id: asme.standard.0655
+- id: asme.standard.0654
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.5
@@ -7161,7 +7147,7 @@
     human: ASME BPVC.III.5-2015
     urn: urn:asme:asme:BPVC.III.5:2015
   style: v3
-- id: asme.standard.0656
+- id: asme.standard.0655
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.5
@@ -7171,7 +7157,7 @@
     human: ASME BPVC.III.5-2017
     urn: urn:asme:asme:BPVC.III.5:2017
   style: v3
-- id: asme.standard.0657
+- id: asme.standard.0656
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.5
@@ -7181,7 +7167,7 @@
     human: ASME BPVC.III.5-2019
     urn: urn:asme:asme:BPVC.III.5:2019
   style: v3
-- id: asme.standard.0658
+- id: asme.standard.0657
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.5
@@ -7191,7 +7177,7 @@
     human: ASME BPVC.III.5-2021
     urn: urn:asme:asme:BPVC.III.5:2021
   style: v3
-- id: asme.standard.0659
+- id: asme.standard.0658
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.5
@@ -7201,7 +7187,7 @@
     human: ASME BPVC.III.5-2023
     urn: urn:asme:asme:BPVC.III.5:2023
   style: v3
-- id: asme.standard.0660
+- id: asme.standard.0659
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.5
@@ -7211,7 +7197,7 @@
     human: ASME BPVC.III.5-2025
     urn: urn:asme:asme:BPVC.III.5:2025
   style: v3
-- id: asme.standard.0661
+- id: asme.standard.0660
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.A
@@ -7221,7 +7207,7 @@
     human: ASME BPVC.III.A-2015
     urn: urn:asme:asme:BPVC.III.A:2015
   style: v3
-- id: asme.standard.0662
+- id: asme.standard.0661
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.A
@@ -7231,7 +7217,7 @@
     human: ASME BPVC.III.A-2017
     urn: urn:asme:asme:BPVC.III.A:2017
   style: v3
-- id: asme.standard.0663
+- id: asme.standard.0662
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.A
@@ -7241,7 +7227,7 @@
     human: ASME BPVC.III.A-2019
     urn: urn:asme:asme:BPVC.III.A:2019
   style: v3
-- id: asme.standard.0664
+- id: asme.standard.0663
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.A
@@ -7251,7 +7237,7 @@
     human: ASME BPVC.III.A-2021
     urn: urn:asme:asme:BPVC.III.A:2021
   style: v3
-- id: asme.standard.0665
+- id: asme.standard.0664
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.A
@@ -7261,7 +7247,7 @@
     human: ASME BPVC.III.A-2023
     urn: urn:asme:asme:BPVC.III.A:2023
   style: v3
-- id: asme.standard.0666
+- id: asme.standard.0665
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.A
@@ -7271,7 +7257,7 @@
     human: ASME BPVC.III.A-2025
     urn: urn:asme:asme:BPVC.III.A:2025
   style: v3
-- id: asme.standard.0667
+- id: asme.standard.0666
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.NCA
@@ -7281,7 +7267,7 @@
     human: ASME BPVC.III.NCA-2017
     urn: urn:asme:asme:BPVC.III.NCA:2017
   style: v3
-- id: asme.standard.0668
+- id: asme.standard.0667
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.NCA
@@ -7291,7 +7277,7 @@
     human: ASME BPVC.III.NCA-2019
     urn: urn:asme:asme:BPVC.III.NCA:2019
   style: v3
-- id: asme.standard.0669
+- id: asme.standard.0668
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.NCA
@@ -7301,7 +7287,7 @@
     human: ASME BPVC.III.NCA-2021
     urn: urn:asme:asme:BPVC.III.NCA:2021
   style: v3
-- id: asme.standard.0670
+- id: asme.standard.0669
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.NCA
@@ -7311,7 +7297,7 @@
     human: ASME BPVC.III.NCA-2023
     urn: urn:asme:asme:BPVC.III.NCA:2023
   style: v3
-- id: asme.standard.0671
+- id: asme.standard.0670
   identifier:
     _type: pubid:asme:standard
     number: BPVC.III.NCA
@@ -7321,7 +7307,7 @@
     human: ASME BPVC.III.NCA-2025
     urn: urn:asme:asme:BPVC.III.NCA:2025
   style: v3
-- id: asme.standard.0672
+- id: asme.standard.0671
   identifier:
     _type: pubid:asme:standard
     number: BPVC.IV
@@ -7331,7 +7317,7 @@
     human: ASME BPVC.IV-2017
     urn: urn:asme:asme:BPVC.IV:2017
   style: v3
-- id: asme.standard.0673
+- id: asme.standard.0672
   identifier:
     _type: pubid:asme:standard
     number: BPVC.IV
@@ -7341,7 +7327,7 @@
     human: ASME BPVC.IV-2021
     urn: urn:asme:asme:BPVC.IV:2021
   style: v3
-- id: asme.standard.0674
+- id: asme.standard.0673
   identifier:
     _type: pubid:asme:standard
     number: BPVC.IV
@@ -7351,7 +7337,7 @@
     human: ASME BPVC.IV-2023
     urn: urn:asme:asme:BPVC.IV:2023
   style: v3
-- id: asme.standard.0675
+- id: asme.standard.0674
   identifier:
     _type: pubid:asme:standard
     number: BPVC.IV
@@ -7361,7 +7347,7 @@
     human: ASME BPVC.IV-2025
     urn: urn:asme:asme:BPVC.IV:2025
   style: v3
-- id: asme.standard.0676
+- id: asme.standard.0675
   identifier:
     _type: pubid:asme:standard
     number: BPVC.IX
@@ -7371,7 +7357,7 @@
     human: ASME BPVC.IX-2021
     urn: urn:asme:asme:BPVC.IX:2021
   style: v3
-- id: asme.standard.0677
+- id: asme.standard.0676
   identifier:
     _type: pubid:asme:standard
     number: BPVC.IX
@@ -7381,7 +7367,7 @@
     human: ASME BPVC.IX-2023
     urn: urn:asme:asme:BPVC.IX:2023
   style: v3
-- id: asme.standard.0678
+- id: asme.standard.0677
   identifier:
     _type: pubid:asme:standard
     number: BPVC.IX
@@ -7391,7 +7377,7 @@
     human: ASME BPVC.IX-2025
     urn: urn:asme:asme:BPVC.IX:2025
   style: v3
-- id: asme.standard.0679
+- id: asme.standard.0678
   identifier:
     _type: pubid:asme:standard
     number: BPVC.SSC.XI.II.V.IX
@@ -7401,7 +7387,7 @@
     human: ASME BPVC.SSC.XI.II.V.IX-2021
     urn: urn:asme:asme:BPVC.SSC.XI.II.V.IX:2021
   style: v3
-- id: asme.standard.0680
+- id: asme.standard.0679
   identifier:
     _type: pubid:asme:standard
     number: BPVC.SSC.XI.II.V.IX
@@ -7411,7 +7397,7 @@
     human: ASME BPVC.SSC.XI.II.V.IX-2023
     urn: urn:asme:asme:BPVC.SSC.XI.II.V.IX:2023
   style: v3
-- id: asme.standard.0681
+- id: asme.standard.0680
   identifier:
     _type: pubid:asme:standard
     number: BPVC.V
@@ -7421,7 +7407,7 @@
     human: ASME BPVC.V-2021
     urn: urn:asme:asme:BPVC.V:2021
   style: v3
-- id: asme.standard.0682
+- id: asme.standard.0681
   identifier:
     _type: pubid:asme:standard
     number: BPVC.V
@@ -7431,7 +7417,7 @@
     human: ASME BPVC.V-2023
     urn: urn:asme:asme:BPVC.V:2023
   style: v3
-- id: asme.standard.0683
+- id: asme.standard.0682
   identifier:
     _type: pubid:asme:standard
     number: BPVC.V
@@ -7441,7 +7427,7 @@
     human: ASME BPVC.V-2025
     urn: urn:asme:asme:BPVC.V:2025
   style: v3
-- id: asme.standard.0684
+- id: asme.standard.0683
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VI
@@ -7451,7 +7437,7 @@
     human: ASME BPVC.VI-2017
     urn: urn:asme:asme:BPVC.VI:2017
   style: v3
-- id: asme.standard.0685
+- id: asme.standard.0684
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VI
@@ -7461,7 +7447,7 @@
     human: ASME BPVC.VI-2021
     urn: urn:asme:asme:BPVC.VI:2021
   style: v3
-- id: asme.standard.0686
+- id: asme.standard.0685
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VI
@@ -7471,7 +7457,7 @@
     human: ASME BPVC.VI-2023
     urn: urn:asme:asme:BPVC.VI:2023
   style: v3
-- id: asme.standard.0687
+- id: asme.standard.0686
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VI
@@ -7481,7 +7467,7 @@
     human: ASME BPVC.VI-2025
     urn: urn:asme:asme:BPVC.VI:2025
   style: v3
-- id: asme.standard.0688
+- id: asme.standard.0687
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VII
@@ -7491,7 +7477,7 @@
     human: ASME BPVC.VII-2017
     urn: urn:asme:asme:BPVC.VII:2017
   style: v3
-- id: asme.standard.0689
+- id: asme.standard.0688
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VII
@@ -7501,7 +7487,7 @@
     human: ASME BPVC.VII-2019
     urn: urn:asme:asme:BPVC.VII:2019
   style: v3
-- id: asme.standard.0690
+- id: asme.standard.0689
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VII
@@ -7511,7 +7497,7 @@
     human: ASME BPVC.VII-2021
     urn: urn:asme:asme:BPVC.VII:2021
   style: v3
-- id: asme.standard.0691
+- id: asme.standard.0690
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VII
@@ -7521,7 +7507,7 @@
     human: ASME BPVC.VII-2023
     urn: urn:asme:asme:BPVC.VII:2023
   style: v3
-- id: asme.standard.0692
+- id: asme.standard.0691
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VII
@@ -7531,7 +7517,7 @@
     human: ASME BPVC.VII-2025
     urn: urn:asme:asme:BPVC.VII:2025
   style: v3
-- id: asme.standard.0693
+- id: asme.standard.0692
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VIII.1
@@ -7541,7 +7527,7 @@
     human: ASME BPVC.VIII.1-2019
     urn: urn:asme:asme:BPVC.VIII.1:2019
   style: v3
-- id: asme.standard.0694
+- id: asme.standard.0693
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VIII.1
@@ -7551,7 +7537,7 @@
     human: ASME BPVC.VIII.1-2021
     urn: urn:asme:asme:BPVC.VIII.1:2021
   style: v3
-- id: asme.standard.0695
+- id: asme.standard.0694
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VIII.1
@@ -7561,7 +7547,12 @@
     human: ASME BPVC.VIII.1-2023
     urn: urn:asme:asme:BPVC.VIII.1:2023
   style: v3
-- id: asme.standard.0696
+  non_normalized_aliases:
+  - spelling: ASME BPVC Section VIII Div. 1:2023
+    style: v3
+  - spelling: ASME BPVC-VIII-1:2023
+    style: v3
+- id: asme.standard.0695
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VIII.1
@@ -7571,7 +7562,7 @@
     human: ASME BPVC.VIII.1-2025
     urn: urn:asme:asme:BPVC.VIII.1:2025
   style: v3
-- id: asme.standard.0697
+- id: asme.standard.0696
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VIII.1_ES
@@ -7581,7 +7572,7 @@
     human: ASME BPVC.VIII.1_ES-2013
     urn: urn:asme:asme:BPVC.VIII.1_ES:2013
   style: v3
-- id: asme.standard.0698
+- id: asme.standard.0697
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VIII.2
@@ -7591,7 +7582,7 @@
     human: ASME BPVC.VIII.2-2021
     urn: urn:asme:asme:BPVC.VIII.2:2021
   style: v3
-- id: asme.standard.0699
+- id: asme.standard.0698
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VIII.2
@@ -7601,7 +7592,7 @@
     human: ASME BPVC.VIII.2-2023
     urn: urn:asme:asme:BPVC.VIII.2:2023
   style: v3
-- id: asme.standard.0700
+- id: asme.standard.0699
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VIII.2
@@ -7611,7 +7602,7 @@
     human: ASME BPVC.VIII.2-2025
     urn: urn:asme:asme:BPVC.VIII.2:2025
   style: v3
-- id: asme.standard.0701
+- id: asme.standard.0700
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VIII.3
@@ -7621,7 +7612,7 @@
     human: ASME BPVC.VIII.3-2021
     urn: urn:asme:asme:BPVC.VIII.3:2021
   style: v3
-- id: asme.standard.0702
+- id: asme.standard.0701
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VIII.3
@@ -7631,7 +7622,7 @@
     human: ASME BPVC.VIII.3-2023
     urn: urn:asme:asme:BPVC.VIII.3:2023
   style: v3
-- id: asme.standard.0703
+- id: asme.standard.0702
   identifier:
     _type: pubid:asme:standard
     number: BPVC.VIII.3
@@ -7641,7 +7632,7 @@
     human: ASME BPVC.VIII.3-2025
     urn: urn:asme:asme:BPVC.VIII.3:2025
   style: v3
-- id: asme.standard.0704
+- id: asme.standard.0703
   identifier:
     _type: pubid:asme:standard
     number: BPVC.X
@@ -7651,7 +7642,7 @@
     human: ASME BPVC.X-2021
     urn: urn:asme:asme:BPVC.X:2021
   style: v3
-- id: asme.standard.0705
+- id: asme.standard.0704
   identifier:
     _type: pubid:asme:standard
     number: BPVC.X
@@ -7661,7 +7652,7 @@
     human: ASME BPVC.X-2023
     urn: urn:asme:asme:BPVC.X:2023
   style: v3
-- id: asme.standard.0706
+- id: asme.standard.0705
   identifier:
     _type: pubid:asme:standard
     number: BPVC.X
@@ -7671,7 +7662,7 @@
     human: ASME BPVC.X-2025
     urn: urn:asme:asme:BPVC.X:2025
   style: v3
-- id: asme.standard.0707
+- id: asme.standard.0706
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XI.1
@@ -7681,7 +7672,7 @@
     human: ASME BPVC.XI.1-2019
     urn: urn:asme:asme:BPVC.XI.1:2019
   style: v3
-- id: asme.standard.0708
+- id: asme.standard.0707
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XI.1
@@ -7691,7 +7682,7 @@
     human: ASME BPVC.XI.1-2021
     urn: urn:asme:asme:BPVC.XI.1:2021
   style: v3
-- id: asme.standard.0709
+- id: asme.standard.0708
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XI.1
@@ -7701,7 +7692,7 @@
     human: ASME BPVC.XI.1-2023
     urn: urn:asme:asme:BPVC.XI.1:2023
   style: v3
-- id: asme.standard.0710
+- id: asme.standard.0709
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XI.1
@@ -7711,7 +7702,7 @@
     human: ASME BPVC.XI.1-2025
     urn: urn:asme:asme:BPVC.XI.1:2025
   style: v3
-- id: asme.standard.0711
+- id: asme.standard.0710
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XI.2
@@ -7721,7 +7712,7 @@
     human: ASME BPVC.XI.2-2019
     urn: urn:asme:asme:BPVC.XI.2:2019
   style: v3
-- id: asme.standard.0712
+- id: asme.standard.0711
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XI.2
@@ -7731,7 +7722,7 @@
     human: ASME BPVC.XI.2-2021
     urn: urn:asme:asme:BPVC.XI.2:2021
   style: v3
-- id: asme.standard.0713
+- id: asme.standard.0712
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XI.2
@@ -7741,7 +7732,7 @@
     human: ASME BPVC.XI.2-2023
     urn: urn:asme:asme:BPVC.XI.2:2023
   style: v3
-- id: asme.standard.0714
+- id: asme.standard.0713
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XI.2
@@ -7751,7 +7742,7 @@
     human: ASME BPVC.XI.2-2025
     urn: urn:asme:asme:BPVC.XI.2:2025
   style: v3
-- id: asme.standard.0715
+- id: asme.standard.0714
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XII
@@ -7761,7 +7752,7 @@
     human: ASME BPVC.XII-2021
     urn: urn:asme:asme:BPVC.XII:2021
   style: v3
-- id: asme.standard.0716
+- id: asme.standard.0715
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XII
@@ -7771,7 +7762,7 @@
     human: ASME BPVC.XII-2023
     urn: urn:asme:asme:BPVC.XII:2023
   style: v3
-- id: asme.standard.0717
+- id: asme.standard.0716
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XII
@@ -7781,7 +7772,7 @@
     human: ASME BPVC.XII-2025
     urn: urn:asme:asme:BPVC.XII:2025
   style: v3
-- id: asme.standard.0718
+- id: asme.standard.0717
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XIII
@@ -7791,7 +7782,7 @@
     human: ASME BPVC.XIII-2021
     urn: urn:asme:asme:BPVC.XIII:2021
   style: v3
-- id: asme.standard.0719
+- id: asme.standard.0718
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XIII
@@ -7801,7 +7792,7 @@
     human: ASME BPVC.XIII-2023
     urn: urn:asme:asme:BPVC.XIII:2023
   style: v3
-- id: asme.standard.0720
+- id: asme.standard.0719
   identifier:
     _type: pubid:asme:standard
     number: BPVC.XIII
@@ -7811,7 +7802,7 @@
     human: ASME BPVC.XIII-2025
     urn: urn:asme:asme:BPVC.XIII:2025
   style: v3
-- id: asme.standard.0721
+- id: asme.standard.0720
   identifier:
     _type: pubid:asme:standard
     number: BTH-1
@@ -7821,7 +7812,7 @@
     human: ASME BTH-1-2008
     urn: urn:asme:asme:BTH-1:2008
   style: v3
-- id: asme.standard.0722
+- id: asme.standard.0721
   identifier:
     _type: pubid:asme:standard
     number: BTH-1
@@ -7831,7 +7822,7 @@
     human: ASME BTH-1-2011
     urn: urn:asme:asme:BTH-1:2011
   style: v3
-- id: asme.standard.0723
+- id: asme.standard.0722
   identifier:
     _type: pubid:asme:standard
     number: BTH-1
@@ -7841,7 +7832,7 @@
     human: ASME BTH-1-2014
     urn: urn:asme:asme:BTH-1:2014
   style: v3
-- id: asme.standard.0724
+- id: asme.standard.0723
   identifier:
     _type: pubid:asme:standard
     number: BTH-1
@@ -7855,7 +7846,7 @@
   non_normalized_aliases:
   - spelling: ASME BTH -1:2014 w/Errata1
     style: v3
-- id: asme.standard.0725
+- id: asme.standard.0724
   identifier:
     _type: pubid:asme:standard
     number: BTH-1
@@ -7865,7 +7856,7 @@
     human: ASME BTH-1-2017
     urn: urn:asme:asme:BTH-1:2017
   style: v3
-- id: asme.standard.0726
+- id: asme.standard.0725
   identifier:
     _type: pubid:asme:standard
     number: BTH-1
@@ -7875,7 +7866,7 @@
     human: ASME BTH-1-2020
     urn: urn:asme:asme:BTH-1:2020
   style: v3
-- id: asme.standard.0727
+- id: asme.standard.0726
   identifier:
     _type: pubid:asme:standard
     number: BTH-1
@@ -7885,7 +7876,7 @@
     human: ASME BTH-1-2023
     urn: urn:asme:asme:BTH-1:2023
   style: v3
-- id: asme.standard.0728
+- id: asme.standard.0727
   identifier:
     _type: pubid:asme:standard
     number: CA-1
@@ -7895,7 +7886,7 @@
     human: ASME CA-1-2013
     urn: urn:asme:asme:CA-1:2013
   style: v3
-- id: asme.standard.0729
+- id: asme.standard.0728
   identifier:
     _type: pubid:asme:standard
     number: CA-1
@@ -7905,7 +7896,7 @@
     human: ASME CA-1-2020
     urn: urn:asme:asme:CA-1:2020
   style: v3
-- id: asme.standard.0730
+- id: asme.standard.0729
   identifier:
     _type: pubid:asme:standard
     number: CA-1
@@ -7915,7 +7906,7 @@
     human: ASME CA-1-2022
     urn: urn:asme:asme:CA-1:2022
   style: v3
-- id: asme.standard.0731
+- id: asme.standard.0730
   identifier:
     _type: pubid:asme:standard
     number: CA-1
@@ -7925,7 +7916,7 @@
     human: ASME CA-1-2025
     urn: urn:asme:asme:CA-1:2025
   style: v3
-- id: asme.standard.0732
+- id: asme.standard.0731
   identifier:
     _type: pubid:asme:standard
     number: CSD-1
@@ -7935,7 +7926,7 @@
     human: ASME CSD-1-2009
     urn: urn:asme:asme:CSD-1:2009
   style: v3
-- id: asme.standard.0733
+- id: asme.standard.0732
   identifier:
     _type: pubid:asme:standard
     number: CSD-1
@@ -7945,7 +7936,7 @@
     human: ASME CSD-1-2012
     urn: urn:asme:asme:CSD-1:2012
   style: v3
-- id: asme.standard.0734
+- id: asme.standard.0733
   identifier:
     _type: pubid:asme:standard
     number: CSD-1
@@ -7955,7 +7946,7 @@
     human: ASME CSD-1-2015
     urn: urn:asme:asme:CSD-1:2015
   style: v3
-- id: asme.standard.0735
+- id: asme.standard.0734
   identifier:
     _type: pubid:asme:standard
     number: CSD-1
@@ -7965,7 +7956,7 @@
     human: ASME CSD-1-2018
     urn: urn:asme:asme:CSD-1:2018
   style: v3
-- id: asme.standard.0736
+- id: asme.standard.0735
   identifier:
     _type: pubid:asme:standard
     number: CSD-1
@@ -7975,7 +7966,7 @@
     human: ASME CSD-1-2021
     urn: urn:asme:asme:CSD-1:2021
   style: v3
-- id: asme.standard.0737
+- id: asme.standard.0736
   identifier:
     _type: pubid:asme:standard
     number: CSD-1
@@ -7985,7 +7976,7 @@
     human: ASME CSD-1-2024
     urn: urn:asme:asme:CSD-1:2024
   style: v3
-- id: asme.standard.0738
+- id: asme.standard.0737
   identifier:
     _type: pubid:asme:standard
     number: EA-3
@@ -7995,7 +7986,7 @@
     human: ASME EA-3-2009
     urn: urn:asme:asme:EA-3:2009
   style: v3
-- id: asme.standard.0739
+- id: asme.standard.0738
   identifier:
     _type: pubid:asme:standard
     number: FFS-1
@@ -8005,7 +7996,7 @@
     human: ASME FFS-1-2016
     urn: urn:asme:asme:FFS-1:2016
   style: v3
-- id: asme.standard.0740
+- id: asme.standard.0739
   identifier:
     _type: pubid:asme:standard
     number: FFS-1
@@ -8015,7 +8006,7 @@
     human: ASME FFS-1-2021
     urn: urn:asme:asme:FFS-1:2021
   style: v3
-- id: asme.standard.0741
+- id: asme.standard.0740
   identifier:
     _type: pubid:asme:standard
     number: HRT-1
@@ -8025,7 +8016,7 @@
     human: ASME HRT-1-2016
     urn: urn:asme:asme:HRT-1:2016
   style: v3
-- id: asme.standard.0742
+- id: asme.standard.0741
   identifier:
     _type: pubid:asme:standard
     number: HST-2
@@ -8035,7 +8026,7 @@
     human: ASME HST-2-2018
     urn: urn:asme:asme:HST-2:2018
   style: v3
-- id: asme.standard.0743
+- id: asme.standard.0742
   identifier:
     _type: pubid:asme:standard
     number: HST-2
@@ -8045,7 +8036,7 @@
     human: ASME HST-2-2023
     urn: urn:asme:asme:HST-2:2023
   style: v3
-- id: asme.standard.0744
+- id: asme.standard.0743
   identifier:
     _type: pubid:asme:standard
     number: HST-5
@@ -8055,7 +8046,7 @@
     human: ASME HST-5-2020
     urn: urn:asme:asme:HST-5:2020
   style: v3
-- id: asme.standard.0745
+- id: asme.standard.0744
   identifier:
     _type: pubid:asme:standard
     number: HST-5
@@ -8065,7 +8056,7 @@
     human: ASME HST-5-2024
     urn: urn:asme:asme:HST-5:2024
   style: v3
-- id: asme.standard.0746
+- id: asme.standard.0745
   identifier:
     _type: pubid:asme:standard
     number: MFC-3M
@@ -8075,7 +8066,7 @@
     human: ASME MFC-3M-1989
     urn: urn:asme:asme:MFC-3M:1989
   style: v3
-- id: asme.standard.0747
+- id: asme.standard.0746
   identifier:
     _type: pubid:asme:standard
     number: MFC-3M
@@ -8085,7 +8076,7 @@
     human: ASME MFC-3M-2004
     urn: urn:asme:asme:MFC-3M:2004
   style: v3
-- id: asme.standard.0748
+- id: asme.standard.0747
   identifier:
     _type: pubid:asme:standard
     number: MFC-5.1
@@ -8095,7 +8086,7 @@
     human: ASME MFC-5.1-2011
     urn: urn:asme:asme:MFC-5.1:2011
   style: v3
-- id: asme.standard.0749
+- id: asme.standard.0748
   identifier:
     _type: pubid:asme:standard
     number: N511
@@ -8105,7 +8096,7 @@
     human: ASME N511-2007
     urn: urn:asme:asme:N511:2007
   style: v3
-- id: asme.standard.0750
+- id: asme.standard.0749
   identifier:
     _type: pubid:asme:standard
     number: N511
@@ -8115,7 +8106,7 @@
     human: ASME N511-2017
     urn: urn:asme:asme:N511:2017
   style: v3
-- id: asme.standard.0751
+- id: asme.standard.0750
   identifier:
     _type: pubid:asme:standard
     number: N511
@@ -8125,7 +8116,7 @@
     human: ASME N511-2022
     urn: urn:asme:asme:N511:2022
   style: v3
-- id: asme.standard.0752
+- id: asme.standard.0751
   identifier:
     _type: pubid:asme:standard
     number: NC
@@ -8140,7 +8131,7 @@
   non_normalized_aliases:
   - spelling: ASME NC (Code Cases)-2021 Supp1
     style: v3
-- id: asme.standard.0753
+- id: asme.standard.0752
   identifier:
     _type: pubid:asme:standard
     number: NC
@@ -8155,7 +8146,7 @@
   non_normalized_aliases:
   - spelling: ASME NC (Code Cases)-2021 Supp2
     style: v3
-- id: asme.standard.0754
+- id: asme.standard.0753
   identifier:
     _type: pubid:asme:standard
     number: NM.1
@@ -8165,7 +8156,7 @@
     human: ASME NM.1-2018
     urn: urn:asme:asme:NM.1:2018
   style: v3
-- id: asme.standard.0755
+- id: asme.standard.0754
   identifier:
     _type: pubid:asme:standard
     number: NM.1
@@ -8175,7 +8166,7 @@
     human: ASME NM.1-2020
     urn: urn:asme:asme:NM.1:2020
   style: v3
-- id: asme.standard.0756
+- id: asme.standard.0755
   identifier:
     _type: pubid:asme:standard
     number: NM.1
@@ -8185,7 +8176,7 @@
     human: ASME NM.1-2022
     urn: urn:asme:asme:NM.1:2022
   style: v3
-- id: asme.standard.0757
+- id: asme.standard.0756
   identifier:
     _type: pubid:asme:standard
     number: NM.2
@@ -8195,7 +8186,7 @@
     human: ASME NM.2-2018
     urn: urn:asme:asme:NM.2:2018
   style: v3
-- id: asme.standard.0758
+- id: asme.standard.0757
   identifier:
     _type: pubid:asme:standard
     number: NM.2
@@ -8205,7 +8196,7 @@
     human: ASME NM.2-2020
     urn: urn:asme:asme:NM.2:2020
   style: v3
-- id: asme.standard.0759
+- id: asme.standard.0758
   identifier:
     _type: pubid:asme:standard
     number: NM.2
@@ -8215,7 +8206,7 @@
     human: ASME NM.2-2022
     urn: urn:asme:asme:NM.2:2022
   style: v3
-- id: asme.standard.0760
+- id: asme.standard.0759
   identifier:
     _type: pubid:asme:standard
     number: NM.3.1
@@ -8225,7 +8216,7 @@
     human: ASME NM.3.1-2018
     urn: urn:asme:asme:NM.3.1:2018
   style: v3
-- id: asme.standard.0761
+- id: asme.standard.0760
   identifier:
     _type: pubid:asme:standard
     number: NM.3.1
@@ -8235,7 +8226,7 @@
     human: ASME NM.3.1-2020
     urn: urn:asme:asme:NM.3.1:2020
   style: v3
-- id: asme.standard.0762
+- id: asme.standard.0761
   identifier:
     _type: pubid:asme:standard
     number: NM.3.1
@@ -8245,7 +8236,7 @@
     human: ASME NM.3.1-2022
     urn: urn:asme:asme:NM.3.1:2022
   style: v3
-- id: asme.standard.0763
+- id: asme.standard.0762
   identifier:
     _type: pubid:asme:standard
     number: NM.3.2
@@ -8255,7 +8246,7 @@
     human: ASME NM.3.2-2018
     urn: urn:asme:asme:NM.3.2:2018
   style: v3
-- id: asme.standard.0764
+- id: asme.standard.0763
   identifier:
     _type: pubid:asme:standard
     number: NM.3.2
@@ -8265,7 +8256,7 @@
     human: ASME NM.3.2-2020
     urn: urn:asme:asme:NM.3.2:2020
   style: v3
-- id: asme.standard.0765
+- id: asme.standard.0764
   identifier:
     _type: pubid:asme:standard
     number: NM.3.2
@@ -8275,7 +8266,7 @@
     human: ASME NM.3.2-2022
     urn: urn:asme:asme:NM.3.2:2022
   style: v3
-- id: asme.standard.0766
+- id: asme.standard.0765
   identifier:
     _type: pubid:asme:standard
     number: NM.3.3
@@ -8285,7 +8276,7 @@
     human: ASME NM.3.3-2018
     urn: urn:asme:asme:NM.3.3:2018
   style: v3
-- id: asme.standard.0767
+- id: asme.standard.0766
   identifier:
     _type: pubid:asme:standard
     number: NM.3.3
@@ -8295,7 +8286,7 @@
     human: ASME NM.3.3-2020
     urn: urn:asme:asme:NM.3.3:2020
   style: v3
-- id: asme.standard.0768
+- id: asme.standard.0767
   identifier:
     _type: pubid:asme:standard
     number: NM.3.3
@@ -8305,7 +8296,7 @@
     human: ASME NM.3.3-2022
     urn: urn:asme:asme:NM.3.3:2022
   style: v3
-- id: asme.standard.0769
+- id: asme.standard.0768
   identifier:
     _type: pubid:asme:standard
     number: NML-1
@@ -8315,7 +8306,7 @@
     human: ASME NML-1-2019
     urn: urn:asme:asme:NML-1:2019
   style: v3
-- id: asme.standard.0770
+- id: asme.standard.0769
   identifier:
     _type: pubid:asme:standard
     number: NML-1
@@ -8325,7 +8316,7 @@
     human: ASME NML-1-2024
     urn: urn:asme:asme:NML-1:2024
   style: v3
-- id: asme.standard.0771
+- id: asme.standard.0770
   identifier:
     _type: pubid:asme:standard
     number: NOG-1
@@ -8335,7 +8326,7 @@
     human: ASME NOG-1-2004
     urn: urn:asme:asme:NOG-1:2004
   style: v3
-- id: asme.standard.0772
+- id: asme.standard.0771
   identifier:
     _type: pubid:asme:standard
     number: NOG-1
@@ -8345,7 +8336,7 @@
     human: ASME NOG-1-2015
     urn: urn:asme:asme:NOG-1:2015
   style: v3
-- id: asme.standard.0773
+- id: asme.standard.0772
   identifier:
     _type: pubid:asme:standard
     number: NOG-1
@@ -8355,7 +8346,7 @@
     human: ASME NOG-1-2020
     urn: urn:asme:asme:NOG-1:2020
   style: v3
-- id: asme.standard.0774
+- id: asme.standard.0773
   identifier:
     _type: pubid:asme:standard
     number: NQA-1
@@ -8369,7 +8360,7 @@
   non_normalized_aliases:
   - spelling: ASME NQA-1:2008 Addenda 2009
     style: v3
-- id: asme.standard.0775
+- id: asme.standard.0774
   identifier:
     _type: pubid:asme:standard
     number: NQA-1
@@ -8379,7 +8370,7 @@
     human: ASME NQA-1-2012
     urn: urn:asme:asme:NQA-1:2012
   style: v3
-- id: asme.standard.0776
+- id: asme.standard.0775
   identifier:
     _type: pubid:asme:standard
     number: NQA-1
@@ -8389,7 +8380,7 @@
     human: ASME NQA-1-2015
     urn: urn:asme:asme:NQA-1:2015
   style: v3
-- id: asme.standard.0777
+- id: asme.standard.0776
   identifier:
     _type: pubid:asme:standard
     number: NQA-1
@@ -8399,7 +8390,7 @@
     human: ASME NQA-1-2017
     urn: urn:asme:asme:NQA-1:2017
   style: v3
-- id: asme.standard.0778
+- id: asme.standard.0777
   identifier:
     _type: pubid:asme:standard
     number: NQA-1
@@ -8409,7 +8400,7 @@
     human: ASME NQA-1-2019
     urn: urn:asme:asme:NQA-1:2019
   style: v3
-- id: asme.standard.0779
+- id: asme.standard.0778
   identifier:
     _type: pubid:asme:standard
     number: NQA-1
@@ -8419,7 +8410,7 @@
     human: ASME NQA-1-2022
     urn: urn:asme:asme:NQA-1:2022
   style: v3
-- id: asme.standard.0780
+- id: asme.standard.0779
   identifier:
     _type: pubid:asme:standard
     number: NQA-1
@@ -8429,7 +8420,7 @@
     human: ASME NQA-1-2024
     urn: urn:asme:asme:NQA-1:2024
   style: v3
-- id: asme.standard.0781
+- id: asme.standard.0780
   identifier:
     _type: pubid:asme:standard
     number: NQA-1A
@@ -8439,7 +8430,7 @@
     human: ASME NQA-1A Addenda 2005
     urn: urn:asme:asme:NQA-1A
   style: v3
-- id: asme.standard.0782
+- id: asme.standard.0781
   identifier:
     _type: pubid:asme:standard
     number: NQA-1A
@@ -8453,7 +8444,7 @@
   non_normalized_aliases:
   - spelling: ASME NQA-1A:2002 Addenda
     style: v3
-- id: asme.standard.0783
+- id: asme.standard.0782
   identifier:
     _type: pubid:asme:standard
     number: NQA-1b
@@ -8467,7 +8458,7 @@
   non_normalized_aliases:
   - spelling: ASME NQA-1b:2011 (Addenda)
     style: v3
-- id: asme.standard.0784
+- id: asme.standard.0783
   identifier:
     _type: pubid:asme:standard
     number: NUC CODE CASES
@@ -8478,11 +8469,9 @@
     urn: urn:asme:asme:NUC CODE CASES:2019
   style: v3
   non_normalized_aliases:
-  - spelling: ASME NUC Code Cases-2019
-    style: v3
   - spelling: ASME NUC Code Cases:2019
     style: v3
-- id: asme.standard.0785
+- id: asme.standard.0784
   identifier:
     _type: pubid:asme:standard
     number: NUC CODE CASES
@@ -8492,7 +8481,7 @@
     human: ASME NUC CODE CASES-2021
     urn: urn:asme:asme:NUC CODE CASES:2021
   style: v3
-- id: asme.standard.0786
+- id: asme.standard.0785
   identifier:
     _type: pubid:asme:standard
     number: NUC CODE CASES
@@ -8506,7 +8495,7 @@
   non_normalized_aliases:
   - spelling: ASME NUC CODE CASES:2023 (Header)
     style: v3
-- id: asme.standard.0787
+- id: asme.standard.0786
   identifier:
     _type: pubid:asme:standard
     number: NUC CODE CASES
@@ -8520,7 +8509,7 @@
   non_normalized_aliases:
   - spelling: ASME NUC CODE CASES:2023 (TEXT)
     style: v3
-- id: asme.standard.0788
+- id: asme.standard.0787
   identifier:
     _type: pubid:asme:standard
     number: NUC CODE CASES
@@ -8534,7 +8523,7 @@
   non_normalized_aliases:
   - spelling: ASME NUC CODE CASES:2025 (Digital)
     style: v3
-- id: asme.standard.0789
+- id: asme.standard.0788
   identifier:
     _type: pubid:asme:standard
     number: NUC CODE CASES
@@ -8548,7 +8537,7 @@
   non_normalized_aliases:
   - spelling: ASME NUC CODE CASES:2025 (Hardcopy)
     style: v3
-- id: asme.standard.0790
+- id: asme.standard.0789
   identifier:
     _type: pubid:asme:standard
     number: NUM-1
@@ -8558,7 +8547,7 @@
     human: ASME NUM-1-2016
     urn: urn:asme:asme:NUM-1:2016
   style: v3
-- id: asme.standard.0791
+- id: asme.standard.0790
   identifier:
     _type: pubid:asme:standard
     number: NUM-1
@@ -8568,7 +8557,7 @@
     human: ASME NUM-1-2023
     urn: urn:asme:asme:NUM-1:2023
   style: v3
-- id: asme.standard.0792
+- id: asme.standard.0791
   identifier:
     _type: pubid:asme:standard
     number: OM
@@ -8578,7 +8567,7 @@
     human: ASME OM-2012
     urn: urn:asme:asme:OM:2012
   style: v3
-- id: asme.standard.0793
+- id: asme.standard.0792
   identifier:
     _type: pubid:asme:standard
     number: OM
@@ -8588,7 +8577,7 @@
     human: ASME OM-2017
     urn: urn:asme:asme:OM:2017
   style: v3
-- id: asme.standard.0794
+- id: asme.standard.0793
   identifier:
     _type: pubid:asme:standard
     number: OM
@@ -8598,7 +8587,7 @@
     human: ASME OM-2020
     urn: urn:asme:asme:OM:2020
   style: v3
-- id: asme.standard.0795
+- id: asme.standard.0794
   identifier:
     _type: pubid:asme:standard
     number: OM
@@ -8608,7 +8597,7 @@
     human: ASME OM-2022
     urn: urn:asme:asme:OM:2022
   style: v3
-- id: asme.standard.0796
+- id: asme.standard.0795
   identifier:
     _type: pubid:asme:standard
     number: OM-S/G
@@ -8621,7 +8610,7 @@
   non_normalized_aliases:
   - spelling: ASME OM-S/G:2007
     style: v3
-- id: asme.standard.0797
+- id: asme.standard.0796
   identifier:
     _type: pubid:asme:standard
     number: OMA-S/G
@@ -8635,7 +8624,7 @@
   non_normalized_aliases:
   - spelling: ASME OMA-S/G:2001 Addenda
     style: v3
-- id: asme.standard.0798
+- id: asme.standard.0797
   identifier:
     _type: pubid:asme:standard
     number: OMA-S/G
@@ -8649,7 +8638,7 @@
   non_normalized_aliases:
   - spelling: ASME OMA-S/G:2002 Addenda (03/03)
     style: v3
-- id: asme.standard.0799
+- id: asme.standard.0798
   identifier:
     _type: pubid:asme:standard
     number: OMA-S/G
@@ -8663,7 +8652,7 @@
   non_normalized_aliases:
   - spelling: ASME OMA-S/G:2004 Addenda (11/04)
     style: v3
-- id: asme.standard.0800
+- id: asme.standard.0799
   identifier:
     _type: pubid:asme:standard
     number: OMB-S/G
@@ -8677,7 +8666,7 @@
   non_normalized_aliases:
   - spelling: ASME OMB-S/G:2004 Addenda (08/05)
     style: v3
-- id: asme.standard.0801
+- id: asme.standard.0800
   identifier:
     _type: pubid:asme:standard
     number: P30.1
@@ -8687,7 +8676,7 @@
     human: ASME P30.1-2014
     urn: urn:asme:asme:P30.1:2014
   style: v3
-- id: asme.standard.0802
+- id: asme.standard.0801
   identifier:
     _type: pubid:asme:standard
     number: P30.1
@@ -8697,7 +8686,7 @@
     human: ASME P30.1-2019
     urn: urn:asme:asme:P30.1:2019
   style: v3
-- id: asme.standard.0803
+- id: asme.standard.0802
   identifier:
     _type: pubid:asme:standard
     number: P30.1
@@ -8707,7 +8696,7 @@
     human: ASME P30.1-2024
     urn: urn:asme:asme:P30.1:2024
   style: v3
-- id: asme.standard.0804
+- id: asme.standard.0803
   identifier:
     _type: pubid:asme:standard
     number: PASE
@@ -8717,7 +8706,7 @@
     human: ASME PASE-2014
     urn: urn:asme:asme:PASE:2014
   style: v3
-- id: asme.standard.0805
+- id: asme.standard.0804
   identifier:
     _type: pubid:asme:standard
     number: PASE
@@ -8727,7 +8716,7 @@
     human: ASME PASE-2019
     urn: urn:asme:asme:PASE:2019
   style: v3
-- id: asme.standard.0806
+- id: asme.standard.0805
   identifier:
     _type: pubid:asme:standard
     number: PASE
@@ -8737,7 +8726,7 @@
     human: ASME PASE-2024
     urn: urn:asme:asme:PASE:2024
   style: v3
-- id: asme.standard.0807
+- id: asme.standard.0806
   identifier:
     _type: pubid:asme:standard
     number: PCC-1
@@ -8747,7 +8736,7 @@
     human: ASME PCC-1-2000
     urn: urn:asme:asme:PCC-1:2000
   style: v3
-- id: asme.standard.0808
+- id: asme.standard.0807
   identifier:
     _type: pubid:asme:standard
     number: PCC-1
@@ -8757,7 +8746,7 @@
     human: ASME PCC-1-2013
     urn: urn:asme:asme:PCC-1:2013
   style: v3
-- id: asme.standard.0809
+- id: asme.standard.0808
   identifier:
     _type: pubid:asme:standard
     number: PCC-1
@@ -8767,7 +8756,7 @@
     human: ASME PCC-1-2019
     urn: urn:asme:asme:PCC-1:2019
   style: v3
-- id: asme.standard.0810
+- id: asme.standard.0809
   identifier:
     _type: pubid:asme:standard
     number: PCC-1
@@ -8777,7 +8766,7 @@
     human: ASME PCC-1-2022
     urn: urn:asme:asme:PCC-1:2022
   style: v3
-- id: asme.standard.0811
+- id: asme.standard.0810
   identifier:
     _type: pubid:asme:standard
     number: PCC-1
@@ -8791,7 +8780,7 @@
   non_normalized_aliases:
   - spelling: ASME PCC-1–20XX (Revision of ASME PCC-1–2022)
     style: v3
-- id: asme.standard.0812
+- id: asme.standard.0811
   identifier:
     _type: pubid:asme:standard
     number: PCC-2
@@ -8801,7 +8790,7 @@
     human: ASME PCC-2-2015
     urn: urn:asme:asme:PCC-2:2015
   style: v3
-- id: asme.standard.0813
+- id: asme.standard.0812
   identifier:
     _type: pubid:asme:standard
     number: PCC-2
@@ -8811,7 +8800,7 @@
     human: ASME PCC-2-2018
     urn: urn:asme:asme:PCC-2:2018
   style: v3
-- id: asme.standard.0814
+- id: asme.standard.0813
   identifier:
     _type: pubid:asme:standard
     number: PCC-2
@@ -8821,7 +8810,7 @@
     human: ASME PCC-2-2022
     urn: urn:asme:asme:PCC-2:2022
   style: v3
-- id: asme.standard.0815
+- id: asme.standard.0814
   identifier:
     _type: pubid:asme:standard
     number: PCC-3
@@ -8831,7 +8820,7 @@
     human: ASME PCC-3-2017
     urn: urn:asme:asme:PCC-3:2017
   style: v3
-- id: asme.standard.0816
+- id: asme.standard.0815
   identifier:
     _type: pubid:asme:standard
     number: PCC-3
@@ -8841,7 +8830,7 @@
     human: ASME PCC-3-2022
     urn: urn:asme:asme:PCC-3:2022
   style: v3
-- id: asme.standard.0817
+- id: asme.standard.0816
   identifier:
     _type: pubid:asme:standard
     number: PDS-1.1
@@ -8851,7 +8840,7 @@
     human: ASME PDS-1.1-2013
     urn: urn:asme:asme:PDS-1.1:2013
   style: v3
-- id: asme.standard.0818
+- id: asme.standard.0817
   identifier:
     _type: pubid:asme:standard
     number: PDS-1.1
@@ -8861,7 +8850,7 @@
     human: ASME PDS-1.1-2023
     urn: urn:asme:asme:PDS-1.1:2023
   style: v3
-- id: asme.standard.0819
+- id: asme.standard.0818
   identifier:
     _type: pubid:asme:standard
     number: PTB-5
@@ -8871,7 +8860,7 @@
     human: ASME PTB-5-2013
     urn: urn:asme:asme:PTB-5:2013
   style: v3
-- id: asme.standard.0820
+- id: asme.standard.0819
   identifier:
     _type: pubid:asme:standard
     number: PTB-5
@@ -8881,7 +8870,7 @@
     human: ASME PTB-5-2019
     urn: urn:asme:asme:PTB-5:2019
   style: v3
-- id: asme.standard.0821
+- id: asme.standard.0820
   identifier:
     _type: pubid:asme:standard
     number: PTC1
@@ -8894,7 +8883,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 1-2015
     style: v3
-- id: asme.standard.0822
+- id: asme.standard.0821
   identifier:
     _type: pubid:asme:standard
     number: PTC1
@@ -8907,7 +8896,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 1-2022
     style: v3
-- id: asme.standard.0823
+- id: asme.standard.0822
   identifier:
     _type: pubid:asme:standard
     number: PTC12.2
@@ -8920,7 +8909,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 12.2-2010
     style: v3
-- id: asme.standard.0824
+- id: asme.standard.0823
   identifier:
     _type: pubid:asme:standard
     number: PTC12.3
@@ -8933,7 +8922,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 12.3-1997
     style: v3
-- id: asme.standard.0825
+- id: asme.standard.0824
   identifier:
     _type: pubid:asme:standard
     number: PTC13
@@ -8946,7 +8935,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 13-2018
     style: v3
-- id: asme.standard.0826
+- id: asme.standard.0825
   identifier:
     _type: pubid:asme:standard
     number: PTC17
@@ -8959,7 +8948,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 17-1973
     style: v3
-- id: asme.standard.0827
+- id: asme.standard.0826
   identifier:
     _type: pubid:asme:standard
     number: PTC19.1
@@ -8972,7 +8961,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 19.1-2018
     style: v3
-- id: asme.standard.0828
+- id: asme.standard.0827
   identifier:
     _type: pubid:asme:standard
     number: PTC19.10
@@ -8985,7 +8974,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 19.10-1981
     style: v3
-- id: asme.standard.0829
+- id: asme.standard.0828
   identifier:
     _type: pubid:asme:standard
     number: PTC19.11
@@ -8998,7 +8987,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 19.11-2008
     style: v3
-- id: asme.standard.0830
+- id: asme.standard.0829
   identifier:
     _type: pubid:asme:standard
     number: PTC19.2
@@ -9011,7 +9000,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 19.2-2010
     style: v3
-- id: asme.standard.0831
+- id: asme.standard.0830
   identifier:
     _type: pubid:asme:standard
     number: PTC19.3
@@ -9022,7 +9011,7 @@
     human: ASME PTC19.3 TW Errata (05/12)
     urn: urn:asme:ptc:asme:PTC19.3
   style: v3
-- id: asme.standard.0832
+- id: asme.standard.0831
   identifier:
     _type: pubid:asme:standard
     number: PTC19.3
@@ -9036,7 +9025,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 19.3 TW-2010
     style: v3
-- id: asme.standard.0833
+- id: asme.standard.0832
   identifier:
     _type: pubid:asme:standard
     number: PTC19.3
@@ -9050,7 +9039,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 19.3 TW-2016
     style: v3
-- id: asme.standard.0834
+- id: asme.standard.0833
   identifier:
     _type: pubid:asme:standard
     number: PTC19.3
@@ -9063,7 +9052,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 19.3-1974
     style: v3
-- id: asme.standard.0835
+- id: asme.standard.0834
   identifier:
     _type: pubid:asme:standard
     number: PTC19.3
@@ -9076,7 +9065,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 19.3-2024
     style: v3
-- id: asme.standard.0836
+- id: asme.standard.0835
   identifier:
     _type: pubid:asme:standard
     number: PTC22
@@ -9090,7 +9079,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC22:1997 (+ Errata)
     style: v3
-- id: asme.standard.0837
+- id: asme.standard.0836
   identifier:
     _type: pubid:asme:standard
     number: PTC22
@@ -9103,7 +9092,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 22-2005
     style: v3
-- id: asme.standard.0838
+- id: asme.standard.0837
   identifier:
     _type: pubid:asme:standard
     number: PTC22
@@ -9116,7 +9105,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 22-2014
     style: v3
-- id: asme.standard.0839
+- id: asme.standard.0838
   identifier:
     _type: pubid:asme:standard
     number: PTC22
@@ -9129,7 +9118,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 22-2023
     style: v3
-- id: asme.standard.0840
+- id: asme.standard.0839
   identifier:
     _type: pubid:asme:standard
     number: PTC25
@@ -9142,7 +9131,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 25-2014
     style: v3
-- id: asme.standard.0841
+- id: asme.standard.0840
   identifier:
     _type: pubid:asme:standard
     number: PTC25
@@ -9155,7 +9144,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 25-2018
     style: v3
-- id: asme.standard.0842
+- id: asme.standard.0841
   identifier:
     _type: pubid:asme:standard
     number: PTC25
@@ -9168,7 +9157,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 25-2023
     style: v3
-- id: asme.standard.0843
+- id: asme.standard.0842
   identifier:
     _type: pubid:asme:standard
     number: PTC30
@@ -9181,7 +9170,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 30-1991
     style: v3
-- id: asme.standard.0844
+- id: asme.standard.0843
   identifier:
     _type: pubid:asme:standard
     number: PTC30
@@ -9195,7 +9184,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 30-1991 (R2021)
     style: v3
-- id: asme.standard.0845
+- id: asme.standard.0844
   identifier:
     _type: pubid:asme:standard
     number: PTC31
@@ -9207,11 +9196,9 @@
     urn: urn:asme:asme:PTC31:72:reaff.R91
   style: v3
   non_normalized_aliases:
-  - spelling: ASME PTC31-72 (R91)
-    style: v3
   - spelling: ASME PTC31:72(R91)
     style: v3
-- id: asme.standard.0846
+- id: asme.standard.0845
   identifier:
     _type: pubid:asme:standard
     number: PTC4
@@ -9221,7 +9208,7 @@
     human: ASME PTC4 Errata (02/12)
     urn: urn:asme:asme:PTC4
   style: v3
-- id: asme.standard.0847
+- id: asme.standard.0846
   identifier:
     _type: pubid:asme:standard
     number: PTC4
@@ -9234,7 +9221,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 4-2013
     style: v3
-- id: asme.standard.0848
+- id: asme.standard.0847
   identifier:
     _type: pubid:asme:standard
     number: PTC4.3
@@ -9247,7 +9234,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 4.3-2017
     style: v3
-- id: asme.standard.0849
+- id: asme.standard.0848
   identifier:
     _type: pubid:asme:standard
     number: PTC4.3
@@ -9259,11 +9246,9 @@
     urn: urn:asme:asme:PTC4.3:68:reaff.R91
   style: v3
   non_normalized_aliases:
-  - spelling: ASME PTC4.3-68 (R91)
-    style: v3
   - spelling: ASME PTC4.3:68(R91)
     style: v3
-- id: asme.standard.0850
+- id: asme.standard.0849
   identifier:
     _type: pubid:asme:standard
     number: PTC4.4
@@ -9276,7 +9261,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 4.4-2008
     style: v3
-- id: asme.standard.0851
+- id: asme.standard.0850
   identifier:
     _type: pubid:asme:standard
     number: PTC4.4
@@ -9289,7 +9274,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 4.4-2023
     style: v3
-- id: asme.standard.0852
+- id: asme.standard.0851
   identifier:
     _type: pubid:asme:standard
     number: PTC46
@@ -9302,7 +9287,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 46-1996
     style: v3
-- id: asme.standard.0853
+- id: asme.standard.0852
   identifier:
     _type: pubid:asme:standard
     number: PTC46
@@ -9315,7 +9300,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 46-2015
     style: v3
-- id: asme.standard.0854
+- id: asme.standard.0853
   identifier:
     _type: pubid:asme:standard
     number: PTC6
@@ -9328,7 +9313,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 6-2004
     style: v3
-- id: asme.standard.0855
+- id: asme.standard.0854
   identifier:
     _type: pubid:asme:standard
     number: PTC6.2
@@ -9341,7 +9326,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 6.2-2011
     style: v3
-- id: asme.standard.0856
+- id: asme.standard.0855
   identifier:
     _type: pubid:asme:standard
     number: PTC6S
@@ -9354,7 +9339,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 6S-1988
     style: v3
-- id: asme.standard.0857
+- id: asme.standard.0856
   identifier:
     _type: pubid:asme:standard
     number: PTC6a
@@ -9368,7 +9353,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC 6a-2000 (R2026)
     style: v3
-- id: asme.standard.0858
+- id: asme.standard.0857
   identifier:
     _type: pubid:asme:standard
     number: PTCPM
@@ -9381,7 +9366,7 @@
   non_normalized_aliases:
   - spelling: ASME PTC PM-2010
     style: v3
-- id: asme.standard.0859
+- id: asme.standard.0858
   identifier:
     _type: pubid:asme:standard
     number: PVHO-1
@@ -9392,11 +9377,9 @@
     urn: urn:asme:asme:PVHO-1:2007
   style: v3
   non_normalized_aliases:
-  - spelling: ASME PvHO-1-2007
-    style: v3
   - spelling: ASME PvHO-1:2007
     style: v3
-- id: asme.standard.0860
+- id: asme.standard.0859
   identifier:
     _type: pubid:asme:standard
     number: PVHO-1
@@ -9406,7 +9389,7 @@
     human: ASME PVHO-1-2012
     urn: urn:asme:asme:PVHO-1:2012
   style: v3
-- id: asme.standard.0861
+- id: asme.standard.0860
   identifier:
     _type: pubid:asme:standard
     number: PVHO-1
@@ -9416,7 +9399,7 @@
     human: ASME PVHO-1-2016
     urn: urn:asme:asme:PVHO-1:2016
   style: v3
-- id: asme.standard.0862
+- id: asme.standard.0861
   identifier:
     _type: pubid:asme:standard
     number: PVHO-1
@@ -9426,7 +9409,7 @@
     human: ASME PVHO-1-2019
     urn: urn:asme:asme:PVHO-1:2019
   style: v3
-- id: asme.standard.0863
+- id: asme.standard.0862
   identifier:
     _type: pubid:asme:standard
     number: PVHO-1
@@ -9436,7 +9419,7 @@
     human: ASME PVHO-1-2023
     urn: urn:asme:asme:PVHO-1:2023
   style: v3
-- id: asme.standard.0864
+- id: asme.standard.0863
   identifier:
     _type: pubid:asme:standard
     number: PVHO-2
@@ -9447,11 +9430,9 @@
     urn: urn:asme:asme:PVHO-2:2003
   style: v3
   non_normalized_aliases:
-  - spelling: ASME PvHO-2-2003
-    style: v3
   - spelling: ASME PvHO-2:2003
     style: v3
-- id: asme.standard.0865
+- id: asme.standard.0864
   identifier:
     _type: pubid:asme:standard
     number: PVHO-2
@@ -9461,7 +9442,7 @@
     human: ASME PVHO-2-2012
     urn: urn:asme:asme:PVHO-2:2012
   style: v3
-- id: asme.standard.0866
+- id: asme.standard.0865
   identifier:
     _type: pubid:asme:standard
     number: PVHO-2
@@ -9471,7 +9452,7 @@
     human: ASME PVHO-2-2016
     urn: urn:asme:asme:PVHO-2:2016
   style: v3
-- id: asme.standard.0867
+- id: asme.standard.0866
   identifier:
     _type: pubid:asme:standard
     number: PVHO-2
@@ -9481,7 +9462,7 @@
     human: ASME PVHO-2-2019
     urn: urn:asme:asme:PVHO-2:2019
   style: v3
-- id: asme.standard.0868
+- id: asme.standard.0867
   identifier:
     _type: pubid:asme:standard
     number: PVHO-2
@@ -9491,7 +9472,7 @@
     human: ASME PVHO-2-2025
     urn: urn:asme:asme:PVHO-2:2025
   style: v3
-- id: asme.standard.0869
+- id: asme.standard.0868
   identifier:
     _type: pubid:asme:standard
     number: QAI-1
@@ -9501,7 +9482,7 @@
     human: ASME QAI-1-2010
     urn: urn:asme:asme:QAI-1:2010
   style: v3
-- id: asme.standard.0870
+- id: asme.standard.0869
   identifier:
     _type: pubid:asme:standard
     number: QAI-1
@@ -9511,7 +9492,7 @@
     human: ASME QAI-1-2016
     urn: urn:asme:asme:QAI-1:2016
   style: v3
-- id: asme.standard.0871
+- id: asme.standard.0870
   identifier:
     _type: pubid:asme:standard
     number: QAI-1
@@ -9521,7 +9502,7 @@
     human: ASME QAI-1-2018
     urn: urn:asme:asme:QAI-1:2018
   style: v3
-- id: asme.standard.0872
+- id: asme.standard.0871
   identifier:
     _type: pubid:asme:standard
     number: QAI-1
@@ -9531,7 +9512,7 @@
     human: ASME QAI-1-2023
     urn: urn:asme:asme:QAI-1:2023
   style: v3
-- id: asme.standard.0873
+- id: asme.standard.0872
   identifier:
     _type: pubid:asme:standard
     number: QAI-1
@@ -9541,7 +9522,7 @@
     human: ASME QAI-1-2025
     urn: urn:asme:asme:QAI-1:2025
   style: v3
-- id: asme.standard.0874
+- id: asme.standard.0873
   identifier:
     _type: pubid:asme:standard
     number: QEI-1
@@ -9551,7 +9532,7 @@
     human: ASME QEI-1-2013
     urn: urn:asme:asme:QEI-1:2013
   style: v3
-- id: asme.standard.0875
+- id: asme.standard.0874
   identifier:
     _type: pubid:asme:standard
     number: QEI-1
@@ -9561,7 +9542,7 @@
     human: ASME QEI-1-2018
     urn: urn:asme:asme:QEI-1:2018
   style: v3
-- id: asme.standard.0876
+- id: asme.standard.0875
   identifier:
     _type: pubid:asme:standard
     number: QEI-1
@@ -9571,7 +9552,7 @@
     human: ASME QEI-1-2024
     urn: urn:asme:asme:QEI-1:2024
   style: v3
-- id: asme.standard.0877
+- id: asme.standard.0876
   identifier:
     _type: pubid:asme:standard
     number: QME-1
@@ -9581,7 +9562,7 @@
     human: ASME QME-1-2002
     urn: urn:asme:asme:QME-1:2002
   style: v3
-- id: asme.standard.0878
+- id: asme.standard.0877
   identifier:
     _type: pubid:asme:standard
     number: QME-1
@@ -9591,7 +9572,7 @@
     human: ASME QME-1-2007
     urn: urn:asme:asme:QME-1:2007
   style: v3
-- id: asme.standard.0879
+- id: asme.standard.0878
   identifier:
     _type: pubid:asme:standard
     number: QME-1
@@ -9601,7 +9582,7 @@
     human: ASME QME-1-2012
     urn: urn:asme:asme:QME-1:2012
   style: v3
-- id: asme.standard.0880
+- id: asme.standard.0879
   identifier:
     _type: pubid:asme:standard
     number: QME-1
@@ -9611,7 +9592,7 @@
     human: ASME QME-1-2017
     urn: urn:asme:asme:QME-1:2017
   style: v3
-- id: asme.standard.0881
+- id: asme.standard.0880
   identifier:
     _type: pubid:asme:standard
     number: QME-1
@@ -9621,7 +9602,7 @@
     human: ASME QME-1-2023
     urn: urn:asme:asme:QME-1:2023
   style: v3
-- id: asme.standard.0882
+- id: asme.standard.0881
   identifier:
     _type: pubid:asme:standard
     number: QME-1
@@ -9631,7 +9612,7 @@
     human: ASME QME-1-2025
     urn: urn:asme:asme:QME-1:2025
   style: v3
-- id: asme.standard.0883
+- id: asme.standard.0882
   identifier:
     _type: pubid:asme:standard
     number: RA-S-1.3
@@ -9641,7 +9622,7 @@
     human: ASME RA-S-1.3-2017
     urn: urn:asme:asme:RA-S-1.3:2017
   style: v3
-- id: asme.standard.0884
+- id: asme.standard.0883
   identifier:
     _type: pubid:asme:standard
     number: RA-S-1.3
@@ -9651,7 +9632,7 @@
     human: ASME RA-S-1.3-2025
     urn: urn:asme:asme:RA-S-1.3:2025
   style: v3
-- id: asme.standard.0885
+- id: asme.standard.0884
   identifier:
     _type: pubid:asme:standard
     number: RAM-1
@@ -9661,7 +9642,7 @@
     human: ASME RAM-1-2020
     urn: urn:asme:asme:RAM-1:2020
   style: v3
-- id: asme.standard.0886
+- id: asme.standard.0885
   identifier:
     _type: pubid:asme:standard
     number: RAM-2
@@ -9671,7 +9652,7 @@
     human: ASME RAM-2-2016
     urn: urn:asme:asme:RAM-2:2016
   style: v3
-- id: asme.standard.0887
+- id: asme.standard.0886
   identifier:
     _type: pubid:asme:standard
     number: RT-1
@@ -9681,7 +9662,7 @@
     human: ASME RT-1-2015
     urn: urn:asme:asme:RT-1:2015
   style: v3
-- id: asme.standard.0888
+- id: asme.standard.0887
   identifier:
     _type: pubid:asme:standard
     number: RT-1
@@ -9691,7 +9672,7 @@
     human: ASME RT-1-2020
     urn: urn:asme:asme:RT-1:2020
   style: v3
-- id: asme.standard.0889
+- id: asme.standard.0888
   identifier:
     _type: pubid:asme:standard
     number: RT-2
@@ -9701,7 +9682,7 @@
     human: ASME RT-2-2014
     urn: urn:asme:asme:RT-2:2014
   style: v3
-- id: asme.standard.0890
+- id: asme.standard.0889
   identifier:
     _type: pubid:asme:standard
     number: RT-2
@@ -9711,7 +9692,7 @@
     human: ASME RT-2-2021
     urn: urn:asme:asme:RT-2:2021
   style: v3
-- id: asme.standard.0891
+- id: asme.standard.0890
   identifier:
     _type: pubid:asme:standard
     number: RTP-1
@@ -9721,7 +9702,7 @@
     human: ASME RTP-1-2017
     urn: urn:asme:asme:RTP-1:2017
   style: v3
-- id: asme.standard.0892
+- id: asme.standard.0891
   identifier:
     _type: pubid:asme:standard
     number: RTP-1
@@ -9731,7 +9712,7 @@
     human: ASME RTP-1-2019
     urn: urn:asme:asme:RTP-1:2019
   style: v3
-- id: asme.standard.0893
+- id: asme.standard.0892
   identifier:
     _type: pubid:asme:standard
     number: RTP-1
@@ -9741,7 +9722,7 @@
     human: ASME RTP-1-2021
     urn: urn:asme:asme:RTP-1:2021
   style: v3
-- id: asme.standard.0894
+- id: asme.standard.0893
   identifier:
     _type: pubid:asme:standard
     number: RTP-1
@@ -9751,7 +9732,7 @@
     human: ASME RTP-1-2023
     urn: urn:asme:asme:RTP-1:2023
   style: v3
-- id: asme.standard.0895
+- id: asme.standard.0894
   identifier:
     _type: pubid:asme:standard
     number: RTP-1
@@ -9761,7 +9742,7 @@
     human: ASME RTP-1-2025
     urn: urn:asme:asme:RTP-1:2025
   style: v3
-- id: asme.standard.0896
+- id: asme.standard.0895
   identifier:
     _type: pubid:asme:standard
     number: RTP-1C
@@ -9775,7 +9756,7 @@
   non_normalized_aliases:
   - spelling: ASME RTP-1C:2002 (12/03)
     style: v3
-- id: asme.standard.0897
+- id: asme.standard.0896
   identifier:
     _type: pubid:asme:standard
     number: RTP-1D
@@ -9789,7 +9770,7 @@
   non_normalized_aliases:
   - spelling: ASME RTP-1D:2004 (04/05)
     style: v3
-- id: asme.standard.0898
+- id: asme.standard.0897
   identifier:
     _type: pubid:asme:standard
     number: RTP-1b
@@ -9803,7 +9784,7 @@
   non_normalized_aliases:
   - spelling: ASME RTP-1b:2002 (03/03)
     style: v3
-- id: asme.standard.0899
+- id: asme.standard.0898
   identifier:
     _type: pubid:asme:standard
     number: STP-NU-061
@@ -9816,7 +9797,7 @@
   non_normalized_aliases:
   - spelling: ASME STP-NU-061:2013
     style: v3
-- id: asme.standard.0900
+- id: asme.standard.0899
   identifier:
     _type: pubid:asme:standard
     number: STP-NU-062
@@ -9829,7 +9810,7 @@
   non_normalized_aliases:
   - spelling: ASME STP-NU-062:2013
     style: v3
-- id: asme.standard.0901
+- id: asme.standard.0900
   identifier:
     _type: pubid:asme:standard
     number: STP-PT-081
@@ -9839,7 +9820,7 @@
     human: ASME STP-PT-081-2017
     urn: urn:asme:asme:STP-PT-081:2017
   style: v3
-- id: asme.standard.0902
+- id: asme.standard.0901
   identifier:
     _type: pubid:asme:standard
     number: STP-PT-091
@@ -9849,7 +9830,7 @@
     human: ASME STP-PT-091-2021
     urn: urn:asme:asme:STP-PT-091:2021
   style: v3
-- id: asme.standard.0903
+- id: asme.standard.0902
   identifier:
     _type: pubid:asme:standard
     number: STP-PT-096-1
@@ -9862,7 +9843,7 @@
   non_normalized_aliases:
   - spelling: ASME STP-PT-096-1 - 2024
     style: v3
-- id: asme.standard.0904
+- id: asme.standard.0903
   identifier:
     _type: pubid:asme:standard
     number: STP-SA-092
@@ -9872,7 +9853,7 @@
     human: ASME STP-SA-092-2020
     urn: urn:asme:asme:STP-SA-092:2020
   style: v3
-- id: asme.standard.0905
+- id: asme.standard.0904
   identifier:
     _type: pubid:asme:standard
     number: STP/PT-002
@@ -9882,7 +9863,7 @@
     human: ASME STP/PT-002-2005
     urn: urn:asme:asme:STP/PT-002:2005
   style: v3
-- id: asme.standard.0906
+- id: asme.standard.0905
   identifier:
     _type: pubid:asme:standard
     number: STS-1
@@ -9892,7 +9873,7 @@
     human: ASME STS-1-2021
     urn: urn:asme:asme:STS-1:2021
   style: v3
-- id: asme.standard.0907
+- id: asme.standard.0906
   identifier:
     _type: pubid:asme:standard
     number: STS-1A
@@ -9906,7 +9887,7 @@
   non_normalized_aliases:
   - spelling: ASME STS-1A:2000 (10/03)
     style: v3
-- id: asme.standard.0908
+- id: asme.standard.0907
   identifier:
     _type: pubid:asme:standard
     number: TDP-1
@@ -9916,7 +9897,7 @@
     human: ASME TDP-1-1998
     urn: urn:asme:asme:TDP-1:1998
   style: v3
-- id: asme.standard.0909
+- id: asme.standard.0908
   identifier:
     _type: pubid:asme:standard
     number: TDP-1
@@ -9926,7 +9907,7 @@
     human: ASME TDP-1-2013
     urn: urn:asme:asme:TDP-1:2013
   style: v3
-- id: asme.standard.0910
+- id: asme.standard.0909
   identifier:
     _type: pubid:asme:standard
     number: TDP-1
@@ -9936,7 +9917,7 @@
     human: ASME TDP-1-2023
     urn: urn:asme:asme:TDP-1:2023
   style: v3
-- id: asme.standard.0911
+- id: asme.standard.0910
   identifier:
     _type: pubid:asme:standard
     number: TES-1
@@ -9946,7 +9927,7 @@
     human: ASME TES-1-2020
     urn: urn:asme:asme:TES-1:2020
   style: v3
-- id: asme.standard.0912
+- id: asme.standard.0911
   identifier:
     _type: pubid:asme:standard
     number: TES-1
@@ -9956,7 +9937,7 @@
     human: ASME TES-1-2023
     urn: urn:asme:asme:TES-1:2023
   style: v3
-- id: asme.standard.0913
+- id: asme.standard.0912
   identifier:
     _type: pubid:asme:standard
     number: TRA17.1-8.4
@@ -9969,7 +9950,7 @@
   non_normalized_aliases:
   - spelling: ASME TR A17.1-8.4-2013
     style: v3
-- id: asme.standard.0914
+- id: asme.standard.0913
   identifier:
     _type: pubid:asme:standard
     number: TRA17.1-8.4
@@ -9983,7 +9964,7 @@
   non_normalized_aliases:
   - spelling: ASME TR A17.1-8.4:2013 Supp1
     style: v3
-- id: asme.standard.0915
+- id: asme.standard.0914
   identifier:
     _type: pubid:asme:standard
     number: TRA17.1-8.4
@@ -9996,7 +9977,7 @@
   non_normalized_aliases:
   - spelling: ASME TR A17.1-8.4-2020
     style: v3
-- id: asme.standard.0916
+- id: asme.standard.0915
   identifier:
     _type: pubid:asme:standard
     number: V&V10
@@ -10011,7 +9992,7 @@
     style: v3
   - spelling: ASME V&V 10-2019
     style: v3
-- id: asme.standard.0917
+- id: asme.standard.0916
   identifier:
     _type: pubid:asme:standard
     number: V&V10.1
@@ -10026,7 +10007,7 @@
     style: v3
   - spelling: ASME V&V 10.1-2012
     style: v3
-- id: asme.standard.0918
+- id: asme.standard.0917
   identifier:
     _type: pubid:asme:standard
     number: V&V20
@@ -10041,7 +10022,7 @@
     style: v3
   - spelling: ASME V&V 20-2009
     style: v3
-- id: asme.standard.0919
+- id: asme.standard.0918
   identifier:
     _type: pubid:asme:standard
     number: V&V40
@@ -10056,7 +10037,7 @@
     style: v3
   - spelling: ASME V&V 40-2018
     style: v3
-- id: asme.standard.0920
+- id: asme.standard.0919
   identifier:
     _type: pubid:asme:standard
     number: VVUQ20.1
@@ -10069,7 +10050,7 @@
   non_normalized_aliases:
   - spelling: ASME VVUQ 20.1-2024
     style: v3
-- id: asme.standard.0921
+- id: asme.standard.0920
   identifier:
     _type: pubid:asme:standard
     number: Y14.1
@@ -10079,7 +10060,7 @@
     human: ASME Y14.1-2020
     urn: urn:asme:asme:Y14.1:2020
   style: v3
-- id: asme.standard.0922
+- id: asme.standard.0921
   identifier:
     _type: pubid:asme:standard
     number: Y14.100
@@ -10089,7 +10070,7 @@
     human: ASME Y14.100-2004
     urn: urn:asme:asme:Y14.100:2004
   style: v3
-- id: asme.standard.0923
+- id: asme.standard.0922
   identifier:
     _type: pubid:asme:standard
     number: Y14.100
@@ -10099,7 +10080,7 @@
     human: ASME Y14.100-2013
     urn: urn:asme:asme:Y14.100:2013
   style: v3
-- id: asme.standard.0924
+- id: asme.standard.0923
   identifier:
     _type: pubid:asme:standard
     number: Y14.100
@@ -10109,7 +10090,7 @@
     human: ASME Y14.100-2017
     urn: urn:asme:asme:Y14.100:2017
   style: v3
-- id: asme.standard.0925
+- id: asme.standard.0924
   identifier:
     _type: pubid:asme:standard
     number: Y14.2
@@ -10119,7 +10100,7 @@
     human: ASME Y14.2-2008
     urn: urn:asme:asme:Y14.2:2008
   style: v3
-- id: asme.standard.0926
+- id: asme.standard.0925
   identifier:
     _type: pubid:asme:standard
     number: Y14.2
@@ -10129,7 +10110,7 @@
     human: ASME Y14.2-2014
     urn: urn:asme:asme:Y14.2:2014
   style: v3
-- id: asme.standard.0927
+- id: asme.standard.0926
   identifier:
     _type: pubid:asme:standard
     number: Y14.24
@@ -10139,7 +10120,7 @@
     human: ASME Y14.24-2020
     urn: urn:asme:asme:Y14.24:2020
   style: v3
-- id: asme.standard.0928
+- id: asme.standard.0927
   identifier:
     _type: pubid:asme:standard
     number: Y14.3
@@ -10149,7 +10130,7 @@
     human: ASME Y14.3-2012
     urn: urn:asme:asme:Y14.3:2012
   style: v3
-- id: asme.standard.0929
+- id: asme.standard.0928
   identifier:
     _type: pubid:asme:standard
     number: Y14.34
@@ -10159,7 +10140,7 @@
     human: ASME Y14.34-2013
     urn: urn:asme:asme:Y14.34:2013
   style: v3
-- id: asme.standard.0930
+- id: asme.standard.0929
   identifier:
     _type: pubid:asme:standard
     number: Y14.35
@@ -10169,7 +10150,7 @@
     human: ASME Y14.35-2014
     urn: urn:asme:asme:Y14.35:2014
   style: v3
-- id: asme.standard.0931
+- id: asme.standard.0930
   identifier:
     _type: pubid:asme:standard
     number: Y14.36
@@ -10179,7 +10160,7 @@
     human: ASME Y14.36-1996
     urn: urn:asme:asme:Y14.36:1996
   style: v3
-- id: asme.standard.0932
+- id: asme.standard.0931
   identifier:
     _type: pubid:asme:standard
     number: Y14.36
@@ -10189,7 +10170,7 @@
     human: ASME Y14.36-2018
     urn: urn:asme:asme:Y14.36:2018
   style: v3
-- id: asme.standard.0933
+- id: asme.standard.0932
   identifier:
     _type: pubid:asme:standard
     number: Y14.37
@@ -10199,7 +10180,7 @@
     human: ASME Y14.37-2012
     urn: urn:asme:asme:Y14.37:2012
   style: v3
-- id: asme.standard.0934
+- id: asme.standard.0933
   identifier:
     _type: pubid:asme:standard
     number: Y14.37
@@ -10209,7 +10190,7 @@
     human: ASME Y14.37-2019
     urn: urn:asme:asme:Y14.37:2019
   style: v3
-- id: asme.standard.0935
+- id: asme.standard.0934
   identifier:
     _type: pubid:asme:standard
     number: Y14.38
@@ -10223,7 +10204,7 @@
   non_normalized_aliases:
   - spelling: ASME Y14.38 Addenda:2002
     style: v3
-- id: asme.standard.0936
+- id: asme.standard.0935
   identifier:
     _type: pubid:asme:standard
     number: Y14.38
@@ -10236,7 +10217,7 @@
   non_normalized_aliases:
   - spelling: ASME Y14.38:2007
     style: v3
-- id: asme.standard.0937
+- id: asme.standard.0936
   identifier:
     _type: pubid:asme:standard
     number: Y14.38
@@ -10246,7 +10227,7 @@
     human: ASME Y14.38-2019
     urn: urn:asme:asme:Y14.38:2019
   style: v3
-- id: asme.standard.0938
+- id: asme.standard.0937
   identifier:
     _type: pubid:asme:standard
     number: Y14.41
@@ -10256,7 +10237,7 @@
     human: ASME Y14.41-2012
     urn: urn:asme:asme:Y14.41:2012
   style: v3
-- id: asme.standard.0939
+- id: asme.standard.0938
   identifier:
     _type: pubid:asme:standard
     number: Y14.41
@@ -10266,7 +10247,7 @@
     human: ASME Y14.41-2019
     urn: urn:asme:asme:Y14.41:2019
   style: v3
-- id: asme.standard.0940
+- id: asme.standard.0939
   identifier:
     _type: pubid:asme:standard
     number: Y14.41
@@ -10277,7 +10258,7 @@
     human: ASME Y14.41-202X (Revision of ASME Y14.41-2019)
     urn: urn:asme:asme:Y14.41:202X:prev.(Revision of ASME Y14.41-2019)
   style: v3
-- id: asme.standard.0941
+- id: asme.standard.0940
   identifier:
     _type: pubid:asme:standard
     number: Y14.43
@@ -10287,7 +10268,7 @@
     human: ASME Y14.43-2011
     urn: urn:asme:asme:Y14.43:2011
   style: v3
-- id: asme.standard.0942
+- id: asme.standard.0941
   identifier:
     _type: pubid:asme:standard
     number: Y14.43
@@ -10298,7 +10279,7 @@
     human: ASME Y14.43-20XX [Revision of ASME Y14.43-2011 (R2020)]
     urn: urn:asme:asme:Y14.43:20XX:revnote.[Revision of ASME Y14.43-2011 (R2020)]
   style: v3
-- id: asme.standard.0943
+- id: asme.standard.0942
   identifier:
     _type: pubid:asme:standard
     number: Y14.5
@@ -10308,7 +10289,7 @@
     human: ASME Y14.5-1994
     urn: urn:asme:asme:Y14.5:1994
   style: v3
-- id: asme.standard.0944
+- id: asme.standard.0943
   identifier:
     _type: pubid:asme:standard
     number: Y14.5
@@ -10318,7 +10299,7 @@
     human: ASME Y14.5-2009
     urn: urn:asme:asme:Y14.5:2009
   style: v3
-- id: asme.standard.0945
+- id: asme.standard.0944
   identifier:
     _type: pubid:asme:standard
     number: Y14.5
@@ -10332,7 +10313,7 @@
   non_normalized_aliases:
   - spelling: ASME Y14.5 (SPANISH)-2009
     style: v3
-- id: asme.standard.0946
+- id: asme.standard.0945
   identifier:
     _type: pubid:asme:standard
     number: Y14.5
@@ -10342,7 +10323,7 @@
     human: ASME Y14.5-2018
     urn: urn:asme:asme:Y14.5:2018
   style: v3
-- id: asme.standard.0947
+- id: asme.standard.0946
   identifier:
     _type: pubid:asme:standard
     number: Y14.5.1
@@ -10352,7 +10333,7 @@
     human: ASME Y14.5.1-1994
     urn: urn:asme:asme:Y14.5.1:1994
   style: v3
-- id: asme.standard.0948
+- id: asme.standard.0947
   identifier:
     _type: pubid:asme:standard
     number: Y14.5.1
@@ -10362,7 +10343,7 @@
     human: ASME Y14.5.1-2019
     urn: urn:asme:asme:Y14.5.1:2019
   style: v3
-- id: asme.standard.0949
+- id: asme.standard.0948
   identifier:
     _type: pubid:asme:standard
     number: Y14.6
@@ -10372,21 +10353,7 @@
     human: ASME Y14.6-2001
     urn: urn:asme:asme:Y14.6:2001
   style: v3
-- id: asme.standard.0950
-  identifier:
-    _type: pubid:asme:standard
-    number: Y14.7.2-78
-    publisher: ASME
-    year: '99'
-    reaffirmation: R99
-  representations:
-    human: ASME Y14.7.2-78:99 (R99)
-    urn: urn:asme:asme:Y14.7.2-78:99:reaff.R99
-  style: v3
-  non_normalized_aliases:
-  - spelling: ASME Y14.7.2-78 (R99)
-    style: v3
-- id: asme.standard.0951
+- id: asme.standard.0949
   identifier:
     _type: pubid:asme:standard
     number: Y14.7.2
@@ -10400,7 +10367,7 @@
   non_normalized_aliases:
   - spelling: ASME Y14.7.2:78(R99)
     style: v3
-- id: asme.standard.0952
+- id: asme.standard.0950
   identifier:
     _type: pubid:asme:standard
     number: Y14.8
@@ -10413,21 +10380,7 @@
   non_normalized_aliases:
   - spelling: ASME Y14.8 - 2022
     style: v3
-- id: asme.standard.0953
-  identifier:
-    _type: pubid:asme:standard
-    number: Y32.18-72
-    publisher: ASME
-    year: '08'
-    reaffirmation: R08
-  representations:
-    human: ASME Y32.18-72:08 (R08)
-    urn: urn:asme:asme:Y32.18-72:08:reaff.R08
-  style: v3
-  non_normalized_aliases:
-  - spelling: ASME Y32.18-72 (R08)
-    style: v3
-- id: asme.standard.0954
+- id: asme.standard.0951
   identifier:
     _type: pubid:asme:standard
     number: Y32.18
@@ -10441,7 +10394,7 @@
   non_normalized_aliases:
   - spelling: ASME Y32.18:72(R08)
     style: v3
-- id: asme.standard.0955
+- id: asme.standard.0952
   identifier:
     _type: pubid:asme:standard
     number: RA-S-1.1
@@ -10452,7 +10405,7 @@
     human: ASME/ANS RA-S-1.1-2022
     urn: urn:asme:asme/ans:RA-S-1.1:2022:joint.asme/ans
   style: v3
-- id: asme.standard.0956
+- id: asme.standard.0953
   identifier:
     _type: pubid:asme:standard
     number: RA-S-1.1
@@ -10463,7 +10416,7 @@
     human: ASME/ANS RA-S-1.1-2024
     urn: urn:asme:asme/ans:RA-S-1.1:2024:joint.asme/ans
   style: v3
-- id: asme.standard.0957
+- id: asme.standard.0954
   identifier:
     _type: pubid:asme:standard
     number: RA-S-1.2
@@ -10474,7 +10427,7 @@
     human: ASME/ANS RA-S-1.2-2014
     urn: urn:asme:asme/ans:RA-S-1.2:2014:joint.asme/ans
   style: v3
-- id: asme.standard.0958
+- id: asme.standard.0955
   identifier:
     _type: pubid:asme:standard
     number: RA-S-1.2
@@ -10485,7 +10438,7 @@
     human: ASME/ANS RA-S-1.2-2024
     urn: urn:asme:asme/ans:RA-S-1.2:2024:joint.asme/ans
   style: v3
-- id: asme.standard.0959
+- id: asme.standard.0956
   identifier:
     _type: pubid:asme:standard
     number: A17.10
@@ -10501,7 +10454,7 @@
   non_normalized_aliases:
   - spelling: CSA B44.10/ASME A17.10-2024
     style: v3
-- id: asme.standard.0960
+- id: asme.standard.0957
   identifier:
     _type: pubid:asme:standard
     number: '14414'
@@ -10512,7 +10465,7 @@
     human: ISO/ASME 14414-2015
     urn: urn:asme:iso/asme:14414:2015:joint.iso/asme
   style: v3
-- id: asme.standard.0961
+- id: asme.standard.0958
   identifier:
     _type: pubid:asme:standard
     number: '14414'

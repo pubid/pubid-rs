@@ -164,6 +164,10 @@ pub enum IsoKind {
     TcDocument,
     /// The bundled `+` face (`ISO/IEC DIR 1:2022 + IEC SUP:2022`).
     BundledIdentifier,
+    /// The consolidated amendment (`ISO 23233:2016+AMD1:2017`; the
+    /// reseller prints `+A1:2017`), pubid#918: members in `identifiers`,
+    /// the `consolidates` edge toward the base.
+    ConsolidatedIdentifier,
 }
 
 use IsoKind::*;
@@ -195,6 +199,7 @@ impl IsoKind {
             DirectivesSupplement => "pubid:iso:directives-supplement",
             TcDocument => "pubid:iso:tc-document",
             BundledIdentifier => "pubid:iso:bundled-identifier",
+            ConsolidatedIdentifier => "pubid:iso:consolidated-identifier",
         }
     }
 
@@ -220,6 +225,7 @@ impl IsoKind {
             DirectivesSupplement,
             TcDocument,
             BundledIdentifier,
+            ConsolidatedIdentifier,
         ]
         .into_iter()
         .find(|kind| kind.type_tag() == tag)
@@ -249,6 +255,7 @@ impl IsoKind {
             DirectivesSupplement => "dir-sup",
             TcDocument => "tc",
             BundledIdentifier => "bundled",
+            ConsolidatedIdentifier => "consolidated",
         }
     }
 
@@ -595,6 +602,13 @@ pub struct IsoIdentifier {
     pub base_document: Option<Box<IsoIdentifier>>,
     /// The bundled face's members.
     pub supplements: Vec<IsoIdentifier>,
+    /// The printed reaffirmation marker `(Rnn)` (`ISO 1628-5:1998 (R07)`):
+    /// the digits kept verbatim, rendered after the date and before the
+    /// edition (pubid#918; the BSI precedence).
+    pub reaffirmation_year: Option<String>,
+    /// The consolidated face's members: the base document first, then the
+    /// amendment / corrigendum layers (`ISO 23233:2016+AMD1:2017`).
+    pub identifiers: Vec<IsoIdentifier>,
 }
 
 /// An empty identifier of the class — every attribute at its default.
@@ -625,6 +639,8 @@ impl IsoIdentifier {
             wg_number: None,
             base_document: None,
             supplements: Vec::new(),
+            reaffirmation_year: None,
+            identifiers: Vec::new(),
         }
     }
 
@@ -1451,13 +1467,159 @@ fn parse_dad(input: &str) -> Option<IsoIdentifier> {
     Some(identifier)
 }
 
+/// A two-digit year in the reseller's "(MM/YY)" print: 00-30 are the
+/// 2000s (the current catalogue's span), 31-99 the 1900s.
+fn expand_two_digit_year(year: &str) -> i32 {
+    let yy: i32 = year.parse().unwrap_or(0);
+    (if yy <= 30 { 2000 } else { 1900 }) + yy
+}
+
+/// One supplement member's consolidated suffix: `+AMD1:2017` for an
+/// amendment, `+COR1:2018` for a corrigendum, `+{human}` for anything
+/// else (the gem's `ConsolidatedIdentifier#consolidated_suffix`).
+fn consolidated_suffix(member: &IsoIdentifier) -> String {
+    let token = match member.kind {
+        Amendment => Some("AMD"),
+        Corrigendum => Some("COR"),
+        _ => None,
+    };
+    let Some(token) = token else {
+        return format!("+{}", member.to_human());
+    };
+    let mut suffix = format!("+{token}{}", member.number.clone().unwrap_or_default());
+    if let Some(date) = &member.date {
+        if date.present() {
+            suffix.push_str(&format!(":{}", date.render()));
+        }
+    }
+    suffix
+}
+
 impl IsoIdentifier {
     /// Parse an input spelling into an identifier.
     pub fn parse(input: &str) -> Result<Self> {
         if let Some(identifier) = parse_dad(input) {
             return Ok(identifier);
         }
+        Self::parse_with_tail_patterns(input)
+    }
+
+    /// The reseller print tails (pubid#918) ahead of the ordinary route:
+    /// the `(Rnn)` reaffirmation marker, the `+An:year` consolidated
+    /// amendment and the space-attached `AMD/CORR/SUPP` chain with a
+    /// parenthesised `(MM/YY)` half-date.
+    fn parse_with_tail_patterns(input: &str) -> Result<Self> {
+        use std::sync::LazyLock;
+        static REAFFIRMATION: LazyLock<regex::Regex> = LazyLock::new(|| {
+            crate::regex_cache::cached_regex(
+                r"^(?P<base>.+?)\s*\(R(?P<year>\d{2}|\d{4})\)\s*(?P<tail>(?:Ed\.?|ED|Edition)\s*\d+)?\s*$",
+            )
+        });
+        static CONSOLIDATED: LazyLock<regex::Regex> = LazyLock::new(|| {
+            crate::regex_cache::cached_regex(
+                r"^(?P<base>.+?)(?P<tail>(?:\+[AC](?:MD|OR)?\s*\d+(?::\d{4})?)+)$",
+            )
+        });
+        static HALF_DATE_CHAIN: LazyLock<regex::Regex> = LazyLock::new(|| {
+            crate::regex_cache::cached_regex(
+                r"(?i)^(?P<base>.+?)\s+(?P<chain>(?:(?:AMD|CORR|COR|SUPP|SUP|ADD)\s*\d+\s*)+)\((?P<month>0[1-9]|1[0-2])/(?P<year>\d{2})\)\s*$",
+            )
+        });
+        if let Some(caps) = REAFFIRMATION.captures(input) {
+            return Self::parse_reaffirmed(&caps);
+        }
+        if let Some(caps) = CONSOLIDATED.captures(input) {
+            return Self::parse_consolidated(&caps);
+        }
+        if let Some(caps) = HALF_DATE_CHAIN.captures(input) {
+            return Self::parse_half_date_chain(&caps);
+        }
         Self::parse_human(input)
+    }
+
+    /// `(R07)`: parse the designation without the marker, then carry the
+    /// printed digits on the `reaffirmation_year` attribute.
+    fn parse_reaffirmed(caps: &regex::Captures) -> Result<Self> {
+        let base = caps.name("base").map(|m| m.as_str()).unwrap_or("").trim();
+        let tail = caps.name("tail").map(|m| m.as_str()).unwrap_or("").trim();
+        let string = if tail.is_empty() {
+            base.to_string()
+        } else {
+            format!("{base} {tail}")
+        };
+        let mut identifier = Self::parse_human(&string)?;
+        identifier.reaffirmation_year = caps.name("year").map(|m| m.as_str().to_string());
+        Ok(identifier)
+    }
+
+    /// `+A1:2017`: parse the base designation, then build the consolidated
+    /// identifier from the base member and the amendment / corrigendum
+    /// members the tail names.
+    fn parse_consolidated(caps: &regex::Captures) -> Result<Self> {
+        use std::sync::LazyLock;
+        static MEMBER: LazyLock<regex::Regex> = LazyLock::new(|| {
+            crate::regex_cache::cached_regex(r"\+([AC])(?:MD|OR)?\s*(\d+)(?::(\d{4}))?")
+        });
+        let base = Self::parse_human(caps.name("base").map(|m| m.as_str()).unwrap_or("").trim())?;
+        let tail = caps.name("tail").map(|m| m.as_str()).unwrap_or("");
+        let mut members: Vec<IsoIdentifier> = Vec::new();
+        for member in MEMBER.captures_iter(tail) {
+            let kind = if &member[1] == "A" {
+                Amendment
+            } else {
+                Corrigendum
+            };
+            let mut layer = IsoIdentifier::empty(kind);
+            layer.number = Some(member[2].to_string());
+            if let Some(year) = member.get(3) {
+                layer.date = Some(IsoDate::year(year.as_str()));
+            }
+            layer.apply_defaults();
+            members.push(layer);
+        }
+        let relation = Relation::consolidated(base.to_hash());
+        let mut wrapper = IsoIdentifier::empty(ConsolidatedIdentifier);
+        wrapper.relations = vec![relation];
+        wrapper.identifiers.push(base);
+        wrapper.identifiers.extend(members);
+        Ok(wrapper)
+    }
+
+    /// `ISO/IEC 14443-2 AMD 1 CORR 1 (11/07)`: rewrite the space-attached
+    /// chain as the grammar's slash chain and the half-date as the
+    /// grammar's month+year date, then parse the canonical form.
+    fn parse_half_date_chain(caps: &regex::Captures) -> Result<Self> {
+        use std::sync::LazyLock;
+        static TOKEN: LazyLock<regex::Regex> = LazyLock::new(|| {
+            crate::regex_cache::cached_regex(r"(?i)(AMD|CORR|COR|SUPP|SUP|ADD)\s*(\d+)")
+        });
+        const CHAIN_TOKENS: &[(&str, &str)] = &[
+            ("AMD", "Amd"),
+            ("CORR", "Cor"),
+            ("COR", "Cor"),
+            ("SUPP", "Suppl"),
+            ("SUP", "Suppl"),
+            ("ADD", "Add"),
+        ];
+        let chain = caps.name("chain").map(|m| m.as_str()).unwrap_or("");
+        let chain: Vec<String> = TOKEN
+            .captures_iter(chain)
+            .map(|token| {
+                let word = token[1].to_uppercase();
+                let mapped = CHAIN_TOKENS
+                    .iter()
+                    .find(|(key, _)| *key == word)
+                    .map(|(_, value)| *value)
+                    .unwrap_or(word.as_str());
+                format!("{mapped} {}", &token[2])
+            })
+            .collect();
+        let chain = chain.join("/");
+        let year = expand_two_digit_year(caps.name("year").map(|m| m.as_str()).unwrap_or(""));
+        let month = caps.name("month").map(|m| m.as_str()).unwrap_or("");
+        let base = caps.name("base").map(|m| m.as_str()).unwrap_or("").trim();
+        let normalized = format!("{base}/{chain}:{year}-{month}");
+        Self::parse_human(&normalized)
     }
 
     /// The printed-face parse lane: the normalizer's peels, then the
@@ -1528,6 +1690,7 @@ impl IsoIdentifier {
                 }
                 parts.join(" ")
             }
+            ConsolidatedIdentifier => self.render_consolidated(),
             TcDocument => self.render_tc(),
             Directives => self.render_directives(),
             DirectivesSupplement => self.render_directives_supplement(),
@@ -1546,6 +1709,20 @@ impl IsoIdentifier {
                 self.render_single(long, true)
             }
         }
+    }
+
+    /// "ISO 23233:2016+AMD1:2017": the base member, then each supplement
+    /// member behind the glued IEC/ISO canonical tail (`+AMD1:2017`,
+    /// `+COR1:2018`; pubid#918).
+    fn render_consolidated(&self) -> String {
+        let mut result = String::new();
+        if let Some(base) = self.identifiers.first() {
+            result.push_str(&base.to_human());
+        }
+        for member in self.identifiers.iter().skip(1) {
+            result.push_str(&consolidated_suffix(member));
+        }
+        result
     }
 
     /// A single document's face (`IsoSingleIdentifier#render`), with an
@@ -1576,6 +1753,16 @@ impl IsoIdentifier {
                 result.push(' ');
             }
             result.push_str(&number);
+        }
+        // The printed reaffirmation marker after the date and before the
+        // edition ("ISO 10086-1:2000 (R05) Ed 1", pubid#918).
+        if let Some(reaffirmation) = &self.reaffirmation_year {
+            if !reaffirmation.is_empty() {
+                if !result.is_empty() {
+                    result.push(' ');
+                }
+                result.push_str(&format!("(R{reaffirmation})"));
+            }
         }
         if with_languages {
             result.push_str(&self.language_portion());
@@ -1806,9 +1993,33 @@ impl IsoIdentifier {
             TcDocument => self.tc_urn(),
             Directives => self.directives_urn(),
             BundledIdentifier => self.bundled_urn(),
+            ConsolidatedIdentifier => self.consolidated_urn(),
             kind if kind.is_supplement() => self.supplement_urn(),
             _ => self.base_urn(),
         }
+    }
+
+    /// "ISO 23233:2016+A1:2017": the official `urn:iso:std:` form carries
+    /// the supplement chain the way the slash form does
+    /// ("…:23233:amd:1:2017:v1") — ISO publishes one record for the
+    /// publication, and RFC 5141 has no separate consolidated spelling.
+    /// Rebuild the chain the members state (base document first, then the
+    /// amendment / corrigendum layers) and let the supplement generator
+    /// emit it.
+    fn consolidated_urn(&self) -> String {
+        let Some(base) = self.identifiers.first() else {
+            return "urn:iso:std:iso".to_string();
+        };
+        let mut chain = base.clone();
+        for member in self.identifiers.iter().skip(1) {
+            let mut layer = IsoIdentifier::empty(member.kind);
+            layer.base = Some(Box::new(chain));
+            layer.number = member.number.clone();
+            layer.date = member.date.clone();
+            layer.apply_defaults();
+            chain = layer;
+        }
+        chain.to_urn()
     }
 
     /// The originator segment: the publishing bodies, lowercased and
@@ -2154,6 +2365,29 @@ impl IsoIdentifier {
     pub fn to_hash(&self) -> Value {
         let mut object = Map::new();
         object.insert("_type".to_string(), self.kind.type_tag().into());
+        if self.kind == ConsolidatedIdentifier {
+            // The wrapper serializes only its own `identifiers` and
+            // `relations`: the delegated base fields stay on the members
+            // (the gem's delegated-field suppression, pubid#918).
+            if !self.relations.is_empty() {
+                object.insert(
+                    "relations".to_string(),
+                    Value::Array(self.relations.iter().map(Relation::to_hash).collect()),
+                );
+            }
+            if !self.identifiers.is_empty() {
+                object.insert(
+                    "identifiers".to_string(),
+                    Value::Array(
+                        self.identifiers
+                            .iter()
+                            .map(IsoIdentifier::to_hash)
+                            .collect(),
+                    ),
+                );
+            }
+            return Value::Object(object);
+        }
         if self.kind == BundledIdentifier {
             if let Some(base) = &self.base_document {
                 object.insert("base".to_string(), base.to_hash());
@@ -2275,6 +2509,14 @@ impl IsoIdentifier {
         if let Some(subgroup) = &self.subgroup {
             object.insert("subgroup".to_string(), subgroup.clone().into());
         }
+        // The printed reaffirmation digits ("(R07)" of "ISO 1628-5:1998
+        // (R07)"), omitted when absent (pubid#918).
+        if let Some(reaffirmation) = &self.reaffirmation_year {
+            object.insert(
+                "reaffirmation_year".to_string(),
+                reaffirmation.clone().into(),
+            );
+        }
         Value::Object(object)
     }
 
@@ -2321,6 +2563,10 @@ impl IsoIdentifier {
         identifier.part = hash.get("part").and_then(Value::as_str).map(str::to_string);
         identifier.subpart = hash
             .get("subpart")
+            .and_then(Value::as_str)
+            .map(str::to_string);
+        identifier.reaffirmation_year = hash
+            .get("reaffirmation_year")
             .and_then(Value::as_str)
             .map(str::to_string);
         identifier.stage_iteration = hash
@@ -2425,6 +2671,13 @@ impl IsoIdentifier {
             .get("subgroup")
             .and_then(Value::as_str)
             .map(str::to_string);
+        if kind == ConsolidatedIdentifier {
+            if let Some(Value::Array(identifiers)) = hash.get("identifiers") {
+                for member in identifiers {
+                    identifier.identifiers.push(Self::from_hash(member)?);
+                }
+            }
+        }
         identifier.apply_defaults();
         Ok(identifier)
     }
@@ -2670,6 +2923,9 @@ mod tests {
             "ISO/R 105-1:1959",
             "ISO 16634:--",
             "ISO/CD 14065.2:2018",
+            "ISO 1628-5:1998 (R07)",
+            "ISO 10086-1:2000 (R05)",
+            "ISO 23233:2016+AMD1:2017",
         ] {
             let id = IsoIdentifier::parse(spelling).expect(spelling);
             let hash = id.to_hash();
@@ -2677,6 +2933,171 @@ mod tests {
             assert_eq!(rebuilt.to_hash(), hash, "hash round-trip: {spelling}");
             assert_eq!(rebuilt.to_human(), id.to_human(), "human: {spelling}");
             assert_eq!(rebuilt.to_urn(), id.to_urn(), "urn: {spelling}");
+        }
+    }
+
+    #[test]
+    fn the_reaffirmation_marker_is_identity_and_renders_after_the_date() {
+        // "(R07)" / "(R10)": the printed digits stay verbatim on
+        // `reaffirmation_year` and render after the date (pubid#918). The
+        // edition marker either side of it does not survive the canonical
+        // render.
+        for (input, human, year) in [
+            ("ISO 1628-5:1998 (R07)", "ISO 1628-5:1998 (R07)", "07"),
+            ("ISO 10086-1:2000 (R05)", "ISO 10086-1:2000 (R05)", "05"),
+            (
+                "ISO 10086-1:2000 (R05) Ed 1",
+                "ISO 10086-1:2000 (R05)",
+                "05",
+            ),
+            (
+                "ISO 10303-44:2000 (R05) Ed 2",
+                "ISO 10303-44:2000 (R05)",
+                "05",
+            ),
+            ("ISO 15605:2000 Ed 1 (R10)", "ISO 15605:2000 (R10)", "10"),
+            ("ISO Guide 27:1983 (R10)", "ISO Guide 27:1983 (R10)", "10"),
+            ("ISO GUIDE 27:1983 (R10)", "ISO Guide 27:1983 (R10)", "10"),
+            (
+                "ISO/IEC Guide 23:1982 (R10)",
+                "ISO/IEC Guide 23:1982 (R10)",
+                "10",
+            ),
+            (
+                "ISO/IEC GUIDE 23:1982 (R10)",
+                "ISO/IEC Guide 23:1982 (R10)",
+                "10",
+            ),
+            (
+                "ISO/IEC GUIDE28:2004 (R10)Ed 2",
+                "ISO/IEC Guide 28:2004 (R10)",
+                "10",
+            ),
+            ("ISO 5667-7:1993 (R04)", "ISO 5667-7:1993 (R04)", "04"),
+            ("ISO 7704:1985 (R15)", "ISO 7704:1985 (R15)", "15"),
+        ] {
+            let id = IsoIdentifier::parse(input).expect(input);
+            assert_eq!(id.reaffirmation_year.as_deref(), Some(year), "{input}");
+            assert_eq!(id.to_hash()["reaffirmation_year"], json!(year), "{input}");
+            assert_eq!(id.to_human(), human, "{input}");
+        }
+        // The reaffirmation does not move the RFC 5141 URN.
+        assert_eq!(
+            IsoIdentifier::parse("ISO 1628-5:1998 (R07)")
+                .expect("parse")
+                .to_urn(),
+            "urn:iso:std:iso:1628:-5"
+        );
+        assert_eq!(
+            IsoIdentifier::parse("ISO 10086-1:2000 (R05)")
+                .expect("parse")
+                .to_urn(),
+            "urn:iso:std:iso:10086:-1"
+        );
+    }
+
+    #[test]
+    fn the_half_date_chain_rewrites_onto_the_slash_chain() {
+        // The space-attached AMD/CORR/SUPP chain with a parenthesised
+        // (MM/YY) half-date normalizes onto the grammar's slash chain with
+        // a month+year date (pubid#918).
+        let cor = IsoIdentifier::parse("ISO/IEC 14443-2 AMD 1 CORR 1 (11/07)").expect("parse");
+        assert_eq!(cor.kind, IsoKind::Corrigendum);
+        assert_eq!(cor.to_human(), "ISO/IEC 14443-2/Amd 1/Cor 1:2007-11");
+        assert_eq!(
+            cor.to_urn(),
+            "urn:iso:std:iso-iec:14443:-2:amd:1:v1:cor:1:2007:v1"
+        );
+        let hash = cor.to_hash();
+        assert_eq!(hash["year"], json!("2007"));
+        assert_eq!(hash["month"], json!("11"));
+        assert_eq!(hash["base"]["_type"], json!("pubid:iso:amendment"));
+        assert_eq!(hash["base"]["relations"][0]["type"], json!("amends"));
+        let rebuilt = IsoIdentifier::from_hash(&hash).expect("from_hash");
+        assert_eq!(rebuilt.to_hash(), hash);
+
+        let supp = IsoIdentifier::parse("ISO/IEC Guide 98-3 SUPP1 (11/08)").expect("parse");
+        assert_eq!(supp.kind, IsoKind::Supplement);
+        assert_eq!(supp.to_human(), "ISO/IEC Guide 98-3/Suppl 1:2008-11");
+        assert_eq!(
+            supp.to_urn(),
+            "urn:iso:std:iso-iec:guide:98:-3:sup:1:2008:v1"
+        );
+        assert_eq!(supp.to_hash()["year"], json!("2008"));
+        assert_eq!(supp.to_hash()["month"], json!("11"));
+    }
+
+    #[test]
+    fn the_consolidated_amendment_bundles_its_members() {
+        // "ISO 23233:2016+A1:2017" -> the IEC/ISO glued "+AMD1:2017"
+        // canonical form: a consolidated identifier whose `identifiers`
+        // hold the base and the amendment layer (pubid#918).
+        for (input, human, urn, amendment_year) in [
+            (
+                "ISO 23233:2016+A1:2017",
+                "ISO 23233:2016+AMD1:2017",
+                "urn:iso:std:iso:23233:amd:1:2017:v1",
+                "2017",
+            ),
+            (
+                "ISO 23233:2016+AMD1:2017",
+                "ISO 23233:2016+AMD1:2017",
+                "urn:iso:std:iso:23233:amd:1:2017:v1",
+                "2017",
+            ),
+            (
+                "ISO 10033-1:2011+A1:2024",
+                "ISO 10033-1:2011+AMD1:2024",
+                "urn:iso:std:iso:10033:-1:amd:1:2024:v1",
+                "2024",
+            ),
+            (
+                "ISO 30134-2:2016+A1:2018",
+                "ISO 30134-2:2016+AMD1:2018",
+                "urn:iso:std:iso:30134:-2:amd:1:2018:v1",
+                "2018",
+            ),
+        ] {
+            let id = IsoIdentifier::parse(input).expect(input);
+            assert_eq!(id.kind, IsoKind::ConsolidatedIdentifier, "{input}");
+            assert_eq!(id.to_human(), human, "{input}");
+            assert_eq!(id.to_urn(), urn, "{input}");
+            let hash = id.to_hash();
+            assert_eq!(
+                hash["_type"],
+                json!("pubid:iso:consolidated-identifier"),
+                "{input}"
+            );
+            assert_eq!(
+                hash["relations"][0]["type"],
+                json!("consolidates"),
+                "{input}"
+            );
+            assert_eq!(
+                hash["relations"][0]["targets"][0]["_type"],
+                json!("pubid:iso:international-standard"),
+                "{input}"
+            );
+            assert_eq!(
+                hash["identifiers"].as_array().map(Vec::len),
+                Some(2),
+                "{input}"
+            );
+            assert_eq!(
+                hash["identifiers"][1]["_type"],
+                json!("pubid:iso:amendment"),
+                "{input}"
+            );
+            assert_eq!(hash["identifiers"][1]["number"], json!("1"), "{input}");
+            assert_eq!(
+                hash["identifiers"][1]["year"],
+                json!(amendment_year),
+                "{input}"
+            );
+            let rebuilt = IsoIdentifier::from_hash(&hash).expect("from_hash");
+            assert_eq!(rebuilt.to_hash(), hash, "{input}");
+            assert_eq!(rebuilt.to_human(), human, "{input}");
+            assert_eq!(rebuilt.to_urn(), urn, "{input}");
         }
     }
 }

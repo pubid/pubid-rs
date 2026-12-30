@@ -1,0 +1,22 @@
+---
+- id: iso.supplement.6900
+  identifier:
+    _type: pubid:iso:supplement
+    number: '1'
+    year: '2008'
+    month: '11'
+    copublishers:
+    - IEC
+    base:
+      _type: pubid:iso:guide
+      number: '98'
+      part: '3'
+      copublishers:
+      - IEC
+  representations:
+    human: ISO/IEC Guide 98-3/Suppl 1:2008-11
+    urn: urn:iso:std:iso-iec:guide:98:-3:sup:1:2008:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO/IEC Guide 98-3 SUPP1 (11/08)
+    style: v3

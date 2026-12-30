@@ -143,15 +143,18 @@ fn parse_single(input: &str) -> IeeeResult<IeeeIdentifier> {
     let tree = parse_source(&cleaned)?;
     let builder = IeeeBuilder {
         original_input: input.to_string(),
+        parser_input: cleaned,
     };
     builder.build(&tree)
 }
 
 /// The AIEE fallback parses WITHOUT the legacy update-codes table.
 fn parse_single_no_codes(input: &str) -> IeeeResult<IeeeIdentifier> {
-    let tree = parse_source(&preprocess_ieee(input))?;
+    let cleaned = preprocess_ieee(input);
+    let tree = parse_source(&cleaned)?;
     let builder = IeeeBuilder {
         original_input: input.to_string(),
+        parser_input: cleaned,
     };
     builder.build(&tree)
 }
@@ -165,6 +168,7 @@ fn parse_aiee_direct(input: &str) -> IeeeResult<IeeeIdentifier> {
     let tree = artifact_to_tree(&bound);
     let builder = IeeeBuilder {
         original_input: input.to_string(),
+        parser_input: String::new(),
     };
     builder.build_aiee(&as_hash(&Value::Object(tree)))
 }
@@ -436,6 +440,47 @@ mod tests {
                 IeeeIdentifier::parse(input).is_err(),
                 "{input:?} must be rejected"
             );
+        }
+    }
+
+    #[test]
+    fn the_corrigendum_survives_a_parenthetical_tagged_base() {
+        // The parenthetical-project spellings are IEEE's Corrigendum 1, not
+        // an adopted standard; the suffix re-spells before the paren so the
+        // grammar binds it as the base's parenthetical_content (pubid#963).
+        for (input, human) in [
+            (
+                "IEEE Unapproved P802.3-2008/D1.1-2009-01 (IEEE P802.3bb)/Cor. 1",
+                "IEEE Unapproved P802.3-2008/D1.1-2009-01 (IEEE P802.3bb)/Cor. 1",
+            ),
+            (
+                "IEEE Unapproved Draft Std P802.3-2008 (P802.3bb)/Cor 1/D1.1, Jan 2009",
+                "IEEE Unapproved P802.3-2008/D1.1-2009-01 (IEEE P802.3bb)/Cor. 1",
+            ),
+            (
+                "IEEE Unapproved P802.3-2008/D2.0-2009-07 (IEEE P802.3bb)/Cor. 1",
+                "IEEE Unapproved P802.3-2008/D2.0-2009-07 (IEEE P802.3bb)/Cor. 1",
+            ),
+            (
+                "IEEE Unapproved Draft Std P802.3-2008 (P802.3bb)/Cor 1/D2.0, Jul 2009",
+                "IEEE Unapproved P802.3-2008/D2.0-2009-07 (IEEE P802.3bb)/Cor. 1",
+            ),
+        ] {
+            let id = IeeeIdentifier::parse(input).expect(input);
+            assert_eq!(id.kind, IeeeKind::Corrigendum, "{input}");
+            assert_eq!(id.to_human(), human, "{input}");
+            assert_eq!(id.to_urn(), "urn:ieee:ieee:2008", "{input}");
+            let base = id.base.as_ref().expect("base");
+            assert_eq!(
+                base.parenthetical_content.as_deref(),
+                Some("IEEE P802.3bb"),
+                "{input}"
+            );
+            let rebuilt = IeeeIdentifier::from_hash(&id.to_hash()).expect("from_hash");
+            assert_eq!(rebuilt.to_human(), human, "{input}");
+            // The render re-parses to the same identity.
+            let reparsed = IeeeIdentifier::parse(human).expect("reparse");
+            assert_eq!(reparsed.to_hash(), id.to_hash(), "{input}");
         }
     }
 }

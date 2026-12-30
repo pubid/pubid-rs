@@ -80,10 +80,61 @@ pub fn parse_entry(input: &str) -> Result<Identifier> {
     let artifact = bsi_artifact()?;
     let bound = artifact.parse_and_bind(ENTRY, &cleaned)?;
     let tree = build::bound_tree(&bound);
-    Ok(match build::build_tree(&tree)? {
+    let identifier = match build::build_tree(&tree)? {
         build::BsiBuilt::Bsi(identifier) => Identifier::Bsi(identifier),
         build::BsiBuilt::Adopted(adopted) => adopted,
-    })
+    };
+    reject_base_less_national_annex(&identifier)?;
+    Ok(identifier)
+}
+
+/// `NA0008` / `NA 0008` / `NA0001-NA0006` — the grammar's bare `na` type
+/// token followed by a number — parses into a NationalAnnex with no base
+/// document. That abbreviated face is NOT a BSI designation: a BSI
+/// national annex is always "NA to BS …" / "NA to BS EN …", carrying
+/// the standard it annotates in `base`. The bare `NA<n>` token is the
+/// AIA metric-series National Aerospace Standard ("NA0008", "NA 0132",
+/// "NA0001-NA0006", pubid#936), owned by the aia flavour.
+///
+/// Left building, a base-less annex rendered "NA to BS 0008", which
+/// re-parses as a DIFFERENT identifier (an annex with base BS 0008) —
+/// `parse(render(x)).to_hash != x.to_hash` (pubid#951). Rejected at
+/// parse (the #727 shape ruling); the walk reaches a base-less annex
+/// under the wrappers too ("NA0008 (all parts)", "NA 0008 Expert
+/// Commentary", "NA0008+A1:2012"). from_hash stays open (stored-data
+/// compatibility): no parse produces the shape, and no stored row
+/// carries it.
+const BASE_LESS_NATIONAL_ANNEX_MESSAGE: &str =
+    "the bare NA token with a number (e.g. \"NA0008\", \"NA 0008\") is \
+     not a BSI designation: a BSI national annex is always \"NA to \
+     BS …\" (the standard it annotates), and the bare NA<n> spelling \
+     is the AIA metric-series National Aerospace Standard";
+
+/// Reject a base-less NationalAnnex anywhere in the built identifier
+/// graph: the wrapper's `base` and the members of an `identifiers`
+/// collection (ConsolidatedIdentifier, AllParts).
+fn reject_base_less_national_annex(identifier: &Identifier) -> Result<()> {
+    if let Identifier::Bsi(identifier) = identifier {
+        walk_for_base_less_annex(identifier)?;
+    }
+    Ok(())
+}
+
+fn walk_for_base_less_annex(identifier: &BsiIdentifier) -> Result<()> {
+    if identifier.kind == BsiKind::NationalAnnex && identifier.base.is_none() {
+        return Err(crate::error::Error::InvalidHash {
+            detail: BASE_LESS_NATIONAL_ANNEX_MESSAGE.to_string(),
+        });
+    }
+    if let Some(base) = &identifier.base {
+        if let BsiBase::Bsi(inner) = &**base {
+            walk_for_base_less_annex(inner)?;
+        }
+    }
+    for member in &identifier.identifiers {
+        walk_for_base_less_annex(member)?;
+    }
+    Ok(())
 }
 
 // ---------------------------------------------------------------------------
@@ -1382,5 +1433,29 @@ mod tests {
         ] {
             assert!(parse_entry(input).is_err(), "{input} must reject");
         }
+    }
+
+    #[test]
+    fn the_bare_na_token_rejects_while_the_na_to_bs_forms_parse() {
+        // The bare NA<n> token is the AIA metric-series designation, not a
+        // BSI national annex — a base-less NationalAnnex rejects at parse
+        // (pubid#951). The walk reaches the wrapped forms too.
+        for input in [
+            "NA0008",
+            "NA 0008",
+            "NA0001-NA0006",
+            "NA 0132",
+            "NA0132",
+            "NA0008 (all parts)",
+            "NA 0008 Expert Commentary",
+            "NA0008+A1:2012",
+        ] {
+            assert!(parse_entry(input).is_err(), "{input} must reject");
+        }
+        // A BSI national annex always carries the standard it annotates.
+        let annex = parse_bsi("NA to BS EN 1996-1-2:2005");
+        assert_eq!(annex.kind, BsiKind::NationalAnnex);
+        assert!(annex.base.is_some());
+        assert_eq!(annex.to_human(), "NA to BS EN 1996-1-2:2005");
     }
 }

@@ -210,22 +210,6 @@
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
     ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
-- id: bsi_pfs.debt.3070557ff95a
-  input: BS ISO 12640:1997 (R03)
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''/'', '','', [E], [F], [A], [R], [D], [S], [\x41-\x5a], [\x61-\x7a],
-    '')''] at line 1 char 18.'
-- id: bsi_pfs.debt.d5cddf6d8603
-  input: BS ISO/IEC 10918-1:1994 (R01)
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''/'', '','', [E], [F], [A], [R], [D], [S], [\x41-\x5a], [\x61-\x7a],
-    '')''] at line 1 char 24.'
 - id: bsi_pfs.debt.578df6685fe3
   input: PD IWA 18:2016
   expect:
@@ -4745,8 +4729,8 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''CSV'', ''CMV'', ''RLV'', ''SER'', ''EXV'', ''PAC'', ''PRV'',
-    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''/'', ''-'', ''‑'', ''‐'',
-    ''('', '':'', ''(all parts)''] at line 1 char 18.'
+    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''Cons'', '' '', ''/'', ''-'', ''‑'',
+    ''‐'', ''('', '':'', ''(all parts)''] at line 1 char 18.'
 - id: bsi_pfs.debt.d03f77bc0484
   input: BS EN 55011:2016+A2:2021 ExComm
   expect:
@@ -4761,8 +4745,8 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''CSV'', ''CMV'', ''RLV'', ''SER'', ''EXV'', ''PAC'', ''PRV'',
-    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''/'', ''-'', ''‑'', ''‐'',
-    ''('', '':'', ''(all parts)''] at line 1 char 20.'
+    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''Cons'', '' '', ''/'', ''-'', ''‑'',
+    ''‐'', ''('', '':'', ''(all parts)''] at line 1 char 20.'
 - id: bsi_pfs.debt.1780167ea25e
   input: BS EN ISO/IEC 80079-34:2020 ExComm
   expect:
@@ -4832,8 +4816,8 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''CSV'', ''CMV'', ''RLV'', ''SER'', ''EXV'', ''PAC'', ''PRV'',
-    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''/'', ''-'', ''‑'', ''‐'',
-    ''('', '':'', ''(all parts)''] at line 1 char 19.'
+    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''Cons'', '' '', ''/'', ''-'', ''‑'',
+    ''‐'', ''('', '':'', ''(all parts)''] at line 1 char 19.'
 - id: bsi_pfs.debt.7c02931dcc44
   input: BS 7273-4:2015 ExComm (Fire)
   expect:
@@ -6093,8 +6077,8 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['':'', ''-'', ''‑'', ''‐'', ''CSV'', ''CMV'', ''RLV'', ''SER'',
-    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '',
-    ''/'', ''('', ''(all parts)''] at line 1 char 10.'
+    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''Cons'',
+    '' '', ''/'', ''('', ''(all parts)''] at line 1 char 10.'
 - id: bsi_pfs.debt.25f36712a9ce
   input: BS ISO IEC IEEE 70098-1:2016
   expect:
@@ -9031,8 +9015,8 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['':'', ''-'', ''‑'', ''‐'', ''CSV'', ''CMV'', ''RLV'', ''SER'',
-    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '',
-    ''/'', ''('', ''(all parts)''] at line 1 char 11.'
+    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''Cons'',
+    '' '', ''/'', ''('', ''(all parts)''] at line 1 char 11.'
 - id: bsi_pfs.debt.0f29eaef57a3
   input: BS EN IEC 55011. Fragment 6
   expect:
@@ -10164,8 +10148,8 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''CSV'', ''CMV'', ''RLV'', ''SER'', ''EXV'', ''PAC'', ''PRV'',
-    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''/'', ''-'', ''‑'', ''‐'',
-    ''('', '':'', ''(all parts)''] at line 1 char 18.'
+    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''Cons'', '' '', ''/'', ''-'', ''‑'',
+    ''‐'', ''('', '':'', ''(all parts)''] at line 1 char 18.'
 - id: bsi_pfs.debt.d03f77bc0484
   input: BS EN 55011:2016+A2:2021 ExComm
   expect:
@@ -10180,8 +10164,8 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''CSV'', ''CMV'', ''RLV'', ''SER'', ''EXV'', ''PAC'', ''PRV'',
-    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''/'', ''-'', ''‑'', ''‐'',
-    ''('', '':'', ''(all parts)''] at line 1 char 20.'
+    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''Cons'', '' '', ''/'', ''-'', ''‑'',
+    ''‐'', ''('', '':'', ''(all parts)''] at line 1 char 20.'
 - id: bsi_pfs.debt.968b721bfe92
   input: BS EN ISO/IEC 80079‑34:2020 ExComm
   expect:
@@ -10267,8 +10251,8 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''CSV'', ''CMV'', ''RLV'', ''SER'', ''EXV'', ''PAC'', ''PRV'',
-    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '', ''/'', ''-'', ''‑'', ''‐'',
-    ''('', '':'', ''(all parts)''] at line 1 char 19.'
+    ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''Cons'', '' '', ''/'', ''-'', ''‑'',
+    ''‐'', ''('', '':'', ''(all parts)''] at line 1 char 19.'
 - id: bsi_pfs.debt.7c02931dcc44
   input: BS 7273-4:2015 ExComm (Fire)
   expect:
@@ -10944,6 +10928,70 @@
     1.'
 - id: bsi_pfs.debt.da2c78cff2bc
   input: NA+A2:14 to BS EN 1992-1-1:2004+A1:2014
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
+- id: bsi_pfs.debt.4118f06fc048
+  input: NA0008
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
+- id: bsi_pfs.debt.247e31e9f5a3
+  input: NA 0008
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
+- id: bsi_pfs.debt.59ef32388251
+  input: NA0001-NA0006
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
+- id: bsi_pfs.debt.f4ebd002dbc6
+  input: NA 0132
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
+- id: bsi_pfs.debt.4217d33c45f7
+  input: NA0132
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
+- id: bsi_pfs.debt.e82a1c867cb3
+  input: NA0008 (all parts)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
+- id: bsi_pfs.debt.7fac5811b121
+  input: NA 0008 Expert Commentary
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [''BS'', ''PAS'', ''PD'', ''DD'', ''TS'', ''AMD''] at line 1 char
+    1.'
+- id: bsi_pfs.debt.45d1ad3c8ca7
+  input: NA0008+A1:2012
   expect:
     error:
       code: unclassified
@@ -12319,22 +12367,6 @@
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''EN'', ''CEN'', ''CLC'', ''HD'', ''ENV'', ''ES'', ''CR'', ''CWA'',
     ''ISO'', ''IEC'', [\x30-\x39]] at line 1 char 4.'
-- id: bsi_pfs.debt.3070557ff95a
-  input: BS ISO 12640:1997 (R03)
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''/'', '','', [E], [F], [A], [R], [D], [S], [\x41-\x5a], [\x61-\x7a],
-    '')''] at line 1 char 18.'
-- id: bsi_pfs.debt.d5cddf6d8603
-  input: BS ISO/IEC 10918-1:1994 (R01)
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''/'', '','', [E], [F], [A], [R], [D], [S], [\x41-\x5a], [\x61-\x7a],
-    '')''] at line 1 char 24.'
 - id: bsi_pfs.debt.02137af91abb
   input: BS OHSAS 18001:2007
   expect:

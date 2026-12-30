@@ -55,8 +55,8 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of ['':'', ''-'', ''‑'', ''‐'', ''CSV'', ''CMV'', ''RLV'', ''SER'',
-    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', '' '',
-    ''/'', ''('', ''(all parts)''] at line 1 char 11.'
+    ''EXV'', ''PAC'', ''PRV'', ''DB'', ''Edition'', ''Ed.'', ''ED'', ''Ed'', ''Cons'',
+    '' '', ''/'', ''('', ''(all parts)''] at line 1 char 11.'
 - id: bsi.debt.0f29eaef57a3
   input: BS EN IEC 55011. Fragment 6
   expect:
@@ -165,6 +165,78 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [[\x30-\x39]] at line 1 char 23.'
+- id: bsi.debt.4118f06fc048
+  input: NA0008
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: the bare NA token
+    with a number (e.g. "NA0008", "NA 0008") is not a BSI designation: a BSI national
+    annex is always "NA to BS …" (the standard it annotates), and the bare NA<n> spelling
+    is the AIA met'
+- id: bsi.debt.247e31e9f5a3
+  input: NA 0008
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: the bare NA token
+    with a number (e.g. "NA0008", "NA 0008") is not a BSI designation: a BSI national
+    annex is always "NA to BS …" (the standard it annotates), and the bare NA<n> spelling
+    is the AIA met'
+- id: bsi.debt.59ef32388251
+  input: NA0001-NA0006
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: the bare NA token
+    with a number (e.g. "NA0008", "NA 0008") is not a BSI designation: a BSI national
+    annex is always "NA to BS …" (the standard it annotates), and the bare NA<n> spelling
+    is the AIA met'
+- id: bsi.debt.f4ebd002dbc6
+  input: NA 0132
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: the bare NA token
+    with a number (e.g. "NA0008", "NA 0008") is not a BSI designation: a BSI national
+    annex is always "NA to BS …" (the standard it annotates), and the bare NA<n> spelling
+    is the AIA met'
+- id: bsi.debt.4217d33c45f7
+  input: NA0132
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: the bare NA token
+    with a number (e.g. "NA0008", "NA 0008") is not a BSI designation: a BSI national
+    annex is always "NA to BS …" (the standard it annotates), and the bare NA<n> spelling
+    is the AIA met'
+- id: bsi.debt.e82a1c867cb3
+  input: NA0008 (all parts)
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: the bare NA token
+    with a number (e.g. "NA0008", "NA 0008") is not a BSI designation: a BSI national
+    annex is always "NA to BS …" (the standard it annotates), and the bare NA<n> spelling
+    is the AIA met'
+- id: bsi.debt.7fac5811b121
+  input: NA 0008 Expert Commentary
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: the bare NA token
+    with a number (e.g. "NA0008", "NA 0008") is not a BSI designation: a BSI national
+    annex is always "NA to BS …" (the standard it annotates), and the bare NA<n> spelling
+    is the AIA met'
+- id: bsi.debt.45d1ad3c8ca7
+  input: NA0008+A1:2012
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: the bare NA token
+    with a number (e.g. "NA0008", "NA 0008") is not a BSI designation: a BSI national
+    annex is always "NA to BS …" (the standard it annotates), and the bare NA<n> spelling
+    is the AIA met'
 - id: bsi.debt.cdb6892ebcb2
   input: PD CR R210-010:2002
   expect:

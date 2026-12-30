@@ -1049,7 +1049,7 @@
     human: NBS NSRDS 9
     urn: urn:nist:nsrds:9.supp
   style: v3
-- id: nist.nsrds.17222
+- id: nist.nsrds.17223
   identifier:
     _type: pubid:nist:nsrds
     number: '100'
@@ -1065,7 +1065,7 @@
   non_normalized_aliases:
   - spelling: NIST NSRDS 100-2017
     style: v3
-- id: nist.nsrds.17223
+- id: nist.nsrds.17224
   identifier:
     _type: pubid:nist:nsrds
     number: '100'
@@ -1081,7 +1081,7 @@
   non_normalized_aliases:
   - spelling: NIST NSRDS 100-2021
     style: v3
-- id: nist.nsrds.17224
+- id: nist.nsrds.17225
   identifier:
     _type: pubid:nist:nsrds
     number: '154'
@@ -1091,7 +1091,7 @@
     human: NIST NSRDS 154
     urn: urn:nist:nsrds:154.supp
   style: v3
-- id: nist.nsrds.17225
+- id: nist.nsrds.17226
   identifier:
     _type: pubid:nist:nsrds
     number: '164'
@@ -1101,7 +1101,7 @@
     human: NIST NSRDS 164
     urn: urn:nist:nsrds:164.supp
   style: v3
-- id: nist.nsrds.17226
+- id: nist.nsrds.17227
   identifier:
     _type: pubid:nist:nsrds
     number: '2'
@@ -1117,7 +1117,7 @@
   non_normalized_aliases:
   - spelling: NIST NSRDS 2-2017
     style: v3
-- id: nist.nsrds.17227
+- id: nist.nsrds.17228
   identifier:
     _type: pubid:nist:nsrds
     number: '49'
@@ -1127,7 +1127,7 @@
     human: NIST NSRDS 49
     urn: urn:nist:nsrds:49.supp
   style: v3
-- id: nist.nsrds.17228
+- id: nist.nsrds.17229
   identifier:
     _type: pubid:nist:nsrds
     number: '49'
@@ -1143,7 +1143,7 @@
   non_normalized_aliases:
   - spelling: NIST NSRDS 49-2017
     style: v3
-- id: nist.nsrds.17229
+- id: nist.nsrds.17230
   identifier:
     _type: pubid:nist:nsrds
     number: '49'
@@ -1159,7 +1159,7 @@
   non_normalized_aliases:
   - spelling: NIST NSRDS 49-2018
     style: v3
-- id: nist.nsrds.17230
+- id: nist.nsrds.17231
   identifier:
     _type: pubid:nist:nsrds
     number: '64'
@@ -1169,7 +1169,7 @@
     human: NIST NSRDS 64
     urn: urn:nist:nsrds:64.supp
   style: v3
-- id: nist.nsrds.17231
+- id: nist.nsrds.17232
   identifier:
     _type: pubid:nist:nsrds
     number: '6'
@@ -1185,7 +1185,7 @@
   non_normalized_aliases:
   - spelling: NIST NSRDS 6-2017
     style: v3
-- id: nist.nsrds.17232
+- id: nist.nsrds.17233
   identifier:
     _type: pubid:nist:nsrds
     number: '73'
@@ -1195,7 +1195,7 @@
     human: NIST NSRDS 73
     urn: urn:nist:nsrds:73.supp
   style: v3
-- id: nist.nsrds.17233
+- id: nist.nsrds.17234
   identifier:
     _type: pubid:nist:nsrds
     number: '73'
@@ -1211,7 +1211,7 @@
   non_normalized_aliases:
   - spelling: NIST NSRDS 73-2018
     style: v3
-- id: nist.nsrds.17234
+- id: nist.nsrds.17235
   identifier:
     _type: pubid:nist:nsrds
     number: '73'

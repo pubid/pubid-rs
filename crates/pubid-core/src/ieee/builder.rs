@@ -349,6 +349,8 @@ fn si_stage(si_type: &str) -> Option<IeeeTypedStage> {
 pub(super) struct IeeeBuilder {
     /// The input as spelled (before every normalization).
     pub original_input: String,
+    /// The cleaned spelling the artifact parses (the gem's `parser_input`).
+    pub parser_input: String,
 }
 
 impl IeeeBuilder {
@@ -875,11 +877,16 @@ impl IeeeBuilder {
 
         static IEEE_P: LazyLock<Regex> =
             LazyLock::new(|| crate::regex_cache::cached_regex(r"IEEE\s+P"));
+        static PARENTHETICAL: LazyLock<Regex> =
+            LazyLock::new(|| crate::regex_cache::cached_regex(r"\([^)]*\)"));
         static ANSI_P: LazyLock<Regex> =
             LazyLock::new(|| crate::regex_cache::cached_regex(r"ANSI\s+P"));
+        // A parenthetical names another document ("… (IEEE P802.3bb)/Cor. 1"),
+        // not this identifier's project marker, so it is not consulted
+        // (pubid#963). The parser sees the cleaned spelling.
         if type_value.is_none()
-            && !self.original_input.is_empty()
-            && IEEE_P.is_match(&self.original_input)
+            && !self.parser_input.is_empty()
+            && IEEE_P.is_match(&PARENTHETICAL.replace_all(&self.parser_input, ""))
         {
             type_value = Some("P".to_string());
         }

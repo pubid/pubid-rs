@@ -1,0 +1,145 @@
+---
+- id: iso.consolidated_identifier.0017
+  identifier:
+    _type: pubid:iso:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '10033'
+        part: '1'
+        year: '2011'
+    identifiers:
+    - _type: pubid:iso:international-standard
+      number: '10033'
+      part: '1'
+      year: '2011'
+    - _type: pubid:iso:amendment
+      number: '1'
+      year: '2024'
+  representations:
+    human: ISO 10033-1:2011+AMD1:2024
+    urn: urn:iso:std:iso:10033:-1:amd:1:2024:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 10033-1:2011+A1:2024
+    style: v3
+- id: iso.consolidated_identifier.1080
+  identifier:
+    _type: pubid:iso:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '13061'
+        part: '3'
+        year: '2014'
+    identifiers:
+    - _type: pubid:iso:international-standard
+      number: '13061'
+      part: '3'
+      year: '2014'
+    - _type: pubid:iso:amendment
+      number: '1'
+      year: '2017'
+  representations:
+    human: ISO 13061-3:2014+AMD1:2017
+    urn: urn:iso:std:iso:13061:-3:amd:1:2017:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 13061-3:2014+A1:2017
+    style: v3
+- id: iso.consolidated_identifier.4052
+  identifier:
+    _type: pubid:iso:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '23233'
+        year: '2016'
+    identifiers:
+    - _type: pubid:iso:international-standard
+      number: '23233'
+      year: '2016'
+    - _type: pubid:iso:amendment
+      number: '1'
+      year: '2017'
+  representations:
+    human: ISO 23233:2016+AMD1:2017
+    urn: urn:iso:std:iso:23233:amd:1:2017:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 23233:2016+A1:2017
+    style: v3
+- id: iso.consolidated_identifier.4238
+  identifier:
+    _type: pubid:iso:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '24221'
+        year: '2024'
+    identifiers:
+    - _type: pubid:iso:international-standard
+      number: '24221'
+      year: '2024'
+    - _type: pubid:iso:amendment
+      number: '1'
+      year: '2026'
+  representations:
+    human: ISO 24221:2024+AMD1:2026
+    urn: urn:iso:std:iso:24221:amd:1:2026:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 24221:2024+A1:2026
+    style: v3
+- id: iso.consolidated_identifier.4564
+  identifier:
+    _type: pubid:iso:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '30134'
+        part: '2'
+        year: '2016'
+    identifiers:
+    - _type: pubid:iso:international-standard
+      number: '30134'
+      part: '2'
+      year: '2016'
+    - _type: pubid:iso:amendment
+      number: '1'
+      year: '2018'
+  representations:
+    human: ISO 30134-2:2016+AMD1:2018
+    urn: urn:iso:std:iso:30134:-2:amd:1:2018:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 30134-2:2016+A1:2018
+    style: v3
+- id: iso.consolidated_identifier.5007
+  identifier:
+    _type: pubid:iso:consolidated-identifier
+    relations:
+    - type: consolidates
+      targets:
+      - _type: pubid:iso:international-standard
+        number: '4918'
+        year: '2016'
+    identifiers:
+    - _type: pubid:iso:international-standard
+      number: '4918'
+      year: '2016'
+    - _type: pubid:iso:amendment
+      number: '1'
+      year: '2018'
+  representations:
+    human: ISO 4918:2016+AMD1:2018
+    urn: urn:iso:std:iso:4918:amd:1:2018:v1
+  style: v3
+  non_normalized_aliases:
+  - spelling: ISO 4918:2016+A1:2018
+    style: v3
