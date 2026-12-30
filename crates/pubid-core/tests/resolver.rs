@@ -63,7 +63,7 @@ fn every_entry_is_attested_and_renders() {
 /// The table is versioned and carries its editorial notes.
 #[test]
 fn table_is_versioned() {
-    assert_eq!(resolver_version(), "1.1.0");
+    assert_eq!(resolver_version(), "1.2.0");
     let table = resolver_table();
     assert!(!table.notes.is_empty(), "the table carries no notes");
 }
@@ -417,4 +417,289 @@ fn unknown_flavor_name_is_its_own_error() {
         }
         other => panic!("expected UnknownFlavor, got {other:?}"),
     }
+}
+
+/// The ITU pages: recommendation series landings, report publication
+/// pages, resolutions (with the dated revision alternate), handbooks,
+/// radio regulations (dated and undated landings) and the operational
+/// bulletin page. The unattested facets (edition word, series-less
+/// report, annex, supplement) stay `Unmapped`.
+#[test]
+fn itu_pages_follow_the_sector_and_code() {
+    let rec = resolve("ITU-T G.711", Some("itu")).expect("resolves");
+    assert_eq!(rec.url, "https://www.itu.int/rec/T-REC-G.711/en");
+    let subseries = resolve("ITU-T G.722.2", Some("itu")).expect("resolves");
+    assert_eq!(subseries.url, "https://www.itu.int/rec/T-REC-G.722.2/en");
+    let radio = resolve("ITU-R BT.2020", Some("itu")).expect("resolves");
+    assert_eq!(radio.url, "https://www.itu.int/rec/R-REC-BT.2020/en");
+    // A stated date still lands on the series page (the latest edition).
+    let dated = resolve("ITU-T G.711 (11/1988)", Some("itu")).expect("resolves");
+    assert_eq!(dated.url, "https://www.itu.int/rec/T-REC-G.711/en");
+
+    let report = resolve("Report ITU-R BT.2020-1 (2000)", Some("itu")).expect("resolves");
+    assert_eq!(report.url, "https://www.itu.int/pub/R-REP-BT.2020");
+
+    let resolution = resolve("Resolution ITU-R 1-9 (2023)", Some("itu")).expect("resolves");
+    assert_eq!(resolution.url, "https://www.itu.int/pub/R-RES-R.1");
+    assert_eq!(
+        resolution.alternates,
+        vec!["https://www.itu.int/pub/R-RES-R.1-9-2023"]
+    );
+    let undated_resolution = resolve("Resolution ITU-R 1", Some("itu")).expect("resolves");
+    assert_eq!(undated_resolution.url, "https://www.itu.int/pub/R-RES-R.1");
+    assert!(
+        undated_resolution.alternates.is_empty(),
+        "no year, no dated revision alternate"
+    );
+
+    let handbook = resolve("ITU-R 23.HDB", Some("itu")).expect("resolves");
+    assert_eq!(handbook.url, "https://www.itu.int/pub/R-HDB-23");
+
+    let dated_rr = resolve("ITU-R RR (2020)", Some("itu")).expect("resolves");
+    assert_eq!(dated_rr.url, "https://www.itu.int/pub/R-REG-RR-2020");
+    let undated_rr = resolve("ITU-R RR", Some("itu")).expect("resolves");
+    assert_eq!(undated_rr.url, "https://www.itu.int/pub/R-REG-RR");
+
+    let bulletin = resolve("ITU OB No. 1096 - 15.III.2016", Some("itu")).expect("resolves");
+    assert_eq!(bulletin.url, "https://www.itu.int/pub/T-SP-OB.1096");
+}
+
+/// The ITU shapes with no attested page stay `Unmapped`, not a render
+/// failure.
+#[test]
+fn itu_unattested_facets_are_unmapped() {
+    for input in [
+        "ITU-T E.250 bis (12/1972)",
+        "ITU-R 01-201",
+        "Report ITU-R 2205",
+        "ITU-T A.23 Annex A (06/2014)",
+        "ITU-T H Suppl. 1",
+    ] {
+        let error = resolve(input, Some("itu")).expect_err("no attested ITU page");
+        assert!(
+            matches!(error, ResolveError::Unmapped { ref flavor, .. } if flavor == "itu"),
+            "{input}: got {error:?}"
+        );
+    }
+}
+
+/// The NIST DOI rows: `10.6028/NIST.{series}.{number}{part}{edition}{volume}`,
+/// with the year-form `e` edition (the publication date) and the
+/// handbook dash year outside the DOI id.
+#[test]
+fn nist_dois_follow_the_series_number_edition() {
+    let sp = resolve("NIST SP 800-57pt1r4", Some("nist")).expect("resolves");
+    assert_eq!(sp.url, "https://doi.org/10.6028/NIST.SP.800-57pt1r4");
+    assert_eq!(sp.doi.as_deref(), Some("10.6028/NIST.SP.800-57pt1r4"));
+    assert_eq!(
+        sp.doi_url.as_deref(),
+        Some("https://doi.org/10.6028/NIST.SP.800-57pt1r4")
+    );
+    let letter = resolve("NIST SP 800-140Br1", Some("nist")).expect("resolves");
+    assert_eq!(letter.url, "https://doi.org/10.6028/NIST.SP.800-140Br1");
+    let volume = resolve("NIST SP 1000-5v1", Some("nist")).expect("resolves");
+    assert_eq!(volume.url, "https://doi.org/10.6028/NIST.SP.1000-5v1");
+
+    let fips = resolve("NIST FIPS 140-3", Some("nist")).expect("resolves");
+    assert_eq!(fips.url, "https://doi.org/10.6028/NIST.FIPS.140-3");
+    let ir = resolve("NIST IR 8115r1", Some("nist")).expect("resolves");
+    assert_eq!(ir.url, "https://doi.org/10.6028/NIST.IR.8115r1");
+    // The TN year-form edition is the publication date, not a DOI token.
+    let tn = resolve("NIST TN 1297e1993", Some("nist")).expect("resolves");
+    assert_eq!(tn.url, "https://doi.org/10.6028/NIST.TN.1297");
+
+    let ams = resolve("NIST AMS 100-45r1", Some("nist")).expect("resolves");
+    assert_eq!(ams.url, "https://doi.org/10.6028/NIST.AMS.100-45r1");
+    let gcr = resolve("NIST GCR 01-820", Some("nist")).expect("resolves");
+    assert_eq!(gcr.url, "https://doi.org/10.6028/NIST.GCR.01-820");
+    let ncstar = resolve("NIST NCSTAR 1-1Av1", Some("nist")).expect("resolves");
+    assert_eq!(ncstar.url, "https://doi.org/10.6028/NIST.NCSTAR.1-1Av1");
+}
+
+/// The NIST update/draft stages and the historical NBS-published rows
+/// stay `Unmapped`.
+#[test]
+fn nist_unattested_shapes_are_unmapped() {
+    for input in [
+        "NIST IR 8115r1/Upd1-202103",
+        "NBS SP 236e1970",
+        "NIST HB 44e2-1955",
+    ] {
+        let error = resolve(input, Some("nist")).expect_err("no attested NIST DOI");
+        assert!(
+            matches!(error, ResolveError::Unmapped { ref flavor, .. } if flavor == "nist"),
+            "{input}: got {error:?}"
+        );
+    }
+}
+
+/// The IEEE legacy standard deep links: the dotted designation with
+/// underscores plus the year. Amendments, P-prefixed approved drafts
+/// and non-IEEE-published rows stay `Unmapped`.
+#[test]
+fn ieee_legacy_standard_deep_links() {
+    for (input, url) in [
+        (
+            "IEEE Std 802.3-2022",
+            "https://standards.ieee.org/standard/802_3-2022.html",
+        ),
+        (
+            "IEEE Std C95.1-2019",
+            "https://standards.ieee.org/standard/C95_1-2019.html",
+        ),
+        (
+            "IEEE Std 1003.1-1988",
+            "https://standards.ieee.org/standard/1003_1-1988.html",
+        ),
+        (
+            "IEEE Std C37.06.1-2000",
+            "https://standards.ieee.org/standard/C37_06_1-2000.html",
+        ),
+    ] {
+        let resolved = resolve(input, Some("ieee")).expect("resolves");
+        assert_eq!(resolved.url, url, "{input}");
+    }
+    for input in [
+        "IEEE Std 802.11-2012/Amd 1-2015",
+        "IEEE Approved Std P1512.4Rev44, Sep 2006",
+        "ANSI C135.14-1979",
+    ] {
+        let error = resolve(input, Some("ieee")).expect_err("no legacy page");
+        assert!(
+            matches!(error, ResolveError::Unmapped { ref flavor, .. } if flavor == "ieee"),
+            "{input}: got {error:?}"
+        );
+    }
+}
+
+/// The ASTM store product keys per kind, and the kinds without an
+/// attested key staying `Unmapped`.
+#[test]
+fn astm_store_keys_per_kind() {
+    for (input, url) in [
+        (
+            "ASTM A204/A204M-17(2022)",
+            "https://store.astm.org/a0204_a0204m-17r22.html",
+        ),
+        ("ASTM D1234-13", "https://store.astm.org/d1234-13.html"),
+        (
+            "ASTM D519-04 (R2013)",
+            "https://store.astm.org/d0519-04r13.html",
+        ),
+        (
+            "ASTM E2701-13(2020)e1",
+            "https://store.astm.org/e2701-13r20e01.html",
+        ),
+        (
+            "ASTM MNL1-9TH-EB",
+            "https://store.astm.org/mnl1-9th-eb.html",
+        ),
+        (
+            "ASTM MONO12-4TH-EB",
+            "https://store.astm.org/mono12-4th-eb.html",
+        ),
+        ("ASTM DS11-S1-EB", "https://store.astm.org/ds11-s1-eb.html"),
+        ("ASTM DS55S-S1-EB", "https://store.astm.org/ds55s1-eb.html"),
+        (
+            "ASTM RR:A01-1001",
+            "https://store.astm.org/rr-a01-1001.html",
+        ),
+        ("ASTM ADJD2148", "https://store.astm.org/adjd2148.html"),
+        ("TR1-EB", "https://store.astm.org/tr1-eb.html"),
+    ] {
+        let resolved = resolve(input, Some("astm")).expect("resolves");
+        assert_eq!(resolved.url, url, "{input}");
+    }
+    for input in [
+        "ASTM D1234",
+        "ASTM ADJF3504-EA",
+        "ASTM MNLTP15-EB",
+        "ISO/ASTMTR52905-EB",
+        "ASTM 52303-24e1",
+    ] {
+        let error = resolve(input, Some("astm")).expect_err("no attested store key");
+        assert!(
+            matches!(error, ResolveError::Unmapped { ref flavor, .. } if flavor == "astm"),
+            "{input}: got {error:?}"
+        );
+    }
+}
+
+/// The SAE 10.4271 DOI document ids.
+#[test]
+fn sae_dois_follow_the_document_id() {
+    for (input, url) in [
+        ("SAE AMS4121J", "https://doi.org/10.4271/AMS4121J"),
+        (
+            "SAE AMS-QQ-A-250/4B",
+            "https://doi.org/10.4271/AMSQQA250/4B",
+        ),
+        ("SAE J3016_202104", "https://doi.org/10.4271/J3016_202104"),
+        (
+            "SAE J3117/2_202209",
+            "https://doi.org/10.4271/J3117/2_202209",
+        ),
+        ("SAE AS5259/7A_A1", "https://doi.org/10.4271/AS5259/7A"),
+        (
+            "SAE AMS5354G:2018 (R2023)",
+            "https://doi.org/10.4271/AMS5354G",
+        ),
+    ] {
+        let resolved = resolve(input, Some("sae")).expect("resolves");
+        assert_eq!(resolved.url, url, "{input}");
+        assert_eq!(resolved.doi_url.as_deref(), Some(url), "{input}");
+    }
+}
+
+/// The ECMA technical-report landing page and the memento PDF (with
+/// the mementos index as the alternate).
+#[test]
+fn ecma_technical_reports_and_mementos() {
+    let tr = resolve("ECMA TR/100 ed1", Some("ecma")).expect("resolves");
+    assert_eq!(
+        tr.url,
+        "https://www.ecma-international.org/publications-and-standards/technical-reports/ecma-tr-100/"
+    );
+    let memory = resolve("ECMA MEM/1962", Some("ecma")).expect("resolves");
+    assert_eq!(
+        memory.url,
+        "https://ecma-international.org/wp-content/uploads/Ecma-memento-1962-public.pdf"
+    );
+    assert_eq!(
+        memory.alternates,
+        vec!["https://ecma-international.org/publications-and-standards/mementos/"]
+    );
+}
+
+/// The OIML recommendation pages (number-keyed), and the other OIML
+/// series staying `Unmapped`.
+#[test]
+fn oiml_recommendation_pages() {
+    let part = resolve("OIML R 35-1:2007", Some("oiml")).expect("resolves");
+    assert_eq!(
+        part.url,
+        "https://www.oiml.org/en/publications/recommendations/35/"
+    );
+    let plain = resolve("OIML R 106", Some("oiml")).expect("resolves");
+    assert_eq!(
+        plain.url,
+        "https://www.oiml.org/en/publications/recommendations/106/"
+    );
+    let guide = resolve("OIML G 14:2011", Some("oiml")).expect_err("no guide page");
+    assert!(
+        matches!(guide, ResolveError::Unmapped { ref flavor, .. } if flavor == "oiml"),
+        "got {guide:?}"
+    );
+}
+
+/// The OMG specification pages key on the acronym (a slash in the
+/// acronym is a path segment).
+#[test]
+fn omg_specification_pages() {
+    let uml = resolve("OMG UML 2.5.1", Some("omg")).expect("resolves");
+    assert_eq!(uml.url, "https://www.omg.org/spec/UML/");
+    let fibo = resolve("OMG EDMC-FIBO/BE 1.1", Some("omg")).expect("resolves");
+    assert_eq!(fibo.url, "https://www.omg.org/spec/EDMC-FIBO/BE/");
+    let vsipl = resolve("OMG VSIPL++ 1.3", Some("omg")).expect("resolves");
+    assert_eq!(vsipl.url, "https://www.omg.org/spec/VSIPL++/");
 }

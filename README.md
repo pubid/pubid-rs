@@ -98,8 +98,9 @@ embedded by `pubid::resolver`) plus the small render layer that
 turns the canonical hash into the attested URLs (the `{slot}`
 templates and the documented derived slots — the arXiv abs/DOI ids,
 the EU ELI/CELEX pair, the IHO series pages, the UN symbol, the W3C
-dated TR path, the JIS Webdesk id, the ETSI deliver path and the
-IALA product key).
+dated TR path, the JIS Webdesk id, the ETSI deliver path, the IALA
+product key, the ITU code/revision chain, the NIST DOI id, the IEEE
+legacy standard key, the ASTM store product key and the SAE DOI id).
 
 The citation bar: **every entry cites its source** (the publisher's
 own site or a documented deep-link scheme, with the probe receipt and
@@ -112,23 +113,41 @@ pattern that cannot be attested stays out of the table; those flavors
 than to an invented link. An entry may also carry `when`: hash slot
 values the identifier must hold for the entry to match — the ETSI
 kinds share one `_type`, so the kinds that have a deliver directory
-are named there (the ETS kind stays `Unmapped`).
+are named there (the ETS kind stays `Unmapped`). `when_present` and
+`when_absent` name the hash slots (dotted paths allowed) that must be
+present or absent for the entry to match: an identifier shape with no
+attested page (an ITU edition-word or qualifier face, an IEEE draft or
+P-prefix designation, a NIST update or draft stage) stays `Unmapped`
+instead of surfacing a render failure.
 
-Attested today (24 URL entries over 14 flavors): `doi` (doi.org),
-`ietf` (RFC Editor docs/info + the datatracker alternates; the
-RFC/BCP/STD/FYI and Internet-Draft kinds), `w3c` (`/TR/{slug}/`
+Attested today (52 URL entries over 21 flavors, table 1.2.0): `doi`
+(doi.org), `ietf` (RFC Editor docs/info + the datatracker alternates;
+the RFC/BCP/STD/FYI and Internet-Draft kinds), `w3c` (`/TR/{slug}/`
 latest + the dated companion), `eu` (EUR-Lex ELI canonical + the
 CELEX alternate), `arxiv` (abs pages), `xsf` (the XEP pages), `un`
 (docs.un.org symbol resolution), `iana` (the assignments pages),
-`ecma` (the standards landing pages), `iho` (the iho.int series
-pages), `jis` (the JSA Webdesk detail page), `etsi` (the deliver
-directories — the kinds with a deliver tree: EN/TS/TR/EG/ES/ETR/
-I-ETS/GS/GR/GTS/SR/TBR/TCRTR/NET), `iala` (the product pages —
-guideline/recommendation/standard/manual/model-course/annex/
-publication) and `isbn` (WorldCat's ISBN search). DOI mappings are
-attested for `ietf` (10.17487/RFCnnnn, cited on the RFC Editor info
-pages) and `arxiv` (10.48550/arXiv.…, printed on every abs page); the
-IEEE/ISO/IEC DOI patterns land with those flavors' port.
+`ecma` (the standards landing pages, the technical-report pages and
+the memento PDFs), `iho` (the iho.int series pages), `jis` (the JSA
+Webdesk detail page), `etsi` (the deliver directories — the kinds with
+a deliver tree: EN/TS/TR/EG/ES/ETR/I-ETS/GS/GR/GTS/SR/TBR/TCRTR/NET),
+`iala` (the product pages — guideline/recommendation/standard/manual/
+model-course/annex/publication), `isbn` (WorldCat's ISBN search),
+`itu` (the `rec/T-REC-*`/`rec/R-REC-*` recommendation series pages,
+the report publication pages, the Assembly resolutions + the dated
+revision alternate, the handbooks, the radio regulations dated and
+undated landings, and the operational-bulletin page), `nist` (the
+`doi.org/10.6028/NIST.…` rows for the SP, FIPS, IR, TN, generic
+identifier, GCR and NCSTAR series), `ieee` (the legacy
+`standards.ieee.org/standard/{key}.html` published-standard deep
+links), `astm` (the store.astm.org product keys for the standard,
+manual, monograph, data-series, research-report, adjunct and technical
+report kinds), `sae` (the `doi.org/10.4271/…` document DOIs), `oiml`
+(the recommendation pages) and `omg` (the specification pages).
+DOI mappings are attested for `ietf` (10.17487/RFCnnnn, cited on the
+RFC Editor info pages), `arxiv` (10.48550/arXiv.…, printed on every
+abs page), `nist` (10.6028/NIST.…, NIST's own DOI prefix) and `sae`
+(10.4271/…, SAE's own DOI prefix); the ISO/IEC DOI patterns wait for
+an attested publisher-side scheme.
 
 ## Layout
 
