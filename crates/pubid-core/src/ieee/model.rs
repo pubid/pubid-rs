@@ -879,7 +879,13 @@ impl IeeeIdentifier {
             }
             let mut result = parts.join(" ");
             let date_year = self.year.as_deref().or(draft_year);
-            if let Some(date_year) = date_year {
+            if let Some(edition) = joint_edition_face(self) {
+                result.push_str(&joint_edition_suffix(
+                    edition,
+                    date_year,
+                    self.edition_month.as_deref(),
+                ));
+            } else if let Some(date_year) = date_year {
                 match &self.month {
                     None => result.push_str(&format!(":{date_year}")),
                     Some(month)
@@ -950,7 +956,13 @@ impl IeeeIdentifier {
             parts.push(code_str);
         }
         let mut result = parts.join(" ");
-        if let Some(year) = &self.year {
+        if let Some(edition) = joint_edition_face(self) {
+            result.push_str(&joint_edition_suffix(
+                edition,
+                self.year.as_deref(),
+                self.edition_month.as_deref(),
+            ));
+        } else if let Some(year) = &self.year {
             let draft_ends_with_year = self
                 .joint_draft()
                 .is_some_and(|draft| draft.ends_with(&format!("-{year}")));
@@ -1723,6 +1735,38 @@ impl IeeeIdentifier {
         }
         Ok(identifier)
     }
+}
+
+/// The joint-development `/E-N` edition face (the Ruby `edition_face?`):
+/// an edition ordinal (`2` or `2.0`), no month, and no IEEE draft.
+fn joint_edition_face(id: &IeeeIdentifier) -> Option<&str> {
+    static EDITION_FACE: std::sync::LazyLock<regex::Regex> =
+        std::sync::LazyLock::new(|| crate::regex_cache::cached_regex(r"^\d+(?:\.0)?$"));
+    let edition = id.edition.as_deref()?;
+    if !EDITION_FACE.is_match(edition) {
+        return None;
+    }
+    if id.month.is_some() || !id.ieee_draft.as_deref().unwrap_or("").is_empty() {
+        return None;
+    }
+    Some(edition)
+}
+
+/// The `/E-N[-YYYY[-MM]]` suffix of the joint edition face (the Ruby
+/// `edition_suffix`: the trailing `.0` drops from the printed ordinal).
+fn joint_edition_suffix(
+    edition: &str,
+    date_year: Option<&str>,
+    edition_month: Option<&str>,
+) -> String {
+    let mut suffix = format!("/E-{}", edition.strip_suffix(".0").unwrap_or(edition));
+    if let Some(year) = date_year {
+        suffix.push_str(&format!("-{year}"));
+        if let Some(month) = edition_month {
+            suffix.push_str(&format!("-{month}"));
+        }
+    }
+    suffix
 }
 
 /// The shared renderer core (`renderIeeeBase`).
