@@ -1698,10 +1698,34 @@
     human: IEEE Std C37.111-2013 (IEC 60255-24:2013-04 ED2.0)
     urn: urn:ieee:ieee:C37.111:2013
   style: v3
+- id: ieee.adopted_standard.7961
+  identifier:
+    _type: pubid:ieee:adopted-standard
+    redline: true
+    ieee_identifier:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2013'
+      prefix: C
+      parts:
+      - '111'
+      separator: "."
+      stage: Std
+    adopted_identifiers:
+    - _type: pubid:iec:international-standard
+      edition: '2.0'
+      number: '60255'
+      part: '24'
+      year: '2013'
+      month: '04'
+  representations:
+    human: IEEE Std C37.111-2013 (IEC 60255-24:2013-04 ED2.0) - Redline
+    urn: urn:ieee:ieee:C37.111:2013:redline
+  style: v3
   non_normalized_aliases:
   - spelling: IEEE Std C37.111-2013 (IEC 60255-24 Edition 2.0 2013-04) - Redline
     style: v3
-- id: ieee.adopted_standard.8861
+- id: ieee.adopted_standard.8862
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1723,7 +1747,7 @@
   non_normalized_aliases:
   - spelling: IEEE Unapproved Draft Std P1635/ASHRAE 21_D4, Jan 2010
     style: v3
-- id: ieee.adopted_standard.9234
+- id: ieee.adopted_standard.9235
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1747,7 +1771,7 @@
   non_normalized_aliases:
   - spelling: IEEE Unapproved Draft Std PC37.082_IEC62271-113/D2, Jan 2010
     style: v3
-- id: ieee.adopted_standard.9715
+- id: ieee.adopted_standard.9716
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1769,7 +1793,7 @@
   non_normalized_aliases:
   - spelling: NACE SP0215-2015/IEEE Std 1839-2014
     style: v3
-- id: ieee.adopted_standard.9716
+- id: ieee.adopted_standard.9717
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1791,7 +1815,7 @@
   non_normalized_aliases:
   - spelling: NACE SP0315-2015/IEEE Std 1835-2014
     style: v3
-- id: ieee.adopted_standard.9717
+- id: ieee.adopted_standard.9718
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
