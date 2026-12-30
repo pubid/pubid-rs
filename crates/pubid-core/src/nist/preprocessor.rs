@@ -169,7 +169,7 @@ fn apply_update_codes(input: &str) -> String {
             }
             // `(?=\s|\d)` — only before whitespace or a digit.
             UpdateCode::CommaBeforeLongPrefix => gsub_guarded(
-                &code,
+                code,
                 &COMMA_PREFIX,
                 |captures| format!(" {}", &captures[1]),
                 |text, matched| {
@@ -181,7 +181,7 @@ fn apply_update_codes(input: &str) -> String {
             ),
             // `(?=\d+)` — only before a digit.
             UpdateCode::CrplBandSpace => gsub_guarded(
-                &code,
+                code,
                 &CRPL_BAND,
                 |_| "NBS CRPL-F-B ".to_string(),
                 |text, matched| {
@@ -194,7 +194,7 @@ fn apply_update_codes(input: &str) -> String {
             // `(?<=\d)(pt)(?!\d)` — the digit is kept, and a trailing
             // digit keeps the part notation.
             UpdateCode::PtAfterDigit => gsub_guarded(
-                &code,
+                code,
                 &PT_AFTER_DIGIT,
                 |captures| format!("{}(por)", &captures[1]),
                 |text, matched| {
@@ -206,7 +206,7 @@ fn apply_update_codes(input: &str) -> String {
             ),
             UpdateCode::Pattern(pattern, replacement) => {
                 let regex = re(pattern);
-                gsub(&code, regex, replacement)
+                gsub(code, regex, replacement)
             }
         };
     }
@@ -251,17 +251,25 @@ fn expand(replacement: &str, captures: &Captures) -> String {
 
 /// A `gsub` whose matches must also satisfy `guard`, which sees the whole
 /// input and the match (the reference's lookarounds).
+///
+/// The input is threaded by value: a stage whose pattern does not match
+/// hands the string back untouched instead of allocating a copy. The
+/// preprocessor runs ~140 stages per row, so the unconditional copy was
+/// the per-parse allocation floor of the nist lane.
 fn gsub_guarded(
-    input: &str,
+    input: String,
     pattern: &Regex,
     replacement: impl Fn(&Captures) -> String,
     guard: impl Fn(&str, &Match) -> bool,
 ) -> String {
+    if !pattern.is_match(&input) {
+        return input;
+    }
     let mut out = String::with_capacity(input.len());
     let mut cursor = 0usize;
-    for captures in pattern.captures_iter(input) {
+    for captures in pattern.captures_iter(&input) {
         let matched = captures.get(0).expect("group 0");
-        if !guard(input, &matched) {
+        if !guard(&input, &matched) {
             continue;
         }
         out.push_str(&input[cursor..matched.start()]);
@@ -273,7 +281,7 @@ fn gsub_guarded(
 }
 
 /// A plain `gsub` (no assertion).
-fn gsub(input: &str, pattern: &Regex, replacement: &str) -> String {
+fn gsub(input: String, pattern: &Regex, replacement: &str) -> String {
     gsub_guarded(
         input,
         pattern,
@@ -283,13 +291,16 @@ fn gsub(input: &str, pattern: &Regex, replacement: &str) -> String {
 }
 
 /// A `gsub` with a callback (no assertion).
-fn gsub_cb(input: &str, pattern: &Regex, replacement: impl Fn(&Captures) -> String) -> String {
+fn gsub_cb(input: String, pattern: &Regex, replacement: impl Fn(&Captures) -> String) -> String {
     gsub_guarded(input, pattern, replacement, |_, _| true)
 }
 
 /// `String#sub`: the first occurrence only.
-fn sub_cb(input: &str, pattern: &Regex, replacement: impl Fn(&Captures) -> String) -> String {
-    match pattern.captures(input) {
+fn sub_cb(input: String, pattern: &Regex, replacement: impl Fn(&Captures) -> String) -> String {
+    if !pattern.is_match(&input) {
+        return input;
+    }
+    match pattern.captures(&input) {
         Some(captures) => {
             let matched = captures.get(0).expect("group 0");
             let mut out = String::with_capacity(input.len());
@@ -298,7 +309,7 @@ fn sub_cb(input: &str, pattern: &Regex, replacement: impl Fn(&Captures) -> Strin
             out.push_str(&input[matched.end()..]);
             out
         }
-        None => input.to_string(),
+        None => input,
     }
 }
 
@@ -423,31 +434,31 @@ pub fn preprocess(input: &str) -> Preprocessed {
     }
 
     // normalize_spurious_u_suffix!
-    cleaned = gsub(&cleaned, &SPURIOUS_U, "$1$2");
+    cleaned = gsub(cleaned, &SPURIOUS_U, "$1$2");
 
     // normalize_publisher_and_series!
-    cleaned = sub_cb(&cleaned, &NBS_HEAD, |_| "NBS".to_string());
-    cleaned = sub_cb(&cleaned, &NIST_HEAD, |_| "NIST".to_string());
-    cleaned = gsub(&cleaned, &PUBLISHER_SERIES_GLUED, "$1 $2");
-    cleaned = sub_cb(&cleaned, &LOWERCASE_SERIES_WORD, |captures| {
+    cleaned = sub_cb(cleaned, &NBS_HEAD, |_| "NBS".to_string());
+    cleaned = sub_cb(cleaned, &NIST_HEAD, |_| "NIST".to_string());
+    cleaned = gsub(cleaned, &PUBLISHER_SERIES_GLUED, "$1 $2");
+    cleaned = sub_cb(cleaned, &LOWERCASE_SERIES_WORD, |captures| {
         captures[0].to_uppercase()
     });
     // `\bLC\b(?!IRC)` — the lone `LC` only when `IRC` does not follow.
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &LONE_LC,
         |_| "LCIRC".to_string(),
         |text, matched| !text[matched.end()..].starts_with("IRC"),
     );
 
     // normalize_fips_pub_alias!
-    cleaned = sub_cb(&cleaned, re(r"(?i)^(?:NIST )?FIPS PUB\b"), |_| {
+    cleaned = sub_cb(cleaned, re(r"(?i)^(?:NIST )?FIPS PUB\b"), |_| {
         "NIST FIPS".to_string()
     });
 
     // normalize_lcirc_supplement_contexts!
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &LCIRC_SUPPLEMENT_HEAD,
         |_| "NBS.LCIRC".to_string(),
         |text, matched| {
@@ -455,22 +466,22 @@ pub fn preprocess(input: &str) -> Preprocessed {
             re(r"\b(?:supp?|sup\+|r\d+/)\d").is_match(tail)
         },
     );
-    cleaned = gsub(&cleaned, &LCIRC_MR_SLASH_YEAR, "NBS LCIRC $1");
-    cleaned = gsub(&cleaned, &LCIRC_MR_REVISION, "NBS LCIRC $1");
+    cleaned = gsub(cleaned, &LCIRC_MR_SLASH_YEAR, "NBS LCIRC $1");
+    cleaned = gsub(cleaned, &LCIRC_MR_REVISION, "NBS LCIRC $1");
 
     // normalize_revision_spacing!
-    cleaned = gsub(&cleaned, &ROMAN_REVISION_SPACING, "$1.$2");
+    cleaned = gsub(cleaned, &ROMAN_REVISION_SPACING, "$1.$2");
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &REV_YEAR,
         |captures| format!("{} {}", &captures[1], &captures[2]),
         // `(?<!e)` — the digit the revision follows is not an edition's `e`.
         |text, matched| matched.start() == 0 || text.as_bytes()[matched.start() - 1] != b'e',
     );
-    cleaned = gsub(&cleaned, &DOTTED_EDITION_DATE, "${1}rev$2");
+    cleaned = gsub(cleaned, &DOTTED_EDITION_DATE, "${1}rev$2");
     // normalize_ir_slash_year_to_update!
     if re(r"\bIR\b").is_match(&cleaned) && !cleaned.contains("CIRC") {
-        cleaned = gsub_cb(&cleaned, &IR_SLASH_YEAR, |captures| {
+        cleaned = gsub_cb(cleaned, &IR_SLASH_YEAR, |captures| {
             let year = &captures[3];
             let yyyy = if year.len() == 2 {
                 format!("19{year}")
@@ -482,17 +493,17 @@ pub fn preprocess(input: &str) -> Preprocessed {
         });
     }
     if !cleaned.contains("LCIRC") && !cleaned.contains("CIRC") {
-        cleaned = gsub(&cleaned, &SLASH_YEAR, "$1 $2");
+        cleaned = gsub(cleaned, &SLASH_YEAR, "$1 $2");
     }
-    cleaned = gsub(&cleaned, &BARE_YEAR_REVISION, " $1");
-    cleaned = gsub(&cleaned, &MONTH_YEAR_REVISION, "$1 $2");
+    cleaned = gsub(cleaned, &BARE_YEAR_REVISION, " $1");
+    cleaned = gsub(cleaned, &MONTH_YEAR_REVISION, "$1 $2");
 
     // normalize_letter_suffix_casing!
-    cleaned = gsub_cb(&cleaned, &DASH_TRAILING_LETTER, |captures| {
+    cleaned = gsub_cb(cleaned, &DASH_TRAILING_LETTER, |captures| {
         format!("{}-{}", &captures[1], captures[2].to_uppercase())
     });
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &DASH_LETTER_TAIL,
         |captures| format!("{}-{}", &captures[1], captures[2].to_uppercase()),
         |text, matched| {
@@ -502,16 +513,16 @@ pub fn preprocess(input: &str) -> Preprocessed {
                 .is_some_and(|next| next == '-' || next == '.' || next.is_whitespace())
         },
     );
-    cleaned = gsub_cb(&cleaned, &TRAILING_LETTER, |captures| {
+    cleaned = gsub_cb(cleaned, &TRAILING_LETTER, |captures| {
         format!("{}{}", &captures[1], captures[2].to_uppercase())
     });
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &TRAILING_LETTER_TAIL,
         |captures| format!("{}{}", &captures[1], captures[2].to_uppercase()),
         |text, matched| re(r"^\s*[-.\s]\s*[aA]dd").is_match(&text[matched.end()..]),
     );
-    cleaned = gsub_cb(&cleaned, &REVISION_LETTER, |captures| {
+    cleaned = gsub_cb(cleaned, &REVISION_LETTER, |captures| {
         format!(
             "{}{}{}{}",
             &captures[1],
@@ -520,7 +531,7 @@ pub fn preprocess(input: &str) -> Preprocessed {
             captures[4].to_uppercase()
         )
     });
-    cleaned = gsub_cb(&cleaned, &LETTER_BEFORE_REVISION, |captures| {
+    cleaned = gsub_cb(cleaned, &LETTER_BEFORE_REVISION, |captures| {
         format!(
             "{}{}{}",
             &captures[1],
@@ -529,7 +540,7 @@ pub fn preprocess(input: &str) -> Preprocessed {
         )
     });
     if !cleaned.contains("NCSTAR") {
-        cleaned = gsub_cb(&cleaned, &LETTER_BEFORE_VOLUME, |captures| {
+        cleaned = gsub_cb(cleaned, &LETTER_BEFORE_VOLUME, |captures| {
             format!(
                 "{}{}{}",
                 &captures[1],
@@ -540,14 +551,14 @@ pub fn preprocess(input: &str) -> Preprocessed {
     }
 
     // normalize_draft_and_volume!
-    cleaned = gsub(&cleaned, &DATED_VOLUME, "$1 v$2");
-    cleaned = gsub(&cleaned, &DASHED_DRAFT, "$1 -draft $2");
-    cleaned = gsub(&cleaned, &GLUED_DRAFT, "$1 -draft $2");
-    cleaned = gsub(&cleaned, &SUPREV_TYPO, "${1}supprev");
-    cleaned = gsub(&cleaned, &LETTER_REVISION_DRAFT, "$1$2 $3$4");
+    cleaned = gsub(cleaned, &DATED_VOLUME, "$1 v$2");
+    cleaned = gsub(cleaned, &DASHED_DRAFT, "$1 -draft $2");
+    cleaned = gsub(cleaned, &GLUED_DRAFT, "$1 -draft $2");
+    cleaned = gsub(cleaned, &SUPREV_TYPO, "${1}supprev");
+    cleaned = gsub(cleaned, &LETTER_REVISION_DRAFT, "$1$2 $3$4");
 
     // convert_roman_volumes!
-    cleaned = gsub_cb(&cleaned, &ROMAN_VOLUME, |captures| {
+    cleaned = gsub_cb(cleaned, &ROMAN_VOLUME, |captures| {
         format!(
             "{} v{} ver{}",
             &captures[1],
@@ -557,20 +568,20 @@ pub fn preprocess(input: &str) -> Preprocessed {
     });
 
     // normalize_supplement_and_part!
-    cleaned = gsub(&cleaned, &SUPP_SLASH_YEAR, "$1 $2");
-    cleaned = gsub(&cleaned, &PT_REVISION, "$1 pt$2 $3");
+    cleaned = gsub(cleaned, &SUPP_SLASH_YEAR, "$1 $2");
+    cleaned = gsub(cleaned, &PT_REVISION, "$1 pt$2 $3");
 
     // normalize_version_notation!
-    cleaned = gsub(&cleaned, &GLUED_VER, "$1 ver $2");
-    cleaned = gsub(&cleaned, &VER_EDITION, "ver$1 e$2");
-    cleaned = gsub(&cleaned, &VER_VOLUME, "ver$1 v$2");
-    cleaned = gsub(&cleaned, &DOTTED_VOLUME, "$1 $2");
-    cleaned = gsub(&cleaned, &DOTTED_VOLUME, "$1 $2");
-    cleaned = gsub(&cleaned, &VOLUME_MINOR, "$1 $2.$3");
-    cleaned = gsub(&cleaned, &VOLUME_MINOR_MINOR, "$1 $2.$3.$4");
-    cleaned = gsub(&cleaned, &VOLUME_LETTER_DASH, "$1 $2");
-    cleaned = gsub(&cleaned, &VOLUME_UPPER, "$1 $2");
-    cleaned = gsub_cb(&cleaned, &VOLUME_CASE, |captures| {
+    cleaned = gsub(cleaned, &GLUED_VER, "$1 ver $2");
+    cleaned = gsub(cleaned, &VER_EDITION, "ver$1 e$2");
+    cleaned = gsub(cleaned, &VER_VOLUME, "ver$1 v$2");
+    cleaned = gsub(cleaned, &DOTTED_VOLUME, "$1 $2");
+    cleaned = gsub(cleaned, &DOTTED_VOLUME, "$1 $2");
+    cleaned = gsub(cleaned, &VOLUME_MINOR, "$1 $2.$3");
+    cleaned = gsub(cleaned, &VOLUME_MINOR_MINOR, "$1 $2.$3.$4");
+    cleaned = gsub(cleaned, &VOLUME_LETTER_DASH, "$1 $2");
+    cleaned = gsub(cleaned, &VOLUME_UPPER, "$1 $2");
+    cleaned = gsub_cb(cleaned, &VOLUME_CASE, |captures| {
         format!(
             "{}{}-{}",
             &captures[1],
@@ -580,12 +591,12 @@ pub fn preprocess(input: &str) -> Preprocessed {
     });
 
     // normalize_edition_year_suffix!
-    cleaned = gsub(&cleaned, &EDITION_YEAR_DOTTED, "e$1.$2");
-    cleaned = gsub(&cleaned, &EDITION_YEAR, "e$1");
+    cleaned = gsub(cleaned, &EDITION_YEAR_DOTTED, "e$1.$2");
+    cleaned = gsub(cleaned, &EDITION_YEAR, "e$1");
 
     // normalize_glued_dotted_edition!
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &GLUED_DOTTED_EDITION,
         |captures| format!("{} e{}", &captures[1], &captures[2]),
         |text, matched| {
@@ -598,7 +609,7 @@ pub fn preprocess(input: &str) -> Preprocessed {
 
     // normalize_revision_with_letter!
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &REVISION_WITH_LETTER,
         |captures| {
             format!(
@@ -616,7 +627,7 @@ pub fn preprocess(input: &str) -> Preprocessed {
         },
     );
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &REVISION_BEFORE_MARKER,
         |captures| format!("{} {}", &captures[1], &captures[2]),
         |text, matched| {
@@ -638,36 +649,36 @@ pub fn preprocess(input: &str) -> Preprocessed {
 
     // normalize_version_dotted_spaces!
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &VERSION_DOTTED_PAIR,
         |captures| format!("{}.{}.{}", &captures[1], &captures[2], &captures[3]),
         |text, matched| !draft_stage_follows(&text[matched.end()..]),
     );
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &VERSION_DOTTED_SINGLE,
         |captures| format!("{}.{}", &captures[1], &captures[2]),
         |text, matched| !draft_stage_follows(&text[matched.end()..]),
     );
 
     // normalize_update_markers!
-    cleaned = gsub(&cleaned, &DASH_UPDATE, "$1 -upd$2");
-    cleaned = gsub(&cleaned, &SLASH_UPDATE, "$1 /upd$2");
-    cleaned = gsub(&cleaned, &LOWER_DASH_UPDATE, "$1 -upd");
-    cleaned = gsub(&cleaned, &LOWER_SLASH_UPDATE, "$1 /upd");
-    cleaned = gsub(&cleaned, &UPPER_DASH_UPDATE, "$1 -upd$2");
-    cleaned = gsub(&cleaned, &UPPER_SLASH_UPDATE, "$1 /upd$2");
+    cleaned = gsub(cleaned, &DASH_UPDATE, "$1 -upd$2");
+    cleaned = gsub(cleaned, &SLASH_UPDATE, "$1 /upd$2");
+    cleaned = gsub(cleaned, &LOWER_DASH_UPDATE, "$1 -upd");
+    cleaned = gsub(cleaned, &LOWER_SLASH_UPDATE, "$1 /upd");
+    cleaned = gsub(cleaned, &UPPER_DASH_UPDATE, "$1 -upd$2");
+    cleaned = gsub(cleaned, &UPPER_SLASH_UPDATE, "$1 /upd$2");
 
     // normalize_supplement_variants!
-    cleaned = gsub(&cleaned, &SUP_DIGIT, "$1 $2");
-    cleaned = gsub(&cleaned, &SUP_P_PLUS, "$1 $2$3");
-    cleaned = gsub(&cleaned, &SUP_LITERAL_PLUS, "$1 $2$3");
-    cleaned = gsub(&cleaned, &SUP_DIGITS, "$1 $2");
-    cleaned = gsub(&cleaned, &SUP_DIGITS, "$1 $2");
-    cleaned = gsub(&cleaned, &UPPER_SUP, "${1}supp");
-    cleaned = gsub(&cleaned, &SUP_SLASH_YEAR, "${1}supp$2");
+    cleaned = gsub(cleaned, &SUP_DIGIT, "$1 $2");
+    cleaned = gsub(cleaned, &SUP_P_PLUS, "$1 $2$3");
+    cleaned = gsub(cleaned, &SUP_LITERAL_PLUS, "$1 $2$3");
+    cleaned = gsub(cleaned, &SUP_DIGITS, "$1 $2");
+    cleaned = gsub(cleaned, &SUP_DIGITS, "$1 $2");
+    cleaned = gsub(cleaned, &UPPER_SUP, "${1}supp");
+    cleaned = gsub(cleaned, &SUP_SLASH_YEAR, "${1}supp$2");
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &SUPP_DASH_YEAR,
         |captures| format!("{}supp{}", &captures[1], &captures[3]),
         |text, matched| {
@@ -679,21 +690,21 @@ pub fn preprocess(input: &str) -> Preprocessed {
     );
 
     // normalize_revision_language!
-    cleaned = gsub(&cleaned, &LETTER_REVISION_BARE, "$1 r");
-    cleaned = gsub(&cleaned, &TRAILING_R, "${1}r1");
-    cleaned = gsub(&cleaned, &REVISION_LANGUAGE, "$1 $2");
+    cleaned = gsub(cleaned, &LETTER_REVISION_BARE, "$1 r");
+    cleaned = gsub(cleaned, &TRAILING_R, "${1}r1");
+    cleaned = gsub(cleaned, &REVISION_LANGUAGE, "$1 $2");
 
     // normalize_mr_translation_codes!
-    cleaned = sub_cb(&cleaned, &MR_TRANSLATION, |captures| {
+    cleaned = sub_cb(cleaned, &MR_TRANSLATION, |captures| {
         format!("{} {}", &captures[1], &captures[2])
     });
-    cleaned = sub_cb(&cleaned, &SPACED_TRANSLATION_TAIL, |captures| {
+    cleaned = sub_cb(cleaned, &SPACED_TRANSLATION_TAIL, |captures| {
         format!("{} {}", &captures[1], &captures[2])
     });
 
     // convert_dashyear_to_edition!
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &DASH_YEAR,
         |captures| {
             let year: u32 = captures[2].parse().unwrap_or(0);
@@ -728,13 +739,13 @@ pub fn preprocess(input: &str) -> Preprocessed {
 
     // revert_dashyear_for_series!
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &HANDBOOK_EDITION,
         |captures| format!("{}{}-{}", &captures[1], &captures[2], &captures[3]),
         ends_stage,
     );
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &OWMWP_DATE,
         |captures| {
             format!(
@@ -745,7 +756,7 @@ pub fn preprocess(input: &str) -> Preprocessed {
         ends_stage,
     );
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &REPORT_YEAR_RANGE,
         |captures| {
             let first: u32 = captures[3].parse().unwrap_or(0);
@@ -763,7 +774,7 @@ pub fn preprocess(input: &str) -> Preprocessed {
     );
     if cleaned.contains("CIRC") {
         cleaned = gsub_guarded(
-            &cleaned,
+            cleaned,
             &CIRC_SUPPLEMENT_RANGE,
             |captures| {
                 format!(
@@ -776,22 +787,22 @@ pub fn preprocess(input: &str) -> Preprocessed {
     }
 
     // normalize_version_verbose!
-    cleaned = gsub(&cleaned, &DASH_VERBOSE_VERSION, ".ver$1");
-    cleaned = gsub(&cleaned, &VERBOSE_VERSION, "ver$1");
-    cleaned = gsub(&cleaned, &BARE_VERSION, "ver$1");
+    cleaned = gsub(cleaned, &DASH_VERBOSE_VERSION, ".ver$1");
+    cleaned = gsub(cleaned, &VERBOSE_VERSION, "ver$1");
+    cleaned = gsub(cleaned, &BARE_VERSION, "ver$1");
 
     // normalize_part_notation!
-    cleaned = gsub(&cleaned, &UPPER_P_PART, "$1 p$2");
+    cleaned = gsub(cleaned, &UPPER_P_PART, "$1 p$2");
     // `(\d+)` eats every digit it can, so the reference's `(?!\d{4}\b)` can
     // never fire — the bare pattern is equivalent.
-    cleaned = gsub(&cleaned, &LONE_PART_LETTER, "pt$2");
-    cleaned = gsub(&cleaned, &GLUED_PART, "$1 $2");
+    cleaned = gsub(cleaned, &LONE_PART_LETTER, "pt$2");
+    cleaned = gsub(cleaned, &GLUED_PART, "$1 $2");
 
     // normalize_series_specific_spacing!
-    cleaned = gsub(&cleaned, &CRPL_BAND_SPACE, "$1 $2");
-    cleaned = gsub(&cleaned, &CRPL_BAND_SPACE_BARE, "$1 $2");
+    cleaned = gsub(cleaned, &CRPL_BAND_SPACE, "$1 $2");
+    cleaned = gsub(cleaned, &CRPL_BAND_SPACE_BARE, "$1 $2");
     cleaned = gsub_guarded(
-        &cleaned,
+        cleaned,
         &COMPOUND_VOLUME,
         |captures| format!("{} {}", &captures[1], &captures[2]),
         |text, matched| {
@@ -803,24 +814,24 @@ pub fn preprocess(input: &str) -> Preprocessed {
     );
 
     // normalize_verbose_keywords!
-    cleaned = gsub(&cleaned, &SUPPL_KEYWORD, "${1}Suppl");
-    cleaned = gsub(&cleaned, &VERSION_KEYWORD, " ver $1");
-    cleaned = gsub(&cleaned, &REVISION_KEYWORD, " r");
-    cleaned = gsub(&cleaned, &PART_KEYWORD, "pt$1");
-    cleaned = gsub_cb(&cleaned, &ADD_KEYWORD, |captures| {
+    cleaned = gsub(cleaned, &SUPPL_KEYWORD, "${1}Suppl");
+    cleaned = gsub(cleaned, &VERSION_KEYWORD, " ver $1");
+    cleaned = gsub(cleaned, &REVISION_KEYWORD, " r");
+    cleaned = gsub(cleaned, &PART_KEYWORD, "pt$1");
+    cleaned = gsub_cb(cleaned, &ADD_KEYWORD, |captures| {
         format!("{} Add.", captures[1].to_uppercase())
     });
-    cleaned = gsub(&cleaned, &REV_KEYWORD, "${1}r$2");
-    cleaned = gsub(&cleaned, &REPORT_SEMICOLON, "RPT ");
-    cleaned = gsub(&cleaned, &REPORT_WORD, "RPT");
+    cleaned = gsub(cleaned, &REV_KEYWORD, "${1}r$2");
+    cleaned = gsub(cleaned, &REPORT_SEMICOLON, "RPT ");
+    cleaned = gsub(cleaned, &REPORT_WORD, "RPT");
 
     // normalize_legacy_corpus_spellings!
-    cleaned = gsub(&cleaned, &DOT_DOT, ".");
-    cleaned = gsub(&cleaned, &TRAILING_ADD_DOT, ".add");
+    cleaned = gsub(cleaned, &DOT_DOT, ".");
+    cleaned = gsub(cleaned, &TRAILING_ADD_DOT, ".add");
     if mr {
-        cleaned = gsub(&cleaned, &MR_GLUED_EDITION, "$1.e$2");
+        cleaned = gsub(cleaned, &MR_GLUED_EDITION, "$1.e$2");
     }
-    cleaned = gsub(&cleaned, &TRAILING_UPD, "-upd1");
+    cleaned = gsub(cleaned, &TRAILING_UPD, "-upd1");
 
     Preprocessed { cleaned, mr }
 }
