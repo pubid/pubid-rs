@@ -1,5 +1,5 @@
 ---
-- id: ieee.interpretation_identifier.4762
+- id: ieee.interpretation_identifier.5124
   identifier:
     _type: pubid:ieee:interpretation-identifier
     year: '1992'
@@ -18,7 +18,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 1003.1-1988/INT, 1992 Edition
     style: v3
-- id: ieee.interpretation_identifier.4779
+- id: ieee.interpretation_identifier.5141
   identifier:
     _type: pubid:ieee:interpretation-identifier
     year: '1994'
@@ -39,7 +39,7 @@
     style: v3
   - spelling: IEEE Std 1003.2-1992/INT, March 1994 Edition
     style: v3
-- id: ieee.interpretation_identifier.4785
+- id: ieee.interpretation_identifier.5147
   identifier:
     _type: pubid:ieee:interpretation-identifier
     year: '1994'
@@ -58,7 +58,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 1003.5-1992/INT Mar 1994
     style: v3
-- id: ieee.interpretation_identifier.4946
+- id: ieee.interpretation_identifier.5308
   identifier:
     _type: pubid:ieee:interpretation-identifier
     year: '1991'

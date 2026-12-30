@@ -1,5 +1,5 @@
 ---
-- id: itu.annex_of_recommendation.2119
+- id: itu.annex_of_recommendation.2619
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: A
@@ -14,7 +14,7 @@
     human: ITU-T A.23 Annex A (06/2014)
     urn: urn:itu:t:A.23:annex:a:06/2014
   style: v3
-- id: itu.annex_of_recommendation.2293
+- id: itu.annex_of_recommendation.2793
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: A
@@ -29,7 +29,7 @@
     human: ITU-T G.711 Annex A (09/1999)
     urn: urn:itu:t:G.711:annex:a:09/1999
   style: v3
-- id: itu.annex_of_recommendation.2296
+- id: itu.annex_of_recommendation.2796
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: A
@@ -45,7 +45,7 @@
     human: ITU-T G.722 (1988) Annex A (03/1993)
     urn: urn:itu:t:G.722:1988:annex:a:03/1993
   style: v3
-- id: itu.annex_of_recommendation.2302
+- id: itu.annex_of_recommendation.2802
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: B
@@ -61,7 +61,7 @@
     human: ITU-T G.722.2 Annex B (07/2003)
     urn: urn:itu:t:G.722.2:annex:b:07/2003
   style: v3
-- id: itu.annex_of_recommendation.2313
+- id: itu.annex_of_recommendation.2813
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: C+
@@ -76,7 +76,7 @@
     human: ITU-T G.729 Annex C+ (02/2000)
     urn: urn:itu:t:G.729:annex:c+:02/2000
   style: v3
-- id: itu.annex_of_recommendation.2336
+- id: itu.annex_of_recommendation.2836
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: M2
@@ -91,7 +91,7 @@
     human: ITU-T H.323 Annex M2 (03/2004)
     urn: urn:itu:t:H.323:annex:m2:03/2004
   style: v3
-- id: itu.annex_of_recommendation.2348
+- id: itu.annex_of_recommendation.2848
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: B
@@ -106,7 +106,7 @@
     human: ITU-T J.112 Annex B (03/2004)
     urn: urn:itu:t:J.112:annex:b:03/2004
   style: v3
-- id: itu.annex_of_recommendation.2421
+- id: itu.annex_of_recommendation.2921
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: A
@@ -122,7 +122,7 @@
     human: ITU-T Q.1238.1 Annex A (06/2000)
     urn: urn:itu:t:Q.1238.1:annex:a:06/2000
   style: v3
-- id: itu.annex_of_recommendation.2535
+- id: itu.annex_of_recommendation.3035
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: A
@@ -139,7 +139,7 @@
     human: ITU-T V.25 ter Annex A (08/1996)
     urn: urn:itu:t:V.25ter:annex:a:08/1996
   style: v3
-- id: itu.annex_of_recommendation.2670
+- id: itu.annex_of_recommendation.3170
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: E
@@ -155,7 +155,7 @@
     human: ITU-T X.692 (2002) Annex E (03/2002)
     urn: urn:itu:t:X.692:2002:annex:e:03/2002
   style: v3
-- id: itu.annex_of_recommendation.2733
+- id: itu.annex_of_recommendation.3233
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: F1
@@ -170,7 +170,7 @@
     human: ITU-T Z.100 Annex F1 (11/2000)
     urn: urn:itu:t:Z.100:annex:f1:11/2000
   style: v3
-- id: itu.annex_of_recommendation.2734
+- id: itu.annex_of_recommendation.3234
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: F2
@@ -185,7 +185,7 @@
     human: ITU-T Z.100 Annex F2 (11/2000)
     urn: urn:itu:t:Z.100:annex:f2:11/2000
   style: v3
-- id: itu.annex_of_recommendation.2735
+- id: itu.annex_of_recommendation.3235
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: F3
@@ -200,7 +200,7 @@
     human: ITU-T Z.100 Annex F3 (10/2019)
     urn: urn:itu:t:Z.100:annex:f3:10/2019
   style: v3
-- id: itu.annex_of_recommendation.2741
+- id: itu.annex_of_recommendation.3241
   identifier:
     _type: pubid:itu:annex-of-recommendation
     number: A

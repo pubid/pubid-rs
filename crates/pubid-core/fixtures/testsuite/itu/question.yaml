@@ -1,5 +1,613 @@
 ---
-- id: itu.question.0023
+- id: itu.question.0024
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '1'
+    parts:
+    - '4'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 1-4/5:'
+    urn: urn:itu:r:1-4
+  style: v3
+- id: itu.question.0025
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '1'
+    parts:
+    - '5'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 1-5/5:'
+    urn: urn:itu:r:1-5
+  style: v3
+- id: itu.question.0026
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '1'
+    parts:
+    - '6'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 1-6/5:'
+    urn: urn:itu:r:1-6
+  style: v3
+- id: itu.question.0027
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 1/6:'
+    urn: urn:itu:r:1
+  style: v3
+- id: itu.question.0028
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '10'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 10/6:'
+    urn: urn:itu:r:10
+  style: v3
+- id: itu.question.0029
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '100'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 100/6:'
+    urn: urn:itu:r:100
+  style: v3
+- id: itu.question.0030
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '101'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 101-2/7:'
+    urn: urn:itu:r:101-2
+  style: v3
+- id: itu.question.0031
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '101'
+    parts:
+    - '4'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 101-4/5:'
+    urn: urn:itu:r:101-4
+  style: v3
+- id: itu.question.0032
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '101'
+    parts:
+    - '5'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 101-5/5:'
+    urn: urn:itu:r:101-5
+  style: v3
+- id: itu.question.0033
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '101'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 101/6:'
+    urn: urn:itu:r:101
+  style: v3
+- id: itu.question.0034
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '102'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 102-1/6:'
+    urn: urn:itu:r:102-1
+  style: v3
+- id: itu.question.0035
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '102'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 102-2/6:'
+    urn: urn:itu:r:102-2
+  style: v3
+- id: itu.question.0036
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '102'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 102-2/7:'
+    urn: urn:itu:r:102-2
+  style: v3
+- id: itu.question.0037
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '102'
+    parts:
+    - '3'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 102-3/6:'
+    urn: urn:itu:r:102-3
+  style: v3
+- id: itu.question.0038
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '102'
+    parts:
+    - '4'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 102-4/6:'
+    urn: urn:itu:r:102-4
+  style: v3
+- id: itu.question.0039
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '102'
+    parts:
+    - '5'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 102-5/6:'
+    urn: urn:itu:r:102-5
+  style: v3
+- id: itu.question.0040
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '102'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 102/6:'
+    urn: urn:itu:r:102
+  style: v3
+- id: itu.question.0041
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '103'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 103/6:'
+    urn: urn:itu:r:103
+  style: v3
+- id: itu.question.0042
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '104'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 104-2/7:'
+    urn: urn:itu:r:104-2
+  style: v3
+- id: itu.question.0043
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '104'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 104/6:'
+    urn: urn:itu:r:104
+  style: v3
+- id: itu.question.0044
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '105'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 105/6:'
+    urn: urn:itu:r:105
+  style: v3
+- id: itu.question.0045
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '106'
+    parts:
+    - '1'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 106-1/5:'
+    urn: urn:itu:r:106-1
+  style: v3
+- id: itu.question.0046
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '106'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 106-1/6:'
+    urn: urn:itu:r:106-1
+  style: v3
+- id: itu.question.0047
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '106'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 106/6:'
+    urn: urn:itu:r:106
+  style: v3
+- id: itu.question.0048
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '107'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 107/6:'
+    urn: urn:itu:r:107
+  style: v3
+- id: itu.question.0049
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '108'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 108/6:'
+    urn: urn:itu:r:108
+  style: v3
+- id: itu.question.0050
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '109'
+    parts:
+    - '1'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 109-1/4:'
+    urn: urn:itu:r:109-1
+  style: v3
+- id: itu.question.0051
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '109'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 109-1/6:'
+    urn: urn:itu:r:109-1
+  style: v3
+- id: itu.question.0052
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '109'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 109/6:'
+    urn: urn:itu:r:109
+  style: v3
+- id: itu.question.0055
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '11'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 11/6:'
+    urn: urn:itu:r:11
+  style: v3
+- id: itu.question.0056
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '110'
+    parts:
+    - '1'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 110-1/4:'
+    urn: urn:itu:r:110-1
+  style: v3
+- id: itu.question.0057
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '110'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 110-2/5:'
+    urn: urn:itu:r:110-2
+  style: v3
+- id: itu.question.0058
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '110'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 110-2/7:'
+    urn: urn:itu:r:110-2
+  style: v3
+- id: itu.question.0059
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '110'
+    parts:
+    - '3'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 110-3/5:'
+    urn: urn:itu:r:110-3
+  style: v3
+- id: itu.question.0060
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '110'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 110/6:'
+    urn: urn:itu:r:110
+  style: v3
+- id: itu.question.0061
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '111'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 111-1/6:'
+    urn: urn:itu:r:111-1
+  style: v3
+- id: itu.question.0062
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '111'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 111-1/7:'
+    urn: urn:itu:r:111-1
+  style: v3
+- id: itu.question.0063
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '111'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 111-2/6:'
+    urn: urn:itu:r:111-2
+  style: v3
+- id: itu.question.0064
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '111'
+    parts:
+    - '3'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 111-3/5:'
+    urn: urn:itu:r:111-3
+  style: v3
+- id: itu.question.0065
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '111'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 111/6:'
+    urn: urn:itu:r:111
+  style: v3
+- id: itu.question.0066
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '112'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 112-1/6:'
+    urn: urn:itu:r:112-1
+  style: v3
+- id: itu.question.0067
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '112'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 112/6:'
+    urn: urn:itu:r:112
+  style: v3
+- id: itu.question.0068
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '113'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 113-2/5:'
+    urn: urn:itu:r:113-2
+  style: v3
+- id: itu.question.0069
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '113'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 113/6:'
+    urn: urn:itu:r:113
+  style: v3
+- id: itu.question.0070
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '114'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 114/6:'
+    urn: urn:itu:r:114
+  style: v3
+- id: itu.question.0071
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '115'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 115/6:'
+    urn: urn:itu:r:115
+  style: v3
+- id: itu.question.0072
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '116'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 116/6:'
+    urn: urn:itu:r:116
+  style: v3
+- id: itu.question.0073
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '117'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 117/6:'
+    urn: urn:itu:r:117
+  style: v3
+- id: itu.question.0074
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '118'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 118-1/6:'
+    urn: urn:itu:r:118-1
+  style: v3
+- id: itu.question.0075
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '118'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 118-2/7:'
+    urn: urn:itu:r:118-2
+  style: v3
+- id: itu.question.0076
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -12,7 +620,996 @@
     human: 'ITU-R 118-3/4:'
     urn: urn:itu:r:118-3
   style: v3
-- id: itu.question.0025
+- id: itu.question.0077
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '118'
+    parts:
+    - '4'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 118-4/5:'
+    urn: urn:itu:r:118-4
+  style: v3
+- id: itu.question.0078
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '118'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 118/6:'
+    urn: urn:itu:r:118
+  style: v3
+- id: itu.question.0079
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '119'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 119/6:'
+    urn: urn:itu:r:119
+  style: v3
+- id: itu.question.0080
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '12'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 12-1/6:'
+    urn: urn:itu:r:12-1
+  style: v3
+- id: itu.question.0081
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '12'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 12-2/6:'
+    urn: urn:itu:r:12-2
+  style: v3
+- id: itu.question.0082
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '12'
+    parts:
+    - '3'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 12-3/6:'
+    urn: urn:itu:r:12-3
+  style: v3
+- id: itu.question.0083
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '12'
+    parts:
+    - '4'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 12-4/6:'
+    urn: urn:itu:r:12-4
+  style: v3
+- id: itu.question.0084
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '120'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 120-1/6:'
+    urn: urn:itu:r:120-1
+  style: v3
+- id: itu.question.0085
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '120'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 120/6:'
+    urn: urn:itu:r:120
+  style: v3
+- id: itu.question.0086
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '121'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 121/6:'
+    urn: urn:itu:r:121
+  style: v3
+- id: itu.question.0087
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '122'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 122/6:'
+    urn: urn:itu:r:122
+  style: v3
+- id: itu.question.0088
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '123'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 123/6:'
+    urn: urn:itu:r:123
+  style: v3
+- id: itu.question.0089
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '124'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 124/6:'
+    urn: urn:itu:r:124
+  style: v3
+- id: itu.question.0090
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '125'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 125/6:'
+    urn: urn:itu:r:125
+  style: v3
+- id: itu.question.0091
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '126'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 126-1/6:'
+    urn: urn:itu:r:126-1
+  style: v3
+- id: itu.question.0092
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '126'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 126/6:'
+    urn: urn:itu:r:126
+  style: v3
+- id: itu.question.0093
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '127'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 127/6:'
+    urn: urn:itu:r:127
+  style: v3
+- id: itu.question.0094
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '128'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 128-1/6:'
+    urn: urn:itu:r:128-1
+  style: v3
+- id: itu.question.0095
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '128'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 128-2/6:'
+    urn: urn:itu:r:128-2
+  style: v3
+- id: itu.question.0096
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '128'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 128/6:'
+    urn: urn:itu:r:128
+  style: v3
+- id: itu.question.0097
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '129'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 129-2/7:'
+    urn: urn:itu:r:129-2
+  style: v3
+- id: itu.question.0098
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '129'
+    parts:
+    - '3'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 129-3/7:'
+    urn: urn:itu:r:129-3
+  style: v3
+- id: itu.question.0099
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '129'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 129/6:'
+    urn: urn:itu:r:129
+  style: v3
+- id: itu.question.0102
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '13'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 13/6:'
+    urn: urn:itu:r:13
+  style: v3
+- id: itu.question.0103
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '130'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 130-1/6:'
+    urn: urn:itu:r:130-1
+  style: v3
+- id: itu.question.0104
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '130'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 130-2/6:'
+    urn: urn:itu:r:130-2
+  style: v3
+- id: itu.question.0105
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '130'
+    parts:
+    - '3'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 130-3/6:'
+    urn: urn:itu:r:130-3
+  style: v3
+- id: itu.question.0106
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '130'
+    parts:
+    - '4'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 130-4/6:'
+    urn: urn:itu:r:130-4
+  style: v3
+- id: itu.question.0107
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '130'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 130/6:'
+    urn: urn:itu:r:130
+  style: v3
+- id: itu.question.0108
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '131'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 131-1/6:'
+    urn: urn:itu:r:131-1
+  style: v3
+- id: itu.question.0109
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '131'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 131/6:'
+    urn: urn:itu:r:131
+  style: v3
+- id: itu.question.0110
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '132'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 132-1/6:'
+    urn: urn:itu:r:132-1
+  style: v3
+- id: itu.question.0111
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '132'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 132-2/6:'
+    urn: urn:itu:r:132-2
+  style: v3
+- id: itu.question.0112
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '132'
+    parts:
+    - '3'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 132-3/6:'
+    urn: urn:itu:r:132-3
+  style: v3
+- id: itu.question.0113
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '132'
+    parts:
+    - '4'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 132-4/6:'
+    urn: urn:itu:r:132-4
+  style: v3
+- id: itu.question.0114
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '132'
+    parts:
+    - '5'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 132-5/6:'
+    urn: urn:itu:r:132-5
+  style: v3
+- id: itu.question.0115
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '132'
+    parts:
+    - '6'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 132-6/6:'
+    urn: urn:itu:r:132-6
+  style: v3
+- id: itu.question.0116
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '132'
+    parts:
+    - '7'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 132-7/6:'
+    urn: urn:itu:r:132-7
+  style: v3
+- id: itu.question.0117
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '132'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 132/6:'
+    urn: urn:itu:r:132
+  style: v3
+- id: itu.question.0118
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '133'
+    parts:
+    - '1'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 133-1/5:'
+    urn: urn:itu:r:133-1
+  style: v3
+- id: itu.question.0119
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '133'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 133-1/6:'
+    urn: urn:itu:r:133-1
+  style: v3
+- id: itu.question.0120
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '133'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 133-2/6:'
+    urn: urn:itu:r:133-2
+  style: v3
+- id: itu.question.0121
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '133'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 133/6:'
+    urn: urn:itu:r:133
+  style: v3
+- id: itu.question.0122
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '134'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 134/6:'
+    urn: urn:itu:r:134
+  style: v3
+- id: itu.question.0123
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '135'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 135-1/6:'
+    urn: urn:itu:r:135-1
+  style: v3
+- id: itu.question.0124
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '135'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 135-2/6:'
+    urn: urn:itu:r:135-2
+  style: v3
+- id: itu.question.0125
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '135'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 135/6:'
+    urn: urn:itu:r:135
+  style: v3
+- id: itu.question.0126
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '136'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 136-1/6:'
+    urn: urn:itu:r:136-1
+  style: v3
+- id: itu.question.0127
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '136'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 136-2/6:'
+    urn: urn:itu:r:136-2
+  style: v3
+- id: itu.question.0128
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '136'
+    parts:
+    - '3'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 136-3/6:'
+    urn: urn:itu:r:136-3
+  style: v3
+- id: itu.question.0129
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '136'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 136/6:'
+    urn: urn:itu:r:136
+  style: v3
+- id: itu.question.0130
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '137'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 137-1/6:'
+    urn: urn:itu:r:137-1
+  style: v3
+- id: itu.question.0131
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '137'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 137/6:'
+    urn: urn:itu:r:137
+  style: v3
+- id: itu.question.0132
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '138'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 138/6:'
+    urn: urn:itu:r:138
+  style: v3
+- id: itu.question.0133
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '139'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 139-1/6:'
+    urn: urn:itu:r:139-1
+  style: v3
+- id: itu.question.0134
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '139'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 139-2/6:'
+    urn: urn:itu:r:139-2
+  style: v3
+- id: itu.question.0135
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '139'
+    parts:
+    - '3'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 139-3/7:'
+    urn: urn:itu:r:139-3
+  style: v3
+- id: itu.question.0136
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '139'
+    parts:
+    - '4'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 139-4/7:'
+    urn: urn:itu:r:139-4
+  style: v3
+- id: itu.question.0137
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '139'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 139/6:'
+    urn: urn:itu:r:139
+  style: v3
+- id: itu.question.0138
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '14'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 14/6:'
+    urn: urn:itu:r:14
+  style: v3
+- id: itu.question.0139
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '140'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 140-1/6:'
+    urn: urn:itu:r:140-1
+  style: v3
+- id: itu.question.0140
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '140'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 140/6:'
+    urn: urn:itu:r:140
+  style: v3
+- id: itu.question.0141
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '141'
+    parts:
+    - '3'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 141-3/7:'
+    urn: urn:itu:r:141-3
+  style: v3
+- id: itu.question.0142
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '141'
+    parts:
+    - '4'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 141-4/7:'
+    urn: urn:itu:r:141-4
+  style: v3
+- id: itu.question.0143
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '141'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 141/6:'
+    urn: urn:itu:r:141
+  style: v3
+- id: itu.question.0144
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '142'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 142-1/6:'
+    urn: urn:itu:r:142-1
+  style: v3
+- id: itu.question.0145
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '142'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 142-2/6:'
+    urn: urn:itu:r:142-2
+  style: v3
+- id: itu.question.0146
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '142'
+    parts:
+    - '3'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 142-3/6:'
+    urn: urn:itu:r:142-3
+  style: v3
+- id: itu.question.0147
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '142'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 142/6:'
+    urn: urn:itu:r:142
+  style: v3
+- id: itu.question.0148
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '143'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 143-1/6:'
+    urn: urn:itu:r:143-1
+  style: v3
+- id: itu.question.0149
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '143'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 143-2/6:'
+    urn: urn:itu:r:143-2
+  style: v3
+- id: itu.question.0150
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '143'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 143/6:'
+    urn: urn:itu:r:143
+  style: v3
+- id: itu.question.0151
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '144'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 144/6:'
+    urn: urn:itu:r:144
+  style: v3
+- id: itu.question.0152
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '145'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 145-2/5:'
+    urn: urn:itu:r:145-2
+  style: v3
+- id: itu.question.0153
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '145'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 145-2/7:'
+    urn: urn:itu:r:145-2
+  style: v3
+- id: itu.question.0154
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '145'
+    parts:
+    - '3'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 145-3/7:'
+    urn: urn:itu:r:145-3
+  style: v3
+- id: itu.question.0155
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '145'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 145/6:'
+    urn: urn:itu:r:145
+  style: v3
+- id: itu.question.0156
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '146'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 146-2/7:'
+    urn: urn:itu:r:146-2
+  style: v3
+- id: itu.question.0157
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '146'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 146/6:'
+    urn: urn:itu:r:146
+  style: v3
+- id: itu.question.0158
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '147'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 147-1/6:'
+    urn: urn:itu:r:147-1
+  style: v3
+- id: itu.question.0159
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '147'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 147/6:'
+    urn: urn:itu:r:147
+  style: v3
+- id: itu.question.0160
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -23,7 +1620,337 @@
     human: 'ITU-R 148/6:'
     urn: urn:itu:r:148
   style: v3
-- id: itu.question.0029
+- id: itu.question.0161
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '149'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 149-1/7:'
+    urn: urn:itu:r:149-1
+  style: v3
+- id: itu.question.0162
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '15'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 15-1/6:'
+    urn: urn:itu:r:15-1
+  style: v3
+- id: itu.question.0163
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '15'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 15-2/6:'
+    urn: urn:itu:r:15-2
+  style: v3
+- id: itu.question.0164
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '152'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 152-2/7:'
+    urn: urn:itu:r:152-2
+  style: v3
+- id: itu.question.0165
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '158'
+    parts:
+    - '1'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 158-1/5:'
+    urn: urn:itu:r:158-1
+  style: v3
+- id: itu.question.0166
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '16'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 16-1/6:'
+    urn: urn:itu:r:16-1
+  style: v3
+- id: itu.question.0168
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '16'
+    parts:
+    - '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 16-2/6:'
+    urn: urn:itu:r:16-2
+  style: v3
+- id: itu.question.0169
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '17'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 17/6:'
+    urn: urn:itu:r:17
+  style: v3
+- id: itu.question.0170
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '19'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 19-1/6:'
+    urn: urn:itu:r:19-1
+  style: v3
+- id: itu.question.0173
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '19'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 19/6:'
+    urn: urn:itu:r:19
+  style: v3
+- id: itu.question.0174
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '2'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 2/6:'
+    urn: urn:itu:r:2
+  style: v3
+- id: itu.question.0177
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '20'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 20/6:'
+    urn: urn:itu:r:20
+  style: v3
+- id: itu.question.0178
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '201'
+    parts:
+    - '1'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 201-1/4:'
+    urn: urn:itu:r:201-1
+  style: v3
+- id: itu.question.0179
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '201'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 201-2/3:'
+    urn: urn:itu:r:201-2
+  style: v3
+- id: itu.question.0180
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '201'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 201-2/7:'
+    urn: urn:itu:r:201-2
+  style: v3
+- id: itu.question.0181
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '201'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 201-3/3:'
+    urn: urn:itu:r:201-3
+  style: v3
+- id: itu.question.0182
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '201'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 201-4/3:'
+    urn: urn:itu:r:201-4
+  style: v3
+- id: itu.question.0183
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '201'
+    parts:
+    - '5'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 201-5/3:'
+    urn: urn:itu:r:201-5
+  style: v3
+- id: itu.question.0184
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '201'
+    parts:
+    - '6'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 201-6/3:'
+    urn: urn:itu:r:201-6
+  style: v3
+- id: itu.question.0185
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '201'
+    parts:
+    - '7'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 201-7/3:'
+    urn: urn:itu:r:201-7
+  style: v3
+- id: itu.question.0186
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '202'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 202-1/3:'
+    urn: urn:itu:r:202-1
+  style: v3
+- id: itu.question.0187
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '202'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 202-1/7:'
+    urn: urn:itu:r:202-1
+  style: v3
+- id: itu.question.0188
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '202'
+    parts:
+    - '2'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 202-2/1:'
+    urn: urn:itu:r:202-2
+  style: v3
+- id: itu.question.0189
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '202'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 202-2/3:'
+    urn: urn:itu:r:202-2
+  style: v3
+- id: itu.question.0190
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '202'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 202-3/3:'
+    urn: urn:itu:r:202-3
+  style: v3
+- id: itu.question.0191
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '202'
+    parts:
+    - '3'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 202-3/5:'
+    urn: urn:itu:r:202-3
+  style: v3
+- id: itu.question.0192
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -36,7 +1963,2294 @@
     human: 'ITU-R 202-4/1:'
     urn: urn:itu:r:202-4
   style: v3
-- id: itu.question.0036
+- id: itu.question.0193
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '202'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 202-4/3:'
+    urn: urn:itu:r:202-4
+  style: v3
+- id: itu.question.0194
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '202'
+    parts:
+    - '5'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 202-5/3:'
+    urn: urn:itu:r:202-5
+  style: v3
+- id: itu.question.0195
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '203'
+    parts:
+    - '1'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 203-1/4:'
+    urn: urn:itu:r:203-1
+  style: v3
+- id: itu.question.0196
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '203'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 203-1/7:'
+    urn: urn:itu:r:203-1
+  style: v3
+- id: itu.question.0197
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '203'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 203-3/3:'
+    urn: urn:itu:r:203-3
+  style: v3
+- id: itu.question.0198
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '203'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 203-4/3:'
+    urn: urn:itu:r:203-4
+  style: v3
+- id: itu.question.0199
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '203'
+    parts:
+    - '5'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 203-5/3:'
+    urn: urn:itu:r:203-5
+  style: v3
+- id: itu.question.0200
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '203'
+    parts:
+    - '6'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 203-6/3:'
+    urn: urn:itu:r:203-6
+  style: v3
+- id: itu.question.0201
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '203'
+    parts:
+    - '7'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 203-7/3:'
+    urn: urn:itu:r:203-7
+  style: v3
+- id: itu.question.0202
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '203'
+    parts:
+    - '8'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 203-8/3:'
+    urn: urn:itu:r:203-8
+  style: v3
+- id: itu.question.0203
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '203'
+    parts:
+    - '9'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 203-9/3:'
+    urn: urn:itu:r:203-9
+  style: v3
+- id: itu.question.0204
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '204'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 204-3/3:'
+    urn: urn:itu:r:204-3
+  style: v3
+- id: itu.question.0205
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '204'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 204-4/3:'
+    urn: urn:itu:r:204-4
+  style: v3
+- id: itu.question.0206
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '204'
+    parts:
+    - '5'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 204-5/3:'
+    urn: urn:itu:r:204-5
+  style: v3
+- id: itu.question.0207
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '204'
+    parts:
+    - '6'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 204-6/3:'
+    urn: urn:itu:r:204-6
+  style: v3
+- id: itu.question.0208
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '205'
+    parts:
+    - '1'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 205-1/1:'
+    urn: urn:itu:r:205-1
+  style: v3
+- id: itu.question.0209
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '205'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 205-1/3:'
+    urn: urn:itu:r:205-1
+  style: v3
+- id: itu.question.0210
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '205'
+    parts:
+    - '1'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 205-1/4:'
+    urn: urn:itu:r:205-1
+  style: v3
+- id: itu.question.0211
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '205'
+    parts:
+    - '2'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 205-2/1:'
+    urn: urn:itu:r:205-2
+  style: v3
+- id: itu.question.0212
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '205'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 205-2/3:'
+    urn: urn:itu:r:205-2
+  style: v3
+- id: itu.question.0213
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '205'
+    parts:
+    - '4'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 205-4/5:'
+    urn: urn:itu:r:205-4
+  style: v3
+- id: itu.question.0214
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '205'
+    parts:
+    - '5'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 205-5/5:'
+    urn: urn:itu:r:205-5
+  style: v3
+- id: itu.question.0215
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '205'
+    parts:
+    - '6'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 205-6/5:'
+    urn: urn:itu:r:205-6
+  style: v3
+- id: itu.question.0216
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '205'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 205/7:'
+    urn: urn:itu:r:205
+  style: v3
+- id: itu.question.0217
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '206'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 206-1/7:'
+    urn: urn:itu:r:206-1
+  style: v3
+- id: itu.question.0218
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '206'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 206-3/3:'
+    urn: urn:itu:r:206-3
+  style: v3
+- id: itu.question.0219
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '206'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 206-4/3:'
+    urn: urn:itu:r:206-4
+  style: v3
+- id: itu.question.0220
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '206'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 206/1:'
+    urn: urn:itu:r:206
+  style: v3
+- id: itu.question.0221
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '207'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 207-2/7:'
+    urn: urn:itu:r:207-2
+  style: v3
+- id: itu.question.0222
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '207'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 207-3/3:'
+    urn: urn:itu:r:207-3
+  style: v3
+- id: itu.question.0223
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '207'
+    parts:
+    - '3'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 207-3/7:'
+    urn: urn:itu:r:207-3
+  style: v3
+- id: itu.question.0224
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '207'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 207-4/3:'
+    urn: urn:itu:r:207-4
+  style: v3
+- id: itu.question.0225
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '207'
+    parts:
+    - '5'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 207-5/3:'
+    urn: urn:itu:r:207-5
+  style: v3
+- id: itu.question.0226
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '207'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 207/1:'
+    urn: urn:itu:r:207
+  style: v3
+- id: itu.question.0227
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '208'
+    parts:
+    - '1'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 208-1/1:'
+    urn: urn:itu:r:208-1
+  style: v3
+- id: itu.question.0228
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '208'
+    parts:
+    - '1'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 208-1/5:'
+    urn: urn:itu:r:208-1
+  style: v3
+- id: itu.question.0229
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '208'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 208-2/3:'
+    urn: urn:itu:r:208-2
+  style: v3
+- id: itu.question.0230
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '208'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 208-3/3:'
+    urn: urn:itu:r:208-3
+  style: v3
+- id: itu.question.0231
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '208'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 208-4/3:'
+    urn: urn:itu:r:208-4
+  style: v3
+- id: itu.question.0232
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '208'
+    parts:
+    - '5'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 208-5/3:'
+    urn: urn:itu:r:208-5
+  style: v3
+- id: itu.question.0233
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '208'
+    parts:
+    - '6'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 208-6/3:'
+    urn: urn:itu:r:208-6
+  style: v3
+- id: itu.question.0234
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '208'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 208/1:'
+    urn: urn:itu:r:208
+  style: v3
+- id: itu.question.0235
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '208'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 208/4:'
+    urn: urn:itu:r:208
+  style: v3
+- id: itu.question.0236
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '209'
+    parts:
+    - '1'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 209-1/1:'
+    urn: urn:itu:r:209-1
+  style: v3
+- id: itu.question.0237
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '209'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 209-1/3:'
+    urn: urn:itu:r:209-1
+  style: v3
+- id: itu.question.0238
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '209'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 209-2/3:'
+    urn: urn:itu:r:209-2
+  style: v3
+- id: itu.question.0239
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '209'
+    parts:
+    - '3'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 209-3/5:'
+    urn: urn:itu:r:209-3
+  style: v3
+- id: itu.question.0240
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '209'
+    parts:
+    - '4'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 209-4/5:'
+    urn: urn:itu:r:209-4
+  style: v3
+- id: itu.question.0241
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '209'
+    parts:
+    - '5'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 209-5/5:'
+    urn: urn:itu:r:209-5
+  style: v3
+- id: itu.question.0242
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '209'
+    parts:
+    - '6'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 209-6/5:'
+    urn: urn:itu:r:209-6
+  style: v3
+- id: itu.question.0243
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '209'
+    parts:
+    - '7'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 209-7/5:'
+    urn: urn:itu:r:209-7
+  style: v3
+- id: itu.question.0244
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '209'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 209/1:'
+    urn: urn:itu:r:209
+  style: v3
+- id: itu.question.0245
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '209'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 209/3:'
+    urn: urn:itu:r:209
+  style: v3
+- id: itu.question.0246
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '209'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 209/4:'
+    urn: urn:itu:r:209
+  style: v3
+- id: itu.question.0252
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '21'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 21/6:'
+    urn: urn:itu:r:21
+  style: v3
+- id: itu.question.0253
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '210'
+    parts:
+    - '1'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 210-1/1:'
+    urn: urn:itu:r:210-1
+  style: v3
+- id: itu.question.0254
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '210'
+    parts:
+    - '1'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 210-1/4:'
+    urn: urn:itu:r:210-1
+  style: v3
+- id: itu.question.0255
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '210'
+    parts:
+    - '2'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 210-2/1:'
+    urn: urn:itu:r:210-2
+  style: v3
+- id: itu.question.0256
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '210'
+    parts:
+    - '3'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 210-3/1:'
+    urn: urn:itu:r:210-3
+  style: v3
+- id: itu.question.0257
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '210'
+    parts:
+    - '4'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 210-4/1:'
+    urn: urn:itu:r:210-4
+  style: v3
+- id: itu.question.0258
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '210'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 210/1:'
+    urn: urn:itu:r:210
+  style: v3
+- id: itu.question.0259
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '211'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 211-2/3:'
+    urn: urn:itu:r:211-2
+  style: v3
+- id: itu.question.0260
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '211'
+    parts:
+    - '2'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 211-2/4:'
+    urn: urn:itu:r:211-2
+  style: v3
+- id: itu.question.0261
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '211'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 211-3/3:'
+    urn: urn:itu:r:211-3
+  style: v3
+- id: itu.question.0262
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '211'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 211-4/3:'
+    urn: urn:itu:r:211-4
+  style: v3
+- id: itu.question.0263
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '211'
+    parts:
+    - '5'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 211-5/3:'
+    urn: urn:itu:r:211-5
+  style: v3
+- id: itu.question.0264
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '211'
+    parts:
+    - '6'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 211-6/3:'
+    urn: urn:itu:r:211-6
+  style: v3
+- id: itu.question.0265
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '211'
+    parts:
+    - '7'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 211-7/3:'
+    urn: urn:itu:r:211-7
+  style: v3
+- id: itu.question.0266
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '211'
+    parts:
+    - '8'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 211-8/3:'
+    urn: urn:itu:r:211-8
+  style: v3
+- id: itu.question.0267
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '211'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 211/1:'
+    urn: urn:itu:r:211
+  style: v3
+- id: itu.question.0268
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '211'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 211/7:'
+    urn: urn:itu:r:211
+  style: v3
+- id: itu.question.0269
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '212'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 212-1/3:'
+    urn: urn:itu:r:212-1
+  style: v3
+- id: itu.question.0270
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '212'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 212-2/3:'
+    urn: urn:itu:r:212-2
+  style: v3
+- id: itu.question.0271
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '212'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 212-3/3:'
+    urn: urn:itu:r:212-3
+  style: v3
+- id: itu.question.0272
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '212'
+    parts:
+    - '3'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 212-3/5:'
+    urn: urn:itu:r:212-3
+  style: v3
+- id: itu.question.0273
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '212'
+    parts:
+    - '4'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 212-4/5:'
+    urn: urn:itu:r:212-4
+  style: v3
+- id: itu.question.0274
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '212'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 212/1:'
+    urn: urn:itu:r:212
+  style: v3
+- id: itu.question.0275
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '213'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 213-1/3:'
+    urn: urn:itu:r:213-1
+  style: v3
+- id: itu.question.0276
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '213'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 213-1/7:'
+    urn: urn:itu:r:213-1
+  style: v3
+- id: itu.question.0277
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '213'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 213-2/3:'
+    urn: urn:itu:r:213-2
+  style: v3
+- id: itu.question.0278
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '213'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 213-3/3:'
+    urn: urn:itu:r:213-3
+  style: v3
+- id: itu.question.0279
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '213'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 213-4/3:'
+    urn: urn:itu:r:213-4
+  style: v3
+- id: itu.question.0280
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '213'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 213/1:'
+    urn: urn:itu:r:213
+  style: v3
+- id: itu.question.0281
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '214'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 214-1/3:'
+    urn: urn:itu:r:214-1
+  style: v3
+- id: itu.question.0282
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '214'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 214-2/3:'
+    urn: urn:itu:r:214-2
+  style: v3
+- id: itu.question.0283
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '214'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 214-3/3:'
+    urn: urn:itu:r:214-3
+  style: v3
+- id: itu.question.0284
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '214'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 214-4/3:'
+    urn: urn:itu:r:214-4
+  style: v3
+- id: itu.question.0285
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '214'
+    parts:
+    - '5'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 214-5/3:'
+    urn: urn:itu:r:214-5
+  style: v3
+- id: itu.question.0286
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '214'
+    parts:
+    - '6'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 214-6/3:'
+    urn: urn:itu:r:214-6
+  style: v3
+- id: itu.question.0287
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '214'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 214/1:'
+    urn: urn:itu:r:214
+  style: v3
+- id: itu.question.0288
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '214'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 214/4:'
+    urn: urn:itu:r:214
+  style: v3
+- id: itu.question.0289
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '215'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 215-1/7:'
+    urn: urn:itu:r:215-1
+  style: v3
+- id: itu.question.0290
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '215'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 215-2/5:'
+    urn: urn:itu:r:215-2
+  style: v3
+- id: itu.question.0291
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '215'
+    parts:
+    - '3'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 215-3/5:'
+    urn: urn:itu:r:215-3
+  style: v3
+- id: itu.question.0292
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '215'
+    parts:
+    - '4'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 215-4/5:'
+    urn: urn:itu:r:215-4
+  style: v3
+- id: itu.question.0293
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '215'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 215/1:'
+    urn: urn:itu:r:215
+  style: v3
+- id: itu.question.0294
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '216'
+    parts:
+    - '1'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 216-1/1:'
+    urn: urn:itu:r:216-1
+  style: v3
+- id: itu.question.0295
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '216'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 216-2/5:'
+    urn: urn:itu:r:216-2
+  style: v3
+- id: itu.question.0296
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '216'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 216/1:'
+    urn: urn:itu:r:216
+  style: v3
+- id: itu.question.0297
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '217'
+    parts:
+    - '2'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 217-2/4:'
+    urn: urn:itu:r:217-2
+  style: v3
+- id: itu.question.0298
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '217'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 217/1:'
+    urn: urn:itu:r:217
+  style: v3
+- id: itu.question.0299
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '218'
+    parts:
+    - '1'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 218-1/1:'
+    urn: urn:itu:r:218-1
+  style: v3
+- id: itu.question.0300
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '218'
+    parts:
+    - '1'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 218-1/4:'
+    urn: urn:itu:r:218-1
+  style: v3
+- id: itu.question.0301
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '218'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 218-1/7:'
+    urn: urn:itu:r:218-1
+  style: v3
+- id: itu.question.0302
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '218'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 218-2/3:'
+    urn: urn:itu:r:218-2
+  style: v3
+- id: itu.question.0303
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '218'
+    parts:
+    - '2'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 218-2/4:'
+    urn: urn:itu:r:218-2
+  style: v3
+- id: itu.question.0304
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '218'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 218-3/3:'
+    urn: urn:itu:r:218-3
+  style: v3
+- id: itu.question.0305
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '218'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 218-4/3:'
+    urn: urn:itu:r:218-4
+  style: v3
+- id: itu.question.0306
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '218'
+    parts:
+    - '5'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 218-5/3:'
+    urn: urn:itu:r:218-5
+  style: v3
+- id: itu.question.0307
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '218'
+    parts:
+    - '6'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 218-6/3:'
+    urn: urn:itu:r:218-6
+  style: v3
+- id: itu.question.0308
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '218'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 218/1:'
+    urn: urn:itu:r:218
+  style: v3
+- id: itu.question.0309
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '219'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 219/1:'
+    urn: urn:itu:r:219
+  style: v3
+- id: itu.question.0310
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '219'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 219/7:'
+    urn: urn:itu:r:219
+  style: v3
+- id: itu.question.0311
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '22'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 22-1/6:'
+    urn: urn:itu:r:22-1
+  style: v3
+- id: itu.question.0316
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '220'
+    parts:
+    - '1'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 220-1/1:'
+    urn: urn:itu:r:220-1
+  style: v3
+- id: itu.question.0317
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '221'
+    parts:
+    - '1'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 221-1/1:'
+    urn: urn:itu:r:221-1
+  style: v3
+- id: itu.question.0318
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '221'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 221-1/3:'
+    urn: urn:itu:r:221-1
+  style: v3
+- id: itu.question.0319
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '221'
+    parts:
+    - '2'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 221-2/1:'
+    urn: urn:itu:r:221-2
+  style: v3
+- id: itu.question.0320
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '221'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 221-2/3:'
+    urn: urn:itu:r:221-2
+  style: v3
+- id: itu.question.0321
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '221'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 221/1:'
+    urn: urn:itu:r:221
+  style: v3
+- id: itu.question.0322
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '221'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 221/3:'
+    urn: urn:itu:r:221
+  style: v3
+- id: itu.question.0323
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '221'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 221/7:'
+    urn: urn:itu:r:221
+  style: v3
+- id: itu.question.0324
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '222'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 222-1/3:'
+    urn: urn:itu:r:222-1
+  style: v3
+- id: itu.question.0325
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '222'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 222-1/7:'
+    urn: urn:itu:r:222-1
+  style: v3
+- id: itu.question.0326
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '222'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 222-2/3:'
+    urn: urn:itu:r:222-2
+  style: v3
+- id: itu.question.0327
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '222'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 222-2/7:'
+    urn: urn:itu:r:222-2
+  style: v3
+- id: itu.question.0328
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '222'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 222-3/3:'
+    urn: urn:itu:r:222-3
+  style: v3
+- id: itu.question.0329
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '222'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 222-4/3:'
+    urn: urn:itu:r:222-4
+  style: v3
+- id: itu.question.0330
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '222'
+    parts:
+    - '5'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 222-5/3:'
+    urn: urn:itu:r:222-5
+  style: v3
+- id: itu.question.0331
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '222'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 222/1:'
+    urn: urn:itu:r:222
+  style: v3
+- id: itu.question.0332
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '223'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 223-2/5:'
+    urn: urn:itu:r:223-2
+  style: v3
+- id: itu.question.0333
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '223'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 223/1:'
+    urn: urn:itu:r:223
+  style: v3
+- id: itu.question.0334
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '223'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 223/7:'
+    urn: urn:itu:r:223
+  style: v3
+- id: itu.question.0335
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '224'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 224-2/5:'
+    urn: urn:itu:r:224-2
+  style: v3
+- id: itu.question.0336
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '224'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 224/1:'
+    urn: urn:itu:r:224
+  style: v3
+- id: itu.question.0337
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '224'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 224/7:'
+    urn: urn:itu:r:224
+  style: v3
+- id: itu.question.0338
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '225'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 225-3/3:'
+    urn: urn:itu:r:225-3
+  style: v3
+- id: itu.question.0339
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '225'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 225-4/3:'
+    urn: urn:itu:r:225-4
+  style: v3
+- id: itu.question.0340
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '225'
+    parts:
+    - '5'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 225-5/3:'
+    urn: urn:itu:r:225-5
+  style: v3
+- id: itu.question.0341
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '225'
+    parts:
+    - '6'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 225-6/3:'
+    urn: urn:itu:r:225-6
+  style: v3
+- id: itu.question.0342
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '225'
+    parts:
+    - '7'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 225-7/3:'
+    urn: urn:itu:r:225-7
+  style: v3
+- id: itu.question.0343
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '225'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 225/1:'
+    urn: urn:itu:r:225
+  style: v3
+- id: itu.question.0344
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '225'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 225/5:'
+    urn: urn:itu:r:225
+  style: v3
+- id: itu.question.0345
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '225'
+    study_group: '9'
+    has_colon: true
+  representations:
+    human: 'ITU-R 225/9:'
+    urn: urn:itu:r:225
+  style: v3
+- id: itu.question.0346
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '226'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 226-1/7:'
+    urn: urn:itu:r:226-1
+  style: v3
+- id: itu.question.0347
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '226'
+    parts:
+    - '1'
+    study_group: '9'
+    has_colon: true
+  representations:
+    human: 'ITU-R 226-1/9:'
+    urn: urn:itu:r:226-1
+  style: v3
+- id: itu.question.0348
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '226'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 226-2/3:'
+    urn: urn:itu:r:226-2
+  style: v3
+- id: itu.question.0349
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '226'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 226-2/7:'
+    urn: urn:itu:r:226-2
+  style: v3
+- id: itu.question.0350
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '226'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 226-3/3:'
+    urn: urn:itu:r:226-3
+  style: v3
+- id: itu.question.0351
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '226'
+    parts:
+    - '4'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 226-4/3:'
+    urn: urn:itu:r:226-4
+  style: v3
+- id: itu.question.0352
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '226'
+    parts:
+    - '5'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 226-5/3:'
+    urn: urn:itu:r:226-5
+  style: v3
+- id: itu.question.0353
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '226'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 226/1:'
+    urn: urn:itu:r:226
+  style: v3
+- id: itu.question.0354
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '226'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 226/7:'
+    urn: urn:itu:r:226
+  style: v3
+- id: itu.question.0355
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '227'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 227-1/3:'
+    urn: urn:itu:r:227-1
+  style: v3
+- id: itu.question.0356
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '227'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 227/1:'
+    urn: urn:itu:r:227
+  style: v3
+- id: itu.question.0357
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '227'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 227/4:'
+    urn: urn:itu:r:227
+  style: v3
+- id: itu.question.0358
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '228'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 228-1/3:'
+    urn: urn:itu:r:228-1
+  style: v3
+- id: itu.question.0359
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '228'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 228-2/3:'
+    urn: urn:itu:r:228-2
+  style: v3
+- id: itu.question.0360
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '228'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 228-3/3:'
+    urn: urn:itu:r:228-3
+  style: v3
+- id: itu.question.0361
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '228'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 228/1:'
+    urn: urn:itu:r:228
+  style: v3
+- id: itu.question.0362
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '228'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 228/3:'
+    urn: urn:itu:r:228
+  style: v3
+- id: itu.question.0363
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '229'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 229-1/3:'
+    urn: urn:itu:r:229-1
+  style: v3
+- id: itu.question.0364
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '229'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 229-2/3:'
+    urn: urn:itu:r:229-2
+  style: v3
+- id: itu.question.0365
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '229'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 229-2/5:'
+    urn: urn:itu:r:229-2
+  style: v3
+- id: itu.question.0366
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '229'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 229-3/3:'
+    urn: urn:itu:r:229-3
+  style: v3
+- id: itu.question.0367
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '229'
+    parts:
+    - '3'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 229-3/5:'
+    urn: urn:itu:r:229-3
+  style: v3
+- id: itu.question.0368
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '229'
+    parts:
+    - '4'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 229-4/5:'
+    urn: urn:itu:r:229-4
+  style: v3
+- id: itu.question.0369
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '229'
+    parts:
+    - '5'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 229-5/5:'
+    urn: urn:itu:r:229-5
+  style: v3
+- id: itu.question.0370
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '229'
+    parts:
+    - '6'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 229-6/5:'
+    urn: urn:itu:r:229-6
+  style: v3
+- id: itu.question.0371
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '229'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 229/1:'
+    urn: urn:itu:r:229
+  style: v3
+- id: itu.question.0372
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '229'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 229/3:'
+    urn: urn:itu:r:229
+  style: v3
+- id: itu.question.0373
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '229'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 229/7:'
+    urn: urn:itu:r:229
+  style: v3
+- id: itu.question.0380
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '23'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 23/6:'
+    urn: urn:itu:r:23
+  style: v3
+- id: itu.question.0381
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '230'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 230-1/3:'
+    urn: urn:itu:r:230-1
+  style: v3
+- id: itu.question.0382
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '230'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 230-1/7:'
+    urn: urn:itu:r:230-1
+  style: v3
+- id: itu.question.0383
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '230'
+    parts:
+    - '2'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 230-2/3:'
+    urn: urn:itu:r:230-2
+  style: v3
+- id: itu.question.0384
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '230'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 230-2/5:'
+    urn: urn:itu:r:230-2
+  style: v3
+- id: itu.question.0385
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '230'
+    parts:
+    - '3'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 230-3/3:'
+    urn: urn:itu:r:230-3
+  style: v3
+- id: itu.question.0386
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '230'
+    parts:
+    - '3'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 230-3/5:'
+    urn: urn:itu:r:230-3
+  style: v3
+- id: itu.question.0387
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '230'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 230/1:'
+    urn: urn:itu:r:230
+  style: v3
+- id: itu.question.0388
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '230'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 230/3:'
+    urn: urn:itu:r:230
+  style: v3
+- id: itu.question.0389
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '230'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 230/7:'
+    urn: urn:itu:r:230
+  style: v3
+- id: itu.question.0390
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '231'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 231-1/3:'
+    urn: urn:itu:r:231-1
+  style: v3
+- id: itu.question.0391
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -49,7 +4263,202 @@
     human: 'ITU-R 231-1/7:'
     urn: urn:itu:r:231-1
   style: v3
-- id: itu.question.0037
+- id: itu.question.0392
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '231'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 231/1:'
+    urn: urn:itu:r:231
+  style: v3
+- id: itu.question.0393
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '231'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 231/3:'
+    urn: urn:itu:r:231
+  style: v3
+- id: itu.question.0394
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '231'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 231/4:'
+    urn: urn:itu:r:231
+  style: v3
+- id: itu.question.0395
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '231'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 231/5:'
+    urn: urn:itu:r:231
+  style: v3
+- id: itu.question.0396
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '231'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 231/7:'
+    urn: urn:itu:r:231
+  style: v3
+- id: itu.question.0397
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '232'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 232-1/3:'
+    urn: urn:itu:r:232-1
+  style: v3
+- id: itu.question.0398
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '232'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 232-1/7:'
+    urn: urn:itu:r:232-1
+  style: v3
+- id: itu.question.0399
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '232'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 232/1:'
+    urn: urn:itu:r:232
+  style: v3
+- id: itu.question.0400
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '232'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 232/3:'
+    urn: urn:itu:r:232
+  style: v3
+- id: itu.question.0401
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '232'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 232/5:'
+    urn: urn:itu:r:232
+  style: v3
+- id: itu.question.0402
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '233'
+    parts:
+    - '1'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 233-1/1:'
+    urn: urn:itu:r:233-1
+  style: v3
+- id: itu.question.0403
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '233'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 233-1/3:'
+    urn: urn:itu:r:233-1
+  style: v3
+- id: itu.question.0404
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '233'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 233/1:'
+    urn: urn:itu:r:233
+  style: v3
+- id: itu.question.0405
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '233'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 233/3:'
+    urn: urn:itu:r:233
+  style: v3
+- id: itu.question.0406
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '233'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 233/4:'
+    urn: urn:itu:r:233
+  style: v3
+- id: itu.question.0407
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '233'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 233/5:'
+    urn: urn:itu:r:233
+  style: v3
+- id: itu.question.0408
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '233'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 233/7:'
+    urn: urn:itu:r:233
+  style: v3
+- id: itu.question.0409
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -62,7 +4471,204 @@
     human: 'ITU-R 234-1/7:'
     urn: urn:itu:r:234-1
   style: v3
-- id: itu.question.0038
+- id: itu.question.0410
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '234'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 234/1:'
+    urn: urn:itu:r:234
+  style: v3
+- id: itu.question.0411
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '234'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 234/3:'
+    urn: urn:itu:r:234
+  style: v3
+- id: itu.question.0412
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '234'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 234/7:'
+    urn: urn:itu:r:234
+  style: v3
+- id: itu.question.0413
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '235'
+    parts:
+    - '1'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 235-1/3:'
+    urn: urn:itu:r:235-1
+  style: v3
+- id: itu.question.0414
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '235'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 235-1/7:'
+    urn: urn:itu:r:235-1
+  style: v3
+- id: itu.question.0415
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '235'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 235/1:'
+    urn: urn:itu:r:235
+  style: v3
+- id: itu.question.0416
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '235'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 235/3:'
+    urn: urn:itu:r:235
+  style: v3
+- id: itu.question.0417
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '235'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 235/5:'
+    urn: urn:itu:r:235
+  style: v3
+- id: itu.question.0418
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '235'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 235/7:'
+    urn: urn:itu:r:235
+  style: v3
+- id: itu.question.0419
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '236'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 236-1/7:'
+    urn: urn:itu:r:236-1
+  style: v3
+- id: itu.question.0420
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '236'
+    parts:
+    - '2'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 236-2/7:'
+    urn: urn:itu:r:236-2
+  style: v3
+- id: itu.question.0421
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '236'
+    parts:
+    - '3'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 236-3/7:'
+    urn: urn:itu:r:236-3
+  style: v3
+- id: itu.question.0422
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '236'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 236/1:'
+    urn: urn:itu:r:236
+  style: v3
+- id: itu.question.0423
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '236'
+    study_group: '3'
+    has_colon: true
+  representations:
+    human: 'ITU-R 236/3:'
+    urn: urn:itu:r:236
+  style: v3
+- id: itu.question.0424
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '236'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 236/4:'
+    urn: urn:itu:r:236
+  style: v3
+- id: itu.question.0425
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '236'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 236/7:'
+    urn: urn:itu:r:236
+  style: v3
+- id: itu.question.0426
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '237'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 237/1:'
+    urn: urn:itu:r:237
+  style: v3
+- id: itu.question.0427
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -73,7 +4679,473 @@
     human: 'ITU-R 237/3:'
     urn: urn:itu:r:237
   style: v3
-- id: itu.question.0041
+- id: itu.question.0428
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '237'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 237/5:'
+    urn: urn:itu:r:237
+  style: v3
+- id: itu.question.0429
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '237'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 237/7:'
+    urn: urn:itu:r:237
+  style: v3
+- id: itu.question.0430
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '238'
+    parts:
+    - '1'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 238-1/5:'
+    urn: urn:itu:r:238-1
+  style: v3
+- id: itu.question.0431
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '238'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 238-2/5:'
+    urn: urn:itu:r:238-2
+  style: v3
+- id: itu.question.0432
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '238'
+    parts:
+    - '3'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 238-3/5:'
+    urn: urn:itu:r:238-3
+  style: v3
+- id: itu.question.0433
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '238'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 238/1:'
+    urn: urn:itu:r:238
+  style: v3
+- id: itu.question.0434
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '238'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 238/7:'
+    urn: urn:itu:r:238
+  style: v3
+- id: itu.question.0435
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '239'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 239/1:'
+    urn: urn:itu:r:239
+  style: v3
+- id: itu.question.0436
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '239'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 239/7:'
+    urn: urn:itu:r:239
+  style: v3
+- id: itu.question.0437
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '24'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 24-1/6:'
+    urn: urn:itu:r:24-1
+  style: v3
+- id: itu.question.0441
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '24'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 24/6:'
+    urn: urn:itu:r:24
+  style: v3
+- id: itu.question.0442
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '240'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 240/1:'
+    urn: urn:itu:r:240
+  style: v3
+- id: itu.question.0443
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '240'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 240/5:'
+    urn: urn:itu:r:240
+  style: v3
+- id: itu.question.0444
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '240'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 240/7:'
+    urn: urn:itu:r:240
+  style: v3
+- id: itu.question.0445
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '241'
+    parts:
+    - '1'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 241-1/5:'
+    urn: urn:itu:r:241-1
+  style: v3
+- id: itu.question.0446
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '241'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 241-2/5:'
+    urn: urn:itu:r:241-2
+  style: v3
+- id: itu.question.0447
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '241'
+    parts:
+    - '3'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 241-3/5:'
+    urn: urn:itu:r:241-3
+  style: v3
+- id: itu.question.0448
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '241'
+    parts:
+    - '4'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 241-4/5:'
+    urn: urn:itu:r:241-4
+  style: v3
+- id: itu.question.0449
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '241'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 241/1:'
+    urn: urn:itu:r:241
+  style: v3
+- id: itu.question.0450
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '241'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 241/7:'
+    urn: urn:itu:r:241
+  style: v3
+- id: itu.question.0451
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '242'
+    parts:
+    - '1'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 242-1/5:'
+    urn: urn:itu:r:242-1
+  style: v3
+- id: itu.question.0452
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '242'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 242-2/5:'
+    urn: urn:itu:r:242-2
+  style: v3
+- id: itu.question.0453
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '242'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 242/1:'
+    urn: urn:itu:r:242
+  style: v3
+- id: itu.question.0454
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '242'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 242/5:'
+    urn: urn:itu:r:242
+  style: v3
+- id: itu.question.0455
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '242'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 242/7:'
+    urn: urn:itu:r:242
+  style: v3
+- id: itu.question.0456
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '243'
+    study_group: '1'
+    has_colon: true
+  representations:
+    human: 'ITU-R 243/1:'
+    urn: urn:itu:r:243
+  style: v3
+- id: itu.question.0457
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '243'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 243/5:'
+    urn: urn:itu:r:243
+  style: v3
+- id: itu.question.0458
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '243'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 243/7:'
+    urn: urn:itu:r:243
+  style: v3
+- id: itu.question.0459
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '244'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 244/4:'
+    urn: urn:itu:r:244
+  style: v3
+- id: itu.question.0460
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '244'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 244/5:'
+    urn: urn:itu:r:244
+  style: v3
+- id: itu.question.0461
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '244'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 244/7:'
+    urn: urn:itu:r:244
+  style: v3
+- id: itu.question.0462
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '245'
+    parts:
+    - '1'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 245-1/4:'
+    urn: urn:itu:r:245-1
+  style: v3
+- id: itu.question.0463
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '245'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 245/4:'
+    urn: urn:itu:r:245
+  style: v3
+- id: itu.question.0464
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '245'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 245/5:'
+    urn: urn:itu:r:245
+  style: v3
+- id: itu.question.0465
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '245'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 245/7:'
+    urn: urn:itu:r:245
+  style: v3
+- id: itu.question.0466
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '246'
+    parts:
+    - '1'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 246-1/5:'
+    urn: urn:itu:r:246-1
+  style: v3
+- id: itu.question.0467
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '246'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 246/5:'
+    urn: urn:itu:r:246
+  style: v3
+- id: itu.question.0468
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '246'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 246/7:'
+    urn: urn:itu:r:246
+  style: v3
+- id: itu.question.0469
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '247'
+    parts:
+    - '1'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 247-1/5:'
+    urn: urn:itu:r:247-1
+  style: v3
+- id: itu.question.0470
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '247'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 247/5:'
+    urn: urn:itu:r:247
+  style: v3
+- id: itu.question.0471
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -84,7 +5156,522 @@
     human: 'ITU-R 247/7:'
     urn: urn:itu:r:247
   style: v3
-- id: itu.question.0045
+- id: itu.question.0472
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '248'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 248/4:'
+    urn: urn:itu:r:248
+  style: v3
+- id: itu.question.0473
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '248'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 248/5:'
+    urn: urn:itu:r:248
+  style: v3
+- id: itu.question.0474
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '248'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 248/7:'
+    urn: urn:itu:r:248
+  style: v3
+- id: itu.question.0475
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '249'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 249/5:'
+    urn: urn:itu:r:249
+  style: v3
+- id: itu.question.0476
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '249'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 249/7:'
+    urn: urn:itu:r:249
+  style: v3
+- id: itu.question.0477
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '25'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 25-1/6:'
+    urn: urn:itu:r:25-1
+  style: v3
+- id: itu.question.0480
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '25'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 25/6:'
+    urn: urn:itu:r:25
+  style: v3
+- id: itu.question.0481
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '250'
+    parts:
+    - '1'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 250-1/5:'
+    urn: urn:itu:r:250-1
+  style: v3
+- id: itu.question.0482
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '250'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 250/5:'
+    urn: urn:itu:r:250
+  style: v3
+- id: itu.question.0483
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '250'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 250/7:'
+    urn: urn:itu:r:250
+  style: v3
+- id: itu.question.0484
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '251'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 251/5:'
+    urn: urn:itu:r:251
+  style: v3
+- id: itu.question.0485
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '251'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 251/7:'
+    urn: urn:itu:r:251
+  style: v3
+- id: itu.question.0486
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '252'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 252/5:'
+    urn: urn:itu:r:252
+  style: v3
+- id: itu.question.0487
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '252'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 252/7:'
+    urn: urn:itu:r:252
+  style: v3
+- id: itu.question.0488
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '253'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 253/5:'
+    urn: urn:itu:r:253
+  style: v3
+- id: itu.question.0489
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '253'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 253/7:'
+    urn: urn:itu:r:253
+  style: v3
+- id: itu.question.0490
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '254'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 254/5:'
+    urn: urn:itu:r:254
+  style: v3
+- id: itu.question.0491
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '254'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 254/7:'
+    urn: urn:itu:r:254
+  style: v3
+- id: itu.question.0492
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '255'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 255/5:'
+    urn: urn:itu:r:255
+  style: v3
+- id: itu.question.0493
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '255'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 255/7:'
+    urn: urn:itu:r:255
+  style: v3
+- id: itu.question.0494
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '256'
+    parts:
+    - '1'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 256-1/5:'
+    urn: urn:itu:r:256-1
+  style: v3
+- id: itu.question.0495
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '256'
+    parts:
+    - '1'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 256-1/7:'
+    urn: urn:itu:r:256-1
+  style: v3
+- id: itu.question.0496
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '256'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 256-2/5:'
+    urn: urn:itu:r:256-2
+  style: v3
+- id: itu.question.0497
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '256'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 256/5:'
+    urn: urn:itu:r:256
+  style: v3
+- id: itu.question.0498
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '256'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 256/7:'
+    urn: urn:itu:r:256
+  style: v3
+- id: itu.question.0499
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '257'
+    parts:
+    - '1'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 257-1/5:'
+    urn: urn:itu:r:257-1
+  style: v3
+- id: itu.question.0500
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '257'
+    parts:
+    - '2'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 257-2/5:'
+    urn: urn:itu:r:257-2
+  style: v3
+- id: itu.question.0501
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '257'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 257/5:'
+    urn: urn:itu:r:257
+  style: v3
+- id: itu.question.0502
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '257'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 257/7:'
+    urn: urn:itu:r:257
+  style: v3
+- id: itu.question.0503
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '258'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 258/5:'
+    urn: urn:itu:r:258
+  style: v3
+- id: itu.question.0504
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '258'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 258/7:'
+    urn: urn:itu:r:258
+  style: v3
+- id: itu.question.0505
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '259'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 259/5:'
+    urn: urn:itu:r:259
+  style: v3
+- id: itu.question.0506
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '259'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 259/7:'
+    urn: urn:itu:r:259
+  style: v3
+- id: itu.question.0507
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '26'
+    parts:
+    - '1'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 26-1/6:'
+    urn: urn:itu:r:26-1
+  style: v3
+- id: itu.question.0512
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '26'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 26/6:'
+    urn: urn:itu:r:26
+  style: v3
+- id: itu.question.0513
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '260'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 260/5:'
+    urn: urn:itu:r:260
+  style: v3
+- id: itu.question.0514
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '260'
+    study_group: '7'
+    has_colon: true
+  representations:
+    human: 'ITU-R 260/7:'
+    urn: urn:itu:r:260
+  style: v3
+- id: itu.question.0515
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '261'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 261/5:'
+    urn: urn:itu:r:261
+  style: v3
+- id: itu.question.0516
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '262'
+    parts:
+    - '1'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 262-1/5:'
+    urn: urn:itu:r:262-1
+  style: v3
+- id: itu.question.0517
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '262'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 262/5:'
+    urn: urn:itu:r:262
+  style: v3
+- id: itu.question.0518
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '263'
+    parts:
+    - '1'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 263-1/4:'
+    urn: urn:itu:r:263-1
+  style: v3
+- id: itu.question.0519
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '263'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 263/4:'
+    urn: urn:itu:r:263
+  style: v3
+- id: itu.question.0520
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '263'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 263/5:'
+    urn: urn:itu:r:263
+  style: v3
+- id: itu.question.0521
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '264'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 264/4:'
+    urn: urn:itu:r:264
+  style: v3
+- id: itu.question.0522
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '264'
+    study_group: '5'
+    has_colon: true
+  representations:
+    human: 'ITU-R 264/5:'
+    urn: urn:itu:r:264
+  style: v3
+- id: itu.question.0523
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -95,7 +5682,18 @@
     human: 'ITU-R 265/5:'
     urn: urn:itu:r:265
   style: v3
-- id: itu.question.0046
+- id: itu.question.0524
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '266'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 266/4:'
+    urn: urn:itu:r:266
+  style: v3
+- id: itu.question.0525
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -106,7 +5704,220 @@
     human: 'ITU-R 266/5:'
     urn: urn:itu:r:266
   style: v3
-- id: itu.question.0059
+- id: itu.question.0526
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '267'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 267/4:'
+    urn: urn:itu:r:267
+  style: v3
+- id: itu.question.0527
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '268'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 268/4:'
+    urn: urn:itu:r:268
+  style: v3
+- id: itu.question.0531
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '27'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 27/6:'
+    urn: urn:itu:r:27
+  style: v3
+- id: itu.question.0532
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '270'
+    parts:
+    - '1'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 270-1/4:'
+    urn: urn:itu:r:270-1
+  style: v3
+- id: itu.question.0533
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '271'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 271/4:'
+    urn: urn:itu:r:271
+  style: v3
+- id: itu.question.0534
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '272'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 272/4:'
+    urn: urn:itu:r:272
+  style: v3
+- id: itu.question.0535
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '273'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 273/4:'
+    urn: urn:itu:r:273
+  style: v3
+- id: itu.question.0536
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '274'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 274/4:'
+    urn: urn:itu:r:274
+  style: v3
+- id: itu.question.0537
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '275'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 275/4:'
+    urn: urn:itu:r:275
+  style: v3
+- id: itu.question.0538
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '276'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 276/4:'
+    urn: urn:itu:r:276
+  style: v3
+- id: itu.question.0539
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '277'
+    parts:
+    - '1'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 277-1/4:'
+    urn: urn:itu:r:277-1
+  style: v3
+- id: itu.question.0540
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '277'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 277/4:'
+    urn: urn:itu:r:277
+  style: v3
+- id: itu.question.0541
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '278'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 278/4:'
+    urn: urn:itu:r:278
+  style: v3
+- id: itu.question.0542
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '279'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 279/4:'
+    urn: urn:itu:r:279
+  style: v3
+- id: itu.question.0544
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '28'
+    study_group: '6'
+    has_colon: true
+  representations:
+    human: 'ITU-R 28/6:'
+    urn: urn:itu:r:28
+  style: v3
+- id: itu.question.0545
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '280'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 280/4:'
+    urn: urn:itu:r:280
+  style: v3
+- id: itu.question.0546
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '281'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 281/4:'
+    urn: urn:itu:r:281
+  style: v3
+- id: itu.question.0547
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '282'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 282/4:'
+    urn: urn:itu:r:282
+  style: v3
+- id: itu.question.0548
+  identifier:
+    _type: pubid:itu:question
+    sector: R
+    number: '283'
+    study_group: '4'
+    has_colon: true
+  representations:
+    human: 'ITU-R 283/4:'
+    urn: urn:itu:r:283
+  style: v3
+- id: itu.question.0559
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -119,7 +5930,7 @@
     human: 'ITU-R 37-7/5:'
     urn: urn:itu:r:37-7
   style: v3
-- id: itu.question.0144
+- id: itu.question.0644
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -131,7 +5942,7 @@
     human: ITU-R BO.4/BL/4
     urn: urn:itu:r:BO.4
   style: v3
-- id: itu.question.0558
+- id: itu.question.1058
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -142,7 +5953,7 @@
     human: ITU-R BT.6/132
     urn: urn:itu:r:BT.6
   style: v3
-- id: itu.question.0559
+- id: itu.question.1059
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -153,7 +5964,7 @@
     human: ITU-R BT.6/35
     urn: urn:itu:r:BT.6
   style: v3
-- id: itu.question.1158
+- id: itu.question.1658
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -165,7 +5976,7 @@
     human: ITU-R M.4/BL/6
     urn: urn:itu:r:M.4
   style: v3
-- id: itu.question.1159
+- id: itu.question.1659
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -177,7 +5988,7 @@
     human: ITU-R M.4/BL/7
     urn: urn:itu:r:M.4
   style: v3
-- id: itu.question.1167
+- id: itu.question.1667
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -188,7 +5999,7 @@
     human: ITU-R M.5/325
     urn: urn:itu:r:M.5
   style: v3
-- id: itu.question.1168
+- id: itu.question.1668
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -201,7 +6012,7 @@
     human: 'ITU-R M.5/BL/10:'
     urn: urn:itu:r:M.5
   style: v3
-- id: itu.question.1169
+- id: itu.question.1669
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -213,7 +6024,7 @@
     human: ITU-R M.5/BL/16
     urn: urn:itu:r:M.5
   style: v3
-- id: itu.question.1170
+- id: itu.question.1670
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -225,7 +6036,7 @@
     human: ITU-R M.5/BL/22
     urn: urn:itu:r:M.5
   style: v3
-- id: itu.question.1171
+- id: itu.question.1671
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -238,7 +6049,7 @@
     human: 'ITU-R M.5/BL/6:'
     urn: urn:itu:r:M.5
   style: v3
-- id: itu.question.1172
+- id: itu.question.1672
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -251,7 +6062,7 @@
     human: 'ITU-R M.5/BL/9:'
     urn: urn:itu:r:M.5
   style: v3
-- id: itu.question.1268
+- id: itu.question.1768
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -262,7 +6073,7 @@
     human: ITU-R P.3/94
     urn: urn:itu:r:P.3
   style: v3
-- id: itu.question.1269
+- id: itu.question.1769
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -274,7 +6085,7 @@
     human: ITU-R P.3/BL/3
     urn: urn:itu:r:P.3
   style: v3
-- id: itu.question.1270
+- id: itu.question.1770
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -286,7 +6097,7 @@
     human: ITU-R P.3/BL/7
     urn: urn:itu:r:P.3
   style: v3
-- id: itu.question.1316
+- id: itu.question.1816
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -299,7 +6110,7 @@
     human: ITU-R P.[3/BL/1]
     urn: urn:itu:r:P.3
   style: v3
-- id: itu.question.1382
+- id: itu.question.1882
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -311,7 +6122,7 @@
     human: ITU-R RA.7/BL/13
     urn: urn:itu:r:RA.7
   style: v3
-- id: itu.question.1384
+- id: itu.question.1884
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -324,7 +6135,7 @@
     human: ITU-R RA.[7/BL/7]
     urn: urn:itu:r:RA.7
   style: v3
-- id: itu.question.1454
+- id: itu.question.1954
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -337,7 +6148,7 @@
     human: 'ITU-R RS.7/BL/11:'
     urn: urn:itu:r:RS.7
   style: v3
-- id: itu.question.1627
+- id: itu.question.2127
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -351,7 +6162,7 @@
     human: 'ITU-R S.[4/BL/2]:'
     urn: urn:itu:r:S.4
   style: v3
-- id: itu.question.1933
+- id: itu.question.2433
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -362,7 +6173,7 @@
     human: ITU-R SM.1/160
     urn: urn:itu:r:SM.1
   style: v3
-- id: itu.question.1934
+- id: itu.question.2434
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -373,7 +6184,7 @@
     human: ITU-R SM.1/161
     urn: urn:itu:r:SM.1
   style: v3
-- id: itu.question.1935
+- id: itu.question.2435
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -384,7 +6195,7 @@
     human: ITU-R SM.1/30
     urn: urn:itu:r:SM.1
   style: v3
-- id: itu.question.1936
+- id: itu.question.2436
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -396,7 +6207,7 @@
     human: ITU-R SM.1/BL/1
     urn: urn:itu:r:SM.1
   style: v3
-- id: itu.question.1937
+- id: itu.question.2437
   identifier:
     _type: pubid:itu:question
     sector: R
@@ -408,7 +6219,7 @@
     human: ITU-R SM.1/BL/9
     urn: urn:itu:r:SM.1
   style: v3
-- id: itu.question.2110
+- id: itu.question.2610
   identifier:
     _type: pubid:itu:question
     sector: R

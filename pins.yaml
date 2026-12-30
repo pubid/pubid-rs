@@ -5,38 +5,43 @@
 # on any drift. Update both pins together when refreshing the vendored
 # copies, and record what changed in the pin comment.
 #
-# pubid-testsuite main (cc7b78ce, the corpus freeze at pubid v2.0.106 —
-# the 2026-12-29 wave at gem 67bc74fd: the BSI print tails (iso), the
-# reseller BPVC/source-designation/corrigendum/update faces (asme,
-# cen_cenelec, ieee, nist, sae), the bare-NA rejection (bsi), plus the
-# compiled-twin PFS resyncs, over the ieee one-shot-normalization freeze
-# at 725f665a/#955). The rounds since the previous pin (75414e6, the
-# v2.0.102 freeze) moved tests/asme, tests/bsi, tests/bsi_pfs,
-# tests/cen_cenelec, tests/cen_pfs, tests/ieee, tests/iso, tests/nist
-# and tests/sae, and added two iso fixtures (consolidated_identifier.yaml,
-# supplement.yaml): 81 vendored files changed; every other slice is
-# byte-identical across the refresh, cmp-verified. The testsuite-checkout
-# conformance run passes for every ported flavor but iec, whose port is
-# the scoped surface (no corpus gate; its module tests carry the gate).
-testsuite_ref: cc7b78ce163b16e4901ccbde7376d64e227bf92f
-# pubid-testsuite main (cc7b78ce): the relations-round source of the
+# pubid-testsuite main (e3f2e6ea, the corpus freeze at pubid v2.0.109 —
+# the 2026-12-30 rounds at gem 654f6e20: the thin-flavor flywheel
+# graduation (#192: ansi +12 canonical, iso +500, itu +500, wmo +500,
+# ieee +362 canonical +139 aliases) and the bsi_pfs corpus round (#193,
+# the rebake from the #190 definition: 873 -> 1,041 cases, _debt.yaml
+# 1,668 -> 1,324, the new addendum_document / flex / index / test_method
+# fixtures), with the grammar oracle re-pinned to faeb435c (#194), over
+# the v2.0.106 freeze at cc7b78ce). Since the previous pin (cc7b78ce) 68
+# vendored files changed across tests/ansi, tests/bsi_pfs, tests/ieee,
+# tests/iso, tests/itu and tests/wmo (64 modified plus the four new
+# bsi_pfs fixtures): every other slice is byte-identical across the
+# refresh, cmp-verified (421 vendored files compared). The
+# testsuite-checkout conformance run passes for every ported flavor but
+# iec, whose port is the scoped surface (no corpus gate; its module
+# tests carry the gate).
+testsuite_ref: e3f2e6ea7d51da0e2332ce462d42f57f81f47c64
+# pubid-testsuite main (e3f2e6ea): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
 # bytes (the CI drift gate runs `extract-graph` and compares). Moved
 # together with testsuite_ref: the rows are read at the new iso (and the
-# refreshed bsi, csa, cen_cenelec and evs corpora). Rows read 26463 ->
-# 26488, entries 1627 -> 1635 (the eight new entries are the six ISO
-# consolidated-amendment faces and two ISO amendment rows; every
-# pre-existing entry is byte-identical); the skip ledger stays none.
-testsuite_ref_relations: cc7b78ce163b16e4901ccbde7376d64e227bf92f
-# pubid-grammar main (d39eb3e, the bsi spaced-adopted-chain pin of
-# pubid-grammar#221 — the head commit after the amca year fix at
-# cefb2413, the residual-faces wave of pubid-grammar#218/#219 and the
-# ieee adopted-member re-bake of #220): every vendored artifact is a byte
-# copy of artifacts/<flavor>.json at this ref. Only bsi.json moved since
-# the previous pin (cefb2413): its embedded accept/example corpus gained
-# the spaced adopted chains; the grammar rules are unchanged (the bsi
-# pre-parse folds carry the spaced chains) and the other 59 envelopes are
-# byte-identical. The testsuite at cc7b78ce was frozen against this
-# grammar ref.
-grammar_ref: d39eb3e9628f6f914e37096d5d33dbb728dd9589
+# refreshed ansi, bsi_pfs, ieee, itu and wmo corpora). Rows read 26488 ->
+# 26988, entries 1635 -> 1661 (the 26 new entries are ISO amendment
+# holders from the thin-flavor rows; every pre-existing entry is
+# byte-identical); the skip ledger stays none.
+testsuite_ref_relations: e3f2e6ea7d51da0e2332ce462d42f57f81f47c64
+# pubid-grammar main (faeb435c, the bsi_pfs PFS round of
+# pubid-grammar#222 — the bsi_pfs definition's #190 declaration surfaces
+# on the PFS compiler 2.0.0): every vendored artifact is a byte copy of
+# artifacts/<flavor>.json at this ref. Only bsi_pfs.json moved since the
+# previous pin (d39eb3e): its envelope is NEW (compiled from the #190
+# definitions/bsi.pfs — the AddendumDocument wrapper, BSI Flex, the
+# Index and TestMethod select faces, the AMD keyword-suffix supplements,
+# the reaffirmation on the wrapper, the spaced adopted-chain folds, the
+# IWA / CISPR TR leads, the print-code / supplement-code / widened-part
+# BS faces and the plain-string edition column; checksum
+# sha256:33166021d02708a05f6d7b0e2df37b3332c4241d17833183f3280f389358a7a6)
+# and the other 58 envelopes are byte-identical. The testsuite at
+# e3f2e6ea was frozen against this grammar ref.
+grammar_ref: faeb435c02066e057aa897f707fd24fb27701b2d

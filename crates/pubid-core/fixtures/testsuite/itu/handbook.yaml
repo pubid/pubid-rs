@@ -12,12 +12,52 @@
   identifier:
     _type: pubid:itu:handbook
     sector: R
+    number: '01'
+    year: '2005'
+  representations:
+    human: ITU-R 01.HDB (2005)
+    urn: urn:itu:r:01:2005
+  style: v3
+- id: itu.handbook.0023
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '01'
+    year: '2015'
+  representations:
+    human: ITU-R 01.HDB (2015)
+    urn: urn:itu:r:01:2015
+  style: v3
+- id: itu.handbook.0053
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
     number: '11'
   representations:
     human: ITU-R 11.HDB
     urn: urn:itu:r:11
   style: v3
-- id: itu.handbook.0027
+- id: itu.handbook.0054
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '11'
+    year: '1989'
+  representations:
+    human: ITU-R 11.HDB (1989)
+    urn: urn:itu:r:11:1989
+  style: v3
+- id: itu.handbook.0101
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '13'
+    year: '1991'
+  representations:
+    human: ITU-R 13.HDB (1991)
+    urn: urn:itu:r:13:1991
+  style: v3
+- id: itu.handbook.0171
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -26,7 +66,27 @@
     human: ITU-R 19.HDB
     urn: urn:itu:r:19
   style: v3
-- id: itu.handbook.0031
+- id: itu.handbook.0172
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '19'
+    year: '2010'
+  representations:
+    human: ITU-R 19.HDB (2010)
+    urn: urn:itu:r:19:2010
+  style: v3
+- id: itu.handbook.0176
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '20'
+    year: '2002'
+  representations:
+    human: ITU-R 20.HDB (2002)
+    urn: urn:itu:r:20:2002
+  style: v3
+- id: itu.handbook.0248
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -35,7 +95,37 @@
     human: ITU-R 21.HDB
     urn: urn:itu:r:21
   style: v3
-- id: itu.handbook.0033
+- id: itu.handbook.0249
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '21'
+    year: '1995'
+  representations:
+    human: ITU-R 21.HDB (1995)
+    urn: urn:itu:r:21:1995
+  style: v3
+- id: itu.handbook.0250
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '21'
+    year: '2005'
+  representations:
+    human: ITU-R 21.HDB (2005)
+    urn: urn:itu:r:21:2005
+  style: v3
+- id: itu.handbook.0251
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '21'
+    year: '2015'
+  representations:
+    human: ITU-R 21.HDB (2015)
+    urn: urn:itu:r:21:2015
+  style: v3
+- id: itu.handbook.0313
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -44,7 +134,27 @@
     human: ITU-R 22.HDB
     urn: urn:itu:r:22
   style: v3
-- id: itu.handbook.0035
+- id: itu.handbook.0314
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '22'
+    year: '2003'
+  representations:
+    human: ITU-R 22.HDB (2003)
+    urn: urn:itu:r:22:2003
+  style: v3
+- id: itu.handbook.0315
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '22'
+    year: '2013'
+  representations:
+    human: ITU-R 22.HDB (2013)
+    urn: urn:itu:r:22:2013
+  style: v3
+- id: itu.handbook.0375
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -53,7 +163,47 @@
     human: ITU-R 23.HDB
     urn: urn:itu:r:23
   style: v3
-- id: itu.handbook.0040
+- id: itu.handbook.0376
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '23'
+    year: '1995'
+  representations:
+    human: ITU-R 23.HDB (1995)
+    urn: urn:itu:r:23:1995
+  style: v3
+- id: itu.handbook.0377
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '23'
+    year: '2002'
+  representations:
+    human: ITU-R 23.HDB (2002)
+    urn: urn:itu:r:23:2002
+  style: v3
+- id: itu.handbook.0378
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '23'
+    year: '2011'
+  representations:
+    human: ITU-R 23.HDB (2011)
+    urn: urn:itu:r:23:2011
+  style: v3
+- id: itu.handbook.0379
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '23'
+    year: '2026'
+  representations:
+    human: ITU-R 23.HDB (2026)
+    urn: urn:itu:r:23:2026
+  style: v3
+- id: itu.handbook.0439
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -62,7 +212,27 @@
     human: ITU-R 24.HDB
     urn: urn:itu:r:24
   style: v3
-- id: itu.handbook.0044
+- id: itu.handbook.0440
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '24'
+    year: '1996'
+  representations:
+    human: ITU-R 24.HDB (1996)
+    urn: urn:itu:r:24:1996
+  style: v3
+- id: itu.handbook.0479
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '25'
+    year: '2001'
+  representations:
+    human: ITU-R 25.HDB (2001)
+    urn: urn:itu:r:25:2001
+  style: v3
+- id: itu.handbook.0509
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -71,7 +241,27 @@
     human: ITU-R 26.HDB
     urn: urn:itu:r:26
   style: v3
-- id: itu.handbook.0048
+- id: itu.handbook.0510
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '26'
+    year: '1996'
+  representations:
+    human: ITU-R 26.HDB (1996)
+    urn: urn:itu:r:26:1996
+  style: v3
+- id: itu.handbook.0511
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '26'
+    year: '2013'
+  representations:
+    human: ITU-R 26.HDB (2013)
+    urn: urn:itu:r:26:2013
+  style: v3
+- id: itu.handbook.0529
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -80,7 +270,27 @@
     human: ITU-R 27.HDB
     urn: urn:itu:r:27
   style: v3
-- id: itu.handbook.0050
+- id: itu.handbook.0530
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '27'
+    year: '1996'
+  representations:
+    human: ITU-R 27.HDB (1996)
+    urn: urn:itu:r:27:1996
+  style: v3
+- id: itu.handbook.0543
+  identifier:
+    _type: pubid:itu:handbook
+    sector: R
+    number: '28'
+    year: '1996'
+  representations:
+    human: ITU-R 28.HDB (1996)
+    urn: urn:itu:r:28:1996
+  style: v3
+- id: itu.handbook.0550
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -89,7 +299,7 @@
     human: ITU-R 30.HDB
     urn: urn:itu:r:30
   style: v3
-- id: itu.handbook.0052
+- id: itu.handbook.0552
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -98,7 +308,7 @@
     human: ITU-R 31.HDB
     urn: urn:itu:r:31
   style: v3
-- id: itu.handbook.0054
+- id: itu.handbook.0554
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -107,7 +317,7 @@
     human: ITU-R 32.HDB
     urn: urn:itu:r:32
   style: v3
-- id: itu.handbook.0056
+- id: itu.handbook.0556
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -116,7 +326,7 @@
     human: ITU-R 33.HDB
     urn: urn:itu:r:33
   style: v3
-- id: itu.handbook.0062
+- id: itu.handbook.0562
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -125,7 +335,7 @@
     human: ITU-R 39.HDB
     urn: urn:itu:r:39
   style: v3
-- id: itu.handbook.0065
+- id: itu.handbook.0565
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -134,7 +344,7 @@
     human: ITU-R 41.HDB
     urn: urn:itu:r:41
   style: v3
-- id: itu.handbook.0067
+- id: itu.handbook.0567
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -143,7 +353,7 @@
     human: ITU-R 42.HDB
     urn: urn:itu:r:42
   style: v3
-- id: itu.handbook.0070
+- id: itu.handbook.0570
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -152,7 +362,7 @@
     human: ITU-R 44.HDB
     urn: urn:itu:r:44
   style: v3
-- id: itu.handbook.0072
+- id: itu.handbook.0572
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -161,7 +371,7 @@
     human: ITU-R 45.HDB
     urn: urn:itu:r:45
   style: v3
-- id: itu.handbook.0080
+- id: itu.handbook.0580
   identifier:
     _type: pubid:itu:handbook
     sector: R
@@ -170,7 +380,7 @@
     human: ITU-R 53.HDB
     urn: urn:itu:r:53
   style: v3
-- id: itu.handbook.0082
+- id: itu.handbook.0582
   identifier:
     _type: pubid:itu:handbook
     sector: R

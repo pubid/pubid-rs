@@ -21,7 +21,7 @@
     human: ANSI C37.61-1973 and IEEE Std 321-1973
     urn: urn:ieee:ansi-ieee:C37.61:1973
   style: v3
-- id: ieee.dual_published.0671
+- id: ieee.dual_published.0678
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -46,7 +46,7 @@
   non_normalized_aliases:
   - spelling: ANSI/IEEE Std 802.3p and Std 802.3q
     style: v3
-- id: ieee.dual_published.0822
+- id: ieee.dual_published.0841
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -75,7 +75,7 @@
   non_normalized_aliases:
   - spelling: IEC 60076-21:2011 Edition 1.0 2011-12 IEEE Std C57.15
     style: v3
-- id: ieee.dual_published.0828
+- id: ieee.dual_published.0849
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -98,7 +98,7 @@
   non_normalized_aliases:
   - spelling: IEC 62014-5 IEEE Std 1734-2011
     style: v3
-- id: ieee.dual_published.0829
+- id: ieee.dual_published.0850
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -123,7 +123,7 @@
   non_normalized_aliases:
   - spelling: IEC 62032-2005 IEEE C57.135-2005
     style: v3
-- id: ieee.dual_published.0830
+- id: ieee.dual_published.0853
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -145,7 +145,7 @@
   non_normalized_aliases:
   - spelling: IEC 62270 Edition 2.0 2013-09 IEEE Std 1249
     style: v3
-- id: ieee.dual_published.0832
+- id: ieee.dual_published.0855
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -169,7 +169,7 @@
     human: IEC 62271-111 and IEEE Std C37.60-2018
     urn: urn:ieee:iec-ieee:62271-111
   style: v3
-- id: ieee.dual_published.0833
+- id: ieee.dual_published.0857
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -191,7 +191,7 @@
   non_normalized_aliases:
   - spelling: IEC 62530 Edition 2.0 2011-05 IEEE Std 1800
     style: v3
-- id: ieee.dual_published.0834
+- id: ieee.dual_published.0859
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -213,7 +213,7 @@
   non_normalized_aliases:
   - spelling: IEC 62624 Edition 1.0 2009-08 IEEE Std 1650
     style: v3
-- id: ieee.dual_published.0835
+- id: ieee.dual_published.0860
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -238,7 +238,7 @@
   non_normalized_aliases:
   - spelling: IEC 63003 Edition 1.0 2015-12 IEEE Std 1505.1
     style: v3
-- id: ieee.dual_published.0836
+- id: ieee.dual_published.0861
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -260,7 +260,7 @@
   non_normalized_aliases:
   - spelling: IEC 63004 Edition 1.0 2015-12 IEEE Std 1505
     style: v3
-- id: ieee.dual_published.0837
+- id: ieee.dual_published.0862
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -282,7 +282,7 @@
   non_normalized_aliases:
   - spelling: IEC 63147 Edition 1.0 2017-12 IEEE Std 497
     style: v3
-- id: ieee.dual_published.2646
+- id: ieee.dual_published.3008
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -308,7 +308,7 @@
     human: IEEE P1680.4/D1 and NSF/ANSI 426, August 2016
     urn: urn:ieee:ieee-nsf:1680.4
   style: v3
-- id: ieee.dual_published.2647
+- id: ieee.dual_published.3009
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -334,7 +334,7 @@
     human: IEEE P1680.4/D2 and NSF/ANSI 426, January 2017
     urn: urn:ieee:ieee-nsf:1680.4
   style: v3
-- id: ieee.dual_published.2649
+- id: ieee.dual_published.3011
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -360,7 +360,7 @@
     human: IEEE P1680.4/D3 and NSF/ANSI 426, May 2017
     urn: urn:ieee:ieee-nsf:1680.4
   style: v3
-- id: ieee.dual_published.4933
+- id: ieee.dual_published.5295
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -388,7 +388,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 1076.1 IEC 61691-6 Edition 1.0 2009-12
     style: v3
-- id: ieee.dual_published.4949
+- id: ieee.dual_published.5311
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -410,7 +410,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 108-1955; AIEE 450-April 1955
     style: v3
-- id: ieee.dual_published.4950
+- id: ieee.dual_published.5312
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -430,7 +430,7 @@
     human: IEEE Std 108-1955 and AIEE No. 450, April 1955
     urn: urn:ieee:ieee-aiee:108:1955
   style: v3
-- id: ieee.dual_published.5171
+- id: ieee.dual_published.5533
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -454,7 +454,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 120-1955; ASME PTC 19.6-1955
     style: v3
-- id: ieee.dual_published.5257
+- id: ieee.dual_published.5619
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -477,7 +477,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 1249-2013 IEC 62270 Edition 2.0 2013-09
     style: v3
-- id: ieee.dual_published.6431
+- id: ieee.dual_published.6793
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -502,7 +502,7 @@
   non_normalized_aliases:
   - spelling: 'IEEE Std 309-1999: ANSI N42.3-1999'
     style: v3
-- id: ieee.dual_published.6985
+- id: ieee.dual_published.7347
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -528,7 +528,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 802.10e-1993 and IEEE std 802.10f-1993
     style: v3
-- id: ieee.dual_published.7090
+- id: ieee.dual_published.7452
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -559,7 +559,7 @@
   - spelling: IEEE Std 802.16e-2005 and IEEE Std 802.16-2004/Cor 1-2005 (Amendment
       and Corrigendum to IEEE Std 802.16-2004)
     style: v3
-- id: ieee.dual_published.7296
+- id: ieee.dual_published.7658
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -587,7 +587,7 @@
   - spelling: 'IEEE Std 802.3u-1995 (Supplement to ISO/IEC 8802-3: 1993; ANSI/IEEE
       Std 802.3, 1993 Edition)'
     style: v3
-- id: ieee.dual_published.7303
+- id: ieee.dual_published.7665
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -613,7 +613,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 802.5r and IEEE 802.5j, 1998 Edition (ISO/IEC 8802-5:1998/Amd.1)
     style: v2
-- id: ieee.dual_published.7308
+- id: ieee.dual_published.7670
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -639,7 +639,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 802.6c-1993 and Std 802.6h-1993
     style: v3
-- id: ieee.dual_published.7449
+- id: ieee.dual_published.7811
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -659,7 +659,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 960-1989, Std 1177-1989
     style: v3
-- id: ieee.dual_published.7451
+- id: ieee.dual_published.7813
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -679,7 +679,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 960-1993, IEEE Std 1177-1993
     style: v3
-- id: ieee.dual_published.9048
+- id: ieee.dual_published.9410
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -707,7 +707,7 @@
   non_normalized_aliases:
   - spelling: 'ISO/IEC13210: 1994 (E) ANSI/IEEE Std 1003.3-1991'
     style: v3
-- id: ieee.dual_published.9060
+- id: ieee.dual_published.9422
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -739,7 +739,7 @@
   - spelling: 'International Standard ISO/IEC 8802-9: 1996(E) ANSI/IEEE Std 802.9,
       1996 Edition'
     style: v3
-- id: ieee.dual_published.9358
+- id: ieee.dual_published.9720
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:

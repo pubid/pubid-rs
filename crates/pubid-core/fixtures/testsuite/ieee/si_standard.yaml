@@ -1,5 +1,5 @@
 ---
-- id: ieee.si_standard.9001
+- id: ieee.si_standard.9363
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -20,7 +20,7 @@
   non_normalized_aliases:
   - spelling: IEEE PSI 10/D2, October 2010
     style: v3
-- id: ieee.si_standard.9002
+- id: ieee.si_standard.9364
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -38,7 +38,7 @@
     human: IEEE/ASTM PSI 10/D2, October 2015
     urn: urn:ieee:ieee-astm:si:10:2015:draft./D2:October
   style: v3
-- id: ieee.si_standard.9003
+- id: ieee.si_standard.9365
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -56,7 +56,7 @@
     human: IEEE/ASTM PSI 10/D3, October 2010
     urn: urn:ieee:ieee-astm:si:10:2010:draft./D3:October
   style: v3
-- id: ieee.si_standard.9004
+- id: ieee.si_standard.9366
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -74,7 +74,7 @@
     human: IEEE/ASTM PSI 10/D3, October 2015
     urn: urn:ieee:ieee-astm:si:10:2015:draft./D3:October
   style: v3
-- id: ieee.si_standard.9005
+- id: ieee.si_standard.9367
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -90,7 +90,7 @@
     human: IEEE/ASTM SI 10-1997
     urn: urn:ieee:ieee-astm:si:10:1997
   style: v3
-- id: ieee.si_standard.9006
+- id: ieee.si_standard.9368
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -109,7 +109,7 @@
   non_normalized_aliases:
   - spelling: IEEE/ASTM SI 10-2002 (Revision of IEEE/ASTM SI 10-1997)
     style: v3
-- id: ieee.si_standard.9007
+- id: ieee.si_standard.9369
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -128,7 +128,7 @@
   non_normalized_aliases:
   - spelling: IEEE/ ASTM SI 10-2010 (Revision of IEEE/ASTM SI 10-2002)
     style: v3
-- id: ieee.si_standard.9008
+- id: ieee.si_standard.9370
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'

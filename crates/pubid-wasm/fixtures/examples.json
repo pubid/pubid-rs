@@ -110,18 +110,18 @@
     },
     {
       "id": "ansi.standard.0003",
+      "input": "ANSI C135.2-1987",
+      "urn": "urn:ansi:C135.2:1987"
+    },
+    {
+      "id": "ansi.standard.0004",
       "input": "ANSI C135.22-1988",
       "urn": "urn:ansi:C135.22:1988"
     },
     {
-      "id": "ansi.standard.0004",
+      "id": "ansi.standard.0005",
       "input": "ANSI C135.30-1988",
       "urn": "urn:ansi:C135.30:1988"
-    },
-    {
-      "id": "ansi.standard.0005",
-      "input": "ANSI C135.31-1988",
-      "urn": "urn:ansi:C135.31:1988"
     }
   ],
   "api": [
@@ -342,27 +342,27 @@
   ],
   "bsi_pfs": [
     {
-      "id": "bsi_pfs.adopted_european_norm.0315",
+      "id": "bsi_pfs.adopted_european_norm.0412",
       "input": "BS EN 1073-2:2002",
       "urn": "urn:bsi:bs:1073:-2:2002"
     },
     {
-      "id": "bsi_pfs.adopted_european_norm.0316",
+      "id": "bsi_pfs.adopted_european_norm.0413",
       "input": "BS EN 111000:1993",
       "urn": "urn:bsi:bs:111000:1993"
     },
     {
-      "id": "bsi_pfs.adopted_european_norm.0317",
+      "id": "bsi_pfs.adopted_european_norm.0414",
       "input": "BS EN 111001:1996",
       "urn": "urn:bsi:bs:111001:1996"
     },
     {
-      "id": "bsi_pfs.adopted_european_norm.0318",
+      "id": "bsi_pfs.adopted_european_norm.0415",
       "input": "BS EN 112000:1997",
       "urn": "urn:bsi:bs:112000:1997"
     },
     {
-      "id": "bsi_pfs.adopted_european_norm.0319",
+      "id": "bsi_pfs.adopted_european_norm.0416",
       "input": "BS EN 112001:1997",
       "urn": "urn:bsi:bs:112001:1997"
     }
@@ -1004,44 +1004,44 @@
       "urn": "urn:iso:std:iec:62366:-1:amd:1:2020:v1"
     },
     {
-      "id": "iso.amendment.0062",
-      "input": "ISO 10231:2003/Amd 1:2015",
-      "urn": "urn:iso:std:iso:10231:amd:1:2015:v1"
+      "id": "iso.amendment.0011",
+      "input": "IEC 62752/CD Amd 1",
+      "urn": "urn:iso:std:iec:62752:stage-30.00:amd:1:v1"
     },
     {
-      "id": "iso.amendment.0199",
-      "input": "ISO 105-B01:1994/AMD 1:1998",
-      "urn": "urn:iso:std:iso:105:-B01:amd:1:1998:v1"
+      "id": "iso.amendment.0012",
+      "input": "IEC 62752:2016/CD Amd 1",
+      "urn": "urn:iso:std:iec:62752:stage-30.00:amd:1:v1"
     },
     {
-      "id": "iso.amendment.0202",
-      "input": "ISO 105-B02:1994/AMD 1:1998",
-      "urn": "urn:iso:std:iso:105:-B02:amd:1:1998:v1"
+      "id": "iso.amendment.0013",
+      "input": "IEC 62752:2016/CD Amd 1(E)",
+      "urn": "urn:iso:std:iec:62752:stage-30.00:amd:1:v1:en"
     }
   ],
   "itu": [
     {
-      "id": "itu.addendum.2346",
+      "id": "itu.addendum.2846",
       "input": "ITU-T I.363 (1993) Add. 1 (11/1993)",
       "urn": "urn:itu:t:I.363:1993:1:11/1993"
     },
     {
-      "id": "itu.addendum.2387",
+      "id": "itu.addendum.2887",
       "input": "ITU-T M.3010 (1996) Add. 1 (06/1998)",
       "urn": "urn:itu:t:M.3010:1996:1:06/1998"
     },
     {
-      "id": "itu.addendum.2403",
+      "id": "itu.addendum.2903",
       "input": "ITU-T O.191 (1997) Add. 1 (10/1997)",
       "urn": "urn:itu:t:O.191:1997:1:10/1997"
     },
     {
-      "id": "itu.addendum.2420",
+      "id": "itu.addendum.2920",
       "input": "ITU-T Q.1218 (1995) Add. 1 (09/1997)",
       "urn": "urn:itu:t:Q.1218:1995:1:09/1997"
     },
     {
-      "id": "itu.addendum.2423",
+      "id": "itu.addendum.2923",
       "input": "ITU-T Q.1400 (1993) Add. 1 (02/1995)",
       "urn": "urn:itu:t:Q.1400:1993:1:02/1995"
     }
@@ -1448,29 +1448,29 @@
   ],
   "wmo": [
     {
-      "id": "wmo.annex.0011",
+      "id": "wmo.annex.0403",
       "input": "S-411 Annex A",
       "urn": "urn:mrn:wmo:pub:s-411:annex-a"
     },
     {
       "id": "wmo.publication.0001",
-      "input": "GAW Report No. 285",
-      "urn": "urn:mrn:wmo:pub:gaw-285"
+      "input": "GAW Report No. 1",
+      "urn": "urn:mrn:wmo:pub:gaw-1"
     },
     {
       "id": "wmo.publication.0002",
-      "input": "GAW Report No. 312",
-      "urn": "urn:mrn:wmo:pub:gaw-312"
+      "input": "GAW Report No. 10",
+      "urn": "urn:mrn:wmo:pub:gaw-10"
     },
     {
       "id": "wmo.publication.0003",
-      "input": "JCOMM Technical Report No. 14",
-      "urn": "urn:mrn:wmo:pub:jcomm-tr-14"
+      "input": "GAW Report No. 100",
+      "urn": "urn:mrn:wmo:pub:gaw-100"
     },
     {
       "id": "wmo.publication.0004",
-      "input": "JCOMM Technical Report No. 24",
-      "urn": "urn:mrn:wmo:pub:jcomm-tr-24"
+      "input": "GAW Report No. 101",
+      "urn": "urn:mrn:wmo:pub:gaw-101"
     }
   ],
   "xsf": [

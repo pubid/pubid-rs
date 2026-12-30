@@ -1,12 +1,18 @@
 # Vendored artifact provenance
 
 > **Latest re-vendor:** the envelopes are byte-copied from
-> `pubid/pubid-grammar@d39eb3e9628f6f914e37096d5d33dbb728dd9589`,
-> `artifacts/<flavor>.json` (the `grammar_ref` pin), after the bsi
-> spaced-adopted-chain round (pubid-grammar#221): only `bsi.json` moved —
-> its embedded accept/example rows gained the spaced adopted chains, the
-> rules are unchanged — and the other 59 envelopes are byte-identical to
-> the previous pin. The table below is refreshed to the pinned files.
+> `pubid/pubid-grammar@faeb435c02066e057aa897f707fd24fb27701b2d`,
+> `artifacts/<flavor>.json` (the `grammar_ref` pin), after the bsi_pfs
+> PFS round (pubid-grammar#222): only `bsi_pfs.json` moved — its envelope
+> is NEW (compiled from the #190 `definitions/bsi.pfs` surfaces: the
+> AddendumDocument wrapper, `BSI Flex`, the Index and TestMethod select
+> faces, the `AMD` keyword-suffix supplements, the reaffirmation marker on
+> the wrapper, the spaced adopted-chain folds, the `IWA` / `CISPR TR`
+> adopted leads, the print-code / supplement-code / widened-part BS faces
+> and the plain-string edition column; checksum
+> `sha256:33166021d02708a05f6d7b0e2df37b3332c4241d17833183f3280f389358a7a6`)
+> — and the other 58 envelopes are byte-identical to the previous pin.
+> The table below is refreshed to the pinned files.
 
 
 The `*.json` envelopes in this directory are byte-copied from
@@ -57,7 +63,7 @@ checkout.
 | asd_stan | `bdeb6aa2cc260e92298d74397f5211386b12957918660b4f42c1476f227e127e` |
 | bsi | `be99805ee5182b5bc9546438027de68105f109e7e1fdf887a27b02a20f7376d0` |
 | bipm | `1d05fe3efc55d796ccb929a0cadafa77679469a3152ab4cd0074d42b99e82f0c` |
-| bsi_pfs | `7663b22e3f164e290596d2dcc554c271121e537e46721b8be9806f233b2525d0` |
+| bsi_pfs | `4cc4ffd74cc0fb9641e5c98e600566f483db75716db2b7d1c1cee98353b7e2b0` |
 | calconnect_pfs | `c7dc1a203d4012a43c001dba32b49858f9a9473063f497f94e503c697648c9a7` |
 | calconnect | `39dc5ab533aa941e6dd11885c0f6ad2f8eec71ec8312a99ff62bb8315615992e` |
 | ccsds | `b378059148e23ec1404e7143245f2cc775b8c6e5173c02b5fa367596a039b55a` |

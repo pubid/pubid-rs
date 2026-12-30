@@ -701,7 +701,7 @@
     human: ANSI C37.27-1972 (IEEE Std 331-1972)
     urn: urn:ieee:ansi:C37.27:1972
   style: v3
-- id: ieee.adopted_standard.0672
+- id: ieee.adopted_standard.0680
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -730,7 +730,7 @@
   non_normalized_aliases:
   - spelling: ANSI/IEEE Std 802.5-1992 (ISO/IEC 8802-5)
     style: v3
-- id: ieee.adopted_standard.0673
+- id: ieee.adopted_standard.0681
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -759,7 +759,7 @@
   non_normalized_aliases:
   - spelling: ANSI/IEEE Std 802.5-1998 (ISO/IEC 8802-5)
     style: v3
-- id: ieee.adopted_standard.0759
+- id: ieee.adopted_standard.0770
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -781,7 +781,7 @@
     human: ANSI/IEEE C37.92-1969 (IEEE Std 288-1969)
     urn: urn:ieee:ansi/ieee:C37.92:1969
   style: v3
-- id: ieee.adopted_standard.0823
+- id: ieee.adopted_standard.0842
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -804,7 +804,7 @@
     human: IEC 61523-4 Edition 1.0 2015-03 (IEEE Std 1801-2013)
     urn: urn:ieee:iec:61523-4:2015
   style: v3
-- id: ieee.adopted_standard.0831
+- id: ieee.adopted_standard.0854
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -828,7 +828,7 @@
     human: IEC 62271-111 (IEEE Std C37.60-2018)
     urn: urn:ieee:iec:62271-111
   style: v3
-- id: ieee.adopted_standard.4455
+- id: ieee.adopted_standard.4817
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -852,7 +852,7 @@
   non_normalized_aliases:
   - spelling: IEEE PC37.111/D4, January 2012 (IEC 60255-24 ED2)
     style: v3
-- id: ieee.adopted_standard.5464
+- id: ieee.adopted_standard.5826
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -871,7 +871,7 @@
     human: IEEE Std 144-1971 (ANSI C37.24-1971)
     urn: urn:ieee:ieee:144:1971
   style: v3
-- id: ieee.adopted_standard.5555
+- id: ieee.adopted_standard.5917
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -890,7 +890,7 @@
     human: IEEE Std 149-1955 (ANSI C16.11-1971)
     urn: urn:ieee:ieee:149:1955
   style: v3
-- id: ieee.adopted_standard.5700
+- id: ieee.adopted_standard.6062
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -906,7 +906,7 @@
     human: IEEE Std 159-1972 (52 IRE 7 S2)
     urn: urn:ieee:ieee:159:1972
   style: v3
-- id: ieee.adopted_standard.5879
+- id: ieee.adopted_standard.6241
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -928,7 +928,7 @@
   non_normalized_aliases:
   - spelling: IEEE 167-1966 (ANSI C16.37-1971)
     style: v3
-- id: ieee.adopted_standard.5955
+- id: ieee.adopted_standard.6317
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -947,7 +947,7 @@
     human: IEEE Std 172-1971 (ANSI C16.26-1972)
     urn: urn:ieee:ieee:172:1971
   style: v3
-- id: ieee.adopted_standard.5978
+- id: ieee.adopted_standard.6340
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -963,7 +963,7 @@
     human: IEEE Std 175-1960 (60 IRE 13 S1)
     urn: urn:ieee:ieee:175:1960
   style: v3
-- id: ieee.adopted_standard.5981
+- id: ieee.adopted_standard.6343
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -982,7 +982,7 @@
     human: IEEE Std 176-1949 (ANSI C83.3-1951)
     urn: urn:ieee:ieee:176:1949
   style: v3
-- id: ieee.adopted_standard.5986
+- id: ieee.adopted_standard.6348
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1001,7 +1001,7 @@
     human: IEEE Std 178-1958 (ANSI C83.23-1960)
     urn: urn:ieee:ieee:178:1958
   style: v3
-- id: ieee.adopted_standard.5996
+- id: ieee.adopted_standard.6358
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1020,7 +1020,7 @@
     human: IEEE Std 179-1961 (ANSI C83.24-1962)
     urn: urn:ieee:ieee:179:1961
   style: v3
-- id: ieee.adopted_standard.6004
+- id: ieee.adopted_standard.6366
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1039,7 +1039,7 @@
     human: IEEE Std 18-1968 (ANSI C55.1-1968)
     urn: urn:ieee:ieee:18:1968
   style: v3
-- id: ieee.adopted_standard.6164
+- id: ieee.adopted_standard.6526
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1058,7 +1058,7 @@
     human: IEEE Std 20-1973 (ANSI C37.13-1973)
     urn: urn:ieee:ieee:20:1973
   style: v3
-- id: ieee.adopted_standard.6208
+- id: ieee.adopted_standard.6570
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1080,7 +1080,7 @@
     human: IEEE Std 21-1964 (ASA C76.1-1964)
     urn: urn:ieee:ieee:21:1964
   style: v3
-- id: ieee.adopted_standard.6209
+- id: ieee.adopted_standard.6571
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1099,7 +1099,7 @@
     human: IEEE Std 211-1969 (ANSI C16.40-1972)
     urn: urn:ieee:ieee:211:1969
   style: v3
-- id: ieee.adopted_standard.6222
+- id: ieee.adopted_standard.6584
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1118,7 +1118,7 @@
     human: IEEE Std 219-1961 (ANSI S1.5-1963)
     urn: urn:ieee:ieee:219:1961
   style: v3
-- id: ieee.adopted_standard.6229
+- id: ieee.adopted_standard.6591
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1137,7 +1137,7 @@
     human: IEEE Std 24-1977 (ANSI C76.2-1977)
     urn: urn:ieee:ieee:24:1977
   style: v3
-- id: ieee.adopted_standard.6314
+- id: ieee.adopted_standard.6676
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1156,7 +1156,7 @@
     human: IEEE Std 273-1967 (ANSI C36.91-1972)
     urn: urn:ieee:ieee:273:1967
   style: v3
-- id: ieee.adopted_standard.6356
+- id: ieee.adopted_standard.6718
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1175,7 +1175,7 @@
     human: IEEE Std 285-1968 (ANSI C16.42-1972)
     urn: urn:ieee:ieee:285:1968
   style: v3
-- id: ieee.adopted_standard.6409
+- id: ieee.adopted_standard.6771
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1194,7 +1194,7 @@
     human: IEEE Std 301-1969 (ANSI N42.2-1969)
     urn: urn:ieee:ieee:301:1969
   style: v3
-- id: ieee.adopted_standard.6434
+- id: ieee.adopted_standard.6796
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1216,7 +1216,7 @@
   non_normalized_aliases:
   - spelling: IEEE 315-1971 (ANSI Y32.2-1970)
     style: v3
-- id: ieee.adopted_standard.6438
+- id: ieee.adopted_standard.6800
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1235,7 +1235,7 @@
     human: IEEE Std 317-1972 (ANSI N45.3-1973)
     urn: urn:ieee:ieee:317:1972
   style: v3
-- id: ieee.adopted_standard.6446
+- id: ieee.adopted_standard.6808
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1254,7 +1254,7 @@
     human: IEEE Std 320-1972 (ANSI C37.010-1972)
     urn: urn:ieee:ieee:320:1972
   style: v3
-- id: ieee.adopted_standard.6447
+- id: ieee.adopted_standard.6809
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1273,7 +1273,7 @@
     human: IEEE Std 321-1973 (ANSI C37.61-1973)
     urn: urn:ieee:ieee:321:1973
   style: v3
-- id: ieee.adopted_standard.6448
+- id: ieee.adopted_standard.6810
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1292,7 +1292,7 @@
     human: IEEE Std 322-1971 (ANSI Z210.2-1972)
     urn: urn:ieee:ieee:322:1971
   style: v3
-- id: ieee.adopted_standard.6453
+- id: ieee.adopted_standard.6815
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1311,7 +1311,7 @@
     human: IEEE Std 325-1971 (ANSI N42.8-1972)
     urn: urn:ieee:ieee:325:1971
   style: v3
-- id: ieee.adopted_standard.6455
+- id: ieee.adopted_standard.6817
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1330,7 +1330,7 @@
     human: IEEE Std 328-1971 (ANSI C37.0721-1971)
     urn: urn:ieee:ieee:328:1971
   style: v3
-- id: ieee.adopted_standard.6456
+- id: ieee.adopted_standard.6818
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1349,7 +1349,7 @@
     human: IEEE Std 331-1972 (ANSI C37.27-1972)
     urn: urn:ieee:ieee:331:1972
   style: v3
-- id: ieee.adopted_standard.6470
+- id: ieee.adopted_standard.6832
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1369,7 +1369,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 338-1971/ANSI N41.3
     style: v3
-- id: ieee.adopted_standard.6475
+- id: ieee.adopted_standard.6837
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1388,7 +1388,7 @@
     human: IEEE Std 339-1972 (ANSI C37.074-1972)
     urn: urn:ieee:ieee:339:1972
   style: v3
-- id: ieee.adopted_standard.6476
+- id: ieee.adopted_standard.6838
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1407,7 +1407,7 @@
     human: IEEE Std 340-1972 (ANSI C37.076-1972)
     urn: urn:ieee:ieee:340:1972
   style: v3
-- id: ieee.adopted_standard.6477
+- id: ieee.adopted_standard.6839
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1426,7 +1426,7 @@
     human: IEEE Std 341-1972 (ANSI C37.073-1972)
     urn: urn:ieee:ieee:341:1972
   style: v3
-- id: ieee.adopted_standard.6478
+- id: ieee.adopted_standard.6840
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1445,7 +1445,7 @@
     human: IEEE Std 342-1973 (ANSI C37.0731-1973)
     urn: urn:ieee:ieee:342:1973
   style: v3
-- id: ieee.adopted_standard.6479
+- id: ieee.adopted_standard.6841
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1464,7 +1464,7 @@
     human: IEEE Std 343-1972 (ANSI C37.078-1972)
     urn: urn:ieee:ieee:343:1972
   style: v3
-- id: ieee.adopted_standard.6480
+- id: ieee.adopted_standard.6842
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1481,7 +1481,7 @@
     human: IEEE Std 344-1971 (ANSI N41.7)
     urn: urn:ieee:ieee:344:1971
   style: v3
-- id: ieee.adopted_standard.6484
+- id: ieee.adopted_standard.6846
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1500,7 +1500,7 @@
     human: IEEE Std 345-1972 (ANSI C57.100-1974)
     urn: urn:ieee:ieee:345:1972
   style: v3
-- id: ieee.adopted_standard.6486
+- id: ieee.adopted_standard.6848
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1519,7 +1519,7 @@
     human: IEEE Std 347-1972 (ANSI S4.6-1973)
     urn: urn:ieee:ieee:347:1972
   style: v3
-- id: ieee.adopted_standard.6496
+- id: ieee.adopted_standard.6858
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1538,7 +1538,7 @@
     human: IEEE Std 357-1973 (ANSI C37.95-1974)
     urn: urn:ieee:ieee:357:1973
   style: v3
-- id: ieee.adopted_standard.6504
+- id: ieee.adopted_standard.6866
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1557,7 +1557,7 @@
     human: IEEE Std 379-1972 (ANSI N41.2-1972)
     urn: urn:ieee:ieee:379:1972
   style: v3
-- id: ieee.adopted_standard.6523
+- id: ieee.adopted_standard.6885
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1576,7 +1576,7 @@
     human: IEEE Std 386-1974 (ANSI C119.2-1974)
     urn: urn:ieee:ieee:386:1974
   style: v3
-- id: ieee.adopted_standard.6569
+- id: ieee.adopted_standard.6931
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1593,7 +1593,7 @@
     human: IEEE Std 420-1973 (ANSI N41.17)
     urn: urn:ieee:ieee:420:1973
   style: v3
-- id: ieee.adopted_standard.6599
+- id: ieee.adopted_standard.6961
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1610,7 +1610,7 @@
     human: IEEE Std 430-1972 (ANSI C63.11)
     urn: urn:ieee:ieee:430:1972
   style: v3
-- id: ieee.adopted_standard.6785
+- id: ieee.adopted_standard.7147
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1633,7 +1633,7 @@
   - spelling: IEEE Std 588-1976 (ANSI C37.86-1975) (Revision of IEEE Std 288-1969
       and IEEE Std 328-1971)
     style: v3
-- id: ieee.adopted_standard.7415
+- id: ieee.adopted_standard.7777
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1652,7 +1652,7 @@
     human: IEEE Std 91-1973 (ANSI Y32.14-1973)
     urn: urn:ieee:ieee:91:1973
   style: v3
-- id: ieee.adopted_standard.7597
+- id: ieee.adopted_standard.7959
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1675,7 +1675,7 @@
     human: IEEE Std C37.111-2013 (IEC 60255-24:2013-04 ED2)
     urn: urn:ieee:ieee:C37.111:2013
   style: v3
-- id: ieee.adopted_standard.7598
+- id: ieee.adopted_standard.7960
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1701,7 +1701,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std C37.111-2013 (IEC 60255-24 Edition 2.0 2013-04) - Redline
     style: v3
-- id: ieee.adopted_standard.8499
+- id: ieee.adopted_standard.8861
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1723,7 +1723,7 @@
   non_normalized_aliases:
   - spelling: IEEE Unapproved Draft Std P1635/ASHRAE 21_D4, Jan 2010
     style: v3
-- id: ieee.adopted_standard.8872
+- id: ieee.adopted_standard.9234
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1747,7 +1747,7 @@
   non_normalized_aliases:
   - spelling: IEEE Unapproved Draft Std PC37.082_IEC62271-113/D2, Jan 2010
     style: v3
-- id: ieee.adopted_standard.9353
+- id: ieee.adopted_standard.9715
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1769,7 +1769,7 @@
   non_normalized_aliases:
   - spelling: NACE SP0215-2015/IEEE Std 1839-2014
     style: v3
-- id: ieee.adopted_standard.9354
+- id: ieee.adopted_standard.9716
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -1791,7 +1791,7 @@
   non_normalized_aliases:
   - spelling: NACE SP0315-2015/IEEE Std 1835-2014
     style: v3
-- id: ieee.adopted_standard.9355
+- id: ieee.adopted_standard.9717
   identifier:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:

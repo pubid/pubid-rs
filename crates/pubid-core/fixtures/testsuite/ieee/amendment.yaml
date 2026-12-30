@@ -1,5 +1,5 @@
 ---
-- id: ieee.amendment.7396
+- id: ieee.amendment.7758
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -19,7 +19,7 @@
   non_normalized_aliases:
   - spelling: IEEE 8802-1AE:2013/Amd.1-2015
     style: v2
-- id: ieee.amendment.7397
+- id: ieee.amendment.7759
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -39,7 +39,7 @@
   non_normalized_aliases:
   - spelling: IEEE 8802-1AE:2013/Amd.2-2015
     style: v2
-- id: ieee.amendment.7398
+- id: ieee.amendment.7760
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -58,7 +58,7 @@
   non_normalized_aliases:
   - spelling: IEEE 8802-1X:2013/Amd. 1
     style: v3
-- id: ieee.amendment.7400
+- id: ieee.amendment.7762
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -74,7 +74,7 @@
     human: IEEE Std 8802-2-1994/Amd 3
     urn: urn:ieee:ieee:1994
   style: v3
-- id: ieee.amendment.7401
+- id: ieee.amendment.7763
   identifier:
     _type: pubid:ieee:amendment
     number: '10'
@@ -94,7 +94,7 @@
   non_normalized_aliases:
   - spelling: IEEE 8802-3:2021/Amd 10-2021
     style: v3
-- id: ieee.amendment.9123
+- id: ieee.amendment.9485
   identifier:
     _type: pubid:ieee:amendment
     number: '5'
@@ -117,7 +117,7 @@
   non_normalized_aliases:
   - spelling: IS0/IEC/IEEE 8802-11:2012/Amd.5:2015(E) (Adoption of IEEE Std 802.11af-2014)
     style: v2
-- id: ieee.amendment.9125
+- id: ieee.amendment.9487
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -142,7 +142,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2012/Amd.1:2014(E)
     style: v2
-- id: ieee.amendment.9126
+- id: ieee.amendment.9488
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -167,7 +167,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2012/Amd.2:2014(E)
     style: v2
-- id: ieee.amendment.9127
+- id: ieee.amendment.9489
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -192,7 +192,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2012/Amd.3:2014(E)
     style: v2
-- id: ieee.amendment.9129
+- id: ieee.amendment.9491
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -217,7 +217,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2018/Amd.1:2019(E)
     style: v2
-- id: ieee.amendment.9130
+- id: ieee.amendment.9492
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -242,7 +242,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2018/Amd.2:2019(E)
     style: v2
-- id: ieee.amendment.9131
+- id: ieee.amendment.9493
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -267,7 +267,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2018/Amd.3:2020(E)
     style: v2
-- id: ieee.amendment.9132
+- id: ieee.amendment.9494
   identifier:
     _type: pubid:ieee:amendment
     number: '4'
@@ -292,7 +292,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2018/Amd.4:2020(E)
     style: v2
-- id: ieee.amendment.9133
+- id: ieee.amendment.9495
   identifier:
     _type: pubid:ieee:amendment
     number: '5'
@@ -317,7 +317,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2018/Amd.5:2020(E)
     style: v2
-- id: ieee.amendment.9141
+- id: ieee.amendment.9503
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -342,7 +342,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1AE:2013/Amd.3:2018(E)
     style: v2
-- id: ieee.amendment.9152
+- id: ieee.amendment.9514
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -367,7 +367,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1CM:2019/Amd.1:2021(E)
     style: v2
-- id: ieee.amendment.9154
+- id: ieee.amendment.9516
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -392,7 +392,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2016/Amd.1:2017(E)
     style: v2
-- id: ieee.amendment.9155
+- id: ieee.amendment.9517
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -417,7 +417,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2016/Amd.2:2018(E)
     style: v2
-- id: ieee.amendment.9156
+- id: ieee.amendment.9518
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -442,7 +442,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2016/Amd.3:2017(E)
     style: v2
-- id: ieee.amendment.9157
+- id: ieee.amendment.9519
   identifier:
     _type: pubid:ieee:amendment
     number: '6'
@@ -467,7 +467,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2016/Amd.6:2019(E)
     style: v2
-- id: ieee.amendment.9158
+- id: ieee.amendment.9520
   identifier:
     _type: pubid:ieee:amendment
     number: '7'
@@ -492,7 +492,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2016/Amd.7:2019(E)
     style: v2
-- id: ieee.amendment.9161
+- id: ieee.amendment.9523
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -517,7 +517,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2020/Amd.3:2021(E)
     style: v2
-- id: ieee.amendment.9162
+- id: ieee.amendment.9524
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -541,7 +541,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2020/Amd.2:2021
     style: v2
-- id: ieee.amendment.9168
+- id: ieee.amendment.9530
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -566,7 +566,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-22:2015/Amd.1:2017(E)
     style: v2
-- id: ieee.amendment.9169
+- id: ieee.amendment.9531
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -591,7 +591,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-22.2:2015/Amd.2:2017(E)
     style: v2
-- id: ieee.amendment.9172
+- id: ieee.amendment.9534
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -616,7 +616,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd 1:2017(E)
     style: v3
-- id: ieee.amendment.9173
+- id: ieee.amendment.9535
   identifier:
     _type: pubid:ieee:amendment
     number: '10'
@@ -641,7 +641,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.10:2019(E)
     style: v2
-- id: ieee.amendment.9174
+- id: ieee.amendment.9536
   identifier:
     _type: pubid:ieee:amendment
     number: '11'
@@ -666,7 +666,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.11:2019(E)
     style: v2
-- id: ieee.amendment.9175
+- id: ieee.amendment.9537
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -691,7 +691,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd 2:2017(E)
     style: v3
-- id: ieee.amendment.9176
+- id: ieee.amendment.9538
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -716,7 +716,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.3:2017(E)
     style: v2
-- id: ieee.amendment.9177
+- id: ieee.amendment.9539
   identifier:
     _type: pubid:ieee:amendment
     number: '4'
@@ -741,7 +741,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.4:2017(E)
     style: v2
-- id: ieee.amendment.9178
+- id: ieee.amendment.9540
   identifier:
     _type: pubid:ieee:amendment
     number: '5'
@@ -766,7 +766,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.5:2017(E)
     style: v2
-- id: ieee.amendment.9179
+- id: ieee.amendment.9541
   identifier:
     _type: pubid:ieee:amendment
     number: '6'
@@ -791,7 +791,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.6:2018(E)
     style: v2
-- id: ieee.amendment.9180
+- id: ieee.amendment.9542
   identifier:
     _type: pubid:ieee:amendment
     number: '7'
@@ -816,7 +816,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.7:2017(E)
     style: v2
-- id: ieee.amendment.9181
+- id: ieee.amendment.9543
   identifier:
     _type: pubid:ieee:amendment
     number: '8'
@@ -841,7 +841,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.8:2018(E)
     style: v2
-- id: ieee.amendment.9182
+- id: ieee.amendment.9544
   identifier:
     _type: pubid:ieee:amendment
     number: '9'
@@ -866,7 +866,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.9:2018(E)
     style: v2
-- id: ieee.amendment.9185
+- id: ieee.amendment.9547
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -891,7 +891,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/Amd.1:2021(E)
     style: v2
-- id: ieee.amendment.9186
+- id: ieee.amendment.9548
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -916,7 +916,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/Amd.2:2021(E)
     style: v2
-- id: ieee.amendment.9187
+- id: ieee.amendment.9549
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -941,7 +941,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/Amd.3:2021(E)
     style: v2
-- id: ieee.amendment.9188
+- id: ieee.amendment.9550
   identifier:
     _type: pubid:ieee:amendment
     number: '5'
@@ -966,7 +966,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/Amd.5:2021(E)
     style: v2
-- id: ieee.amendment.9189
+- id: ieee.amendment.9551
   identifier:
     _type: pubid:ieee:amendment
     number: '6'
@@ -991,7 +991,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/Amd.6:2021(E)
     style: v2
-- id: ieee.amendment.9190
+- id: ieee.amendment.9552
   identifier:
     _type: pubid:ieee:amendment
     number: '9'
@@ -1016,7 +1016,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/Amd.9:2021(E)
     style: v2
-- id: ieee.amendment.9191
+- id: ieee.amendment.9553
   identifier:
     _type: pubid:ieee:amendment
     number: '4'
@@ -1040,7 +1040,7 @@
   non_normalized_aliases:
   - spelling: IEEE/ISO/IEC 8802-3:2021/Amd 4-2021
     style: v3
-- id: ieee.amendment.9192
+- id: ieee.amendment.9554
   identifier:
     _type: pubid:ieee:amendment
     number: '7'
@@ -1064,7 +1064,7 @@
   non_normalized_aliases:
   - spelling: IEEE/ISO/IEC 8802-3:2021/Amd 7-2021
     style: v3
-- id: ieee.amendment.9193
+- id: ieee.amendment.9555
   identifier:
     _type: pubid:ieee:amendment
     number: '8'
@@ -1088,7 +1088,7 @@
   non_normalized_aliases:
   - spelling: IEEE/ISO/IEC 8802-3:2021/Amd 8-2021
     style: v3
-- id: ieee.amendment.9195
+- id: ieee.amendment.9557
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -1113,7 +1113,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-A:2015/Amd.1:2018(E)
     style: v2
-- id: ieee.amendment.9196
+- id: ieee.amendment.9558
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -1138,7 +1138,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-A:2015/Amd.2:2019(E)
     style: v2
-- id: ieee.amendment.9328
+- id: ieee.amendment.9690
   identifier:
     _type: pubid:ieee:amendment
     number: '1'

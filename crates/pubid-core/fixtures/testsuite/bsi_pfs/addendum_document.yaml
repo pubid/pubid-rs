@@ -1,0 +1,263 @@
+---
+- id: bsi_pfs.addendum_document.0094
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1976
+    addendum_number: '1'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '1902'
+      part: '2.3'
+  representations:
+    human: BS 1902-2.3:Addendum No. 1:1976
+    urn: urn:bsi:bs:1902:-2.3
+  style: v3
+- id: bsi_pfs.addendum_document.0100
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1983
+    addendum_number: '1'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '2000'
+      part: '0'
+  representations:
+    human: BS 2000-0:Addendum 1:1983
+    urn: urn:bsi:bs:2000:-0
+  style: v3
+- id: bsi_pfs.addendum_document.0101
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1987
+    addendum_number: '1'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '2000'
+      part: '0'
+  representations:
+    human: BS 2000-0:Addendum No. 1:1987
+    urn: urn:bsi:bs:2000:-0
+  style: v3
+- id: bsi_pfs.addendum_document.0102
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1982
+    addendum_number: '2'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '2000'
+      part: '0'
+  representations:
+    human: BS 2000-0:Addendum No. 2:1982
+    urn: urn:bsi:bs:2000:-0
+  style: v3
+- id: bsi_pfs.addendum_document.0143
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1972
+    addendum_number: '1'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '2742'
+  representations:
+    human: BS 2742:Addendum No. 1:1972
+    urn: urn:bsi:bs:2742
+  style: v3
+- id: bsi_pfs.addendum_document.0149
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1959
+    addendum_number: '1'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '2880'
+  representations:
+    human: BS 2880:Addendum No. 1:1959
+    urn: urn:bsi:bs:2880
+  style: v3
+- id: bsi_pfs.addendum_document.0157
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1981
+    addendum_number: '1'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3144'
+  representations:
+    human: BS 3144:Addendum No. 1:1981
+    urn: urn:bsi:bs:3144
+  style: v3
+- id: bsi_pfs.addendum_document.0158
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1981
+    addendum_number: '2'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3144'
+  representations:
+    human: BS 3144:Addendum No. 2:1981
+    urn: urn:bsi:bs:3144
+  style: v3
+- id: bsi_pfs.addendum_document.0209
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1967
+    addendum_number: '1'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3934'
+  representations:
+    human: BS 3934:Addendum No. 1:1967
+    urn: urn:bsi:bs:3934
+  style: v3
+- id: bsi_pfs.addendum_document.0210
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1971
+    addendum_number: '2'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3934'
+  representations:
+    human: BS 3934:Addendum No. 2:1971
+    urn: urn:bsi:bs:3934
+  style: v3
+- id: bsi_pfs.addendum_document.0211
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1975
+    addendum_number: '3'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3934'
+  representations:
+    human: BS 3934:Addendum No. 3:1975
+    urn: urn:bsi:bs:3934
+  style: v3
+- id: bsi_pfs.addendum_document.0212
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1980
+    addendum_number: '4'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3934'
+  representations:
+    human: BS 3934:Addendum No. 4:1980
+    urn: urn:bsi:bs:3934
+  style: v3
+- id: bsi_pfs.addendum_document.0213
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1983
+    addendum_number: '5'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3934'
+  representations:
+    human: BS 3934:Addendum No. 5:1983
+    urn: urn:bsi:bs:3934
+  style: v3
+- id: bsi_pfs.addendum_document.0214
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1989
+    addendum_number: '6'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3934'
+  representations:
+    human: BS 3934:Addendum No. 6:1989
+    urn: urn:bsi:bs:3934
+  style: v3
+- id: bsi_pfs.addendum_document.0239
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1974
+    addendum_number: '2'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '4140'
+  representations:
+    human: BS 4140:Addendum No. 2:1974
+    urn: urn:bsi:bs:4140
+  style: v3
+- id: bsi_pfs.addendum_document.0248
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1971
+    addendum_number: '1'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '4341'
+  representations:
+    human: BS 4341:Addendum No. 1:1971
+    urn: urn:bsi:bs:4341
+  style: v3
+- id: bsi_pfs.addendum_document.0254
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1975
+    separator: " "
+    addendum_number: '1'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '449'
+      part: '2'
+      year: '1969'
+  representations:
+    human: BS 449-2:1969 Addendum No. 1:1975
+    urn: urn:bsi:bs:449:-2:1969
+  style: v3
+- id: bsi_pfs.addendum_document.0355
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1983
+    addendum_number: '1'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '5676'
+  representations:
+    human: BS 5676:Addendum No. 1:1983
+    urn: urn:bsi:bs:5676
+  style: v3
+- id: bsi_pfs.addendum_document.0366
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1986
+    addendum_number: '1'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '6034'
+      year: '1981'
+  representations:
+    human: BS 6034:1981:Addendum No. 1:1986
+    urn: urn:bsi:bs:6034:1981
+  style: v3
+- id: bsi_pfs.addendum_document.0368
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1993
+    addendum_number: '1'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '6186'
+      part: '1'
+  representations:
+    human: BS 6186-1:Addendum No. 1:1993
+    urn: urn:bsi:bs:6186:-1
+  style: v3
+- id: bsi_pfs.addendum_document.0407
+  identifier:
+    _type: pubid:bsi:addendum-document
+    addendum_year: 1959
+    addendum_number: '1'
+    base:
+      _type: pubid:bsi:british-standard
+      number: '978'
+      part: '2'
+  representations:
+    human: BS 978-2:Addendum No. 1:1959
+    urn: urn:bsi:bs:978:-2
+  style: v3
