@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "notes": [
     "The publisher-URL mapping: one row per attested canonical landing page.",
     "Every entry cites its source; the example row is re-parsed and the",
@@ -13,7 +13,10 @@
     "must hold for the entry to match (the ETSI kinds share one _type,",
     "so the kinds that have a deliver directory are named there).",
     "DOI mappings land per ported flavor, attested patterns only; the",
-    "IEEE/ISO/IEC DOI patterns wait for those flavors' pubid-rs port."
+    "IEEE/ISO/IEC DOI patterns wait for those flavors' pubid-rs port.",
+    "Table 1.2.0 (probed 2026-12-30) adds the ITU recommendation/report/resolution/handbook/radio-regulations/special-publication pages, the NIST DOI rows (10.6028), the IEEE legacy standard deep links, the ASTM store product keys, the SAE 10.4271 DOIs, the ECMA technical-report and memento pages, the OIML recommendation pages and the OMG specification pages.",
+    "`when_present` / `when_absent` name the hash slots (dotted paths allowed) that must be present / absent for an entry to match: a derived-slot variant with no attested page stays Unmapped instead of surfacing a render failure (the ITU edition-word/qualifier faces, the IEEE draft/P-prefix decorations, the NIST update and draft stages).",
+    "The publishers that answer the probe host with a bot wall or carry no derivable URL stay out of this table: ISO, IEC, BSI, CEN/CENELEC, CSA, CIE, ASHRAE, AMCA and ASME (internal ids or title slugs, or WAF-gated), and the JSA Webdesk (in its year-end closure on the probe date, so the JIS kinds beyond the already-attested industrial standard stay unmapped)."
   ],
   "entries": [
     {
@@ -309,6 +312,612 @@
         "url": "https://search.worldcat.org/search?q=bn:9780306406157"
       },
       "source": "WorldCat's ISBN search deep link on the separator-free ISBN: https://search.worldcat.org/search?q=bn:9780306406157 (HTTP 200, title `bn:9780306406157 - Search Results`), bn:0306406152 and bn:9783161484100 (HTTP 200 each, the title carries the ISBN). The Open Library Deep Link https://openlibrary.org/isbn/<isbn> (https://openlibrary.org/dev/docs/api/books) is the documented mirror form, but openlibrary.org refused connections from the probe host on 2026-12-25, so it is not asserted as an alternate."
+    },
+    {
+      "flavor": "itu",
+      "type": "pubid:itu:recommendation",
+      "when": {
+        "sector": [
+          "T",
+          "R"
+        ]
+      },
+      "when_present": [
+        "series"
+      ],
+      "when_absent": [
+        "series_suffix",
+        "qualifier",
+        "range_end",
+        "series_dash",
+        "attachment",
+        "imp_marker"
+      ],
+      "canonical": "https://www.itu.int/rec/{sector}-REC-{itu_code}/en",
+      "example": {
+        "input": "ITU-T G.711",
+        "url": "https://www.itu.int/rec/T-REC-G.711/en"
+      },
+      "source": "ITU recommendation series landing pages: https://www.itu.int/rec/T-REC-G.711/en (HTTP 200, title `G.711 : Pulse code modulation (PCM) of voice frequencies`), /rec/T-REC-H.264/en, /rec/T-REC-E.164/en, /rec/T-REC-X.680/en, /rec/T-REC-G.722.2/en (the subseries), /rec/R-REC-BT.2020/en, /rec/R-REC-P.525/en, /rec/R-REC-BO.1130/en, /rec/R-REC-M.1036/en and /rec/R-REC-SM.329/en (HTTP 200 each). The path is the series-qualified code under the sector's rec directory (`T-REC`/`R-REC`); the `/en` page is the series landing (latest edition), so version/date/revision facets render the same page. A withdrawn recommendation answers an empty HTTP 200 body (the same response an unknown handle gives); the edition-word (bis), qualifier, attachment, range and implementers'-guide faces have no attested page and stay Unmapped."
+    },
+    {
+      "flavor": "itu",
+      "type": "pubid:itu:report",
+      "when": {
+        "sector": [
+          "R"
+        ]
+      },
+      "when_present": [
+        "series"
+      ],
+      "when_absent": [
+        "series_suffix",
+        "subseries",
+        "qualifier",
+        "series_dash"
+      ],
+      "canonical": "https://www.itu.int/pub/{sector}-REP-{series}.{number}",
+      "example": {
+        "input": "Report ITU-R BT.2020-1 (2000)",
+        "url": "https://www.itu.int/pub/R-REP-BT.2020"
+      },
+      "source": "ITU-R Report publication pages: https://www.itu.int/pub/R-REP-BT.2020 (HTTP 200, title `Objective quality assessment technology in a digital environment`; the page lists Report BT.2020-1 (2000) as the main edition and BT.2020-0 (1999) as superseded), /pub/R-REP-BT.2025 and /pub/R-REP-F.2086 (HTTP 200 each). The series-bearing report lands on its publication page (`R-REP-{series}.{number}`); the series-less report number (Report ITU-R 2205) has no such page (`/pub/R-REP-2205` answers the not-available shell) and stays Unmapped."
+    },
+    {
+      "flavor": "itu",
+      "type": "pubid:itu:resolution",
+      "when": {
+        "sector": [
+          "R"
+        ]
+      },
+      "canonical": "https://www.itu.int/pub/{sector}-RES-{sector}.{number}",
+      "alternates": [
+        "https://www.itu.int/pub/{sector}-RES-{sector}.{number}-{itu_revision}"
+      ],
+      "example": {
+        "input": "Resolution ITU-R 1-9 (2023)",
+        "url": "https://www.itu.int/pub/R-RES-R.1"
+      },
+      "source": "ITU Radiocommunication Assembly resolutions: https://www.itu.int/pub/R-RES-R.1 (HTTP 200, title `Working methods for the Radiocommunication Assembly, the Radiocommunication Study Groups, the Radiocommunication Sector`) and /pub/R-RES-R.75 (HTTP 200, title `Strengthening coordination and cooperation among the three ITU Sectors on matters of mutual interest`); the dated revision pages /pub/R-RES-R.1-9-2023 (HTTP 200, the Resolution ITU-R 1-9 (2023) text), /pub/R-RES-R.2-8-2019 (HTTP 200) and /pub/R-RES-R.75-2023 (HTTP 200) are the alternates, rendered only when the identifier states its year (`{itu_revision}` = parts + year). The undated revision page is the latest revision of the resolution."
+    },
+    {
+      "flavor": "itu",
+      "type": "pubid:itu:handbook",
+      "when": {
+        "sector": [
+          "R"
+        ]
+      },
+      "canonical": "https://www.itu.int/pub/{sector}-HDB-{number}",
+      "example": {
+        "input": "ITU-R 23.HDB",
+        "url": "https://www.itu.int/pub/R-HDB-23"
+      },
+      "source": "ITU-R Handbook publication pages: https://www.itu.int/pub/R-HDB-23 (HTTP 200, title `Spectrum Monitoring`), /pub/R-HDB-01 (HTTP 200, title `Computer-aided Techniques for Spectrum Management (CAT)`), /pub/R-HDB-11, /pub/R-HDB-19 and /pub/R-HDB-21 (HTTP 200 each). The publisher's path keeps the zero-padded printed number (`01`)."
+    },
+    {
+      "flavor": "itu",
+      "type": "pubid:itu:radio-regulations",
+      "when": {
+        "sector": [
+          "R"
+        ]
+      },
+      "when_present": [
+        "year"
+      ],
+      "canonical": "https://www.itu.int/pub/{sector}-REG-{series}-{year}",
+      "example": {
+        "input": "ITU-R RR (2020)",
+        "url": "https://www.itu.int/pub/R-REG-RR-2020"
+      },
+      "source": "ITU Radio Regulations by edition: https://www.itu.int/pub/R-REG-RR-2020 (HTTP 200, title `Radio Regulations`) and /pub/R-REG-RR-2016 (HTTP 200, title `Radio Regulations`) — the year-qualified publication page. An identifier without a year falls to the undated landing entry."
+    },
+    {
+      "flavor": "itu",
+      "type": "pubid:itu:radio-regulations",
+      "when": {
+        "sector": [
+          "R"
+        ]
+      },
+      "when_absent": [
+        "year"
+      ],
+      "canonical": "https://www.itu.int/pub/{sector}-REG-{series}",
+      "example": {
+        "input": "ITU-R RR",
+        "url": "https://www.itu.int/pub/R-REG-RR"
+      },
+      "source": "ITU Radio Regulations landing page (no edition stated): https://www.itu.int/pub/R-REG-RR (HTTP 200, title `Radio Regulations`), the latest edition's publication page."
+    },
+    {
+      "flavor": "itu",
+      "type": "pubid:itu:special-publication",
+      "when_present": [
+        "series"
+      ],
+      "canonical": "https://www.itu.int/pub/T-SP-{series}.{number}",
+      "example": {
+        "input": "ITU OB No. 1096 - 15.III.2016",
+        "url": "https://www.itu.int/pub/T-SP-OB.1096"
+      },
+      "source": "ITU Operational Bulletins: https://www.itu.int/pub/T-SP-OB.1096 (HTTP 200, title `Operational Bulletin No. 1096 (15.III.2016)`), the dated publisher path /pub/T-SP-OB.1096-2016 (HTTP 200, the same bulletin), and /pub/T-SP-OB.1000 (HTTP 200, title `Operational Bulletin No.1000 (15.III.2012) and Annexed List: Service restrictions`, the shared page of the -A/-C/-E/-F language editions; the dated language form /pub/T-SP-OB.1000-A-2016 answers the not-available shell). The canonical is the undated bulletin page; the language facet shares it."
+    },
+    {
+      "flavor": "nist",
+      "type": "pubid:nist:special-publication",
+      "when": {
+        "publisher": [
+          "NIST"
+        ]
+      },
+      "when_present": [
+        "number"
+      ],
+      "when_absent": [
+        "update",
+        "update_component",
+        "translation",
+        "translation_component",
+        "stage",
+        "supplement",
+        "version_component",
+        "addendum",
+        "appendix",
+        "edition.additional_text"
+      ],
+      "canonical": "https://doi.org/10.6028/{nist_doi}",
+      "doi": "10.6028/{nist_doi}",
+      "example": {
+        "input": "NIST SP 800-53r5",
+        "url": "https://doi.org/10.6028/NIST.SP.800-53r5"
+      },
+      "source": "NIST assigns DOIs under its 10.6028 prefix and the DOI resolves to the NIST publication PDF on nvlpubs: https://doi.org/10.6028/NIST.SP.800-53r5 (HTTP 302 -> https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf), 10.6028/NIST.SP.800-57pt1r4 (the `pt` part token), 10.6028/NIST.SP.800-140Br1 (the bare letter part), 10.6028/NIST.SP.800-22r1A (lettered revision) and 10.6028/NIST.SP.1000-5v1 (the volume token), HTTP 302 each to its nvlpubs PDF. A 12-row probe of the vendored SP corpus resolved 9; the misses are pre-DOI editions (e.g. SP 782e1990) and the undated `SP 800-65 Rev. 1` form. Update/translation/draft/supplement facets and the handbook-style dash year lie outside this DOI id and stay Unmapped."
+    },
+    {
+      "flavor": "nist",
+      "type": "pubid:nist:federal-information-processing-standards",
+      "when": {
+        "publisher": [
+          "NIST"
+        ]
+      },
+      "when_present": [
+        "number"
+      ],
+      "when_absent": [
+        "update",
+        "update_component",
+        "translation",
+        "translation_component",
+        "stage",
+        "supplement",
+        "version_component",
+        "addendum",
+        "appendix",
+        "edition.additional_text"
+      ],
+      "canonical": "https://doi.org/10.6028/{nist_doi}",
+      "doi": "10.6028/{nist_doi}",
+      "example": {
+        "input": "NIST FIPS 140-3",
+        "url": "https://doi.org/10.6028/NIST.FIPS.140-3"
+      },
+      "source": "NIST DOI rows for the FIPS series: https://doi.org/10.6028/NIST.FIPS.140-3 (HTTP 302 -> https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.140-3.pdf) and 10.6028/NIST.FIPS.197 (HTTP 302 to its nvlpubs PDF). A 12-row probe of the vendored FIPS corpus resolved 7; the misses are pre-DOI 1980s editions (FIPS 39/141/186-1/120-1/126)."
+    },
+    {
+      "flavor": "nist",
+      "type": "pubid:nist:interagency-report",
+      "when": {
+        "publisher": [
+          "NIST"
+        ]
+      },
+      "when_present": [
+        "number"
+      ],
+      "when_absent": [
+        "update",
+        "update_component",
+        "translation",
+        "translation_component",
+        "stage",
+        "supplement",
+        "version_component",
+        "addendum",
+        "appendix",
+        "edition.additional_text"
+      ],
+      "canonical": "https://doi.org/10.6028/{nist_doi}",
+      "doi": "10.6028/{nist_doi}",
+      "example": {
+        "input": "NIST IR 8115r1",
+        "url": "https://doi.org/10.6028/NIST.IR.8115r1"
+      },
+      "source": "NIST DOI rows for the NISTIR series: https://doi.org/10.6028/NIST.IR.8115r1 (HTTP 302 -> https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8115r1.pdf) and 10.6028/NIST.IR.7082 (HTTP 302 -> https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7082.pdf; the `e2018` year edition is the publication date and is not part of the DOI id). A 12-row probe of the vendored IR corpus resolved 11."
+    },
+    {
+      "flavor": "nist",
+      "type": "pubid:nist:technical-note",
+      "when": {
+        "publisher": [
+          "NIST"
+        ]
+      },
+      "when_present": [
+        "number"
+      ],
+      "when_absent": [
+        "update",
+        "update_component",
+        "translation",
+        "translation_component",
+        "stage",
+        "supplement",
+        "version_component",
+        "addendum",
+        "appendix",
+        "edition.additional_text"
+      ],
+      "canonical": "https://doi.org/10.6028/{nist_doi}",
+      "doi": "10.6028/{nist_doi}",
+      "example": {
+        "input": "NIST TN 1235r2",
+        "url": "https://doi.org/10.6028/NIST.TN.1235r2"
+      },
+      "source": "NIST DOI rows for the Technical Note series: https://doi.org/10.6028/NIST.TN.1235r2 (HTTP 302 -> nvlpubs PDF) and 10.6028/NIST.TN.1297 (HTTP 302 -> https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote1297.pdf; the `e1993` date edition dropped). A 12-row probe of the vendored TN corpus resolved 12."
+    },
+    {
+      "flavor": "nist",
+      "type": "pubid:nist:identifier",
+      "when": {
+        "publisher": [
+          "NIST"
+        ]
+      },
+      "when_present": [
+        "number"
+      ],
+      "when_absent": [
+        "update",
+        "update_component",
+        "translation",
+        "translation_component",
+        "stage",
+        "supplement",
+        "version_component",
+        "addendum",
+        "appendix",
+        "edition.additional_text"
+      ],
+      "canonical": "https://doi.org/10.6028/{nist_doi}",
+      "doi": "10.6028/{nist_doi}",
+      "example": {
+        "input": "NIST AMS 100-45r1",
+        "url": "https://doi.org/10.6028/NIST.AMS.100-45r1"
+      },
+      "source": "NIST DOI rows for the generic identifier series (the series token is the second DOI segment): https://doi.org/10.6028/NIST.AMS.100-45r1 (HTTP 302 -> https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.100-45r1.pdf); the other NIST-published identifier series resolve the same way — 10.6028/NIST.CSWP.1 and .10, NIST.BSS.166, NIST.EAB.1, NIST.VTS.100-1, NIST.DCI.001, NIST.AI.100-1, NIST.LCIRC.1136 and NIST.TTB.1 (HTTP 302 each to their nvlpubs PDF). A 12-row corpus probe resolved 10; the misses are pre-DOI rows. The number-less `PS` form emits no slot and stays Unmapped."
+    },
+    {
+      "flavor": "nist",
+      "type": "pubid:nist:grant-contractor-report",
+      "when": {
+        "publisher": [
+          "NIST"
+        ]
+      },
+      "when_present": [
+        "number"
+      ],
+      "when_absent": [
+        "update",
+        "update_component",
+        "translation",
+        "translation_component",
+        "stage",
+        "supplement",
+        "version_component",
+        "addendum",
+        "appendix",
+        "edition.additional_text"
+      ],
+      "canonical": "https://doi.org/10.6028/{nist_doi}",
+      "doi": "10.6028/{nist_doi}",
+      "example": {
+        "input": "NIST GCR 01-820",
+        "url": "https://doi.org/10.6028/NIST.GCR.01-820"
+      },
+      "source": "NIST DOI rows for the Grant/Contractor Report series: https://doi.org/10.6028/NIST.GCR.01-820 (HTTP 302 -> http://nvlpubs.nist.gov/nistpubs/gcr/2001/gcr01-820.pdf), 10.6028/NIST.GCR.02-843-1, NIST.GCR.04-867 and NIST.GCR.06-905 (HTTP 302 each to their nvlpubs PDF). A 12-row probe of the vendored GCR corpus resolved 11."
+    },
+    {
+      "flavor": "nist",
+      "type": "pubid:nist:ncstar",
+      "when": {
+        "publisher": [
+          "NIST"
+        ]
+      },
+      "when_present": [
+        "number"
+      ],
+      "when_absent": [
+        "update",
+        "update_component",
+        "translation",
+        "translation_component",
+        "stage",
+        "supplement",
+        "version_component",
+        "addendum",
+        "appendix",
+        "edition.additional_text"
+      ],
+      "canonical": "https://doi.org/10.6028/{nist_doi}",
+      "doi": "10.6028/{nist_doi}",
+      "example": {
+        "input": "NIST NCSTAR 1-1Av1",
+        "url": "https://doi.org/10.6028/NIST.NCSTAR.1-1Av1"
+      },
+      "source": "NIST DOI rows for the NCSTAR series: https://doi.org/10.6028/NIST.NCSTAR.1-1Av1 (HTTP 302 -> nvlpubs Legacy/NCSTAR PDF) and 10.6028/NIST.NCSTAR.1-2Bv1 (HTTP 302 -> https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-2bv1.pdf) — the volume rides as `v{volume}`. A 12-row probe of the vendored NCSTAR corpus resolved 7; the misses are undated paper-edition rows (e.g. NCSTAR 1-1A)."
+    },
+    {
+      "flavor": "ieee",
+      "type": "pubid:ieee:standard",
+      "when": {
+        "stage": [
+          "Std"
+        ]
+      },
+      "when_present": [
+        "year"
+      ],
+      "when_absent": [
+        "publisher",
+        "prefix",
+        "draft",
+        "draft_status",
+        "redline",
+        "parenthetical_content",
+        "type",
+        "revision",
+        "rev_sep",
+        "rev_bare",
+        "copublisher",
+        "space_before_draft",
+        "month",
+        "month_glued",
+        "nickname",
+        "edition",
+        "edition_month",
+        "ashrae_number",
+        "ashrae_year",
+        "day",
+        "relationships",
+        "adoption",
+        "amendment_to",
+        "note",
+        "iso_identifier",
+        "revision_of",
+        "crossref",
+        "reaffirmed",
+        "interpretation",
+        "project_marker"
+      ],
+      "canonical": "https://standards.ieee.org/standard/{ieee_key}.html",
+      "example": {
+        "input": "IEEE Std 802.3-2022",
+        "url": "https://standards.ieee.org/standard/802_3-2022.html"
+      },
+      "source": "IEEE SA's legacy standard deep-link route: https://standards.ieee.org/standard/802_3-2022.html (HTTP 200) redirects to https://standards.ieee.org/ieee/802.3/10422/ (title `IEEE SA - IEEE 802.3-2022`); 802_11-2012.html -> /ieee/802.11/4523/, 802_11-2020.html -> /ieee/802.11/7028/, 1003_1-1988.html -> /ieee/1003.1/1388/, 1588-2019.html -> /ieee/1588/6825/, C95_1-2019.html -> /ieee/C95.1/4940/ and C37_06_1-2000.html -> /ieee/C37.06/4624/ (HTTP 200 each; the dotted designation becomes underscores, `C37.06.1` -> `C37_06_1`). A 40-row sample of the corpus's published IEEE standards (stage Std, past year, IEEE publisher, no draft/P-prefix/revision decorations) resolved 39/40; the one miss was a P-prefixed approved draft, excluded here by `when_absent`. Amendments, corrigenda, drafts and P-prefixed approved drafts have no legacy page and stay Unmapped."
+    },
+    {
+      "flavor": "ieee",
+      "type": "pubid:ieee:standard",
+      "when": {
+        "stage": [
+          "Std"
+        ],
+        "prefix": [
+          "C"
+        ]
+      },
+      "when_present": [
+        "year"
+      ],
+      "when_absent": [
+        "publisher",
+        "draft",
+        "draft_status",
+        "redline",
+        "parenthetical_content",
+        "type",
+        "revision",
+        "rev_sep",
+        "rev_bare",
+        "copublisher",
+        "space_before_draft",
+        "month",
+        "month_glued",
+        "nickname",
+        "edition",
+        "edition_month",
+        "ashrae_number",
+        "ashrae_year",
+        "day",
+        "relationships",
+        "adoption",
+        "amendment_to",
+        "note",
+        "iso_identifier",
+        "revision_of",
+        "crossref",
+        "reaffirmed",
+        "interpretation",
+        "project_marker"
+      ],
+      "canonical": "https://standards.ieee.org/standard/{ieee_key}.html",
+      "example": {
+        "input": "IEEE Std C95.1-2019",
+        "url": "https://standards.ieee.org/standard/C95_1-2019.html"
+      },
+      "source": "The C-prefixed IEEE standards under the same legacy deep-link route: https://standards.ieee.org/standard/C95_1-2019.html (HTTP 200 -> https://standards.ieee.org/ieee/C95.1/4940/, title `IEEE SA - IEEE C95.1-2019`) and C37_06_1-2000.html (HTTP 200 -> https://standards.ieee.org/ieee/C37.06/4624/, title `IEEE SA - IEEE C37.06.1-2000`). The `C` designation prefix stays the leading segment of the key (`C95_1-2019`); the P (project) prefix has no legacy page and is never matched."
+    },
+    {
+      "flavor": "astm",
+      "type": "pubid:astm:standard",
+      "when_present": [
+        "letter",
+        "year"
+      ],
+      "when_absent": [
+        "publisher"
+      ],
+      "canonical": "https://store.astm.org/{astm_key}.html",
+      "example": {
+        "input": "ASTM A204/A204M-17(2022)",
+        "url": "https://store.astm.org/a0204_a0204m-17r22.html"
+      },
+      "source": "ASTM's store catalogue (store.astm.org) keys a standard page on the lowercased letter + zero-padded four-digit number and the two-digit year: https://store.astm.org/a0204_a0204m-17r22.html (HTTP 200, title `A204/A204M Standard Specification for Pressure Vessel Plates, Alloy Steel, Molybdenum...`, the dual-unit `_a0204m` face and the `r22` reapproval), /a0182_a0182m-11.html (HTTP 200), /d1234-13.html (HTTP 200, `D1234 Standard Test Method of Sampling and Testing Staple Length of Grease Wool (Withdrawn 2022)`), /d0519-04r13.html (HTTP 200, `D519 ...`, the zero-padded number and `r13` reapproval), /e0011-24.html (HTTP 200), /e2701-13r20e01.html (HTTP 200, the `r20e01` reapproval+edition tail with the edition zero-padded to two digits) and /a0480_a0480m-25b.html (HTTP 200, the `b` sub-year). Standards without a printed year and the non-ASTM/ANSI or IEC co-published standards carry no attested store key and stay Unmapped."
+    },
+    {
+      "flavor": "astm",
+      "type": "pubid:astm:manual",
+      "when_present": [
+        "format_suffix"
+      ],
+      "when_absent": [
+        "tp_designation",
+        "supplement"
+      ],
+      "canonical": "https://store.astm.org/{astm_key}.html",
+      "example": {
+        "input": "ASTM MNL1-9TH-EB",
+        "url": "https://store.astm.org/mnl1-9th-eb.html"
+      },
+      "source": "ASTM store catalogue product keys for the Manual series: https://store.astm.org/mnl1-9th-eb.html (HTTP 200, the `MNL1-9TH-EB` edition/suffix key), /mnl15-eb.html (HTTP 200) and /mnl11-eb.html (the store catalogue's own links); the key is `mnl{number}[-{edition}]{format_suffix}` lowercase. The TP-designation and supplement faces (`MNLTP15-EB`, `MNL20-2ND-SUP-EB`) carry no attested key and stay Unmapped."
+    },
+    {
+      "flavor": "astm",
+      "type": "pubid:astm:monograph",
+      "when_present": [
+        "format_suffix"
+      ],
+      "canonical": "https://store.astm.org/{astm_key}.html",
+      "example": {
+        "input": "ASTM MONO12-4TH-EB",
+        "url": "https://store.astm.org/mono12-4th-eb.html"
+      },
+      "source": "ASTM store catalogue product keys for the Monograph series: https://store.astm.org/mono12-4th-eb.html (HTTP 200) and /mono1-eb.html (the store catalogue's own product link); the key is `mono{number}[-{edition}]{format_suffix}` lowercase."
+    },
+    {
+      "flavor": "astm",
+      "type": "pubid:astm:data-series",
+      "when_present": [
+        "format_suffix"
+      ],
+      "canonical": "https://store.astm.org/{astm_key}.html",
+      "example": {
+        "input": "ASTM DS11-S1-EB",
+        "url": "https://store.astm.org/ds11-s1-eb.html"
+      },
+      "source": "ASTM store catalogue product keys for the Data Series: https://store.astm.org/ds11-s1-eb.html (HTTP 200, the `DS11-S1-EB` key `ds{number}-s{subseries}{format_suffix}`), /ds55s1-eb.html (HTTP 200, the lettered-suffix form `DS55S-S1-EB` — the subseries glues to the suffix letter) and /ds25a-eb.html (the store catalogue's own link for `DS25A-EB`)."
+    },
+    {
+      "flavor": "astm",
+      "type": "pubid:astm:research-report",
+      "canonical": "https://store.astm.org/{astm_key}.html",
+      "example": {
+        "input": "ASTM RR:A01-1001",
+        "url": "https://store.astm.org/rr-a01-1001.html"
+      },
+      "source": "ASTM store catalogue product key for the Research Report series: https://store.astm.org/rr-a01-1001.html (HTTP 200, the store's own product link for `ASTM RR:A01-1001`) — `rr-{committee}-{number}` lowercase, the committee carried as printed."
+    },
+    {
+      "flavor": "astm",
+      "type": "pubid:astm:adjunct",
+      "when_absent": [
+        "ea_suffix",
+        "dvd_suffix"
+      ],
+      "canonical": "https://store.astm.org/{astm_key}.html",
+      "example": {
+        "input": "ASTM ADJD2148",
+        "url": "https://store.astm.org/adjd2148.html"
+      },
+      "source": "ASTM store catalogue product key for the Adjunct series: https://store.astm.org/adjd2148.html (HTTP 200, the store's own product link for `ASTM ADJD2148`, returned by its catalogue search for ADJD2148) — `adj{number}` lowercase. The `-EA` / DVD adjunct faces carry no attested key and stay Unmapped."
+    },
+    {
+      "flavor": "astm",
+      "type": "pubid:astm:technical-report",
+      "when_present": [
+        "format_suffix"
+      ],
+      "when_absent": [
+        "publisher"
+      ],
+      "canonical": "https://store.astm.org/{astm_key}.html",
+      "example": {
+        "input": "TR1-EB",
+        "url": "https://store.astm.org/tr1-eb.html"
+      },
+      "source": "ASTM store catalogue product key for the publisher-less Technical Report face: https://store.astm.org/tr1-eb.html (HTTP 200, the store's own product link for `TR1-EB`, returned by its catalogue search for TR1-EB) — `tr{number}{format_suffix}` lowercase. The ISO/ASTM joint technical-report face (`ISO/ASTMTR52905-EB`) keys off the co-published catalogue entry `/iso-2fastmtr52905-eb.html` and stays Unmapped here."
+    },
+    {
+      "flavor": "sae",
+      "type": "pubid:sae:identifier",
+      "canonical": "https://doi.org/10.4271/{sae_doi_id}",
+      "doi": "10.4271/{sae_doi_id}",
+      "example": {
+        "input": "SAE AMS4121J",
+        "url": "https://doi.org/10.4271/AMS4121J"
+      },
+      "source": "SAE registers its documents under the 10.4271 DOI prefix and the DOI redirects to the SAE Mobilus landing page: https://doi.org/10.4271/AMS4121J (HTTP 302 -> https://saemobilus.sae.org/standards/ams4121j-aluminum-alloy-bars-rods-wire-rolled-drawn-cold-finished-45cu-085si-080mn-050mg-2014-t6-t651-solution-precipitation-heat-treated); also 10.4271/AMSQQA250/4B (hyphens dropped from the kind abbreviation), 10.4271/AMSA21180C, 10.4271/AMSC7438A, 10.4271/J3016_202104 and 10.4271/J3117/2_202209 (the `_YYYYMM` date stamp), 10.4271/AMS5622/H1025 (the slash part), 10.4271/AS22520/45A, 10.4271/AMS5354G (the plain year and reaffirmation are not part of the DOI id), 10.4271/AIR1569A, 10.4271/EIAEDIF1, 10.4271/GEIASTD0006C, 10.4271/SAE1007A, 10.4271/J1132_197601, 10.4271/CPGM1_19LT5CORV and 10.4271/TASTD0017A (HTTP 302 each to saemobilus.sae.org). A 53-row probe of the vendored sae corpus resolved 43; the exceptions are documented: AE4L-78 and AMS-STD-32239 register their hyphens verbatim, and undated/legacy documents (J1939, J2945/AS, EIA-649-1A, GEIA-STD-0001, MAP21600B, AS12810AR-6) have no registered DOI. www.sae.org/standards/content/* answers an AWS WAF challenge (HTTP 202) from the probe host, so the legacy content path is not asserted."
+    },
+    {
+      "flavor": "ecma",
+      "type": "pubid:ecma:technical-report",
+      "canonical": "https://www.ecma-international.org/publications-and-standards/technical-reports/ecma-tr-{number}/",
+      "example": {
+        "input": "ECMA TR/100",
+        "url": "https://www.ecma-international.org/publications-and-standards/technical-reports/ecma-tr-100/"
+      },
+      "source": "Ecma International technical-report landing pages: https://www.ecma-international.org/publications-and-standards/technical-reports/ecma-tr-100/ (HTTP 200, title `ECMA TR/100 - Ecma International`); /ecma-tr-1/, /ecma-tr-3/, /ecma-tr-50/, /ecma-tr-102/ and /ecma-tr-107/ (HTTP 200 each). The edition facet shares the one page."
+    },
+    {
+      "flavor": "ecma",
+      "type": "pubid:ecma:memento",
+      "canonical": "https://ecma-international.org/wp-content/uploads/Ecma-memento-{number}-public.pdf",
+      "alternates": [
+        "https://ecma-international.org/publications-and-standards/mementos/"
+      ],
+      "example": {
+        "input": "ECMA MEM/1962",
+        "url": "https://ecma-international.org/wp-content/uploads/Ecma-memento-1962-public.pdf"
+      },
+      "source": "The Ecma Mementos index (https://ecma-international.org/publications-and-standards/mementos/, HTTP 200) links one PDF per year: https://ecma-international.org/wp-content/uploads/Ecma-memento-1962-public.pdf (HTTP 200, application/pdf), .../Ecma-memento-2024-public.pdf (HTTP 200) and .../Ecma-memento-2025-public.pdf (listed); the current-year file is named `Ecma-memento-2026-public-1.pdf` — the one 2026 exception to the `Ecma-memento-{year}-public.pdf` shape. The canonical is the year PDF, the alternate the index."
+    },
+    {
+      "flavor": "oiml",
+      "type": "pubid:oiml:recommendation",
+      "canonical": "https://www.oiml.org/en/publications/recommendations/{number}/",
+      "example": {
+        "input": "OIML R 35-1:2007",
+        "url": "https://www.oiml.org/en/publications/recommendations/35/"
+      },
+      "source": "OIML recommendation pages: https://www.oiml.org/en/publications/recommendations/35/ (HTTP 200, title `OIML R 35 — Material measures of length for general use — International Organization of Legal Metrology`), /111/ (HTTP 200, `OIML R 111 — Weights of classes ...`), /106/ (HTTP 200, `OIML R 106 — Automatic rail-weighbridges ...`), /60/ (HTTP 200) and /49/ (HTTP 200). The path is the recommendation number (parts and editions share the page). The other OIML series carry no per-item page (`/en/publications/guides/14/`, /documents/11/ and /vocabularies/1/ answer 404) and stay Unmapped."
+    },
+    {
+      "flavor": "omg",
+      "type": "pubid:omg:specification",
+      "canonical": "https://www.omg.org/spec/{acronym}/",
+      "example": {
+        "input": "OMG UML 2.5.1",
+        "url": "https://www.omg.org/spec/UML/"
+      },
+      "source": "OMG specification pages: https://www.omg.org/spec/UML/ (HTTP 200), /spec/DDS/, /spec/BPMN/, /spec/CORBA/, /spec/DDS-XTypes/, /spec/EDMC-FIBO/BE/ (the slash in the acronym is the path), /spec/VSIPL++/ and /spec/smartant/ (HTTP 200 each; every acronym in the vendored omg corpus resolves, the synthetic `NOTEXIST` excepted). The acronym is the URL segment, as the pubid gem's OMG note documents; the version/part facets share the spec landing page."
     }
   ]
 }

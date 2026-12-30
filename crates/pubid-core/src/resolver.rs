@@ -34,6 +34,29 @@
 //!   (`ts`, `102100_102199`, `10211201`)
 //! - `{iala_slug}` — the IALA product-page key, the kind letter and
 //!   number lowercased (`g1004`, `c0103-1`; a publication's slug)
+//! - `{itu_code}` — the ITU recommendation's series-qualified code
+//!   (`G.711`, `G.722.2`, `BT.2020`)
+//! - `{itu_revision}` — the ITU-R resolution's revision chain: its
+//!   parts and its year joined with dashes (`1-9-2023`, `2-8-2019`;
+//!   the year alone when the resolution prints no parts, `75-2023`);
+//!   absent when the identifier carries no year
+//! - `{nist_doi}` — the NIST DOI document id (the `10.6028/` prefix
+//!   is the publisher's DOI prefix): `NIST.{series}.{number}` plus
+//!   the part (`pt1`, the bare letter), the edition (`r5`, `r1A`) and
+//!   the volume (`v1`); a year-form `e` edition (`e1993`) is the
+//!   publication date and is not part of the DOI id
+//! - `{ieee_key}` — the standards.ieee.org legacy deep-link key of a
+//!   published standard: the number and its dot parts joined with
+//!   underscores and the year (`802_3-2022`, `C95_1-2019`,
+//!   `C37_06_1-2000`)
+//! - `{astm_key}` — the store.astm.org product key of the document
+//!   (`d1234-13`, `a0204_a0204m-17r22`, `e2701-13r20e01`,
+//!   `mnl1-9th-eb`, `ds11-s1-eb`, `rr-a01-1001`, `adjd2148`)
+//! - `{sae_doi_id}` — the SAE DOI document id (the `10.4271/` prefix
+//!   is SAE's DOI prefix): the kind abbreviation without hyphens, the
+//!   number, the slash part, the revision and the `_YYYYMM` date
+//!   stamp (`AMS4121J`, `AMSQQA250/4B`, `J3016_202104`,
+//!   `J3117/2_202209`)
 //!
 //! An alternate (and the DOI name) renders only when every slot it
 //! names is available; the canonical URL must render completely or
@@ -47,6 +70,15 @@
 //! (`{"type": ["EN", "TS", …]}`) — a kind outside the list stays
 //! `Unmapped` rather than rendering a URL the publisher does not
 //! serve.
+//!
+//! `when_present` and `when_absent` complete the match predicates: the
+//! dotted hash slots that must be present (the ITU recommendation
+//! `series`, the IEEE standard `year`, the ASTM standard `letter`) or
+//! absent (the ITU edition-word and qualifier faces, the IEEE draft
+//! and P-prefix decorations, the NIST update and draft stages). A
+//! null value counts as absent. An identifier no entry matches stays
+//! `Unmapped` — a variant with no attested page never surfaces as a
+//! render failure.
 
 use std::collections::BTreeMap;
 use std::fmt;
@@ -99,6 +131,19 @@ pub struct ResolverEntry {
     /// `when` names the kinds that have a deliver directory.
     #[serde(default)]
     pub when: BTreeMap<String, Vec<String>>,
+    /// The hash slots (dotted paths allowed) that must be present for
+    /// the entry to match: the ITU recommendation `series`, the IEEE
+    /// standard `year`, the radio regulations `year` (the entries
+    /// that map only one of the two dated/undated landing forms).
+    /// A null value counts as absent.
+    #[serde(default)]
+    pub when_present: Vec<String>,
+    /// The hash slots (dotted paths allowed) that must be absent for
+    /// the entry to match: the variant facets with no attested page
+    /// (the ITU edition-word/qualifier faces, the IEEE draft and
+    /// P-prefix decorations, the NIST update/draft stages).
+    #[serde(default)]
+    pub when_absent: Vec<String>,
     /// The canonical URL template.
     pub canonical: String,
     /// The alternate URL templates (rendered only when every slot is
@@ -128,7 +173,8 @@ pub struct ResolverExample {
 
 impl ResolverEntry {
     /// Whether the entry matches a parsed identifier's canonical hash:
-    /// the `_type` tag (exact or prefix) and every `when` condition.
+    /// the `_type` tag (exact or prefix), every `when` condition, the
+    /// `when_present` slots and the `when_absent` slots.
     pub fn matches(&self, hash: &Value) -> bool {
         let type_tag = hash
             .get("_type")
@@ -145,6 +191,14 @@ impl ResolverEntry {
                     .and_then(Value::as_str)
                     .is_some_and(|value| allowed.iter().any(|candidate| candidate == value))
             })
+            && self
+                .when_present
+                .iter()
+                .all(|slot| nested(hash, slot).is_some_and(|value| !value.is_null()))
+            && self
+                .when_absent
+                .iter()
+                .all(|slot| nested(hash, slot).is_none_or(Value::is_null))
     }
 }
 
@@ -750,6 +804,21 @@ fn slot_map(type_tag: &str, hash: &Value) -> BTreeMap<String, String> {
         Some(t) if t.starts_with("pubid:iala:") => {
             derive_iala(&mut slots, suffix, hash);
         }
+        Some(t) if t.starts_with("pubid:itu:") => {
+            derive_itu(&mut slots, suffix, hash);
+        }
+        Some(t) if t.starts_with("pubid:nist:") => {
+            derive_nist(&mut slots, hash);
+        }
+        Some("pubid:ieee:standard") => {
+            derive_ieee(&mut slots, hash);
+        }
+        Some(t) if t.starts_with("pubid:astm:") => {
+            derive_astm(&mut slots, suffix, hash);
+        }
+        Some("pubid:sae:identifier") => {
+            derive_sae(&mut slots, hash);
+        }
         _ => {}
     }
     slots
@@ -1100,6 +1169,313 @@ fn iala_letter(kind: &str) -> Option<&'static str> {
         "model-course" => "c",
         _ => return None,
     })
+}
+
+/// `{itu_code}` and `{itu_revision}`: the ITU recommendation's
+/// series-qualified code (`G.711`, `G.722.2`, `BT.2020`) and the
+/// ITU-R resolution's revision chain (`1-9-2023`, `75-2023`).
+///
+/// The recommendation code renders only for the clean single-document
+/// face (sector T/R, series and number, none of the edition-word,
+/// qualifier, range, attachment or implementers'-guide facets — those
+/// have no attested page). The revision chain is the parts plus the
+/// year; absent when the resolution carries no year (the undated entry
+/// canonical is the series landing page).
+fn derive_itu(slots: &mut BTreeMap<String, String>, suffix: &str, hash: &Value) {
+    match suffix {
+        "recommendation" => {
+            if !matches!(hash.get("sector").and_then(Value::as_str), Some("T" | "R")) {
+                return;
+            }
+            if [
+                "series_suffix",
+                "qualifier",
+                "range_end",
+                "series_dash",
+                "attachment",
+                "imp_marker",
+            ]
+            .iter()
+            .any(|key| hash.get(key).is_some())
+            {
+                return;
+            }
+            let (Some(series), Some(number)) = (
+                hash.get("series").and_then(Value::as_str),
+                hash.get("number").and_then(Value::as_str),
+            ) else {
+                return;
+            };
+            let mut code = format!("{series}.{number}");
+            if let Some(subseries) = hash.get("subseries").and_then(Value::as_str) {
+                code.push('.');
+                code.push_str(subseries);
+            }
+            slots.insert("itu_code".to_string(), code);
+        }
+        "resolution" => {
+            let Some(year) = scalar(hash, "year") else {
+                return;
+            };
+            let mut revision: Vec<String> = hash
+                .get("parts")
+                .and_then(Value::as_array)
+                .map(|items| {
+                    items
+                        .iter()
+                        .filter_map(Value::as_str)
+                        .map(str::to_string)
+                        .collect()
+                })
+                .unwrap_or_default();
+            revision.push(year);
+            slots.insert("itu_revision".to_string(), revision.join("-"));
+        }
+        _ => {}
+    }
+}
+
+/// `{nist_doi}`: the NIST DOI document id (the `10.6028/` prefix is
+/// NIST's DOI prefix) — `NIST.{series}.{number}{part}{edition}{volume}`:
+/// the part token (`pt1` for the `pt` part type, the bare value for a
+/// letter), the edition (`r5`, `r1A`), the volume (`v1`). A year-form
+/// `e` edition (`e1993`, the publication date the flavor models as an
+/// edition) is not part of the DOI id; a handbook-style dash year
+/// (`additional_text`) has no attested DOI and emits no slot.
+fn derive_nist(slots: &mut BTreeMap<String, String>, hash: &Value) {
+    let (Some(series), Some(number)) = (
+        hash.get("series").and_then(Value::as_str),
+        hash.get("number").and_then(Value::as_str),
+    ) else {
+        return;
+    };
+    let mut id = format!("NIST.{series}.{number}");
+    if let Some(part) = hash.get("part") {
+        let Some(value) = part.get("value").and_then(Value::as_str) else {
+            return;
+        };
+        if part.get("type").and_then(Value::as_str) == Some("pt") {
+            id.push_str("pt");
+        }
+        id.push_str(value);
+    }
+    if let Some(edition) = hash.get("edition") {
+        if edition.get("additional_text").is_some() {
+            return;
+        }
+        let (Some(kind), Some(value)) = (
+            edition.get("type").and_then(Value::as_str),
+            scalar(edition, "id"),
+        ) else {
+            return;
+        };
+        let year_form =
+            kind == "e" && value.len() == 4 && value.chars().all(|c| c.is_ascii_digit());
+        if !year_form {
+            id.push_str(kind);
+            id.push_str(&value);
+        }
+    }
+    if let Some(volume) = scalar(hash, "volume") {
+        id.push_str(&format!("v{volume}"));
+    }
+    slots.insert("nist_doi".to_string(), id);
+}
+
+/// `{ieee_key}`: the standards.ieee.org legacy deep-link key of a
+/// published IEEE standard — the number and its dot parts joined with
+/// underscores plus the year (`802_3-2022`, `C95_1-2019`,
+/// `C37_06_1-2000`). Non-numeric parts (the corrigendum-style parts)
+/// emit no slot.
+fn derive_ieee(slots: &mut BTreeMap<String, String>, hash: &Value) {
+    let (Some(number), Some(year)) = (
+        hash.get("number").and_then(Value::as_str),
+        hash.get("year").and_then(Value::as_str),
+    ) else {
+        return;
+    };
+    let parts: Vec<&str> = hash
+        .get("parts")
+        .and_then(Value::as_array)
+        .map(|items| items.iter().filter_map(Value::as_str).collect())
+        .unwrap_or_default();
+    if parts
+        .iter()
+        .any(|part| part.is_empty() || !part.chars().all(|c| c.is_ascii_digit()))
+    {
+        return;
+    }
+    let mut key = String::new();
+    if let Some(prefix) = hash.get("prefix").and_then(Value::as_str) {
+        key.push_str(prefix);
+    }
+    key.push_str(number);
+    for part in parts {
+        key.push('_');
+        key.push_str(part);
+    }
+    key.push('-');
+    key.push_str(year);
+    slots.insert("ieee_key".to_string(), key);
+}
+
+/// `{astm_key}`: the store.astm.org product key (`d1234-13`,
+/// `a0204_a0204m-17r22`, `e2701-13r20e01`, `mnl1-9th-eb`,
+/// `ds11-s1-eb`, `rr-a01-1001`, `adjd2148`, `tr1-eb`). Each kind's
+/// key shape is the one the publisher's own catalogue links carry; a
+/// document without the fields the key needs emits no slot.
+fn derive_astm(slots: &mut BTreeMap<String, String>, suffix: &str, hash: &Value) {
+    let Some(number) = hash.get("number").and_then(Value::as_str) else {
+        return;
+    };
+    let format_suffix = scalar(hash, "format_suffix")
+        .map(|text| text.to_lowercase())
+        .unwrap_or_default();
+    let key = match suffix {
+        "standard" => {
+            let (Some(letter), Some(year)) = (
+                hash.get("letter").and_then(Value::as_str),
+                hash.get("year").and_then(Value::as_str),
+            ) else {
+                return;
+            };
+            if number.is_empty() || !number.chars().all(|c| c.is_ascii_digit()) {
+                return;
+            }
+            let Some(yy) = two_digit(year) else {
+                return;
+            };
+            let code = format!("{}{number:0>4}", letter.to_lowercase());
+            let mut key = code.clone();
+            if hash.get("dual_m") == Some(&Value::Bool(true)) {
+                key.push('_');
+                key.push_str(&code);
+                key.push('m');
+            }
+            key.push('-');
+            key.push_str(&yy);
+            if let Some(sub_year) = hash.get("sub_year").and_then(Value::as_str) {
+                key.push_str(&sub_year.to_lowercase());
+            }
+            if let Some(reapproval) = scalar(hash, "reapproval") {
+                let Some(rr) = two_digit(&reapproval) else {
+                    return;
+                };
+                key.push('r');
+                key.push_str(&rr);
+            }
+            if let Some(edition) = scalar(hash, "edition") {
+                let Ok(edition) = edition.parse::<u32>() else {
+                    return;
+                };
+                key.push_str(&format!("e{edition:02}"));
+            }
+            key
+        }
+        "manual" | "monograph" => {
+            if format_suffix.is_empty() {
+                return;
+            }
+            let prefix = if suffix == "manual" { "mnl" } else { "mono" };
+            let mut key = format!("{prefix}{}", number.to_lowercase());
+            if let Some(edition) = scalar(hash, "edition") {
+                key.push('-');
+                key.push_str(&edition.to_lowercase());
+            }
+            key.push_str(&format_suffix);
+            key
+        }
+        "data-series" => {
+            if format_suffix.is_empty() {
+                return;
+            }
+            let mut key = format!("ds{}", number.to_lowercase());
+            let suffix_letter = hash.get("suffix").and_then(Value::as_str);
+            if let Some(letter) = suffix_letter {
+                key.push_str(&letter.to_lowercase());
+            }
+            if let Some(subseries) = scalar(hash, "subseries") {
+                if suffix_letter.is_none() {
+                    key.push_str("-s");
+                }
+                key.push_str(&subseries.to_lowercase());
+            }
+            if hash.get("hol_suffix") == Some(&Value::Bool(true)) {
+                key.push_str("hol");
+            }
+            key.push_str(&format_suffix);
+            key
+        }
+        "research-report" => {
+            let Some(committee) = hash.get("committee").and_then(Value::as_str) else {
+                return;
+            };
+            format!("rr-{}-{}", committee.to_lowercase(), number.to_lowercase())
+        }
+        "adjunct" => {
+            let mut key = format!("adj{}", number.to_lowercase());
+            if hash.get("ea_suffix") == Some(&Value::Bool(true)) {
+                key.push_str("-ea");
+            }
+            if hash.get("dvd_suffix") == Some(&Value::Bool(true)) {
+                key.push_str("dvd");
+            }
+            key
+        }
+        "technical-report" => {
+            if format_suffix.is_empty() {
+                return;
+            }
+            format!("tr{}{format_suffix}", number.to_lowercase())
+        }
+        _ => return,
+    };
+    slots.insert("astm_key".to_string(), key);
+}
+
+/// `{sae_doi_id}`: the SAE DOI document id (the `10.4271/` prefix is
+/// SAE's DOI prefix) — the kind abbreviation without hyphens, the
+/// number, the slash part, the revision and the `_YYYYMM` date stamp
+/// (`AMS4121J`, `AMSQQA250/4B`, `J3016_202104`, `J3117/2_202209`).
+/// The plain year, reaffirmation, supersession and amendment are not
+/// part of the DOI id.
+fn derive_sae(slots: &mut BTreeMap<String, String>, hash: &Value) {
+    let (Some(abbr), Some(number)) = (
+        hash.get("type")
+            .and_then(|kind| kind.get("abbr"))
+            .and_then(Value::as_str),
+        hash.get("number").and_then(Value::as_str),
+    ) else {
+        return;
+    };
+    let mut id = format!("{}{number}", abbr.replace('-', ""));
+    if let Some(part) = hash.get("part").and_then(Value::as_str) {
+        id.push('/');
+        id.push_str(part);
+    }
+    if let Some(revision) = hash.get("revision").and_then(Value::as_str) {
+        id.push_str(revision);
+    }
+    if let Some(date) = hash.get("date") {
+        let (Some(year), Some(month)) = (
+            date.get("year").and_then(Value::as_u64),
+            date.get("month").and_then(Value::as_u64),
+        ) else {
+            return;
+        };
+        id.push_str(&format!("_{year:04}{month:02}"));
+    }
+    slots.insert("sae_doi_id".to_string(), id);
+}
+
+/// The last two digits of a year-like value (`2013` → `13`, `R07` →
+/// `07`, `R2023` → `23`).
+fn two_digit(value: &str) -> Option<String> {
+    let digits: String = value.chars().filter(char::is_ascii_digit).collect();
+    if digits.len() < 2 {
+        return None;
+    }
+    Some(digits[digits.len() - 2..].to_string())
 }
 
 /// A scalar hash field as its slot string (a number renders as its
