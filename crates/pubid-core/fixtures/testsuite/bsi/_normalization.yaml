@@ -3,6 +3,10 @@
   to: BS EN IEC/IEEE 60534-1:2016
 - from: DD CLC TS 50349:2004
   to: DD CLC/TS 50349:2004
+- from: BS EN 100114-1/Issue 2:1994
+  to: BS EN 100114-1/2:1994
+- from: BS EN 100114-1/Issue 1:1994
+  to: BS EN 100114-1/1:1994
 - from: PD CLC IEC/TS 62271-314:2025
   to: PD CLC IEC TS 62271-314:2025
 - from: BS EN ISO 10993-1:June 2009
@@ -25,6 +29,12 @@
   to: BS EN ISO 10993-1:2009-10
 - from: BS EN ISO 10993-9:May 2009
   to: BS EN ISO 10993-9:2009-05
+- from: BS EN 60684-3-116 and 117:2003
+  to: BS EN 60684-3-116 to 117:2003
+- from: BS EN 60684-3-123 and 124:1995
+  to: BS EN 60684-3-123 to 124:1995
+- from: BS EN 17988:2024 Series Part 1-6
+  to: BS EN 17988-1 to 6:2024
 - from: BS ISO IEC 80079-34:2020
   to: BS ISO/IEC 80079-34:2020
 - from: BS ISO IEC IEEE 70098-1:2016
@@ -95,6 +105,16 @@
   to: BS IEC 60050-715:1996
 - from: BS IEC 60050(723):1997
   to: BS IEC 60050-723:1997
+- from: BS ISO/IEC 29500 PARTS 1-4:2011
+  to: BS ISO/IEC 29500-1-4:2011
+- from: BS ISO/IEC 29500 PARTS 1-4:2012
+  to: BS ISO/IEC 29500-1-4:2012
+- from: BS ISO/IEC 9075 1-4, 9-11, 13-14:2011
+  to: BS ISO/IEC 9075-1-4-9-11-13-14:2011
+- from: BS ISO/IEC 9075 1-4,9-11,13-14:2003
+  to: BS ISO/IEC 9075-1-4-9-11-13-14:2003
+- from: BS ISO/IEC 9075 1-4,9-11,13-14:2010
+  to: BS ISO/IEC 9075-1-4-9-11-13-14:2010
 - from: BS HC 104:1974+A3:2013
   to: BS HC 104:1974
 - from: BS S 134:1965+A2:2015
@@ -161,6 +181,8 @@
   to: BS S 102:1951
 - from: BS L73:1952
   to: BS L 73:1952
+- from: BS AU 50:Part 3:Section 1:1977
+  to: BS AU 50-3-1:1977
 - from: Handbook 17:1963
   to: BS 17:1963
 - from: Handbook 3:1985
@@ -209,8 +231,12 @@
   to: BS 236:1929
 - from: BS 7998-3:2002 Version 1
   to: BS 7998-3:2002 v1
+- from: BS 866 (2R) parts 1 and 2:1940
+  to: BS 866-(2R)-1 and 2:1940
 - from: BS 9925:Part 02.01 and Part 02.02:1988
   to: BS 9925:Part 02.01 and 02.02:1988
+- from: CP 327-404/402-50 (1951)
+  to: CP 327-404, 402-50:1951
 - from: PD 5500 Amd 1 (09/15)
   to: PD 5500 AMD1
 - from: BS 7671 Amendment 2:August 2013
@@ -219,6 +245,8 @@
   to: BS A 55 and 56:1951+A3:2012
 - from: BS EN 13445‐3:2021+A1:2026
   to: BS EN 13445-3:2021+A1:2026
+- from: PAS 1192-2 Corr 1 (03/13)
+  to: PAS 1192-2:2013+C1:2013
 - from: ep 2001
   to: EP 2001
 - from: BS EN ISO/IEC 80079‑34:2020 ExComm

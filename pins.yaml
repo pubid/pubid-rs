@@ -5,26 +5,18 @@
 # on any drift. Update both pins together when refreshing the vendored
 # copies, and record what changed in the pin comment.
 #
-# pubid-testsuite main (6f8f704b, the 2026-12-31 BSI Tranche B corpus
-# round at pubid v2.0.113, gem oracle 5571f6a9 — pubid#912, the BSI
-# Tranche B round of pubid-grammar#225 / pubid#997): the British corpus
-# gains the 271 admitted Tranche B designations (CP, CSM, QMH, QPL, bare
-# OHSAS; the EP edition face; the DC suffix/prefix spellings; the slash
-# sub-part; the Chapter suffix; the detailed-spec and-list), bsi moves to
-# 1,916 pass / 56 fail rows and bsi_pfs to 1,058. Since the previous pin
-# (5589bb90) 46 vendored files changed across the bsi (31, including the
-# new electronic_book.yaml) and bsi_pfs (15) slices: every other slice is
-# byte-identical across the refresh, cmp-verified, and no vendored slice
-# is off testsuite_ref.
-testsuite_ref: 6f8f704b1a438f39b23b0c960841896e905cf993
-# pubid-testsuite main (6f8f704b): the relations-round source of the
+# pubid-testsuite main (efab319e, the 2026-12-31 BSI Tranche C corpus
+# round at gem oracle 9b8df03 — pubid#912): the British corpus gains the
+# 14 Tranche C fold rows (the two /Issue rows move from the negative
+# ledger to pass cases), bsi moves to 1,930 cases / 54 negatives and
+# bsi_pfs to 1,069 cases; both fixture slices re-copy byte-identically.
+testsuite_ref: efab319ee92fff4ecb6599650f6cdb8ecc8c33d4
+# pubid-testsuite main (efab319e): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
-# bytes (the CI drift gate runs `extract-graph` and compares). Moved
-# together with testsuite_ref: the BSI Tranche B rows add one
-# relationship entry, and the extractor reads 27260 rows / 1662 entries
-# (from 26988 / 1661 at 5589bb90), unmaterializable targets 0, skips 0.
-testsuite_ref_relations: 6f8f704b1a438f39b23b0c960841896e905cf993
+# bytes (the CI drift gate runs `extract-graph` and compares): 27274
+# rows / 1663 entries, unmaterializable targets 0, skips 0.
+testsuite_ref_relations: efab319ee92fff4ecb6599650f6cdb8ecc8c33d4
 # pubid-grammar main (a21b18be, the BSI Tranche B round of
 # pubid-grammar#225 / pubid#912): every vendored artifact is a byte copy
 # of artifacts/<flavor>.json at this ref. One envelope moved since the

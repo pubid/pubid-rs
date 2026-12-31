@@ -1654,6 +1654,21 @@ pub static FLAVORS: &[FlavorSpec] = &[
                 name: "damdyear",
                 kind: "string",
             },
+            SlotSpec {
+                path: "range_sep",
+                name: "rangesep",
+                kind: "string",
+            },
+            SlotSpec {
+                path: "range_end",
+                name: "rangeend",
+                kind: "string",
+            },
+            SlotSpec {
+                path: "sheet_number",
+                name: "sheetnum",
+                kind: "string",
+            },
         ],
         facets: &[
             SlotSpec {
@@ -5769,6 +5784,28 @@ pub static TYPES: &[TypeSpec] = &[
         type_tag: "pubid:cencenelec:identifier",
         flavor: "cencenelec",
         token: "id",
+        core: &[CoreSpec {
+            path: "number",
+            kind: "string",
+        }],
+        atoms: &[],
+        facets: &[],
+    },
+    TypeSpec {
+        type_tag: "pubid:cencenelec:sheet-identifier",
+        flavor: "cencenelec",
+        token: "sheet",
+        core: &[CoreSpec {
+            path: "number",
+            kind: "string",
+        }],
+        atoms: &[],
+        facets: &[],
+    },
+    TypeSpec {
+        type_tag: "pubid:cencenelec:sheet-range",
+        flavor: "cencenelec",
+        token: "srange",
         core: &[CoreSpec {
             path: "number",
             kind: "string",

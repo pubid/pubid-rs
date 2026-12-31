@@ -55,6 +55,10 @@ pub enum CenKind {
     Fragment,
     ConsolidatedIdentifier,
     AdoptedEuropeanNorm,
+    /// The EN designating a range of sheets (`EN 60684-3-116 to 117:2003`).
+    SheetRange,
+    /// The EN adoption of an IEC sheet (`EN 100114-1/1:1994`).
+    SheetIdentifier,
 }
 
 use CenKind::*;
@@ -81,6 +85,8 @@ impl CenKind {
             Fragment => "pubid:cencenelec:fragment",
             ConsolidatedIdentifier => "pubid:cencenelec:consolidated-identifier",
             AdoptedEuropeanNorm => "pubid:cencenelec:adopted-european-norm",
+            SheetRange => "pubid:cencenelec:sheet-range",
+            SheetIdentifier => "pubid:cencenelec:sheet-identifier",
         }
     }
 
@@ -100,6 +106,8 @@ impl CenKind {
             Fragment,
             ConsolidatedIdentifier,
             AdoptedEuropeanNorm,
+            SheetRange,
+            SheetIdentifier,
         ]
         .into_iter()
         .find(|kind| kind.type_tag() == tag)
@@ -353,6 +361,11 @@ pub struct CenIdentifier {
     pub part: Option<String>,
     /// The year (a supplement's own year when on a supplement).
     pub year: Option<String>,
+    /// The printed sheet-range separator and end (`60684-3-116 to 117`).
+    pub range_sep: Option<String>,
+    pub range_end: Option<String>,
+    /// The IEC sheet ordinal on an adoption (`100114-1/1`).
+    pub sheet_number: Option<String>,
     /// The corrigendum month (`11` in `AC:2016-11`).
     pub month: Option<String>,
     /// The ETSI-style version face (` V2.2.1`, leading space kept).
@@ -474,6 +487,9 @@ impl CenIdentifier {
             number: read("number"),
             part: read("part"),
             year: read("year"),
+            range_sep: read("range_sep"),
+            range_end: read("range_end"),
+            sheet_number: read("sheet_number"),
             month: read("month"),
             version: read("version"),
             sheet: read("sheet"),
@@ -534,6 +550,15 @@ impl CenIdentifier {
         }
         if let Some(year) = &self.year {
             object.insert("year".into(), year.clone().into());
+        }
+        if let Some(range_sep) = &self.range_sep {
+            object.insert("range_sep".into(), range_sep.clone().into());
+        }
+        if let Some(range_end) = &self.range_end {
+            object.insert("range_end".into(), range_end.clone().into());
+        }
+        if let Some(sheet_number) = &self.sheet_number {
+            object.insert("sheet_number".into(), sheet_number.clone().into());
         }
         if let Some(month) = &self.month {
             object.insert("month".into(), month.clone().into());
@@ -846,7 +871,15 @@ fn build_base_document(bound: &Value) -> Result<CenIdentifier> {
         }
     }
 
-    let kind = document_kind(bound);
+    let range_end = optional_at(bound, "range_end").map(str::to_string);
+    let sheet_number = optional_at(bound, "sheet_number").map(str::to_string);
+    let kind = if range_end.is_some() {
+        SheetRange
+    } else if sheet_number.is_some() {
+        SheetIdentifier
+    } else {
+        document_kind(bound)
+    };
     let mut identifier = plain_fields(bound, kind)?;
     identifier.kind = kind;
     Ok(identifier)
@@ -911,6 +944,9 @@ fn plain_fields(bound: &Value, kind: CenKind) -> Result<CenIdentifier> {
         number: read("number"),
         part,
         year: read("year"),
+        range_sep: read("range_sep"),
+        range_end: read("range_end"),
+        sheet_number: read("sheet_number"),
         month: read("month"),
         version: read("version"),
         sheet: read("sheet"),
@@ -1075,6 +1111,9 @@ fn empty_identifier(kind: CenKind) -> CenIdentifier {
         number: None,
         part: None,
         year: None,
+        range_sep: None,
+        range_end: None,
+        sheet_number: None,
         month: None,
         version: None,
         sheet: None,
@@ -1365,6 +1404,16 @@ fn render_single(identifier: &CenIdentifier) -> String {
         }
         if let Some(version) = &identifier.version {
             face.push_str(version);
+        }
+        if identifier.kind == SheetRange {
+            if let Some(end) = &identifier.range_end {
+                let sep = identifier.range_sep.as_deref().unwrap_or("to");
+                face.push_str(&format!(" {sep} {end}"));
+            }
+        } else if identifier.kind == SheetIdentifier {
+            if let Some(sheet_number) = &identifier.sheet_number {
+                face.push_str(&format!("/{sheet_number}"));
+            }
         }
         parts.push(face);
     }

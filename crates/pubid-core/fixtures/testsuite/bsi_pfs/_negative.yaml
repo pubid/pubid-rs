@@ -85,196 +85,186 @@
     error:
       code: unclassified
 - id: bsi_pfs.neg.unknown.0018
-  input: BS EN 100114-1/Issue 2:1994
-  expect:
-    error:
-      code: unclassified
-- id: bsi_pfs.neg.unknown.0019
-  input: BS EN 100114-1/Issue 1:1994
-  expect:
-    error:
-      code: unclassified
-- id: bsi_pfs.neg.unknown.0020
   input: NA0008
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0021
+- id: bsi_pfs.neg.unknown.0019
   input: NA 0008
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0022
+- id: bsi_pfs.neg.unknown.0020
   input: NA0001-NA0006
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0023
+- id: bsi_pfs.neg.unknown.0021
   input: NA 0132
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0024
+- id: bsi_pfs.neg.unknown.0022
   input: NA0132
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0025
+- id: bsi_pfs.neg.unknown.0023
   input: NA0008 (all parts)
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0026
+- id: bsi_pfs.neg.unknown.0024
   input: NA 0008 Expert Commentary
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0027
+- id: bsi_pfs.neg.unknown.0025
   input: NA0008+A1:2012
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0028
+- id: bsi_pfs.neg.unknown.0026
   input: PD CR R210-010:2002
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0029
+- id: bsi_pfs.neg.unknown.0027
   input: PD ISO/IEC TS 18013-6:2025 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0030
+- id: bsi_pfs.neg.unknown.0028
   input: BS EN 13557:2024 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0031
+- id: bsi_pfs.neg.unknown.0029
   input: BS EN 14983:2024 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0032
+- id: bsi_pfs.neg.unknown.0030
   input: BS EN 1570-1:2024 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0033
+- id: bsi_pfs.neg.unknown.0031
   input: BS EN 16307-5:2023 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0034
+- id: bsi_pfs.neg.unknown.0032
   input: BS EN 50655-1:2023 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0035
+- id: bsi_pfs.neg.unknown.0033
   input: BS EN IEC 61300-2-1:2023 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0036
+- id: bsi_pfs.neg.unknown.0034
   input: BS EN IEC 61300-2-18:2023 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0037
+- id: bsi_pfs.neg.unknown.0035
   input: BS EN IEC 61753-021-02:2023 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0038
+- id: bsi_pfs.neg.unknown.0036
   input: BS EN IEC 61753-021-06:2023 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0039
+- id: bsi_pfs.neg.unknown.0037
   input: BS EN ISO 10592:2022 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0040
+- id: bsi_pfs.neg.unknown.0038
   input: BS EN ISO 13704:2022 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0041
+- id: bsi_pfs.neg.unknown.0039
   input: BS EN ISO 14723:2025 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0042
+- id: bsi_pfs.neg.unknown.0040
   input: BS EN ISO 15527:2018 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0043
+- id: bsi_pfs.neg.unknown.0041
   input: BS EN ISO 15527:2022 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0044
+- id: bsi_pfs.neg.unknown.0042
   input: BS EN ISO 25457:2023 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0045
+- id: bsi_pfs.neg.unknown.0043
   input: BS EN ISO/IEEE 11073-10103:2025 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0046
+- id: bsi_pfs.neg.unknown.0044
   input: BS HD 60364-8-1:2019 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0047
+- id: bsi_pfs.neg.unknown.0045
   input: BS HD 60364-8-2:2011+A11:2019 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0048
+- id: bsi_pfs.neg.unknown.0046
   input: BS IEC/IEEE 62582-1:2024 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0049
+- id: bsi_pfs.neg.unknown.0047
   input: BS ISO 15179 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0050
+- id: bsi_pfs.neg.unknown.0048
   input: BS SP 18 and 19:2025 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0051
+- id: bsi_pfs.neg.unknown.0049
   input: PD CEN ISO/TS 19166:2025 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0052
+- id: bsi_pfs.neg.unknown.0050
   input: PD CLC/TS 50136-9:2017 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0053
+- id: bsi_pfs.neg.unknown.0051
   input: PD IEC GUIDE 115:2023 - TC
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0054
+- id: bsi_pfs.neg.unknown.0052
   input: PD ISO 22000:2018 Handbook
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0055
+- id: bsi_pfs.neg.unknown.0053
   input: PD ISO 45001:2018 Handbook
   expect:
     error:
       code: unclassified
-- id: bsi_pfs.neg.unknown.0056
+- id: bsi_pfs.neg.unknown.0054
   input: PP 7722:2006 CD & BOOK
   expect:
     error:
