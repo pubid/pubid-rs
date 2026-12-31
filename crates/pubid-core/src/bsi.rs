@@ -1393,6 +1393,57 @@ mod tests {
         );
         // Only the adopted body folds; the `BS` number forms stay put.
         assert_eq!(build::preparse("BS 5950-1:2000"), "BS 5950-1:2000");
+        // The government-section Section face is the grammar's own: only
+        // the BS AU spelling folds.
+        assert_eq!(
+            build::preparse("BS 142:Part 1:Section 1.4:1983"),
+            "BS 142:Part 1:Section 1.4:1983"
+        );
+        // pubid#912 Tranche C catalogue spellings.
+        assert_eq!(
+            build::preparse("BS AU 50:Part 3:Section 1:1977"),
+            "BS AU 50-3-1:1977"
+        );
+        assert_eq!(
+            build::preparse("CP 327-404/402-50 (1951)"),
+            "CP 327-404, 402-50:1951"
+        );
+        assert_eq!(
+            build::preparse("BS ISO/IEC 29500 PARTS 1-4:2011"),
+            "BS ISO/IEC 29500-1-4:2011"
+        );
+        assert_eq!(
+            build::preparse("BS ISO/IEC 9075 1-4, 9-11, 13-14:2011"),
+            "BS ISO/IEC 9075-1-4-9-11-13-14:2011"
+        );
+        assert_eq!(
+            build::preparse("BS ISO/IEC 9075 1-4,9-11,13-14:2003"),
+            "BS ISO/IEC 9075-1-4-9-11-13-14:2003"
+        );
+        assert_eq!(
+            build::preparse("BS 866 (2R) parts 1 and 2:1940"),
+            "BS 866-(2R)-1 and 2:1940"
+        );
+        assert_eq!(
+            build::preparse("BS EN 60684-3-116 and 117:2003"),
+            "BS EN 60684-3-116 to 117:2003"
+        );
+        assert_eq!(
+            build::preparse("BS EN 100114-1/Issue 1:1994"),
+            "BS EN 100114-1/1:1994"
+        );
+        assert_eq!(
+            build::preparse("BS EN 100114-1/Issue 2:1994"),
+            "BS EN 100114-1/2:1994"
+        );
+        assert_eq!(
+            build::preparse("BS EN 17988:2024 Series Part 1-6"),
+            "BS EN 17988-1 to 6:2024"
+        );
+        assert_eq!(
+            build::preparse("PAS 1192-2 Corr 1 (03/13)"),
+            "PAS 1192-2:2013+C1:2013"
+        );
     }
 
     #[test]
@@ -1407,6 +1458,27 @@ mod tests {
             ("BS ENISO 14951-10:1999", "BS EN ISO 14951-10:1999"),
             ("BS ISO IEC 80079-34:2020", "BS ISO/IEC 80079-34:2020"),
             ("BS EN IEC IEEE 60534-1:2016", "BS EN IEC/IEEE 60534-1:2016"),
+            ("BS AU 50:Part 3:Section 1:1977", "BS AU 50-3-1:1977"),
+            ("CP 327-404/402-50 (1951)", "CP 327-404, 402-50:1951"),
+            (
+                "BS ISO/IEC 29500 PARTS 1-4:2011",
+                "BS ISO/IEC 29500-1-4:2011",
+            ),
+            (
+                "BS ISO/IEC 9075 1-4, 9-11, 13-14:2011",
+                "BS ISO/IEC 9075-1-4-9-11-13-14:2011",
+            ),
+            ("BS 866 (2R) parts 1 and 2:1940", "BS 866-(2R)-1 and 2:1940"),
+            (
+                "BS EN 60684-3-116 and 117:2003",
+                "BS EN 60684-3-116 to 117:2003",
+            ),
+            ("BS EN 100114-1/Issue 1:1994", "BS EN 100114-1/1:1994"),
+            (
+                "BS EN 17988:2024 Series Part 1-6",
+                "BS EN 17988-1 to 6:2024",
+            ),
+            ("PAS 1192-2 Corr 1 (03/13)", "PAS 1192-2:2013+C1:2013"),
         ] {
             let identifier = parse_bsi(input);
             assert_eq!(identifier.to_human(), human, "{input} human");

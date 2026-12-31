@@ -45,7 +45,7 @@
     human: BS 8501:2002 PDF
     urn: urn:bsi:bs:8501:2002
   style: v3
-- id: bsi.value_added_publication.0709
+- id: bsi.value_added_publication.0710
   identifier:
     _type: pubid:bsi:value-added-publication
     number: '103'
@@ -60,7 +60,7 @@
     human: BS A 103:2025 - TC
     urn: urn:bsi:bs:103:2025
   style: v3
-- id: bsi.value_added_publication.0710
+- id: bsi.value_added_publication.0711
   identifier:
     _type: pubid:bsi:value-added-publication
     number: '104'
@@ -75,7 +75,7 @@
     human: BS A 104:2025 - TC
     urn: urn:bsi:bs:104:2025
   style: v3
-- id: bsi.value_added_publication.0711
+- id: bsi.value_added_publication.0712
   identifier:
     _type: pubid:bsi:value-added-publication
     number: '108'

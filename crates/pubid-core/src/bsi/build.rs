@@ -117,6 +117,84 @@ pub(super) fn preparse(input: &str) -> String {
     let space_year = SPACE_SEPARATED_YEAR
         .get_or_init(|| crate::regex_cache::cached_regex(r"\A(BS\s+[0-9]+)\s+([0-9]{4})\z"));
     string = space_year.replace(&string, "${1}:${2}").into_owned();
+    // pubid#912 Tranche C: the residual catalogue spellings the baked
+    // grammar does not read, folded to the canonical spelling before the
+    // artifact sees the string (mirrors the Ruby preparse and the TS
+    // preprocessBsi folds).
+    static AU_SECTION: OnceLock<Regex> = OnceLock::new();
+    let au_section = AU_SECTION.get_or_init(|| {
+        crate::regex_cache::cached_regex(
+            r"\A(BS AU\s+\d+):Part\s+([0-9A-Za-z.]+):Section\s+([0-9A-Za-z.]+)(:\d{4})\z",
+        )
+    });
+    string = au_section
+        .replace(&string, "${1}-${2}-${3}${4}")
+        .into_owned();
+    static CP_RANGE_YEAR: OnceLock<Regex> = OnceLock::new();
+    let cp_range_year = CP_RANGE_YEAR.get_or_init(|| {
+        crate::regex_cache::cached_regex(r"\A(CP\s+\d+(?:-\d+)?)/(\d+(?:-\d+)?)\s+\((\d{4})\)\z")
+    });
+    string = cp_range_year
+        .replace(&string, "${1}, ${2}:${3}")
+        .into_owned();
+    static ISO_PARTS_WORD: OnceLock<Regex> = OnceLock::new();
+    let iso_parts_word = ISO_PARTS_WORD.get_or_init(|| {
+        crate::regex_cache::cached_regex(r"\A(BS ISO/IEC\s+\d+)\s+PARTS\s+(\d+-\d+)(:\d{4})\z")
+    });
+    string = iso_parts_word
+        .replace(&string, "${1}-${2}${3}")
+        .into_owned();
+    static ISO_PART_LIST: OnceLock<Regex> = OnceLock::new();
+    let iso_part_list = ISO_PART_LIST.get_or_init(|| {
+        crate::regex_cache::cached_regex(
+            r"\A(BS ISO/IEC\s+\d+)\s+(\d+-\d+(?:,\s?\d+-\d+)+)(:\d{4})\z",
+        )
+    });
+    string = iso_part_list
+        .replace(&string, |caps: &regex::Captures| {
+            let list = caps[2].replace(", ", "-").replace(',', "-");
+            format!("{}-{}{}", &caps[1], list, &caps[3])
+        })
+        .into_owned();
+    static REVISIONED_PARTS: OnceLock<Regex> = OnceLock::new();
+    let revisioned_parts = REVISIONED_PARTS.get_or_init(|| {
+        crate::regex_cache::cached_regex(
+            r"\A(BS(?:\s+[A-Z0-9]+)?\s+\d+)\s+\((\d+R)\)\s+parts\s+([0-9A-Za-z]+)\s+and\s+([0-9A-Za-z]+)(:\d{4})\z",
+        )
+    });
+    string = revisioned_parts
+        .replace(&string, "${1}-(${2})-${3} and ${4}${5}")
+        .into_owned();
+    static CEN_PART_AND: OnceLock<Regex> = OnceLock::new();
+    let cen_part_and = CEN_PART_AND.get_or_init(|| {
+        crate::regex_cache::cached_regex(
+            r"\A(BS EN(?: ISO)?\s+\d+(?:[-.]\d+)+)\s+and\s+(\d+)(:\d{4})\z",
+        )
+    });
+    string = cen_part_and
+        .replace(&string, "${1} to ${2}${3}")
+        .into_owned();
+    static CEN_ISSUE: OnceLock<Regex> = OnceLock::new();
+    let cen_issue = CEN_ISSUE.get_or_init(|| {
+        crate::regex_cache::cached_regex(r"\A(BS EN\s+\d+(?:[-.]\d+)*)/Issue\s+(\d+)(:\d{4})\z")
+    });
+    string = cen_issue.replace(&string, "${1}/${2}${3}").into_owned();
+    static CEN_SERIES_PART: OnceLock<Regex> = OnceLock::new();
+    let cen_series_part = CEN_SERIES_PART.get_or_init(|| {
+        crate::regex_cache::cached_regex(r"\A(BS EN\s+\d+):(\d{4})\s+Series\s+Part\s+(\d+)-(\d+)\z")
+    });
+    string = cen_series_part
+        .replace(&string, "${1}-${3} to ${4}:${2}")
+        .into_owned();
+    static PAS_CORR_DATE: OnceLock<Regex> = OnceLock::new();
+    let pas_corr_date = PAS_CORR_DATE.get_or_init(|| {
+        crate::regex_cache::cached_regex(
+            r"\A(PAS\s+\d+(?:-\d+)*)\s+Corr\s+(\d+)\s+\((\d{2})/(\d{2})\)\z",
+        )
+    });
+    string = pas_corr_date
+        .replace(&string, "${1}:20${4}+C${2}:20${4}")
+        .into_owned();
     fold_adopted_chain(&string)
 }
 
