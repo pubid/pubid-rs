@@ -1,5 +1,5 @@
 ---
-- id: bsi.expert_commentary.0280
+- id: bsi.expert_commentary.0289
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -11,7 +11,7 @@
     human: BS 31100:2021 ExComm
     urn: urn:bsi:bs:31100:2021
   style: v3
-- id: bsi.expert_commentary.0518
+- id: bsi.expert_commentary.0542
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -23,7 +23,7 @@
     human: BS 5250:2021 ExComm
     urn: urn:bsi:bs:5250:2021
   style: v3
-- id: bsi.expert_commentary.0548
+- id: bsi.expert_commentary.0570
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -35,7 +35,7 @@
     human: BS 5422:2023 ExComm
     urn: urn:bsi:bs:5422:2023
   style: v3
-- id: bsi.expert_commentary.0590
+- id: bsi.expert_commentary.0613
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -48,7 +48,7 @@
     human: BS 5839-8:2023 ExComm
     urn: urn:bsi:bs:5839:-8:2023
   style: v3
-- id: bsi.expert_commentary.0607
+- id: bsi.expert_commentary.0631
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -62,7 +62,7 @@
     human: BS 7273-4:2015 ExComm (Fire)
     urn: urn:bsi:bs:7273:-4:2015
   style: v3
-- id: bsi.expert_commentary.0611
+- id: bsi.expert_commentary.0635
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -75,7 +75,7 @@
     human: BS 7499:2013 ExComm (Fire)
     urn: urn:bsi:bs:7499:2013
   style: v3
-- id: bsi.expert_commentary.0623
+- id: bsi.expert_commentary.0648
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -88,7 +88,7 @@
     human: BS 8500-1:2023 ExComm
     urn: urn:bsi:bs:8500:-1:2023
   style: v3
-- id: bsi.expert_commentary.0624
+- id: bsi.expert_commentary.0649
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -101,7 +101,7 @@
     human: BS 8500-2:2023 ExComm
     urn: urn:bsi:bs:8500:-2:2023
   style: v3
-- id: bsi.expert_commentary.0821
+- id: bsi.expert_commentary.0866
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -116,7 +116,7 @@
     human: BS EN 1147:2010 ExComm (Fire)
     urn: urn:bsi:bs:1147:2010
   style: v3
-- id: bsi.expert_commentary.0884
+- id: bsi.expert_commentary.0930
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -132,7 +132,7 @@
     human: BS EN 1846-3:2013 ExComm (Fire)
     urn: urn:bsi:bs:1846:-3:2013
   style: v3
-- id: bsi.expert_commentary.0913
+- id: bsi.expert_commentary.0959
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -147,7 +147,7 @@
     human: BS EN 50849:2017 ExComm (Fire)
     urn: urn:bsi:bs:50849:2017
   style: v3
-- id: bsi.expert_commentary.0915
+- id: bsi.expert_commentary.0961
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -180,7 +180,7 @@
     human: BS EN 55011:2016+A2:2021 ExComm
     urn: urn:bsi:bs:55011:2016
   style: v3
-- id: bsi.expert_commentary.0960
+- id: bsi.expert_commentary.1006
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -196,7 +196,7 @@
     human: BS EN 60695-8-2:2017 ExComm (Fire)
     urn: urn:bsi:bs:60695:-8-2:2017
   style: v3
-- id: bsi.expert_commentary.0979
+- id: bsi.expert_commentary.1025
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -212,7 +212,7 @@
     human: BS EN 671-1:2012 ExComm (Fire)
     urn: urn:bsi:bs:671:-1:2012
   style: v3
-- id: bsi.expert_commentary.0986
+- id: bsi.expert_commentary.1032
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -229,7 +229,7 @@
     human: BS EN IEC 60079-19:2019 ExComm
     urn: urn:bsi:bs:60079:-19:2019
   style: v3
-- id: bsi.expert_commentary.0991
+- id: bsi.expert_commentary.1037
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -247,7 +247,7 @@
     human: BS EN IEC 61000-6-3:2021 ExComm
     urn: urn:bsi:bs:61000:-6:-3:2021
   style: v3
-- id: bsi.expert_commentary.0993
+- id: bsi.expert_commentary.1039
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -264,7 +264,7 @@
     human: BS EN IEC 61439-2:2021 ExComm
     urn: urn:bsi:bs:61439:-2:2021
   style: v3
-- id: bsi.expert_commentary.1013
+- id: bsi.expert_commentary.1061
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -279,7 +279,7 @@
     human: BS EN ISO 13485 Expert Commentary
     urn: urn:bsi:bs:13485
   style: v3
-- id: bsi.expert_commentary.1018
+- id: bsi.expert_commentary.1069
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -295,7 +295,7 @@
     human: BS EN ISO 17665:2024 ExComm
     urn: urn:bsi:bs:17665:2024
   style: v3
-- id: bsi.expert_commentary.1025
+- id: bsi.expert_commentary.1076
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -311,7 +311,7 @@
     human: BS EN ISO 2692:2021 ExComm
     urn: urn:bsi:bs:2692:2021
   style: v3
-- id: bsi.expert_commentary.1031
+- id: bsi.expert_commentary.1082
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -328,7 +328,7 @@
     human: BS EN ISO 6892-1:2019 ExComm
     urn: urn:bsi:bs:6892:-1:2019
   style: v3
-- id: bsi.expert_commentary.1035
+- id: bsi.expert_commentary.1087
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -346,7 +346,7 @@
     human: BS EN ISO/IEC 27001:2023 ExComm
     urn: urn:bsi:bs:27001:2023
   style: v3
-- id: bsi.expert_commentary.1036
+- id: bsi.expert_commentary.1088
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -364,7 +364,7 @@
     human: BS EN ISO/IEC 27002:2022 ExComm
     urn: urn:bsi:bs:27002:2022
   style: v3
-- id: bsi.expert_commentary.1037
+- id: bsi.expert_commentary.1089
   identifier:
     _type: pubid:bsi:expert-commentary
     base:
@@ -386,7 +386,7 @@
   non_normalized_aliases:
   - spelling: BS EN ISO/IEC 80079‑34:2020 ExComm
     style: v3
-- id: bsi.expert_commentary.1097
+- id: bsi.expert_commentary.1154
   identifier:
     _type: pubid:bsi:expert-commentary
     base:

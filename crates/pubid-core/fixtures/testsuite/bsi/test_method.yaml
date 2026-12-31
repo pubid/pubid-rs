@@ -1,5 +1,5 @@
 ---
-- id: bsi.test_method.0022
+- id: bsi.test_method.0030
   identifier:
     _type: pubid:bsi:test-method
     number: '1006'
@@ -10,7 +10,7 @@
     human: BS 1006:B01C:LFS1:1982
     urn: urn:bsi:bs:1006:1982
   style: v3
-- id: bsi.test_method.0023
+- id: bsi.test_method.0031
   identifier:
     _type: pubid:bsi:test-method
     number: '1006'
@@ -21,7 +21,7 @@
     human: BS 1006:B01C:LFS2:1985
     urn: urn:bsi:bs:1006:1985
   style: v3
-- id: bsi.test_method.0024
+- id: bsi.test_method.0032
   identifier:
     _type: pubid:bsi:test-method
     number: '1006'
@@ -32,7 +32,7 @@
     human: BS 1006:B01C:LFS4:1990
     urn: urn:bsi:bs:1006:1990
   style: v3
-- id: bsi.test_method.0025
+- id: bsi.test_method.0033
   identifier:
     _type: pubid:bsi:test-method
     number: '1006'
@@ -43,7 +43,7 @@
     human: BS 1006:B01C:LFS5:1988
     urn: urn:bsi:bs:1006:1988
   style: v3
-- id: bsi.test_method.0026
+- id: bsi.test_method.0034
   identifier:
     _type: pubid:bsi:test-method
     number: '1006'
@@ -54,7 +54,7 @@
     human: BS 1006:B01C:LFS7:1985
     urn: urn:bsi:bs:1006:1985
   style: v3
-- id: bsi.test_method.0027
+- id: bsi.test_method.0035
   identifier:
     _type: pubid:bsi:test-method
     number: '1006'

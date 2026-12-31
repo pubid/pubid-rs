@@ -1,5 +1,17 @@
 ---
-- id: bsi.section.0284
+- id: bsi.section.0052
+  identifier:
+    _type: pubid:bsi:section
+    number: '1133'
+    year: '1981'
+    section_id: '7'
+    section_format: space
+    chapter_id: '7.5'
+  representations:
+    human: BS 1133 Section 7 Chapter 7.5:1981
+    urn: urn:bsi:bs:1133:1981
+  style: v3
+- id: bsi.section.0293
   identifier:
     _type: pubid:bsi:section
     number: '3224'
@@ -10,7 +22,7 @@
     human: BS 3224 Section B2:1970
     urn: urn:bsi:bs:3224:1970
   style: v3
-- id: bsi.section.0285
+- id: bsi.section.0294
   identifier:
     _type: pubid:bsi:section
     number: '3224'
@@ -21,7 +33,7 @@
     human: BS 3224 Section C1:1963
     urn: urn:bsi:bs:3224:1963
   style: v3
-- id: bsi.section.0286
+- id: bsi.section.0295
   identifier:
     _type: pubid:bsi:section
     number: '3224'
@@ -32,7 +44,7 @@
     human: BS 3224 Section D1:1960
     urn: urn:bsi:bs:3224:1960
   style: v3
-- id: bsi.section.1286
+- id: bsi.section.1523
   identifier:
     _type: pubid:bsi:section
     number: '51'
@@ -45,7 +57,7 @@
     human: DD 51:Section 0:1977
     urn: urn:bsi:dd:51:1977
   style: v3
-- id: bsi.section.1287
+- id: bsi.section.1524
   identifier:
     _type: pubid:bsi:section
     number: '51'
@@ -58,7 +70,7 @@
     human: DD 51:Section 1:1977
     urn: urn:bsi:dd:51:1977
   style: v3
-- id: bsi.section.1288
+- id: bsi.section.1525
   identifier:
     _type: pubid:bsi:section
     number: '51'
@@ -71,7 +83,7 @@
     human: DD 51:Section 2:1977
     urn: urn:bsi:dd:51:1977
   style: v3
-- id: bsi.section.1289
+- id: bsi.section.1526
   identifier:
     _type: pubid:bsi:section
     number: '51'
@@ -84,7 +96,7 @@
     human: DD 51:Section 3:1977
     urn: urn:bsi:dd:51:1977
   style: v3
-- id: bsi.section.1290
+- id: bsi.section.1527
   identifier:
     _type: pubid:bsi:section
     number: '51'
@@ -97,7 +109,7 @@
     human: DD 51:Section 4:1977
     urn: urn:bsi:dd:51:1977
   style: v3
-- id: bsi.section.1291
+- id: bsi.section.1528
   identifier:
     _type: pubid:bsi:section
     number: '51'
@@ -110,7 +122,7 @@
     human: DD 51:Section 5:1977
     urn: urn:bsi:dd:51:1977
   style: v3
-- id: bsi.section.1292
+- id: bsi.section.1529
   identifier:
     _type: pubid:bsi:section
     number: '51'
@@ -123,7 +135,7 @@
     human: DD 51:Section 6:1977
     urn: urn:bsi:dd:51:1977
   style: v3
-- id: bsi.section.1293
+- id: bsi.section.1530
   identifier:
     _type: pubid:bsi:section
     number: '51'
@@ -135,4 +147,30 @@
   representations:
     human: DD 51:Section 7:1977
     urn: urn:bsi:dd:51:1977
+  style: v3
+- id: bsi.section.1534
+  identifier:
+    _type: pubid:bsi:section
+    number: '75'
+    year: '1982'
+    publisher:
+      body: DD
+    section_id: 2-2.1
+    section_format: space
+  representations:
+    human: DD 75 Section 2-2.1:1982
+    urn: urn:bsi:dd:75:1982
+  style: v3
+- id: bsi.section.1535
+  identifier:
+    _type: pubid:bsi:section
+    number: '75'
+    year: '1982'
+    publisher:
+      body: DD
+    section_id: 2-2.2
+    section_format: space
+  representations:
+    human: DD 75 Section 2-2.2:1982
+    urn: urn:bsi:dd:75:1982
   style: v3

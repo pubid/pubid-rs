@@ -5,33 +5,33 @@
 # on any drift. Update both pins together when refreshing the vendored
 # copies, and record what changed in the pin comment.
 #
-# pubid-testsuite main (5589bb90, the 2026-12-31 ieee trademark round at
-# pubid v2.0.112, gem PR oracle 6eb1ef07 — pubid#994, the ™/® trademark
-# round-trip of pubid#223 / pubid-grammar#224): the IEEE corpus gains
-# the 12,865 marked identifiers attested in relaton-data-ieee (the
-# identifier hash carries `trademark: true`; the rendered human prints
-# the symbol the fixed list gives the number), over the d420a709 freeze
-# at pubid v2.0.111. Since the previous pin (d420a709) 21 vendored files
-# changed in tests/ieee (the marked cases plus shifted ids across the
-# class fixtures): every other slice is byte-identical across the
-# refresh, cmp-verified, and no vendored slice is off testsuite_ref.
-# The testsuite-checkout conformance run passes for every ported flavor
-# but iec, whose port is the scoped surface (no corpus gate; its module
-# tests carry the gate).
-testsuite_ref: 5589bb90f8de3086996a52d899a538917e2d2806
-# pubid-testsuite main (5589bb90): the relations-round source of the
+# pubid-testsuite main (6f8f704b, the 2026-12-31 BSI Tranche B corpus
+# round at pubid v2.0.113, gem oracle 5571f6a9 — pubid#912, the BSI
+# Tranche B round of pubid-grammar#225 / pubid#997): the British corpus
+# gains the 271 admitted Tranche B designations (CP, CSM, QMH, QPL, bare
+# OHSAS; the EP edition face; the DC suffix/prefix spellings; the slash
+# sub-part; the Chapter suffix; the detailed-spec and-list), bsi moves to
+# 1,916 pass / 56 fail rows and bsi_pfs to 1,058. Since the previous pin
+# (5589bb90) 46 vendored files changed across the bsi (31, including the
+# new electronic_book.yaml) and bsi_pfs (15) slices: every other slice is
+# byte-identical across the refresh, cmp-verified, and no vendored slice
+# is off testsuite_ref.
+testsuite_ref: 6f8f704b1a438f39b23b0c960841896e905cf993
+# pubid-testsuite main (6f8f704b): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
 # bytes (the CI drift gate runs `extract-graph` and compares). Moved
-# together with testsuite_ref: the IEEE trademark rows add no
-# relationship entry, and the extractor still reads 26988 rows / 1661
-# entries, byte-identical; the skip ledger stays none.
-testsuite_ref_relations: 5589bb90f8de3086996a52d899a538917e2d2806
-# pubid-grammar main (d896c258, the IEEE family trademark round of
-# pubid-grammar#224 / pubid#223): every vendored artifact is a byte copy
-# of artifacts/<flavor>.json at this ref. Four envelopes moved since
-# the previous pin (faeb435c): ieee, aiee, ire and nesc each accept the
-# ™/® trademark mark after the document number (and at the attested
-# trailing positions) as a `trademark` string binding; the other 79
+# together with testsuite_ref: the BSI Tranche B rows add one
+# relationship entry, and the extractor reads 27260 rows / 1662 entries
+# (from 26988 / 1661 at 5589bb90), unmaterializable targets 0, skips 0.
+testsuite_ref_relations: 6f8f704b1a438f39b23b0c960841896e905cf993
+# pubid-grammar main (a21b18be, the BSI Tranche B round of
+# pubid-grammar#225 / pubid#912): every vendored artifact is a byte copy
+# of artifacts/<flavor>.json at this ref. One envelope moved since the
+# previous pin (d896c258): bsi gains the CP/CSM/QMH/QPL/OHSAS series
+# tokens, the CP chapter faces, dotted part ranges, the EP `Version N.N`
+# face, the DC suffix/prefix spellings, slash sub-parts, the Section
+# Chapter suffix and the detailed-spec and-list (plus the dc_tail,
+# dc_prefix, slash_subpart and chapter_id bindings); the other 58
 # envelopes are byte-identical.
-grammar_ref: d896c258bf5af040b7a7c597810ece849680bd49
+grammar_ref: a21b18beee6936c0beecaafd6df905a3a66e715e

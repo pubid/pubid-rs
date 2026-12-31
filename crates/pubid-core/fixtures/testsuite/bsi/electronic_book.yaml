@@ -1,0 +1,593 @@
+---
+- id: bsi.electronic_book.1639
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '200'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 200
+    urn: urn:bsi:bs:200:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1640
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '200'
+    edition: '3.0'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 200 Version 3.0
+    urn: urn:bsi:bs:200:v3.0:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1641
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '2001'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 2001
+    urn: urn:bsi:bs:2001:ep:stage.published
+  style: v3
+  non_normalized_aliases:
+  - spelling: ep 2001
+    style: v3
+- id: bsi.electronic_book.1642
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '201'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 201
+    urn: urn:bsi:bs:201:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1643
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '201'
+    year: '1995'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 201:1995
+    urn: urn:bsi:bs:201:1995:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1644
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '201'
+    year: '1998'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 201:1998
+    urn: urn:bsi:bs:201:1998:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1645
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '202'
+    year: '1995'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 202:1995
+    urn: urn:bsi:bs:202:1995:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1646
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '202'
+    year: '1996'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 202:1996
+    urn: urn:bsi:bs:202:1996:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1647
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '202'
+    year: '1997'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 202:1997
+    urn: urn:bsi:bs:202:1997:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1648
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '203'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 203
+    urn: urn:bsi:bs:203:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1649
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '203'
+    year: '1997'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 203:1997
+    urn: urn:bsi:bs:203:1997:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1650
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '203'
+    year: '2000'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 203:2000
+    urn: urn:bsi:bs:203:2000:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1651
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '206'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 206
+    urn: urn:bsi:bs:206:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1652
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '207'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 207
+    urn: urn:bsi:bs:207:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1653
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '210'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 210
+    urn: urn:bsi:bs:210:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1654
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '220'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 220
+    urn: urn:bsi:bs:220:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1655
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '230'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 230
+    urn: urn:bsi:bs:230:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1656
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '511'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 511
+    urn: urn:bsi:bs:511:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1657
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '526'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 526
+    urn: urn:bsi:bs:526:ep:stage.published
+  style: v3
+- id: bsi.electronic_book.1658
+  identifier:
+    _type: pubid:bsi:electronic-book
+    number: '526'
+    year: '2001'
+    type:
+      name: Electronic Publication
+      abbr: EP
+      type_code: ep
+    stage:
+      name: Electronic Publication
+      stage_code: published
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+      abbr: EP
+    typed_stage:
+      name: Electronic Publication
+      code: pubep
+      type_code: ep
+      stage_code: published
+      abbr:
+      - EP
+      harmonized_stages:
+      - '60.00'
+      - '60.60'
+  representations:
+    human: EP 526:2001
+    urn: urn:bsi:bs:526:2001:ep:stage.published
+  style: v3

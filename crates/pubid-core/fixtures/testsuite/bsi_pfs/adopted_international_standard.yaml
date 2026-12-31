@@ -1,5 +1,5 @@
 ---
-- id: bsi_pfs.adopted_international_standard.0634
+- id: bsi_pfs.adopted_international_standard.0640
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -11,7 +11,19 @@
     human: BS IEC 50-481:1996
     urn: urn:bsi:bs:50:-481:1996
   style: v3
-- id: bsi_pfs.adopted_international_standard.0635
+- id: bsi_pfs.adopted_international_standard.0641
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '50'
+      part: '806'
+      year: '1996'
+  representations:
+    human: BS IEC 50-806:1996
+    urn: urn:bsi:bs:50:-806:1996
+  style: v3
+- id: bsi_pfs.adopted_international_standard.0642
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -23,7 +35,7 @@
     human: BS IEC 60050-111:1996
     urn: urn:bsi:bs:60050:-111:1996
   style: v3
-- id: bsi_pfs.adopted_international_standard.0636
+- id: bsi_pfs.adopted_international_standard.0643
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -35,7 +47,55 @@
     human: BS IEC 60050-121:1998
     urn: urn:bsi:bs:60050:-121:1998
   style: v3
-- id: bsi_pfs.adopted_international_standard.0637
+- id: bsi_pfs.adopted_international_standard.0644
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '60050'
+      part: '411'
+      year: '1996'
+  representations:
+    human: BS IEC 60050-411:1996
+    urn: urn:bsi:bs:60050:-411:1996
+  style: v3
+- id: bsi_pfs.adopted_international_standard.0645
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '60050'
+      part: '705'
+      year: '1995'
+  representations:
+    human: BS IEC 60050-705:1995
+    urn: urn:bsi:bs:60050:-705:1995
+  style: v3
+- id: bsi_pfs.adopted_international_standard.0646
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '60050'
+      part: '715'
+      year: '1996'
+  representations:
+    human: BS IEC 60050-715:1996
+    urn: urn:bsi:bs:60050:-715:1996
+  style: v3
+- id: bsi_pfs.adopted_international_standard.0647
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    base:
+      _type: pubid:iec:international-standard
+      number: '60050'
+      part: '723'
+      year: '1997'
+  representations:
+    human: BS IEC 60050-723:1997
+    urn: urn:bsi:bs:60050:-723:1997
+  style: v3
+- id: bsi_pfs.adopted_international_standard.0648
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -47,7 +107,7 @@
     human: BS IEC 60747-8:2000
     urn: urn:bsi:bs:60747:-8:2000
   style: v3
-- id: bsi_pfs.adopted_international_standard.0638
+- id: bsi_pfs.adopted_international_standard.0649
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -59,7 +119,7 @@
     human: BS IEC SRD 62559-4:2020
     urn: urn:bsi:bs:62559:-4:2020
   style: v3
-- id: bsi_pfs.adopted_international_standard.0639
+- id: bsi_pfs.adopted_international_standard.0650
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -71,7 +131,7 @@
     human: BS IEC SRD 62913-1:2019
     urn: urn:bsi:bs:62913:-1:2019
   style: v3
-- id: bsi_pfs.adopted_international_standard.0640
+- id: bsi_pfs.adopted_international_standard.0651
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -84,7 +144,7 @@
     human: BS IEC SRD 62913-2-1:2019
     urn: urn:bsi:bs:62913:-2:-1:2019
   style: v3
-- id: bsi_pfs.adopted_international_standard.0641
+- id: bsi_pfs.adopted_international_standard.0652
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -97,7 +157,7 @@
     human: BS IEC SRD 62913-2-2:2019
     urn: urn:bsi:bs:62913:-2:-2:2019
   style: v3
-- id: bsi_pfs.adopted_international_standard.0642
+- id: bsi_pfs.adopted_international_standard.0653
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -110,7 +170,7 @@
     human: BS IEC SRD 62913-2-3:2019
     urn: urn:bsi:bs:62913:-2:-3:2019
   style: v3
-- id: bsi_pfs.adopted_international_standard.0643
+- id: bsi_pfs.adopted_international_standard.0654
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -123,7 +183,7 @@
     human: BS IEC SRD 62913-2-4:2019
     urn: urn:bsi:bs:62913:-2:-4:2019
   style: v3
-- id: bsi_pfs.adopted_international_standard.0644
+- id: bsi_pfs.adopted_international_standard.0655
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -134,7 +194,7 @@
     human: BS IEC SRD 63188:2022
     urn: urn:bsi:bs:63188:2022
   style: v3
-- id: bsi_pfs.adopted_international_standard.0645
+- id: bsi_pfs.adopted_international_standard.0656
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -145,7 +205,7 @@
     human: BS IEC SRD 63199:2020
     urn: urn:bsi:bs:63199:2020
   style: v3
-- id: bsi_pfs.adopted_international_standard.0646
+- id: bsi_pfs.adopted_international_standard.0657
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -156,7 +216,7 @@
     human: BS IEC SRD 63200:2021
     urn: urn:bsi:bs:63200:2021
   style: v3
-- id: bsi_pfs.adopted_international_standard.0647
+- id: bsi_pfs.adopted_international_standard.0658
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -167,7 +227,7 @@
     human: BS IEC SRD 63219:2022
     urn: urn:bsi:bs:63219:2022
   style: v3
-- id: bsi_pfs.adopted_international_standard.0648
+- id: bsi_pfs.adopted_international_standard.0659
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -179,7 +239,7 @@
     human: BS IEC SRD 63233-1:2022
     urn: urn:bsi:bs:63233:-1:2022
   style: v3
-- id: bsi_pfs.adopted_international_standard.0649
+- id: bsi_pfs.adopted_international_standard.0660
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -191,7 +251,7 @@
     human: BS IEC SRD 63234-1:2020
     urn: urn:bsi:bs:63234:-1:2020
   style: v3
-- id: bsi_pfs.adopted_international_standard.0650
+- id: bsi_pfs.adopted_international_standard.0661
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -203,7 +263,7 @@
     human: BS IEC SRD 63234-2:2020
     urn: urn:bsi:bs:63234:-2:2020
   style: v3
-- id: bsi_pfs.adopted_international_standard.0651
+- id: bsi_pfs.adopted_international_standard.0662
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -214,7 +274,7 @@
     human: BS IEC SRD 63235:2021
     urn: urn:bsi:bs:63235:2021
   style: v3
-- id: bsi_pfs.adopted_international_standard.0652
+- id: bsi_pfs.adopted_international_standard.0663
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -225,7 +285,7 @@
     human: BS IEC SRD 63268:2020
     urn: urn:bsi:bs:63268:2020
   style: v3
-- id: bsi_pfs.adopted_international_standard.0653
+- id: bsi_pfs.adopted_international_standard.0664
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -239,7 +299,7 @@
     human: BS IEC/IEEE 61869-21:2025
     urn: urn:bsi:bs:61869:-21:2025
   style: v3
-- id: bsi_pfs.adopted_international_standard.0654
+- id: bsi_pfs.adopted_international_standard.0665
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -251,7 +311,7 @@
     human: BS ISO 10302-1:2011
     urn: urn:bsi:bs:10302:-1:2011
   style: v3
-- id: bsi_pfs.adopted_international_standard.0655
+- id: bsi_pfs.adopted_international_standard.0666
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -263,7 +323,7 @@
     human: BS ISO 10302-2:2011
     urn: urn:bsi:bs:10302:-2:2011
   style: v3
-- id: bsi_pfs.adopted_international_standard.0656
+- id: bsi_pfs.adopted_international_standard.0667
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -275,7 +335,7 @@
     human: BS ISO 10889-5:1997
     urn: urn:bsi:bs:10889:-5:1997
   style: v3
-- id: bsi_pfs.adopted_international_standard.0657
+- id: bsi_pfs.adopted_international_standard.0668
   identifier:
     _type: pubid:bsi:adopted-international-standard
     reaffirmation_year: '03'
@@ -287,7 +347,7 @@
     human: BS ISO 12640:1997 (R03)
     urn: urn:bsi:bs:12640:1997
   style: v3
-- id: bsi_pfs.adopted_international_standard.0658
+- id: bsi_pfs.adopted_international_standard.0669
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -299,7 +359,7 @@
     human: BS ISO 1268-11:2005
     urn: urn:bsi:bs:1268:-11:2005
   style: v3
-- id: bsi_pfs.adopted_international_standard.0659
+- id: bsi_pfs.adopted_international_standard.0670
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -311,7 +371,7 @@
     human: BS ISO 17378-2:2014
     urn: urn:bsi:bs:17378:-2:2014
   style: v3
-- id: bsi_pfs.adopted_international_standard.0660
+- id: bsi_pfs.adopted_international_standard.0671
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -322,7 +382,7 @@
     human: BS ISO 20662:2020
     urn: urn:bsi:bs:20662:2020
   style: v3
-- id: bsi_pfs.adopted_international_standard.0661
+- id: bsi_pfs.adopted_international_standard.0672
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -333,7 +393,7 @@
     human: BS ISO 21467:2023
     urn: urn:bsi:bs:21467:2023
   style: v3
-- id: bsi_pfs.adopted_international_standard.0663
+- id: bsi_pfs.adopted_international_standard.0674
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -345,7 +405,7 @@
     human: BS ISO 7752-3:2013
     urn: urn:bsi:bs:7752:-3:2013
   style: v3
-- id: bsi_pfs.adopted_international_standard.0664
+- id: bsi_pfs.adopted_international_standard.0675
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -357,7 +417,7 @@
     human: BS ISO 815-1:2008
     urn: urn:bsi:bs:815:-1:2008
   style: v3
-- id: bsi_pfs.adopted_international_standard.0666
+- id: bsi_pfs.adopted_international_standard.0677
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -368,7 +428,7 @@
     human: BS ISO 9001:2015
     urn: urn:bsi:bs:9001:2015
   style: v3
-- id: bsi_pfs.adopted_international_standard.0667
+- id: bsi_pfs.adopted_international_standard.0678
   identifier:
     _type: pubid:bsi:adopted-international-standard
     reaffirmation_year: '01'
@@ -383,7 +443,7 @@
     human: BS ISO/IEC 10918-1:1994 (R01)
     urn: urn:bsi:bs:10918:-1:1994
   style: v3
-- id: bsi_pfs.adopted_international_standard.0668
+- id: bsi_pfs.adopted_international_standard.0679
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -397,7 +457,7 @@
     human: BS ISO/IEC 13818-7:1997
     urn: urn:bsi:bs:13818:-7:1997
   style: v3
-- id: bsi_pfs.adopted_international_standard.0669
+- id: bsi_pfs.adopted_international_standard.0680
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -411,7 +471,7 @@
     human: BS ISO/IEC 13818-7:2003
     urn: urn:bsi:bs:13818:-7:2003
   style: v3
-- id: bsi_pfs.adopted_international_standard.0670
+- id: bsi_pfs.adopted_international_standard.0681
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -424,7 +484,7 @@
     human: BS ISO/IEC 15288:2002
     urn: urn:bsi:bs:15288:2002
   style: v3
-- id: bsi_pfs.adopted_international_standard.0671
+- id: bsi_pfs.adopted_international_standard.0682
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -438,7 +498,7 @@
     human: BS ISO/IEC 19794-2:2011
     urn: urn:bsi:bs:19794:-2:2011
   style: v3
-- id: bsi_pfs.adopted_international_standard.0673
+- id: bsi_pfs.adopted_international_standard.0684
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -452,7 +512,7 @@
     human: BS ISO/IEC 19794-4:2011
     urn: urn:bsi:bs:19794:-4:2011
   style: v3
-- id: bsi_pfs.adopted_international_standard.0675
+- id: bsi_pfs.adopted_international_standard.0686
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -466,7 +526,7 @@
     human: BS ISO/IEC 19794-9:2011
     urn: urn:bsi:bs:19794:-9:2011
   style: v3
-- id: bsi_pfs.adopted_international_standard.0677
+- id: bsi_pfs.adopted_international_standard.0688
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -479,7 +539,7 @@
     human: BS ISO/IEC 27001:2022
     urn: urn:bsi:bs:27001:2022
   style: v3
-- id: bsi_pfs.adopted_international_standard.0678
+- id: bsi_pfs.adopted_international_standard.0689
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -493,7 +553,7 @@
     human: BS ISO/IEC 29109-5:2014
     urn: urn:bsi:bs:29109:-5:2014
   style: v3
-- id: bsi_pfs.adopted_international_standard.0679
+- id: bsi_pfs.adopted_international_standard.0690
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -506,7 +566,7 @@
     human: BS ISO/IEC 29141:2009
     urn: urn:bsi:bs:29141:2009
   style: v3
-- id: bsi_pfs.adopted_international_standard.0680
+- id: bsi_pfs.adopted_international_standard.0691
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -523,7 +583,7 @@
   non_normalized_aliases:
   - spelling: BS ISO IEC 80079-34:2020
     style: v3
-- id: bsi_pfs.adopted_international_standard.0681
+- id: bsi_pfs.adopted_international_standard.0692
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -537,7 +597,7 @@
     human: BS ISO/IEC/IEEE 24765:2010
     urn: urn:bsi:bs:24765:2010
   style: v3
-- id: bsi_pfs.adopted_international_standard.0682
+- id: bsi_pfs.adopted_international_standard.0693
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -551,7 +611,7 @@
     human: BS ISO/IEC/IEEE 29148:2011
     urn: urn:bsi:bs:29148:2011
   style: v3
-- id: bsi_pfs.adopted_international_standard.0683
+- id: bsi_pfs.adopted_international_standard.0694
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -569,7 +629,7 @@
   non_normalized_aliases:
   - spelling: BS ISO IEC IEEE 70098-1:2016
     style: v3
-- id: bsi_pfs.adopted_international_standard.0684
+- id: bsi_pfs.adopted_international_standard.0695
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -584,7 +644,7 @@
     human: BS ISO/IEC/IEEE 80005-1:2012
     urn: urn:bsi:bs:80005:-1:2012
   style: v3
-- id: bsi_pfs.adopted_international_standard.0685
+- id: bsi_pfs.adopted_international_standard.0696
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -599,7 +659,7 @@
     human: BS ISO/IEC/IEEE 8802-22:2022
     urn: urn:bsi:bs:8802:-22:2022
   style: v3
-- id: bsi_pfs.adopted_international_standard.0686
+- id: bsi_pfs.adopted_international_standard.0697
   identifier:
     _type: pubid:bsi:adopted-international-standard
     base:
@@ -612,7 +672,7 @@
     human: BS ISO/SAE 12906:2024
     urn: urn:bsi:bs:12906:2024
   style: v3
-- id: bsi_pfs.adopted_international_standard.0818
+- id: bsi_pfs.adopted_international_standard.0832
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -628,7 +688,7 @@
   non_normalized_aliases:
   - spelling: DD IEC/PAS 62717:2011
     style: v3
-- id: bsi_pfs.adopted_international_standard.0819
+- id: bsi_pfs.adopted_international_standard.0833
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -645,7 +705,7 @@
   non_normalized_aliases:
   - spelling: DD IEC/PAS 62722-1:2011
     style: v3
-- id: bsi_pfs.adopted_international_standard.0820
+- id: bsi_pfs.adopted_international_standard.0834
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -663,7 +723,7 @@
   non_normalized_aliases:
   - spelling: DD IEC/PAS 62722-2-1:2011
     style: v3
-- id: bsi_pfs.adopted_international_standard.0964
+- id: bsi_pfs.adopted_international_standard.0978
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -681,7 +741,7 @@
   non_normalized_aliases:
   - spelling: PD CISPR/TR 16-3:2003
     style: v3
-- id: bsi_pfs.adopted_international_standard.0965
+- id: bsi_pfs.adopted_international_standard.0979
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -700,7 +760,7 @@
   non_normalized_aliases:
   - spelling: PD CISPR/TR 16-4-1:2003
     style: v3
-- id: bsi_pfs.adopted_international_standard.0966
+- id: bsi_pfs.adopted_international_standard.0980
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -719,7 +779,7 @@
   non_normalized_aliases:
   - spelling: PD CISPR/TR 16-4-3:2003
     style: v3
-- id: bsi_pfs.adopted_international_standard.0967
+- id: bsi_pfs.adopted_international_standard.0981
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -738,7 +798,7 @@
   non_normalized_aliases:
   - spelling: PD CISPR/TR 16-4-3:2004
     style: v3
-- id: bsi_pfs.adopted_international_standard.0968
+- id: bsi_pfs.adopted_international_standard.0982
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -757,7 +817,7 @@
   non_normalized_aliases:
   - spelling: PD CISPR/TR 16-4-4:2003
     style: v3
-- id: bsi_pfs.adopted_international_standard.0969
+- id: bsi_pfs.adopted_international_standard.0983
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -774,7 +834,7 @@
   non_normalized_aliases:
   - spelling: PD CISPR/TR 29:2004
     style: v3
-- id: bsi_pfs.adopted_international_standard.0970
+- id: bsi_pfs.adopted_international_standard.0984
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -791,7 +851,7 @@
   non_normalized_aliases:
   - spelling: PD CISPR/TR 31:2003
     style: v3
-- id: bsi_pfs.adopted_international_standard.1001
+- id: bsi_pfs.adopted_international_standard.1015
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -804,7 +864,7 @@
     human: PD IEC GUIDE 115:2021
     urn: urn:bsi:pd:115:2021
   style: v3
-- id: bsi_pfs.adopted_international_standard.1002
+- id: bsi_pfs.adopted_international_standard.1016
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -820,7 +880,7 @@
   non_normalized_aliases:
   - spelling: PD IEC/PAS 62883:2014
     style: v3
-- id: bsi_pfs.adopted_international_standard.1003
+- id: bsi_pfs.adopted_international_standard.1017
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -833,7 +893,7 @@
     human: PD IEC PAS 63256:2020
     urn: urn:bsi:pd:63256:2020
   style: v3
-- id: bsi_pfs.adopted_international_standard.1004
+- id: bsi_pfs.adopted_international_standard.1018
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -851,7 +911,7 @@
   non_normalized_aliases:
   - spelling: PD IEC/TR 60695-7-3:1998
     style: v3
-- id: bsi_pfs.adopted_international_standard.1005
+- id: bsi_pfs.adopted_international_standard.1019
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -864,7 +924,7 @@
     human: PD IEC TR 61911:1999
     urn: urn:bsi:pd:61911:1999
   style: v3
-- id: bsi_pfs.adopted_international_standard.1006
+- id: bsi_pfs.adopted_international_standard.1020
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -880,7 +940,7 @@
   non_normalized_aliases:
   - spelling: PD IEC/TR 62907:2014
     style: v3
-- id: bsi_pfs.adopted_international_standard.1007
+- id: bsi_pfs.adopted_international_standard.1021
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -896,7 +956,7 @@
   non_normalized_aliases:
   - spelling: PD IEC/TR 63051:2017
     style: v3
-- id: bsi_pfs.adopted_international_standard.1008
+- id: bsi_pfs.adopted_international_standard.1022
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -912,7 +972,7 @@
   non_normalized_aliases:
   - spelling: PD IEC/TR 63097:2017
     style: v3
-- id: bsi_pfs.adopted_international_standard.1009
+- id: bsi_pfs.adopted_international_standard.1023
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -925,7 +985,7 @@
     human: PD IEC TR 63400:2025
     urn: urn:bsi:pd:63400:2025
   style: v3
-- id: bsi_pfs.adopted_international_standard.1010
+- id: bsi_pfs.adopted_international_standard.1024
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -942,7 +1002,7 @@
   non_normalized_aliases:
   - spelling: PD IEC/TS 60318-7:2017
     style: v3
-- id: bsi_pfs.adopted_international_standard.1011
+- id: bsi_pfs.adopted_international_standard.1025
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -959,7 +1019,7 @@
   non_normalized_aliases:
   - spelling: PD IEC/TS 60479-2:2017
     style: v3
-- id: bsi_pfs.adopted_international_standard.1012
+- id: bsi_pfs.adopted_international_standard.1026
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -976,7 +1036,7 @@
   non_normalized_aliases:
   - spelling: PD IEC/TS 62257-7:2017
     style: v3
-- id: bsi_pfs.adopted_international_standard.1013
+- id: bsi_pfs.adopted_international_standard.1027
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -992,7 +1052,7 @@
   non_normalized_aliases:
   - spelling: PD IEC/TS 62462:2017
     style: v3
-- id: bsi_pfs.adopted_international_standard.1014
+- id: bsi_pfs.adopted_international_standard.1028
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1007,7 +1067,7 @@
     human: PD IEC TS 62607-6-27:2025
     urn: urn:bsi:pd:62607:-6:-27:2025
   style: v3
-- id: bsi_pfs.adopted_international_standard.1015
+- id: bsi_pfs.adopted_international_standard.1029
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1025,7 +1085,7 @@
   non_normalized_aliases:
   - spelling: PD IEC/TS 62862-1-2:2017
     style: v3
-- id: bsi_pfs.adopted_international_standard.1016
+- id: bsi_pfs.adopted_international_standard.1030
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1043,7 +1103,7 @@
   non_normalized_aliases:
   - spelling: PD IEC/TS 62862-1-3:2017
     style: v3
-- id: bsi_pfs.adopted_international_standard.1017
+- id: bsi_pfs.adopted_international_standard.1031
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1057,7 +1117,7 @@
     human: PD IEC WT 01:2001
     urn: urn:bsi:pd:01:2001
   style: v3
-- id: bsi_pfs.adopted_international_standard.1019
+- id: bsi_pfs.adopted_international_standard.1033
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1075,7 +1135,7 @@
   non_normalized_aliases:
   - spelling: PD ISO/IEC GUIDE 28:2004
     style: v3
-- id: bsi_pfs.adopted_international_standard.1020
+- id: bsi_pfs.adopted_international_standard.1034
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1090,7 +1150,7 @@
     human: PD ISO/IEC Guide 68:2002
     urn: urn:bsi:pd:68:2002
   style: v3
-- id: bsi_pfs.adopted_international_standard.1021
+- id: bsi_pfs.adopted_international_standard.1035
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1105,7 +1165,7 @@
     human: PD ISO/IEC Guide 71:2001
     urn: urn:bsi:pd:71:2001
   style: v3
-- id: bsi_pfs.adopted_international_standard.1022
+- id: bsi_pfs.adopted_international_standard.1036
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1120,7 +1180,7 @@
     human: PD ISO/IEC Guide 73:2002
     urn: urn:bsi:pd:73:2002
   style: v3
-- id: bsi_pfs.adopted_international_standard.1023
+- id: bsi_pfs.adopted_international_standard.1037
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1135,7 +1195,7 @@
     human: PD ISO/IEC Guide 75:2006
     urn: urn:bsi:pd:75:2006
   style: v3
-- id: bsi_pfs.adopted_international_standard.1024
+- id: bsi_pfs.adopted_international_standard.1038
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1151,7 +1211,7 @@
     human: PD ISO/IEC TR 11801-9902:2017
     urn: urn:bsi:pd:11801:-9902:2017
   style: v3
-- id: bsi_pfs.adopted_international_standard.1025
+- id: bsi_pfs.adopted_international_standard.1039
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1166,7 +1226,7 @@
     human: PD ISO/IEC TR 22446:2017
     urn: urn:bsi:pd:22446:2017
   style: v3
-- id: bsi_pfs.adopted_international_standard.1026
+- id: bsi_pfs.adopted_international_standard.1040
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1179,7 +1239,7 @@
     human: PD ISO/PAS 23735:2025
     urn: urn:bsi:pd:23735:2025
   style: v3
-- id: bsi_pfs.adopted_international_standard.1027
+- id: bsi_pfs.adopted_international_standard.1041
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1192,7 +1252,7 @@
     human: PD ISO/PAS 24305:2025
     urn: urn:bsi:pd:24305:2025
   style: v3
-- id: bsi_pfs.adopted_international_standard.1028
+- id: bsi_pfs.adopted_international_standard.1042
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1205,7 +1265,7 @@
     human: PD ISO/TR 10200:1990
     urn: urn:bsi:pd:10200:1990
   style: v3
-- id: bsi_pfs.adopted_international_standard.1029
+- id: bsi_pfs.adopted_international_standard.1043
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1218,7 +1278,7 @@
     human: PD ISO/TR 10358:2021
     urn: urn:bsi:pd:10358:2021
   style: v3
-- id: bsi_pfs.adopted_international_standard.1030
+- id: bsi_pfs.adopted_international_standard.1044
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1232,7 +1292,7 @@
     human: PD ISO/TR 24679-6:2017
     urn: urn:bsi:pd:24679:-6:2017
   style: v3
-- id: bsi_pfs.adopted_international_standard.1031
+- id: bsi_pfs.adopted_international_standard.1045
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1245,7 +1305,7 @@
     human: PD ISO/TR 27929:2025
     urn: urn:bsi:pd:27929:2025
   style: v3
-- id: bsi_pfs.adopted_international_standard.1032
+- id: bsi_pfs.adopted_international_standard.1046
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1260,7 +1320,7 @@
     human: PD ISO/TR 80001-2-7:2015
     urn: urn:bsi:pd:80001:-2:-7:2015
   style: v3
-- id: bsi_pfs.adopted_international_standard.1033
+- id: bsi_pfs.adopted_international_standard.1047
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1273,7 +1333,7 @@
     human: PD ISO/TR 9210:2017
     urn: urn:bsi:pd:9210:2017
   style: v3
-- id: bsi_pfs.adopted_international_standard.1034
+- id: bsi_pfs.adopted_international_standard.1048
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1286,7 +1346,7 @@
     human: PD ISO/TS 11686:2017
     urn: urn:bsi:pd:11686:2017
   style: v3
-- id: bsi_pfs.adopted_international_standard.1035
+- id: bsi_pfs.adopted_international_standard.1049
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1300,7 +1360,7 @@
     human: PD ISO/TS 22028-5:2023
     urn: urn:bsi:pd:22028:-5:2023
   style: v3
-- id: bsi_pfs.adopted_international_standard.1036
+- id: bsi_pfs.adopted_international_standard.1050
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1313,7 +1373,7 @@
     human: PD ISO/TS 22163:2017
     urn: urn:bsi:pd:22163:2017
   style: v3
-- id: bsi_pfs.adopted_international_standard.1037
+- id: bsi_pfs.adopted_international_standard.1051
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1326,7 +1386,33 @@
     human: PD IWA 18:2016
     urn: urn:bsi:pd:18:2016
   style: v3
-- id: bsi_pfs.adopted_international_standard.1038
+- id: bsi_pfs.adopted_international_standard.1052
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:international-workshop-agreement
+      number: '31'
+      year: '2020'
+  representations:
+    human: PD IWA 31:2020
+    urn: urn:bsi:pd:31:2020
+  style: v3
+- id: bsi_pfs.adopted_international_standard.1053
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:international-workshop-agreement
+      number: '42'
+      year: '2022'
+  representations:
+    human: PD IWA 42:2022
+    urn: urn:bsi:pd:42:2022
+  style: v3
+- id: bsi_pfs.adopted_international_standard.1054
   identifier:
     _type: pubid:bsi:adopted-international-standard
     publisher:
@@ -1338,4 +1424,17 @@
   representations:
     human: PD IWA 48:2024
     urn: urn:bsi:pd:48:2024
+  style: v3
+- id: bsi_pfs.adopted_international_standard.1055
+  identifier:
+    _type: pubid:bsi:adopted-international-standard
+    publisher:
+      body: PD
+    base:
+      _type: pubid:iso:international-workshop-agreement
+      number: '49'
+      year: '2025'
+  representations:
+    human: PD IWA 49:2025
+    urn: urn:bsi:pd:49:2025
   style: v3
