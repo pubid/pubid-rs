@@ -850,6 +850,11 @@ pub static FLAVORS: &[FlavorSpec] = &[
         facets: &[],
     },
     FlavorSpec {
+        flavor: "bsh",
+        atoms: &[],
+        facets: &[],
+    },
+    FlavorSpec {
         flavor: "bsi",
         atoms: &[
             SlotSpec {
@@ -3483,6 +3488,19 @@ pub static FLAVORS: &[FlavorSpec] = &[
         ],
     },
     FlavorSpec {
+        flavor: "niso",
+        atoms: &[SlotSpec {
+            path: "year",
+            name: "year",
+            kind: "string",
+        }],
+        facets: &[SlotSpec {
+            path: "year_first",
+            name: "yearfirst",
+            kind: "bool",
+        }],
+    },
+    FlavorSpec {
         flavor: "nist",
         atoms: &[
             SlotSpec {
@@ -4867,6 +4885,28 @@ pub static TYPES: &[TypeSpec] = &[
         type_tag: "pubid:bipm:si-brochure",
         flavor: "bipm",
         token: "sb",
+        core: &[CoreSpec {
+            path: "number",
+            kind: "string",
+        }],
+        atoms: &[],
+        facets: &[],
+    },
+    TypeSpec {
+        type_tag: "pubid:bsh:identifier",
+        flavor: "bsh",
+        token: "id",
+        core: &[CoreSpec {
+            path: "number",
+            kind: "string",
+        }],
+        atoms: &[],
+        facets: &[],
+    },
+    TypeSpec {
+        type_tag: "pubid:bsh:publication",
+        flavor: "bsh",
+        token: "publication",
         core: &[CoreSpec {
             path: "number",
             kind: "string",
@@ -8033,6 +8073,39 @@ pub static TYPES: &[TypeSpec] = &[
         type_tag: "pubid:nema:standard",
         flavor: "nema",
         token: "std",
+        core: &[CoreSpec {
+            path: "number",
+            kind: "string",
+        }],
+        atoms: &[],
+        facets: &[],
+    },
+    TypeSpec {
+        type_tag: "pubid:niso:identifier",
+        flavor: "niso",
+        token: "id",
+        core: &[CoreSpec {
+            path: "number",
+            kind: "string",
+        }],
+        atoms: &[],
+        facets: &[],
+    },
+    TypeSpec {
+        type_tag: "pubid:niso:rp",
+        flavor: "niso",
+        token: "rp",
+        core: &[CoreSpec {
+            path: "number",
+            kind: "string",
+        }],
+        atoms: &[],
+        facets: &[],
+    },
+    TypeSpec {
+        type_tag: "pubid:niso:tr",
+        flavor: "niso",
+        token: "tr",
         core: &[CoreSpec {
             path: "number",
             kind: "string",
