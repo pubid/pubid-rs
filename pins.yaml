@@ -5,39 +5,33 @@
 # on any drift. Update both pins together when refreshing the vendored
 # copies, and record what changed in the pin comment.
 #
-# pubid-testsuite main (d420a709, the 2026-12-31 ieee adoption-tail
-# round at pubid v2.0.111, gem PR oracle 0d5552cc — pubid#981): the
-# IEEE corpus gains the redline adopted-standard canonical case and the
-# `/FOO` negative (text after an adoption parenthetical is kept when it
-# is a Redline marker or a readable relationship parenthetical, and
-# rejected otherwise), over the e3f2e6ea freeze at pubid v2.0.109.
-# Since the previous pin (e3f2e6ea) 11 vendored files changed in
-# tests/ieee (the new case and negative plus shifted ids across the
+# pubid-testsuite main (5589bb90, the 2026-12-31 ieee trademark round at
+# pubid v2.0.112, gem PR oracle 6eb1ef07 — pubid#994, the ™/® trademark
+# round-trip of pubid#223 / pubid-grammar#224): the IEEE corpus gains
+# the 12,865 marked identifiers attested in relaton-data-ieee (the
+# identifier hash carries `trademark: true`; the rendered human prints
+# the symbol the fixed list gives the number), over the d420a709 freeze
+# at pubid v2.0.111. Since the previous pin (d420a709) 21 vendored files
+# changed in tests/ieee (the marked cases plus shifted ids across the
 # class fixtures): every other slice is byte-identical across the
 # refresh, cmp-verified, and no vendored slice is off testsuite_ref.
 # The testsuite-checkout conformance run passes for every ported flavor
 # but iec, whose port is the scoped surface (no corpus gate; its module
 # tests carry the gate).
-testsuite_ref: d420a7093d8dca6d3ee5990c6472206c443bb007
-# pubid-testsuite main (d420a709): the relations-round source of the
+testsuite_ref: 5589bb90f8de3086996a52d899a538917e2d2806
+# pubid-testsuite main (5589bb90): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
 # bytes (the CI drift gate runs `extract-graph` and compares). Moved
-# together with testsuite_ref: the IEEE adoption-tail row adds no
+# together with testsuite_ref: the IEEE trademark rows add no
 # relationship entry, and the extractor still reads 26988 rows / 1661
 # entries, byte-identical; the skip ledger stays none.
-testsuite_ref_relations: d420a7093d8dca6d3ee5990c6472206c443bb007
-# pubid-grammar main (faeb435c, the bsi_pfs PFS round of
-# pubid-grammar#222 — the bsi_pfs definition's #190 declaration surfaces
-# on the PFS compiler 2.0.0): every vendored artifact is a byte copy of
-# artifacts/<flavor>.json at this ref. Only bsi_pfs.json moved since the
-# previous pin (d39eb3e): its envelope is NEW (compiled from the #190
-# definitions/bsi.pfs — the AddendumDocument wrapper, BSI Flex, the
-# Index and TestMethod select faces, the AMD keyword-suffix supplements,
-# the reaffirmation on the wrapper, the spaced adopted-chain folds, the
-# IWA / CISPR TR leads, the print-code / supplement-code / widened-part
-# BS faces and the plain-string edition column; checksum
-# sha256:33166021d02708a05f6d7b0e2df37b3332c4241d17833183f3280f389358a7a6)
-# and the other 58 envelopes are byte-identical. The testsuite at
-# e3f2e6ea was frozen against this grammar ref.
-grammar_ref: faeb435c02066e057aa897f707fd24fb27701b2d
+testsuite_ref_relations: 5589bb90f8de3086996a52d899a538917e2d2806
+# pubid-grammar main (d896c258, the IEEE family trademark round of
+# pubid-grammar#224 / pubid#223): every vendored artifact is a byte copy
+# of artifacts/<flavor>.json at this ref. Four envelopes moved since
+# the previous pin (faeb435c): ieee, aiee, ire and nesc each accept the
+# ™/® trademark mark after the document number (and at the attested
+# trailing positions) as a `trademark` string binding; the other 79
+# envelopes are byte-identical.
+grammar_ref: d896c258bf5af040b7a7c597810ece849680bd49

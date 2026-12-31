@@ -1,5 +1,5 @@
 ---
-- id: ieee.nesc_standard.0839
+- id: ieee.nesc_standard.1575
   identifier:
     _type: pubid:ieee:nesc-standard
     number: '2'
@@ -12,7 +12,7 @@
   non_normalized_aliases:
   - spelling: C2-1997 National Electric Safety Code (NESC)
     style: v3
-- id: ieee.nesc_standard.0840
+- id: ieee.nesc_standard.1576
   identifier:
     _type: pubid:ieee:nesc-standard
     number: '2'
@@ -25,3 +25,25 @@
   non_normalized_aliases:
   - spelling: National Electrical Safety Code, C2-2012
     style: v3
+- id: ieee.nesc_standard.1577
+  identifier:
+    _type: pubid:ieee:nesc-standard
+    number: '2'
+    year: '1997'
+    trademark: true
+    prefix: C
+  representations:
+    human: C2™-1997 National Electrical Safety Code
+    urn: urn:ieee:ieee:C2:1997
+  style: v3
+- id: ieee.nesc_standard.1578
+  identifier:
+    _type: pubid:ieee:nesc-standard
+    number: '2'
+    year: '2012'
+    trademark: true
+    prefix: C
+  representations:
+    human: C2™-2012 National Electrical Safety Code
+    urn: urn:ieee:ieee:C2:2012
+  style: v3

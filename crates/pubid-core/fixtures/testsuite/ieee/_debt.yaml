@@ -13,8 +13,9 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', '' '', '', '', ''/'', ''_'',
-    ''REV'', ''Rev'', ''rev'', '','', ''('', ''P&V'', '':''] at line 1 char 16.'
+    expected one of [''™'', ''®'', ''.'', ''-'', ''&#x2013;'', ''–'', '' '', '', '',
+    ''/'', ''_'', ''REV'', ''Rev'', ''rev'', '','', ''('', ''P&V'', '':''] at line
+    1 char 16.'
 - id: ieee.debt.2dd24ddf81fb
   input: IEEE Std 52 IRE 7.S2
   expect:
@@ -504,6 +505,20 @@
     expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Cor'', ''INT'', ''Conformance'',
     ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'', ''rev'', ''_'',
     '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'''
+- id: ieee.debt.248a9d671c4c
+  input: AIEE 15-May 1928
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x32]] at line 1 char 14.'
+- id: ieee.debt.be1537068e33
+  input: AIEE 2-June 1929
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x32]] at line 1 char 14.'
 - id: ieee.debt.9638b0f410b8
   input: AIEE 72 and 73-1932
   expect:
@@ -726,6 +741,20 @@
     expected one of [''.'', ''-'', ''&#x2013;'', ''–'', ''Cor'', ''INT'', ''Conformance'',
     ''Corrigendum'', ''Amendment'', ''Amd'', ''/'', ''REV'', ''Rev'', ''rev'', ''_'',
     '' '', ''Sept.'', ''Oct.'', ''Nov.'', ''Dec.'', ''Jan.'''
+- id: ieee.debt.248a9d671c4c
+  input: AIEE 15-May 1928
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x32]] at line 1 char 14.'
+- id: ieee.debt.be1537068e33
+  input: AIEE 2-June 1929
+  expect:
+    error:
+      code: unclassified
+  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
+    expected one of [[\x30-\x32]] at line 1 char 14.'
 - id: ieee.debt.9638b0f410b8
   input: AIEE 72 and 73-1932
   expect:
@@ -776,8 +805,9 @@
     error:
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''.'', ''-'', ''&#x2013;'', ''–'', '' '', '', '', ''/'', ''_'',
-    ''REV'', ''Rev'', ''rev'', '','', ''('', ''P&V'', '':''] at line 1 char 16.'
+    expected one of [''™'', ''®'', ''.'', ''-'', ''&#x2013;'', ''–'', '' '', '', '',
+    ''/'', ''_'', ''REV'', ''Rev'', ''rev'', '','', ''('', ''P&V'', '':''] at line
+    1 char 16.'
 - id: ieee.debt.2dd24ddf81fb
   input: IEEE Std 52 IRE 7.S2
   expect:

@@ -1,5 +1,5 @@
 ---
-- id: ieee.iec_ieee_copublished.0868
+- id: ieee.iec_ieee_copublished.1660
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60076'
@@ -15,10 +15,24 @@
     human: IEC/IEEE 60076-16 Edition 2.0 2018-09
     urn: urn:ieee:iec-ieee:60076-16 Edition 2.0 2018-09
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60076-16™ Edition 2.0 2018-09
-    style: v3
-- id: ieee.iec_ieee_copublished.0869
+- id: ieee.iec_ieee_copublished.1661
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60076'
+    trademark: true
+    parts:
+    - 16 Edition 2
+    - 0 2018
+    - '09'
+    separators:
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 60076-16™ Edition 2.0 2018-09
+    urn: urn:ieee:iec-ieee:60076-16 Edition 2.0 2018-09
+  style: v3
+- id: ieee.iec_ieee_copublished.1662
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60076'
@@ -37,7 +51,7 @@
   non_normalized_aliases:
   - spelling: IEC/IEEE 60076-57-1202:2017 ED1.0, 2017-05
     style: v3
-- id: ieee.iec_ieee_copublished.0870
+- id: ieee.iec_ieee_copublished.1663
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60076'
@@ -55,10 +69,26 @@
     human: IEC/IEEE 60076-57-1202:2017 Edition 1.0 2017-05
     urn: urn:ieee:iec-ieee:60076-57-1202:2017 Edition 1.0 2017-05
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60076-57-1202™:2017 Edition 1.0 2017-05
-    style: v3
-- id: ieee.iec_ieee_copublished.0871
+- id: ieee.iec_ieee_copublished.1664
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60076'
+    trademark: true
+    parts:
+    - '57'
+    - 1202:2017 Edition 1
+    - 0 2017
+    - '05'
+    separators:
+    - "-"
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 60076-57-1202™:2017 Edition 1.0 2017-05
+    urn: urn:ieee:iec-ieee:60076-57-1202:2017 Edition 1.0 2017-05
+  style: v3
+- id: ieee.iec_ieee_copublished.1665
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60076'
@@ -74,10 +104,24 @@
     human: IEC/IEEE 60076-57-129:2017
     urn: urn:ieee:iec-ieee:60076-57-129:2017
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60076-57-129™:2017
-    style: v3
-- id: ieee.iec_ieee_copublished.0872
+- id: ieee.iec_ieee_copublished.1666
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60076'
+    year: '2017'
+    trademark: true
+    parts:
+    - '57'
+    - '129'
+    separators:
+    - "-"
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 60076-57-129™:2017
+    urn: urn:ieee:iec-ieee:60076-57-129:2017
+  style: v3
+- id: ieee.iec_ieee_copublished.1667
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60079'
@@ -95,10 +139,7 @@
     human: IEC/IEEE 60079-30-1 Edition 1.0 2015-09
     urn: urn:ieee:iec-ieee:60079-30-1 Edition 1.0 2015-09
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60079-30-1™ Edition 1.0 2015-09
-    style: v3
-- id: ieee.iec_ieee_copublished.0873
+- id: ieee.iec_ieee_copublished.1668
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60079'
@@ -114,10 +155,7 @@
     human: IEC/IEEE 60079-30-1:2025
     urn: urn:ieee:iec-ieee:60079-30-1:2025
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60079-30-1™:2025
-    style: v3
-- id: ieee.iec_ieee_copublished.0874
+- id: ieee.iec_ieee_copublished.1669
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60079'
@@ -133,10 +171,60 @@
     human: IEC/IEEE 60079-30-1:2025 - Redline
     urn: urn:ieee:iec-ieee:60079-30-1:2025 - Redline
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60079-30-1™:2025 - Redline
-    style: v3
-- id: ieee.iec_ieee_copublished.0875
+- id: ieee.iec_ieee_copublished.1670
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60079'
+    trademark: true
+    parts:
+    - '30'
+    - 1 Edition 1
+    - 0 2015
+    - '09'
+    separators:
+    - "-"
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 60079-30-1™ Edition 1.0 2015-09
+    urn: urn:ieee:iec-ieee:60079-30-1 Edition 1.0 2015-09
+  style: v3
+- id: ieee.iec_ieee_copublished.1671
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60079'
+    year: '2025'
+    trademark: true
+    parts:
+    - '30'
+    - '1'
+    separators:
+    - "-"
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 60079-30-1™:2025
+    urn: urn:ieee:iec-ieee:60079-30-1:2025
+  style: v3
+- id: ieee.iec_ieee_copublished.1672
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60079'
+    trademark: true
+    parts:
+    - '30'
+    - '1:2025 '
+    - " Redline"
+    separators:
+    - "-"
+    - "-"
+    - "-"
+  representations:
+    human: IEC/IEEE 60079-30-1™:2025 - Redline
+    urn: urn:ieee:iec-ieee:60079-30-1:2025 - Redline
+  style: v3
+- id: ieee.iec_ieee_copublished.1673
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60079'
@@ -154,10 +242,7 @@
     human: IEC/IEEE 60079-30-2 Edition 1.0 2015-09
     urn: urn:ieee:iec-ieee:60079-30-2 Edition 1.0 2015-09
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60079-30-2™ Edition 1.0 2015-09
-    style: v3
-- id: ieee.iec_ieee_copublished.0876
+- id: ieee.iec_ieee_copublished.1674
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60079'
@@ -176,9 +261,7 @@
   non_normalized_aliases:
   - spelling: IEC/IEEE 60079-30-2/D5 IEC:2013 (10/07)
     style: v3
-  - spelling: IEC/IEEE 60079-30-2™/D5 IEC:2013
-    style: v3
-- id: ieee.iec_ieee_copublished.0877
+- id: ieee.iec_ieee_copublished.1675
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60079'
@@ -194,10 +277,7 @@
     human: IEC/IEEE 60079-30-2:2025
     urn: urn:ieee:iec-ieee:60079-30-2:2025
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60079-30-2™:2025
-    style: v3
-- id: ieee.iec_ieee_copublished.0878
+- id: ieee.iec_ieee_copublished.1676
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60079'
@@ -213,10 +293,77 @@
     human: IEC/IEEE 60079-30-2:2025 - Redline
     urn: urn:ieee:iec-ieee:60079-30-2:2025 - Redline
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60079-30-2™:2025 - Redline
-    style: v3
-- id: ieee.iec_ieee_copublished.0879
+- id: ieee.iec_ieee_copublished.1677
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60079'
+    trademark: true
+    parts:
+    - '30'
+    - 2 Edition 1
+    - 0 2015
+    - '09'
+    separators:
+    - "-"
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 60079-30-2™ Edition 1.0 2015-09
+    urn: urn:ieee:iec-ieee:60079-30-2 Edition 1.0 2015-09
+  style: v3
+- id: ieee.iec_ieee_copublished.1678
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60079'
+    trademark: true
+    parts:
+    - '30'
+    - '2'
+    separators:
+    - "-"
+    - "-"
+    draft_info: "/D5"
+    iec_year: '2013'
+  representations:
+    human: IEC/IEEE 60079-30-2™/D5 IEC:2013
+    urn: urn:ieee:iec-ieee:60079-30-2:draft./D5
+  style: v3
+- id: ieee.iec_ieee_copublished.1679
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60079'
+    year: '2025'
+    trademark: true
+    parts:
+    - '30'
+    - '2'
+    separators:
+    - "-"
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 60079-30-2™:2025
+    urn: urn:ieee:iec-ieee:60079-30-2:2025
+  style: v3
+- id: ieee.iec_ieee_copublished.1680
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60079'
+    trademark: true
+    parts:
+    - '30'
+    - '2:2025 '
+    - " Redline"
+    separators:
+    - "-"
+    - "-"
+    - "-"
+  representations:
+    human: IEC/IEEE 60079-30-2™:2025 - Redline
+    urn: urn:ieee:iec-ieee:60079-30-2:2025 - Redline
+  style: v3
+- id: ieee.iec_ieee_copublished.1681
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60214'
@@ -230,7 +377,7 @@
     human: IEC/IEEE 60214-2:2019
     urn: urn:ieee:iec-ieee:60214-2:2019
   style: v3
-- id: ieee.iec_ieee_copublished.0880
+- id: ieee.iec_ieee_copublished.1682
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60214'
@@ -243,10 +390,21 @@
     human: IEC/IEEE 60214.2-2019
     urn: urn:ieee:iec-ieee:60214.2:2019
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60214.2™-2019
-    style: v3
-- id: ieee.iec_ieee_copublished.0881
+- id: ieee.iec_ieee_copublished.1683
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60214'
+    year: '2019'
+    trademark: true
+    parts:
+    - '2'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 60214.2™-2019
+    urn: urn:ieee:iec-ieee:60214.2:2019
+  style: v3
+- id: ieee.iec_ieee_copublished.1684
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60255'
@@ -262,10 +420,24 @@
     human: IEC/IEEE 60255-118-1:2018
     urn: urn:ieee:iec-ieee:60255-118-1:2018
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60255-118-1™:2018
-    style: v3
-- id: ieee.iec_ieee_copublished.0882
+- id: ieee.iec_ieee_copublished.1685
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60255'
+    year: '2018'
+    trademark: true
+    parts:
+    - '118'
+    - '1'
+    separators:
+    - "-"
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 60255-118-1™:2018
+    urn: urn:ieee:iec-ieee:60255-118-1:2018
+  style: v3
+- id: ieee.iec_ieee_copublished.1686
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60780'
@@ -281,10 +453,7 @@
     human: IEC/IEEE 60780-323 Edition 1.0 2016-02
     urn: urn:ieee:iec-ieee:60780-323 Edition 1.0 2016-02
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60780-323™ Edition 1.0 2016-02
-    style: v3
-- id: ieee.iec_ieee_copublished.0883
+- id: ieee.iec_ieee_copublished.1687
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60780'
@@ -302,10 +471,43 @@
     human: IEC/IEEE 60780-323 Edition 1.0 2016-02 - Redline
     urn: urn:ieee:iec-ieee:60780-323 Edition 1.0 2016-02 - Redline
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60780-323™ Edition 1.0 2016-02 - Redline
-    style: v3
-- id: ieee.iec_ieee_copublished.0884
+- id: ieee.iec_ieee_copublished.1688
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60780'
+    trademark: true
+    parts:
+    - 323 Edition 1
+    - 0 2016
+    - '02'
+    separators:
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 60780-323™ Edition 1.0 2016-02
+    urn: urn:ieee:iec-ieee:60780-323 Edition 1.0 2016-02
+  style: v3
+- id: ieee.iec_ieee_copublished.1689
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60780'
+    trademark: true
+    parts:
+    - 323 Edition 1
+    - 0 2016
+    - '02 '
+    - " Redline"
+    separators:
+    - "-"
+    - "."
+    - "-"
+    - "-"
+  representations:
+    human: IEC/IEEE 60780-323™ Edition 1.0 2016-02 - Redline
+    urn: urn:ieee:iec-ieee:60780-323 Edition 1.0 2016-02 - Redline
+  style: v3
+- id: ieee.iec_ieee_copublished.1690
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: 60802 Edition 1
@@ -319,10 +521,22 @@
     human: IEC/IEEE 60802 Edition 1.0 2026-06
     urn: urn:ieee:iec-ieee:60802 Edition 1.0 2026-06
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60802™ Edition 1.0 2026-06
-    style: v3
-- id: ieee.iec_ieee_copublished.0885
+- id: ieee.iec_ieee_copublished.1691
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: 60802 Edition 1
+    trademark: true
+    parts:
+    - 0 2026
+    - '06'
+    separators:
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 60802™ Edition 1.0 2026-06
+    urn: urn:ieee:iec-ieee:60802 Edition 1.0 2026-06
+  style: v3
+- id: ieee.iec_ieee_copublished.1692
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '60980'
@@ -336,10 +550,22 @@
     human: IEC/IEEE 60980-344:2020
     urn: urn:ieee:iec-ieee:60980-344:2020
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 60980-344™:2020
-    style: v3
-- id: ieee.iec_ieee_copublished.0886
+- id: ieee.iec_ieee_copublished.1693
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '60980'
+    year: '2020'
+    trademark: true
+    parts:
+    - '344'
+    separators:
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 60980-344™:2020
+    urn: urn:ieee:iec-ieee:60980-344:2020
+  style: v3
+- id: ieee.iec_ieee_copublished.1694
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '61007'
@@ -353,10 +579,22 @@
     human: IEC/IEEE 61007-389:2026
     urn: urn:ieee:iec-ieee:61007-389:2026
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 61007-389™:2026
-    style: v3
-- id: ieee.iec_ieee_copublished.0887
+- id: ieee.iec_ieee_copublished.1695
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '61007'
+    year: '2026'
+    trademark: true
+    parts:
+    - '389'
+    separators:
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 61007-389™:2026
+    urn: urn:ieee:iec-ieee:61007-389:2026
+  style: v3
+- id: ieee.iec_ieee_copublished.1696
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '61588'
@@ -365,10 +603,17 @@
     human: IEC/IEEE 61588-2021
     urn: urn:ieee:iec-ieee:61588:2021
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 61588™-2021
-    style: v3
-- id: ieee.iec_ieee_copublished.0888
+- id: ieee.iec_ieee_copublished.1697
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '61588'
+    year: '2021'
+    trademark: true
+  representations:
+    human: IEC/IEEE 61588™-2021
+    urn: urn:ieee:iec-ieee:61588:2021
+  style: v3
+- id: ieee.iec_ieee_copublished.1698
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '61636'
@@ -382,7 +627,7 @@
     human: IEC/IEEE 61636-1:2021
     urn: urn:ieee:iec-ieee:61636-1:2021
   style: v3
-- id: ieee.iec_ieee_copublished.0889
+- id: ieee.iec_ieee_copublished.1699
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '61636'
@@ -395,10 +640,21 @@
     human: IEC/IEEE 61636.1-2021
     urn: urn:ieee:iec-ieee:61636.1:2021
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 61636.1™-2021
-    style: v3
-- id: ieee.iec_ieee_copublished.0890
+- id: ieee.iec_ieee_copublished.1700
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '61636'
+    year: '2021'
+    trademark: true
+    parts:
+    - '1'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 61636.1™-2021
+    urn: urn:ieee:iec-ieee:61636.1:2021
+  style: v3
+- id: ieee.iec_ieee_copublished.1701
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '61636'
@@ -408,10 +664,18 @@
     human: IEC/IEEE 61636:2021
     urn: urn:ieee:iec-ieee:61636:2021
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 61636™:2021
-    style: v3
-- id: ieee.iec_ieee_copublished.0891
+- id: ieee.iec_ieee_copublished.1702
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '61636'
+    year: '2021'
+    trademark: true
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 61636™:2021
+    urn: urn:ieee:iec-ieee:61636:2021
+  style: v3
+- id: ieee.iec_ieee_copublished.1703
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '61692'
@@ -424,7 +688,7 @@
     human: IEC/IEEE 61692-6-2021
     urn: urn:ieee:iec-ieee:61692-6:2021
   style: v3
-- id: ieee.iec_ieee_copublished.0892
+- id: ieee.iec_ieee_copublished.1704
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '61692'
@@ -437,10 +701,21 @@
     human: IEC/IEEE 61692.6-2021
     urn: urn:ieee:iec-ieee:61692.6:2021
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 61692.6™-2021
-    style: v3
-- id: ieee.iec_ieee_copublished.0893
+- id: ieee.iec_ieee_copublished.1705
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '61692'
+    year: '2021'
+    trademark: true
+    parts:
+    - '6'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 61692.6™-2021
+    urn: urn:ieee:iec-ieee:61692.6:2021
+  style: v3
+- id: ieee.iec_ieee_copublished.1706
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '61850'
@@ -458,10 +733,26 @@
     human: IEC/IEEE 61850-9-3 Edition 1.0 2016-05
     urn: urn:ieee:iec-ieee:61850-9-3 Edition 1.0 2016-05
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 61850-9-3™ Edition 1.0 2016-05
-    style: v3
-- id: ieee.iec_ieee_copublished.0894
+- id: ieee.iec_ieee_copublished.1707
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '61850'
+    trademark: true
+    parts:
+    - '9'
+    - 3 Edition 1
+    - 0 2016
+    - '05'
+    separators:
+    - "-"
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 61850-9-3™ Edition 1.0 2016-05
+    urn: urn:ieee:iec-ieee:61850-9-3 Edition 1.0 2016-05
+  style: v3
+- id: ieee.iec_ieee_copublished.1708
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '61869'
@@ -474,10 +765,21 @@
     human: IEC/IEEE 61869.21-2025
     urn: urn:ieee:iec-ieee:61869.21:2025
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 61869.21™-2025
-    style: v3
-- id: ieee.iec_ieee_copublished.0895
+- id: ieee.iec_ieee_copublished.1709
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '61869'
+    year: '2025'
+    trademark: true
+    parts:
+    - '21'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 61869.21™-2025
+    urn: urn:ieee:iec-ieee:61869.21:2025
+  style: v3
+- id: ieee.iec_ieee_copublished.1710
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '61886'
@@ -491,7 +793,7 @@
     human: IEC/IEEE 61886-1:2021
     urn: urn:ieee:iec-ieee:61886-1:2021
   style: v3
-- id: ieee.iec_ieee_copublished.0896
+- id: ieee.iec_ieee_copublished.1711
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '61886'
@@ -504,10 +806,21 @@
     human: IEC/IEEE 61886.1-2021
     urn: urn:ieee:iec-ieee:61886.1:2021
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 61886.1™-2021
-    style: v3
-- id: ieee.iec_ieee_copublished.0897
+- id: ieee.iec_ieee_copublished.1712
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '61886'
+    year: '2021'
+    trademark: true
+    parts:
+    - '1'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 61886.1™-2021
+    urn: urn:ieee:iec-ieee:61886.1:2021
+  style: v3
+- id: ieee.iec_ieee_copublished.1713
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '61886'
@@ -520,10 +833,21 @@
     human: IEC/IEEE 61886.2-2025
     urn: urn:ieee:iec-ieee:61886.2:2025
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 61886.2™-2025
-    style: v3
-- id: ieee.iec_ieee_copublished.0898
+- id: ieee.iec_ieee_copublished.1714
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '61886'
+    year: '2025'
+    trademark: true
+    parts:
+    - '2'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 61886.2™-2025
+    urn: urn:ieee:iec-ieee:61886.2:2025
+  style: v3
+- id: ieee.iec_ieee_copublished.1715
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62209'
@@ -537,10 +861,7 @@
     human: IEC/IEEE 62209-1528:2020
     urn: urn:ieee:iec-ieee:62209-1528:2020
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62209-1528™:2020
-    style: v3
-- id: ieee.iec_ieee_copublished.0899
+- id: ieee.iec_ieee_copublished.1716
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62209'
@@ -554,10 +875,37 @@
     human: IEC/IEEE 62209-1528:2020 - Redline
     urn: urn:ieee:iec-ieee:62209-1528:2020 - Redline
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62209-1528™:2020 - Redline
-    style: v3
-- id: ieee.iec_ieee_copublished.0900
+- id: ieee.iec_ieee_copublished.1717
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62209'
+    year: '2020'
+    trademark: true
+    parts:
+    - '1528'
+    separators:
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 62209-1528™:2020
+    urn: urn:ieee:iec-ieee:62209-1528:2020
+  style: v3
+- id: ieee.iec_ieee_copublished.1718
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62209'
+    trademark: true
+    parts:
+    - '1528:2020 '
+    - " Redline"
+    separators:
+    - "-"
+    - "-"
+  representations:
+    human: IEC/IEEE 62209-1528™:2020 - Redline
+    urn: urn:ieee:iec-ieee:62209-1528:2020 - Redline
+  style: v3
+- id: ieee.iec_ieee_copublished.1719
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62271'
@@ -573,10 +921,7 @@
     human: IEC/IEEE 62271-37-013:2015
     urn: urn:ieee:iec-ieee:62271-37-013:2015
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62271-37-013™:2015
-    style: v3
-- id: ieee.iec_ieee_copublished.0901
+- id: ieee.iec_ieee_copublished.1720
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62271'
@@ -592,10 +937,7 @@
     human: IEC/IEEE 62271-37-013:2021
     urn: urn:ieee:iec-ieee:62271-37-013:2021
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62271-37-013™:2021
-    style: v3
-- id: ieee.iec_ieee_copublished.0902
+- id: ieee.iec_ieee_copublished.1721
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62271'
@@ -611,10 +953,7 @@
     human: IEC/IEEE 62271-37-013:2021 - Redline
     urn: urn:ieee:iec-ieee:62271-37-013:2021 - Redline
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62271-37-013™:2021 - Redline
-    style: v3
-- id: ieee.iec_ieee_copublished.0903
+- id: ieee.iec_ieee_copublished.1722
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62271'
@@ -634,10 +973,79 @@
     human: IEC/IEEE 62271-37-013:2021/COR1:2024 Corrigendum to IEC/IEEE 62271-37-013:2021
     urn: urn:ieee:iec-ieee:62271-37-013:2021/COR1:2024 Corrigendum to IEC/IEEE 62271-37-013:2021
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62271-37-013™:2021/COR1:2024 Corrigendum to IEC/IEEE 62271-37-013:2021
-    style: v3
-- id: ieee.iec_ieee_copublished.0904
+- id: ieee.iec_ieee_copublished.1723
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62271'
+    year: '2015'
+    trademark: true
+    parts:
+    - '37'
+    - '013'
+    separators:
+    - "-"
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 62271-37-013™:2015
+    urn: urn:ieee:iec-ieee:62271-37-013:2015
+  style: v3
+- id: ieee.iec_ieee_copublished.1724
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62271'
+    year: '2021'
+    trademark: true
+    parts:
+    - '37'
+    - '013'
+    separators:
+    - "-"
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 62271-37-013™:2021
+    urn: urn:ieee:iec-ieee:62271-37-013:2021
+  style: v3
+- id: ieee.iec_ieee_copublished.1725
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62271'
+    trademark: true
+    parts:
+    - '37'
+    - '013:2021 '
+    - " Redline"
+    separators:
+    - "-"
+    - "-"
+    - "-"
+  representations:
+    human: IEC/IEEE 62271-37-013™:2021 - Redline
+    urn: urn:ieee:iec-ieee:62271-37-013:2021 - Redline
+  style: v3
+- id: ieee.iec_ieee_copublished.1726
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62271'
+    year: '2021'
+    trademark: true
+    parts:
+    - '37'
+    - 013:2021/COR1:2024 Corrigendum to IEC/IEEE 62271
+    - '37'
+    - '013'
+    separators:
+    - "-"
+    - "-"
+    - "-"
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 62271-37-013™:2021/COR1:2024 Corrigendum to IEC/IEEE 62271-37-013:2021
+    urn: urn:ieee:iec-ieee:62271-37-013:2021/COR1:2024 Corrigendum to IEC/IEEE 62271-37-013:2021
+  style: v3
+- id: ieee.iec_ieee_copublished.1727
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62271'
@@ -657,9 +1065,22 @@
   - spelling: IEC/IEEE 62271-37-082:2012(E) (Revision of IEEE Std C37.082-1982) -
       Redline
     style: v3
-  - spelling: IEC/IEEE 62271-37-082™:2012(E)
-    style: v3
-- id: ieee.iec_ieee_copublished.0905
+- id: ieee.iec_ieee_copublished.1728
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62271'
+    trademark: true
+    parts:
+    - '37'
+    - '082:2012(E)'
+    separators:
+    - "-"
+    - "-"
+  representations:
+    human: IEC/IEEE 62271-37-082™:2012(E)
+    urn: urn:ieee:iec-ieee:62271-37-082:2012(E)
+  style: v3
+- id: ieee.iec_ieee_copublished.1729
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62395'
@@ -672,10 +1093,7 @@
     human: IEC/IEEE 62395.1-2024
     urn: urn:ieee:iec-ieee:62395.1:2024
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62395.1™-2024
-    style: v3
-- id: ieee.iec_ieee_copublished.0906
+- id: ieee.iec_ieee_copublished.1730
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62395'
@@ -689,10 +1107,36 @@
     human: IEC/IEEE 62395.1-2024 Redline
     urn: urn:ieee:iec-ieee:62395.1-2024 Redline
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62395.1™-2024 Redline
-    style: v3
-- id: ieee.iec_ieee_copublished.0907
+- id: ieee.iec_ieee_copublished.1731
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62395'
+    year: '2024'
+    trademark: true
+    parts:
+    - '1'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 62395.1™-2024
+    urn: urn:ieee:iec-ieee:62395.1:2024
+  style: v3
+- id: ieee.iec_ieee_copublished.1732
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62395'
+    trademark: true
+    parts:
+    - '1'
+    - 2024 Redline
+    separators:
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 62395.1™-2024 Redline
+    urn: urn:ieee:iec-ieee:62395.1-2024 Redline
+  style: v3
+- id: ieee.iec_ieee_copublished.1733
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62395'
@@ -705,10 +1149,21 @@
     human: IEC/IEEE 62395.2-2024
     urn: urn:ieee:iec-ieee:62395.2:2024
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62395.2™-2024
-    style: v3
-- id: ieee.iec_ieee_copublished.0908
+- id: ieee.iec_ieee_copublished.1734
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62395'
+    year: '2024'
+    trademark: true
+    parts:
+    - '2'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 62395.2™-2024
+    urn: urn:ieee:iec-ieee:62395.2:2024
+  style: v3
+- id: ieee.iec_ieee_copublished.1735
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -726,10 +1181,7 @@
     human: IEC/IEEE 62582-1-2011 Edition 1.0 2011-08
     urn: urn:ieee:iec-ieee:62582-1-2011 Edition 1.0 2011-08
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582-1™-2011 Edition 1.0 2011-08
-    style: v3
-- id: ieee.iec_ieee_copublished.0909
+- id: ieee.iec_ieee_copublished.1736
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -746,7 +1198,26 @@
   non_normalized_aliases:
   - spelling: IEC/IEEE 62582-1:2011 ED1.0, 2011-08
     style: v3
-- id: ieee.iec_ieee_copublished.0910
+- id: ieee.iec_ieee_copublished.1737
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    trademark: true
+    parts:
+    - '1'
+    - 2011 Edition 1
+    - 0 2011
+    - '08'
+    separators:
+    - "-"
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 62582-1™-2011 Edition 1.0 2011-08
+    urn: urn:ieee:iec-ieee:62582-1-2011 Edition 1.0 2011-08
+  style: v3
+- id: ieee.iec_ieee_copublished.1738
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -762,10 +1233,7 @@
     human: IEC/IEEE 62582-2 Edition 1.0 2016-02
     urn: urn:ieee:iec-ieee:62582-2 Edition 1.0 2016-02
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582-2™ Edition 1.0 2016-02
-    style: v3
-- id: ieee.iec_ieee_copublished.0911
+- id: ieee.iec_ieee_copublished.1739
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -782,7 +1250,7 @@
   non_normalized_aliases:
   - spelling: IEC/IEEE 62582-2:2011 ED1.0, 2011-08
     style: v3
-- id: ieee.iec_ieee_copublished.0912
+- id: ieee.iec_ieee_copublished.1740
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -798,10 +1266,7 @@
     human: IEC/IEEE 62582-2:2011 Edition 1.0 2011-08
     urn: urn:ieee:iec-ieee:62582-2:2011 Edition 1.0 2011-08
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582-2™:2011 Edition 1.0 2011-08
-    style: v3
-- id: ieee.iec_ieee_copublished.0913
+- id: ieee.iec_ieee_copublished.1741
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -817,10 +1282,7 @@
     human: IEC/IEEE 62582-2:2022 Edition 2.0 2022-11
     urn: urn:ieee:iec-ieee:62582-2:2022 Edition 2.0 2022-11
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582-2™:2022 Edition 2.0 2022-11
-    style: v3
-- id: ieee.iec_ieee_copublished.0914
+- id: ieee.iec_ieee_copublished.1742
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -838,10 +1300,77 @@
     human: IEC/IEEE 62582-2:2022 Edition 2.0 2022-11 - Redline
     urn: urn:ieee:iec-ieee:62582-2:2022 Edition 2.0 2022-11 - Redline
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582-2™:2022 Edition 2.0 2022-11 - Redline
-    style: v3
-- id: ieee.iec_ieee_copublished.0915
+- id: ieee.iec_ieee_copublished.1743
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    trademark: true
+    parts:
+    - 2 Edition 1
+    - 0 2016
+    - '02'
+    separators:
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 62582-2™ Edition 1.0 2016-02
+    urn: urn:ieee:iec-ieee:62582-2 Edition 1.0 2016-02
+  style: v3
+- id: ieee.iec_ieee_copublished.1744
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    trademark: true
+    parts:
+    - 2:2011 Edition 1
+    - 0 2011
+    - '08'
+    separators:
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 62582-2™:2011 Edition 1.0 2011-08
+    urn: urn:ieee:iec-ieee:62582-2:2011 Edition 1.0 2011-08
+  style: v3
+- id: ieee.iec_ieee_copublished.1745
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    trademark: true
+    parts:
+    - 2:2022 Edition 2
+    - 0 2022
+    - '11'
+    separators:
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 62582-2™:2022 Edition 2.0 2022-11
+    urn: urn:ieee:iec-ieee:62582-2:2022 Edition 2.0 2022-11
+  style: v3
+- id: ieee.iec_ieee_copublished.1746
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    trademark: true
+    parts:
+    - 2:2022 Edition 2
+    - 0 2022
+    - '11 '
+    - " Redline"
+    separators:
+    - "-"
+    - "."
+    - "-"
+    - "-"
+  representations:
+    human: IEC/IEEE 62582-2™:2022 Edition 2.0 2022-11 - Redline
+    urn: urn:ieee:iec-ieee:62582-2:2022 Edition 2.0 2022-11 - Redline
+  style: v3
+- id: ieee.iec_ieee_copublished.1747
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -858,7 +1387,7 @@
   non_normalized_aliases:
   - spelling: IEC/IEEE 62582-3:2011 ED1.0, 2012-11
     style: v3
-- id: ieee.iec_ieee_copublished.0916
+- id: ieee.iec_ieee_copublished.1748
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -874,10 +1403,7 @@
     human: IEC/IEEE 62582-3:2011 Edition 1.0 2012-11
     urn: urn:ieee:iec-ieee:62582-3:2011 Edition 1.0 2012-11
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582-3™:2011 Edition 1.0 2012-11
-    style: v3
-- id: ieee.iec_ieee_copublished.0917
+- id: ieee.iec_ieee_copublished.1749
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -893,10 +1419,7 @@
     human: IEC/IEEE 62582-3:2024-07(en-fr)
     urn: urn:ieee:iec-ieee:62582-3:2024-07(en-fr)
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582-3™:2024-07(en-fr)
-    style: v3
-- id: ieee.iec_ieee_copublished.0918
+- id: ieee.iec_ieee_copublished.1750
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -914,10 +1437,60 @@
     human: IEC/IEEE 62582-3:2024-07(en-fr) - Redline
     urn: urn:ieee:iec-ieee:62582-3:2024-07(en-fr) - Redline
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582-3™:2024-07(en-fr) - Redline
-    style: v3
-- id: ieee.iec_ieee_copublished.0919
+- id: ieee.iec_ieee_copublished.1751
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    trademark: true
+    parts:
+    - 3:2011 Edition 1
+    - 0 2012
+    - '11'
+    separators:
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 62582-3™:2011 Edition 1.0 2012-11
+    urn: urn:ieee:iec-ieee:62582-3:2011 Edition 1.0 2012-11
+  style: v3
+- id: ieee.iec_ieee_copublished.1752
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    trademark: true
+    parts:
+    - 3:2024
+    - 07(en
+    - fr)
+    separators:
+    - "-"
+    - "-"
+    - "-"
+  representations:
+    human: IEC/IEEE 62582-3™:2024-07(en-fr)
+    urn: urn:ieee:iec-ieee:62582-3:2024-07(en-fr)
+  style: v3
+- id: ieee.iec_ieee_copublished.1753
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    trademark: true
+    parts:
+    - 3:2024
+    - 07(en
+    - 'fr) '
+    - " Redline"
+    separators:
+    - "-"
+    - "-"
+    - "-"
+    - "-"
+  representations:
+    human: IEC/IEEE 62582-3™:2024-07(en-fr) - Redline
+    urn: urn:ieee:iec-ieee:62582-3:2024-07(en-fr) - Redline
+  style: v3
+- id: ieee.iec_ieee_copublished.1754
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -934,7 +1507,7 @@
   non_normalized_aliases:
   - spelling: IEC/IEEE 62582-4:2011 ED1.0, 2011-08
     style: v3
-- id: ieee.iec_ieee_copublished.0920
+- id: ieee.iec_ieee_copublished.1755
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -950,10 +1523,7 @@
     human: IEC/IEEE 62582-4:2011 Edition 1.0 2011-08
     urn: urn:ieee:iec-ieee:62582-4:2011 Edition 1.0 2011-08
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582-4™:2011 Edition 1.0 2011-08
-    style: v3
-- id: ieee.iec_ieee_copublished.0921
+- id: ieee.iec_ieee_copublished.1756
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -969,10 +1539,7 @@
     human: IEC/IEEE 62582-4:2022 Edition 2.0 2022-11
     urn: urn:ieee:iec-ieee:62582-4:2022 Edition 2.0 2022-11
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582-4™:2022 Edition 2.0 2022-11
-    style: v3
-- id: ieee.iec_ieee_copublished.0922
+- id: ieee.iec_ieee_copublished.1757
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -990,10 +1557,60 @@
     human: IEC/IEEE 62582-4:2022 Edition 2.0 2022-11 - Redline
     urn: urn:ieee:iec-ieee:62582-4:2022 Edition 2.0 2022-11 - Redline
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582-4™:2022 Edition 2.0 2022-11 - Redline
-    style: v3
-- id: ieee.iec_ieee_copublished.0923
+- id: ieee.iec_ieee_copublished.1758
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    trademark: true
+    parts:
+    - 4:2011 Edition 1
+    - 0 2011
+    - '08'
+    separators:
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 62582-4™:2011 Edition 1.0 2011-08
+    urn: urn:ieee:iec-ieee:62582-4:2011 Edition 1.0 2011-08
+  style: v3
+- id: ieee.iec_ieee_copublished.1759
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    trademark: true
+    parts:
+    - 4:2022 Edition 2
+    - 0 2022
+    - '11'
+    separators:
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 62582-4™:2022 Edition 2.0 2022-11
+    urn: urn:ieee:iec-ieee:62582-4:2022 Edition 2.0 2022-11
+  style: v3
+- id: ieee.iec_ieee_copublished.1760
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    trademark: true
+    parts:
+    - 4:2022 Edition 2
+    - 0 2022
+    - '11 '
+    - " Redline"
+    separators:
+    - "-"
+    - "."
+    - "-"
+    - "-"
+  representations:
+    human: IEC/IEEE 62582-4™:2022 Edition 2.0 2022-11 - Redline
+    urn: urn:ieee:iec-ieee:62582-4:2022 Edition 2.0 2022-11 - Redline
+  style: v3
+- id: ieee.iec_ieee_copublished.1761
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -1007,7 +1624,7 @@
     human: IEC/IEEE 62582-5:2015
     urn: urn:ieee:iec-ieee:62582-5:2015
   style: v3
-- id: ieee.iec_ieee_copublished.0924
+- id: ieee.iec_ieee_copublished.1762
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -1021,7 +1638,7 @@
     human: IEC/IEEE 62582-6:2019
     urn: urn:ieee:iec-ieee:62582-6:2019
   style: v3
-- id: ieee.iec_ieee_copublished.0925
+- id: ieee.iec_ieee_copublished.1763
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -1034,10 +1651,7 @@
     human: IEC/IEEE 62582.1-2024
     urn: urn:ieee:iec-ieee:62582.1:2024
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582.1™-2024
-    style: v3
-- id: ieee.iec_ieee_copublished.0926
+- id: ieee.iec_ieee_copublished.1764
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -1051,10 +1665,36 @@
     human: IEC/IEEE 62582.1-2024 Redline
     urn: urn:ieee:iec-ieee:62582.1-2024 Redline
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582.1™-2024 Redline
-    style: v3
-- id: ieee.iec_ieee_copublished.0927
+- id: ieee.iec_ieee_copublished.1765
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    year: '2024'
+    trademark: true
+    parts:
+    - '1'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 62582.1™-2024
+    urn: urn:ieee:iec-ieee:62582.1:2024
+  style: v3
+- id: ieee.iec_ieee_copublished.1766
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    trademark: true
+    parts:
+    - '1'
+    - 2024 Redline
+    separators:
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 62582.1™-2024 Redline
+    urn: urn:ieee:iec-ieee:62582.1-2024 Redline
+  style: v3
+- id: ieee.iec_ieee_copublished.1767
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -1067,10 +1707,21 @@
     human: IEC/IEEE 62582.5-2015
     urn: urn:ieee:iec-ieee:62582.5:2015
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582.5™-2015
-    style: v3
-- id: ieee.iec_ieee_copublished.0928
+- id: ieee.iec_ieee_copublished.1768
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    year: '2015'
+    trademark: true
+    parts:
+    - '5'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 62582.5™-2015
+    urn: urn:ieee:iec-ieee:62582.5:2015
+  style: v3
+- id: ieee.iec_ieee_copublished.1769
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62582'
@@ -1083,10 +1734,21 @@
     human: IEC/IEEE 62582.6-2019
     urn: urn:ieee:iec-ieee:62582.6:2019
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62582.6™-2019
-    style: v3
-- id: ieee.iec_ieee_copublished.0929
+- id: ieee.iec_ieee_copublished.1770
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62582'
+    year: '2019'
+    trademark: true
+    parts:
+    - '6'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 62582.6™-2019
+    urn: urn:ieee:iec-ieee:62582.6:2019
+  style: v3
+- id: ieee.iec_ieee_copublished.1771
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: 62659 Edition 1
@@ -1100,10 +1762,22 @@
     human: IEC/IEEE 62659 Edition 1.0 2015-09
     urn: urn:ieee:iec-ieee:62659 Edition 1.0 2015-09
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62659™ Edition 1.0 2015-09
-    style: v3
-- id: ieee.iec_ieee_copublished.0930
+- id: ieee.iec_ieee_copublished.1772
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: 62659 Edition 1
+    trademark: true
+    parts:
+    - 0 2015
+    - '09'
+    separators:
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 62659™ Edition 1.0 2015-09
+    urn: urn:ieee:iec-ieee:62659 Edition 1.0 2015-09
+  style: v3
+- id: ieee.iec_ieee_copublished.1773
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62704'
@@ -1117,7 +1791,7 @@
     human: IEC/IEEE 62704-1:2017
     urn: urn:ieee:iec-ieee:62704-1:2017
   style: v3
-- id: ieee.iec_ieee_copublished.0931
+- id: ieee.iec_ieee_copublished.1774
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62704'
@@ -1131,7 +1805,7 @@
     human: IEC/IEEE 62704-2:2017
     urn: urn:ieee:iec-ieee:62704-2:2017
   style: v3
-- id: ieee.iec_ieee_copublished.0932
+- id: ieee.iec_ieee_copublished.1775
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62704'
@@ -1145,10 +1819,22 @@
     human: IEC/IEEE 62704-2:2017/AMD1:2025
     urn: urn:ieee:iec-ieee:62704-2:2017/AMD1:2025
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62704-2™:2017/AMD1:2025
-    style: v3
-- id: ieee.iec_ieee_copublished.0933
+- id: ieee.iec_ieee_copublished.1776
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62704'
+    year: '2025'
+    trademark: true
+    parts:
+    - 2:2017/AMD1
+    separators:
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 62704-2™:2017/AMD1:2025
+    urn: urn:ieee:iec-ieee:62704-2:2017/AMD1:2025
+  style: v3
+- id: ieee.iec_ieee_copublished.1777
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62704'
@@ -1162,7 +1848,7 @@
     human: IEC/IEEE 62704-3:2017
     urn: urn:ieee:iec-ieee:62704-3:2017
   style: v3
-- id: ieee.iec_ieee_copublished.0934
+- id: ieee.iec_ieee_copublished.1778
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62704'
@@ -1176,7 +1862,7 @@
     human: IEC/IEEE 62704-4:2020
     urn: urn:ieee:iec-ieee:62704-4:2020
   style: v3
-- id: ieee.iec_ieee_copublished.0935
+- id: ieee.iec_ieee_copublished.1779
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62704'
@@ -1189,10 +1875,7 @@
     human: IEC/IEEE 62704.1-2017
     urn: urn:ieee:iec-ieee:62704.1:2017
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62704.1™-2017
-    style: v3
-- id: ieee.iec_ieee_copublished.0936
+- id: ieee.iec_ieee_copublished.1780
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62704'
@@ -1205,10 +1888,35 @@
     human: IEC/IEEE 62704.1-2026
     urn: urn:ieee:iec-ieee:62704.1:2026
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62704.1™-2026
-    style: v3
-- id: ieee.iec_ieee_copublished.0937
+- id: ieee.iec_ieee_copublished.1781
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62704'
+    year: '2017'
+    trademark: true
+    parts:
+    - '1'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 62704.1™-2017
+    urn: urn:ieee:iec-ieee:62704.1:2017
+  style: v3
+- id: ieee.iec_ieee_copublished.1782
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62704'
+    year: '2026'
+    trademark: true
+    parts:
+    - '1'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 62704.1™-2026
+    urn: urn:ieee:iec-ieee:62704.1:2026
+  style: v3
+- id: ieee.iec_ieee_copublished.1783
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62704'
@@ -1221,10 +1929,21 @@
     human: IEC/IEEE 62704.2-2017
     urn: urn:ieee:iec-ieee:62704.2:2017
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62704.2™-2017
-    style: v3
-- id: ieee.iec_ieee_copublished.0938
+- id: ieee.iec_ieee_copublished.1784
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62704'
+    year: '2017'
+    trademark: true
+    parts:
+    - '2'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 62704.2™-2017
+    urn: urn:ieee:iec-ieee:62704.2:2017
+  style: v3
+- id: ieee.iec_ieee_copublished.1785
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62704'
@@ -1237,10 +1956,21 @@
     human: IEC/IEEE 62704.3-2017
     urn: urn:ieee:iec-ieee:62704.3:2017
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62704.3™-2017
-    style: v3
-- id: ieee.iec_ieee_copublished.0939
+- id: ieee.iec_ieee_copublished.1786
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62704'
+    year: '2017'
+    trademark: true
+    parts:
+    - '3'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 62704.3™-2017
+    urn: urn:ieee:iec-ieee:62704.3:2017
+  style: v3
+- id: ieee.iec_ieee_copublished.1787
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '62704'
@@ -1253,10 +1983,21 @@
     human: IEC/IEEE 62704.4-2020
     urn: urn:ieee:iec-ieee:62704.4:2020
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 62704.4™-2020
-    style: v3
-- id: ieee.iec_ieee_copublished.0940
+- id: ieee.iec_ieee_copublished.1788
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '62704'
+    year: '2020'
+    trademark: true
+    parts:
+    - '4'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 62704.4™-2020
+    urn: urn:ieee:iec-ieee:62704.4:2020
+  style: v3
+- id: ieee.iec_ieee_copublished.1789
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '63113'
@@ -1266,10 +2007,18 @@
     human: IEC/IEEE 63113:2021
     urn: urn:ieee:iec-ieee:63113:2021
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 63113™:2021
-    style: v3
-- id: ieee.iec_ieee_copublished.0941
+- id: ieee.iec_ieee_copublished.1790
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '63113'
+    year: '2021'
+    trademark: true
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 63113™:2021
+    urn: urn:ieee:iec-ieee:63113:2021
+  style: v3
+- id: ieee.iec_ieee_copublished.1791
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '63184'
@@ -1279,10 +2028,18 @@
     human: IEC/IEEE 63184:2025
     urn: urn:ieee:iec-ieee:63184:2025
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 63184™:2025
-    style: v3
-- id: ieee.iec_ieee_copublished.0942
+- id: ieee.iec_ieee_copublished.1792
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '63184'
+    year: '2025'
+    trademark: true
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 63184™:2025
+    urn: urn:ieee:iec-ieee:63184:2025
+  style: v3
+- id: ieee.iec_ieee_copublished.1793
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '63195'
@@ -1294,10 +2051,20 @@
     human: IEC/IEEE 63195.1
     urn: urn:ieee:iec-ieee:63195.1
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 63195.1™
-    style: v3
-- id: ieee.iec_ieee_copublished.0943
+- id: ieee.iec_ieee_copublished.1794
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '63195'
+    trademark: true
+    parts:
+    - '1'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 63195.1™
+    urn: urn:ieee:iec-ieee:63195.1
+  style: v3
+- id: ieee.iec_ieee_copublished.1795
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '63195'
@@ -1309,10 +2076,20 @@
     human: IEC/IEEE 63195.2
     urn: urn:ieee:iec-ieee:63195.2
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 63195.2™
-    style: v3
-- id: ieee.iec_ieee_copublished.0944
+- id: ieee.iec_ieee_copublished.1796
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '63195'
+    trademark: true
+    parts:
+    - '2'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 63195.2™
+    urn: urn:ieee:iec-ieee:63195.2
+  style: v3
+- id: ieee.iec_ieee_copublished.1797
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '63198'
@@ -1324,10 +2101,20 @@
     human: IEC/IEEE 63198-2775
     urn: urn:ieee:iec-ieee:63198-2775
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 63198-2775™
-    style: v3
-- id: ieee.iec_ieee_copublished.0945
+- id: ieee.iec_ieee_copublished.1798
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '63198'
+    trademark: true
+    parts:
+    - '2775'
+    separators:
+    - "-"
+  representations:
+    human: IEC/IEEE 63198-2775™
+    urn: urn:ieee:iec-ieee:63198-2775
+  style: v3
+- id: ieee.iec_ieee_copublished.1799
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '63253'
@@ -1343,10 +2130,24 @@
     human: IEC/IEEE 63253-5713-8:2024
     urn: urn:ieee:iec-ieee:63253-5713-8:2024
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 63253-5713-8™:2024
-    style: v3
-- id: ieee.iec_ieee_copublished.0946
+- id: ieee.iec_ieee_copublished.1800
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '63253'
+    year: '2024'
+    trademark: true
+    parts:
+    - '5713'
+    - '8'
+    separators:
+    - "-"
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 63253-5713-8™:2024
+    urn: urn:ieee:iec-ieee:63253-5713-8:2024
+  style: v3
+- id: ieee.iec_ieee_copublished.1801
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '63260'
@@ -1356,10 +2157,18 @@
     human: IEC/IEEE 63260:2020
     urn: urn:ieee:iec-ieee:63260:2020
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 63260™:2020
-    style: v3
-- id: ieee.iec_ieee_copublished.0947
+- id: ieee.iec_ieee_copublished.1802
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '63260'
+    year: '2020'
+    trademark: true
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 63260™:2020
+    urn: urn:ieee:iec-ieee:63260:2020
+  style: v3
+- id: ieee.iec_ieee_copublished.1803
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '63332'
@@ -1373,10 +2182,7 @@
     human: IEC/IEEE 63332-387:2024
     urn: urn:ieee:iec-ieee:63332-387:2024
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 63332-387™:2024
-    style: v3
-- id: ieee.iec_ieee_copublished.0948
+- id: ieee.iec_ieee_copublished.1804
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '63332'
@@ -1390,10 +2196,37 @@
     human: IEC/IEEE 63332-387:2024 - Redline
     urn: urn:ieee:iec-ieee:63332-387:2024 - Redline
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 63332-387™:2024 - Redline
-    style: v3
-- id: ieee.iec_ieee_copublished.0949
+- id: ieee.iec_ieee_copublished.1805
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '63332'
+    year: '2024'
+    trademark: true
+    parts:
+    - '387'
+    separators:
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 63332-387™:2024
+    urn: urn:ieee:iec-ieee:63332-387:2024
+  style: v3
+- id: ieee.iec_ieee_copublished.1806
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '63332'
+    trademark: true
+    parts:
+    - '387:2024 '
+    - " Redline"
+    separators:
+    - "-"
+    - "-"
+  representations:
+    human: IEC/IEEE 63332-387™:2024 - Redline
+    urn: urn:ieee:iec-ieee:63332-387:2024 - Redline
+  style: v3
+- id: ieee.iec_ieee_copublished.1807
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '65700'
@@ -1411,10 +2244,7 @@
     human: IEC/IEEE 65700-19-03 Edition 1.0 2014-07
     urn: urn:ieee:iec-ieee:65700-19-03 Edition 1.0 2014-07
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 65700-19-03™ Edition 1.0 2014-07
-    style: v3
-- id: ieee.iec_ieee_copublished.0950
+- id: ieee.iec_ieee_copublished.1808
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '65700'
@@ -1430,10 +2260,43 @@
     human: IEC/IEEE 65700-19-03:2025
     urn: urn:ieee:iec-ieee:65700-19-03:2025
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 65700-19-03™:2025
-    style: v3
-- id: ieee.iec_ieee_copublished.0951
+- id: ieee.iec_ieee_copublished.1809
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '65700'
+    trademark: true
+    parts:
+    - '19'
+    - 03 Edition 1
+    - 0 2014
+    - '07'
+    separators:
+    - "-"
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 65700-19-03™ Edition 1.0 2014-07
+    urn: urn:ieee:iec-ieee:65700-19-03 Edition 1.0 2014-07
+  style: v3
+- id: ieee.iec_ieee_copublished.1810
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '65700'
+    year: '2025'
+    trademark: true
+    parts:
+    - '19'
+    - '03'
+    separators:
+    - "-"
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 65700-19-03™:2025
+    urn: urn:ieee:iec-ieee:65700-19-03:2025
+  style: v3
+- id: ieee.iec_ieee_copublished.1811
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '80005'
@@ -1447,7 +2310,7 @@
     human: IEC/IEEE 80005-1:2019
     urn: urn:ieee:iec-ieee:80005-1:2019
   style: v3
-- id: ieee.iec_ieee_copublished.0952
+- id: ieee.iec_ieee_copublished.1812
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '80005'
@@ -1461,10 +2324,7 @@
     human: IEC/IEEE 80005-1:2019/AMD1:2022
     urn: urn:ieee:iec-ieee:80005-1:2019/AMD1:2022
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 80005-1™:2019/AMD1:2022
-    style: v3
-- id: ieee.iec_ieee_copublished.0953
+- id: ieee.iec_ieee_copublished.1813
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '80005'
@@ -1478,10 +2338,37 @@
     human: IEC/IEEE 80005-1:2019/AMD2:2023
     urn: urn:ieee:iec-ieee:80005-1:2019/AMD2:2023
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 80005-1™:2019/AMD2:2023
-    style: v3
-- id: ieee.iec_ieee_copublished.0954
+- id: ieee.iec_ieee_copublished.1814
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '80005'
+    year: '2022'
+    trademark: true
+    parts:
+    - 1:2019/AMD1
+    separators:
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 80005-1™:2019/AMD1:2022
+    urn: urn:ieee:iec-ieee:80005-1:2019/AMD1:2022
+  style: v3
+- id: ieee.iec_ieee_copublished.1815
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '80005'
+    year: '2023'
+    trademark: true
+    parts:
+    - 1:2019/AMD2
+    separators:
+    - "-"
+    year_sep: ":"
+  representations:
+    human: IEC/IEEE 80005-1™:2019/AMD2:2023
+    urn: urn:ieee:iec-ieee:80005-1:2019/AMD2:2023
+  style: v3
+- id: ieee.iec_ieee_copublished.1816
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '80005'
@@ -1497,10 +2384,24 @@
     human: IEC/IEEE 80005-2 Edition 1.0 2016-06
     urn: urn:ieee:iec-ieee:80005-2 Edition 1.0 2016-06
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 80005-2™ Edition 1.0 2016-06
-    style: v3
-- id: ieee.iec_ieee_copublished.0955
+- id: ieee.iec_ieee_copublished.1817
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '80005'
+    trademark: true
+    parts:
+    - 2 Edition 1
+    - 0 2016
+    - '06'
+    separators:
+    - "-"
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE 80005-2™ Edition 1.0 2016-06
+    urn: urn:ieee:iec-ieee:80005-2 Edition 1.0 2016-06
+  style: v3
+- id: ieee.iec_ieee_copublished.1818
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '80005'
@@ -1513,10 +2414,21 @@
     human: IEC/IEEE 80005.1-2019
     urn: urn:ieee:iec-ieee:80005.1:2019
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 80005.1™-2019
-    style: v3
-- id: ieee.iec_ieee_copublished.0956
+- id: ieee.iec_ieee_copublished.1819
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '80005'
+    year: '2019'
+    trademark: true
+    parts:
+    - '1'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 80005.1™-2019
+    urn: urn:ieee:iec-ieee:80005.1:2019
+  style: v3
+- id: ieee.iec_ieee_copublished.1820
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '80005'
@@ -1529,10 +2441,21 @@
     human: IEC/IEEE 80005.3-2025
     urn: urn:ieee:iec-ieee:80005.3:2025
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 80005.3™-2025
-    style: v3
-- id: ieee.iec_ieee_copublished.0957
+- id: ieee.iec_ieee_copublished.1821
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '80005'
+    year: '2025'
+    trademark: true
+    parts:
+    - '3'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 80005.3™-2025
+    urn: urn:ieee:iec-ieee:80005.3:2025
+  style: v3
+- id: ieee.iec_ieee_copublished.1822
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '82079'
@@ -1546,7 +2469,7 @@
     human: IEC/IEEE 82079-1:2019
     urn: urn:ieee:iec-ieee:82079-1:2019
   style: v3
-- id: ieee.iec_ieee_copublished.0958
+- id: ieee.iec_ieee_copublished.1823
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: '82079'
@@ -1559,10 +2482,21 @@
     human: IEC/IEEE 82079.1-2019
     urn: urn:ieee:iec-ieee:82079.1:2019
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE 82079.1™-2019
-    style: v3
-- id: ieee.iec_ieee_copublished.0959
+- id: ieee.iec_ieee_copublished.1824
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: '82079'
+    year: '2019'
+    trademark: true
+    parts:
+    - '1'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE 82079.1™-2019
+    urn: urn:ieee:iec-ieee:82079.1:2019
+  style: v3
+- id: ieee.iec_ieee_copublished.1825
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: CD P62704
@@ -1577,9 +2511,20 @@
   non_normalized_aliases:
   - spelling: IEC/IEEE CD P62704-5 ED1, 2018
     style: v3
-  - spelling: IEC/IEEE CD P62704-5™ ED1
-    style: v3
-- id: ieee.iec_ieee_copublished.0970
+- id: ieee.iec_ieee_copublished.1826
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: CD P62704
+    trademark: true
+    parts:
+    - 5 ED1
+    separators:
+    - "-"
+  representations:
+    human: IEC/IEEE CD P62704-5™ ED1
+    urn: urn:ieee:iec-ieee:CD P62704-5 ED1
+  style: v3
+- id: ieee.iec_ieee_copublished.1846
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: CDV80005
@@ -1594,7 +2539,7 @@
   non_normalized_aliases:
   - spelling: IEC/IEEE CDV80005-3, 2016!IEC/IEEE CDV 80005-3, 2016
     style: v3
-- id: ieee.iec_ieee_copublished.0971
+- id: ieee.iec_ieee_copublished.1847
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: CDV80005
@@ -1607,10 +2552,21 @@
     human: IEC/IEEE CDV80005.3-2016
     urn: urn:ieee:iec-ieee:CDV80005.3:2016
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE CDV80005.3™-2016
-    style: v3
-- id: ieee.iec_ieee_copublished.1013
+- id: ieee.iec_ieee_copublished.1848
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: CDV80005
+    year: '2016'
+    trademark: true
+    parts:
+    - '3'
+    separators:
+    - "."
+  representations:
+    human: IEC/IEEE CDV80005.3™-2016
+    urn: urn:ieee:iec-ieee:CDV80005.3:2016
+  style: v3
+- id: ieee.iec_ieee_copublished.1931
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: FDIS 62582
@@ -1622,7 +2578,7 @@
     human: IEC/IEEE FDIS 62582-5 IEC/IEEE 2015
     urn: urn:ieee:iec-ieee:FDIS 62582-5 IEC/IEEE 2015
   style: v3
-- id: ieee.iec_ieee_copublished.1090
+- id: ieee.iec_ieee_copublished.2077
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: TR 63572 Edition 1
@@ -1636,10 +2592,22 @@
     human: IEC/IEEE TR 63572 Edition 1.0 2026-03
     urn: urn:ieee:iec-ieee:TR 63572 Edition 1.0 2026-03
   style: v3
-  non_normalized_aliases:
-  - spelling: IEC/IEEE TR 63572™ Edition 1.0 2026-03
-    style: v3
-- id: ieee.iec_ieee_copublished.1091
+- id: ieee.iec_ieee_copublished.2078
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: TR 63572 Edition 1
+    trademark: true
+    parts:
+    - 0 2026
+    - '03'
+    separators:
+    - "."
+    - "-"
+  representations:
+    human: IEC/IEEE TR 63572™ Edition 1.0 2026-03
+    urn: urn:ieee:iec-ieee:TR 63572 Edition 1.0 2026-03
+  style: v3
+- id: ieee.iec_ieee_copublished.2079
   identifier:
     _type: pubid:ieee:iec-ieee-copublished
     number: TS P61869
@@ -1654,5 +2622,16 @@
   non_normalized_aliases:
   - spelling: IEC/IEEE TS P61869-105 ED1, September 2018
     style: v3
-  - spelling: IEC/IEEE TS P61869-105™ ED1
-    style: v3
+- id: ieee.iec_ieee_copublished.2080
+  identifier:
+    _type: pubid:ieee:iec-ieee-copublished
+    number: TS P61869
+    trademark: true
+    parts:
+    - 105 ED1
+    separators:
+    - "-"
+  representations:
+    human: IEC/IEEE TS P61869-105™ ED1
+    urn: urn:ieee:iec-ieee:TS P61869-105 ED1
+  style: v3
