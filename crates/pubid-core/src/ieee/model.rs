@@ -1140,7 +1140,9 @@ impl IeeeIdentifier {
         if self.trademark {
             base.push_str(&trademark_symbol_for(
                 self.code_obj().as_ref().map(|code| code.number.as_str()),
-                self.code_obj().as_ref().and_then(|code| code.prefix.as_deref()),
+                self.code_obj()
+                    .as_ref()
+                    .and_then(|code| code.prefix.as_deref()),
                 Some(&[self.publisher.clone()]),
             ));
         }
@@ -1199,7 +1201,9 @@ impl IeeeIdentifier {
         if self.trademark {
             joined.push_str(&trademark_symbol_for(
                 self.code_obj().as_ref().map(|code| code.number.as_str()),
-                self.code_obj().as_ref().and_then(|code| code.prefix.as_deref()),
+                self.code_obj()
+                    .as_ref()
+                    .and_then(|code| code.prefix.as_deref()),
                 Some(&[self.publisher.clone()]),
             ));
         }
@@ -1873,7 +1877,10 @@ pub fn registered_series(
             return false;
         }
     }
-    let bare = number.unwrap_or("").strip_prefix('P').unwrap_or(number.unwrap_or(""));
+    let bare = number
+        .unwrap_or("")
+        .strip_prefix('P')
+        .unwrap_or(number.unwrap_or(""));
     if !REGISTERED_SERIES.contains(&bare) {
         return false;
     }
