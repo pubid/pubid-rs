@@ -330,6 +330,14 @@ pub fn accepting_flavors(input: &str) -> Vec<&'static str> {
 /// input). Exactly one owner wins; several owners (or none, with
 /// several hits) stay ambiguous.
 pub fn detect_identifier(input: &str) -> Result<(String, Identifier), ResolveError> {
+    if crate::pubid_urn::is_pubid_urn(input) {
+        return crate::pubid_urn::parse_pubid_urn_named(input).map_err(|error| {
+            ResolveError::Rejected {
+                flavor: None,
+                error,
+            }
+        });
+    }
     let hits = accepting_flavors(input);
     let owner = match hits.len() {
         0 => {
@@ -680,24 +688,33 @@ fn owns_leading_token(flavor: &str, input: &str) -> bool {
 /// Resolve one input to its canonical publisher URL: parse (detection
 /// picks the flavor when `flavor` is `None`), match the table, render.
 pub fn resolve(input: &str, flavor: Option<&str>) -> Result<Resolved, ResolveError> {
-    let (flavor_name, identifier) = match flavor {
-        Some(name) => {
-            let Some(impl_) = flavor_impl(name) else {
-                return Err(ResolveError::UnknownFlavor {
-                    name: name.to_string(),
-                });
-            };
-            match impl_.parse(input) {
-                Ok(identifier) => (name.to_string(), identifier),
-                Err(error) => {
-                    return Err(ResolveError::Rejected {
-                        flavor: Some(name.to_string()),
-                        error,
-                    })
+    let (flavor_name, identifier) = if crate::pubid_urn::is_pubid_urn(input) {
+        crate::pubid_urn::urn_identifier_for(input, flavor).map_err(|error| {
+            ResolveError::Rejected {
+                flavor: flavor.map(str::to_string),
+                error,
+            }
+        })?
+    } else {
+        match flavor {
+            Some(name) => {
+                let Some(impl_) = flavor_impl(name) else {
+                    return Err(ResolveError::UnknownFlavor {
+                        name: name.to_string(),
+                    });
+                };
+                match impl_.parse(input) {
+                    Ok(identifier) => (name.to_string(), identifier),
+                    Err(error) => {
+                        return Err(ResolveError::Rejected {
+                            flavor: Some(name.to_string()),
+                            error,
+                        })
+                    }
                 }
             }
+            None => detect_identifier(input)?,
         }
-        None => detect_identifier(input)?,
     };
 
     let hash = identifier.to_hash();

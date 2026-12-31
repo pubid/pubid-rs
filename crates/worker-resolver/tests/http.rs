@@ -790,3 +790,50 @@ fn the_corpus_sweeps_through_the_endpoint_layer() {
         "the sweep walks the negatives, got {walked_rejects}"
     );
 }
+
+/// The pubid-scheme URN (pubid#808): every identifier endpoint decodes a
+/// canonical `urn:pubid:` input through the shared codec.
+#[test]
+fn pubid_urn_inputs_decode_on_every_endpoint() {
+    let urn = "urn:pubid:iso:is:9001:year-2015";
+    let (reply, body) = get(&format!("/parse/{urn}"));
+    assert_eq!(reply.status, 200, "{}", reply.body);
+    assert_eq!(body["flavor"], "iso");
+    assert_eq!(body["human"], "ISO 9001:2015");
+    assert_eq!(body["type"], "pubid:iso:international-standard");
+
+    let (reply, body) = get(&format!("/{urn}"));
+    assert_eq!(reply.status, 200, "{}", reply.body);
+    assert_eq!(body["human"], "ISO 9001:2015");
+    assert_eq!(body["parse_ok"], true);
+
+    let (reply, body) = get(&format!("/validate/{urn}"));
+    assert_eq!(reply.status, 200);
+    assert_eq!(body["parse_ok"], true);
+    assert_eq!(body["flavor"], "iso");
+
+    // /resolve needs a flavor the attested URL table maps: an IETF RFC
+    // decodes and lands on its attested rfc-editor page.
+    let (reply, body) = get("/resolve/urn:pubid:ietf:rfc:9110");
+    assert_eq!(reply.status, 200, "{}", reply.body);
+    assert_eq!(body["flavor"], "ietf");
+    assert_eq!(body["url"], "https://www.rfc-editor.org/rfc/rfc9110.html");
+
+    let (reply, body) = get(&format!("/urn/{urn}"));
+    assert_eq!(reply.status, 200, "{}", reply.body);
+    assert_eq!(body["flavor"], "iso");
+
+    let (reply, body) = get_query(&format!("/parse/{urn}"), "flavor=iso");
+    assert_eq!(reply.status, 200, "{}", reply.body);
+    assert_eq!(body["flavor"], "iso");
+    let (reply, body) = get_query(&format!("/parse/{urn}"), "flavor=bsi");
+    assert_eq!(reply.status, 400, "{}", reply.body);
+    assert_eq!(body["error_class"], "invalid");
+
+    let (reply, body) = get("/parse/urn:pubid:iso:is:9001:year-9999:year-2015");
+    assert_eq!(reply.status, 400, "{}", reply.body);
+    assert_eq!(body["error_class"], "invalid");
+    let (reply, body) = get("/parse/urn:pubid:nope:is:1");
+    assert_eq!(reply.status, 400, "{}", reply.body);
+    assert_eq!(body["error_class"], "invalid");
+}

@@ -213,24 +213,33 @@ pub struct Chain {
 /// the flavor when `flavor` is `None`), derive the origin's own
 /// edges, index the dataset, order the walk.
 pub fn chain(input: &str, flavor: Option<&str>) -> Result<Chain, ResolveError> {
-    let (flavor_name, identifier) = match flavor {
-        Some(name) => {
-            let Some(impl_) = flavor_impl(name) else {
-                return Err(ResolveError::UnknownFlavor {
-                    name: name.to_string(),
-                });
-            };
-            match impl_.parse(input) {
-                Ok(identifier) => (name.to_string(), identifier),
-                Err(error) => {
-                    return Err(ResolveError::Rejected {
-                        flavor: Some(name.to_string()),
-                        error,
-                    })
+    let (flavor_name, identifier) = if crate::pubid_urn::is_pubid_urn(input) {
+        crate::pubid_urn::urn_identifier_for(input, flavor).map_err(|error| {
+            ResolveError::Rejected {
+                flavor: flavor.map(str::to_string),
+                error,
+            }
+        })?
+    } else {
+        match flavor {
+            Some(name) => {
+                let Some(impl_) = flavor_impl(name) else {
+                    return Err(ResolveError::UnknownFlavor {
+                        name: name.to_string(),
+                    });
+                };
+                match impl_.parse(input) {
+                    Ok(identifier) => (name.to_string(), identifier),
+                    Err(error) => {
+                        return Err(ResolveError::Rejected {
+                            flavor: Some(name.to_string()),
+                            error,
+                        })
+                    }
                 }
             }
+            None => crate::resolver::detect_identifier(input)?,
         }
-        None => crate::resolver::detect_identifier(input)?,
     };
 
     let hash = identifier.to_hash();
