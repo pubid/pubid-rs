@@ -98,6 +98,8 @@ pub mod ogc;
 pub mod oiml;
 pub mod omg;
 pub mod plateau;
+/// The pubid-scheme URN (`urn:pubid:…`) codec (pubid#656 / #808).
+pub mod pubid_urn;
 pub mod regex_cache;
 pub mod relation;
 pub mod resolver;
@@ -173,6 +175,10 @@ pub use ogc::OgcIdentifier;
 pub use oiml::{DualMember, OimlFormat, OimlIdentifier, OimlKind};
 pub use omg::OmgIdentifier;
 pub use plateau::PlateauIdentifier;
+pub use pubid_urn::{
+    generate_pubid_urn, is_pubid_urn, parse_pubid_urn, parse_pubid_urn_named, urn_flavor_name,
+    urn_identifier_for,
+};
 pub use relation::{
     equality_form, has_relations, relations_attested_match, valid_type, valid_types,
     EqualityIgnored, Relation, AMENDS, CONSOLIDATES, REVISES, SUPERSEDES,

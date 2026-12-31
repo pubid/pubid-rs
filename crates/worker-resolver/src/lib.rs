@@ -406,9 +406,14 @@ fn document_endpoint(input: &str, flavor: Option<&str>, now: &str) -> Reply {
         Ok(parsed) => parsed,
         Err(payload) => return rejected(input, flavor, payload, "/{identifier}", now),
     };
+    let resolve_input = if pubid::is_pubid_urn(input) {
+        identifier.to_human()
+    } else {
+        input.to_string()
+    };
     let mut document = parse_report(input, flavor.clone(), identifier);
     document["parse_ok"] = json!(true);
-    match pubid::resolve(input, Some(&flavor)) {
+    match pubid::resolve(&resolve_input, Some(&flavor)) {
         Ok(resolved) => {
             document["resolve"] = json!({
                 "url": resolved.url,
@@ -625,6 +630,32 @@ fn health() -> Reply {
 /// positive verdict): the mirror of the MCP `pubid_validate` arms.
 #[allow(clippy::option_if_let_else)]
 fn verdict(input: &str, flavor: Option<&str>, now: &str) -> (Value, Vec<Value>) {
+    if pubid::is_pubid_urn(input) {
+        return match pubid::urn_identifier_for(input, flavor) {
+            Ok((name, _)) => (
+                json!({
+                    "input": input,
+                    "flavor": name,
+                    "parse_ok": true,
+                }),
+                Vec::new(),
+            ),
+            Err(err) => {
+                let payload = match flavor {
+                    Some(name) => parse_failure_verdict(input, name, &err),
+                    None => json!({
+                        "input": input,
+                        "flavor": Value::Null,
+                        "parse_ok": false,
+                        "error_class": error_code(&err),
+                        "error": err.to_string(),
+                    }),
+                };
+                let miss = verdict_miss(&payload, input, "validate", now);
+                (payload, miss)
+            }
+        };
+    }
     match flavor {
         Some(name) => {
             let Some(impl_) = flavor_impl(name) else {
@@ -792,7 +823,9 @@ fn error_code(err: &pubid::Error) -> &'static str {
     match err {
         pubid::Error::Artifact(_) | pubid::Error::Io(_) => "artifact",
         pubid::Error::Parse(_) => "parse",
-        pubid::Error::MissingAttribute { .. } | pubid::Error::InvalidHash { .. } => "invalid",
+        pubid::Error::Urn(_)
+        | pubid::Error::MissingAttribute { .. }
+        | pubid::Error::InvalidHash { .. } => "invalid",
         pubid::Error::Corpus { .. } => "corpus",
         _ => "internal",
     }
@@ -854,6 +887,10 @@ fn deepest_failure(input: &str) -> Option<(String, pubid::Error)> {
 /// The shared parse path: the named flavor, or detection. `Err`
 /// carries the failure payload (already shaped for the caller).
 fn parse_input(input: &str, flavor: Option<&str>) -> Result<(String, Identifier), Value> {
+    if pubid::is_pubid_urn(input) {
+        return pubid::urn_identifier_for(input, flavor)
+            .map_err(|err| parse_failure(input, flavor.map(str::to_string), &err));
+    }
     match flavor {
         Some(name) => {
             let Some(impl_) = flavor_impl(name) else {
