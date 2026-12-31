@@ -35,6 +35,8 @@ pub struct IreIdentifier {
     pub separator: Option<String>,
     /// The full 4-digit publication year.
     pub year: Option<String>,
+    /// The IEEE trademark mark (™ / ®) the input printed.
+    pub trademark: bool,
 }
 
 impl IreIdentifier {
@@ -72,6 +74,7 @@ impl IreIdentifier {
             parts: code.parts,
             separator: code.separator,
             year,
+            trademark: optional_bound_str(&bound, "trademark").is_some(),
         })
     }
 
@@ -104,6 +107,7 @@ impl IreIdentifier {
             parts,
             separator: optional_hash_str(hash, "separator").map(str::to_string),
             year: optional_hash_str(hash, "year").map(str::to_string),
+            trademark: hash.get("trademark") == Some(&Value::Bool(true)),
         })
     }
 
@@ -135,6 +139,9 @@ impl IreIdentifier {
                 Value::Array(self.parts.iter().map(|part| part.clone().into()).collect()),
             );
         }
+        if self.trademark {
+            object.insert("trademark".into(), Value::Bool(true));
+        }
         Value::Object(object)
     }
 
@@ -151,7 +158,15 @@ impl IreIdentifier {
             parts.push(type_word.clone());
         }
         parts.push(self.code().to_s());
-        parts.join(" ")
+        let mut rendered = parts.join(" ");
+        if self.trademark {
+            rendered.push_str(&crate::ieee::trademark_symbol_for(
+                Some(&self.number),
+                self.prefix.as_deref(),
+                Some(std::slice::from_ref(&self.publisher)),
+            ));
+        }
+        rendered
     }
 
     /// The URN: `urn:ieee:<publisher>[:<type>]:<canonical code>

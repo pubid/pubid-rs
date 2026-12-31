@@ -1,5 +1,5 @@
 ---
-- id: ieee.dual_published.0258
+- id: ieee.dual_published.0401
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -21,7 +21,31 @@
     human: ANSI C37.61-1973 and IEEE Std 321-1973
     urn: urn:ieee:ansi-ieee:C37.61:1973
   style: v3
-- id: ieee.dual_published.0678
+- id: ieee.dual_published.0402
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '37'
+      publisher: ANSI
+      year: '1973'
+      trademark: true
+      prefix: C
+      parts:
+      - '61'
+      separator: "."
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '321'
+      year: '1973'
+      trademark: true
+      stage: Std
+  representations:
+    human: ANSI C37.61™-1973 and IEEE Std 321™-1973
+    urn: urn:ieee:ansi-ieee:C37.61:1973
+  style: v3
+- id: ieee.dual_published.1240
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -46,7 +70,31 @@
   non_normalized_aliases:
   - spelling: ANSI/IEEE Std 802.3p and Std 802.3q
     style: v3
-- id: ieee.dual_published.0841
+- id: ieee.dual_published.1241
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      publisher: ANSI/IEEE
+      trademark: true
+      parts:
+      - 3p
+      separator: "."
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      trademark: true
+      parts:
+      - 3q
+      separator: "."
+      stage: Std
+  representations:
+    human: ANSI/IEEE 802.3p® and IEEE Std 802.3q®
+    urn: urn:ieee:ansi/ieee-ieee:802.3p
+  style: v3
+- id: ieee.dual_published.1579
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -75,7 +123,35 @@
   non_normalized_aliases:
   - spelling: IEC 60076-21:2011 Edition 1.0 2011-12 IEEE Std C57.15
     style: v3
-- id: ieee.dual_published.0849
+- id: ieee.dual_published.1580
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '60076'
+      edition: '1.0'
+      publisher: IEC
+      year: '2011'
+      trademark: true
+      edition_month: '12'
+      parts:
+      - '21'
+      separator: "-"
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '57'
+      trademark: true
+      prefix: C
+      parts:
+      - '15'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEC 60076-21™ Edition 1.0 2011-12 and IEEE Std C57.15™
+    urn: urn:ieee:iec-ieee:60076-21:2011
+  style: v3
+- id: ieee.dual_published.1601
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -98,7 +174,29 @@
   non_normalized_aliases:
   - spelling: IEC 62014-5 IEEE Std 1734-2011
     style: v3
-- id: ieee.dual_published.0850
+- id: ieee.dual_published.1602
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '62014'
+      publisher: IEC
+      trademark: true
+      parts:
+      - '5'
+      separator: "-"
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '1734'
+      year: '2011'
+      trademark: true
+      stage: Std
+  representations:
+    human: IEC 62014-5™ and IEEE Std 1734™-2011
+    urn: urn:ieee:iec-ieee:62014-5
+  style: v3
+- id: ieee.dual_published.1603
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -123,7 +221,31 @@
   non_normalized_aliases:
   - spelling: IEC 62032-2005 IEEE C57.135-2005
     style: v3
-- id: ieee.dual_published.0853
+- id: ieee.dual_published.1605
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '62032'
+      publisher: IEC
+      year: '2005'
+      trademark: true
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '57'
+      year: '2005'
+      trademark: true
+      prefix: C
+      parts:
+      - '135'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEC 62032™-2005 and IEEE Std C57.135™-2005
+    urn: urn:ieee:iec-ieee:62032:2005
+  style: v3
+- id: ieee.dual_published.1614
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -145,7 +267,28 @@
   non_normalized_aliases:
   - spelling: IEC 62270 Edition 2.0 2013-09 IEEE Std 1249
     style: v3
-- id: ieee.dual_published.0855
+- id: ieee.dual_published.1615
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '62270'
+      edition: '2.0'
+      publisher: IEC
+      year: '2013'
+      trademark: true
+      edition_month: '09'
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '1249'
+      trademark: true
+      stage: Std
+  representations:
+    human: IEC 62270™ Edition 2.0 2013-09 and IEEE Std 1249™
+    urn: urn:ieee:iec-ieee:62270:2013
+  style: v3
+- id: ieee.dual_published.1617
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -169,7 +312,33 @@
     human: IEC 62271-111 and IEEE Std C37.60-2018
     urn: urn:ieee:iec-ieee:62271-111
   style: v3
-- id: ieee.dual_published.0857
+- id: ieee.dual_published.1618
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '62271'
+      publisher: IEC
+      trademark: true
+      parts:
+      - '111'
+      separator: "-"
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '37'
+      year: '2018'
+      trademark: true
+      prefix: C
+      parts:
+      - '60'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEC 62271-111™ and IEEE Std C37.60™-2018
+    urn: urn:ieee:iec-ieee:62271-111
+  style: v3
+- id: ieee.dual_published.1628
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -191,7 +360,28 @@
   non_normalized_aliases:
   - spelling: IEC 62530 Edition 2.0 2011-05 IEEE Std 1800
     style: v3
-- id: ieee.dual_published.0859
+- id: ieee.dual_published.1630
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '62530'
+      edition: '2.0'
+      publisher: IEC
+      year: '2011'
+      trademark: true
+      edition_month: '05'
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '1800'
+      trademark: true
+      stage: Std
+  representations:
+    human: IEC 62530™ Edition 2.0 2011-05 and IEEE Std 1800™
+    urn: urn:ieee:iec-ieee:62530:2011
+  style: v3
+- id: ieee.dual_published.1637
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -213,7 +403,28 @@
   non_normalized_aliases:
   - spelling: IEC 62624 Edition 1.0 2009-08 IEEE Std 1650
     style: v3
-- id: ieee.dual_published.0860
+- id: ieee.dual_published.1638
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '62624'
+      edition: '1.0'
+      publisher: IEC
+      year: '2009'
+      trademark: true
+      edition_month: '08'
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '1650'
+      trademark: true
+      stage: Std
+  representations:
+    human: IEC 62624™ Edition 1.0 2009-08 and IEEE Std 1650™
+    urn: urn:ieee:iec-ieee:62624:2009
+  style: v3
+- id: ieee.dual_published.1643
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -238,7 +449,31 @@
   non_normalized_aliases:
   - spelling: IEC 63003 Edition 1.0 2015-12 IEEE Std 1505.1
     style: v3
-- id: ieee.dual_published.0861
+- id: ieee.dual_published.1644
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '63003'
+      edition: '1.0'
+      publisher: IEC
+      year: '2015'
+      trademark: true
+      edition_month: '12'
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '1505'
+      trademark: true
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEC 63003™ Edition 1.0 2015-12 and IEEE Std 1505.1™
+    urn: urn:ieee:iec-ieee:63003:2015
+  style: v3
+- id: ieee.dual_published.1645
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -260,7 +495,28 @@
   non_normalized_aliases:
   - spelling: IEC 63004 Edition 1.0 2015-12 IEEE Std 1505
     style: v3
-- id: ieee.dual_published.0862
+- id: ieee.dual_published.1646
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '63004'
+      edition: '1.0'
+      publisher: IEC
+      year: '2015'
+      trademark: true
+      edition_month: '12'
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '1505'
+      trademark: true
+      stage: Std
+  representations:
+    human: IEC 63004™ Edition 1.0 2015-12 and IEEE Std 1505™
+    urn: urn:ieee:iec-ieee:63004:2015
+  style: v3
+- id: ieee.dual_published.1648
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -282,7 +538,28 @@
   non_normalized_aliases:
   - spelling: IEC 63147 Edition 1.0 2017-12 IEEE Std 497
     style: v3
-- id: ieee.dual_published.3008
+- id: ieee.dual_published.1649
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '63147'
+      edition: '1.0'
+      publisher: IEC
+      year: '2017'
+      trademark: true
+      edition_month: '12'
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '497'
+      trademark: true
+      stage: Std
+  representations:
+    human: IEC 63147™ Edition 1.0 2017-12 and IEEE Std 497™
+    urn: urn:ieee:iec-ieee:63147:2017
+  style: v3
+- id: ieee.dual_published.6246
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -308,7 +585,7 @@
     human: IEEE P1680.4/D1 and NSF/ANSI 426, August 2016
     urn: urn:ieee:ieee-nsf:1680.4
   style: v3
-- id: ieee.dual_published.3009
+- id: ieee.dual_published.6247
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -334,7 +611,7 @@
     human: IEEE P1680.4/D2 and NSF/ANSI 426, January 2017
     urn: urn:ieee:ieee-nsf:1680.4
   style: v3
-- id: ieee.dual_published.3011
+- id: ieee.dual_published.6249
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -360,7 +637,91 @@
     human: IEEE P1680.4/D3 and NSF/ANSI 426, May 2017
     urn: urn:ieee:ieee-nsf:1680.4
   style: v3
-- id: ieee.dual_published.5295
+- id: ieee.dual_published.6250
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1680'
+      type: P
+      draft: D1
+      trademark: true
+      parts:
+      - '4'
+      separator: "."
+      project_marker: true
+      stage: D1
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '426'
+      publisher: NSF
+      copublisher:
+      - ANSI
+      year: '2016'
+      month: August
+      trademark: true
+      stage: Std
+  representations:
+    human: IEEE P1680.4™/D1 and NSF/ANSI 426™, August 2016
+    urn: urn:ieee:ieee-nsf:1680.4
+  style: v3
+- id: ieee.dual_published.6252
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1680'
+      type: P
+      draft: D2
+      trademark: true
+      parts:
+      - '4'
+      separator: "."
+      project_marker: true
+      stage: D2
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '426'
+      publisher: NSF
+      copublisher:
+      - ANSI
+      year: '2017'
+      month: January
+      trademark: true
+      stage: Std
+  representations:
+    human: IEEE P1680.4™/D2 and NSF/ANSI 426™, January 2017
+    urn: urn:ieee:ieee-nsf:1680.4
+  style: v3
+- id: ieee.dual_published.6254
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1680'
+      type: P
+      draft: D3
+      trademark: true
+      parts:
+      - '4'
+      separator: "."
+      project_marker: true
+      stage: D2
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '426'
+      publisher: NSF
+      copublisher:
+      - ANSI
+      year: '2017'
+      month: May
+      trademark: true
+      stage: Std
+  representations:
+    human: IEEE P1680.4™/D3 and NSF/ANSI 426™, May 2017
+    urn: urn:ieee:ieee-nsf:1680.4
+  style: v3
+- id: ieee.dual_published.12544
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -388,35 +749,41 @@
   non_normalized_aliases:
   - spelling: IEEE Std 1076.1 IEC 61691-6 Edition 1.0 2009-12
     style: v3
-- id: ieee.dual_published.5311
+- id: ieee.dual_published.12554
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
       _type: pubid:ieee:standard
-      number: '108'
-      year: '1955'
+      number: '1076'
+      trademark: true
+      parts:
+      - '1'
+      separator: "."
       stage: Std
     second_identifier:
-      _type: pubid:ieee:aiee
-      number: '450'
-      year: '1955'
-      month: April
-      date_separator: ","
-      original_format: long
+      _type: pubid:ieee:standard
+      number: '61691'
+      edition: '1.0'
+      publisher: IEC
+      year: '2009'
+      trademark: true
+      edition_month: '12'
+      parts:
+      - '6'
+      separator: "-"
+      stage: Std
   representations:
-    human: IEEE Std 108-1955 and AIEE 450, April 1955
-    urn: urn:ieee:ieee-aiee:108:1955
+    human: IEEE Std 1076.1™ and IEC 61691-6™ Edition 1.0 2009-12
+    urn: urn:ieee:ieee-iec:1076.1
   style: v3
-  non_normalized_aliases:
-  - spelling: IEEE Std 108-1955; AIEE 450-April 1955
-    style: v3
-- id: ieee.dual_published.5312
+- id: ieee.dual_published.12590
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
       _type: pubid:ieee:standard
       number: '108'
       year: '1955'
+      trademark: true
       stage: Std
     second_identifier:
       _type: pubid:ieee:aiee
@@ -424,13 +791,14 @@
       type: No.
       year: '1955'
       month: April
+      trademark: true
       date_separator: ","
       original_format: long
   representations:
-    human: IEEE Std 108-1955 and AIEE No. 450, April 1955
+    human: IEEE Std 108™-1955 and AIEE No. 450™, April 1955
     urn: urn:ieee:ieee-aiee:108:1955
   style: v3
-- id: ieee.dual_published.5533
+- id: ieee.dual_published.13063
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -454,7 +822,30 @@
   non_normalized_aliases:
   - spelling: IEEE Std 120-1955; ASME PTC 19.6-1955
     style: v3
-- id: ieee.dual_published.5619
+- id: ieee.dual_published.13092
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '120'
+      year: '1955'
+      trademark: true
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '19'
+      publisher: ASME
+      year: '1955'
+      trademark: true
+      parts:
+      - '6'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 120™-1955 and ASME 19.6™-1955
+    urn: urn:ieee:ieee-asme:120:1955
+  style: v3
+- id: ieee.dual_published.13246
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -477,7 +868,29 @@
   non_normalized_aliases:
   - spelling: IEEE Std 1249-2013 IEC 62270 Edition 2.0 2013-09
     style: v3
-- id: ieee.dual_published.6793
+- id: ieee.dual_published.13248
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '1249'
+      year: '2013'
+      trademark: true
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '62270'
+      edition: '2.0'
+      publisher: IEC
+      year: '2013'
+      trademark: true
+      edition_month: '09'
+      stage: Std
+  representations:
+    human: IEEE Std 1249™-2013 and IEC 62270™ Edition 2.0 2013-09
+    urn: urn:ieee:ieee-iec:1249:2013
+  style: v3
+- id: ieee.dual_published.15986
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -502,7 +915,49 @@
   non_normalized_aliases:
   - spelling: 'IEEE Std 309-1999: ANSI N42.3-1999'
     style: v3
-- id: ieee.dual_published.7347
+- id: ieee.dual_published.15987
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '309'
+      year: '1999'
+      trademark: true
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '42'
+      publisher: ANSI
+      year: '1999'
+      trademark: true
+      prefix: "N"
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 309™-1999 and ANSI N42.3™-1999
+    urn: urn:ieee:ieee-ansi:309:1999
+  style: v3
+- id: ieee.dual_published.17192
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '72'
+      trademark: true
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '73'
+      year: '1932'
+      trademark: true
+      stage: Std
+  representations:
+    human: IEEE Std 72™ and IEEE Std 73™-1932
+    urn: urn:ieee:ieee-ieee:72
+  style: v3
+- id: ieee.dual_published.17324
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -528,7 +983,32 @@
   non_normalized_aliases:
   - spelling: IEEE Std 802.10e-1993 and IEEE std 802.10f-1993
     style: v3
-- id: ieee.dual_published.7452
+- id: ieee.dual_published.17325
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '1993'
+      trademark: true
+      parts:
+      - 10e
+      separator: "."
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '1993'
+      trademark: true
+      parts:
+      - 10f
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.10e®-1993 and IEEE Std 802.10f®-1993
+    urn: urn:ieee:ieee-ieee:802.10e:1993
+  style: v3
+- id: ieee.dual_published.17560
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -559,7 +1039,36 @@
   - spelling: IEEE Std 802.16e-2005 and IEEE Std 802.16-2004/Cor 1-2005 (Amendment
       and Corrigendum to IEEE Std 802.16-2004)
     style: v3
-- id: ieee.dual_published.7658
+- id: ieee.dual_published.17561
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '2005'
+      trademark: true
+      parts:
+      - 16e
+      separator: "."
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:corrigendum
+      number: '1'
+      year: '2005'
+      base:
+        _type: pubid:ieee:standard
+        number: '802'
+        year: '2004'
+        trademark: true
+        parts:
+        - '16'
+        separator: "."
+        stage: Std
+  representations:
+    human: IEEE Std 802.16e®-2005 and IEEE Std 802.16®-2004/Cor. 1-2005
+    urn: urn:ieee:ieee-ieee:802.16e:2005
+  style: v3
+- id: ieee.dual_published.18012
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -587,7 +1096,58 @@
   - spelling: 'IEEE Std 802.3u-1995 (Supplement to ISO/IEC 8802-3: 1993; ANSI/IEEE
       Std 802.3, 1993 Edition)'
     style: v3
-- id: ieee.dual_published.7665
+- id: ieee.dual_published.18013
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '1995'
+      trademark: true
+      parts:
+      - 3u
+      separator: "."
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      publisher: ANSI/IEEE
+      year: '1993'
+      trademark: true
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.3u®-1995 and ANSI/IEEE 802.3®-1993
+    urn: urn:ieee:ieee-ansi/ieee:802.3u:1995
+  style: v3
+- id: ieee.dual_published.18014
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '1997'
+      trademark: true
+      parts:
+      - 3x
+      separator: "."
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '1997'
+      trademark: true
+      parts:
+      - 3y
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.3x®-1997 and IEEE Std 802.3y®-1997
+    urn: urn:ieee:ieee-ieee:802.3x:1997
+  style: v3
+- id: ieee.dual_published.18042
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -613,7 +1173,32 @@
   non_normalized_aliases:
   - spelling: IEEE Std 802.5r and IEEE 802.5j, 1998 Edition (ISO/IEC 8802-5:1998/Amd.1)
     style: v2
-- id: ieee.dual_published.7670
+- id: ieee.dual_published.18043
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      trademark: true
+      parts:
+      - 5r
+      separator: "."
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '1998'
+      trademark: true
+      parenthetical_content: ISO/IEC 8802-5:1998/Amd.1
+      parts:
+      - 5j
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.5r® and IEEE Std 802.5j®-1998 (ISO/IEC 8802-5:1998/Amd.1)
+    urn: urn:ieee:ieee-ieee:802.5r
+  style: v2
+- id: ieee.dual_published.18053
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -639,7 +1224,51 @@
   non_normalized_aliases:
   - spelling: IEEE Std 802.6c-1993 and Std 802.6h-1993
     style: v3
-- id: ieee.dual_published.7811
+- id: ieee.dual_published.18054
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '1993'
+      trademark: true
+      parts:
+      - 6c
+      separator: "."
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      year: '1993'
+      trademark: true
+      parts:
+      - 6h
+      separator: "."
+      stage: Std
+  representations:
+    human: IEEE Std 802.6c®-1993 and IEEE Std 802.6h®-1993
+    urn: urn:ieee:ieee-ieee:802.6c:1993
+  style: v3
+- id: ieee.dual_published.18292
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: 91a
+      year: '1991'
+      trademark: true
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '91'
+      year: '1984'
+      trademark: true
+      stage: Std
+  representations:
+    human: IEEE Std 91a™-1991 and IEEE Std 91™-1984
+    urn: urn:ieee:ieee-ieee:91a:1991
+  style: v3
+- id: ieee.dual_published.18364
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -659,7 +1288,7 @@
   non_normalized_aliases:
   - spelling: IEEE Std 960-1989, Std 1177-1989
     style: v3
-- id: ieee.dual_published.7813
+- id: ieee.dual_published.18366
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -679,7 +1308,45 @@
   non_normalized_aliases:
   - spelling: IEEE Std 960-1993, IEEE Std 1177-1993
     style: v3
-- id: ieee.dual_published.9411
+- id: ieee.dual_published.18367
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '960'
+      year: '1989'
+      trademark: true
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '1177'
+      year: '1989'
+      trademark: true
+      stage: Std
+  representations:
+    human: IEEE Std 960™-1989 and IEEE Std 1177™-1989
+    urn: urn:ieee:ieee-ieee:960:1989
+  style: v3
+- id: ieee.dual_published.18369
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:standard
+      number: '960'
+      year: '1993'
+      trademark: true
+      stage: Std
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '1177'
+      year: '1993'
+      trademark: true
+      stage: Std
+  representations:
+    human: IEEE Std 960™-1993 and IEEE Std 1177™-1993
+    urn: urn:ieee:ieee-ieee:960:1993
+  style: v3
+- id: ieee.dual_published.21767
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -707,7 +1374,34 @@
   non_normalized_aliases:
   - spelling: 'ISO/IEC13210: 1994 (E) ANSI/IEEE Std 1003.3-1991'
     style: v3
-- id: ieee.dual_published.9423
+- id: ieee.dual_published.21768
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:joint-development
+      number: '13210'
+      year: '1994'
+      trademark: true
+      parenthetical_content: E
+      publishers:
+      - ISO
+      - IEC
+      lead_party: ISO
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '1003'
+      publisher: ANSI/IEEE
+      year: '1991'
+      trademark: true
+      parts:
+      - '3'
+      separator: "."
+      stage: Std
+  representations:
+    human: ISO/IEC 13210™:1994 (E) and ANSI/IEEE 1003.3™-1991
+    urn: urn:ieee:iso-ansi/ieee:13210:1994
+  style: v3
+- id: ieee.dual_published.21800
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:
@@ -739,7 +1433,37 @@
   - spelling: 'International Standard ISO/IEC 8802-9: 1996(E) ANSI/IEEE Std 802.9,
       1996 Edition'
     style: v3
-- id: ieee.dual_published.9721
+- id: ieee.dual_published.21801
+  identifier:
+    _type: pubid:ieee:dual-published
+    first_identifier:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '1996'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '9'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      lead_party: ISO
+    second_identifier:
+      _type: pubid:ieee:standard
+      number: '802'
+      publisher: ANSI/IEEE
+      year: '1996'
+      trademark: true
+      parts:
+      - '9'
+      separator: "."
+      stage: Std
+  representations:
+    human: ISO/IEC 8802-9®:1996 (E) and ANSI/IEEE 802.9®-1996
+    urn: urn:ieee:iso-ansi/ieee:8802-9:1996
+  style: v3
+- id: ieee.dual_published.22585
   identifier:
     _type: pubid:ieee:dual-published
     first_identifier:

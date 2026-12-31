@@ -238,6 +238,8 @@ pub(super) struct Attrs {
     pub month: Option<String>,
     pub day: Option<String>,
     pub redline: bool,
+    /// The trademark mark (™ / ®) captured after the number.
+    pub trademark: bool,
     pub month_glued: bool,
     pub edition_month: Option<String>,
     pub space_before_draft: bool,
@@ -304,6 +306,7 @@ impl Attrs {
         identifier.month = self.month;
         identifier.day = self.day;
         identifier.redline = self.redline;
+        identifier.trademark = self.trademark;
         identifier.month_glued = self.month_glued;
         identifier.edition_month = self.edition_month;
         identifier.space_before_draft = self.space_before_draft;
@@ -435,6 +438,9 @@ impl IeeeBuilder {
         }
         if let Some(year) = flat.get("year") {
             node.insert("year".to_string(), year.clone());
+        }
+        if let Some(trademark) = flat.get("trademark") {
+            node.insert("trademark".to_string(), trademark.clone());
         }
         if node.get("subpart").is_none() {
             let mut collected: Vec<Value> = Vec::new();
@@ -1100,15 +1106,26 @@ impl IeeeBuilder {
         if node_has(parsed, "redline") {
             attributes.redline = true;
         }
+        // Trademark mark (™ / ®) captured after the number.
+        if node_has(parsed, "trademark") {
+            attributes.trademark = true;
+        }
         // Glued identity year-month provenance: the input tail is the glued
-        // "-YYYY-MM" on a draft-free, revision-free identity.
+        // "-YYYY-MM" on a draft-free, revision-free identity. The trademark
+        // mark is not part of the date spelling, so read the input with it
+        // removed.
         static GLUED_TAIL: LazyLock<Regex> =
             LazyLock::new(|| crate::regex_cache::cached_regex(r"-\d{4}-\d{2}$"));
+        let original_no_mark: String = self
+            .original_input
+            .chars()
+            .filter(|ch| *ch != '™' && *ch != '®')
+            .collect();
         if attributes.month.is_some()
             && attributes.year.is_some()
             && attributes.draft.is_none()
             && attributes.revision.is_none()
-            && GLUED_TAIL.is_match(&self.original_input)
+            && GLUED_TAIL.is_match(&original_no_mark)
         {
             attributes.month_glued = true;
         }
@@ -1464,6 +1481,12 @@ impl IeeeBuilder {
                 });
             }
         }
+        // The trademark mark the base printed after its number
+        // ("IEEE Std 802.16®-2004/Cor. 1-2005"): the re-parsed base carries
+        // `trademark: true` again.
+        if let Some(trademark) = node_str(&base, "trademark") {
+            number_str.push_str(&trademark);
+        }
         if let Some(year) = node_str(&base, "year") {
             number_str.push_str(&format!("-{year}"));
         }
@@ -1555,6 +1578,11 @@ impl IeeeBuilder {
     /// project draft).
     fn build_joint_development(&self, mut parsed: Tree) -> IeeeResult<IeeeIdentifier> {
         let mut attributes = Attrs::default();
+
+        // The trademark mark (™ / ®) after the number.
+        if node_has(&parsed, "trademark") {
+            attributes.trademark = true;
+        }
 
         if node_has(&parsed, "joint_publishers") {
             let joint_pub_str = node_str(&parsed, "joint_publishers").unwrap_or_default();
@@ -1920,6 +1948,9 @@ impl IeeeBuilder {
             if let Some(record) = locate_stage("Std") {
                 printed_attrs.typed_stage = Some(IeeeTypedStage::from_record(record));
             }
+            if node_has(&parsed, "trademark") {
+                printed_attrs.trademark = true;
+            }
             let mut final_code = printed_code.clone();
             if node_has(&parsed, "printed_dash_year") && node_has(&parsed, "month") {
                 final_code = format!(
@@ -2100,6 +2131,9 @@ impl IeeeBuilder {
                 }
             }
             project_attrs.draft_status = attributes.draft_status.clone();
+            if node_has(&parsed, "trademark") {
+                project_attrs.trademark = true;
+            }
             let stripped = IeeeCode::from_columns(
                 project_attrs.prefix.clone(),
                 project_attrs.number.clone().unwrap_or_default(),
@@ -2184,6 +2218,9 @@ impl IeeeBuilder {
         if let Some(si_type) = &si_type {
             attributes.typed_stage = si_stage(si_type);
         }
+        if node_has(&parsed, "trademark") {
+            attributes.trademark = true;
+        }
         if si_type.as_deref() == Some("PSI") && node_has(&parsed, "draft_version") {
             attributes.draft = Some(
                 IeeeDraft::from_spec(DraftSpec {
@@ -2257,6 +2294,9 @@ impl IeeeBuilder {
         if node_has(parsed, "ipcea_copub") {
             attributes.crossref = node_str(parsed, "ipcea_copub");
         }
+        if node_has(parsed, "trademark") {
+            attributes.trademark = true;
+        }
         handle_parameters(parsed, &mut attributes);
         Ok(attributes.into_identifier(IeeeKind::Standard))
     }
@@ -2273,7 +2313,17 @@ impl IeeeBuilder {
 
     /// The IEC/IEEE copublished wrapper.
     fn build_iec_ieee_copublished(&self, parsed: &Tree) -> IeeeResult<IeeeIdentifier> {
-        let content_raw = node_str(parsed, "content");
+        let mut content_raw = node_str(parsed, "content");
+        // The copublished rule slurps the whole tail into `content`; a
+        // trademark mark inside it ("IEC/IEEE 60079-30-1™:2025") is
+        // round-tripped as the identifier's `trademark` flag, not kept in
+        // the tokenised number columns.
+        let trademark = content_raw
+            .as_deref()
+            .is_some_and(|content| content.contains('™') || content.contains('®'));
+        if let (true, Some(content)) = (trademark, content_raw.as_mut()) {
+            *content = content.replace(['™', '®'], "");
+        }
         let mut copublished_number: Option<String> = None;
         let mut draft_info: Option<String> = None;
         let mut iec_year: Option<String> = None;
@@ -2352,6 +2402,7 @@ impl IeeeBuilder {
         }
 
         let mut identifier = IeeeIdentifier::new(IeeeKind::IecIeeeCopublished);
+        identifier.trademark = trademark;
         identifier.draft_info = draft_info;
         identifier.iec_year = iec_year;
         identifier.date_info = date_info;
@@ -2423,6 +2474,9 @@ impl IeeeBuilder {
             }
             .to_string(),
         );
+        if node_has(parsed, "trademark") {
+            attributes.trademark = true;
+        }
         Ok(attributes.into_identifier(IeeeKind::Aiee))
     }
 
@@ -2463,6 +2517,9 @@ impl IeeeBuilder {
                     .unwrap_or(full_year),
             );
         }
+        if node_has(parsed, "trademark") {
+            attributes.trademark = true;
+        }
         Ok(attributes.into_identifier(IeeeKind::Ire))
     }
 
@@ -2498,6 +2555,9 @@ impl IeeeBuilder {
         identifier.variant = parsed.get("variant").and_then(extract_value);
         identifier.edition = parsed.get("edition").and_then(extract_value);
         identifier.month = parsed.get("month").and_then(extract_value);
+        if node_has(parsed, "trademark") {
+            identifier.trademark = true;
+        }
         if node_has(parsed, "name_registered") || node_has(parsed, "abbr_registered") {
             identifier.registered = true;
         }

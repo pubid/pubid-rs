@@ -1,5 +1,5 @@
 ---
-- id: ieee.nesc_preprint.7859
+- id: ieee.nesc_preprint.18467
   identifier:
     _type: pubid:ieee:nesc-preprint
     number: '2'
@@ -12,7 +12,18 @@
   non_normalized_aliases:
   - spelling: IEEE Std C2-2002/Preprint
     style: v3
-- id: ieee.nesc_preprint.7860
+- id: ieee.nesc_preprint.18468
+  identifier:
+    _type: pubid:ieee:nesc-preprint
+    number: '2'
+    year: '2002'
+    trademark: true
+    prefix: C
+  representations:
+    human: IEEE Std C2.2002.Preprint™
+    urn: urn:ieee:ieee:C2:2002:preprint
+  style: v3
+- id: ieee.nesc_preprint.18469
   identifier:
     _type: pubid:ieee:nesc-preprint
     number: '2'
@@ -25,7 +36,18 @@
   non_normalized_aliases:
   - spelling: IEEE Std C2-2007/Preprint
     style: v3
-- id: ieee.nesc_preprint.7861
+- id: ieee.nesc_preprint.18470
+  identifier:
+    _type: pubid:ieee:nesc-preprint
+    number: '2'
+    year: '2007'
+    trademark: true
+    prefix: C
+  representations:
+    human: IEEE Std C2.2007.Preprint™
+    urn: urn:ieee:ieee:C2:2007:preprint
+  style: v3
+- id: ieee.nesc_preprint.18471
   identifier:
     _type: pubid:ieee:nesc-preprint
     number: '2'
@@ -38,7 +60,18 @@
   non_normalized_aliases:
   - spelling: C2-2012-Preprint
     style: v3
-- id: ieee.nesc_preprint.7862
+- id: ieee.nesc_preprint.18472
+  identifier:
+    _type: pubid:ieee:nesc-preprint
+    number: '2'
+    year: '2012'
+    trademark: true
+    prefix: C
+  representations:
+    human: IEEE Std C2.2012.Preprint™
+    urn: urn:ieee:ieee:C2:2012:preprint
+  style: v3
+- id: ieee.nesc_preprint.18473
   identifier:
     _type: pubid:ieee:nesc-preprint
     number: '2'
@@ -52,7 +85,18 @@
   - spelling: Preprint Proposal for the 2017 Edition of the National Electrical Safety
       Code
     style: v3
-- id: ieee.nesc_preprint.7863
+- id: ieee.nesc_preprint.18474
+  identifier:
+    _type: pubid:ieee:nesc-preprint
+    number: '2'
+    year: '2017'
+    trademark: true
+    prefix: C
+  representations:
+    human: IEEE Std C2.2017.Preprint™
+    urn: urn:ieee:ieee:C2:2017:preprint
+  style: v3
+- id: ieee.nesc_preprint.18475
   identifier:
     _type: pubid:ieee:nesc-preprint
     number: '2'
@@ -66,3 +110,25 @@
   - spelling: Preprint Proposals for the 2022 Edition of the National Electrical Safety
       Code (NESC(R))
     style: v3
+- id: ieee.nesc_preprint.18476
+  identifier:
+    _type: pubid:ieee:nesc-preprint
+    number: '2'
+    year: '2022'
+    trademark: true
+    prefix: C
+  representations:
+    human: IEEE Std C2.2022.Preprint™
+    urn: urn:ieee:ieee:C2:2022:preprint
+  style: v3
+- id: ieee.nesc_preprint.18477
+  identifier:
+    _type: pubid:ieee:nesc-preprint
+    number: '2'
+    year: '2028'
+    trademark: true
+    prefix: C
+  representations:
+    human: IEEE Std C2.2028.Preprint™
+    urn: urn:ieee:ieee:C2:2028:preprint
+  style: v3

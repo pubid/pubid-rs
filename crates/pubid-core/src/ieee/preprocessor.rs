@@ -1087,8 +1087,10 @@ pub fn preprocess_ieee(input: &str) -> String {
     cleaned = normalize_joint_stage_spellings(cleaned);
     cleaned = replace_all(cleaned, &IEC_IEEE_SEMI, "$1; $2");
     cleaned = replace_first(cleaned, &IEC_EDITION_HEAD, "$1$2");
-    cleaned = replace_literal(cleaned, "\u{2122}", "");
-    cleaned = replace_literal(cleaned, "\u{00AE}", "");
+    // The IEEE trademark mark (™ / ®) is round-trippable: the grammar
+    // captures it after the number (and at the trailing positions) and the
+    // builder stores `trademark: true`; the renderer prints the symbol the
+    // fixed list gives the number. Do not strip it here.
     cleaned = replace_all(cleaned, &NINETEEN_SIXTY_NINE, "1969");
     cleaned = replace_all(cleaned, &YEAR_COMMA_THREE, "$1, $2");
     cleaned = replace_literal(cleaned, "/lNT", "/INT");

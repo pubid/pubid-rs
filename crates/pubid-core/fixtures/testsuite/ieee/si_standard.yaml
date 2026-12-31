@@ -1,5 +1,5 @@
 ---
-- id: ieee.si_standard.9364
+- id: ieee.si_standard.21634
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -20,7 +20,7 @@
   non_normalized_aliases:
   - spelling: IEEE PSI 10/D2, October 2010
     style: v3
-- id: ieee.si_standard.9365
+- id: ieee.si_standard.21635
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -38,7 +38,7 @@
     human: IEEE/ASTM PSI 10/D2, October 2015
     urn: urn:ieee:ieee-astm:si:10:2015:draft./D2:October
   style: v3
-- id: ieee.si_standard.9366
+- id: ieee.si_standard.21636
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -56,7 +56,7 @@
     human: IEEE/ASTM PSI 10/D3, October 2010
     urn: urn:ieee:ieee-astm:si:10:2010:draft./D3:October
   style: v3
-- id: ieee.si_standard.9367
+- id: ieee.si_standard.21637
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -74,7 +74,102 @@
     human: IEEE/ASTM PSI 10/D3, October 2015
     urn: urn:ieee:ieee-astm:si:10:2015:draft./D3:October
   style: v3
-- id: ieee.si_standard.9368
+- id: ieee.si_standard.21638
+  identifier:
+    _type: pubid:ieee:si-standard
+    number: '10'
+    typed_stage:
+      abbr:
+      - PSI
+      stage_code: draft
+      type_code: SI
+    copublisher:
+    - ASTM
+    year: '2010'
+    draft: D1
+    month: '05'
+    trademark: true
+  representations:
+    human: IEEE/ASTM PSI 10™/D1, 05 2010
+    urn: urn:ieee:ieee-astm:si:10:2010:draft./D1:05
+  style: v3
+- id: ieee.si_standard.21639
+  identifier:
+    _type: pubid:ieee:si-standard
+    number: '10'
+    typed_stage:
+      abbr:
+      - PSI
+      stage_code: draft
+      type_code: SI
+    copublisher:
+    - ASTM
+    year: '2010'
+    draft: D2
+    month: October
+    trademark: true
+  representations:
+    human: IEEE/ASTM PSI 10™/D2, October 2010
+    urn: urn:ieee:ieee-astm:si:10:2010:draft./D2:October
+  style: v3
+- id: ieee.si_standard.21640
+  identifier:
+    _type: pubid:ieee:si-standard
+    number: '10'
+    typed_stage:
+      abbr:
+      - PSI
+      stage_code: draft
+      type_code: SI
+    copublisher:
+    - ASTM
+    year: '2015'
+    draft: D2
+    month: October
+    trademark: true
+  representations:
+    human: IEEE/ASTM PSI 10™/D2, October 2015
+    urn: urn:ieee:ieee-astm:si:10:2015:draft./D2:October
+  style: v3
+- id: ieee.si_standard.21641
+  identifier:
+    _type: pubid:ieee:si-standard
+    number: '10'
+    typed_stage:
+      abbr:
+      - PSI
+      stage_code: draft
+      type_code: SI
+    copublisher:
+    - ASTM
+    year: '2010'
+    draft: D3
+    month: October
+    trademark: true
+  representations:
+    human: IEEE/ASTM PSI 10™/D3, October 2010
+    urn: urn:ieee:ieee-astm:si:10:2010:draft./D3:October
+  style: v3
+- id: ieee.si_standard.21642
+  identifier:
+    _type: pubid:ieee:si-standard
+    number: '10'
+    typed_stage:
+      abbr:
+      - PSI
+      stage_code: draft
+      type_code: SI
+    copublisher:
+    - ASTM
+    year: '2015'
+    draft: D3
+    month: October
+    trademark: true
+  representations:
+    human: IEEE/ASTM PSI 10™/D3, October 2015
+    urn: urn:ieee:ieee-astm:si:10:2015:draft./D3:October
+  style: v3
+- id: ieee.si_standard.21643
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -90,7 +185,7 @@
     human: IEEE/ASTM SI 10-1997
     urn: urn:ieee:ieee-astm:si:10:1997
   style: v3
-- id: ieee.si_standard.9369
+- id: ieee.si_standard.21644
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -109,7 +204,7 @@
   non_normalized_aliases:
   - spelling: IEEE/ASTM SI 10-2002 (Revision of IEEE/ASTM SI 10-1997)
     style: v3
-- id: ieee.si_standard.9370
+- id: ieee.si_standard.21645
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -128,7 +223,7 @@
   non_normalized_aliases:
   - spelling: IEEE/ ASTM SI 10-2010 (Revision of IEEE/ASTM SI 10-2002)
     style: v3
-- id: ieee.si_standard.9371
+- id: ieee.si_standard.21646
   identifier:
     _type: pubid:ieee:si-standard
     number: '10'
@@ -147,3 +242,71 @@
   non_normalized_aliases:
   - spelling: IEEE/ASTM SI 10-2016 (Revision of IEEE/ASTM SI 10-2010)
     style: v3
+- id: ieee.si_standard.21647
+  identifier:
+    _type: pubid:ieee:si-standard
+    number: '10'
+    typed_stage:
+      abbr:
+      - SI
+      stage_code: published
+      type_code: SI
+    copublisher:
+    - ASTM
+    year: '1997'
+    trademark: true
+  representations:
+    human: IEEE/ASTM SI 10™-1997
+    urn: urn:ieee:ieee-astm:si:10:1997
+  style: v3
+- id: ieee.si_standard.21648
+  identifier:
+    _type: pubid:ieee:si-standard
+    number: '10'
+    typed_stage:
+      abbr:
+      - SI
+      stage_code: published
+      type_code: SI
+    copublisher:
+    - ASTM
+    year: '2002'
+    trademark: true
+  representations:
+    human: IEEE/ASTM SI 10™-2002
+    urn: urn:ieee:ieee-astm:si:10:2002
+  style: v3
+- id: ieee.si_standard.21649
+  identifier:
+    _type: pubid:ieee:si-standard
+    number: '10'
+    typed_stage:
+      abbr:
+      - SI
+      stage_code: published
+      type_code: SI
+    copublisher:
+    - ASTM
+    year: '2010'
+    trademark: true
+  representations:
+    human: IEEE/ASTM SI 10™-2010
+    urn: urn:ieee:ieee-astm:si:10:2010
+  style: v3
+- id: ieee.si_standard.21650
+  identifier:
+    _type: pubid:ieee:si-standard
+    number: '10'
+    typed_stage:
+      abbr:
+      - SI
+      stage_code: published
+      type_code: SI
+    copublisher:
+    - ASTM
+    year: '2016'
+    trademark: true
+  representations:
+    human: IEEE/ASTM SI 10™-2016
+    urn: urn:ieee:ieee-astm:si:10:2016
+  style: v3

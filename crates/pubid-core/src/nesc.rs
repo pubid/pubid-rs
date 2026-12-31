@@ -81,6 +81,8 @@ pub struct NescIdentifier {
     pub abbr_suffix: bool,
     /// The `(R)` inside that abbreviation suffix.
     pub abbr_suffix_registered: bool,
+    /// The IEEE trademark mark (™ / ®) the input printed.
+    pub trademark: bool,
 }
 
 impl NescIdentifier {
@@ -136,6 +138,7 @@ impl NescIdentifier {
                 || optional_bound_str(&bound, "abbr_registered").is_some(),
             abbr_suffix: optional_bound_str(&bound, "paren_abbr").is_some(),
             abbr_suffix_registered: optional_bound_str(&bound, "paren_registered").is_some(),
+            trademark: optional_bound_str(&bound, "trademark").is_some(),
         })
     }
 
@@ -159,6 +162,7 @@ impl NescIdentifier {
             registered: hash.get("registered") == Some(&Value::Bool(true)),
             abbr_suffix: hash.get("abbr_suffix") == Some(&Value::Bool(true)),
             abbr_suffix_registered: hash.get("abbr_suffix_registered") == Some(&Value::Bool(true)),
+            trademark: hash.get("trademark") == Some(&Value::Bool(true)),
         })
     }
 
@@ -187,6 +191,9 @@ impl NescIdentifier {
             object.insert("variant".into(), variant.clone().into());
         }
         object.insert("prefix".into(), self.prefix.clone().into());
+        if self.trademark {
+            object.insert("trademark".into(), Value::Bool(true));
+        }
         Value::Object(object)
     }
 
@@ -194,16 +201,33 @@ impl NescIdentifier {
     /// the NESC leaves; `registered` marks print only on the faces
     /// that read them).
     pub fn to_human(&self) -> String {
+        let mark = || {
+            if self.trademark {
+                crate::ieee::trademark_symbol_for(
+                    Some(&self.number),
+                    Some(&self.prefix),
+                    Some(&["IEEE".to_string()]),
+                )
+            } else {
+                String::new()
+            }
+        };
         match self.kind {
             NescKind::Standard => {
                 let mut code_part = "C2".to_string();
+                code_part.push_str(&mark());
                 if let Some(year) = &self.year {
                     code_part.push_str(&format!("-{year}"));
                 }
                 format!("{code_part} National Electrical Safety Code")
             }
             NescKind::Edition => {
-                format!("IEEE Std {} {}", self.year_or_empty(), self.name_portion())
+                format!(
+                    "IEEE Std {} {}{}",
+                    self.year_or_empty(),
+                    self.name_portion(),
+                    mark()
+                )
             }
             NescKind::Handbook => {
                 let mut abbr = "NESC".to_string();
@@ -214,13 +238,15 @@ impl NescIdentifier {
                 if let Some(edition) = &self.edition {
                     result.push_str(&format!(", {edition}"));
                 }
+                result.push_str(&mark());
                 result
             }
-            NescKind::Redline => format!("{} NESC Redline", self.year_or_empty()),
+            NescKind::Redline => format!("{} NESC Redline{}", self.year_or_empty(), mark()),
             NescKind::Preprint => {
                 format!(
-                    "IEEE Std C2.{}.Preprint",
-                    self.year.as_deref().unwrap_or("")
+                    "IEEE Std C2.{}.Preprint{}",
+                    self.year.as_deref().unwrap_or(""),
+                    mark()
                 )
             }
             NescKind::Draft => {
@@ -228,6 +254,7 @@ impl NescIdentifier {
                 if let (Some(month), Some(year)) = (&self.month, &self.year) {
                     result.push_str(&format!(", {month} {year}"));
                 }
+                result.push_str(&mark());
                 result
             }
         }

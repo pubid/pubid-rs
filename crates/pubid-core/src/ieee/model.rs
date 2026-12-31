@@ -345,6 +345,9 @@ pub struct IeeeIdentifier {
     pub day: Option<String>,
     /// The `- Redline` marker.
     pub redline: bool,
+    /// The IEEE trademark mark (™ / ®) the input printed: round-trippable,
+    /// rendered back by the symbol the fixed list gives the number.
+    pub trademark: bool,
     /// The month arrived glued to the identity year.
     pub month_glued: bool,
     /// The edition month.
@@ -461,6 +464,7 @@ impl IeeeIdentifier {
             month: None,
             day: None,
             redline: false,
+            trademark: false,
             month_glued: false,
             edition_month: None,
             space_before_draft: false,
@@ -744,7 +748,11 @@ impl IeeeIdentifier {
                     parts.push(year.clone());
                 }
                 parts.push(self.nesc_name_portion());
-                parts.join(" ")
+                let mut result = parts.join(" ");
+                if self.trademark {
+                    result.push_str(&nesc_trademark_symbol(self));
+                }
+                result
             }
             NescHandbook => {
                 let abbr = if self.registered { "NESC(R)" } else { "NESC" };
@@ -757,7 +765,11 @@ impl IeeeIdentifier {
                 if let Some(edition) = &self.edition {
                     parts.push(format!(", {edition}"));
                 }
-                parts.join("")
+                let mut result = parts.join("");
+                if self.trademark {
+                    result.push_str(&nesc_trademark_symbol(self));
+                }
+                result
             }
             NescRedline => {
                 let mut parts: Vec<String> = Vec::new();
@@ -765,10 +777,17 @@ impl IeeeIdentifier {
                     parts.push(year.clone());
                 }
                 parts.push("NESC Redline".to_string());
-                parts.join(" ")
+                let mut result = parts.join(" ");
+                if self.trademark {
+                    result.push_str(&nesc_trademark_symbol(self));
+                }
+                result
             }
             NescStandard => {
                 let mut code_part = "C2".to_string();
+                if self.trademark {
+                    code_part.push_str(&nesc_trademark_symbol(self));
+                }
                 if let Some(year) = &self.year {
                     code_part.push('-');
                     code_part.push_str(year);
@@ -790,7 +809,11 @@ impl IeeeIdentifier {
                         parts.push(format!(", {month} {year}"));
                     }
                 }
-                parts.join("")
+                let mut result = parts.join("");
+                if self.trademark {
+                    result.push_str(&nesc_trademark_symbol(self));
+                }
+                result
             }
             NescPreprint => {
                 let mut parts: Vec<String> = vec!["C2".to_string()];
@@ -798,7 +821,11 @@ impl IeeeIdentifier {
                     parts.push(year.clone());
                 }
                 parts.push("Preprint".to_string());
-                format!("IEEE Std {}", parts.join("."))
+                let mut result = format!("IEEE Std {}", parts.join("."));
+                if self.trademark {
+                    result.push_str(&nesc_trademark_symbol(self));
+                }
+                result
             }
             Standard | ProjectDraftIdentifier => render_ieee_base(self),
         }
@@ -827,6 +854,15 @@ impl IeeeIdentifier {
         let iso_stage = self.iso_stage.as_deref();
         let ieee_draft = self.ieee_draft.as_deref();
         let code = self.code_obj();
+        let tm_mark = if self.trademark {
+            trademark_symbol_for(
+                code.as_ref().map(|code| code.number.as_str()),
+                code.as_ref().and_then(|code| code.prefix.as_deref()),
+                Some(publishers),
+            )
+        } else {
+            String::new()
+        };
         if self.lead_party.as_deref() == Some("ISO")
             && !self
                 .joint_draft()
@@ -868,6 +904,9 @@ impl IeeeIdentifier {
                 .unwrap_or_default();
             if code_str.starts_with('P') {
                 code_str = code_str.replace('-', ".");
+            }
+            if !code_str.is_empty() {
+                code_str.push_str(&tm_mark);
             }
             // A STAGE-TRACKED joint draft prints its IEEE ordinal beside the
             // stage word on the ISO face ("IEC/IEEE CDV P60980.344/D1",
@@ -922,6 +961,9 @@ impl IeeeIdentifier {
             .as_ref()
             .map(IeeeCode::canonical_render)
             .unwrap_or_default();
+        if !code_str.is_empty() {
+            code_str.push_str(&tm_mark);
+        }
         let mut designator_carries_year = false;
         if let Some(draft) = self.joint_draft().filter(|d| d.starts_with("D=")) {
             if let Some(year) = &self.year {
@@ -1003,6 +1045,14 @@ impl IeeeIdentifier {
                     code.push_str(separator);
                     code.push_str(self.parts.get(index).map(String::as_str).unwrap_or(""));
                 }
+                if self.trademark {
+                    let mark = trademark_symbol_for(
+                        Some(number),
+                        None,
+                        Some(&["IEC".to_string(), "IEEE".to_string()]),
+                    );
+                    code = iec_ieee_marked_code(&code, &mark);
+                }
                 if let Some(year) = &self.year {
                     code.push_str(self.year_sep.as_deref().unwrap_or("-"));
                     code.push_str(year);
@@ -1036,6 +1086,17 @@ impl IeeeIdentifier {
             .as_ref()
             .map(IeeeCode::canonical_render)
             .unwrap_or_default();
+        if self.trademark {
+            if let Some(code) = &code {
+                let mut publishers = vec![self.publisher.clone()];
+                publishers.extend(self.copublisher.iter().cloned());
+                code_part.push_str(&trademark_symbol_for(
+                    Some(&code.number),
+                    code.prefix.as_deref(),
+                    Some(&publishers),
+                ));
+            }
+        }
         if let Some(draft) = self.draft_object() {
             code_part.push_str(&format!("/D{}", draft.version));
         }
@@ -1052,13 +1113,11 @@ impl IeeeIdentifier {
             }
         }
         if let (Some(month), Some(year)) = (&self.month, &self.year) {
-            static NUMERIC_MONTH: std::sync::LazyLock<regex::Regex> =
-                std::sync::LazyLock::new(|| crate::regex_cache::cached_regex(r"^\d{1,2}$"));
-            if NUMERIC_MONTH.is_match(month) {
-                result.push_str(&format!("-{year}-{month}"));
-            } else {
-                result.push_str(&format!(", {month} {year}"));
-            }
+            // The date always prints ", <month> <year>" — the month is
+            // verbatim (numeric or named), as the reference's
+            // render_si_standard prints it ("IEEE PSI.10/D-1-2010-05" →
+            // "IEEE/ASTM PSI 10/D1, 05 2010").
+            result.push_str(&format!(", {month} {year}"));
         } else if let Some(year) = &self.year {
             result.push('-');
             result.push_str(year);
@@ -1078,6 +1137,15 @@ impl IeeeIdentifier {
             result.push(code.render());
         }
         let mut base = result.join(" ");
+        if self.trademark {
+            base.push_str(&trademark_symbol_for(
+                self.code_obj().as_ref().map(|code| code.number.as_str()),
+                self.code_obj()
+                    .as_ref()
+                    .and_then(|code| code.prefix.as_deref()),
+                Some(std::slice::from_ref(&self.publisher)),
+            ));
+        }
         if let Some(year) = &self.year {
             let month = self.month.as_deref();
             let date_sep = self.date_separator.as_deref();
@@ -1129,7 +1197,17 @@ impl IeeeIdentifier {
         if let Some(code) = self.code_obj() {
             result.push(code.render());
         }
-        result.join(" ")
+        let mut joined = result.join(" ");
+        if self.trademark {
+            joined.push_str(&trademark_symbol_for(
+                self.code_obj().as_ref().map(|code| code.number.as_str()),
+                self.code_obj()
+                    .as_ref()
+                    .and_then(|code| code.prefix.as_deref()),
+                Some(std::slice::from_ref(&self.publisher)),
+            ));
+        }
+        joined
     }
 
     // -----------------------------------------------------------------------
@@ -1415,6 +1493,9 @@ impl IeeeIdentifier {
         if self.redline {
             object.insert("redline".to_string(), true.into());
         }
+        if self.trademark {
+            object.insert("trademark".to_string(), true.into());
+        }
         if self.month_glued {
             object.insert("month_glued".to_string(), true.into());
         }
@@ -1632,6 +1713,7 @@ impl IeeeIdentifier {
         identifier.month = get_text(hash, "month");
         identifier.day = get_text(hash, "day");
         identifier.redline = hash.get("redline").and_then(Value::as_bool) == Some(true);
+        identifier.trademark = hash.get("trademark").and_then(Value::as_bool) == Some(true);
         identifier.month_glued = hash.get("month_glued").and_then(Value::as_bool) == Some(true);
         identifier.edition_month = get_text(hash, "edition_month");
         identifier.space_before_draft =
@@ -1775,6 +1857,123 @@ fn joint_edition_suffix(
     suffix
 }
 
+/// The registered (®) IEEE series: 802, 8802 and 2030.
+const REGISTERED_SERIES: [&str; 3] = ["802", "8802", "2030"];
+/// The ISO/IEC adoption of IEEE 802: ® on its number alone.
+const ISO_ADOPTED_SERIES: &str = "8802";
+
+/// Whether the document number carries the registered mark (®) rather than
+/// ™ (mirror of `Pubid::Ieee.trademark_symbol_for`): the bare number
+/// (leading `P` stripped) is in the fixed list, the code has no letter
+/// series (`prefix` nil/empty/`P`), and — except for 8802 — the printed
+/// publishers include IEEE. `publishers: None` skips the gate.
+pub fn registered_series(
+    number: Option<&str>,
+    prefix: Option<&str>,
+    publishers: Option<&[String]>,
+) -> bool {
+    if let Some(prefix) = prefix {
+        if !prefix.is_empty() && prefix != "P" {
+            return false;
+        }
+    }
+    let bare = number
+        .unwrap_or("")
+        .strip_prefix('P')
+        .unwrap_or(number.unwrap_or(""));
+    if !REGISTERED_SERIES.contains(&bare) {
+        return false;
+    }
+    if bare == ISO_ADOPTED_SERIES {
+        return true;
+    }
+    let Some(publishers) = publishers else {
+        return true;
+    };
+    publishers
+        .iter()
+        .any(|publisher| publisher.split('/').any(|token| token == "IEEE"))
+}
+
+/// The mark the fixed list gives a document number.
+pub fn trademark_symbol_for(
+    number: Option<&str>,
+    prefix: Option<&str>,
+    publishers: Option<&[String]>,
+) -> String {
+    if registered_series(number, prefix, publishers) {
+        "®".to_string()
+    } else {
+        "™".to_string()
+    }
+}
+
+/// The mark spliced at the end of the printed code proper (mirror of
+/// `IecIeeeCopublished#marked_code`): some copublished references carry an
+/// edition, a colon year, a stage word or a `- Redline` tail inside
+/// number/parts rather than in dedicated attributes.
+fn iec_ieee_code_end_index(code: &str) -> usize {
+    let bytes = code.as_bytes();
+    // Skip a leading stage word ("FDIS 60079-30-2", "CD2 P62704-5 ED1"):
+    // `[A-Z]+\d*\s+` followed by `P?\d`.
+    let mut start = 0usize;
+    let mut i = 0usize;
+    while i < bytes.len() && bytes[i].is_ascii_uppercase() {
+        i += 1;
+    }
+    if i > 0 {
+        let mut j = i;
+        while j < bytes.len() && bytes[j].is_ascii_digit() {
+            j += 1;
+        }
+        if j < bytes.len() && bytes[j].is_ascii_whitespace() {
+            let mut k = j;
+            while k < bytes.len() && bytes[k].is_ascii_whitespace() {
+                k += 1;
+            }
+            let mut m = k;
+            if m < bytes.len() && bytes[m] == b'P' {
+                m += 1;
+            }
+            if m < bytes.len() && bytes[m].is_ascii_digit() {
+                start = k;
+            }
+        }
+    }
+    let token_end = code[start..]
+        .find(' ')
+        .map(|offset| start + offset)
+        .unwrap_or(code.len());
+    let section = &code[start..token_end];
+    static CODE_END: std::sync::LazyLock<regex::Regex> = std::sync::LazyLock::new(|| {
+        crate::regex_cache::cached_regex(r":\d{4}|[-.](?:19|20)\d{2}$|\(")
+    });
+    if let Some(found) = CODE_END.find(section) {
+        start + found.start()
+    } else {
+        token_end
+    }
+}
+
+fn iec_ieee_marked_code(code: &str, mark: &str) -> String {
+    if mark.is_empty() {
+        return code.to_string();
+    }
+    let at = iec_ieee_code_end_index(code);
+    format!("{}{}{}", &code[..at], mark, &code[at..])
+}
+
+/// The NESC mark: picked from the identifier's own code (the year-first
+/// forms print no code, and the year is never a document number).
+fn nesc_trademark_symbol(id: &IeeeIdentifier) -> String {
+    let code = id.code_obj();
+    trademark_symbol_for(
+        code.as_ref().map(|code| code.number.as_str()),
+        code.as_ref().and_then(|code| code.prefix.as_deref()),
+        Some(std::slice::from_ref(&id.publisher)),
+    )
+}
+
 /// The shared renderer core (`renderIeeeBase`).
 fn render_ieee_base(id: &IeeeIdentifier) -> String {
     let mut parts: Vec<String> = Vec::new();
@@ -1847,6 +2046,17 @@ fn render_ieee_base(id: &IeeeIdentifier) -> String {
             || (is_project_draft && id.project_marker);
         if project_prints && !result.starts_with('P') {
             result = format!("P{result}");
+        }
+        // Trademark mark — right after the number and its parts, before
+        // the year, the revision, the draft and every other suffix.
+        if id.trademark {
+            let mut publishers = vec![id.publisher.clone()];
+            publishers.extend(id.copublisher.iter().cloned());
+            result.push_str(&trademark_symbol_for(
+                Some(&code.number),
+                code.prefix.as_deref(),
+                Some(&publishers),
+            ));
         }
         // A base year dash-attaches to the code when nothing else carries
         // it: no edition, no identity-month date — and either no draft at

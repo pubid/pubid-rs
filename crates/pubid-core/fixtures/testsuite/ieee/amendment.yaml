@@ -1,5 +1,5 @@
 ---
-- id: ieee.amendment.7758
+- id: ieee.amendment.18252
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -19,7 +19,7 @@
   non_normalized_aliases:
   - spelling: IEEE 8802-1AE:2013/Amd.1-2015
     style: v2
-- id: ieee.amendment.7759
+- id: ieee.amendment.18253
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -39,7 +39,43 @@
   non_normalized_aliases:
   - spelling: IEEE 8802-1AE:2013/Amd.2-2015
     style: v2
-- id: ieee.amendment.7760
+- id: ieee.amendment.18254
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2015'
+    base:
+      _type: pubid:ieee:standard
+      number: '8802'
+      year: '2013'
+      trademark: true
+      parts:
+      - 1AE
+      separator: "-"
+      stage: Std
+  representations:
+    human: IEEE Std 8802-1AE®-2013/Amd 1-2015
+    urn: urn:ieee:ieee:2015
+  style: v3
+- id: ieee.amendment.18255
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '2'
+    year: '2015'
+    base:
+      _type: pubid:ieee:standard
+      number: '8802'
+      year: '2013'
+      trademark: true
+      parts:
+      - 1AE
+      separator: "-"
+      stage: Std
+  representations:
+    human: IEEE Std 8802-1AE®-2013/Amd 2-2015
+    urn: urn:ieee:ieee:2015
+  style: v3
+- id: ieee.amendment.18256
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -58,7 +94,24 @@
   non_normalized_aliases:
   - spelling: IEEE 8802-1X:2013/Amd. 1
     style: v3
-- id: ieee.amendment.7762
+- id: ieee.amendment.18257
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '8802'
+      year: '2013'
+      trademark: true
+      parts:
+      - 1X
+      separator: "-"
+      stage: Std
+  representations:
+    human: IEEE Std 8802-1X®-2013/Amd 1
+    urn: urn:ieee:ieee:2013
+  style: v3
+- id: ieee.amendment.18259
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -74,7 +127,24 @@
     human: IEEE Std 8802-2-1994/Amd 3
     urn: urn:ieee:ieee:1994
   style: v3
-- id: ieee.amendment.7763
+- id: ieee.amendment.18260
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '3'
+    base:
+      _type: pubid:ieee:standard
+      number: '8802'
+      year: '1994'
+      trademark: true
+      parts:
+      - '2'
+      separator: "-"
+      stage: Std
+  representations:
+    human: IEEE Std 8802-2®-1994/Amd 3
+    urn: urn:ieee:ieee:1994
+  style: v3
+- id: ieee.amendment.18261
   identifier:
     _type: pubid:ieee:amendment
     number: '10'
@@ -94,7 +164,85 @@
   non_normalized_aliases:
   - spelling: IEEE 8802-3:2021/Amd 10-2021
     style: v3
-- id: ieee.amendment.9486
+- id: ieee.amendment.18262
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '10'
+    year: '2021'
+    base:
+      _type: pubid:ieee:standard
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parts:
+      - '3'
+      separator: "-"
+      stage: Std
+  representations:
+    human: IEEE Std 8802-3®-2021/Amd 10-2021
+    urn: urn:ieee:ieee:2021
+  style: v3
+- id: ieee.amendment.21773
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2000'
+    base:
+      _type: pubid:ieee:standard
+      number: '14515'
+      publisher: ISO
+      copublisher:
+      - IEC
+      trademark: true
+      parts:
+      - '1'
+      separator: "."
+      stage: Std
+  representations:
+    human: ISO/IEC 14515.1™/Amd 1-2000
+    urn: urn:ieee:iso:2000
+  style: v3
+- id: ieee.amendment.21802
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '4'
+    year: '2005'
+    base:
+      _type: pubid:ieee:standard
+      number: '8802'
+      publisher: ISO
+      copublisher:
+      - IEC
+      trademark: true
+      parts:
+      - '11'
+      separator: "."
+      stage: Std
+  representations:
+    human: ISO/IEC 8802.11®/Amd 4-2005
+    urn: urn:ieee:iso:2005
+  style: v3
+- id: ieee.amendment.21803
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '5'
+    year: '2005'
+    base:
+      _type: pubid:ieee:standard
+      number: '8802'
+      publisher: ISO
+      copublisher:
+      - IEC
+      trademark: true
+      parts:
+      - '11'
+      separator: "."
+      stage: Std
+  representations:
+    human: ISO/IEC 8802.11®/Amd 5-2005
+    urn: urn:ieee:iso:2005
+  style: v3
+- id: ieee.amendment.21979
   identifier:
     _type: pubid:ieee:amendment
     number: '5'
@@ -117,7 +265,28 @@
   non_normalized_aliases:
   - spelling: IS0/IEC/IEEE 8802-11:2012/Amd.5:2015(E) (Adoption of IEEE Std 802.11af-2014)
     style: v2
-- id: ieee.amendment.9488
+- id: ieee.amendment.21980
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '5'
+    year: '2012'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '802'
+      trademark: true
+      parts:
+      - '11'
+      separator: "."
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 802.11®/Amd 5-2012
+    urn: urn:ieee:iso:2012
+  style: v3
+- id: ieee.amendment.21981
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -142,7 +311,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2012/Amd.1:2014(E)
     style: v2
-- id: ieee.amendment.9489
+- id: ieee.amendment.21982
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -167,7 +336,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2012/Amd.2:2014(E)
     style: v2
-- id: ieee.amendment.9490
+- id: ieee.amendment.21983
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -192,7 +361,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2012/Amd.3:2014(E)
     style: v2
-- id: ieee.amendment.9492
+- id: ieee.amendment.21985
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -217,7 +386,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2018/Amd.1:2019(E)
     style: v2
-- id: ieee.amendment.9493
+- id: ieee.amendment.21986
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -242,7 +411,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2018/Amd.2:2019(E)
     style: v2
-- id: ieee.amendment.9494
+- id: ieee.amendment.21987
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -267,7 +436,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2018/Amd.3:2020(E)
     style: v2
-- id: ieee.amendment.9495
+- id: ieee.amendment.21988
   identifier:
     _type: pubid:ieee:amendment
     number: '4'
@@ -292,7 +461,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2018/Amd.4:2020(E)
     style: v2
-- id: ieee.amendment.9496
+- id: ieee.amendment.21989
   identifier:
     _type: pubid:ieee:amendment
     number: '5'
@@ -317,7 +486,260 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-11:2018/Amd.5:2020(E)
     style: v2
-- id: ieee.amendment.9504
+- id: ieee.amendment.21991
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2014'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2012'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '11'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-11®:2012 (E)/Amd 1-2014
+    urn: urn:ieee:iso:2014
+  style: v3
+- id: ieee.amendment.21992
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '2'
+    year: '2014'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2012'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '11'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-11®:2012 (E)/Amd 2-2014
+    urn: urn:ieee:iso:2014
+  style: v3
+- id: ieee.amendment.21993
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '3'
+    year: '2014'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2012'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '11'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-11®:2012 (E)/Amd 3-2014
+    urn: urn:ieee:iso:2014
+  style: v3
+- id: ieee.amendment.21994
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2019'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2018'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '11'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-11®:2018 (E)/Amd 1-2019
+    urn: urn:ieee:iso:2019
+  style: v3
+- id: ieee.amendment.21995
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '2'
+    year: '2019'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2018'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '11'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-11®:2018 (E)/Amd 2-2019
+    urn: urn:ieee:iso:2019
+  style: v3
+- id: ieee.amendment.21996
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '3'
+    year: '2020'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2018'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '11'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-11®:2018 (E)/Amd 3-2020
+    urn: urn:ieee:iso:2020
+  style: v3
+- id: ieee.amendment.21997
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '4'
+    year: '2020'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2018'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '11'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-11®:2018 (E)/Amd 4-2020
+    urn: urn:ieee:iso:2020
+  style: v3
+- id: ieee.amendment.21998
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '5'
+    year: '2020'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2018'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '11'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-11®:2018 (E)/Amd 5-2020
+    urn: urn:ieee:iso:2020
+  style: v3
+- id: ieee.amendment.22009
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2023'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2017'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1AB
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1AB®:2017 (E)/Amd 1-2023
+    urn: urn:ieee:iso:2023
+  style: v3
+- id: ieee.amendment.22010
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '2'
+    year: '2023'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2017'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1AB
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1AB®:2017 (E)/Amd 2-2023
+    urn: urn:ieee:iso:2023
+  style: v3
+- id: ieee.amendment.22013
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2023'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2018'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1AC
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1AC®:2018 (E)/Amd 1-2023
+    urn: urn:ieee:iso:2023
+  style: v3
+- id: ieee.amendment.22016
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -342,7 +764,122 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1AE:2013/Amd.3:2018(E)
     style: v2
-- id: ieee.amendment.9515
+- id: ieee.amendment.22019
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '3'
+    year: '2018'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2013'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1AE
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1AE®:2013 (E)/Amd 3-2018
+    urn: urn:ieee:iso:2018
+  style: v3
+- id: ieee.amendment.22020
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '4'
+    year: '2024'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2020'
+      trademark: true
+      parenthetical_content: en
+      parts:
+      - 1AE
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1AE®:2020 (en)/Amd 4-2024
+    urn: urn:ieee:iso:2024
+  style: v3
+- id: ieee.amendment.22027
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2025'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parenthetical_content: en
+      parts:
+      - 1AS
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1AS®:2021 (en)/Amd 1-2025
+    urn: urn:ieee:iso:2025
+  style: v3
+- id: ieee.amendment.22032
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2023'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2019'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1CB
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1CB®:2019 (E)/Amd 1-2023
+    urn: urn:ieee:iso:2023
+  style: v3
+- id: ieee.amendment.22033
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '2'
+    year: '2023'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2019'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1CB
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1CB®:2019 (E)/Amd 2-2023
+    urn: urn:ieee:iso:2023
+  style: v3
+- id: ieee.amendment.22035
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -367,7 +904,30 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1CM:2019/Amd.1:2021(E)
     style: v2
-- id: ieee.amendment.9517
+- id: ieee.amendment.22036
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2021'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2019'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1CM
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1CM®:2019 (E)/Amd 1-2021
+    urn: urn:ieee:iso:2021
+  style: v3
+- id: ieee.amendment.22039
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -392,7 +952,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2016/Amd.1:2017(E)
     style: v2
-- id: ieee.amendment.9518
+- id: ieee.amendment.22040
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -417,7 +977,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2016/Amd.2:2018(E)
     style: v2
-- id: ieee.amendment.9519
+- id: ieee.amendment.22041
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -442,7 +1002,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2016/Amd.3:2017(E)
     style: v2
-- id: ieee.amendment.9520
+- id: ieee.amendment.22042
   identifier:
     _type: pubid:ieee:amendment
     number: '6'
@@ -467,7 +1027,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2016/Amd.6:2019(E)
     style: v2
-- id: ieee.amendment.9521
+- id: ieee.amendment.22043
   identifier:
     _type: pubid:ieee:amendment
     number: '7'
@@ -492,7 +1052,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2016/Amd.7:2019(E)
     style: v2
-- id: ieee.amendment.9524
+- id: ieee.amendment.22046
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -517,7 +1077,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2020/Amd.3:2021(E)
     style: v2
-- id: ieee.amendment.9525
+- id: ieee.amendment.22047
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -541,7 +1101,282 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-1Q:2020/Amd.2:2021
     style: v2
-- id: ieee.amendment.9531
+- id: ieee.amendment.22048
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2017'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2016'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1Q
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1Q®:2016 (E)/Amd 1-2017
+    urn: urn:ieee:iso:2017
+  style: v3
+- id: ieee.amendment.22049
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '2'
+    year: '2018'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2016'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1Q
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1Q®:2016 (E)/Amd 2-2018
+    urn: urn:ieee:iso:2018
+  style: v3
+- id: ieee.amendment.22050
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '3'
+    year: '2017'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2016'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1Q
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1Q®:2016 (E)/Amd 3-2017
+    urn: urn:ieee:iso:2017
+  style: v3
+- id: ieee.amendment.22051
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '6'
+    year: '2019'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2016'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1Q
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1Q®:2016 (E)/Amd 6-2019
+    urn: urn:ieee:iso:2019
+  style: v3
+- id: ieee.amendment.22052
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '7'
+    year: '2019'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2016'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1Q
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1Q®:2016 (E)/Amd 7-2019
+    urn: urn:ieee:iso:2019
+  style: v3
+- id: ieee.amendment.22054
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '3'
+    year: '2021'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2020'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1Q
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1Q®:2020 (E)/Amd 3-2021
+    urn: urn:ieee:iso:2021
+  style: v3
+- id: ieee.amendment.22055
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '2'
+    year: '2021'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2020'
+      trademark: true
+      parts:
+      - 1Q
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1Q®:2020/Amd 2-2021
+    urn: urn:ieee:iso:2021
+  style: v3
+- id: ieee.amendment.22056
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '35'
+    year: '2024'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2024'
+      trademark: true
+      parenthetical_content: en
+      parts:
+      - 1Q
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1Q®:2024 (en)/Amd 35-2024
+    urn: urn:ieee:iso:2024
+  style: v3
+- id: ieee.amendment.22057
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '36'
+    year: '2025'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2024'
+      trademark: true
+      parenthetical_content: en
+      parts:
+      - 1Q
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1Q®:2024 (en)/Amd 36-2025
+    urn: urn:ieee:iso:2025
+  style: v3
+- id: ieee.amendment.22058
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '37'
+    year: '2025'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2024'
+      trademark: true
+      parenthetical_content: en
+      parts:
+      - 1Q
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1Q®:2024 (en)/Amd 37-2025
+    urn: urn:ieee:iso:2025
+  style: v3
+- id: ieee.amendment.22059
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '38'
+    year: '2025'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2024'
+      trademark: true
+      parenthetical_content: en
+      parts:
+      - 1Q
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1Q®:2024 (en)/Amd 38-2025
+    urn: urn:ieee:iso:2025
+  style: v3
+- id: ieee.amendment.22062
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '2'
+    year: '2020'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2013'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - 1X
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-1X®:2013 (E)/Amd 2-2020
+    urn: urn:ieee:iso:2020
+  style: v3
+- id: ieee.amendment.22067
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -566,7 +1401,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-22:2015/Amd.1:2017(E)
     style: v2
-- id: ieee.amendment.9532
+- id: ieee.amendment.22068
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -591,7 +1426,53 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-22.2:2015/Amd.2:2017(E)
     style: v2
-- id: ieee.amendment.9535
+- id: ieee.amendment.22069
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2017'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2015'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '22'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-22®:2015 (E)/Amd 1-2017
+    urn: urn:ieee:iso:2017
+  style: v3
+- id: ieee.amendment.22070
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '2'
+    year: '2017'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2015'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '22'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-22®:2015 (E)/Amd 2-2017
+    urn: urn:ieee:iso:2017
+  style: v3
+- id: ieee.amendment.22074
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -616,7 +1497,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd 1:2017(E)
     style: v3
-- id: ieee.amendment.9536
+- id: ieee.amendment.22075
   identifier:
     _type: pubid:ieee:amendment
     number: '10'
@@ -641,7 +1522,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.10:2019(E)
     style: v2
-- id: ieee.amendment.9537
+- id: ieee.amendment.22076
   identifier:
     _type: pubid:ieee:amendment
     number: '11'
@@ -666,7 +1547,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.11:2019(E)
     style: v2
-- id: ieee.amendment.9538
+- id: ieee.amendment.22077
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -691,7 +1572,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd 2:2017(E)
     style: v3
-- id: ieee.amendment.9539
+- id: ieee.amendment.22078
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -716,7 +1597,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.3:2017(E)
     style: v2
-- id: ieee.amendment.9540
+- id: ieee.amendment.22079
   identifier:
     _type: pubid:ieee:amendment
     number: '4'
@@ -741,7 +1622,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.4:2017(E)
     style: v2
-- id: ieee.amendment.9541
+- id: ieee.amendment.22080
   identifier:
     _type: pubid:ieee:amendment
     number: '5'
@@ -766,7 +1647,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.5:2017(E)
     style: v2
-- id: ieee.amendment.9542
+- id: ieee.amendment.22081
   identifier:
     _type: pubid:ieee:amendment
     number: '6'
@@ -791,7 +1672,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.6:2018(E)
     style: v2
-- id: ieee.amendment.9543
+- id: ieee.amendment.22082
   identifier:
     _type: pubid:ieee:amendment
     number: '7'
@@ -816,7 +1697,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.7:2017(E)
     style: v2
-- id: ieee.amendment.9544
+- id: ieee.amendment.22083
   identifier:
     _type: pubid:ieee:amendment
     number: '8'
@@ -841,7 +1722,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.8:2018(E)
     style: v2
-- id: ieee.amendment.9545
+- id: ieee.amendment.22084
   identifier:
     _type: pubid:ieee:amendment
     number: '9'
@@ -866,7 +1747,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2017/Amd.9:2018(E)
     style: v2
-- id: ieee.amendment.9548
+- id: ieee.amendment.22087
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -891,7 +1772,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/Amd.1:2021(E)
     style: v2
-- id: ieee.amendment.9549
+- id: ieee.amendment.22088
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -916,7 +1797,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/Amd.2:2021(E)
     style: v2
-- id: ieee.amendment.9550
+- id: ieee.amendment.22089
   identifier:
     _type: pubid:ieee:amendment
     number: '3'
@@ -941,7 +1822,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/Amd.3:2021(E)
     style: v2
-- id: ieee.amendment.9551
+- id: ieee.amendment.22090
   identifier:
     _type: pubid:ieee:amendment
     number: '5'
@@ -966,7 +1847,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/Amd.5:2021(E)
     style: v2
-- id: ieee.amendment.9552
+- id: ieee.amendment.22091
   identifier:
     _type: pubid:ieee:amendment
     number: '6'
@@ -991,7 +1872,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/Amd.6:2021(E)
     style: v2
-- id: ieee.amendment.9553
+- id: ieee.amendment.22092
   identifier:
     _type: pubid:ieee:amendment
     number: '9'
@@ -1016,7 +1897,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-3:2021/Amd.9:2021(E)
     style: v2
-- id: ieee.amendment.9554
+- id: ieee.amendment.22093
   identifier:
     _type: pubid:ieee:amendment
     number: '4'
@@ -1040,7 +1921,7 @@
   non_normalized_aliases:
   - spelling: IEEE/ISO/IEC 8802-3:2021/Amd 4-2021
     style: v3
-- id: ieee.amendment.9555
+- id: ieee.amendment.22094
   identifier:
     _type: pubid:ieee:amendment
     number: '7'
@@ -1064,7 +1945,7 @@
   non_normalized_aliases:
   - spelling: IEEE/ISO/IEC 8802-3:2021/Amd 7-2021
     style: v3
-- id: ieee.amendment.9556
+- id: ieee.amendment.22095
   identifier:
     _type: pubid:ieee:amendment
     number: '8'
@@ -1088,7 +1969,510 @@
   non_normalized_aliases:
   - spelling: IEEE/ISO/IEC 8802-3:2021/Amd 8-2021
     style: v3
-- id: ieee.amendment.9558
+- id: ieee.amendment.22096
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2017'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2017'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2017 (E)/Amd 1-2017
+    urn: urn:ieee:iso:2017
+  style: v3
+- id: ieee.amendment.22097
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '10'
+    year: '2019'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2017'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2017 (E)/Amd 10-2019
+    urn: urn:ieee:iso:2019
+  style: v3
+- id: ieee.amendment.22098
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '11'
+    year: '2019'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2017'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2017 (E)/Amd 11-2019
+    urn: urn:ieee:iso:2019
+  style: v3
+- id: ieee.amendment.22099
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '3'
+    year: '2017'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2017'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2017 (E)/Amd 3-2017
+    urn: urn:ieee:iso:2017
+  style: v3
+- id: ieee.amendment.22100
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '4'
+    year: '2017'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2017'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2017 (E)/Amd 4-2017
+    urn: urn:ieee:iso:2017
+  style: v3
+- id: ieee.amendment.22101
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '5'
+    year: '2017'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2017'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2017 (E)/Amd 5-2017
+    urn: urn:ieee:iso:2017
+  style: v3
+- id: ieee.amendment.22102
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '6'
+    year: '2018'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2017'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2017 (E)/Amd 6-2018
+    urn: urn:ieee:iso:2018
+  style: v3
+- id: ieee.amendment.22103
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '7'
+    year: '2017'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2017'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2017 (E)/Amd 7-2017
+    urn: urn:ieee:iso:2017
+  style: v3
+- id: ieee.amendment.22104
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '8'
+    year: '2018'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2017'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2017 (E)/Amd 8-2018
+    urn: urn:ieee:iso:2018
+  style: v3
+- id: ieee.amendment.22105
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '9'
+    year: '2018'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2017'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2017 (E)/Amd 9-2018
+    urn: urn:ieee:iso:2018
+  style: v3
+- id: ieee.amendment.22107
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2021'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2021 (E)/Amd 1-2021
+    urn: urn:ieee:iso:2021
+  style: v3
+- id: ieee.amendment.22108
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '12'
+    year: '2022'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2021 (E)/Amd 12-2022
+    urn: urn:ieee:iso:2022
+  style: v3
+- id: ieee.amendment.22109
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '13'
+    year: '2022'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2021 (E)/Amd 13-2022
+    urn: urn:ieee:iso:2022
+  style: v3
+- id: ieee.amendment.22110
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '14'
+    year: '2022'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2021 (E)/Amd 14-2022
+    urn: urn:ieee:iso:2022
+  style: v3
+- id: ieee.amendment.22111
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '2'
+    year: '2021'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2021 (E)/Amd 2-2021
+    urn: urn:ieee:iso:2021
+  style: v3
+- id: ieee.amendment.22112
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '3'
+    year: '2021'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2021 (E)/Amd 3-2021
+    urn: urn:ieee:iso:2021
+  style: v3
+- id: ieee.amendment.22113
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '5'
+    year: '2021'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2021 (E)/Amd 5-2021
+    urn: urn:ieee:iso:2021
+  style: v3
+- id: ieee.amendment.22114
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '6'
+    year: '2021'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2021 (E)/Amd 6-2021
+    urn: urn:ieee:iso:2021
+  style: v3
+- id: ieee.amendment.22115
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '9'
+    year: '2021'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2021 (E)/Amd 9-2021
+    urn: urn:ieee:iso:2021
+  style: v3
+- id: ieee.amendment.22116
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '4'
+    year: '2021'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2021/Amd 4-2021
+    urn: urn:ieee:iso:2021
+  style: v3
+- id: ieee.amendment.22117
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '7'
+    year: '2021'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2021/Amd 7-2021
+    urn: urn:ieee:iso:2021
+  style: v3
+- id: ieee.amendment.22118
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '8'
+    year: '2021'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2021'
+      trademark: true
+      parts:
+      - '3'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-3®:2021/Amd 8-2021
+    urn: urn:ieee:iso:2021
+  style: v3
+- id: ieee.amendment.22120
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -1113,7 +2497,7 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-A:2015/Amd.1:2018(E)
     style: v2
-- id: ieee.amendment.9559
+- id: ieee.amendment.22121
   identifier:
     _type: pubid:ieee:amendment
     number: '2'
@@ -1138,7 +2522,139 @@
   non_normalized_aliases:
   - spelling: ISO/IEC/IEEE 8802-A:2015/Amd.2:2019(E)
     style: v2
-- id: ieee.amendment.9691
+- id: ieee.amendment.22123
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2018'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2015'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - A
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-A®:2015 (E)/Amd 1-2018
+    urn: urn:ieee:iso:2018
+  style: v3
+- id: ieee.amendment.22124
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '2'
+    year: '2019'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2015'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - A
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-A®:2015 (E)/Amd 2-2019
+    urn: urn:ieee:iso:2019
+  style: v3
+- id: ieee.amendment.22125
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '3'
+    year: '2025'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      year: '2015'
+      trademark: true
+      parenthetical_content: en
+      parts:
+      - A
+      separator: "-"
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802-A®:2015 (en)/Amd 3-2025
+    urn: urn:ieee:iso:2025
+  style: v3
+- id: ieee.amendment.22129
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '4'
+    year: '2012'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      trademark: true
+      parts:
+      - '11'
+      separator: "."
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802.11®/Amd 4-2012
+    urn: urn:ieee:iso:2012
+  style: v3
+- id: ieee.amendment.22145
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2020'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      trademark: true
+      parts:
+      - 1Q
+      separator: "."
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802.1Q®/Amd 1-2020
+    urn: urn:ieee:iso:2020
+  style: v3
+- id: ieee.amendment.22156
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '2'
+    year: '2017'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '8802'
+      trademark: true
+      parts:
+      - '3'
+      separator: "."
+      publishers:
+      - ISO
+      - IEC
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEC/IEEE 8802.3®/Amd 2-2017
+    urn: urn:ieee:iso:2017
+  style: v3
+- id: ieee.amendment.22504
   identifier:
     _type: pubid:ieee:amendment
     number: '1'
@@ -1162,3 +2678,45 @@
   non_normalized_aliases:
   - spelling: ISO/IEEE 11073-10101:2004/Amd 1:2017(E)
     style: v3
+- id: ieee.amendment.22507
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2017'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '11073'
+      year: '2004'
+      trademark: true
+      parenthetical_content: E
+      parts:
+      - '10101'
+      separator: "-"
+      publishers:
+      - ISO
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEEE 11073-10101™:2004 (E)/Amd 1-2017
+    urn: urn:ieee:iso:2017
+  style: v3
+- id: ieee.amendment.22560
+  identifier:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2010'
+    base:
+      _type: pubid:ieee:joint-development
+      number: '11073'
+      trademark: true
+      parts:
+      - '20601'
+      separator: "."
+      publishers:
+      - ISO
+      - IEEE
+      lead_party: ISO
+  representations:
+    human: ISO/IEEE 11073.20601™/Amd 1-2010
+    urn: urn:ieee:iso:2010
+  style: v3

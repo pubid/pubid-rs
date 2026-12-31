@@ -53,7 +53,9 @@ use serde_json::Value;
 use builder::{artifact_to_tree, as_hash, IeeeBuilder, IeeeFailure, IeeeResult};
 pub use code::IeeeCode;
 pub use draft::IeeeDraft;
-pub use model::{AdoptedIdentifier, IeeeIdentifier, IeeeKind, IeeeRelationship};
+pub use model::{
+    trademark_symbol_for, AdoptedIdentifier, IeeeIdentifier, IeeeKind, IeeeRelationship,
+};
 pub use preprocessor::{pre_parse, preprocess_ieee, Dispatch, PreParseResult};
 pub use stages::{locate_stage, IeeeTypedStage, TYPED_STAGES};
 use update_codes::apply_update_codes;
