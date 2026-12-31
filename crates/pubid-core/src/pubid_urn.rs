@@ -23,7 +23,10 @@ const NULL: &str = "~";
 
 /// True for `urn:pubid:…` (the NID is case-insensitive, RFC 8141).
 pub fn is_pubid_urn(input: &str) -> bool {
-    input.len() >= PREFIX.len() && input[..PREFIX.len()].eq_ignore_ascii_case(PREFIX)
+    input
+        .as_bytes()
+        .get(..PREFIX.len())
+        .is_some_and(|head| head.eq_ignore_ascii_case(PREFIX.as_bytes()))
 }
 
 #[derive(Clone, Copy)]
@@ -1172,5 +1175,10 @@ mod tests {
         assert!(parse_pubid_urn("urn:pubid:iso:").is_err());
         assert!(parse_pubid_urn("urn:pubid:nope:is:1").is_err());
         assert!(parse_pubid_urn("not-a-urn").is_err());
+        // a multibyte character across the prefix width is not a urn (the
+        // prefix check must not slice the string at a non-char boundary)
+        assert!(!is_pubid_urn("123456789–x"));
+        assert!(!is_pubid_urn("urn:pubid"));
+        assert!(is_pubid_urn("URN:PUBID:iso:is:9001"));
     }
 }
