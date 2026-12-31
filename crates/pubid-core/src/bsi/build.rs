@@ -1037,12 +1037,13 @@ fn build_committee_document(data: &Tree) -> Result<BsiIdentifier> {
         identifier.date = Some(normalize_year(&full));
     }
     // pubid#912 Tranche B — the unspaced suffix ("17/30342695DC") and the
-    // prefix form ("DC17/30366495"); the canonical spaced face stays key-free.
-    if text(data, "dc_tail").as_deref() == Some("DC") {
+    // prefix form ("DC17/30366495"); the canonical spaced face carries the
+    // captured " DC" (leading space) and stays key-free.
+    if raw_text(data, "dc_tail").as_deref() == Some("DC") {
         identifier.dc_tail = Some("DC".to_string());
     }
-    if data.contains_key("dc_prefix") {
-        identifier.dc_prefix = text(data, "dc_prefix");
+    if let Some(prefix) = raw_text(data, "dc_prefix") {
+        identifier.dc_prefix = Some(prefix);
     }
     Ok(identifier)
 }
