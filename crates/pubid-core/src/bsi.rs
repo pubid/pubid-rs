@@ -301,6 +301,15 @@ pub const TYPED_STAGES: &[BsiStage] = &[
         name: "Amendment",
         harmonized: &["60.00", "60.60"],
     },
+    // pubid#912 Tranche B — EP resolves to the ElectronicBook class.
+    BsiStage {
+        code: "pubep",
+        stage_code: "published",
+        type_code: "ep",
+        abbr: &["EP"],
+        name: "Electronic Publication",
+        harmonized: &["60.00", "60.60"],
+    },
     BsiStage {
         code: "pubts",
         stage_code: "published",
@@ -524,6 +533,8 @@ pub struct BsiIdentifier {
     pub revision: Option<String>,
     pub revision_sep: Option<String>,
     pub dotted_part: bool,
+    /// pubid#912 Tranche B — the slash sub-part face (`BS 1673-5/5.1:1963`).
+    pub slash_subpart: Option<String>,
     pub reaffirmation_year: Option<String>,
     /// The selected typed stage (`None` = the default `pubbs`).
     pub stage: Option<&'static BsiStage>,
@@ -540,6 +551,8 @@ pub struct BsiIdentifier {
     pub test_id: Option<String>,
     // section
     pub section_format: Option<String>,
+    /// pubid#912 Tranche B — the Chapter suffix (`BS 1133 Section 7 Chapter 7.5:1981`).
+    pub chapter_id: Option<String>,
     // detailed-specification
     pub spec_code: Option<String>,
     // standalone-amendment
@@ -564,6 +577,9 @@ pub struct BsiIdentifier {
     pub relations: EqualityIgnored<Vec<Relation>>,
     // wrappers
     pub base: Option<Box<BsiBase>>,
+    // committee-document (pubid#912 Tranche B spelling facets)
+    pub dc_tail: Option<String>,
+    pub dc_prefix: Option<String>,
     pub format: Option<String>,
     pub topic: Option<String>,
     pub na_supplements: Vec<BsiIdentifier>,
@@ -639,6 +655,7 @@ impl BsiIdentifier {
             revision: None,
             revision_sep: None,
             dotted_part: false,
+            slash_subpart: None,
             reaffirmation_year: None,
             stage: None,
             issue_number: None,
@@ -650,6 +667,7 @@ impl BsiIdentifier {
             test_series: None,
             test_id: None,
             section_format: None,
+            chapter_id: None,
             spec_code: None,
             corrigendum: false,
             parenthesized: false,
@@ -668,6 +686,8 @@ impl BsiIdentifier {
             separators: Vec::new(),
             relations: EqualityIgnored(Vec::new()),
             base: None,
+            dc_tail: None,
+            dc_prefix: None,
             format: None,
             topic: None,
             na_supplements: Vec::new(),
@@ -738,6 +758,19 @@ impl BsiIdentifier {
             Section => {
                 if let Some(format) = &self.section_format {
                     object.insert("section_format".into(), format.clone().into());
+                }
+                if let Some(chapter_id) = &self.chapter_id {
+                    object.insert("chapter_id".into(), chapter_id.clone().into());
+                }
+            }
+            CommitteeDocument => {
+                for (key, value) in [
+                    ("dc_tail", &self.dc_tail),
+                    ("dc_prefix", &self.dc_prefix),
+                ] {
+                    if let Some(value) = value {
+                        object.insert(key.into(), value.clone().into());
+                    }
                 }
             }
             DetailedSpecification => {
@@ -945,6 +978,9 @@ impl BsiIdentifier {
         }
         if self.dotted_part {
             object.insert("dotted_part".into(), Value::Bool(true));
+        }
+        if let Some(slash_subpart) = &self.slash_subpart {
+            object.insert("slash_subpart".into(), slash_subpart.clone().into());
         }
         if let Some(year) = &self.reaffirmation_year {
             object.insert("reaffirmation_year".into(), year.clone().into());

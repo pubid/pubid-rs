@@ -94,6 +94,10 @@ fn render_single_identifier(id: &BsiIdentifier) -> String {
             number_str.push('-');
             number_str.push_str(subpart.trim());
         }
+        // pubid#912 Tranche B — the slash sub-part face (BS 1673-5/5.1:1963).
+        if let Some(slash_subpart) = &id.slash_subpart {
+            number_str.push_str(slash_subpart);
+        }
         if let Some(iteration) = &id.iteration {
             if !iteration.is_empty() {
                 number_str.push('[');
@@ -356,6 +360,10 @@ fn render_section(id: &BsiIdentifier) -> String {
     } else {
         result.push_str(&format!(" Section {section_id}"));
     }
+    // pubid#912 Tranche B — the Chapter suffix (BS 1133 Section 7 Chapter 7.5:1981).
+    if let Some(chapter_id) = &id.chapter_id {
+        result.push_str(&format!(" Chapter {chapter_id}"));
+    }
     if let Some(date) = &id.date {
         result.push(':');
         result.push_str(date);
@@ -415,8 +423,7 @@ fn render_standalone_amendment(id: &BsiIdentifier) -> String {
 
 fn render_committee_document(id: &BsiIdentifier) -> String {
     let number = id.number.clone().unwrap_or_default();
-    match &id.date {
-        None => format!("{number} DC"),
+    let date_part = match &id.date {
         Some(date) => {
             let tail: String = date
                 .chars()
@@ -426,9 +433,24 @@ fn render_committee_document(id: &BsiIdentifier) -> String {
                 .into_iter()
                 .rev()
                 .collect();
-            format!("{tail}/{number} DC")
+            format!("{tail}/")
         }
-    }
+        None => String::new(),
+    };
+    let tail = if id.dc_tail.as_deref() == Some("DC") {
+        "DC".to_string()
+    } else if id.dc_prefix.is_some() {
+        String::new()
+    } else {
+        " DC".to_string()
+    };
+    format!(
+        "{}{}{}{}",
+        id.dc_prefix.clone().unwrap_or_default(),
+        date_part,
+        number,
+        tail
+    )
 }
 
 fn render_supplement_document(id: &BsiIdentifier) -> String {
@@ -953,6 +975,35 @@ fn hash_text(hash: &Value, key: &str) -> Option<String> {
     hash.get(key).and_then(Value::as_str).map(str::to_string)
 }
 
+/// pubid#912 Tranche B — the publisher a BSI wrapper delegates to
+/// (`base&.publisher`, or the first member of a consolidated bundle), read
+/// off the canonical hash so a CP-based supplement keys under
+/// `urn:bsi:cp:…` rather than the wrapper's default `bs`.
+fn delegated_publisher(hash: &Value) -> Option<String> {
+    let object = hash.as_object()?;
+    for key in ["base", "adopted"] {
+        if let Some(next) = object.get(key) {
+            if next.is_object() {
+                if let Some(found) = delegated_publisher(next) {
+                    return Some(found);
+                }
+            }
+        }
+    }
+    if let Some(members) = object.get("identifiers").and_then(Value::as_array) {
+        if let Some(first) = members.first() {
+            if let Some(found) = delegated_publisher(first) {
+                return Some(found);
+            }
+        }
+    }
+    object
+        .get("publisher")
+        .and_then(|publisher| publisher.get("body"))
+        .and_then(Value::as_str)
+        .map(str::to_string)
+}
+
 /// One supplement member's URN chain: `:amd:` (amendment) or `:cor:`
 /// (corrigendum), the ordinal and the year.
 fn supplement_urn_chain(urn: &mut String, supplement: &BsiIdentifier) {
@@ -1001,7 +1052,16 @@ impl BsiIdentifier {
             return standalone_supplement_urn(self);
         }
         let mut parts: Vec<String> = vec!["urn".to_string(), "bsi".to_string()];
-        parts.push(self.publisher_body().to_lowercase());
+        let publisher_body = if matches!(
+            self.kind,
+            SupplementDocument | AddendumDocument | ExpertCommentary | ValueAddedPublication
+        ) {
+            delegated_publisher(&self.to_hash())
+                .unwrap_or_else(|| self.publisher_body().to_string())
+        } else {
+            self.publisher_body().to_string()
+        };
+        parts.push(publisher_body.to_lowercase());
         if let Some(prefix) = &self.prefix {
             parts.push(prefix.to_lowercase());
         }
@@ -1169,6 +1229,7 @@ impl BsiIdentifier {
         identifier.revision = read("revision");
         identifier.revision_sep = read("revision_sep");
         identifier.dotted_part = hash_bool(hash, "dotted_part");
+        identifier.slash_subpart = read("slash_subpart");
         identifier.reaffirmation_year = read("reaffirmation_year");
         identifier.issue_number = read("issue_number");
         identifier.index_format = read("index_format");
@@ -1179,6 +1240,9 @@ impl BsiIdentifier {
         identifier.test_series = read("test_series");
         identifier.test_id = read("test_id");
         identifier.section_format = read("section_format");
+        identifier.chapter_id = read("chapter_id");
+        identifier.dc_tail = read("dc_tail");
+        identifier.dc_prefix = read("dc_prefix");
         identifier.spec_code = hash
             .get("spec_code")
             .and_then(Value::as_object)
