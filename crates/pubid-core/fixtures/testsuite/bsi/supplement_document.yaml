@@ -1,5 +1,5 @@
 ---
-- id: bsi.supplement_document.0011
+- id: bsi.supplement_document.0016
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -13,7 +13,35 @@
     human: BS 1000 Auxiliaries I(e)-1:1980
     urn: urn:bsi:bs:1000
   style: v3
-- id: bsi.supplement_document.0013
+- id: bsi.supplement_document.0017
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '1000'
+    supplement_number: I(e)-2
+    supplement_year: 1988
+    separator: " "
+    supplement_word: Auxiliaries
+  representations:
+    human: BS 1000 Auxiliaries I(e)-2:1988
+    urn: urn:bsi:bs:1000
+  style: v3
+- id: bsi.supplement_document.0018
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '1000'
+    supplement_number: I(e)-3
+    supplement_year: 1993
+    separator: " "
+    supplement_word: Auxiliaries
+  representations:
+    human: BS 1000 Auxiliaries I(e)-3:1993
+    urn: urn:bsi:bs:1000
+  style: v3
+- id: bsi.supplement_document.0020
   identifier:
     _type: pubid:bsi:supplement-document
     iteration: 71+73
@@ -27,7 +55,7 @@
     human: BS 1000:Aux 1e [71+73]:2001
     urn: urn:bsi:bs:1000[71+73]
   style: v3
-- id: bsi.supplement_document.0014
+- id: bsi.supplement_document.0021
   identifier:
     _type: pubid:bsi:supplement-document
     iteration: 41/435
@@ -41,7 +69,7 @@
     human: BS 1000:Auxiliaries 1e [41/435]:1999
     urn: urn:bsi:bs:1000[41/435]
   style: v3
-- id: bsi.supplement_document.0015
+- id: bsi.supplement_document.0022
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -53,7 +81,7 @@
     human: BS 1000:Auxiliaries:1974
     urn: urn:bsi:bs:1000
   style: v3
-- id: bsi.supplement_document.0019
+- id: bsi.supplement_document.0027
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -66,7 +94,7 @@
     human: BS 1000[9]:Supplement No. 1:1972
     urn: urn:bsi:bs:1000
   style: v3
-- id: bsi.supplement_document.0043
+- id: bsi.supplement_document.0053
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -79,7 +107,7 @@
     human: BS 1133 Supplement 1:1943
     urn: urn:bsi:bs:1133
   style: v3
-- id: bsi.supplement_document.0075
+- id: bsi.supplement_document.0091
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -91,7 +119,7 @@
     human: BS 1425:Supplement No. 1:1966
     urn: urn:bsi:bs:1425
   style: v3
-- id: bsi.supplement_document.0135
+- id: bsi.supplement_document.0156
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -104,7 +132,7 @@
     human: BS 2011-3A & B:Supplement No. 1:1980
     urn: urn:bsi:bs:2011:-3A & B
   style: v3
-- id: bsi.supplement_document.0164
+- id: bsi.supplement_document.0173
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -116,7 +144,7 @@
     human: BS 2558:Supplement No. 1:1968
     urn: urn:bsi:bs:2558
   style: v3
-- id: bsi.supplement_document.0173
+- id: bsi.supplement_document.0182
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -129,7 +157,7 @@
     human: BS 2782 Introduction:1975
     urn: urn:bsi:bs:2782
   style: v3
-- id: bsi.supplement_document.0288
+- id: bsi.supplement_document.0297
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -141,7 +169,7 @@
     human: BS 3363:Supplement No. 1:1981
     urn: urn:bsi:bs:3363
   style: v3
-- id: bsi.supplement_document.0289
+- id: bsi.supplement_document.0298
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -153,7 +181,19 @@
     human: BS 3363:Supplement No. 2:1981
     urn: urn:bsi:bs:3363
   style: v3
-- id: bsi.supplement_document.0311
+- id: bsi.supplement_document.0317
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3483'
+    supplement_year: 1974
+    supplement_word: Introduction
+  representations:
+    human: BS 3483:Introduction:1974
+    urn: urn:bsi:bs:3483
+  style: v3
+- id: bsi.supplement_document.0322
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -165,7 +205,7 @@
     human: BS 3555:Supplement No. 1:1968
     urn: urn:bsi:bs:3555
   style: v3
-- id: bsi.supplement_document.0329
+- id: bsi.supplement_document.0340
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -178,7 +218,7 @@
     human: BS 3900 Introduction:1969
     urn: urn:bsi:bs:3900
   style: v3
-- id: bsi.supplement_document.0342
+- id: bsi.supplement_document.0353
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -190,7 +230,7 @@
     human: BS 3900:Introduction:1969
     urn: urn:bsi:bs:3900
   style: v3
-- id: bsi.supplement_document.0351
+- id: bsi.supplement_document.0362
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -202,7 +242,19 @@
     human: BS 3939:Guiding principles:1970
     urn: urn:bsi:bs:3939
   style: v3
-- id: bsi.supplement_document.0437
+- id: bsi.supplement_document.0363
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3939'
+    supplement_year: 1966
+    supplement_word: Introduction
+  representations:
+    human: BS 3939:Introduction:1966
+    urn: urn:bsi:bs:3939
+  style: v3
+- id: bsi.supplement_document.0453
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -214,7 +266,7 @@
     human: BS 4285:Supplement No. 1:1970
     urn: urn:bsi:bs:4285
   style: v3
-- id: bsi.supplement_document.0466
+- id: bsi.supplement_document.0483
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -227,7 +279,19 @@
     human: BS 4618 Introduction:1970
     urn: urn:bsi:bs:4618
   style: v3
-- id: bsi.supplement_document.0468
+- id: bsi.supplement_document.0484
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '4618'
+    supplement_year: 1970
+    supplement_word: Introduction
+  representations:
+    human: BS 4618:Introduction:1970
+    urn: urn:bsi:bs:4618
+  style: v3
+- id: bsi.supplement_document.0486
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -239,7 +303,7 @@
     human: BS 4657:Test Chart 2
     urn: urn:bsi:bs:4657
   style: v3
-- id: bsi.supplement_document.0475
+- id: bsi.supplement_document.0496
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -251,7 +315,7 @@
     human: BS 4958:Supplement No. 1:1976
     urn: urn:bsi:bs:4958
   style: v3
-- id: bsi.supplement_document.0477
+- id: bsi.supplement_document.0498
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -263,7 +327,7 @@
     human: BS 499-1:Supplement:1992
     urn: urn:bsi:bs:499:-1
   style: v3
-- id: bsi.supplement_document.0497
+- id: bsi.supplement_document.0518
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -277,7 +341,61 @@
     human: BS 5012 Division XVII:1923
     urn: urn:bsi:bs:5012
   style: v3
-- id: bsi.supplement_document.0544
+- id: bsi.supplement_document.0519
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '5012'
+    supplement_number: VI VII and VIII
+    supplement_year: 1927
+    separator: " "
+    supplement_word: Divisions
+  representations:
+    human: BS 5012 Divisions VI VII and VIII:1927
+    urn: urn:bsi:bs:5012
+  style: v3
+- id: bsi.supplement_document.0520
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '5012'
+    supplement_number: XIX to XXIII
+    supplement_year: 1924
+    separator: " "
+    supplement_word: Divisions
+  representations:
+    human: BS 5012 Divisions XIX to XXIII:1924
+    urn: urn:bsi:bs:5012
+  style: v3
+- id: bsi.supplement_document.0521
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '5012'
+    supplement_number: I-V IX-XVI and XVIII
+    supplement_year: 1922
+    separator: " "
+    supplement_word: Divs
+  representations:
+    human: BS 5012 Divs I-V IX-XVI and XVIII:1922
+    urn: urn:bsi:bs:5012
+  style: v3
+- id: bsi.supplement_document.0540
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '5131'
+    supplement_year: 1975
+    supplement_word: Introduction
+  representations:
+    human: BS 5131:Introduction:1975
+    urn: urn:bsi:bs:5131
+  style: v3
+- id: bsi.supplement_document.0566
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -289,7 +407,7 @@
     human: BS 5350:General Introduction:1976
     urn: urn:bsi:bs:5350
   style: v3
-- id: bsi.supplement_document.0547
+- id: bsi.supplement_document.0569
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -302,7 +420,7 @@
     human: BS 5415-2.2:Supplement No. 1:1986
     urn: urn:bsi:bs:5415:-2.2
   style: v3
-- id: bsi.supplement_document.0550
+- id: bsi.supplement_document.0572
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -314,7 +432,7 @@
     human: BS 546:Supplement No. 1:1960
     urn: urn:bsi:bs:546
   style: v3
-- id: bsi.supplement_document.0582
+- id: bsi.supplement_document.0604
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -327,7 +445,7 @@
     human: BS 5728-2:Supplement No. 1:1984
     urn: urn:bsi:bs:5728:-2
   style: v3
-- id: bsi.supplement_document.0707
+- id: bsi.supplement_document.0741
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -340,7 +458,7 @@
     human: BS AU 143c:Extract:1984
     urn: urn:bsi:bs:143c
   style: v3
-- id: bsi.supplement_document.0784
+- id: bsi.supplement_document.0829
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -353,7 +471,7 @@
     human: BS CECC 50000:Supplement No. 1:1983
     urn: urn:bsi:bs:50000
   style: v3
-- id: bsi.supplement_document.0811
+- id: bsi.supplement_document.0856
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -365,7 +483,7 @@
     human: BS E9111:Supplement No. 1:1976
     urn: urn:bsi:bs:E9111
   style: v3
-- id: bsi.supplement_document.1134
+- id: bsi.supplement_document.1192
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -378,7 +496,290 @@
     human: BS M 31:Supplement No. 1:1974
     urn: urn:bsi:bs:31
   style: v3
-- id: bsi.supplement_document.1639
+- id: bsi.supplement_document.1435
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: I-1
+    supplement_year: 1964
+    separator: " "
+    supplement_word: Chapter
+  representations:
+    human: CP 3 Chapter I-1:1964
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1436
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: I-2
+    supplement_year: 1973
+    separator: " "
+    supplement_word: Chapter
+  representations:
+    human: CP 3 Chapter I-2:1973
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1437
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: IV Part 2
+    supplement_year: 1968
+    separator: " "
+    supplement_word: Chapter
+  representations:
+    human: CP 3 Chapter IV Part 2:1968
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1438
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: IV-1
+    supplement_year: 1962
+    separator: " "
+    supplement_word: Chapter
+  representations:
+    human: CP 3 Chapter IV-1:1962
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1439
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: IV-1
+    supplement_year: 1971
+    separator: " "
+    supplement_word: Chapter
+  representations:
+    human: CP 3 Chapter IV-1:1971
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1440
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: IV-3
+    supplement_year: 1968
+    separator: " "
+    supplement_word: Chapter
+  representations:
+    human: CP 3 Chapter IV-3:1968
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1441
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: IV
+    supplement_year: 1948
+    separator: " "
+    supplement_word: Chapter
+  representations:
+    human: CP 3 Chapter IV:1948
+    urn: urn:bsi:cp:3
+  style: v3
+  non_normalized_aliases:
+  - spelling: CP3 Chapter IV:1948
+    style: v3
+- id: bsi.supplement_document.1442
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: V-1
+    supplement_year: 1967
+    separator: " "
+    supplement_word: Chapter
+  representations:
+    human: CP 3 Chapter V-1:1967
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1443
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: V
+    supplement_year: 1944
+    separator: " "
+    supplement_word: Chapter
+  representations:
+    human: CP 3 Chapter V:1944
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1444
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: V
+    supplement_year: 1952
+    separator: " "
+    supplement_word: Chapter
+  representations:
+    human: CP 3 Chapter V:1952
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1488
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: I(B)
+    supplement_year: 1945
+    supplement_word: Chapter
+  representations:
+    human: CP 3:Chapter I(B):1945
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1489
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: II
+    supplement_year: 1970
+    supplement_word: Chapter
+  representations:
+    human: CP 3:Chapter II:1970
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1490
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: III
+    supplement_year: 1972
+    supplement_word: Chapter
+  representations:
+    human: CP 3:Chapter III:1972
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1491
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: IV
+    supplement_year: 1948
+    supplement_word: Chapter
+  representations:
+    human: CP 3:Chapter IV:1948
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1492
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: IX
+    supplement_year: 1950
+    supplement_word: Chapter
+  representations:
+    human: CP 3:Chapter IX:1950
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1493
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: V-2
+    supplement_year: 1972
+    supplement_word: Chapter
+  representations:
+    human: CP 3:Chapter V-2:1972
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1494
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: VIII
+    supplement_year: 1949
+    supplement_word: Chapter
+  representations:
+    human: CP 3:Chapter VIII:1949
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1495
+  identifier:
+    _type: pubid:bsi:supplement-document
+    base:
+      _type: pubid:bsi:british-standard
+      number: '3'
+      publisher:
+        body: CP
+    supplement_number: X
+    supplement_year: 1950
+    supplement_word: Chapter
+  representations:
+    human: CP 3:Chapter X:1950
+    urn: urn:bsi:cp:3
+  style: v3
+- id: bsi.supplement_document.1911
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -392,7 +793,7 @@
     human: Supplement No. 1 (1970) to BS 1831:1969
     urn: urn:bsi:bs:1831:1969
   style: v3
-- id: bsi.supplement_document.1640
+- id: bsi.supplement_document.1912
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -406,7 +807,7 @@
     human: Supplement No. 2 (1970) to BS 1831:1969
     urn: urn:bsi:bs:1831:1969
   style: v3
-- id: bsi.supplement_document.1641
+- id: bsi.supplement_document.1913
   identifier:
     _type: pubid:bsi:supplement-document
     base:

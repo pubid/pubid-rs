@@ -1,17 +1,20 @@
 # Vendored fixture provenance
 
 > **Latest refresh:** the slices are byte-copied from
-> `pubid/pubid-testsuite@5589bb90f8de3086996a52d899a538917e2d2806`,
-> `tests/<flavor>/` (the `testsuite_ref` pin) — the 2026-12-31 ieee
-> trademark round (pubid#994, pubid-grammar#224 at oracle 6eb1ef07,
-> pubid v2.0.112): the IEEE corpus gains the 12,865 marked identifiers
-> attested in relaton-data-ieee (™ / ® round-tripped as the identifier's
-> `trademark` flag; the rendered human prints the symbol the fixed list
-> gives the number), over the d420a709 freeze at pubid v2.0.111. Since
-> the previous pin (d420a709) 21 vendored files changed in the `ieee`
-> slice (the marked cases plus shifted ids across the class fixtures):
-> every other slice here is byte-identical across the refresh,
-> cmp-verified, and no vendored slice is off `testsuite_ref`.
+> `pubid/pubid-testsuite@6f8f704b1a438f39b23b0c960841896e905cf993`,
+> `tests/<flavor>/` (the `testsuite_ref` pin) — the 2026-12-31 BSI
+> Tranche B corpus round (pubid#912, pubid-grammar#225 at oracle
+> 5571f6a9, pubid v2.0.113): the British corpus gains the 271 admitted
+> Tranche B designations (CP, CSM, QMH, QPL, bare OHSAS; the EP edition
+> face; the DC suffix/prefix spellings; the slash sub-part; the Chapter
+> suffix; the detailed-spec and-list), bsi moves to 1,916 pass / 56 fail
+> rows (the old BS-normalizing EP aliases leave british_standard and the
+> new electronic_book.yaml class fixture fills from the EP rows) and
+> bsi_pfs to 1,058 rows. Since the previous pin (5589bb90) 46 vendored
+> files changed across the `bsi` (31, including the new
+> electronic_book.yaml) and `bsi_pfs` (15) slices: every other slice
+> here is byte-identical across the refresh, cmp-verified, and no
+> vendored slice is off `testsuite_ref`.
 
 The flavor directories beside this note hold the byte-copied
 pubid-testsuite corpora (see `/pins.yaml`, `testsuite_ref`). Every

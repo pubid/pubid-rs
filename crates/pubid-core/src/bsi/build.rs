@@ -754,6 +754,10 @@ fn assign_attributes(identifier: &mut BsiIdentifier, data: &Tree) {
     if data.contains_key("dotted_part") {
         identifier.dotted_part = true;
     }
+    // pubid#912 Tranche B — the slash sub-part face (BS 1673-5/5.1:1963).
+    if data.contains_key("slash_subpart") {
+        identifier.slash_subpart = text(data, "slash_subpart");
+    }
     // The space-separated second number (BS CECC 30201 001:1981).
     if data.contains_key("space_sep_part") {
         identifier.space_separated_part = true;
@@ -914,6 +918,8 @@ fn build_section(data: &Tree) -> Result<BsiIdentifier> {
     } else {
         "space".to_string()
     });
+    // pubid#912 Tranche B — the Chapter suffix (BS 1133 Section 7 Chapter 7.5:1981).
+    identifier.chapter_id = suffix.get("chapter_id").and_then(strv);
     if let Some(publisher) = publisher {
         identifier.publisher = Some(publisher);
     }
@@ -1029,6 +1035,15 @@ fn build_committee_document(data: &Tree) -> Result<BsiIdentifier> {
     identifier.number = text(data, "document_number");
     if let Some(full) = full_year {
         identifier.date = Some(normalize_year(&full));
+    }
+    // pubid#912 Tranche B — the unspaced suffix ("17/30342695DC") and the
+    // prefix form ("DC17/30366495"); the canonical spaced face carries the
+    // captured " DC" (leading space) and stays key-free.
+    if raw_text(data, "dc_tail").as_deref() == Some("DC") {
+        identifier.dc_tail = Some("DC".to_string());
+    }
+    if let Some(prefix) = raw_text(data, "dc_prefix") {
+        identifier.dc_prefix = Some(prefix);
     }
     Ok(identifier)
 }

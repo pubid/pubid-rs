@@ -3,7 +3,7 @@
   "notes": [
     "Extracted from pubid/pubid-testsuite (see /pins.yaml, testsuite_ref_relations): the rows that attest the relations wire key (the document-graph round, pubid#806).",
     "Extraction: every identifier subtree node carrying a relations key becomes one entry; the holder materializes through the flavor's from_hash (the canonical human and URN are the chain lookup keys); entries dedup on the equality form of (holder, relations), first attested occurrence wins.",
-    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec, iso, bsi, csa); rows read: 26988; entries emitted: 1661",
+    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec, iso, bsi, csa); rows read: 27260; entries emitted: 1662",
     "Skips (documented, never faked): none"
   ],
   "entries": [
@@ -76470,6 +76470,71 @@
                 "_type": "pubid:cencenelec:european-norm",
                 "number": "13445",
                 "part": "3"
+              }
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "bsi",
+      "holder": {
+        "_type": "pubid:bsi:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:bsi:adopted-european-norm",
+            "base": {
+              "_type": "pubid:cencenelec:european-norm",
+              "number": "13445",
+              "part": "3",
+              "year": "2021"
+            }
+          },
+          {
+            "_type": "pubid:bsi:amendment",
+            "base": {
+              "_type": "pubid:bsi:adopted-european-norm",
+              "base": {
+                "_type": "pubid:cencenelec:european-norm",
+                "number": "13445",
+                "part": "3",
+                "year": "2021"
+              }
+            },
+            "number": "1",
+            "year": "2026"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:bsi:adopted-european-norm",
+                "base": {
+                  "_type": "pubid:cencenelec:european-norm",
+                  "number": "13445",
+                  "part": "3",
+                  "year": "2021"
+                }
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "BS EN 13445-3:2021+A1:2026",
+      "urn": "urn:bsi:bs:13445:-3:2021:amd:1:2026",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:bsi:adopted-european-norm",
+              "base": {
+                "_type": "pubid:cencenelec:european-norm",
+                "number": "13445",
+                "part": "3",
+                "year": "2021"
               }
             }
           ],

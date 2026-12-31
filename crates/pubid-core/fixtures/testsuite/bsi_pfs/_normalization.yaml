@@ -13,6 +13,18 @@
   to: BS EN ISO 7376:2009-08
 - from: BS EN ISP 10611-4:1996
   to: BS EN ISO/IEC ISP 10611-4:1996
+- from: BS ENISO 14951-10:1999
+  to: BS EN ISO 14951-10:1999
+- from: BS ENISO 14951-4:1999
+  to: BS EN ISO 14951-4:1999
+- from: BS ENISO 14951-9:1999
+  to: BS EN ISO 14951-9:1999
+- from: BS ENISO 8373:2012
+  to: BS EN ISO 8373:2012
+- from: BS EN ISO 10993-1:October 2009
+  to: BS EN ISO 10993-1:2009-10
+- from: BS EN ISO 10993-9:May 2009
+  to: BS EN ISO 10993-9:2009-05
 - from: BS ISO IEC 80079-34:2020
   to: BS ISO/IEC 80079-34:2020
 - from: BS ISO IEC IEEE 70098-1:2016
@@ -71,6 +83,18 @@
   to: BS ISO/IEC/IEEE 8802-22:2022
 - from: BS ISO/IEC IEEE 24765:2010
   to: BS ISO/IEC/IEEE 24765:2010
+- from: BS/AAMI 34971:2023
+  to: BS AAMI 34971:2023
+- from: BS IEC 50(806):1996
+  to: BS IEC 50-806:1996
+- from: BS IEC 60050(411):1996
+  to: BS IEC 60050-411:1996
+- from: BS IEC 60050(705):1995
+  to: BS IEC 60050-705:1995
+- from: BS IEC 60050(715):1996
+  to: BS IEC 60050-715:1996
+- from: BS IEC 60050(723):1997
+  to: BS IEC 60050-723:1997
 - from: BS HC 104:1974+A3:2013
   to: BS HC 104:1974
 - from: BS S 134:1965+A2:2015
@@ -135,44 +159,8 @@
   to: BS L 72:1952
 - from: BS S102:1951
   to: BS S 102:1951
-- from: EP 210
-  to: BS 210
-- from: EP 526
-  to: BS 526
-- from: EP 201
-  to: BS 201
-- from: EP 203
-  to: BS 203
-- from: EP 207
-  to: BS 207
-- from: EP 526:2001
-  to: BS 526:2001
-- from: EP 206
-  to: BS 206
-- from: ep 2001
-  to: BS 2001
-- from: EP 220
-  to: BS 220
-- from: EP 230
-  to: BS 230
-- from: EP 511
-  to: BS 511
-- from: EP 203:2000
-  to: BS 203:2000
-- from: EP 201:1998
-  to: BS 201:1998
-- from: EP 200
-  to: BS 200
-- from: EP 202:1997
-  to: BS 202:1997
-- from: EP 203:1997
-  to: BS 203:1997
-- from: EP 202:1996
-  to: BS 202:1996
-- from: EP 202:1995
-  to: BS 202:1995
-- from: EP 201:1995
-  to: BS 201:1995
+- from: BS L73:1952
+  to: BS L 73:1952
 - from: Handbook 17:1963
   to: BS 17:1963
 - from: Handbook 3:1985
@@ -207,6 +195,20 @@
   to: BS 888:1982
 - from: BS 2011:Part 2.1Z/ABDM:1968
   to: BS 2011-2.1Z/ABDM:1968
+- from: Bs 434:1931
+  to: BS 434:1931
+- from: Bs 479:1933
+  to: BS 479:1933
+- from: Bs 479:1939
+  to: BS 479:1939
+- from: Bs 479:1953
+  to: BS 479:1953
+- from: Bs 573:1964
+  to: BS 573:1964
+- from: BS 236 1929
+  to: BS 236:1929
+- from: BS 7998-3:2002 Version 1
+  to: BS 7998-3:2002 v1
 - from: BS 9925:Part 02.01 and Part 02.02:1988
   to: BS 9925:Part 02.01 and 02.02:1988
 - from: PD 5500 Amd 1 (09/15)
@@ -215,6 +217,10 @@
   to: BS 7671 AMD2
 - from: BS A 55 AND 56:1951+A3:2012
   to: BS A 55 and 56:1951+A3:2012
+- from: BS EN 13445‐3:2021+A1:2026
+  to: BS EN 13445-3:2021+A1:2026
+- from: ep 2001
+  to: EP 2001
 - from: BS EN ISO/IEC 80079‑34:2020 ExComm
   to: BS EN ISO/IEC 80079-34:2020 ExComm
 - from: BSI Flex 1903 v2.0 2024-06
@@ -235,14 +241,30 @@
   to: BSI Flex 6228 v1:2022-03
 - from: 'BSI Flex 8670: v1.0 2020-09'
   to: BSI Flex 8670 v1.0:2020-09
+- from: 'BSI Flex 45005: 2.0 2020 07'
+  to: BSI Flex 45005 v2.0:2020-07
+- from: 'BSI Flex 45005: 3.0 2020 08'
+  to: BSI Flex 45005 v3.0:2020-08
+- from: 'BSI Flex 6228: v2.0 2022-04'
+  to: BSI Flex 6228 v2.0:2022-04
 - from: NA+A1:15 to BS EN 1993-1-4:2006+A1:2015
   to: NA+A1:2015 to BS EN 1993-1-4:2006+A1:2015
 - from: NA+A2:14 to BS EN 1992-1-1:2004+A1:2014
   to: NA+A2:2014 to BS EN 1992-1-1:2004+A1:2014
+- from: NA TO BS EN 1990-2:2026
+  to: NA to BS EN 1990-2:2026
+- from: NA TO BS EN 1991-1-1:2025
+  to: NA to BS EN 1991-1-1:2025
+- from: NA TO BS EN 1993-1-1:2022
+  to: NA to BS EN 1993-1-1:2022
+- from: NA TO BS EN 1994-1-2:2026
+  to: NA to BS EN 1994-1-2:2026
 - from: BS ISO 20400 + BS ISO 44001+BS ISO 44002
   to: BS ISO 20400 + BS ISO 44001 + BS ISO 44002
 - from: BS 1133 SUP1:1943
   to: BS 1133 Supplement 1:1943
+- from: CP3 Chapter IV:1948
+  to: CP 3 Chapter IV:1948
 - from: PP 7722:2006 BOOK
   to: BS 7722:2006 BOOK
 - from: BS 1133 SUP1:1943

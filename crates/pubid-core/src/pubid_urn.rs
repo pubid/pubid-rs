@@ -1149,6 +1149,22 @@ mod tests {
             "urn:pubid:etsi:es:300~20175:type-EN:part-1",
             "ETSI EN 300 175-1",
         ),
+        // BSI Tranche B atoms (pubid#912): the slash sub-part, the Section
+        // Chapter suffix, the DC suffix/prefix spellings and the EP edition.
+        (
+            "urn:pubid:bsi:bs:1673:part-5:year-1963:ssub-~2F5.1",
+            "BS 1673-5/5.1:1963",
+        ),
+        (
+            "urn:pubid:bsi:section:1133:year-1981:secid-7:secfmt-space:chapid-7.5",
+            "BS 1133 Section 7 Chapter 7.5:1981",
+        ),
+        ("urn:pubid:bsi:cd:30342695:year-2017:dctail-DC", "17/30342695DC"),
+        ("urn:pubid:bsi:cd:30366495:year-2017:dcprefix-DC", "DC17/30366495"),
+        (
+            "urn:pubid:bsi:eb:200:ed-3.0:typeabbr-EP:typename-Electronic~20Publication:typetypecode-ep:stageabbr-EP:stagename-Electronic~20Publication:stagecode-published:stagehs-60.00,60.60:tsabbr-EP:tsname-Electronic~20Publication:tscode-pubep:tsstagecode-published:tstypecode-ep:tshs-60.00,60.60",
+            "EP 200 Version 3.0",
+        ),
     ];
 
     #[test]

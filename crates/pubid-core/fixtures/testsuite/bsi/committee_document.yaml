@@ -11,13 +11,43 @@
 - id: bsi.committee_document.0002
   identifier:
     _type: pubid:bsi:committee-document
+    number: '30342695'
+    year: '2017'
+    dc_tail: DC
+  representations:
+    human: 17/30342695DC
+    urn: urn:bsi:bs:30342695:2017
+  style: v3
+- id: bsi.committee_document.0003
+  identifier:
+    _type: pubid:bsi:committee-document
     number: '30445138'
     year: '2021'
   representations:
     human: 21/30445138 DC
     urn: urn:bsi:bs:30445138:2021
   style: v3
-- id: bsi.committee_document.0003
+- id: bsi.committee_document.0004
+  identifier:
+    _type: pubid:bsi:committee-document
+    number: '30371739'
+    year: '2022'
+    dc_tail: DC
+  representations:
+    human: 22/30371739DC
+    urn: urn:bsi:bs:30371739:2022
+  style: v3
+- id: bsi.committee_document.0005
+  identifier:
+    _type: pubid:bsi:committee-document
+    number: '30372495'
+    year: '2022'
+    dc_tail: DC
+  representations:
+    human: 22/30372495DC
+    urn: urn:bsi:bs:30372495:2022
+  style: v3
+- id: bsi.committee_document.0006
   identifier:
     _type: pubid:bsi:committee-document
     number: '30451543'
@@ -26,7 +56,27 @@
     human: 22/30451543 DC
     urn: urn:bsi:bs:30451543:2022
   style: v3
-- id: bsi.committee_document.0004
+- id: bsi.committee_document.0007
+  identifier:
+    _type: pubid:bsi:committee-document
+    number: '30382233'
+    year: '2023'
+    dc_tail: DC
+  representations:
+    human: 23/30382233DC
+    urn: urn:bsi:bs:30382233:2023
+  style: v3
+- id: bsi.committee_document.0008
+  identifier:
+    _type: pubid:bsi:committee-document
+    number: '30468254'
+    year: '2023'
+    dc_tail: DC
+  representations:
+    human: 23/30468254DC
+    urn: urn:bsi:bs:30468254:2023
+  style: v3
+- id: bsi.committee_document.0009
   identifier:
     _type: pubid:bsi:committee-document
     number: '30488529'
@@ -35,7 +85,7 @@
     human: 24/30488529 DC
     urn: urn:bsi:bs:30488529:2024
   style: v3
-- id: bsi.committee_document.0005
+- id: bsi.committee_document.0010
   identifier:
     _type: pubid:bsi:committee-document
     number: '30491426'
@@ -44,7 +94,7 @@
     human: 24/30491426 DC
     urn: urn:bsi:bs:30491426:2024
   style: v3
-- id: bsi.committee_document.0006
+- id: bsi.committee_document.0011
   identifier:
     _type: pubid:bsi:committee-document
     number: '30493220'
@@ -52,4 +102,14 @@
   representations:
     human: 24/30493220 DC
     urn: urn:bsi:bs:30493220:2024
+  style: v3
+- id: bsi.committee_document.1515
+  identifier:
+    _type: pubid:bsi:committee-document
+    number: '30366495'
+    year: '2017'
+    dc_prefix: DC
+  representations:
+    human: DC17/30366495
+    urn: urn:bsi:bs:30366495:2017
   style: v3
