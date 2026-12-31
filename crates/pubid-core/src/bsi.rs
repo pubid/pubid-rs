@@ -764,10 +764,7 @@ impl BsiIdentifier {
                 }
             }
             CommitteeDocument => {
-                for (key, value) in [
-                    ("dc_tail", &self.dc_tail),
-                    ("dc_prefix", &self.dc_prefix),
-                ] {
+                for (key, value) in [("dc_tail", &self.dc_tail), ("dc_prefix", &self.dc_prefix)] {
                     if let Some(value) = value {
                         object.insert(key.into(), value.clone().into());
                     }
