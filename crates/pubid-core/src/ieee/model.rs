@@ -1143,7 +1143,7 @@ impl IeeeIdentifier {
                 self.code_obj()
                     .as_ref()
                     .and_then(|code| code.prefix.as_deref()),
-                Some(&[self.publisher.clone()]),
+                Some(std::slice::from_ref(&self.publisher)),
             ));
         }
         if let Some(year) = &self.year {
@@ -1204,7 +1204,7 @@ impl IeeeIdentifier {
                 self.code_obj()
                     .as_ref()
                     .and_then(|code| code.prefix.as_deref()),
-                Some(&[self.publisher.clone()]),
+                Some(std::slice::from_ref(&self.publisher)),
             ));
         }
         joined
@@ -1970,7 +1970,7 @@ fn nesc_trademark_symbol(id: &IeeeIdentifier) -> String {
     trademark_symbol_for(
         code.as_ref().map(|code| code.number.as_str()),
         code.as_ref().and_then(|code| code.prefix.as_deref()),
-        Some(&[id.publisher.clone()]),
+        Some(std::slice::from_ref(&id.publisher)),
     )
 }
 

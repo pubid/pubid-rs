@@ -163,7 +163,7 @@ impl IreIdentifier {
             rendered.push_str(&crate::ieee::trademark_symbol_for(
                 Some(&self.number),
                 self.prefix.as_deref(),
-                Some(&[self.publisher.clone()]),
+                Some(std::slice::from_ref(&self.publisher)),
             ));
         }
         rendered
