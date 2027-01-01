@@ -129,14 +129,31 @@ pub struct AamiIdentifier {
     pub historical: EqualityIgnored<Option<String>>,
 }
 
+/// The AAMI deposit's residual title spellings (relaton-data-aami#1,
+/// pubid#1017): the performance-specification mark printed with a space before
+/// it and a corrigendum printed in words before its base designation, where
+/// the grammar reads the mark unspaced and the corrigendum as a tail.
+fn preprocess_aami(input: &str) -> String {
+    use std::sync::LazyLock;
+    static PS_SPACE: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\s+\(PS\)"));
+    let string = PS_SPACE.replace_all(input, "(PS)").into_owned();
+    static CORRIGENDUM_PREFIX: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\ACorrigendum (\d+) to (.+)\z"));
+    CORRIGENDUM_PREFIX
+        .replace(&string, "${2} Corrigendum ${1}")
+        .into_owned()
+}
+
 impl AamiIdentifier {
     /// The artifact entry the grammar exposes.
     pub const ENTRY: &'static str = "identifier";
 
     /// Parse an input through the vendored artifact.
     pub fn parse(input: &str) -> Result<Self> {
+        let normalized = preprocess_aami(input);
         let artifact = aami_artifact()?;
-        let bound = artifact.parse_and_bind(Self::ENTRY, input)?;
+        let bound = artifact.parse_and_bind(Self::ENTRY, &normalized)?;
         let read = |key: &'static str| optional_at(&bound, key).map(str::to_string);
         let bodies = |key: &'static str, capture: &'static str| {
             bound
@@ -446,6 +463,65 @@ mod tests {
         assert_eq!(
             id.to_urn(),
             "urn:aami:60601-1-8:2006:copub.iec:amd.A1,A2:amdyear.2013,2021:standard"
+        );
+    }
+
+    #[test]
+    fn the_deposit_title_spellings_fold_and_keep_identity() {
+        for (printed, canonical) in [
+            ("AAMI HIT1000-3 (PS):2019", "AAMI HIT1000-3(PS):2019"),
+            ("AAMI HIT1000-4 (PS):2020", "AAMI HIT1000-4(PS):2020"),
+            (
+                "Corrigendum 1 to ANSI/AAMI EQ110:2024",
+                "ANSI/AAMI EQ110:2024 Corrigendum 1",
+            ),
+        ] {
+            assert_eq!(super::preprocess_aami(printed), canonical, "{printed}");
+            let id =
+                AamiIdentifier::parse(printed).unwrap_or_else(|err| panic!("{printed}: {err}"));
+            assert_eq!(id.to_human(), canonical, "{printed}");
+            assert_eq!(
+                id.to_hash(),
+                AamiIdentifier::parse(canonical).expect(canonical).to_hash(),
+                "{printed}"
+            );
+            let reparsed = AamiIdentifier::parse(&id.to_human()).expect("re-parse");
+            assert_eq!(reparsed.to_hash(), id.to_hash(), "{printed}");
+            let from_hash = AamiIdentifier::from_hash(&id.to_hash()).expect("from_hash");
+            assert_eq!(from_hash.to_hash(), id.to_hash(), "{printed}");
+            assert!(!id.to_urn().is_empty(), "{printed}");
+        }
+        for canonical in [
+            "AAMI HIT1000-4(PS):2020",
+            "ANSI/AAMI EQ110:2024 Corrigendum 1",
+            "AAMI TIR30:2011 (2016)",
+        ] {
+            assert_eq!(super::preprocess_aami(canonical), canonical, "{canonical}");
+        }
+        let id = AamiIdentifier::parse("Corrigendum 1 to ANSI/AAMI EQ110:2024").expect("parse");
+        assert_eq!(id.series.as_deref(), Some("EQ"));
+        assert_eq!(id.number, "110");
+        assert_eq!(id.year.as_deref(), Some("2024"));
+        assert_eq!(id.corrigendum.as_deref(), Some("Corrigendum 1"));
+    }
+
+    #[test]
+    fn the_and_amendment_chain_parses_and_equals_the_other_separators() {
+        let id = AamiIdentifier::parse("ANSI/AAMI/IEC 62304:2006 and A1:2016").expect("parse");
+        assert_eq!(id.to_human(), "ANSI/AAMI/IEC 62304:2006 and A1:2016");
+        assert_eq!(id.year.as_deref(), Some("2006"));
+        let amendment = &id.amendments[0];
+        assert_eq!(amendment.separator.0.as_deref(), Some(" and "));
+        assert_eq!(amendment.kind.as_deref(), Some("A"));
+        assert_eq!(amendment.number.as_deref(), Some("1"));
+        assert_eq!(amendment.year.as_deref(), Some("2016"));
+        assert_eq!(
+            id,
+            AamiIdentifier::parse("ANSI/AAMI/IEC 62304:2006 & A1:2016").expect("amp")
+        );
+        assert_eq!(
+            id,
+            AamiIdentifier::parse("ANSI/AAMI/IEC 62304:2006/A1:2016").expect("slash")
         );
     }
 }

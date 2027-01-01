@@ -314,6 +314,11 @@ pub struct AstmIdentifier {
 ///   practice, printed with both publisher marks glued)
 /// - `ASTM D7365 - 09A(2015` -> `ASTM D7365 - 09A(2015)` (an unbalanced
 ///   reapproval parenthesis in the catalogue's own string)
+///
+/// Plus the DOI-slug spellings of relaton-data-astm (relaton-data-astm#1,
+/// pubid#1017): the ASTM Crossref deposit encodes the designation in its DOI
+/// suffix, and the crawler read that suffix back verbatim. Each folds onto
+/// the printed form the grammar reads.
 fn preprocess_astm(input: &str) -> String {
     use std::sync::LazyLock;
     const AIIM_BP: &str = "ASTM AIIMASTM - BP-01-08";
@@ -322,7 +327,83 @@ fn preprocess_astm(input: &str) -> String {
     }
     static UNBALANCED_REAPPROVAL: LazyLock<regex::Regex> =
         LazyLock::new(|| crate::regex_cache::cached_regex(r"\A(ASTM .+\(\d{4})\z"));
-    UNBALANCED_REAPPROVAL.replace(input, "${1})").into_owned()
+    let mut str = UNBALANCED_REAPPROVAL.replace(input, "${1})").into_owned();
+    static DOI_PREFIX: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(?i)\AASTM (?:10\.1520/)+"));
+    str = DOI_PREFIX.replace(&str, "ASTM ").into_owned();
+    static ISO_ASTM_GLUED: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(?i)\AASTM ISOASTM(\d+)"));
+    str = ISO_ASTM_GLUED
+        .replace(&str, "ASTM ISO/ASTM ${1}")
+        .into_owned();
+    static ANSI_ASTM_ISO_GLUED: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(?i)\AASTM ANSIASTMISO(\d+)"));
+    str = ANSI_ASTM_ISO_GLUED
+        .replace(&str, "ASTM ANSI/ASTM/ISO ${1}")
+        .into_owned();
+    static NACE_ASTM_GLUED: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(?i)\AASTM NACEASTM([A-Z]\d+)"));
+    str = NACE_ASTM_GLUED
+        .replace(&str, "ASTM NACE/ASTM ${1}")
+        .into_owned();
+    static IEC_ASTM_PART_GLUED: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(?i)\AASTM IEC/ASTM(\d+)\.(\d+)"));
+    str = IEC_ASTM_PART_GLUED
+        .replace(&str, "ASTM IEC/ASTM ${1}-${2}")
+        .into_owned();
+    static DUAL_UNIT_GLUED: LazyLock<regex::Regex> = LazyLock::new(|| {
+        crate::regex_cache::cached_regex(r"\AASTM ([A-G])(\d{3,4})([A-G])(\d{3,4})M(-\d{2}.*)\z")
+    });
+    if let Some(caps) = DUAL_UNIT_GLUED.captures(&str) {
+        let letter = caps.get(1).map(|m| m.as_str()).unwrap_or_default();
+        let number = caps.get(2).map(|m| m.as_str()).unwrap_or_default();
+        if caps.get(3).map(|m| m.as_str()) == Some(letter)
+            && caps.get(4).map(|m| m.as_str()) == Some(number)
+        {
+            let suffix = caps.get(5).map(|m| m.as_str()).unwrap_or_default();
+            str = format!("ASTM {letter}{number}/{letter}{number}M{suffix}");
+        }
+    }
+    static DUAL_UNIT_MISSING_M: LazyLock<regex::Regex> = LazyLock::new(|| {
+        crate::regex_cache::cached_regex(r"\AASTM ([A-G])(\d{3,4})/([A-G])(\d{3,4})(-\d{2}.*)?\z")
+    });
+    if let Some(caps) = DUAL_UNIT_MISSING_M.captures(&str) {
+        let letter = caps.get(1).map(|m| m.as_str()).unwrap_or_default();
+        let number = caps.get(2).map(|m| m.as_str()).unwrap_or_default();
+        if caps.get(3).map(|m| m.as_str()) == Some(letter)
+            && caps.get(4).map(|m| m.as_str()) == Some(number)
+        {
+            let suffix = caps.get(5).map(|m| m.as_str()).unwrap_or_default();
+            str = format!("ASTM {letter}{number}/{letter}{number}M{suffix}");
+        }
+    }
+    static BARE_REAPPROVAL: LazyLock<regex::Regex> = LazyLock::new(|| {
+        crate::regex_cache::cached_regex(r"\AASTM ([A-G]\d{4}-\d{2})([A-E])(\d{2})E(\d+)\z")
+    });
+    if let Some(caps) = BARE_REAPPROVAL.captures(&str) {
+        let base = caps.get(1).map(|m| m.as_str()).unwrap_or_default();
+        let letter = caps.get(2).map(|m| m.as_str()).unwrap_or_default();
+        let two = caps.get(3).map(|m| m.as_str()).unwrap_or_default();
+        let edition = caps.get(4).map(|m| m.as_str()).unwrap_or_default();
+        str = format!("ASTM {base}{letter}({})E{edition}", expand_year(two));
+    }
+    static REAPPROVAL_SUB_YEAR: LazyLock<regex::Regex> = LazyLock::new(|| {
+        crate::regex_cache::cached_regex(r"\AASTM ([A-G]\d{4}-\d{2})R(\d{2})([A-Za-z])\z")
+    });
+    if let Some(caps) = REAPPROVAL_SUB_YEAR.captures(&str) {
+        let base = caps.get(1).map(|m| m.as_str()).unwrap_or_default();
+        let two = caps.get(2).map(|m| m.as_str()).unwrap_or_default();
+        let letter = caps.get(3).map(|m| m.as_str()).unwrap_or_default();
+        str = format!("ASTM {base}({}{letter})", expand_year(two));
+    }
+    str
+}
+
+/// A two-digit ASTM year: the 1900s from 51 (ASTM's 1951 floor) and the
+/// 2000s below it.
+fn expand_year(two: &str) -> String {
+    let n: u32 = two.parse().unwrap_or(0);
+    ((if n >= 51 { 1900 } else { 2000 }) + n).to_string()
 }
 
 impl AstmIdentifier {
@@ -1570,6 +1651,108 @@ mod tests {
             assert_eq!(id.to_human(), human, "{input}");
             let reparsed = AstmIdentifier::parse(human).expect("re-parse");
             assert_eq!(reparsed.to_hash(), id.to_hash(), "{input}");
+        }
+    }
+
+    #[test]
+    fn the_doi_slug_residuals_fold_to_the_printed_designations() {
+        for (printed, grammar_form) in [
+            ("ASTM A441A441M-85", "ASTM A441/A441M-85"),
+            ("ASTM A680A680M-81E1", "ASTM A680/A680M-81E1"),
+            ("ASTM A840A840M-91R96E1", "ASTM A840/A840M-91R96E1"),
+            ("ASTM A0199/A0199", "ASTM A0199/A0199M"),
+            ("ASTM ISOASTM51026-15", "ASTM ISO/ASTM 51026-15"),
+            ("ASTM ISOASTM51310-04R12", "ASTM ISO/ASTM 51310-04R12"),
+            ("ASTM ANSIASTMISO55000-24", "ASTM ANSI/ASTM/ISO 55000-24"),
+            ("ASTM ANSIASTMISO55000", "ASTM ANSI/ASTM/ISO 55000"),
+            ("ASTM NACEASTMG0031-12", "ASTM NACE/ASTM G0031-12"),
+            ("ASTM NACEASTMG0031-72R04", "ASTM NACE/ASTM G0031-72R04"),
+            ("ASTM IEC/ASTM62885.6-18", "ASTM IEC/ASTM 62885-6-18"),
+            ("ASTM IEC/ASTM62885.7-20", "ASTM IEC/ASTM 62885-7-20"),
+            (
+                "ASTM 10.1520/IEC/ASTM62885.6-18",
+                "ASTM IEC/ASTM 62885-6-18",
+            ),
+            ("ASTM A0695-90B95E01", "ASTM A0695-90B(1995)E01"),
+            ("ASTM B0567-98R09A", "ASTM B0567-98(2009A)"),
+        ] {
+            assert_eq!(super::preprocess_astm(printed), grammar_form, "{printed}");
+            let id =
+                AstmIdentifier::parse(printed).unwrap_or_else(|err| panic!("{printed}: {err}"));
+            let canonical = AstmIdentifier::parse(grammar_form).expect(grammar_form);
+            assert_eq!(id.to_human(), canonical.to_human(), "{printed}");
+            assert_eq!(id.to_hash(), canonical.to_hash(), "{printed}");
+            let reparsed = AstmIdentifier::parse(&id.to_human()).expect("re-parse");
+            assert_eq!(reparsed.to_hash(), id.to_hash(), "{printed}");
+            let from_hash = AstmIdentifier::from_hash(&id.to_hash()).expect("from_hash");
+            assert_eq!(from_hash.to_hash(), id.to_hash(), "{printed}");
+        }
+        for printed in [
+            "ASTM A441/A441M-85",
+            "ASTM ISO/ASTM 51026-15",
+            "ASTM NACE/ASTM G0031-12",
+            "ASTM A0695-90B(1995)E01",
+            "ASTM A0001-00R05",
+            "ASTM R0028",
+        ] {
+            assert_eq!(super::preprocess_astm(printed), printed, "{printed}");
+        }
+        assert_eq!(
+            super::preprocess_astm("ASTM AIIMASTM - BP-01-08"),
+            "ASTM BP01-08"
+        );
+        assert_eq!(
+            super::preprocess_astm("ASTM D7365 - 09A(2015"),
+            "ASTM D7365 - 09A(2015)"
+        );
+    }
+
+    #[test]
+    fn the_r_series_designations_parse() {
+        for reference in [
+            "ASTM R0028",
+            "ASTM R0030",
+            "ASTM R0069",
+            "ASTM R0070",
+            "ASTM R0143",
+        ] {
+            let id = AstmIdentifier::parse(reference).expect(reference);
+            assert_eq!(id.to_human(), reference, "{reference}");
+            let hash = id.to_hash();
+            assert_eq!(hash.get("letter"), Some(&json!("R")), "{reference}");
+            let number = reference.strip_prefix("ASTM R").unwrap_or_default();
+            assert_eq!(hash.get("number"), Some(&json!(number)), "{reference}");
+        }
+    }
+
+    #[test]
+    fn the_non_designation_records_still_reject() {
+        for reference in [
+            "ASTM E0255-07R14-E010114",
+            "ASTM E1361-02R14E01-E010114",
+            "ASTM MNLDS67D2016FM",
+        ] {
+            assert_eq!(super::preprocess_astm(reference), reference, "{reference}");
+            assert!(AstmIdentifier::parse(reference).is_err(), "{reference}");
+        }
+    }
+
+    #[test]
+    fn the_joint_families_render_the_catalogue_face() {
+        for (printed, rendered) in [
+            ("ASTM ISOASTM51026-15", "ISO/ASTM 51026-15"),
+            ("ASTM ANSIASTMISO55000-24", "ANSI/ASTM/ISO 55000-24"),
+            ("ASTM NACEASTMG0031-12", "NACE/ASTM G0031-12"),
+            ("ASTM IEC/ASTM62885.6-18", "IEC/ASTM 62885-6-18"),
+        ] {
+            let id =
+                AstmIdentifier::parse(printed).unwrap_or_else(|err| panic!("{printed}: {err}"));
+            assert_eq!(id.to_human(), rendered, "{printed}");
+            assert_eq!(
+                id.to_hash(),
+                AstmIdentifier::parse(rendered).expect(rendered).to_hash(),
+                "{printed}"
+            );
         }
     }
 }

@@ -133,6 +133,11 @@ fn normalize_bpvc(input: &str) -> String {
 fn normalize_input(input: &str) -> String {
     use std::sync::LazyLock;
     let string = normalize_bpvc(input);
+    // The asme.org catalogue's stuck-space designation (relaton-data-asme#1,
+    // pubid#1017): "STP- NU-015" -> "STP-NU-015".
+    static STRAY_CODE_SPACE: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\A(ASME [A-Z]{2,})-\s+([A-Z0-9])"));
+    let string = STRAY_CODE_SPACE.replace(&string, "${1}-${2}").into_owned();
     static SPECIAL_NOTICE: LazyLock<regex::Regex> =
         LazyLock::new(|| crate::regex_cache::cached_regex(r"\sSpecial Notice\z"));
     let string = SPECIAL_NOTICE.replace(&string, " Notice").into_owned();
@@ -1053,6 +1058,34 @@ mod tests {
             assert_eq!(id.to_human(), human, "{input}");
             let reparsed = crate::asme::AsmeIdentifier::parse(human).expect("re-parse");
             assert_eq!(reparsed.to_hash(), id.to_hash(), "{input}");
+        }
+    }
+
+    #[test]
+    fn the_catalogue_stuck_space_stp_nu_designation_folds() {
+        let catalogue =
+            crate::asme::AsmeIdentifier::parse("ASME STP-NU-015-2008").expect("catalogue");
+        assert_eq!(
+            super::normalize_input("ASME STP- NU-015-2008"),
+            "ASME STP-NU-015-2008"
+        );
+        let id = crate::asme::AsmeIdentifier::parse("ASME STP- NU-015-2008").expect("parse");
+        assert_eq!(id.number, "STP-NU-015");
+        assert_eq!(id.year.as_deref(), Some("2008"));
+        assert_eq!(id.to_human(), "ASME STP-NU-015-2008");
+        assert_eq!(id.to_hash(), catalogue.to_hash());
+        assert_eq!(id.to_urn(), catalogue.to_urn());
+        let reparsed = crate::asme::AsmeIdentifier::parse(&id.to_human()).expect("re-parse");
+        assert_eq!(reparsed.to_hash(), id.to_hash());
+        let from_hash = crate::asme::AsmeIdentifier::from_hash(&id.to_hash()).expect("from_hash");
+        assert_eq!(from_hash.to_hash(), id.to_hash());
+        for untouched in [
+            "ASME STP-PT-096-1 - 2024",
+            "ASME B18-6-3:2003",
+            "ASME BTH -1:2014",
+            "ASME RA-Sc:2007(Addenda to RA-S:2002)",
+        ] {
+            assert_eq!(super::normalize_input(untouched), untouched, "{untouched}");
         }
     }
 }
