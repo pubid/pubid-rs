@@ -1479,6 +1479,30 @@ mod tests {
                 "BS EN 17988-1 to 6:2024",
             ),
             ("PAS 1192-2 Corr 1 (03/13)", "PAS 1192-2:2013+C1:2013"),
+            // Tranche D folds
+            ("BS ISO/IEC 9945 (Pts 1-4):2003", "BS ISO/IEC 9945-1-4:2003"),
+            ("BS EN 50341 Parts 1-3:2001", "BS EN 50341-1-3:2001"),
+            (
+                "BS ISO 26000:2010 + IWA 26:2017",
+                "BS ISO 26000:2010 + BS IWA 26:2017",
+            ),
+            (
+                "BS 2782-1:Methods 120A; 120B [...]:1990",
+                "BS 2782-1:Methods 120A and 120B:1990",
+            ),
+            ("BS A 266; A 267 [...]:1977", "BS A 266; A 267:1977"),
+            ("PAS 2030:2012 Edition 2", "PAS 2030:2012 v2"),
+            // pubid#1009 glued EN prints
+            (
+                "NA+A1:2014 to BS EN1991-1-7:2006+A1:2014",
+                "NA+A1:2014 to BS EN 1991-1-7:2006+A1:2014",
+            ),
+            (
+                "NA+A1:2014 to BSEN1991-1-7:2006+A1:2014",
+                "NA+A1:2014 to BS EN 1991-1-7:2006+A1:2014",
+            ),
+            ("BS EN1991-1-7:2006+A1:2014", "BS EN 1991-1-7:2006+A1:2014"),
+            ("BSEN1991-1-7:2006+A1:2014", "BS EN 1991-1-7:2006+A1:2014"),
         ] {
             let identifier = parse_bsi(input);
             assert_eq!(identifier.to_human(), human, "{input} human");
@@ -1562,5 +1586,41 @@ mod tests {
         assert_eq!(annex.kind, BsiKind::NationalAnnex);
         assert!(annex.base.is_some());
         assert_eq!(annex.to_human(), "NA to BS EN 1996-1-2:2005");
+    }
+
+    #[test]
+    fn the_catalogue_exception_table_renders_its_base_designation() {
+        for (input, mapped) in crate::bsi::build::CATALOGUE_EXCEPTIONS {
+            let parsed = parse_entry(input).unwrap_or_else(|err| panic!("{input} raised {err}"));
+            assert!(!parsed.to_human().is_empty(), "{input} human");
+            let reparsed =
+                parse_entry(mapped).unwrap_or_else(|err| panic!("{mapped} raised {err}"));
+            assert_eq!(reparsed.to_hash(), parsed.to_hash(), "{input} hash");
+            assert_eq!(
+                reparsed.to_human(),
+                parsed.to_human(),
+                "{input} human vs mapped"
+            );
+        }
+    }
+
+    #[test]
+    fn the_bare_adopted_reaffirmation_keeps_its_marker() {
+        for (input, human) in [
+            ("ISO 5963:1985 (R07)", "ISO 5963:1985 (R07)"),
+            ("ISO 15605:2000 Ed 1 (R10)", "ISO 15605:2000 (R10)"),
+            ("ISO GUIDE 27:1983 (R10)", "ISO Guide 27:1983 (R10)"),
+            ("ISO/IEC GUIDE 23:1982 (R10)", "ISO/IEC Guide 23:1982 (R10)"),
+            ("ISO 5815-2:2003 (R08) Ed 1", "ISO 5815-2:2003 (R08)"),
+            (
+                "ISO/IEC GUIDE28:2004 (R10)Ed 2",
+                "ISO/IEC Guide 28:2004 (R10)",
+            ),
+        ] {
+            let parsed = parse_entry(input).unwrap_or_else(|err| panic!("{input} raised {err}"));
+            assert_eq!(parsed.to_human(), human, "{input} human");
+            let reparsed = parse_entry(human).unwrap_or_else(|err| panic!("{human} raised {err}"));
+            assert_eq!(reparsed.to_human(), human, "{input} reparse");
+        }
     }
 }

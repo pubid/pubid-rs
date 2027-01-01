@@ -307,11 +307,29 @@ pub struct AstmIdentifier {
     pub dvd_suffix: bool,
 }
 
+/// The BSI catalogue's residual ASTM spellings (relaton-data-bsi#2,
+/// pubid-grammar#226), folded onto a spelling the grammar reads:
+///
+/// - `ASTM AIIMASTM - BP-01-08` -> `ASTM BP01-08` (the AIIM/ASTM best
+///   practice, printed with both publisher marks glued)
+/// - `ASTM D7365 - 09A(2015` -> `ASTM D7365 - 09A(2015)` (an unbalanced
+///   reapproval parenthesis in the catalogue's own string)
+fn preprocess_astm(input: &str) -> String {
+    use std::sync::LazyLock;
+    const AIIM_BP: &str = "ASTM AIIMASTM - BP-01-08";
+    if input == AIIM_BP {
+        return "ASTM BP01-08".to_string();
+    }
+    static UNBALANCED_REAPPROVAL: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\A(ASTM .+\(\d{4})\z"));
+    UNBALANCED_REAPPROVAL.replace(input, "${1})").into_owned()
+}
+
 impl AstmIdentifier {
     /// Parse an input through the vendored artifact.
     pub fn parse(input: &str) -> Result<Self> {
         let artifact = astm_artifact()?;
-        let bound = artifact.parse_and_bind(ENTRY, input)?;
+        let bound = artifact.parse_and_bind(ENTRY, &preprocess_astm(input))?;
         Self::build(&bound)
     }
 
@@ -1540,5 +1558,18 @@ mod tests {
             Some("3RD".to_string())
         );
         assert_eq!(standard_edition(&json!({})), None);
+    }
+
+    #[test]
+    fn the_catalogue_tranche_d_spellings_parse() {
+        for (input, human) in [
+            ("ASTM AIIMASTM - BP-01-08", "ASTM BP01-08"),
+            ("ASTM D7365 - 09A(2015", "ASTM D7365-09A(2015)"),
+        ] {
+            let id = AstmIdentifier::parse(input).unwrap_or_else(|err| panic!("{input}: {err}"));
+            assert_eq!(id.to_human(), human, "{input}");
+            let reparsed = AstmIdentifier::parse(human).expect("re-parse");
+            assert_eq!(reparsed.to_hash(), id.to_hash(), "{input}");
+        }
     }
 }

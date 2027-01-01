@@ -220,7 +220,7 @@ checksum = "e0921b3876b3a1df8a1c9f912e7f94342458022c2e84288015893d83c4d62a79"
 
 [[package]]
 name = "conformance"
-version = "0.1.14"
+version = "0.1.15"
 dependencies = [
  "pubid",
  "serde_json",
@@ -302,7 +302,7 @@ dependencies = [
 
 [[package]]
 name = "differential"
-version = "0.1.14"
+version = "0.1.15"
 dependencies = [
  "pubid",
  "serde",
@@ -967,7 +967,7 @@ dependencies = [
 
 [[package]]
 name = "pubid"
-version = "0.1.14"
+version = "0.1.15"
 dependencies = [
  "clap",
  "parsanol",
@@ -983,7 +983,7 @@ dependencies = [
 
 [[package]]
 name = "pubid-resolver"
-version = "0.1.14"
+version = "0.1.15"
 dependencies = [
  "console_error_panic_hook",
  "js-sys",
@@ -997,7 +997,7 @@ dependencies = [
 
 [[package]]
 name = "pubid-wasm"
-version = "0.1.14"
+version = "0.1.15"
 dependencies = [
  "console_error_panic_hook",
  "js-sys",

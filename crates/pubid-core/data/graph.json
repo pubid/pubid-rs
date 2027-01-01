@@ -3,7 +3,7 @@
   "notes": [
     "Extracted from pubid/pubid-testsuite (see /pins.yaml, testsuite_ref_relations): the rows that attest the relations wire key (the document-graph round, pubid#806).",
     "Extraction: every identifier subtree node carrying a relations key becomes one entry; the holder materializes through the flavor's from_hash (the canonical human and URN are the chain lookup keys); entries dedup on the equality form of (holder, relations), first attested occurrence wins.",
-    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec, iso, bsi, csa); rows read: 27274; entries emitted: 1663",
+    "Scope: the ported flavors with a vendored slice (cen_cenelec, evs, gost, iec, iso, bsi, csa); rows read: 29777; entries emitted: 1667",
     "Skips (documented, never faked): none"
   ],
   "entries": [
@@ -7997,6 +7997,50 @@
             "_type": "pubid:iec:amendment",
             "number": "1",
             "year": "2005"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "60065",
+                "year": "2001"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "IEC 60065:2001+AMD1:2005",
+      "urn": "urn:iec:std:iec:60065:2001::::plus:amd:1:2005",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "60065",
+              "year": "2001"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "60065",
+            "year": "2001"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2005"
           },
           {
             "_type": "pubid:iec:amendment",
@@ -8793,6 +8837,56 @@
             "_type": "pubid:iec:international-standard",
             "number": "60068",
             "part": "2",
+            "subpart": "75",
+            "year": "2014"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2025"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "60068",
+                "part": "2",
+                "subpart": "75",
+                "year": "2014"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "IEC 60068-2-75:2014+AMD1:2025",
+      "urn": "urn:iec:std:iec:60068-2-75:2014::::plus:amd:1:2025",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "60068",
+              "part": "2",
+              "subpart": "75",
+              "year": "2014"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "60068",
+            "part": "2",
             "subpart": "7",
             "year": "1983"
           },
@@ -9377,6 +9471,53 @@
           {
             "_type": "pubid:iec:international-standard",
             "number": "60079",
+            "part": "25",
+            "year": "2020"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "2025"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "60079",
+                "part": "25",
+                "year": "2020"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "IEC 60079-25:2020+AMD1:2025",
+      "urn": "urn:iec:std:iec:60079-25:2020::::plus:amd:1:2025",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "60079",
+              "part": "25",
+              "year": "2020"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "60079",
             "part": "29",
             "subpart": "1",
             "year": "2016"
@@ -9738,6 +9879,63 @@
       },
       "human": "IEC 60086-2:1977+AMD1:1978",
       "urn": "urn:iec:std:iec:60086-2:1977::::plus:amd:1:1978",
+      "relations": [
+        {
+          "targets": [
+            {
+              "_type": "pubid:iec:international-standard",
+              "number": "60086",
+              "part": "2",
+              "year": "1977"
+            }
+          ],
+          "type": "consolidates"
+        }
+      ]
+    },
+    {
+      "flavor": "iec",
+      "holder": {
+        "_type": "pubid:iec:consolidated-identifier",
+        "identifiers": [
+          {
+            "_type": "pubid:iec:international-standard",
+            "number": "60086",
+            "part": "2",
+            "year": "1977"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "1",
+            "year": "1978"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "2",
+            "year": "1979"
+          },
+          {
+            "_type": "pubid:iec:amendment",
+            "number": "3",
+            "year": "1980"
+          }
+        ],
+        "relations": [
+          {
+            "targets": [
+              {
+                "_type": "pubid:iec:international-standard",
+                "number": "60086",
+                "part": "2",
+                "year": "1977"
+              }
+            ],
+            "type": "consolidates"
+          }
+        ]
+      },
+      "human": "IEC 60086-2:1977+AMD1:1978+AMD2:1979+AMD3:1980",
+      "urn": "urn:iec:std:iec:60086-2:1977::::plus:amd:1:1978:plus:amd:2:1979:plus:amd:3:1980",
       "relations": [
         {
           "targets": [

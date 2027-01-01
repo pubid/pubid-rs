@@ -275,9 +275,27 @@ fn preparse(input: &str) -> String {
         LazyLock::new(|| crate::regex_cache::cached_regex(r"^SAE ?J3097/ANSIZ26\.1"));
     static AMENDMENT_RECORD: LazyLock<regex::Regex> =
         LazyLock::new(|| crate::regex_cache::cached_regex(r"^(SAE )AS ?(\d+)AR-(\d+)([_:]|$)"));
+    // relaton-data-bsi#2 / pubid-grammar#226 — the catalogue's residual
+    // SAE spellings normalized to the canonical form.
+    static GEIAS_STD: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^SAE GEIAS E(\d{4})\b"));
+    static AIR_TWO_DIGIT_YEAR: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^(SAE AIR \d+[A-Z]*):(\d{2})\z"));
+    static ANSI_SPACED: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"^SAE ANSI ([A-Z])"));
     let string = JOINT_J3097_ANSI.replace(input, "SAE J3097Z26");
     let string = glued_numeric(&string);
     let string = glued_mark(&string);
+    let string = GEIAS_STD.replace(&string, "SAE GEIA-STD-${1}").into_owned();
+    let string = if string == "SAE JSTD016_1995:2015" {
+        "SAE STD016:2015".to_string()
+    } else {
+        string
+    };
+    let string = AIR_TWO_DIGIT_YEAR
+        .replace(&string, "${1}:20${2}")
+        .into_owned();
+    let string = ANSI_SPACED.replace(&string, "SAE ANSI${1}").into_owned();
     AMENDMENT_RECORD
         .replace(&string, "${1}AS${2}-${3}AR${4}")
         .into_owned()
@@ -1221,5 +1239,21 @@ mod tests {
             parse("SAE J1349_202511:2025")
         );
         assert_eq!(parse("SAEAMS C27725E:2025"), parse("SAE AMS C27725E:2025"));
+    }
+
+    #[test]
+    fn the_catalogue_tranche_d_spellings_parse() {
+        for (input, human) in [
+            ("SAE GEIAS E0001:2014", "SAE GEIA-STD-0001:2014"),
+            ("SAE AIR 869B:08", "SAE AIR869B:2008"),
+            ("SAE JSTD016_1995:2015", "SAE STD016:2015"),
+            ("SAE ANSI B92.2M:1989", "SAE ANSIB92.2M:1989"),
+        ] {
+            let id = crate::sae::SaeIdentifier::parse(input)
+                .unwrap_or_else(|err| panic!("{input}: {err}"));
+            assert_eq!(id.to_human(), human, "{input}");
+            let reparsed = crate::sae::SaeIdentifier::parse(human).expect("re-parse");
+            assert_eq!(reparsed.to_hash(), id.to_hash(), "{input}");
+        }
     }
 }

@@ -142,6 +142,14 @@ impl ApiIdentifier {
         } else {
             input.to_string()
         };
+        // The catalogue's `API STD 6AV1:` prints the year separator with no
+        // year after it (relaton-data-bsi#2, pubid-grammar#226): a curated
+        // exact-id exception, so other trailing colons stay invalid.
+        let normalized = if normalized == "API STD 6AV1:" {
+            "API STD 6AV1".to_string()
+        } else {
+            normalized
+        };
         let bound = artifact.parse_and_bind(Self::ENTRY, &normalized)?;
 
         // The combined form: drop the type dispatch and overwrite the
@@ -431,5 +439,12 @@ mod tests {
         let rebuilt = ApiIdentifier::from_hash(&id.to_hash()).expect("from_hash");
         assert_eq!(rebuilt, id);
         assert_eq!(rebuilt.to_human(), "API COS 1-08");
+    }
+
+    #[test]
+    fn the_catalogue_trailing_colon_exception_is_exact() {
+        let id = crate::api::ApiIdentifier::parse("API STD 6AV1:").expect("parse");
+        assert_eq!(id.to_human(), "API STD 6AV1");
+        assert!(crate::api::ApiIdentifier::parse("API MPMS CH.11.3.3.2:").is_err());
     }
 }

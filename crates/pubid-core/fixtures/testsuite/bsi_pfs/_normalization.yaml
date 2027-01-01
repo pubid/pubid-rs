@@ -115,6 +115,10 @@
   to: BS ISO/IEC 9075-1-4-9-11-13-14:2003
 - from: BS ISO/IEC 9075 1-4,9-11,13-14:2010
   to: BS ISO/IEC 9075-1-4-9-11-13-14:2010
+- from: PD ISO 22000:2018 Handbook
+  to: PD ISO 22000:2018
+- from: PD ISO 45001:2018 Handbook
+  to: PD ISO 45001:2018
 - from: BS HC 104:1974+A3:2013
   to: BS HC 104:1974
 - from: BS S 134:1965+A2:2015
@@ -183,6 +187,8 @@
   to: BS L 73:1952
 - from: BS AU 50:Part 3:Section 1:1977
   to: BS AU 50-3-1:1977
+- from: BS 5499-11:2002 (AMD 16783)
+  to: BS 5499-11:2002
 - from: Handbook 17:1963
   to: BS 17:1963
 - from: Handbook 3:1985
