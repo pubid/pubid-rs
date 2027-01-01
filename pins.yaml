@@ -17,11 +17,11 @@ testsuite_ref: 102429d9e23fd54f806bf38f8962ad069d35945e
 # bytes (the CI drift gate runs `extract-graph` and compares): 29777
 # rows / 1667 entries, unmaterializable targets 0, skips 0.
 testsuite_ref_relations: 102429d9e23fd54f806bf38f8962ad069d35945e
-# pubid-grammar main (a09fdc95, the BSI Tranche D round of
-# pubid-grammar#226): every vendored artifact is a byte copy of
-# artifacts/<flavor>.json at this ref. Three envelopes moved since the
-# previous pin (a21b18be): astm gains the BP letter family, asme the
-# RA-Sc designator and bsi the Edition token; the other 56 envelopes are
-# byte-identical. The Rust flavor layer also carries the matching
-# Tranche D/E/#1009 catalogue folds and curated exceptions.
-grammar_ref: a09fdc95d56a038f5619071ab7f28139b4424adc
+# pubid-grammar main (ebaa8502, pubid-grammar#228, the relaton-data-astm#1
+# / relaton-data-aami#1 grammar round over gem pubid#1017): every vendored
+# artifact is a byte copy of artifacts/<flavor>.json at this ref. Two
+# envelopes moved since the previous pin (a09fdc95): astm gains the R-series
+# letter family ("ASTM R0028") and aami the deposit's " and " amendment
+# separator; the other 57 envelopes are byte-identical. The Rust flavor
+# layer also carries the matching pubid#1017 astm/aami/asme preparse folds.
+grammar_ref: ebaa8502930a310d98ebe571fbf13631cefc263b
