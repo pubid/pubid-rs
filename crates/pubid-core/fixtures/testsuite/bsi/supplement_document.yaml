@@ -432,7 +432,7 @@
     human: BS 546:Supplement No. 1:1960
     urn: urn:bsi:bs:546
   style: v3
-- id: bsi.supplement_document.0604
+- id: bsi.supplement_document.0605
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -445,7 +445,7 @@
     human: BS 5728-2:Supplement No. 1:1984
     urn: urn:bsi:bs:5728:-2
   style: v3
-- id: bsi.supplement_document.0742
+- id: bsi.supplement_document.0743
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -458,7 +458,7 @@
     human: BS AU 143c:Extract:1984
     urn: urn:bsi:bs:143c
   style: v3
-- id: bsi.supplement_document.0831
+- id: bsi.supplement_document.0832
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -471,7 +471,7 @@
     human: BS CECC 50000:Supplement No. 1:1983
     urn: urn:bsi:bs:50000
   style: v3
-- id: bsi.supplement_document.0858
+- id: bsi.supplement_document.0859
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -483,7 +483,7 @@
     human: BS E9111:Supplement No. 1:1976
     urn: urn:bsi:bs:E9111
   style: v3
-- id: bsi.supplement_document.1204
+- id: bsi.supplement_document.1205
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -496,7 +496,7 @@
     human: BS M 31:Supplement No. 1:1974
     urn: urn:bsi:bs:31
   style: v3
-- id: bsi.supplement_document.1447
+- id: bsi.supplement_document.1448
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -512,7 +512,7 @@
     human: CP 3 Chapter I-1:1964
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1448
+- id: bsi.supplement_document.1449
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -528,7 +528,7 @@
     human: CP 3 Chapter I-2:1973
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1449
+- id: bsi.supplement_document.1450
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -544,7 +544,7 @@
     human: CP 3 Chapter IV Part 2:1968
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1450
+- id: bsi.supplement_document.1451
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -560,7 +560,7 @@
     human: CP 3 Chapter IV-1:1962
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1451
+- id: bsi.supplement_document.1452
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -576,7 +576,7 @@
     human: CP 3 Chapter IV-1:1971
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1452
+- id: bsi.supplement_document.1453
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -592,7 +592,7 @@
     human: CP 3 Chapter IV-3:1968
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1453
+- id: bsi.supplement_document.1454
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -611,7 +611,7 @@
   non_normalized_aliases:
   - spelling: CP3 Chapter IV:1948
     style: v3
-- id: bsi.supplement_document.1454
+- id: bsi.supplement_document.1455
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -627,7 +627,7 @@
     human: CP 3 Chapter V-1:1967
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1455
+- id: bsi.supplement_document.1456
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -643,7 +643,7 @@
     human: CP 3 Chapter V:1944
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1456
+- id: bsi.supplement_document.1457
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -659,7 +659,7 @@
     human: CP 3 Chapter V:1952
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1501
+- id: bsi.supplement_document.1502
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -674,7 +674,7 @@
     human: CP 3:Chapter I(B):1945
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1502
+- id: bsi.supplement_document.1503
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -689,7 +689,7 @@
     human: CP 3:Chapter II:1970
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1503
+- id: bsi.supplement_document.1504
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -704,7 +704,7 @@
     human: CP 3:Chapter III:1972
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1504
+- id: bsi.supplement_document.1505
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -719,7 +719,7 @@
     human: CP 3:Chapter IV:1948
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1505
+- id: bsi.supplement_document.1506
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -734,7 +734,7 @@
     human: CP 3:Chapter IX:1950
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1506
+- id: bsi.supplement_document.1507
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -749,7 +749,7 @@
     human: CP 3:Chapter V-2:1972
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1507
+- id: bsi.supplement_document.1508
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -764,7 +764,7 @@
     human: CP 3:Chapter VIII:1949
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1508
+- id: bsi.supplement_document.1509
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -779,7 +779,7 @@
     human: CP 3:Chapter X:1950
     urn: urn:bsi:cp:3
   style: v3
-- id: bsi.supplement_document.1925
+- id: bsi.supplement_document.1928
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -793,7 +793,7 @@
     human: Supplement No. 1 (1970) to BS 1831:1969
     urn: urn:bsi:bs:1831:1969
   style: v3
-- id: bsi.supplement_document.1926
+- id: bsi.supplement_document.1929
   identifier:
     _type: pubid:bsi:supplement-document
     base:
@@ -807,7 +807,7 @@
     human: Supplement No. 2 (1970) to BS 1831:1969
     urn: urn:bsi:bs:1831:1969
   style: v3
-- id: bsi.supplement_document.1927
+- id: bsi.supplement_document.1930
   identifier:
     _type: pubid:bsi:supplement-document
     base:

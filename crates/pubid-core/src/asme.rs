@@ -94,7 +94,7 @@ const ROMAN_SECTION: &str = "XIII|XII|XI|VIII|VII|VI|IV|IX|X|III|II|V|I";
 /// The product URL prints the same subdivision with dashes
 /// ("BPVC-VIII-1"). Both normalize to the dotted spell the grammar reads
 /// (the gem's `Parser.normalize_input`, pubid#916).
-fn normalize_input(input: &str) -> String {
+fn normalize_bpvc(input: &str) -> String {
     use std::sync::LazyLock;
     static VERBOSE: LazyLock<regex::Regex> = LazyLock::new(|| {
         crate::regex_cache::cached_regex(&format!(
@@ -120,6 +120,39 @@ fn normalize_input(input: &str) -> String {
         .map(|m| format!(".{}", m.as_str()))
         .unwrap_or_default();
     format!("{head}.{section}{division}{}", &input[whole.end()..])
+}
+
+/// The BSI catalogue's residual ASME spellings (relaton-data-bsi#2,
+/// pubid-grammar#226) normalized onto a spelling the grammar reads:
+///
+/// - `ASME A18.1 Special Notice` -> `ASME A18.1 Notice`
+/// - `ASME OMa Code Addenda (09/02)` -> `ASME OM Code Addenda (09/02)`
+/// - `ASME A17.1 Interpret NO.29 2006-2007` -> `ASME A17.1 Interpret 29`
+/// - `ASME B16. 9:2001` -> `ASME B16.9:2001`
+/// - `ASME B56.11.6: 1992M (R00)` -> `ASME B56.11.6M:1992 (R00)`
+fn normalize_input(input: &str) -> String {
+    use std::sync::LazyLock;
+    let string = normalize_bpvc(input);
+    static SPECIAL_NOTICE: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\sSpecial Notice\z"));
+    let string = SPECIAL_NOTICE.replace(&string, " Notice").into_owned();
+    static OMA_CODE: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\AASME OMa Code\b"));
+    let string = OMA_CODE.replace(&string, "ASME OM Code").into_owned();
+    static INTERPRET_NO: LazyLock<regex::Regex> = LazyLock::new(|| {
+        crate::regex_cache::cached_regex(r"\bInterpret NO\.(\d+)(?:\s+\d{4}-\d{4})?\z")
+    });
+    let string = INTERPRET_NO.replace(&string, "Interpret ${1}").into_owned();
+    static NUMBER_DOT_SPACE: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"(\d)\.\s+([0-9])"));
+    let string = NUMBER_DOT_SPACE
+        .replace_all(&string, "${1}.${2}")
+        .into_owned();
+    static YEAR_SPACE_METRIC: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\A(ASME [A-Z0-9.]+): (\d{4})M(.*)\z"));
+    YEAR_SPACE_METRIC
+        .replace(&string, "${1}M:${2}${3}")
+        .into_owned()
 }
 
 impl AsmeIdentifier {
@@ -993,6 +1026,33 @@ mod tests {
         ] {
             let id = AsmeIdentifier::parse(input).expect(input);
             assert_eq!(id.to_human(), input, "{input}");
+        }
+    }
+
+    #[test]
+    fn the_catalogue_tranche_d_spellings_parse() {
+        for (input, human) in [
+            ("ASME A18.1 Special Notice", "ASME A18.1 Notice"),
+            (
+                "ASME OMa Code Addenda (09/02)",
+                "ASME OMCode Addenda (09/02)",
+            ),
+            ("ASME B56.11.6: 1992M (R00)", "ASME B56.11.6M-1992 (R00)"),
+            (
+                "ASME A17.1 Interpret NO.29 2006-2007",
+                "ASME A17.1 Interpret 29",
+            ),
+            ("ASME B16. 9:2001", "ASME B16.9-2001"),
+            (
+                "ASME RA-Sc:2007(Addenda to RA-S:2002)",
+                "ASME RA-Sc-2007 (Addenda to RA-S:2002)",
+            ),
+        ] {
+            let id = crate::asme::AsmeIdentifier::parse(input)
+                .unwrap_or_else(|err| panic!("{input}: {err}"));
+            assert_eq!(id.to_human(), human, "{input}");
+            let reparsed = crate::asme::AsmeIdentifier::parse(human).expect("re-parse");
+            assert_eq!(reparsed.to_hash(), id.to_hash(), "{input}");
         }
     }
 }

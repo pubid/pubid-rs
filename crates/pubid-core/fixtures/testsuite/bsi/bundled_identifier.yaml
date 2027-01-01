@@ -269,7 +269,7 @@
     human: BS 4048:Parts 1 and 2:1966
     urn: urn:bsi:bs:4048
   style: v3
-- id: bsi.bundled_identifier.0600
+- id: bsi.bundled_identifier.0601
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -285,7 +285,7 @@
     human: BS 558 and 564:1970
     urn: urn:bsi:bs:558
   style: v3
-- id: bsi.bundled_identifier.0620
+- id: bsi.bundled_identifier.0621
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -301,7 +301,7 @@
     human: BS 602, 1085:1956
     urn: urn:bsi:bs:602
   style: v3
-- id: bsi.bundled_identifier.0661
+- id: bsi.bundled_identifier.0662
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -323,7 +323,7 @@
     human: BS 882, 1198, 1199 and 1200:1944
     urn: urn:bsi:bs:882
   style: v3
-- id: bsi.bundled_identifier.0673
+- id: bsi.bundled_identifier.0674
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -344,7 +344,7 @@
     human: BS 903:Parts B1 to B5:1958
     urn: urn:bsi:bs:903
   style: v3
-- id: bsi.bundled_identifier.0674
+- id: bsi.bundled_identifier.0675
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -365,7 +365,7 @@
     human: BS 903:Parts B11 & B12:1960
     urn: urn:bsi:bs:903
   style: v3
-- id: bsi.bundled_identifier.0675
+- id: bsi.bundled_identifier.0676
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -386,7 +386,7 @@
     human: BS 903:Parts B6 to B10:1958
     urn: urn:bsi:bs:903
   style: v3
-- id: bsi.bundled_identifier.0676
+- id: bsi.bundled_identifier.0677
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -407,7 +407,7 @@
     human: BS 903:Parts D1 & D2:1957
     urn: urn:bsi:bs:903
   style: v3
-- id: bsi.bundled_identifier.0677
+- id: bsi.bundled_identifier.0678
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -426,7 +426,7 @@
     human: BS 9070:Sections 1 and 2:1969
     urn: urn:bsi:bs:9070
   style: v3
-- id: bsi.bundled_identifier.0680
+- id: bsi.bundled_identifier.0681
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -444,7 +444,7 @@
     human: BS 9113 N001 to 004:1973
     urn: urn:bsi:bs:9113:-N001
   style: v3
-- id: bsi.bundled_identifier.0682
+- id: bsi.bundled_identifier.0683
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -462,7 +462,7 @@
     human: BS 9131 N001 to 016:1974
     urn: urn:bsi:bs:9131:-N001
   style: v3
-- id: bsi.bundled_identifier.0706
+- id: bsi.bundled_identifier.0707
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -484,7 +484,7 @@
     human: BS 988, 1097, 1076, 1451:1966
     urn: urn:bsi:bs:988
   style: v3
-- id: bsi.bundled_identifier.0707
+- id: bsi.bundled_identifier.0708
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -503,7 +503,7 @@
     human: BS 9925:Part 02.01 and 02.02:1988
     urn: urn:bsi:bs:9925
   style: v3
-- id: bsi.bundled_identifier.0827
+- id: bsi.bundled_identifier.0828
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -523,7 +523,7 @@
     human: BS CECC 40301 001 to 004:1977
     urn: urn:bsi:bs:40301:-001
   style: v3
-- id: bsi.bundled_identifier.1255
+- id: bsi.bundled_identifier.1256
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -541,7 +541,7 @@
     human: BS SP 10 & 11:1949
     urn: urn:bsi:bs:10
   style: v3
-- id: bsi.bundled_identifier.1260
+- id: bsi.bundled_identifier.1261
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -559,7 +559,7 @@
     human: BS SP 115 to 117:1956
     urn: urn:bsi:bs:115
   style: v3
-- id: bsi.bundled_identifier.1263
+- id: bsi.bundled_identifier.1264
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -577,7 +577,7 @@
     human: BS SP 122 TO 125:2016
     urn: urn:bsi:bs:122
   style: v3
-- id: bsi.bundled_identifier.1264
+- id: bsi.bundled_identifier.1265
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -595,7 +595,7 @@
     human: BS SP 122 to 125:1958
     urn: urn:bsi:bs:122
   style: v3
-- id: bsi.bundled_identifier.1266
+- id: bsi.bundled_identifier.1267
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -613,7 +613,7 @@
     human: BS SP 126 & 127:1959
     urn: urn:bsi:bs:126
   style: v3
-- id: bsi.bundled_identifier.1268
+- id: bsi.bundled_identifier.1269
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -632,7 +632,7 @@
     human: BS SP 134 to SP 138:1968
     urn: urn:bsi:bs:134
   style: v3
-- id: bsi.bundled_identifier.1270
+- id: bsi.bundled_identifier.1271
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -651,7 +651,7 @@
     human: BS SP 139 and SP 140:1969
     urn: urn:bsi:bs:139
   style: v3
-- id: bsi.bundled_identifier.1272
+- id: bsi.bundled_identifier.1273
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -677,7 +677,7 @@
     human: BS SP 13; 14; 15 and 16:1949
     urn: urn:bsi:bs:13
   style: v3
-- id: bsi.bundled_identifier.1278
+- id: bsi.bundled_identifier.1279
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -695,7 +695,7 @@
     human: BS SP 28 and 29:1951
     urn: urn:bsi:bs:28
   style: v3
-- id: bsi.bundled_identifier.1281
+- id: bsi.bundled_identifier.1282
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -715,7 +715,7 @@
     human: BS SP 49 and BS SP 50:1953
     urn: urn:bsi:bs:49
   style: v3
-- id: bsi.bundled_identifier.1283
+- id: bsi.bundled_identifier.1284
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -733,7 +733,7 @@
     human: BS SP 51 and 52:1953
     urn: urn:bsi:bs:51
   style: v3
-- id: bsi.bundled_identifier.1285
+- id: bsi.bundled_identifier.1286
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -752,7 +752,7 @@
     human: BS SP 55 and SP 56:1953
     urn: urn:bsi:bs:55
   style: v3
-- id: bsi.bundled_identifier.1287
+- id: bsi.bundled_identifier.1288
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -770,7 +770,7 @@
     human: BS SP 57 and 58:1955
     urn: urn:bsi:bs:57
   style: v3
-- id: bsi.bundled_identifier.1289
+- id: bsi.bundled_identifier.1290
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -789,7 +789,7 @@
     human: BS SP 59 and SP 60:1955
     urn: urn:bsi:bs:59
   style: v3
-- id: bsi.bundled_identifier.1292
+- id: bsi.bundled_identifier.1293
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:
@@ -808,7 +808,7 @@
     human: BS SP 66 and SP 67:1955
     urn: urn:bsi:bs:66
   style: v3
-- id: bsi.bundled_identifier.1487
+- id: bsi.bundled_identifier.1488
   identifier:
     _type: pubid:bsi:bundled-identifier
     identifiers:

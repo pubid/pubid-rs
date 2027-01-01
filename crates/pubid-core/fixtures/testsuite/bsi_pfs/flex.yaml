@@ -1,5 +1,5 @@
 ---
-- id: bsi_pfs.flex.0708
+- id: bsi_pfs.flex.0709
   identifier:
     _type: pubid:bsi:flex
     number: '1886'
@@ -10,7 +10,7 @@
     human: BSI Flex 1886 v2.0:2024-09
     urn: urn:bsi:bs:1886:2024:09:v2.0
   style: v3
-- id: bsi_pfs.flex.0709
+- id: bsi_pfs.flex.0710
   identifier:
     _type: pubid:bsi:flex
     number: '1887'
@@ -21,7 +21,7 @@
     human: BSI Flex 1887 v2.0:2025-01
     urn: urn:bsi:bs:1887:2025:01:v2.0
   style: v3
-- id: bsi_pfs.flex.0710
+- id: bsi_pfs.flex.0711
   identifier:
     _type: pubid:bsi:flex
     number: '1888'
@@ -32,7 +32,7 @@
     human: BSI Flex 1888 v2.0:2025-03
     urn: urn:bsi:bs:1888:2025:03:v2.0
   style: v3
-- id: bsi_pfs.flex.0711
+- id: bsi_pfs.flex.0712
   identifier:
     _type: pubid:bsi:flex
     number: '1889'
@@ -43,7 +43,7 @@
     human: BSI Flex 1889 v2.0:2023-09
     urn: urn:bsi:bs:1889:2023:09:v2.0
   style: v3
-- id: bsi_pfs.flex.0712
+- id: bsi_pfs.flex.0713
   identifier:
     _type: pubid:bsi:flex
     number: '1890'
@@ -54,7 +54,7 @@
     human: BSI Flex 1890 v6.0:2025-03
     urn: urn:bsi:bs:1890:2025:03:v6.0
   style: v3
-- id: bsi_pfs.flex.0713
+- id: bsi_pfs.flex.0714
   identifier:
     _type: pubid:bsi:flex
     number: '1891'
@@ -65,7 +65,7 @@
     human: BSI Flex 1891 v1.0:2025-01
     urn: urn:bsi:bs:1891:2025:01:v1.0
   style: v3
-- id: bsi_pfs.flex.0714
+- id: bsi_pfs.flex.0715
   identifier:
     _type: pubid:bsi:flex
     number: '1903'
@@ -79,7 +79,7 @@
   non_normalized_aliases:
   - spelling: BSI Flex 1903 v2.0 2024-06
     style: v3
-- id: bsi_pfs.flex.0715
+- id: bsi_pfs.flex.0716
   identifier:
     _type: pubid:bsi:flex
     number: '1904'
@@ -90,7 +90,7 @@
     human: BSI Flex 1904 v2.0:2025-03
     urn: urn:bsi:bs:1904:2025:03:v2.0
   style: v3
-- id: bsi_pfs.flex.0716
+- id: bsi_pfs.flex.0717
   identifier:
     _type: pubid:bsi:flex
     number: '1906'
@@ -101,7 +101,7 @@
     human: BSI Flex 1906 v1.0:2025-03
     urn: urn:bsi:bs:1906:2025:03:v1.0
   style: v3
-- id: bsi_pfs.flex.0717
+- id: bsi_pfs.flex.0718
   identifier:
     _type: pubid:bsi:flex
     number: '1965'
@@ -112,7 +112,7 @@
     human: BSI Flex 1965 v2.0:2023-04
     urn: urn:bsi:bs:1965:2023:04:v2.0
   style: v3
-- id: bsi_pfs.flex.0718
+- id: bsi_pfs.flex.0719
   identifier:
     _type: pubid:bsi:flex
     number: '1969'
@@ -123,7 +123,7 @@
     human: BSI Flex 1969 v1.0:2025-03
     urn: urn:bsi:bs:1969:2025:03:v1.0
   style: v3
-- id: bsi_pfs.flex.0719
+- id: bsi_pfs.flex.0720
   identifier:
     _type: pubid:bsi:flex
     number: '1971'
@@ -134,7 +134,7 @@
     human: BSI Flex 1971 v1.0:2025-04
     urn: urn:bsi:bs:1971:2025:04:v1.0
   style: v3
-- id: bsi_pfs.flex.0720
+- id: bsi_pfs.flex.0721
   identifier:
     _type: pubid:bsi:flex
     number: '2006'
@@ -148,7 +148,7 @@
   non_normalized_aliases:
   - spelling: 'BSI Flex 2006: v1.0:2025-07'
     style: v3
-- id: bsi_pfs.flex.0721
+- id: bsi_pfs.flex.0722
   identifier:
     _type: pubid:bsi:flex
     number: '2007'
@@ -162,7 +162,7 @@
   non_normalized_aliases:
   - spelling: 'BSI Flex 2007: v1.0:2025-07'
     style: v3
-- id: bsi_pfs.flex.0722
+- id: bsi_pfs.flex.0723
   identifier:
     _type: pubid:bsi:flex
     number: '2071'
@@ -173,7 +173,7 @@
     human: BSI Flex 2071 v2.0:2025-01
     urn: urn:bsi:bs:2071:2025:01:v2.0
   style: v3
-- id: bsi_pfs.flex.0723
+- id: bsi_pfs.flex.0724
   identifier:
     _type: pubid:bsi:flex
     number: '2072'
@@ -184,7 +184,7 @@
     human: BSI Flex 2072 v2.0:2025-03
     urn: urn:bsi:bs:2072:2025:03:v2.0
   style: v3
-- id: bsi_pfs.flex.0724
+- id: bsi_pfs.flex.0725
   identifier:
     _type: pubid:bsi:flex
     number: '2073'
@@ -195,7 +195,7 @@
     human: BSI Flex 2073 v2.0:2025-03
     urn: urn:bsi:bs:2073:2025:03:v2.0
   style: v3
-- id: bsi_pfs.flex.0725
+- id: bsi_pfs.flex.0726
   identifier:
     _type: pubid:bsi:flex
     number: '236'
@@ -206,7 +206,7 @@
     human: BSI Flex 236 v3.0:2024-08
     urn: urn:bsi:bs:236:2024:08:v3.0
   style: v3
-- id: bsi_pfs.flex.0726
+- id: bsi_pfs.flex.0727
   identifier:
     _type: pubid:bsi:flex
     number: '260'
@@ -217,7 +217,7 @@
     human: BSI Flex 260 v1.0:2022-01
     urn: urn:bsi:bs:260:2022:01:v1.0
   style: v3
-- id: bsi_pfs.flex.0727
+- id: bsi_pfs.flex.0728
   identifier:
     _type: pubid:bsi:flex
     number: '3030'
@@ -228,7 +228,7 @@
     human: BSI Flex 3030 v2.0:2024-12
     urn: urn:bsi:bs:3030:2024:12:v2.0
   style: v3
-- id: bsi_pfs.flex.0728
+- id: bsi_pfs.flex.0729
   identifier:
     _type: pubid:bsi:flex
     number: '335'
@@ -238,7 +238,7 @@
     human: BSI Flex 335 v2.0:2024
     urn: urn:bsi:bs:335:2024:v2.0
   style: v3
-- id: bsi_pfs.flex.0729
+- id: bsi_pfs.flex.0730
   identifier:
     _type: pubid:bsi:flex
     number: '335'
@@ -249,7 +249,7 @@
     human: BSI Flex 335 v2.0:2024-03
     urn: urn:bsi:bs:335:2024:03:v2.0
   style: v3
-- id: bsi_pfs.flex.0730
+- id: bsi_pfs.flex.0731
   identifier:
     _type: pubid:bsi:flex
     number: '350'
@@ -260,7 +260,7 @@
     human: BSI Flex 350 v2.0:2024-09
     urn: urn:bsi:bs:350:2024:09:v2.0
   style: v3
-- id: bsi_pfs.flex.0731
+- id: bsi_pfs.flex.0732
   identifier:
     _type: pubid:bsi:flex
     number: '45005'
@@ -271,7 +271,7 @@
     human: BSI Flex 45005 v1.0:2020-05
     urn: urn:bsi:bs:45005:2020:05:v1.0
   style: v3
-- id: bsi_pfs.flex.0732
+- id: bsi_pfs.flex.0733
   identifier:
     _type: pubid:bsi:flex
     number: '45005'
@@ -282,7 +282,7 @@
     human: BSI Flex 45005 v2.0:2020-07
     urn: urn:bsi:bs:45005:2020:07:v2.0
   style: v3
-- id: bsi_pfs.flex.0733
+- id: bsi_pfs.flex.0734
   identifier:
     _type: pubid:bsi:flex
     number: '45005'
@@ -293,7 +293,7 @@
     human: BSI Flex 45005 v3.0:2020-08
     urn: urn:bsi:bs:45005:2020:08:v3.0
   style: v3
-- id: bsi_pfs.flex.0734
+- id: bsi_pfs.flex.0735
   identifier:
     _type: pubid:bsi:flex
     number: '6228'
@@ -304,7 +304,7 @@
     human: BSI Flex 6228 v1:2022-03
     urn: urn:bsi:bs:6228:2022:03:v1
   style: v3
-- id: bsi_pfs.flex.0735
+- id: bsi_pfs.flex.0736
   identifier:
     _type: pubid:bsi:flex
     number: '6228'
@@ -315,7 +315,7 @@
     human: BSI Flex 6228 v2.0:2022-04
     urn: urn:bsi:bs:6228:2022:04:v2.0
   style: v3
-- id: bsi_pfs.flex.0736
+- id: bsi_pfs.flex.0737
   identifier:
     _type: pubid:bsi:flex
     number: '701'
@@ -326,7 +326,7 @@
     human: BSI Flex 701 v2.0:2025-03
     urn: urn:bsi:bs:701:2025:03:v2.0
   style: v3
-- id: bsi_pfs.flex.0737
+- id: bsi_pfs.flex.0738
   identifier:
     _type: pubid:bsi:flex
     number: '702'
@@ -337,7 +337,7 @@
     human: BSI Flex 702 v1.0:2024-10
     urn: urn:bsi:bs:702:2024:10:v1.0
   style: v3
-- id: bsi_pfs.flex.0738
+- id: bsi_pfs.flex.0739
   identifier:
     _type: pubid:bsi:flex
     number: '703'
@@ -348,7 +348,7 @@
     human: BSI Flex 703 v1.0:2025-03
     urn: urn:bsi:bs:703:2025:03:v1.0
   style: v3
-- id: bsi_pfs.flex.0739
+- id: bsi_pfs.flex.0740
   identifier:
     _type: pubid:bsi:flex
     number: '704'
@@ -359,7 +359,7 @@
     human: BSI Flex 704 v1.0:2025-05
     urn: urn:bsi:bs:704:2025:05:v1.0
   style: v3
-- id: bsi_pfs.flex.0740
+- id: bsi_pfs.flex.0741
   identifier:
     _type: pubid:bsi:flex
     number: '8670'

@@ -697,7 +697,7 @@ flavor_impls!(
     "astm" => AstmImpl, Astm, crate::astm::AstmIdentifier,
     "tgpp" => TgppImpl, Tgpp, crate::tgpp::TgppIdentifier,
     "idf" => IdfImpl, Idf, crate::idf::IdfIdentifier,
-    "csa" => CsaImpl, Csa, crate::csa::CsaIdentifier,
+    "csa" => CsaImpl, Csa, crate::csa::CsaIdentifier, entry = crate::csa::parse_entry,
     "cie" => CieImpl, Cie, crate::cie::CieIdentifier,
     "bipm" => BipmImpl, Bipm, crate::bipm::BipmIdentifier,
     "easc" => EascImpl, Easc, crate::easc::EascIdentifier,

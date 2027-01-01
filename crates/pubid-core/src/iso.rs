@@ -1497,9 +1497,29 @@ fn consolidated_suffix(member: &IsoIdentifier) -> String {
     suffix
 }
 
+/// The catalogue product/form spellings (relaton-data-bsi#2,
+/// pubid-grammar#226): curated enumerated exceptions mirroring
+/// `CATALOGUE_FOLDS` in `lib/pubid/iso/normalizer.rb`.
+const CATALOGUE_FOLDS: &[(&str, &str)] = &[
+    ("ISO/IEC 55002 Advanced Access", "ISO/IEC 55002"),
+    ("ISO/IEC 55001 Advanced Access", "ISO/IEC 55001"),
+    ("Advanced Access ISO/IEC 20000-1", "ISO/IEC 20000-1"),
+    ("ISO 10303-108:2005 CD-ROM Ed 1", "ISO 10303-108:2005"),
+    ("ISO/IEC 27001:2022 - SME", "ISO/IEC 27001:2022"),
+    ("ISO/IEC T0-4:2010 Ed 1", "ISO/IEC TR 0-4:2010"),
+    ("ISO/IEC T2:2012 ED1", "ISO/IEC TR 2:2012"),
+    ("ISO 22301 Features and benefits-2016", "ISO 22301"),
+    ("ISO 9001:2000 Insight Guidance CD", "ISO 9001:2000"),
+];
+
 impl IsoIdentifier {
     /// Parse an input spelling into an identifier.
     pub fn parse(input: &str) -> Result<Self> {
+        let input = CATALOGUE_FOLDS
+            .iter()
+            .find(|(from, _)| *from == input)
+            .map(|(_, to)| *to)
+            .unwrap_or(input);
         if let Some(identifier) = parse_dad(input) {
             return Ok(identifier);
         }
@@ -3100,6 +3120,27 @@ mod tests {
             assert_eq!(rebuilt.to_hash(), hash, "{input}");
             assert_eq!(rebuilt.to_human(), human, "{input}");
             assert_eq!(rebuilt.to_urn(), urn, "{input}");
+        }
+    }
+
+    #[test]
+    fn the_catalogue_tranche_d_folds_parse() {
+        for (input, human) in [
+            ("ISO/IEC 55002 Advanced Access", "ISO/IEC 55002"),
+            ("ISO/IEC 55001 Advanced Access", "ISO/IEC 55001"),
+            ("Advanced Access ISO/IEC 20000-1", "ISO/IEC 20000-1"),
+            ("ISO 10303-108:2005 CD-ROM Ed 1", "ISO 10303-108:2005"),
+            ("ISO/IEC 27001:2022 - SME", "ISO/IEC 27001:2022"),
+            ("ISO/IEC T0-4:2010 Ed 1", "ISO/IEC TR 0-4:2010"),
+            ("ISO/IEC T2:2012 ED1", "ISO/IEC TR 2:2012"),
+            ("ISO 22301 Features and benefits-2016", "ISO 22301"),
+            ("ISO 9001:2000 Insight Guidance CD", "ISO 9001:2000"),
+        ] {
+            let id = crate::iso::IsoIdentifier::parse(input)
+                .unwrap_or_else(|err| panic!("{input}: {err}"));
+            assert_eq!(id.to_human(), human, "{input}");
+            let reparsed = crate::iso::IsoIdentifier::parse(human).expect("re-parse");
+            assert_eq!(reparsed.to_hash(), id.to_hash(), "{input}");
         }
     }
 }

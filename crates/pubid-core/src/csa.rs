@@ -1036,6 +1036,23 @@ fn base_from_hash(hash: &Value) -> Result<CsaBase> {
 // The pre-parse layer (`Pubid::Csa::Identifier.parse` + `Pubid::Csa::Parser`)
 // ---------------------------------------------------------------------------
 
+/// The CSA flavor's parse entry (the reference's
+/// `Pubid::Csa::Identifier.parse`): a CSA-led CSA/ASME dual designation
+/// (`CSA B44.1-11/ASME A17.5:2011`, relaton-data-bsi#2 / pubid-grammar#226)
+/// reorders onto the ASME-led canonical and routes to the ASME flavor's
+/// parser; every other input goes through the CSA parse.
+pub fn parse_entry(input: &str) -> Result<crate::conformance::Identifier> {
+    use std::sync::LazyLock;
+    static CSA_ASME_DUAL: LazyLock<regex::Regex> =
+        LazyLock::new(|| crate::regex_cache::cached_regex(r"\A(CSA .+?)/(ASME .+)\z"));
+    if let Some(caps) = CSA_ASME_DUAL.captures(input) {
+        let reordered = format!("{}/{}", &caps[2], &caps[1]);
+        return crate::asme::AsmeIdentifier::parse(&reordered)
+            .map(crate::conformance::Identifier::Asme);
+    }
+    parse_csa(input, 0).map(crate::conformance::Identifier::Csa)
+}
+
 /// `Pubid::Csa::Identifier.parse`: the comment / non-standard filters, the
 /// national and international adoption wrappers, the package split, then the
 /// plain grammar path.
@@ -2415,6 +2432,21 @@ mod tests {
                 CsaIdentifier::parse(input).is_err(),
                 "{input} unexpectedly parsed"
             );
+        }
+    }
+
+    #[test]
+    fn the_catalogue_csa_asme_dual_routes_to_asme() {
+        for (input, human) in [
+            ("CSA B44.1-11/ASME A17.5:2011", "ASME A17.5/CSA B44.1-2011"),
+            ("CSA B44.9:23/ASME A17.9-2023", "ASME A17.9/CSA B44.9-2023"),
+        ] {
+            let parsed = super::parse_entry(input).unwrap_or_else(|err| panic!("{input}: {err}"));
+            assert_eq!(parsed.to_human(), human, "{input}");
+            let hash = parsed.to_hash();
+            assert!(hash["_type"]
+                .as_str()
+                .is_some_and(|t| t.starts_with("pubid:asme:")));
         }
     }
 }

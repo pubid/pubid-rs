@@ -87,13 +87,6 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''Translation'', ''version''] at line 1 char 21.'
-- id: bsi.debt.f6125d105a67
-  input: BS 5499-11:2002 (AMD 16783)
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Translation'', ''version''] at line 1 char 22.'
 - id: bsi.debt.e80cd0537ba8
   input: BS HD 60364-8-82 (AS BS 7671)
   expect:
@@ -416,24 +409,6 @@
       code: unclassified
   notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
     expected one of [''/''] at line 1 char 21.'
-- id: bsi.debt.ac9c01354114
-  input: PD ISO 22000:2018 Handbook
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', ''('', '' '', ''|'',
-    ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
-    at line 1 char 16.'
-- id: bsi.debt.d00c12029554
-  input: PD ISO 45001:2018 Handbook
-  expect:
-    error:
-      code: unclassified
-  notes: 'unparsed ground-truth fixture: Pubid::Errors::ParseError: Failed to match:
-    expected one of [''Edition'', ''Ed.'', ''ED'', ''Ed'', ''/'', ''('', '' '', ''|'',
-    ''(all parts)'', ''FDAmd'', ''FPDAM'', ''DAmd'', ''FDAM'', ''PDAM'', ''DAM'']
-    at line 1 char 16.'
 - id: bsi.debt.28209af71d4d
   input: PP 7722:2006 CD & BOOK
   expect:

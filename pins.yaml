@@ -5,25 +5,24 @@
 # on any drift. Update both pins together when refreshing the vendored
 # copies, and record what changed in the pin comment.
 #
-# pubid-testsuite main (efab319e, the 2026-12-31 BSI Tranche C corpus
-# round at gem oracle 9b8df03 — pubid#912): the British corpus gains the
-# 14 Tranche C fold rows (the two /Issue rows move from the negative
-# ledger to pass cases), bsi moves to 1,930 cases / 54 negatives and
-# bsi_pfs to 1,069 cases; both fixture slices re-copy byte-identically.
-testsuite_ref: efab319ee92fff4ecb6599650f6cdb8ecc8c33d4
-# pubid-testsuite main (efab319e): the relations-round source of the
+# pubid-testsuite main (2894c34a, the BSI product-form graduation corpus
+# round at gem oracle 55414308 — pubid#1014 / pubid#912): the three
+# product-form rows graduate from the negative ledgers to pass cases;
+# bsi moves to 1,933 cases / 51 negatives and bsi_pfs to 1,072 cases /
+# 51 negatives (corpus 145,891); both fixture slices re-copy
+# byte-identically.
+testsuite_ref: 2894c34aea2d7d659fbdc1ebcc1c67623c7e877b
+# pubid-testsuite main (2894c34a): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
-# bytes (the CI drift gate runs `extract-graph` and compares): 27274
+# bytes (the CI drift gate runs `extract-graph` and compares): 27277
 # rows / 1663 entries, unmaterializable targets 0, skips 0.
-testsuite_ref_relations: efab319ee92fff4ecb6599650f6cdb8ecc8c33d4
-# pubid-grammar main (a21b18be, the BSI Tranche B round of
-# pubid-grammar#225 / pubid#912): every vendored artifact is a byte copy
-# of artifacts/<flavor>.json at this ref. One envelope moved since the
-# previous pin (d896c258): bsi gains the CP/CSM/QMH/QPL/OHSAS series
-# tokens, the CP chapter faces, dotted part ranges, the EP `Version N.N`
-# face, the DC suffix/prefix spellings, slash sub-parts, the Section
-# Chapter suffix and the detailed-spec and-list (plus the dc_tail,
-# dc_prefix, slash_subpart and chapter_id bindings); the other 58
-# envelopes are byte-identical.
-grammar_ref: a21b18beee6936c0beecaafd6df905a3a66e715e
+testsuite_ref_relations: 2894c34aea2d7d659fbdc1ebcc1c67623c7e877b
+# pubid-grammar main (a09fdc95, the BSI Tranche D round of
+# pubid-grammar#226): every vendored artifact is a byte copy of
+# artifacts/<flavor>.json at this ref. Three envelopes moved since the
+# previous pin (a21b18be): astm gains the BP letter family, asme the
+# RA-Sc designator and bsi the Edition token; the other 56 envelopes are
+# byte-identical. The Rust flavor layer also carries the matching
+# Tranche D/E/#1009 catalogue folds and curated exceptions.
+grammar_ref: a09fdc95d56a038f5619071ab7f28139b4424adc
