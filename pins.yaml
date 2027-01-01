@@ -5,19 +5,18 @@
 # on any drift. Update both pins together when refreshing the vendored
 # copies, and record what changed in the pin comment.
 #
-# pubid-testsuite main (2894c34a, the BSI product-form graduation corpus
-# round at gem oracle 55414308 — pubid#1014 / pubid#912): the three
-# product-form rows graduate from the negative ledgers to pass cases;
-# bsi moves to 1,933 cases / 51 negatives and bsi_pfs to 1,072 cases /
-# 51 negatives (corpus 145,891); both fixture slices re-copy
-# byte-identically.
-testsuite_ref: 2894c34aea2d7d659fbdc1ebcc1c67623c7e877b
-# pubid-testsuite main (2894c34a): the relations-round source of the
+# pubid-testsuite main (102429d9, the IEC flywheel graduation corpus round
+# at gem oracle bd3ceed7 — pubid#1015 / testsuite#179, on top of the BSI
+# product-form graduation round 2894c34a): 2,500 ungraduated parses_clean
+# IEC candidate rows enter the corpus (iec 15,883 -> 18,383 cases; corpus
+# 145,891 -> 148,391); the other fixture slices are byte-identical.
+testsuite_ref: 102429d9e23fd54f806bf38f8962ad069d35945e
+# pubid-testsuite main (102429d9): the relations-round source of the
 # graph dataset (crates/pubid-core/data/graph.json, the chain's attested
 # recall). The extractor re-run at this ref reproduces the checked-in
-# bytes (the CI drift gate runs `extract-graph` and compares): 27277
-# rows / 1663 entries, unmaterializable targets 0, skips 0.
-testsuite_ref_relations: 2894c34aea2d7d659fbdc1ebcc1c67623c7e877b
+# bytes (the CI drift gate runs `extract-graph` and compares): 29777
+# rows / 1667 entries, unmaterializable targets 0, skips 0.
+testsuite_ref_relations: 102429d9e23fd54f806bf38f8962ad069d35945e
 # pubid-grammar main (a09fdc95, the BSI Tranche D round of
 # pubid-grammar#226): every vendored artifact is a byte copy of
 # artifacts/<flavor>.json at this ref. Three envelopes moved since the
