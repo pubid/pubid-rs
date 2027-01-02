@@ -293,6 +293,25 @@ mod tests {
     }
 
     #[test]
+    fn the_gm_t_cryptography_series_parses() {
+        let id = GbIdentifier::parse("GM/T 0062—2018").expect("parse");
+        assert_eq!(id.standard.publisher, "GM");
+        assert_eq!(id.standard.mandate.as_deref(), Some("T"));
+        assert_eq!(id.to_human(), "GM/T 0062-2018");
+        assert_eq!(id.to_urn(), "urn:gb:gm:0062:2018");
+        assert_eq!(
+            id.to_hash(),
+            json!({
+                "_type": "pubid:gb:standard",
+                "publisher": "GM",
+                "mandate": "T",
+                "number": "0062",
+                "year": "2018",
+            })
+        );
+    }
+
+    #[test]
     fn round_trips_through_the_hash() {
         for spelling in ["GBn/T 123-1990", "GB/T 5606 (all parts)"] {
             let id = GbIdentifier::parse(spelling).expect(spelling);

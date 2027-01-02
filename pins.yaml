@@ -17,11 +17,7 @@ testsuite_ref: 102429d9e23fd54f806bf38f8962ad069d35945e
 # bytes (the CI drift gate runs `extract-graph` and compares): 29777
 # rows / 1667 entries, unmaterializable targets 0, skips 0.
 testsuite_ref_relations: 102429d9e23fd54f806bf38f8962ad069d35945e
-# pubid-grammar main (ebaa8502, pubid-grammar#228, the relaton-data-astm#1
-# / relaton-data-aami#1 grammar round over gem pubid#1017): every vendored
-# artifact is a byte copy of artifacts/<flavor>.json at this ref. Two
-# envelopes moved since the previous pin (a09fdc95): astm gains the R-series
-# letter family ("ASTM R0028") and aami the deposit's " and " amendment
-# separator; the other 57 envelopes are byte-identical. The Rust flavor
-# layer also carries the matching pubid#1017 astm/aami/asme preparse folds.
-grammar_ref: ebaa8502930a310d98ebe571fbf13631cefc263b
+# pubid-grammar main (4c62a86c, pubid-grammar#230): gb gains the GM
+# cryptography industry code (GM/T) in its publisher codes; only
+# artifacts/gb.json moved since the previous pin (ebaa8502).
+grammar_ref: 4c62a86cc55f243ef208d2e6f828bd9b996a697e
