@@ -692,7 +692,7 @@ fn parse_failure_verdict(input: &str, flavor: &str, err: &crate::Error) -> Value
 /// version moves with the fleet.)
 #[tool_handler(
     name = "pubid",
-    version = "0.1.0",
+    version = "2.0.16",
     instructions = "pubid: parse, validate, detect, resolve and render standards identifiers (PubIDs). Tools: pubid_parse, pubid_urn, pubid_detect, pubid_resolve, pubid_flavors, pubid_validate. Every tool returns the same JSON shapes as the pubid CLI's --json output."
 )]
 impl ServerHandler for PubidMcpServer {}
